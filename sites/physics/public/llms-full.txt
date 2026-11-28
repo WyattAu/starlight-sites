@@ -19071,8 +19071,21 @@ URL: https://physics.wyattau.com/3-electromagnetism/12_special-relativity-and-el
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "12_special Relativity And Electromagnetism 12", "url": "https://physics.wyattau.com/3-electromagnetism/12_special-relativity-and-electromagnetism-12"}]
-}
+
 </script>
+
+**History.** Minkowski's 1908 geometry gave Maxwell's theory its final classical form: the four equations became one vector equation and one geometric identity, and Minkowski opened his colloquium with the line that space and time by themselves were doomed to fade away. The field's momentum had a stranger afterlife: Feynman's disk, a charged disk above a solenoid, sits perfectly still while the current flows, then spins when the current shuts off, because the momentum was never in the machinery, it was in the fields. And the field angular momentum of a charge-monopole pair, Dirac found in 1931, is quantised in units of hbar over two, which would make every charge in the universe an integer multiple if a single monopole exists anywhere.
+
+**Ponder (attempt the counting).** The tensor $F^{\mu\nu}$ is a 4 by 4 matrix, so 16 slots. Attempt the accounting: what does antisymmetry $F^{\mu\nu} = -F^{\nu\mu}$ delete from the count, what does the zero diagonal delete, and how do the survivors split between $\mathbf{E}$ and $\mathbf{B}$? Then attempt the reverse: why could no symmetric object of the same rank carry the fields?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Antisymmetry deletes the 6 pairs above the diagonal (each is the negative of its partner); the zero diagonal deletes 4 more (antisymmetry forces it anyway); survivors: $16 - 6 - 4 = 6$, splitting as 3 electric and 3 magnetic. The reverse: a symmetric tensor cannot mix the fields the way boosts demand, since the boost's minus sign, $\Lambda$'s off-diagonal $-\gamma\beta$, is exactly the antisymmetry at work. Six numbers, one object: the count is the unification made arithmetic.
+
+</div>
+</details>
 
 ### 12.1 Covariant Formulation
 
@@ -19120,6 +19133,17 @@ is no frame-independent distinction between $\mathbf{E}$ and $\mathbf{B}$.
 **Invariants:** $E^2 - c^2B^2$ and $\mathbf{E}\cdot\mathbf{B}$ are Lorentz invariants. A pure
 radiation field ($E = cB$, $\mathbf{E}\perp\mathbf{B}$) satisfies both invariants being zero.
 
+**Ponder (attempt the hiding place).** A charged disk sits above a solenoid carrying a steady current. Everything is at rest, yet $\mathbf{E} \times \mathbf{B} \ne 0$ in the space between: field momentum $\mathbf{g} = \varepsilon_0 \mathbf{E} \times \mathbf{B}$ exists in the static configuration. Attempt the bookkeeping: what happens to that momentum when the solenoid's current decays, and what does the disk do?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The decaying current induces an azimuthal $\mathbf{E}$ (Faraday), which exerts $q\mathbf{E}$ on the disk's charge: the disk spins up. Its angular momentum is exactly the field angular momentum $\int \mathbf{r} \times \mathbf{g}\, d^3r$ that evaporated with the fields: the books balance locally, no torque acted at a distance. The momentum was hiding in the static fields all along, which is the deepest answer to 'where is the momentum': in the fields, and only the field equations keep the ledger.
+
+</div>
+</details>
+
 ### 12.3 Electromagnetic Field Momentum and Angular Momentum
 
 **Field momentum density:**
@@ -19131,7 +19155,7 @@ $$
 **Field angular momentum:** $\mathbf{L} = \int \mathbf{r} \times \mathbf{g}\, d^3r$.
 
 **Conservation:**
-$\frac{d}{dt}\left(\mathbf{p}_{\text{mech} + \mathbf{p}_{\text{field}\right) = 0}}$.
+$\frac{d}{dt}\left(\mathbf{p}_{\text{mech}} + \mathbf{p}_{\text{field}\right) = 0}$.
 
 For a charge and a magnetic monopole (if they exist), the field angular momentum
 $\mathbf{L} = -qg\hat{\mathbf{r}}/(4\pi)$ is quantised in units of $\hbar/2$ Leading to the Dirac
@@ -19222,6 +19246,28 @@ width $\sim 1/\gamma$ around the plane perpendicular to the motion. This is the 
 **synchrotron radiation** patterns.
 
 </details>
+
+:::note[Quick check]
+
+1. (E) From the printed matrix, extract $F^{12}$, $F^{13}$, and $F^{23}$, and state which magnetic component each carries.
+2. (M) Show that $f^\mu = q F^{\mu\nu} u_\nu$ reduces to $d\mathbf{p}/dt = q(\mathbf{E} + \mathbf{v} \times \mathbf{B})$: identify the $\gamma$ factors and take the non-relativistic limit of the spatial part.
+3. (M) Prove $F^{\mu\nu} = -F^{\nu\mu}$ directly from the definition $F^{\mu\nu} = \partial^\mu A^\nu - \partial^\nu A^\mu$, and count the independent components.
+4. (M) Sort Maxwell's four equations into the two tensor statements, decide which is inhomogeneous (source-carrying) and which is homogeneous, and match the homogeneous one to the dual tensor.
+5. (M) Trap: 'under a Lorentz boost, $\mathbf{E}$ and $\mathbf{B}$ each transform separately, like ordinary vectors.' Decide what is wrong, and state what object transforms as a whole.
+6. (M) Apply the dual transformation ($\mathbf{E} \to c\mathbf{B}$, $\mathbf{B} \to -\mathbf{E}/c$) to a plane wave with $\mathbf{E} = E_0\hat{\mathbf{x}}$, $\mathbf{B} = (E_0/c)\hat{\mathbf{y}}$, and decide what kind of transformation this is, given that both invariants survive untouched.
+7. (M) A charge $q$ sits a distance $r$ from a small magnetic dipole $\mathbf{m}$. Compute the field momentum $\mathbf{p}_\text{field} = \mathbf{m} \times \mathbf{E}/c^2$, and decide how anything static can carry momentum.
+8. (H) Synthesise: the charge-monopole field angular momentum $L = qg/(4\pi)$ quantised in units of $\hbar/2$ gives Dirac's $eg = n\hbar/2$. Decide what a single confirmed monopole would do to charge quantisation, and why the classical theory cannot deliver that conclusion alone.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $F^{12} = -B_z$, $F^{13} = +B_y$, $F^{23} = -B_x$ in the printed convention: the magnetic components live in the spatial block, and each off-diagonal slot is one signed field component. **2.** The spatial part is $f^i = q(F^{i0}u_0 + F^{ij}u_j) = q\gamma(E_i + (\mathbf{v} \times \mathbf{B})_i)$; dividing the force rate by $\gamma$ to get $d\mathbf{p}/dt$ leaves $q(\mathbf{E} + \mathbf{v} \times \mathbf{B})$: the three-force survives as the $\gamma \to 1$ shadow of a four-force. **3.** Swapping $\mu$ and $\nu$ exchanges the two terms: $F^{\nu\mu} = \partial^\nu A^\mu - \partial^\mu A^\nu = -F^{\mu\nu}$. Count: $16 - 4$ diagonal (forced zero) $- 6$ mirrored pairs $= 6$ independent, three electric and three magnetic. **4.** Inhomogeneous: $\partial_\mu F^{\mu\nu} = \mu_0 J^\nu$, carrying Gauss and Ampere-Maxwell: sources appear. Homogeneous: $\partial_\mu \tilde{F}^{\mu\nu} = 0$, carrying Faraday's law and the no-monopole condition: pure geometry, no sources, the dual tensor's job. **5.** Wrong: they are the rows and columns of one tensor, and a boost mixes them the way a rotation mixes x and y. $F^{\mu\nu}$ transforms as a whole, $F' = \Lambda F \Lambda^T$; a pure electric field in one frame is generically a mixture in every other, as the invariants classify. **6.** The transformed fields are $\mathbf{E}' = c\mathbf{B} = E_0\hat{\mathbf{y}}$ and $\mathbf{B}' = -\mathbf{E}/c = -(E_0/c)\hat{\mathbf{x}}$: the wave's polarisation rotates by a quarter turn and reverses. Both invariants stay zero, so this is a symmetry of null fields, the duality rotation: physically distinct only if monopoles existed to break it. **7.** $\mathbf{p}_\text{field} = \mathbf{m} \times \mathbf{E}/c^2 = \mu_0 q(\mathbf{m} \times \hat{\mathbf{r}})/(4\pi r^2)$, nonzero despite total stasis: the crossed static fields carry momentum density $\varepsilon_0 \mathbf{E} \times \mathbf{B}$. Static momentum is fine because momentum conservation counts the fields, not only the machinery. **8.** One confirmed monopole would force every charge in the universe to $eg = n\hbar/2$: charge quantisation explained rather than observed. The classical theory supplies the angular momentum $L = qg/4\pi$ but not the quantisation: the $\hbar/2$ enters from quantum mechanics, so the conclusion is a quantum flag planted in a classical chapter, and no monopole has ever been found.
+
+</div>
+</details>
+
+:::
 
 ## Cross-References
 
