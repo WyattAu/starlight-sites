@@ -40249,7 +40249,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-5 written so far: chapters ship stage by stage, each with full
+7 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -40267,8 +40267,8 @@ reference notes you can read today.
 
 **Stage B — Motion and Force** (7 chapters, kinematics becomes vector mechanics; Newton's laws as the first engine)
 
-- Kinematics: describing motion before explaining it — *queued*
-- Newton's three laws, constructed from experiments — *queued*
+- Kinematics: describing motion before explaining it — *written*
+- Newton's three laws, constructed from experiments — *written*
 - Force inventories and free-body diagrams — *queued*
 - Friction and the models of contact — *queued*
 - Circular motion and the fictitious forces — *queued*
@@ -44908,6 +44908,458 @@ invariance test passing in real time. $\\blacksquare$
 - **[Stage B: Motion and Force](/hub/)**: the next stage, where these
   arrows start moving.
 - **[The Course Map](/hub/)**: Stage A's place in the dependency order.
+
+---
+
+## B1 Kinematics
+URL: https://physics.wyattau.com/course/b1-kinematics/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage B", "url": "https://physics.wyattau.com/course/"},
+    {"name": "B1: Kinematics", "url": "https://physics.wyattau.com/course/b1-kinematics/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: How is instantaneous velocity defined
+from measured positions? What does the area under a velocity-time graph
+represent? Does a body turning a corner at constant speed accelerate?
+Failure to answer is the signal to read closely.
+
+**The Defect.** Students rush to causes: forces, energies, explanations.
+Kinematics refuses all of it. Before asking *why* something moves, you
+must be able to say precisely *how* it moves, and "how" is a language
+with exactly three words: position, velocity, acceleration. The defect
+this chapter repairs is the belief that velocity is "distance over
+time" and acceleration is "how fast you speed up." Both definitions are
+approximations that fail the moment motion varies, and their exact
+replacements, limits of ratios, are the load-bearing idea of all
+calculus-based physics.
+
+**The One-Line Reveal.** Velocity and acceleration are *defined* as
+limits: $\mathbf{v} = \lim_{\Delta t \to 0} \Delta \mathbf{x}/\Delta t$,
+and the limit is not a computing trick but the definition itself;
+everything else in this chapter is consequences of it.
+
+**History.** The language of motion took two thousand years to get
+right. The Merton College calculators of the 1330s, William Heytesbury
+among them, stated the mean-speed theorem, that uniformly accelerated
+motion covers the same distance as uniform motion at the mean speed,
+in words, without equations; Nicole Oresme drew velocity as the height
+of a geometric figure around 1350, inventing the velocity-time graph
+three centuries before coordinates were standard. Galileo's inclined-
+plane experiments (1638) then showed that falling bodies *are* uniformly
+accelerated, matching the definition to the world. The differential
+calculus of Newton and Leibniz (1660s-1680s) finally made "instantaneous
+velocity" computable: the limit language this chapter uses is their
+machine, built to answer exactly this question.
+
+## 1. Three Words and Two Graph Dualities
+
+Position $\mathbf{x}(t)$ is where; velocity is the limit of position
+change per time; acceleration is the limit of velocity change per time.
+In one dimension:
+
+$$
+v(t) = \lim_{\Delta t \to 0} \frac{x(t + \Delta t) - x(t)}{\Delta t}, \qquad
+a(t) = \frac{dv}{dt}
+$$
+
+The graph dualities fall out of these definitions by unit analysis.
+Velocity is $[L]/[T]$, so velocity times a time interval is a length:
+the **area under the velocity-time curve is displacement**. Acceleration
+is $[L]/[T]^2$, so its slope times... rather, velocity's slope is
+$[L]/[T]^2$: **the slope of the velocity-time graph is acceleration**.
+Each graph encodes its neighbour by differentiation one way and
+integration the other, and reading graphs is reading the calculus
+directly.
+
+One distinction the language forces: **speed** is the magnitude
+$|\mathbf{v}|$, **velocity** the arrow. A car lapping a roundabout at a
+steady $30\,\\text{km/h}$ has constant speed and constant velocity
+magnitude but *changing velocity*, since its direction turns. Chapter B5
+turns that observation into an acceleration formula; here it only
+needs to be visible: direction changes are changes, and changes have
+rates.
+
+**Ponder (attempt the descriptions).** A car pulls away from a light,
+cruises, then brakes to rest at a junction. Attempt to describe this
+one trip three times: as a list of positions, as a velocity story, as
+an acceleration story. Then decide: which of the three stories
+*explains* the trip?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+None of them. The position list tells you where and when; the velocity
+story tells you the rate; the acceleration story tells you how the rate
+changed, three brake presses. But "why did the velocity change" is
+outside kinematics entirely: that needs forces, the next chapter's
+subject. Kinematics is a complete description and a deliberate refusal
+to explain, and keeping the boundary sharp is what makes B2's physics
+possible: only when description is airtight can a cause be tested
+against it.
+
+</div>
+</details>
+
+**Ponder (attempt the unit analysis).** Attempt to discover, from units
+alone, what the area under a velocity-time graph means and what the
+slope of a position-time graph means: the units are the only clue you
+need.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Area: $[L]/[T]$ multiplied by $[T]$ gives $[L]$, a displacement.
+Slope: $[L]$ divided by $[T]$ gives $[L]/[T]$, a velocity. Unit
+analysis cannot tell you these are *true* (that takes the limit
+definition), but it tells you what to test, and they pass: the graph
+dualities are unit-analysis predictions confirmed by the calculus.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Define instantaneous velocity as a limit, and explain why
+   "distance over time" is only an average.
+2. A position-time graph is a straight line with slope
+   $5\,\\text{m/s}$. Describe the motion fully in words.
+3. Compute, for $x(t) = 6t - t^2$ (metres, seconds): the velocity and
+   acceleration functions, the instant the particle turns around, and
+   the position where it turns.
+4. Distinguish speed from velocity with one example where speed is
+   constant and velocity is not.
+5. A braking car's velocity-time graph runs straight from
+   $20\\,\\text{m/s}$ to zero in $5\\,\\text{s}$. Compute the
+   acceleration and the braking distance, stating which graph reading
+   gives which.
+6. Trap: "acceleration means speeding up." Decide what acceleration
+   actually measures, and give a case of acceleration at constant speed.
+7. A stone and a feather fall together in vacuum. Decide whether they
+   share position, velocity, and acceleration functions, and what
+   Galileo's inclined planes established about the *shape* of fall.
+8. Derive the braking-distance rule: doubling the speed quadruples the
+   stopping distance, from $d = v^2/(2\\mu g)$.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $v = \\lim_{\\Delta t \\to 0} \\Delta x/\\Delta t$; distance
+over time is the *average* over the interval, which blurs every stop
+and sprint inside it. **2.** Uniform motion at $5\\,\\text{m/s}$ in the
+positive direction: position grows by five metres per second, no
+acceleration, velocity constant, acceleration zero. **3.**
+$v(t) = 6 - 2t$ and $a(t) = -2\\,\\text{m/s}^2$; the turn is at
+$v = 0$, so $t = 3\\,\\text{s}$, at $x(3) = 9\\,\\text{m}$. **4.** The
+roundabout car: constant $30\\,\\text{km/h}$ speed, velocity arrow
+continuously turning. **5.** Slope gives acceleration:
+$a = (0 - 20)/5 = -4\\,\\text{m/s}^2$. Area gives distance:
+$\\tfrac{1}{2} \\times 20 \\times 5 = 50\\,\\text{m}$. **6.**
+Acceleration measures the *rate of change of the velocity vector*:
+direction changes count. The roundabout car accelerates centripetally
+at constant speed, and braking is acceleration too (negative, along the
+motion). **7.** In vacuum they share all three functions: same
+$x(t)$, same $v(t)$, same downward $a = g$. Galileo's planes
+established that fall distance grows as $t^2$, uniform acceleration,
+independent of mass. **8.** From $v^2 = v_0^2 - 2\\mu g d$ with
+$v = 0$: $d = v_0^2/(2\\mu g)$, quadratic in $v_0$. Doubling the
+speed quadruples $d$: the reason a $20\\%$ speed cut beats a $20\\%$
+brake upgrade, and why urban speed limits do more than they advertise.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: Reaction Time and the Quadruple Rule
+
+**Problem.** A driver reacts for $0.8\\,\\text{s}$ before braking,
+decelerating at $\\mu g = 7\\,\\text{m/s}^2$. Compare total stopping
+distance at $13\\,\\text{m/s}$ (urban) versus $26\\,\\text{m/s}$
+(rural).
+
+**Solution.** Reaction phase, constant speed:
+$d_r = v \\times 0.8$, giving $10.4\\,\\text{m}$ and $20.8\\,\\text{m}$.
+Braking phase: $d_b = v^2/(2 \\times 7)$, giving $12.1\\,\\text{m}$ and
+$48.3\\,\\text{m}$. Totals: $22.5\\,\\text{m}$ urban versus
+$69.1\\,\\text{m}$ rural: tripled speed, tripled-plus braking distance,
+because the quadratic part tripled while the linear reaction part only
+doubled. Every term's scaling, linear or quadratic, is kinematics
+speaking. $\\blacksquare$
+
+## Common Pitfalls
+
+- **Explaining during describing.** "Because of the engine" is not a
+  kinematic statement; keep the description pure and the causes for B2.
+- **Reading velocity graphs as position graphs.** The slope-area
+  duality is the whole skill: always ask which graph you hold before
+  asking what it says.
+- **Calling deceleration "no acceleration."** A car braking at
+  $-4\\,\\text{m/s}^2$ is accelerating at $4\\,\\text{m/s}^2$ in the
+  minus direction; zero acceleration is the only absence.
+- **Treating the constant-acceleration formulas as the subject.** They
+  are consequences of $v = dx/dt$ under one special condition; when
+  acceleration varies, the limit definition is the only law.
+
+## Cross-References
+
+- **[A5: Vectors and Coordinate Freedom](/course/a5-vectors-and-coordinate-freedom/)**:
+  the arrows this chapter differentiates.
+- **[A2: Units and Dimensions](/course/a2-units-and-dimensions/)**: the
+  unit analysis behind the graph dualities.
+- **[B2: Newton's Three Laws](/course/b2-newtons-three-laws/)**: where
+  explanation finally begins.
+- **[The Course Map](/hub/)**: Stage B's place in the dependency order.
+
+---
+
+## B2 Newtons Three Laws
+URL: https://physics.wyattau.com/course/b2-newtons-three-laws/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage B", "url": "https://physics.wyattau.com/course/"},
+    {"name": "B2: Newton's Three Laws", "url": "https://physics.wyattau.com/course/b2-newtons-three-laws/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: What does the first law do besides
+forbidding motion changes? What experiment calibrates the second law?
+Give a third-law pair acting on two different bodies. Failure to answer
+is the signal to read closely.
+
+**The Defect.** The three laws are taught as one slogan, $F = ma$, with
+two appendices. That reading hides what each law actually claims and
+what breaks if you drop it. The first law is not a special case of the
+second: it *defines the frames in which the second is true*. The second
+is not the whole theory: it calibrates force against acceleration using
+mass as the response constant. The third is not about equal and opposite
+anything: it is the bookkeeping rule that forces come in pairs acting
+on *different* bodies, and it is the seed of every conservation law in
+the course. Treating the laws as one formula is why "the horse pulls
+the cart and the cart pulls the horse, so nothing moves" survives.
+
+**The One-Line Reveal.** First law: there exist frames where undisturbed
+motion is straight and eternal. Second law: in those frames,
+acceleration is proportional to force and inversely proportional to
+mass. Third law: forces always come in equal-and-opposite pairs on
+different bodies. Drop any one and a different piece of physics dies.
+
+**History.** The *Principia* (1687) states the laws in geometric
+language; the algebraic form $F = ma$ is Leonhard Euler's, from his
+1750s mechanics papers, a generation later. The first law's ancestor is
+Galileo's ship-cabin argument (1632): below decks, in uniform motion,
+butterflies and dripping water behave exactly as at anchor, so uniform
+motion is undetectable from inside. The second law's experiments are
+Newton's own pendulum collision studies and the air-track experiments
+of the modern laboratory: with a standard body, doubling the push
+doubles the acceleration, and the same push on a doubled mass halves
+it. The third law's evidence is every recoil ever measured, and its
+deepest consequence, momentum conservation, is chapter C's opening.
+
+## 1. The First Law Defines the Arena
+
+"A body at rest or in uniform straight-line motion stays that way
+unless acted on by a force." Read operationally: a frame in which
+undisturbed bodies behave this way is an **inertial frame**, and the
+first law is the experimentally supported claim that such frames exist
+(the distant stars provide the reference). A braking car is not one:
+loose objects slide forward with no force acting, and if you insist on
+the car's frame you must invent fictitious forces to patch the damage.
+The rule this chapter hands you: solve problems in inertial frames, and
+identify the frame before applying the second law.
+
+## 2. The Second Law Calibrates Force
+
+In an inertial frame, experiments on a standard body show acceleration
+proportional to the applied push; the same push on bodies of doubled
+"doubled mass" halves the response. Force is then *defined* as the
+thing proportional to acceleration, calibrated in newtons by the
+standard kilogram, and mass is the body's resistance coefficient:
+
+$$
+\sum \mathbf{F} = m\mathbf{a}
+$$
+
+The vector matters: acceleration is in the direction of the *net*
+force, and every problem in Stage B is an exercise in finding that net
+correctly, which is chapter B3's discipline. Note what the law does not
+say: it does not say bodies need force to *move*, only to *change*
+motion. Aristotle's physics said the opposite, and the first law exists
+to bury it.
+
+## 3. The Third Law Is Bookkeeping
+
+"Forces come in pairs: if A pushes B with $\mathbf{F}$, B pushes A
+with $-\mathbf{F}$." The pair acts on *different bodies*, is
+*equal in magnitude*, *opposite in direction*, and is the same *kind*
+of force. It never cancels inside one body's inventory, because
+cancellation requires acting on the same body. The third law is the
+seed of momentum conservation: add $\mathbf{F} = m\mathbf{a}$ over all
+bodies and the third-law pairs cancel in pairs, leaving total momentum
+constant, which is Stage C's headline derived in three lines.
+
+**Ponder (attempt the frame).** A car brakes hard and you lunge
+forward. Attempt to apply the first law in the car's frame: what force
+lunged you? Then attempt the same event in the roadside frame, and
+decide which frame physics approves of.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+In the car's frame no force acts on you, yet you accelerate forward:
+the first law fails, and inventing a "forward pseudo-force" to patch it
+is the classic error. In the roadside frame nothing fails: you continue
+at the old velocity while the car decelerates around you, and the seat
+belt provides the real force that decelerates you with it. The car's
+frame is non-inertial; the first law holds only in inertial frames,
+and the lunging is your inertia seen from inside the braking box.
+
+</div>
+</details>
+
+**Ponder (attempt the paradox).** The horse pulls the cart; the cart
+pulls back equally (third law). Attempt to conclude the forces cancel
+and the cart cannot move, then find the error, and finish by deciding
+what actually propels the horse-and-cart system.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The error: the two forces act on different bodies, the pull on the
+cart and the pull on the horse, and third-law pairs never cancel in
+any single body's inventory. The cart moves because the horse's pull
+on it exceeds the cart's friction. What propels the *system* is the
+ground: the horse pushes backward on the road, and the road pushes the
+hooves forward, that push being the third-law partner that actually
+drives the cart. The paradox survives only until the free-body
+inventory is done per body, which is B3's discipline.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. State what each law claims, and what breaks if that one law alone
+   is dropped.
+2. Decide whether the car's frame, a lift descending at constant
+   velocity, and Earth's surface are inertial, with one test each.
+3. A $2\\,\\text{kg}$ body accelerates at $3\\,\\text{m/s}^2$ under a
+   single unknown force. Compute the force, then the acceleration of
+   the same force on $6\\,\\text{kg}$.
+4. Identify the third-law partner of each: (a) Earth pulls the Moon;
+   (b) a floor pushes up on your feet; (c) a bat hits a ball.
+5. Trap: "when you push a wall, the wall pushes back equally, so the
+   net force is zero and nothing can accelerate." Decide the double
+   error.
+6. A lift accelerates upward at $a$. Write the scale reading in terms
+   of $m$, $g$, and $a$, and decide what a scale would show in free
+   fall.
+7. What does the second law say a body needs to *move* at constant
+   velocity, and which pre-Newtonian doctrine does that answer kill?
+8. Derive total-momentum conservation from the three laws in three
+   lines, naming where the third law does the work.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** First: inertial frames exist and undisturbed motion persists
+(drop it and no frame is privileged, dynamics loses its arena). Second:
+in those frames $\sum \mathbf{F} = m\mathbf{a}$ (drop it and force and
+acceleration decouple, no dynamics). Third: forces pair across bodies
+(drop it and momentum conservation fails, one-way forces appear).
+**2.** Car's frame: non-inertial, braking throws loose objects forward
+with no force. Lift at constant velocity: inertial, everything behaves
+as at rest. Earth's surface: nearly inertial; Earth's rotation
+introduces small corrections, negligible at school scale. **3.**
+$F = 2 \times 3 = 6\,\\text{N}$; then $a = 6/6 = 1\\,\\text{m/s}^2$:
+the same force, one third the response. **4.** (a) the Moon pulls
+Earth; (b) your feet push down on the floor; (c) the ball pushes the
+bat. Each partner acts on the *other* body. **5.** Two errors: the
+paired forces act on different bodies (you and the wall), so they never
+cancel in either inventory; and if you did accelerate off the wall,
+the deciding net force is yours versus friction, the wall's pair being
+the wall's problem. **6.** $N - mg = ma$ gives $N = m(g + a)$: the
+scale reads more than weight, your true weight times $(g + a)/g$. In
+free fall $a = -g$ gives $N = 0$: weightlessness is zero *normal
+force*, not zero gravity. **7.** Nothing: constant velocity needs zero
+net force, not any force. This kills the Aristotelian doctrine that
+motion requires a continuous mover, the impetus picture the first law
+was built to bury. **8.** For each body $F_i = d p_i/dt$; sum over
+bodies: $\\sum F_i = d\\mathbf{P}_\\text{total}/dt$; internal forces
+cancel in third-law pairs, leaving only external forces, so isolated
+systems keep $\\mathbf{P}$ constant: conservation was hiding inside the
+third law all along.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Lift Scale
+
+**Problem.** A $70\\,\\text{kg}$ passenger stands on a scale in a lift.
+The lift accelerates upward at $1.5\\,\\text{m/s}^2$, cruises, then
+decelerates to stop at $1.5\\,\\text{m/s}^2$. Compute all three scale
+readings.
+
+**Solution.** Inventory on the passenger: normal force $N$ up, weight
+$mg$ down. Upward phase: $N - mg = ma$ gives
+$N = 70(9.81 + 1.5) \\approx 792\\,\\text{N}$, about $81\\,\\text{kg}$
+on the dial: heavier. Cruising ($a = 0$): $N = mg \\approx 687\\,
+\\text{N}$, the true weight. Deceleration (accelerating downward while
+moving up): $N = m(g - a) \\approx 582\\,\\text{N}$, about
+$59\\,\\text{kg}$: lighter. The scale reads the normal force, which is
+the third-law partner of your push on it, not your weight; that is why
+lifts are the cheapest laboratory for the second law. $\\blacksquare$
+
+## Common Pitfalls
+
+- **Applying the second law in non-inertial frames without
+  acknowledging it.** The braking-car and rotating-frame errors both
+  start here; identify the frame first.
+- **Cancelling third-law pairs in one body's inventory.** Pairs act on
+  different bodies; within any single inventory they cannot appear
+  together, which is the whole point.
+- **Confusing weight with the scale reading.** The scale reads the
+  normal force; weight is $mg$; the two disagree in every accelerating
+  lift, and weightlessness is the disagreement's extreme.
+- **Reading the laws as one formula.** Each law carries a distinct
+  claim and a distinct failure mode; the slogan $F = ma$ is the second
+  law's calibration, not the theory.
+
+## Cross-References
+
+- **[B1: Kinematics](/course/b1-kinematics/)**: the description this
+  chapter explains.
+- **[A3: Uncertainty](/course/a3-uncertainty/)**: the error bars behind
+  "the experiments show proportionality."
+- **[B3: Force Inventories](/course/b3-force-inventories/)**: the
+  discipline that makes the second law usable.
+- **[Stage C: Momentum and Energy](/hub/)**: where the third law's
+  bookkeeping becomes conservation.
 
 ## Diagnostics
 

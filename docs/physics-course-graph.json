@@ -113,7 +113,7 @@
       "id": "B1",
       "stage": "B",
       "title": "Kinematics: describing motion before explaining it",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "A5",
         "A2"
@@ -123,7 +123,7 @@
       "id": "B2",
       "stage": "B",
       "title": "Newton's three laws, constructed from experiments",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "B1",
         "A3"
