@@ -76,7 +76,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-0 written so far: chapters ship stage by stage, each with full
+5 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -86,11 +86,11 @@ reference notes you can read today.
 
 **Stage A — Measurement and Modelling** (5 chapters, models, units, orders of magnitude: what physics asks before it answers)
 
-- What physics asks: models, not truths — *queued*
-- Units, dimensions, and dimensional analysis — *queued*
-- Uncertainty: every measurement is a range — *queued*
-- Estimation: the Fermi method — *queued*
-- Vectors and coordinate freedom — *queued*
+- What physics asks: models, not truths — *written*
+- Units, dimensions, and dimensional analysis — *written*
+- Uncertainty: every measurement is a range — *written*
+- Estimation: the Fermi method — *written*
+- Vectors and coordinate freedom — *written*
 
 **Stage B — Motion and Force** (7 chapters, kinematics becomes vector mechanics; Newton's laws as the first engine)
 

@@ -41,6 +41,11 @@ export default defineConfig({
       sidebar: [
         { label: 'Study Hub', slug: 'hub' },
         { label: 'Introduction', slug: 'intro' },
+        {
+          label: 'The Course',
+          items: [{ autogenerate: { directory: 'course' } }],
+          collapsed: false,
+        },
         { label: 'Practice Test', slug: 'practice-test-mega' },
         {
           label: 'Classical Mechanics',

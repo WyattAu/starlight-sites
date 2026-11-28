@@ -198,7 +198,7 @@ $\\sqrt{(0.033)^2 + (0.01)^2} \\approx 3.5\\%$: $f = 12.0 \\pm 0.4$.
 $1/\\sqrt{100} = 1/10$: the square-root wall of diminishing returns.
 Systematic offsets survive every repetition unchanged, which is why the
 hundredth measurement is no more honest than the first. **5.** The
-printed value is a best estimate with a width, typically
+printed value is a best estimate with a width, here
 $\\pm 0.01\\,\\text{m/s}^2$ at best, and it varies with latitude and
 altitude ($9.78$ at the equator, $9.83$ at the poles): the print hides
 the bar, and the bar is real. **6.** The bars do not overlap by more

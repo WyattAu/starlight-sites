@@ -147,7 +147,7 @@ over-guessed?
 This is agreement: the two figures share an order of magnitude, and a
 factor of three in a one-significant-figure estimate is inside the
 method's tolerance. The audit question is which factor carried the
-slack: typically the utilisation guess, "running flat out all year"
+slack: in this plant, the utilisation guess, "running flat out all year"
 against the reality of idle shifts and weekends. The correction habit:
 check which factor a factor-of-three revision would fix, and remember
 it next time. Estimates improve by audited factors, not by luck.

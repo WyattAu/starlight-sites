@@ -40203,7 +40203,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-0 written so far: chapters ship stage by stage, each with full
+5 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -40213,11 +40213,11 @@ reference notes you can read today.
 
 **Stage A — Measurement and Modelling** (5 chapters, models, units, orders of magnitude: what physics asks before it answers)
 
-- What physics asks: models, not truths — *queued*
-- Units, dimensions, and dimensional analysis — *queued*
-- Uncertainty: every measurement is a range — *queued*
-- Estimation: the Fermi method — *queued*
-- Vectors and coordinate freedom — *queued*
+- What physics asks: models, not truths — *written*
+- Units, dimensions, and dimensional analysis — *written*
+- Uncertainty: every measurement is a range — *written*
+- Estimation: the Fermi method — *written*
+- Vectors and coordinate freedom — *written*
 
 **Stage B — Motion and Force** (7 chapters, kinematics becomes vector mechanics; Newton's laws as the first engine)
 
@@ -43534,6 +43534,1334 @@ This is four times the geometric cross section (pi*a^2). The factor of 4 arises 
 - [Before You Begin: The Mathematics Physics Assumes](/before-you-begin/)
 - [Complete University Physics Study Guide](/hub/)
 - [Physics](/intro/)
+
+## Course
+
+---
+
+## A1 Models Not Truths
+URL: https://physics.wyattau.com/course/a1-models-not-truths/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage A", "url": "https://physics.wyattau.com/course/"},
+    {"name": "A1: What Physics Asks", "url": "https://physics.wyattau.com/course/a1-models-not-truths/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading, answer from memory: What does it mean
+to say a law of physics has a *domain of validity*? Give one example of a
+physical model that is knowingly false but still used daily. What are the
+four steps of the modelling loop? If you cannot answer these, read on:
+that failure to recall is the signal to read carefully rather than skim.
+
+**The Defect.** The popular picture of physics is the discovery of eternal
+truths: laws inscribed into reality, each new theory closer to the final
+word. This picture cannot survive contact with the discipline's actual
+history. Newton's mechanics was not destroyed by Einstein; it was
+*delimited*, shown to be the low-speed limit of something larger. Ohm's
+law fails in semiconductors, Hooke's law fails past the elastic limit,
+Hooke's law fails past the elastic limit, and the ideal gas law fails at
+high pressure, yet engineers use all three every day. What physics
+actually produces are **models**: precise, testable, corrigible
+descriptions that carry their own boundary. The skill this course builds
+is knowing the model, its domain, and the direction in which the domain
+ends.
+
+**The One-Line Reveal.** Every equation in this course ships with a domain
+of validity, and the domain is part of the law: an equation used outside
+its domain is not approximately right, it is meaningless.
+
+**History.** Galileo's *Discourses on Two New Sciences* (1638) opened with
+a deliberate idealisation, the frictionless inclined plane, a surface that
+exists nowhere, in order to isolate what inclined motion *would* be without
+friction. His contemporaries objected that no such plane exists; Galileo's
+reply founded the method: the model isolates a cause so its consequences
+can be measured against reality later. The philosophical anchor is more
+recent: statistician George Box's 1978 aphorism, "all models are wrong,
+some are useful," states the discipline's operating condition. Laplace's
+1814 demon, a mind that knows every position and velocity and thus sees
+all of past and future, remains the naive ideal this chapter retires:
+quantum mechanics and chaos each removed a pillar of it within a century.
+
+## 1. The Modelling Loop
+
+Physics proceeds by a loop, run over and over at every scale of the
+discipline:
+
+1. **Observe** a phenomenon and pose it as a question with numbers in it.
+2. **Model**: invent a precise description, usually mathematical, whose
+   parts are defined sharply enough to be wrong.
+3. **Predict**: work out what the model says for a situation not yet
+   measured.
+4. **Test**: measure, within stated uncertainty, and compare.
+5. **Refine or discard**: keep the model inside its proven domain; extend,
+   correct, or abandon it outside.
+
+The loop's honesty lives in step 4's parenthetical: *within stated
+uncertainty*. A prediction without an error bar cannot fail, so it cannot
+test anything. Chapter A3 gives uncertainty its own machinery; here we
+only insist on its existence.
+
+What makes a model *good* is not truth but four operational virtues: it
+**predicts** (produces numbers for new situations), it is **falsifiable**
+(there exists a measurement that would break it), it states its **domain**
+(the regime where it has survived testing), and it is **corrigible** (it
+can be extended by adding effects rather than rewritten from scratch).
+The ideal pendulum predicts a period of $T = 2\pi\sqrt{L/g}$ and is
+falsifiable: hang a one-metre pendulum at five degrees and time it. The
+measured value agrees to better than one part in a thousand *at that
+amplitude*, and the model's domain boundary, small angles, is part of the
+law.
+
+## 2. Why Idealisation Is Not Cheating
+
+The frictionless plane is not a sloppy description of a real plane: it is
+a different object, defined to isolate one cause. Physics studies causes
+by isolating them, the way a chemist isolates an element. The real plane
+with friction is then studied by *adding* the friction model on top, and
+the additivity of the models is a testable claim about nature.
+
+The joke "assume a spherical cow" becomes precise here: a cow is
+spherical enough when every length scale in the question dwarfs the
+cow's deviations from sphericity. Estimating the power a cow radiates as
+heat, a sphere of water of the same mass is an excellent model. Estimating
+how a cow leaps over a fence, it is worthless. Model choice is a function
+of the question, and saying so is a technical skill, chapter A4's whole
+subject.
+
+## 3. Model Succession: Newton and Einstein
+
+The most instructive event in physics is the replacement of Newtonian
+mechanics by special relativity (1905) and general relativity (1915).
+Naive history says Einstein proved Newton wrong. The actual relation is
+a *domain handover*: for relative speeds $v$ far below $c$,
+relativistic mechanics reduces to Newton's, with corrections of order
+$(v/c)^2$. At $v = 30\,000\,\\text{m/s}$, Earth's orbital speed, the
+correction factor is one part in $10^8$: Newton's model does not fail,
+it simply stops being the exact story at speeds where $(v/c)^2$ stops
+being negligible.
+
+This is the pattern for every model succession in physics: the old model
+survives as the limit of the new one inside a stated domain. It is why
+physicists still teach Newton, why NASA still uses Newton for most of
+trajectory work, and why "theory X was disproved" is almost never the
+right sentence. The right sentence is "theory X's domain was measured."
+
+**Ponder (attempt the boundary).** Newton's second law,
+$\mathbf{F} = m\mathbf{a}$, is the most used equation in this course.
+Attempt to list the regimes where it fails, and for each, name the theory
+that takes over. Then attempt the harder question: what does this list do
+to the sentence "Newton's laws are true"?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+It fails at speeds near $c$ (special relativity takes over), at sizes
+near atomic scales (quantum mechanics), and near gravitationally extreme
+fields (general relativity). The list does not make Newton's laws false;
+it makes them a *limit*, the low-speed, macroscopic, weak-field domain of
+a larger structure. "True" is the wrong adjective for a model: the right
+adjectives are *tested* and *delimited*. The interesting residue: inside
+its domain, the model is not approximately correct but exactly as correct
+as its terms allow, which is why bridges stand.
+
+</div>
+</details>
+
+**Ponder (attempt the map).** A map is not the territory: it is smaller,
+flatter, and omits nearly everything. Attempt to say what a map must
+preserve about the territory to still work, and then what a physics model
+must preserve about nature by the same criterion.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+A map works because it preserves the *structure of relations*: which
+roads connect which towns, in what proportion, not the substance of the
+roads. A model works by the same criterion: it preserves the relational
+structure of the phenomenon, mass to acceleration, charge to field,
+temperature to heat flow, while discarding substance. This is why
+electrical circuits can be simulated by hydraulics and why the same
+equation describes a pendulum and an LC circuit: same structure, same
+model, different territory.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. State the modelling loop's five steps in order, and say which step
+   carries the honesty of the whole enterprise.
+2. Give the four operational virtues of a good model.
+3. A model predicts a length as $4.0 \pm 0.1\,\\text{cm}$ and measurement
+   gives $4.5\\,\\text{cm}$. Decide whether the model is challenged, and
+   what would have to happen repeatedly for the model to fail.
+4. Why does the frictionless plane, an object that does not exist, count
+   as progress rather than evasion?
+5. State the spherical-cow criterion: when is a spherical model of a
+   cow acceptable?
+6. At Earth's orbital speed, the relativistic correction to Newton is
+   about one part in $10^8$. Decide whether this fact makes Newton's
+   mechanics true, false, or neither, and justify the adjective.
+7. Laplace's demon claims perfect prediction from perfect knowledge of
+   every position and velocity. Name the two twentieth-century theories
+   that each broke a pillar of the claim.
+8. Give the sentence that replaces "theory X was disproved" in careful
+   physics writing, and explain why the replacement is more informative.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Observe, model, predict, test, refine or discard. The honesty
+lives in *test*: the comparison with stated uncertainty is where the
+model can fail, and a thing that cannot fail cannot teach. **2.**
+Predictive, falsifiable, domain-stated, corrigible: it predicts new
+numbers, it can be broken by some measurement, it states where it has
+survived, and it can be extended by adding effects. **3.** A single
+$0.5\\,\\text{cm}$ gap against a stated $\\pm 0.1\\,\\text{cm}$ bar
+challenges but does not fail the model: repeated gaps of that size,
+outside the stated uncertainty, across independent measurements, is what
+failure looks like. One trial is noise until it becomes a pattern.
+**4.** The frictionless plane isolates one cause, gravity's effect on
+incline motion, so its consequences can be computed and later measured
+against real planes with the friction model added on top: isolation is
+how causes are studied, in physics as in chemistry. **5.** When every
+length scale in the question is large compared with the cow's deviations
+from sphericity: heat-loss per cow, yes; cow-jumping-over-fence, no.
+**6.** Neither. The one-part-in-$10^8$ agreement makes Newton's mechanics
+a *tested, delimited model*, the low-speed limit of relativity: the
+adjectives that apply are tested and delimited, and the domain, not
+truth, is what physics tracks. **7.** Quantum mechanics broke
+determinacy of measurement outcomes, and chaos theory broke long-horizon
+predictability from finite-precision data: perfect knowledge of position
+and velocity is also no longer the right description of nature at small
+scales. **8.** "Theory X's domain of validity was measured." It is more
+informative because it states where the theory still works, where it
+fails, and which theory takes over, three facts the word "disproved"
+throws away.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Pendulum's Model Ladder
+
+**Problem.** A pendulum of length $L = 1.000\\,\\text{m}$ swings at small
+amplitude. Its period by the ideal model is
+$T = 2\pi\\sqrt{L/g} = 2.006\\,\\text{s}$ with $g = 9.81\\,\\text{m/s}^2$.
+The measured period at $5^\\circ$ amplitude is $2.0065\\,\\text{s}$, and at
+$45^\\circ$ it is $2.153\\,\\text{s}$. Decide whether the ideal model fails,
+and what the model ladder's next rung is.
+
+**Solution.** At $5^\\circ$ the measured deviation is
+$0.0005\\,\\text{s}$ in $2.006\\,\\text{s}$, about one part in four
+thousand: the ideal model holds inside its small-angle domain, and the
+residual is the *next* effect (finite amplitude). The large-amplitude
+correction is
+$T = T_0\\left[1 + \\tfrac{1}{16}\\theta_0^2 + \\cdots\\right]$ with
+$\\theta_0$ in radians: $\\theta_0 = 45^\\circ = 0.785\\,\\text{rad}$
+predicts $T = T_0(1 + 0.0385) = 2.083\\,\\text{s}$, close to the measured
+$2.153\\,\\text{s}$, with the remaining $3\\%$ carried by the next terms
+and by air drag. The ladder holds: each rung names its domain, and the
+residuals point to the next rung. $\\blacksquare$
+
+## Common Pitfalls
+
+- **Reading laws as truths.** "The law of gravity" carries a domain;
+  writing the law without its domain commits the map-territory confusion
+  this chapter exists to prevent.
+- **Using an equation outside its domain and calling the answer
+  approximately right.** Outside the domain an equation is not
+  approximately right; it answers a question the theory was never
+  built to ask.
+- **Treating idealisations as dishonest.** The idealisation is the
+  isolation of a cause. The dishonesty would be forgetting to add the
+  neglected effects back when the question changes.
+- **Confusing precision with correctness.** A model can output twelve
+  decimal places and still answer the wrong question; precision is a
+  property of the calculation, correctness a property of the domain.
+
+## Cross-References
+
+- **[A2: Units, Dimensions, and Dimensional Analysis](/course/a2-units-and-dimensions/)**:
+  the next chapter turns the modelling loop's "precise" requirement into
+  an actual tool.
+- **[A3: Uncertainty](/course/a3-uncertainty/)**: the machinery behind
+  "within stated uncertainty".
+- **[The Course Map](/hub/)**: where this chapter sits in Stage A.
+- **[Before You Begin](/before-you-begin/)**: the mathematics this course
+  assumes.
+
+---
+
+## A2 Units And Dimensions
+URL: https://physics.wyattau.com/course/a2-units-and-dimensions/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage A", "url": "https://physics.wyattau.com/course/"},
+    {"name": "A2: Units and Dimensions", "url": "https://physics.wyattau.com/course/a2-units-and-dimensions/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: What does it mean for an equation to
+be dimensionally homogeneous? Can dimensional analysis determine the
+value $2\\pi$ in $T = 2\\pi\\sqrt{L/g}$? What physical quantity has
+dimensions $[M][L]^2[T]^{-2}$? Failure to answer is the signal to read
+closely.
+
+**The Defect.** Units are taught as decoration: convert at the start,
+convert at the end, and the physics happens in between as naked numbers.
+This picture cannot explain why NASA lost a $327$-million-dollar
+spacecraft to a unit error, why physicists speak of equations as
+"dimensionally correct" as praise, or how the form of a physical law can
+be *derived without a single experiment*. Units are not decoration: they
+are a type system, and dimensional analysis is its compiler. An equation
+that balances dimensionally may still be wrong; an equation that does not
+balance is wrong before any measurement is taken.
+
+**The One-Line Reveal.** You can discover the *form* of a physical law
+from the dimensions of its inputs alone: the pendulum's $\\sqrt{L/g}$
+shape, mass deleted, comes from bookkeeping before physics, with only the
+dimensionless constant left for experiment.
+
+**History.** The metric system was a project of the French Revolution:
+the metre defined (1791) as one ten-millionth of the pole-to-equator
+quarter-meridian through Paris, the earthen "metre of the archives"
+shipped to legislators as proof. The system became international at the
+1875 Metre Convention and matured into SI in 1960. Dimensional analysis
+as a *method* was developed by Lord Rayleigh, whose *Theory of Sound*
+(1877) works problems exactly as this chapter does, and formalised by
+Edgar Buckingham in 1914: his pi theorem states precisely how many
+dimensionless groups a problem contains. The method's cost of neglect is
+on public record: in 1999 the Mars Climate Orbiter entered the Martian
+atmosphere four kilometres too low and disintegrated, because one team's
+thruster data was in pound-force-seconds and the navigation software
+assumed newton-seconds.
+
+## 1. Base Dimensions and the Homogeneity Checksum
+
+Mechanics needs three base dimensions: mass $[M]$, length $[L]$, and time
+$[T]$ (thermodynamics adds temperature $[\\Theta]$, and so on). Every
+derived quantity is a product of powers:
+
+$$
+\\text{velocity} = [L][T]^{-1}, \\qquad \\text{force} = [M][L][T]^{-2}, \\qquad \\text{energy} = [M][L]^2[T]^{-2}
+$$
+
+The checksum rule is **homogeneity**: every term added to every other
+term in a valid equation must carry the same dimensions. You cannot add
+metres to seconds, and by the same rule you cannot add
+$\\tfrac{1}{2}mv^2$ to $mv$. This is a compiler: it runs before any
+calculation, and it catches the errors that survive arithmetic.
+
+The rule has teeth. In 1999 the Mars Climate Orbiter's navigation
+software received thruster impulses in the units $\\text{lbf}\\cdot\\text{s}$
+and used them as $\\text{N}\\cdot\\text{s}$, a factor of
+$4.45$ mismatch, because pound-force and newton are both forces but not
+the same force. The trajectory model integrated coherently and silently
+with the wrong inputs: the equations were arithmetically sound and
+dimensionally ill-typed. The fix is unglamorous and total: carry units
+through every line, and let the homogeneity check run on every step.
+
+## 2. Deriving the Form of a Law
+
+The pendulum makes the method concrete. Suppose the period $T$ depends
+only on the mass $m$, the length $L$, and gravity $g$:
+
+$$
+T = C\\, m^a L^b g^c
+$$
+
+with $C$ a dimensionless constant. Balance dimensions:
+
+$$
+[T] = [M]^a [L]^{b} \\left(\\frac{[L]}{[T]^2}\\right)^c = [M]^a [L]^{b+c} [T]^{-2c}
+$$
+
+Matching powers on both sides: $a = 0$, $b + c = 0$, $-2c = 1$. Hence
+$c = -\\tfrac{1}{2}$, $b = \\tfrac{1}{2}$, and
+
+$$
+T = C\\,\\sqrt{\\frac{L}{g}}
+$$
+
+The mass has vanished by pure bookkeeping: heavy pendulums and light
+pendulums agree, a fact dimensional analysis predicted before any string
+was cut. The constant $C$, dimensionless, is invisible to the method;
+experiment and analysis supply $C = 2\\pi$ for small amplitudes. What
+the method *cannot* do is as instructive as what it can: it cannot tell
+you whether $L$ belongs in the law at all (a pendulum in a viscous
+fluid brings new quantities), and it cannot produce dimensionless
+numbers like $2\\pi$.
+
+Buckingham's pi theorem is the general statement: if a problem involves
+$n$ quantities and $k$ independent base dimensions, the physics is
+captured by $n - k$ dimensionless groups. The pendulum has $n = 3$
+quantities in $k = 3$ dimensions: zero groups, so the answer is fixed up
+to one constant. The spring has mass $m$ and stiffness $k$ with
+$[k] = [M][T]^{-2}$: two quantities, two dimensions, again one group,
+and the form $\\omega = C\\sqrt{k/m}$ is forced. More quantities than
+dimensions leaves dimensionless groups (the Reynolds number, chapter A4's
+playing field), and those groups, not the quantities, govern the
+physics.
+
+## 3. The Deep Currency: Dimensionless Numbers
+
+A dimensionless number is a statement in nature's own units, and
+universes that disagree about lengths and times must agree about them.
+Some are derived ratios: the Reynolds number
+$\\text{Re} = \\rho v L/\\mu$ decides laminar versus turbulent flow.
+Some are fundamental: the fine-structure constant
+$\\alpha = e^2/(4\\pi\\varepsilon_0 \\hbar c) \\approx 1/137$, built
+from charge, quantum mechanics, and relativity, sets the entire strength
+of atomic binding. Physicists regard a dimensionless constant near one
+(many are) as unexplained structure: explaining $1/137$ is a Nobel-sized
+problem, while a constant like $10^{-35}$ merely tells you two scales
+are far apart. The last section of this course returns to that ledger.
+
+**Ponder (attempt the fall).** An object falls from rest from height
+$h$ under uniform gravity $g$. Attempt a dimensional derivation of the
+fall time $t$: which quantities may enter, and what does the method
+force? Then attempt the sharper question: what does the method *prove
+absent* from the fall time, and what does it silently miss?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Only $h$ and $g$ can enter, so $t = C\\sqrt{h/g}$ by the pendulum's
+counting. The method proves the mass $m$ is absent: feathers and
+cannonballs fall alike when air is absent, a law obtained for free. It
+silently misses two things: the dimensionless constant $C$
+($\\sqrt{2}$, from kinematics), and the assumption that nothing else
+belongs in the list, no air density, no initial velocity: the method
+organises what it is given, and choosing the input list is physics.
+
+</div>
+</details>
+
+**Ponder (attempt the checksum).** Three candidate kinetic energies are
+proposed: $\\tfrac{1}{2}mv^2$, $mv^2$, $\\tfrac{1}{2}mv^3$. Attempt the
+dimensional verdict on each, and then decide what dimensional analysis
+can never do, even for the survivors.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+$\\tfrac{1}{2}mv^3$ has dimensions $[M][L]^3[T]^{-3}$, not energy's
+$[M][L]^2[T]^{-2}$: dead on arrival. $\\tfrac{1}{2}mv^2$ and $mv^2$
+both balance: dimensional analysis cannot choose between them, because
+they differ by a dimensionless factor. Only work against a spring or a
+measured braking distance selects $\\tfrac{1}{2}mv^2$: dimensions check
+the grammar, experiment fixes the content.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Express the newton, the joule, the watt, and the pascal in base
+   dimensions $[M]$, $[L]$, $[T]$.
+2. Check each for homogeneity and flag the failures:
+   $v = at$; $s = ut + \\tfrac{1}{2}at^2$; $F = 6\\pi\\eta r v$ for
+   Stokes drag with $[\\eta] = [M][L]^{-1}[T]^{-1}$.
+3. Derive the form of the wave speed $v$ on a string in terms of tension
+   $T$ (dimensions $[M][L][T]^{-2}$) and mass per length $\\mu$.
+4. What did the Mars Climate Orbiter's two teams disagree about, and why
+   did the trajectory equations fail to complain?
+5. Trap: "dimensional analysis proves the pendulum formula
+   $T = 2\\pi\\sqrt{L/g}$." Decide exactly what the method proves and
+   what it cannot reach.
+6. Apply the pi theorem: the oscillation period $\\omega$ of a mass on a
+   spring involves $m$ and $k$ with $[k] = [M][T]^{-2}$. Count
+   quantities, dimensions, and dimensionless groups, and state the forced
+   form.
+7. The fine-structure constant is $1/137$. Decide why a dimensionless
+   constant's *value* bothers physicists more than its size, and contrast
+   a constant of $10^{-35}$.
+8. Synthesise with A1: units are a type system. Decide what the Orbiter's
+   failure was in type language, and what Chapter A3 will add to every
+   number a type system can carry.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\\text{N} = [M][L][T]^{-2}$; $\\text{J} = [M][L]^2[T]^{-2}$;
+$\\text{W} = [M][L]^2[T]^{-3}$; $\\text{Pa} = [M][L]^{-1}[T]^{-2}$.
+**2.** $v = at$ balances ($[L][T]^{-1} = [L][T]^{-2}[T]$);
+$s = ut + \\tfrac{1}{2}at^2$ balances (both terms $[L]$);
+$F = 6\\pi\\eta rv$ balances ($[M][L]^{-1}[T]^{-1} \\cdot [L] \\cdot [L][T]^{-1} = [M][L][T]^{-2}$):
+all three pass, the checksum approves the grammar. **3.**
+$v = C\\sqrt{T/\\mu}$: $[T/\\mu] = [L]^2[T]^{-2}$, so the square root
+carries $[L][T]^{-1}$; experiment and analysis fix $C = 1$ for an ideal
+string. **4.** Pound-force-seconds versus newton-seconds: the numbers
+were exchanged between teams that each used a consistent system
+internally, so every equation integrated cleanly with mislabelled input.
+The failure was at the interface, which is why carrying units on every
+number, not just in the final answer, is the discipline. **5.** The
+method proves the form $T = C\\sqrt{L/g}$ and the absence of mass; it
+cannot reach the constant $C = 2\\pi$, cannot tell you that amplitude
+dependence exists (the small-angle domain of A1), and cannot guarantee
+the input list $\\{m, L, g\\}$ was complete. **6.** Two quantities
+$(m, k)$, two dimensions $(M, T)$: one group, zero in fact, so the form
+is forced up to a constant: $\\omega = C\\sqrt{k/m}$, and $C = 2\\pi/T$
+by experiment. **7.** A dimensionless number is written in nature's own
+units, so its value is not an artefact of our conventions: $1/137$ is a
+raw fact about the universe that no change of units can touch, and
+physicists find a bare unexplained number near one structurally
+suspicious. A constant like $10^{-35}$ states only that two natural
+scales are separated, which merely asks for an explanation of the
+separation. **8.** The Orbiter committed a type error: pound-force-
+seconds passed as newton-seconds, the same dimension with different
+scale, and the type system that should have rejected it was switched
+off by convention. Chapter A3 adds the next layer: every physical number
+is a range with stated uncertainty, not a point.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: Deriving the Free-Wave Speed on Deep Water
+
+**Problem.** Deep-water waves have speed $v$ depending on wavelength
+$\\lambda$ and gravitational acceleration $g$ only (surface tension and
+depth neglected). Find the form of $v$, and compute it for
+$\\lambda = 100\\,\\text{m}$.
+
+**Solution.** Inputs: $\\lambda$ ($[L]$) and $g$ ($[L][T]^{-2}$). Form:
+$v = C\\,\\lambda^a g^b$ gives $[L][T]^{-1} = [L]^{a+b}[T]^{-2b}$, so
+$b = \\tfrac{1}{2}$ and $a + b = 1$, hence $a = \\tfrac{1}{2}$:
+
+$$
+v = C\\sqrt{\\lambda g}
+$$
+
+Experiment and analysis fix $C = 1/\\sqrt{2\\pi} \\approx 0.40$, so for
+$\\lambda = 100\\,\\text{m}$: $v \\approx 0.40\\sqrt{9.81 \\times 100}
+\\approx 12.5\\,\\text{m/s}$. The derivation found the square-root
+shape and the mass-independence without a boat; the constant was the
+only sailor needed. $\\blacksquare$
+
+## Common Pitfalls
+
+- **Treating units as decoration.** Units carried on every number are a
+  live checksum; units converted once at the end are an autopsy.
+- **Adding unlike quantities.** $3\\,\\text{m} + 2\\,\\text{s}$ is a
+  type error, not a sum. The calculator will print an answer; the
+  physics will not.
+- **Trusting dimensional analysis for dimensionless constants.** The
+  method stops where $2\\pi$ and $1/137$ begin: those are physics, not
+  bookkeeping.
+- **Assuming the input list is complete.** The method organises what it
+  is given; forgetting viscosity, surface tension, or amplitude changes
+  the answer's validity domain, not its arithmetic.
+
+## Cross-References
+
+- **[A1: What Physics Asks](/course/a1-models-not-truths/)**: the
+  modelling loop this checksum guards.
+- **[A3: Uncertainty](/course/a3-uncertainty/)**: every number here
+  becomes a range.
+- **[A4: The Fermi Method](/course/a4-fermi-estimation/)**: dimensional
+  bookkeeping at full speed, no calculator.
+- **[The Course Map](/hub/)**: Stage A's place in the dependency order.
+
+---
+
+## A3 Uncertainty
+URL: https://physics.wyattau.com/course/a3-uncertainty/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage A", "url": "https://physics.wyattau.com/course/"},
+    {"name": "A3: Uncertainty", "url": "https://physics.wyattau.com/course/a3-uncertainty/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: What is the difference between
+random and systematic error? Why do repeated measurements of the same
+quantity still differ? What does the rule "add uncertainties in
+quadrature" apply to? Failure to answer is the signal to read closely.
+
+**The Defect.** Textbook problems feed you numbers like $g = 9.8$ and
+ask for answers like $2.1$, exact to the last digit. Real measurement
+never does this. Every measured quantity is a *range*: the lab reports
+$g = 9.81 \pm 0.02\,\\text{m/s}^2$, and that error bar is not an
+apology appended to the number, it is half the information. A
+measurement without an uncertainty cannot confirm or refute anything:
+A1's modelling loop requires stated uncertainty at the test step, and
+this chapter builds the machinery. The defect, stated plainly, is the
+belief that a measurement returns a number. It returns a range, and the
+range is where the physics lives.
+
+**The One-Line Reveal.** An honest measurement has two numbers, a best
+estimate and a width, and every rule in this chapter exists to keep that
+width honest as it flows through a calculation.
+
+**History.** The arithmetic of observation was built by astronomers who
+lived on repeated measurements: Tycho Brahe's sixteen thousand
+observations of stellar and planetary positions (1576-1597) carried
+estimated instrument limits, and his assistant Kepler inherited both the
+data and its scatter. The theory arrived from the same community: Gauss
+developed the method of least squares around 1795 (publishing in 1809,
+with Legendre publishing the idea first in 1805, the priority dispute of
+the era), giving the bell curve its role as the law of the aggregate.
+The nineteenth century turned error analysis into laboratory standard
+practice; the modern rulebook is the International Organization for
+Standardization's *Guide to the Expression of Uncertainty in
+Measurement* (1993), which industrialised what Tycho did by eye and
+conscience.
+
+## 1. Random and Systematic: Two Different Animals
+
+**Random error** scatters individual readings around the true value:
+the ruler's edge judged to a hair's width each trial, the stopwatch
+fired late by a different reflex each time. Random error has a sign that
+varies trial to trial, so **repetition shrinks it**: average $N$
+independent readings and the scatter of the average falls as
+$1/\\sqrt{N}$. Ten repetitions halve the scatter; one hundred cut it to
+a tenth. The diminishing returns are why labs measure in tens, not
+millions.
+
+**Systematic error** shifts every reading the same way: the ruler was
+calibrated at $20\,\\text{°C}$ and used at $30\,\\text{°C}$; the
+stopwatch fires systematically late because its human starts on the
+click and stops on the crossing. Repetition does nothing to it: a
+thousand biased readings average to the same bias. Systematic error is
+hunted by a different weapon: **calibration against an independent
+standard**, and by measuring the same quantity by two different methods
+that could not share the same bias.
+
+The distinction decides what more data buys. A tight cluster of
+measurements that all disagree with a reference value is a *precise but
+wrong* measurement, systematic-dominated; a wide scatter centred on the
+reference is *right on average*, random-dominated. Precision describes
+the width of your distribution; accuracy describes its offset from
+truth. A1's distinction, and now it has numbers attached.
+
+## 2. Stating and Propagating Uncertainty
+
+An uncertainty $\\delta x$ is stated so that roughly two thirds of
+repeated measurements land within $x \\pm \\delta x$ (one standard
+deviation). Significant figures are the same idea in notation: writing
+$g = 9.81\\,\\text{m/s}^2$ claims knowledge at the
+$0.01\\,\\text{m/s}^2$ level, and writing $9.810$ claims more than any
+school laboratory possesses. The digits you keep are a scientific claim.
+
+When quantities flow through a formula, their uncertainties flow too,
+and the rules keep the width honest:
+
+- **Sums and differences add uncertainties directly:**
+  $(a \\pm \\delta a) + (b \\pm \\delta b) = (a+b) \\pm (\\delta a + \\delta b)$.
+- **Products, quotients, and powers add *relative* uncertainties in
+  quadrature:**
+  $\\frac{\\delta f}{|f|} = \\sqrt{\\left(\\frac{\\delta a}{a}\\right)^2 + \\left(\\frac{\\delta b}{b}\\right)^2}$,
+  and for $f = a^n$ the relative uncertainty is $|n|\\,\\delta a/|a|$.
+- The quadrature (square, add, square-root) rule is the honest
+  generalisation of "worst case" for *independent* errors: it says
+  that independent random errors partially cancel rather than all
+  lining up against you.
+
+Worked once, concretely: $f = a^2$ with
+$a = 2.00 \\pm 0.03$. The relative uncertainty is
+$2 \\times 0.03/2.00 = 3\\%$, so $f = 4.00 \\pm 0.12$. The power rule
+doubled the relative width, because the error in $a$ enters twice, once
+in each factor. Powers amplify; that is why Chapter A1's model ladder
+warns about small denominators.
+
+**Ponder (attempt the trap of averaging).** A student measures $g$ ten
+times and reports the average with uncertainty
+$\\text{scatter}/\\sqrt{10}$, a beautifully tight bar. Attempt the
+attack: what has this procedure ignored, and what experiment would
+expose the oversight?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The $1/\\sqrt{N}$ shrink applies to *random* error only. Any systematic
+offset, a stopwatch fired late, a length measured to the wrong end of
+the bob, survives averaging untouched: the tight bar is precise and
+wrong. The exposing experiment: measure $g$ a second way, for instance
+by a free-fall timer instead of a pendulum, and watch the two tight
+bars fail to overlap. Disagreement between independent methods is the
+systematic error's confession, which is why calibration is not optional.
+
+</div>
+</details>
+
+**Ponder (attempt the division rule).** You measure a speed as
+$v = d/t$ with $d = 10.0 \\pm 0.1\\,\\text{m}$ and
+$t = 2.0 \\pm 0.1\\,\\text{s}$. Attempt the propagated uncertainty
+yourself before reading, and decide whether the distance or the timing
+dominates the answer's width.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Relative uncertainties: $\\delta d/d = 1\\%$ and $\\delta t/t = 5\\%$.
+Quadrature gives
+$\\delta v/v = \\sqrt{(0.01)^2 + (0.05)^2} \\approx 5.1\\%$, so
+$v = 5.0 \\pm 0.25\\,\\text{m/s}$, call it $5.0 \\pm 0.3$. The timing
+dominates: its $5\\%$ dwarfs the distance's $1\\%$, and under quadrature
+the smaller term is a rounding correction. The practical lesson is the
+design rule: spend your effort on the quantity with the largest relative
+uncertainty, because that is where the width lives.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. State the difference between random and systematic error, and the
+   remedy for each.
+2. A reading of $L = 21.6\\,\\text{cm}$ is recorded to the millimetre.
+   State the honest uncertainty and explain what the last digit claims.
+3. Compute $f = a \\cdot b$ with $a = 3.0 \\pm 0.1$ and
+   $b = 4.00 \\pm 0.04$: give $f$ with its propagated width.
+4. Why does repeating a measurement 100 times reduce the random scatter
+   of the average by only a factor of ten, and what does repetition do
+   to a systematic offset?
+5. Trap: "the laboratory's value of $g$ is $9.81\\,\\text{m/s}^2$
+   exactly, since it is printed in the textbook." Decide what the
+   printed value actually is, and what uncertainty hides in the print.
+6. A measured $g = 9.70 \\pm 0.03$ from a pendulum disagrees with the
+   accepted $9.81 \\pm 0.01$. Decide what kind of error this is evidence
+   of, and name the two suspects in a pendulum measurement.
+7. Apply the power rule: $V = a^3$ with $a = 1.00 \\pm 0.01$. Give $V$
+   and its width, and state which rule you used and why the factor of
+   three appears.
+8. Synthesise with A1: the modelling loop's test step compares prediction
+   to measurement. Decide what a prediction without an error bar fails
+   to do, and what two numbers every honest comparison needs.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Random error scatters with varying sign and shrinks as
+$1/\\sqrt{N}$ under repetition; systematic error shifts every reading
+identically and is immune to repetition, hunted by calibration and
+independent methods. **2.** $L = 21.6 \\pm 0.05\\,\\text{cm}$: reading
+to the millimetre means the endpoints of the object were each judged to
+about half a division, and the final digit claims millimetre knowledge,
+nothing finer. **3.** $f = 12.0$ with relative uncertainty
+$\\sqrt{(0.033)^2 + (0.01)^2} \\approx 3.5\\%$: $f = 12.0 \\pm 0.4$.
+**4.** Independent random errors partially cancel in the average, and
+$1/\\sqrt{100} = 1/10$: the square-root wall of diminishing returns.
+Systematic offsets survive every repetition unchanged, which is why the
+hundredth measurement is no more honest than the first. **5.** The
+printed value is a best estimate with a width, here
+$\\pm 0.01\\,\\text{m/s}^2$ at best, and it varies with latitude and
+altitude ($9.78$ at the equator, $9.83$ at the poles): the print hides
+the bar, and the bar is real. **6.** The bars do not overlap by more
+than three widths: evidence of systematic error. The two suspects in a
+pendulum: the amplitude correction (large angles lengthen the period,
+which depresses the derived $g$) and the length measurement (measuring
+to the bob's face rather than its centre). **7.** $V = 1.00 \\pm
+0.03\\,\\text{m}^3$ via the power rule: $\\delta V/V = 3 \\times 0.01/1.00
+= 3\\%$. The factor of three appears because $a$ enters the formula
+three times, each occurrence contributing its own relative error.
+**8.** A prediction without an error bar cannot fail, so it cannot test
+anything: it is a claim, not a comparison. Every honest comparison needs
+the prediction's bar and the measurement's bar, and the conclusion
+lives in whether the bars overlap, not whether the central values
+match.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: Deriving $g$ from a Pendulum, With Its Width
+
+**Problem.** A pendulum of length $L = 1.000 \\pm 0.002\\,\\text{m}$
+has measured period $T = 2.01 \\pm 0.02\\,\\text{s}$. From
+$g = 4\\pi^2 L/T^2$, compute $g$ with its propagated uncertainty, and
+identify which measurement to improve first.
+
+**Solution.** Central value:
+$g = 4\\pi^2 \\times 1.000/(2.01)^2 = 9.76\\,\\text{m/s}^2$. Relative
+uncertainties: $\\delta L/L = 0.2\\%$;
+$\\delta T/T = 1.0\\%$ enters twice, giving $2\\%$. Quadrature:
+$\\delta g/g = \\sqrt{(0.2)^2 + (2.0)^2}\\,\\% \\approx 2\\%$, so
+$g = 9.8 \\pm 0.2\\,\\text{m/s}^2$. The timing dominates utterly: the
+length is already five times better than it needs to be. Halving the
+period uncertainty halves the answer's width; improving the length
+further improves nothing. $\\blacksquare$
+
+## Common Pitfalls
+
+- **Reporting a point instead of a range.** A measurement stated without
+  an uncertainty is a claim without a warranty: the bar is part of the
+  datum.
+- **Killing systematic error with repetition.** Averaging shrinks random
+  scatter only; a biased instrument biases every average, forever.
+- **Adding uncertainties linearly for independent products.** Worst-case
+  addition overstates the width; independent errors combine in
+  quadrature, and the difference matters when several small errors team
+  up.
+- **False precision in the write-up.** Carrying eight digits from the
+  calculator into the final answer claims knowledge the setup never
+  had: round the answer to match the widest input's honesty.
+
+## Cross-References
+
+- **[A1: What Physics Asks](/course/a1-models-not-truths/)**: the test
+  step whose honesty this chapter supplies.
+- **[A2: Units and Dimensions](/course/a2-units-and-dimensions/)**: the
+  type system every number carries before it carries a bar.
+- **[A4: The Fermi Method](/course/a4-fermi-estimation/)**: estimation
+  works in orders of magnitude, uncertainty's coarsest honest form.
+- **[The Course Map](/hub/)**: Stage A's place in the dependency order.
+
+---
+
+## A4 Fermi Estimation
+URL: https://physics.wyattau.com/course/a4-fermi-estimation/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage A", "url": "https://physics.wyattau.com/course/"},
+    {"name": "A4: The Fermi Method", "url": "https://physics.wyattau.com/course/a4-fermi-estimation/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: What is a Fermi estimate? Why can
+estimates built from several wild guesses land within a factor of a few
+of the truth? What is the geometric mean of 1 and 10? Failure to answer
+is the signal to read closely.
+
+**The Defect.** Faced with a question like "how many piano tuners work
+in Chicago?", the untrained mind answers "no idea, there is no way to
+know." This treats the question as all-or-nothing: either you know the
+answer or you know nothing. The trained mind decomposes: the answer is
+a product of several factors, each individually guessable within a
+factor of ten, and the *product* of such guesses is constrained far
+more tightly than any one of them. Being wrong by a factor of ten in
+every ingredient can still land the total within a factor of a few.
+Enrico Fermi built this reflex into a generation of physicists at
+Chicago, and the first atomic bomb's yield was famously estimated at
+Trinity by dropping scraps of paper in the blast wave: ten kilotons,
+against instruments reading about twenty, order-of-magnitude correct
+from paper scraps.
+
+**The One-Line Reveal.** Split the unanswerable question into factors
+you can guess within a factor of ten, multiply, and the errors in
+percentage terms average out: over- and under-guesses partially cancel,
+and the answer lands within an order of magnitude, which is enough to
+decide almost everything.
+
+**History.** The method's name honours Enrico Fermi, whose Chicago
+problems ("how many piano tuners in Chicago?") trained students to
+estimate before they could calculate. The tradition's older relatives
+are Greek: Archimedes' *Sand Reckoner* (third century BC) estimated the
+number of sand grains needed to fill the universe, inventing a
+positional number system large enough to write the answer. The method's
+most consequential hours were 2 July 1945 at Trinity site, Fermi at
+ten thousand yards dropping paper scraps before, during, and after the
+shock wave's passage, pacing the displacement, and converting by
+hand to yield. The report of that estimate sits in the Trinity archive
+beside the instrument records: estimation and measurement, meeting at
+ten kilotons.
+
+## 1. The Method: Decompose, Bound, Multiply
+
+A Fermi estimate has three moves:
+
+1. **Decompose** the question into factors whose values you can bound:
+   each factor from experience, a definition, or a single remembered
+   datum.
+2. **Bound** each factor within a factor of ten: not "unknown," but
+   "between this and ten times this."
+3. **Multiply**, keeping track only of powers of ten, and round the
+   result honestly to one significant figure.
+
+Why the third move works: if each factor carries an independent error
+of a factor of ten, the product of four factors has expected error of
+about $10^{\\sqrt{4} \\times \\text{(spread)}}$, substantially better
+than the naive product of the individual worst cases, because
+over-estimates and under-estimates partially cancel, and in percentage
+terms the small factors' errors barely register. A1's map-territory
+rule applies: the estimate keeps the *scale structure* of the answer
+and discards everything else, and for most decisions the scale is the
+decision.
+
+The canonical worked problem, in compressed form: piano tuners in
+Chicago. Population $\\sim 3 \\times 10^6$; households $\\sim 10^6$;
+fraction owning pianos $\\sim 1/10$, so $10^5$ pianos; tuning per year
+$\\sim 1$ each, so $10^5$ tunings per year; a tuner handles
+$\\sim 4\\,\\text{tunings/day} \\times 250\\,\\text{days} \\approx 10^3$
+per year. Result: $\\sim 100$ tuners. The Chicago directory, when
+Fermi's students checked, listed a few dozen to a hundred: the estimate
+survived contact with the telephone book.
+
+## 2. Estimation as a Physical Instrument
+
+The method is not a party trick: it is how physics is done *before* the
+equipment arrives, and how you notice that a result is broken. Three
+uses:
+
+- **Sanity checking**: any calculation whose answer fails an order-of-
+  magnitude sense check has an error somewhere, whatever the arithmetic
+  says. The derived orbital period of a geostationary satellite should
+  be *about a day*: if your algebra says an hour, re-derive before you
+  believe.
+- **Feasibility**: is the project's energy budget megajoules or
+  terajoules? The difference decides funding, not decimal places.
+- **Back-of-envelope physics**: Fermi's paper scraps at Trinity, or the
+  estimate that a human body of $70\\,\\text{kg}$ contains roughly
+  $7 \\times 10^{27}$ atoms ($70\\,\\text{kg}/(12\\,\\text{amu}
+  \\times 1.66 \\times 10^{-27}\\,\\text{kg}) \\approx 3.5 \\times
+  10^{27}$ carbons and companions), a number every biologist can use
+  and no one can measure directly.
+
+**Ponder (attempt the decomposition).** "How many breaths does a human
+take in a lifetime?" Attempt the estimate yourself: decompose into
+factors, bound each within a factor of ten, and carry only powers of
+ten. Then decide what your answer's honest uncertainty is.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Breathing rate $\\sim 15/\\text{minute}$ at rest; minutes per day
+$\\sim 1.4 \\times 10^3$; days per year $\\sim 365$; lifespan
+$\\sim 80$ years. Product: $15 \\times 1.4 \\times 10^3 \\times 365
+\\times 80 \\approx 6 \\times 10^8$: about a billion breaths, honestly
+"a few $\\times 10^8$" since sleep breathing is slower and exercise
+faster. The answer's honest form is one significant figure: the
+question decides nothing that needs the second digit, and claiming one
+would be the false precision of Chapter A3.
+
+</div>
+</details>
+
+**Ponder (attempt the audit).** Your Fermi answer for a factory's
+energy use is $10^8\\,\\text{kWh/year}$ and the plant's own figure is
+$3 \\times 10^7\\,\\text{kWh/year}$. Attempt the audit: is this
+agreement or failure, and which single factor was most likely
+over-guessed?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+This is agreement: the two figures share an order of magnitude, and a
+factor of three in a one-significant-figure estimate is inside the
+method's tolerance. The audit question is which factor carried the
+slack: in this plant, the utilisation guess, "running flat out all year"
+against the reality of idle shifts and weekends. The correction habit:
+check which factor a factor-of-three revision would fix, and remember
+it next time. Estimates improve by audited factors, not by luck.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. State the three moves of a Fermi estimate, and the honesty rule for
+   the final answer's digits.
+2. Why can four factors, each guessed within a factor of ten, produce a
+   product within a factor of a few of the truth?
+3. Estimate the number of piano tuners in your own city from its
+   population, writing every factor and its bound.
+4. Estimate the number of atoms in a $70\\,\\text{kg}$ human, and state
+   which single remembered datum the estimate leans on hardest.
+5. Trap: "a Fermi estimate is a guess, so it is worthless next to a
+   measurement." Decide what the estimate provides that a single
+   measurement of one factor does not, and when the estimate beats a
+   bad measurement.
+6. Your satellite-period algebra says 1 hour; the sense check says
+   about a day. Decide the priority: re-derive, re-measure, or re-check
+   the input list, and why the sense check outranks the arithmetic.
+7. Fermi's Trinity estimate from paper scraps gave ten kilotons against
+   an instrument reading near twenty. Decide what this pair of numbers
+   demonstrates about the method, and what it does not.
+8. Synthesise with A2 and A3: dimensional analysis constrains the
+   form, uncertainty constrains the width. Decide what the Fermi method
+   adds when you have neither a formula nor an instrument.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Decompose into guessable factors, bound each within a factor of
+ten, multiply keeping powers of ten. The honesty rule: one significant
+figure, because the second digit is noise on guesses this coarse.
+**2.** In percentage terms the factors' errors partially cancel:
+over-guesses and under-guesses average out, and the expected total
+error grows with the square root of the number of factors, not with
+their number. **3.** Worked chain: population $\\to$ households
+$\\to$ fraction with pianos $\\to$ tunings per piano per year $\\to$
+tunings per tuner per day $\\to$ working days. Any city lands between
+ten and a few hundred: the decomposition, not the city, sets the
+answer's scale. **4.** About $3 \\times 10^{27}$ to $7 \\times
+10^{27}$ atoms, via $70\\,\\text{kg} \\div$ a typical atomic mass of a
+few $\\times 10^{-26}\\,\\text{kg}$. The load-bearing datum is the
+amu: $1.66 \\times 10^{-27}\\,\\text{kg}$, the one number worth
+memorising for estimates. **5.** The estimate provides the *scale* of
+the total, which no measurement of one factor supplies: it audits the
+whole chain and catches broken inputs. It beats a bad measurement when
+the measurement is systematically off, for instance a scale reading in
+the wrong units, and the estimate's order agrees with physics rather
+than with the mislabelled number. **6.** Re-check the input list
+first: a geostationary satellite's period is one day by definition
+(one revolution per Earth's rotation), so an hour signals a wrong
+altitude, a wrong formula, or a dropped factor of 24. The sense check
+outranks arithmetic because it compares against an independent
+structural fact, and arithmetic faithfully reproduces whatever input
+you fed it. **7.** It demonstrates order-of-magnitude competence:
+paper scraps and pacing reached the right decade of kilotons, enough
+for the decision at hand. It does not demonstrate precision, and the
+factor of two matters at engineering level: the method scopes
+problems, instruments finish them. **8.** The Fermi method adds the
+scale when neither formula nor instrument exists: dimensional analysis
+says what form an answer may take, uncertainty says how wide a
+measured answer is, and estimation says how big an unmeasured answer
+should be. Together they are the three legs of doing physics before
+the laboratory opens.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Solar Constant From Scratch
+
+**Problem.** Estimate how much solar power crosses each square metre
+at Earth's orbit, from two memorised facts: the Sun's surface
+temperature $T \\approx 5800\\,\\text{K}$ and Earth-Sun distance
+$R = 1.5 \\times 10^{11}\\,\\text{m}$. (You may use the Stefan-Boltzmann
+constant $\\sigma \\approx 5.7 \\times 10^{-8}$ and the Sun's radius
+$\\sim 7 \\times 10^8\\,\\text{m}$.)
+
+**Solution.** The Sun's surface radiates
+$P/\\text{area} = \\sigma T^4 \\approx 5.7 \\times 10^{-8} \\times
+(5800)^4 \\approx 6.4 \\times 10^7\\,\\text{W/m}^2$. At distance $R$
+this spreads over a sphere of area $4\\pi R^2$, while it is emitted
+from $4\\pi r_\\text{sun}^2$: the dilution factor is
+$(r_\\text{sun}/R)^2 = (7 \\times 10^8/1.5 \\times 10^{11})^2
+\\approx 2.2 \\times 10^{-5}$. Hence the solar constant
+$\\approx 6.4 \\times 10^7 \\times 2.2 \\times 10^{-5} \\approx
+1.4 \\times 10^3\\,\\text{W/m}^2$. The accepted value is $1361$:
+the estimate lands within a few percent, from two memorised lengths
+and one constant. $\\blacksquare$
+
+## Common Pitfalls
+
+- **Estimating in one leap.** "Chicago tuners: maybe a thousand" skips
+  the decomposition, and a single guess carries a single unexamined
+  factor-of-ten error with nothing to cancel it.
+- **Keeping two digits in the answer.** $6.2 \\times 10^8$ breaths
+  claims knowledge the method never had; $6 \\times 10^8$, or honestly
+  "a few hundred million," is the same claim with its true resolution.
+- **Never auditing the factors.** An estimate that disagrees with a
+  later measurement by a factor of three is a lesson about one factor,
+  and the lesson is free only if you take it.
+- **Confusing an order of magnitude with the answer.** Fermi estimates
+  decide between designs and expose broken calculations; they do not
+  certify tolerances. The instrument finishes what the envelope began.
+
+## Cross-References
+
+- **[A2: Units and Dimensions](/course/a2-units-and-dimensions/)**: the
+  dimensional bookkeeping estimates lean on.
+- **[A3: Uncertainty](/course/a3-uncertainty/)**: the formal theory of
+  the error bars estimates approximate by powers of ten.
+- **[A5: Vectors and Coordinate Freedom](/course/a5-vectors-and-coordinate-freedom/)**:
+  the last chapter of Stage A.
+- **[The Course Map](/hub/)**: Stage A's place in the dependency order.
+
+---
+
+## A5 Vectors And Coordinate Freedom
+URL: https://physics.wyattau.com/course/a5-vectors-and-coordinate-freedom/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage A", "url": "https://physics.wyattau.com/course/"},
+    {"name": "A5: Vectors and Coordinate Freedom", "url": "https://physics.wyattau.com/course/a5-vectors-and-coordinate-freedom/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: Is a vector its three components?
+What does the dot product measure geometrically? Why does the cross
+product return a vector *perpendicular* to its two inputs, and who
+decided the handedness? Failure to answer is the signal to read
+closely.
+
+**The Defect.** School vectors are taught as triples of numbers:
+$\mathbf{v} = (3, -1, 2)$, with addition as coordinate-wise arithmetic.
+The triple is a *description*, not the object: rotate the coordinate
+axes and the triple changes while nothing physical has happened. The
+object is the arrow in space, with magnitude and direction, existing
+before and independent of any axis anyone draws. The defect has real
+cost: students who identify the vector with its tuple cannot tell which
+statements are physical (same arrow) and which are artefacts (same
+tuple, different axes). A1's map-territory discipline, applied here:
+the coordinates are the map, the arrow is the territory.
+
+**The One-Line Reveal.** A physical statement must survive a change of
+coordinates: learn to write vectors as arrows and equations as relations
+between arrows, and the physics stops depending on where you drew your
+axes.
+
+**History.** The arrow idea is older than its algebra: Aristotle spoke
+of directed quantities, and Galileo's parabola construction (1638)
+decomposed projectile motion into independent horizontal and vertical
+parts, the first coordinate split in physics. The algebra is
+nineteenth-century: William Rowan Hamilton's quaternions (1843) carried
+a four-dimensional product that contained the modern dot and cross
+products inside it, and Josiah Willard Gibbs and Oliver Heaviside
+(1880s) stripped the useful three-dimensional pieces out, over
+Hamiltonians' objections, into the vector analysis every physics course
+now uses. Gibbs's 1881 lecture notes defined the notation this chapter
+borrows. The handedness of the cross product, right-hand rule rather
+than left, is a convention of that extraction: nature does not care,
+but the sign in every torque and magnetic-force calculation follows it.
+
+## 1. The Dot Product: Geometry Measuring Projection
+
+The dot product of two arrows is a *number*:
+$\mathbf{a} \cdot \mathbf{b} = ab\cos\theta$, where $\theta$ is the
+angle between them. Geometrically it is one thing: the length of one
+arrow times the length of the other's shadow cast along it. In
+coordinates it is $a_x b_x + a_y b_y + a_z b_z$, and the two
+definitions agree by the law of cosines; the geometric reading is the
+one that survives axis changes.
+
+Three consequences do physics' work: $\mathbf{a} \cdot \mathbf{b} = 0$
+means perpendicularity (no shadow); $\mathbf{a} \cdot \mathbf{a} = a^2$
+is Pythagoras; and the projection operation extracts the part of one
+vector along another, which is how work in mechanics ($W =
+\mathbf{F} \cdot \mathbf{d}$) keeps only the force that helps along the
+motion. The dot product is also the tool for *testing coordinate
+statements*: if an equation's value changes when you rotate the axes,
+the equation was describing the axes, not the physics.
+
+## 2. The Cross Product: Geometry Measuring Oriented Area
+
+The cross product $\mathbf{a} \times \mathbf{b}$ is an arrow:
+magnitude $ab\sin\theta$ (the area of the parallelogram the two arrows
+span), direction perpendicular to both inputs, handedness fixed by the
+right-hand rule. It encodes rotation and orientation, which is why
+torque ($\boldsymbol{\tau} = \mathbf{r} \times \mathbf{F}$), magnetic
+force ($q\mathbf{v} \times \mathbf{B}$), and angular momentum
+($\mathbf{L} = \mathbf{r} \times \mathbf{p}$) are all cross products:
+each is a quantity that cares about the *plane* of two arrows and the
+direction of circulation within it.
+
+Two properties do the work. Anticommutativity,
+$\mathbf{a} \times \mathbf{b} = -\mathbf{b} \times \mathbf{a}$,
+swapping the inputs flips the arrow, which is how the algebra remembers
+which way the circulation goes. And in components,
+$(\mathbf{a} \times \mathbf{b})_z = a_x b_y - a_y b_x$, the determinant
+pattern that Chapter 17's Jacobians will reuse. The right-hand rule is
+a *decision*, inherited from Gibbs, not a fact of nature: a mirror
+world computes with the left rule and all its physics still works, with
+every cross product's sign flipped consistently.
+
+**Ponder (attempt the invariance test).** The statement "$v_x = 5$"
+describes a particle. Attempt to break it: rotate the axes and watch it
+become false while the particle's motion is unchanged. Then attempt to
+rewrite it as a statement that survives: what form must physical laws
+take?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Rotate the axes by ninety degrees and the same motion reads $v_x = 0$,
+$v_y = 5$: the component statement described the axis, not the motion.
+The surviving form names the arrow and its relation to other arrows:
+$\mathbf{v}$ points along the x-axis *of the room*, a relation between
+the velocity arrow and a physical direction (the room's wall), written
+$\mathbf{v} \parallel \hat{\mathbf{x}}_\text{room}$. Physical laws take
+this form: relations between arrows and physical directions, invariant
+under coordinate choice. Laws that cannot be written this way are
+describing the map.
+
+</div>
+</details>
+
+**Ponder (attempt the dot-product test).** Attempt to use the dot
+product to decide whether two arrows are perpendicular without
+measuring any angle, then use it to find the angle between the space
+diagonal of a cube ($\mathbf{d} = (1,1,1)$) and its face diagonal
+($\mathbf{f} = (1,1,0)$), and give the angle.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Perpendicularity test: $\mathbf{a} \cdot \mathbf{b} = 0$, no protractor
+needed. For the diagonals: $\mathbf{d} \cdot \mathbf{f} = 1 + 1 + 0 =
+2$, and $d = \sqrt{3}$, $f = \sqrt{2}$, so $\cos\theta = 2/(\sqrt{3}
+\sqrt{2}) = 2/\sqrt{6} \approx 0.816$: $\theta \approx 35.3°$. The
+computation ran in one coordinate system, but the angle it returned is
+a geometric fact: any axes agree, which is exactly the invariance test
+passed.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. State the defect in identifying a vector with its coordinate triple,
+   using an axis rotation as the witness.
+2. Compute $\mathbf{a} \cdot \mathbf{b}$ for $\mathbf{a} = (2, 0, 1)$
+   and $\mathbf{b} = (0, 3, 0)$, and state the geometric verdict.
+3. Why is the cross product's right-hand rule a convention rather than
+   a fact of nature, and what would break in a mirror world?
+4. Compute the area of the parallelogram spanned by
+   $\mathbf{a} = (1, 0, 0)$ and $\mathbf{b} = (1, 1, 0)$ via the cross
+   product.
+5. Trap: "the cross product's magnitude $ab\sin\theta$ gives the
+   component of $\mathbf{b}$ perpendicular to $\mathbf{a}$." Decide
+   what it actually measures, and what operation measures projections.
+6. Decompose a projectile's motion into horizontal and vertical parts
+   (Galileo's split), and decide which parts influence each other under
+   gravity.
+7. Apply the invariance test: which of these survives an axis rotation,
+   and why: "$\mathbf{F} \cdot \mathbf{v} = 5\,\text{W}$" versus
+   "$F_x = 5\,\text{N}$"?
+8. Synthesise with A1: coordinate freedom is the map-territory rule
+   for algebra. Decide what the "territory" of a vector equation is,
+   and what habit makes later chapters' coordinate-free statements
+   readable.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Rotating the axes changes every component of
+$\mathbf{v} = (3, -1, 2)$ while the arrow, magnitude and direction in
+the room, changes not at all: the triple describes the arrow relative
+to a frame, and the frame is not part of the physics. **2.**
+$\mathbf{a} \cdot \mathbf{b} = 0 + 0 + 0 = 0$: the arrows are
+perpendicular, no angle measured. **3.** Gibbs's extraction fixed the
+right-hand rule; a mirrored physics would use the left rule with every
+cross product flipped consistently, and no measurement inside that
+world would disagree. What breaks is cross-system bookkeeping: signs
+of torques and magnetic forces flip, so the convention must be
+declared once and honoured everywhere. **4.**
+$\mathbf{a} \times \mathbf{b} = (0, 0, 1)$, magnitude 1: unit area,
+and the direction $\hat{\mathbf{z}}$ is the right-hand circulation
+from $\mathbf{a}$ to $\mathbf{b}$. **5.** $ab\sin\theta$ measures the
+*area* of the parallelogram the arrows span, not any component; the
+projection-measuring operation is the dot product, whose result is the
+shadow length $b\cos\theta$. The trap swaps the two products' jobs.
+**6.** Horizontal: constant $\mathbf{v}_x$, no force. Vertical: constant
+downward $g$. The parts influence each other not at all under uniform
+gravity, which is why the trajectory is a parabola: the two
+independent motions, composed. **7.** The first survives: a dot
+product of two arrows is a number agreed by all rotated frames (power,
+5 watts in any axes). The second is a component statement, frame-bound:
+rotate and it reads differently. Test every physics sentence by asking
+what survives a rotation. **8.** The territory is the relation between
+arrows: force along displacement, velocity perpendicular to radius,
+fields crossed with each other. The habit that makes coordinate-free
+physics readable: read every equation first as geometry between arrows,
+then, only if a number is needed, choose axes and compute, choosing
+the axes that make the bookkeeping lightest.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: Work Along a Slope, Two Ways
+
+**Problem.** A crate is dragged $5\,\\text{m}$ up a $30^\\circ$ slope
+by a force $F = 200\\,\\text{N}$ applied along the slope. Compute the
+work done, once by projection and once by components, and confirm the
+coordinate-freedom claim.
+
+**Solution.** Geometrically:
+$W = \\mathbf{F} \\cdot \\mathbf{d} = Fd\\cos\\theta$ with
+$\\theta = 0$ (force parallel to displacement along the slope):
+$W = 200 \\times 5 \\times 1 = 1000\\,\\text{J}$. In components with
+$x$ along the slope: $\\mathbf{F} = (200, 0)$,
+$\\mathbf{d} = (5, 0)$, dot product $200 \\times 5 = 1000\\,\\text{J}$.
+With $x$ horizontal instead: $\\mathbf{F} = (200\\cos 30^\\circ,
+200\\sin 30^\\circ)$, $\\mathbf{d} = (5\\cos 30^\\circ, 5\\sin
+30^\\circ)$, dot product $= 1000(\\cos^2 30^\\circ + \\sin^2 30^\\circ)
+= 1000\\,\\text{J}$. Three coordinate choices, one answer: the work is
+a geometric fact, and the algebra's agreement across frames is the
+invariance test passing in real time. $\\blacksquare$
+
+## Common Pitfalls
+
+- **Identifying the arrow with its triple.** The triple is a view; the
+  arrow is the thing. Asking "what are the components?" before "what is
+  the geometry?" inverts the relationship and makes rotation questions
+  unanswerable.
+- **Forgetting the handedness convention.** The right-hand rule is
+  declared, not discovered: mixing left- and right-handed signs across
+  a calculation silently reverses torques and magnetic forces.
+- **Dotting when you mean crossing.** The dot product asks "how much
+  along?"; the cross product asks "how much circulation in which
+  plane?" Work, power, and projections take dots; torque, magnetic
+  force, and angular momentum take crosses.
+- **Choosing awkward axes and then blaming the algebra.** You are free
+  to choose axes: pick the frame where forces align or cancel, and let
+  the coordinate freedom this chapter certifies do your work for you.
+
+## Cross-References
+
+- **[A1: What Physics Asks](/course/a1-models-not-truths/)**: the
+  map-territory rule, now applied to algebra.
+- **[A2: Units and Dimensions](/course/a2-units-and-dimensions/)**: the
+  type system vectors carry alongside their directions.
+- **[Stage B: Motion and Force](/hub/)**: the next stage, where these
+  arrows start moving.
+- **[The Course Map](/hub/)**: Stage A's place in the dependency order.
 
 ## Diagnostics
 
