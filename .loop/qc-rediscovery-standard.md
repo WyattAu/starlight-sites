@@ -309,3 +309,27 @@ queued behind the course build per user priority.
 Build discipline: verify tree visibility before writes; commit +
 push each chapter immediately (dev-tree flapping); graph status
 flip ONLY after the chapter is committed and gates are green.
+
+## Stage B underway (2026-11-28)
+
+File 12 companion retrofitted (b196b8f68) - TOPIC 3 FULLY DONE.
+Stage B build started: B1 kinematics (54a67c619, 220L), B2
+Newton's three laws (75f58798c, ~250L). Graph flipped B1/B2 ->
+written; hub map reads 7 written of 78 (141ee1326).
+
+RECIPE now proven end-to-end for course chapters: write .md via
+write tool (frontmatter, JSON-LD, recall prompts, Defect, Reveal,
+History, 2 derivation sections, 2 ponders with spoilers, 8-item
+4c QC with tags, worked example, pitfalls, cross-refs) -> commit +
+push immediately -> flip graph status after -> regen hub map.
+
+REMAINING Stage B: B3 (force inventories/free-body diagrams,
+D'Alembert 1743 anchor, incline axes ponder, third-law-pair-
+cancels trap, Atwood worked example), B4 (friction, Amontons
+1699/Leonardo 1493/Coulomb 1785/Bowden-Tabor, sliding-angle
+arctan(mu), car-on-curve worked example), B5 (circular motion,
+centripetal a = v^2/r, fictitious forces, banked curve), B6
+(rotational kinematics, angular momentum), B7 (rotational
+dynamics, rolling). Each ~220-250L, commit each immediately.
+Then flip B3-B7, regen hub, and Stage C (Momentum and Energy,
+5 chapters) per graph.
