@@ -99,7 +99,7 @@ on steel and steel on ice, so $\mu$ belongs to the couple.
 
 **Ponder (attempt the ordering).** A crate sits on concrete. You push
 below the threshold and nothing happens; you push past it and the same
-crate slides more easily than it budged. Attempt to explain why the
+crate slides with less resistance than it budged with. Attempt to explain why the
 resistance *drops* on motion, from the junction picture.
 
 <details class="wn-spoiler">
