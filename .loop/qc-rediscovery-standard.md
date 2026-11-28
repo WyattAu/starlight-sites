@@ -333,3 +333,22 @@ centripetal a = v^2/r, fictitious forces, banked curve), B6
 dynamics, rolling). Each ~220-250L, commit each immediately.
 Then flip B3-B7, regen hub, and Stage C (Momentum and Energy,
 5 chapters) per graph.
+
+## STAGE B SHIPPED (2026-11-28)
+
+All 7 chapters written and pushed: B1 kinematics (54a67c619), B2
+Newton (75f58798c), B3 force inventories (53f286f73), B4 friction
+(101052a68 + vague-phrase fix a36a4dd06), B5 circular motion
+(3472878e3), B6 rotational kinematics (6ad308ce9), B7 rotational
+dynamics/rolling (0923ab866). Graph flipped B1-B7 -> written,
+validator green, hub map reads 12 written of 78 (d81785845).
+
+THE COURSE IS NOW: Stage A (5) + Stage B (7) = 12 written chapters,
+every one born-4c with the Defect/Reveal/History anatomy.
+
+NEXT: Stage C - Momentum and Energy, 5 chapters (ids C1-C5 in the
+graph; B2's three-line momentum derivation and B7's energy split
+are the setup chapters C opens on). Then D (Gravity and Orbits, 4
+chapters) and onward per graph. Stage pages can also get stage
+index/landing pages later if wanted (low priority; sidebar
+autogenerates).
