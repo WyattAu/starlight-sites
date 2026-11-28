@@ -133,7 +133,7 @@
       "id": "B3",
       "stage": "B",
       "title": "Force inventories and free-body diagrams",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "B2"
       ]
@@ -142,7 +142,7 @@
       "id": "B4",
       "stage": "B",
       "title": "Friction and the models of contact",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "B3"
       ]
@@ -151,7 +151,7 @@
       "id": "B5",
       "stage": "B",
       "title": "Circular motion and the fictitious forces",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "B1",
         "B2"
@@ -161,13 +161,13 @@
       "id": "B6",
       "stage": "B",
       "title": "Rotational kinematics and angular momentum",
-      "status": "queued"
+      "status": "written"
     },
     {
       "id": "B7",
       "stage": "B",
       "title": "Rotational dynamics, moment of inertia, and rolling",
-      "status": "queued"
+      "status": "written"
     },
     {
       "id": "C1",

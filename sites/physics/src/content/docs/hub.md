@@ -76,7 +76,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-7 written so far: chapters ship stage by stage, each with full
+12 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -96,11 +96,11 @@ reference notes you can read today.
 
 - Kinematics: describing motion before explaining it — *written*
 - Newton's three laws, constructed from experiments — *written*
-- Force inventories and free-body diagrams — *queued*
-- Friction and the models of contact — *queued*
-- Circular motion and the fictitious forces — *queued*
-- Rotational kinematics and angular momentum — *queued*
-- Rotational dynamics, moment of inertia, and rolling — *queued*
+- Force inventories and free-body diagrams — *written*
+- Friction and the models of contact — *written*
+- Circular motion and the fictitious forces — *written*
+- Rotational kinematics and angular momentum — *written*
+- Rotational dynamics, moment of inertia, and rolling — *written*
 
 **Stage C — Momentum and Energy** (5 chapters, momentum and energy: the first great conservation laws)
 

@@ -40249,7 +40249,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-7 written so far: chapters ship stage by stage, each with full
+12 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -40269,11 +40269,11 @@ reference notes you can read today.
 
 - Kinematics: describing motion before explaining it — *written*
 - Newton's three laws, constructed from experiments — *written*
-- Force inventories and free-body diagrams — *queued*
-- Friction and the models of contact — *queued*
-- Circular motion and the fictitious forces — *queued*
-- Rotational kinematics and angular momentum — *queued*
-- Rotational dynamics, moment of inertia, and rolling — *queued*
+- Force inventories and free-body diagrams — *written*
+- Friction and the models of contact — *written*
+- Circular motion and the fictitious forces — *written*
+- Rotational kinematics and angular momentum — *written*
+- Rotational dynamics, moment of inertia, and rolling — *written*
 
 **Stage C — Momentum and Energy** (5 chapters, momentum and energy: the first great conservation laws)
 
@@ -45360,6 +45360,1237 @@ lifts are the cheapest laboratory for the second law. $\\blacksquare$
   discipline that makes the second law usable.
 - **[Stage C: Momentum and Energy](/hub/)**: where the third law's
   bookkeeping becomes conservation.
+
+---
+
+## B3 Force Inventories
+URL: https://physics.wyattau.com/course/b3-force-inventories/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage B", "url": "https://physics.wyattau.com/course/"},
+    {"name": "B3: Force Inventories", "url": "https://physics.wyattau.com/course/b3-force-inventories/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: What does a free-body diagram contain
+and what does it deliberately exclude? What two questions decide whether
+a force belongs in an inventory? Why can third-law pairs never cancel
+inside one diagram? Failure to answer is the signal to read closely.
+
+**The Defect.** Given a problem, the untrained hand reaches for a
+formula: "incline, so $mg\sin\theta$." The formula is the *last* line
+of a disciplined process, and skipping to it is why physics problems
+feel like sorcery. The process is an inventory: isolate the one body
+whose motion you want, list every force acting *on* it, draw them as
+arrows on a bare representation of the body, and only then write
+$\sum \mathbf{F} = m\mathbf{a}$ per axis. The defect has two failure
+modes, both common: **missing forces** (forgetting the normal force on
+an incline) and **invented forces** (adding "the force of motion" or a
+centrifugal push that no partner body provides).
+
+**The One-Line Reveal.** The free-body diagram is disciplined
+ignorance: one body, every force acting *on* it, and nothing else in
+the universe exists while the diagram is open.
+
+**History.** The inventory principle is Jean le Rond d'Alembert's: his
+*Traité de dynamique* (1743) formulated dynamics as the balance of
+applied forces on each body, the ancestor of the modern diagram. The
+free-body diagram itself hardened into engineering standard practice in
+the nineteenth-century strength-of-materials tradition, where a bridge
+member's life depends on getting every force in the list and nothing
+else. D'Alembert also carries this chapter's warning: his principle is
+taught with diagrams missing, and generations of students have proven
+that the principle without the diagram is a rumour.
+
+## 1. The Inventory Rules
+
+Three questions decide whether a force belongs:
+
+1. **Does something touch the body?** Contact requires touching: a
+   surface contributes a normal force and possibly friction; a rope
+   contributes tension along itself. No contact, no contact force.
+2. **Does something act at a distance?** Gravity always (mass), electric
+   fields when charged. Distance forces need no touching and never
+   switch off.
+3. **Can you name the pair partner?** Every force on the list is half
+   of a third-law pair: the normal force's partner is the body pushing
+   down on the surface, friction's partner is friction on the other
+   surface. If no partner body can be named, the force is invented.
+
+The rules kill the classics. "The force of motion" has no partner body
+and no touch: invented. "Centrifugal force" in a static inventory has
+no partner: it belongs to rotating-frame bookkeeping (chapter B5), not
+to an inertial diagram. And the body's own third-law reactions, the
+force it exerts on the rope or the table, are *excluded*: they act on
+other bodies and belong to other inventories.
+
+## 2. The Standard Setups
+
+**Block on an incline**, frictionless first. Inventory on the block:
+weight $mg$ down, normal force $N$ perpendicular to the surface. Choose
+axes *along and perpendicular to the slope*, not horizontal-vertical:
+then the motion lives on one axis only. Perpendicular:
+$N = mg\cos\theta$ (no motion that way). Along:
+$mg\sin\theta = ma$, so $a = g\sin\theta$, independent of mass. The
+axis choice is not cheating: A5 certifies coordinate freedom, and
+choosing axes that align with the motion is the freedom spent well.
+
+**Hanging mass.** Inventory: weight down, tension up along the rope.
+Statics gives $T = mg$. Two ropes at angles: two tension unknowns, two
+axis equations, solvable — the warehouse of first-year statics.
+
+**The Atwood machine.** Two masses $m_1 > m_2$ over a pulley, one rope.
+Inventory each mass separately: $m_1$ has tension up, weight down,
+accelerating down; $m_2$ has tension up, weight down, accelerating up.
+Same tension throughout (massless rope, frictionless pulley), same
+magnitude of acceleration. Solving: $a = (m_1 - m_2)g/(m_1 + m_2)$ and
+$T = 2m_1 m_2 g/(m_1 + m_2)$: the tension is *less* than either weight,
+which surprises everyone the first time.
+
+**Ponder (attempt the pairing).** A book rests on a table. The table
+pushes up on the book with normal force $N = mg$; the book's weight is
+also $mg$ downward. Attempt the claim "the normal force and the weight
+cancel, so the book is in equilibrium — but then what pushes on the
+table?" and locate every third-law partner in the full set.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The cancellation is real but the pairing is wrong. The forces cancelling
+*in the book's inventory* are weight (Earth on book) and normal (table
+on book): they happen to be equal here but are NOT third-law partners,
+one is gravitational, one is contact. The book's weight pairs with the
+book pulling *Earth* upward; the normal pairs with the book pushing
+down *on the table*. The table feels that push, plus Earth's pull on
+the table itself, balanced by the floor: four bodies, four inventories,
+every force partnered across bodies and none cancelled within one.
+
+</div>
+</details>
+
+**Ponder (attempt the axes).** On the $30^\\circ$ incline, attempt the
+same problem twice: once with horizontal-vertical axes, once with
+slope axes. Count how many force components each choice needs, and
+decide what the axis-choice rule should be.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Horizontal-vertical: the normal force needs resolving, the weight is
+clean, and *both* axes carry motion and unknowns — two coupled
+equations. Slope axes: weight resolves into $mg\\sin\\theta$ (along)
+and $mg\\cos\\theta$ (perpendicular), the normal is already on-axis,
+and the perpendicular equation is solved by inspection
+($N = mg\\cos\\theta$) before any algebra. The rule: point one axis
+along the acceleration. The physics is identical; the bookkeeping is
+not, and A5 certified exactly this freedom.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. State the three inventory questions, and use them to reject "the
+   force of motion" as a candidate force.
+2. A box slides down a rough incline. List every force in the box's
+   inventory, naming each force's pair partner.
+3. Trap: "the normal force and gravity are third-law partners, since
+   they are equal and opposite." Decide the two separate errors.
+4. For the Atwood machine with $m_1 = 3\\,\\text{kg}$ and
+   $m_2 = 2\\,\\text{kg}$, compute the acceleration and the tension.
+5. Why does the tension survive unchanged along a massless rope over a
+   frictionless pulley, and what would a massive rope change?
+6. On a $30^\\circ$ frictionless incline, compute the acceleration and
+   the normal force per kilogram, and decide which axis choice shortens
+   the work.
+7. A student's free-body diagram of a car turning a corner includes an
+   outward "centrifugal force." Apply the inventory questions to it,
+   and state what the correct inward force is.
+8. Synthesise with B2: why does every inventory terminate in exactly
+   the question "what is the partner body?", and which of Newton's laws
+   makes that question mandatory?
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Touch? Distance action? Nameable partner? "The force of motion"
+fails all three: nothing touches, no field supplies it, no partner body
+exists, it is a name for inertia misread as a push. **2.** Weight
+$mg$ down (partner: box pulls Earth up); normal $N$ perpendicular out
+of the surface (partner: box presses into the incline); friction $f$
+up the slope, opposing sliding (partner: box drags down the slope on
+the incline). Three forces, three partners, three other bodies.
+**3.** Error one: equal-and-opposite is not the third law's definition,
+the pair must act on different bodies. Error two: weight is
+gravitational and normal is contact; a gravitational-contact pair would
+be the same *kind* of force on the two bodies, and these are not even
+the same kind. **4.** $a = (m_1 - m_2)g/(m_1 + m_2) = (1/5)g \\approx
+1.96\\,\\text{m/s}^2$; $T = 2m_1 m_2 g/(m_1 + m_2) = 2.4g \\approx
+23.5\\,\\text{N}$, less than either hanging weight: the system's
+acceleration is what keeps the tension honest. **5.** A massless rope
+transmits force without costing any: net force on zero mass must be
+zero, so tension is the same at every point. A real rope's weight and
+inertia make tension vary along it, which is why heavy crane cables
+have thick low ends. **6.** $a = g\\sin 30^\\circ \\approx
+4.9\\,\\text{m/s}^2$; $N = g\\cos 30^\\circ \\approx 8.5\\,\\text{N
+per kg}$. Slope-aligned axes: the perpendicular equation solves by
+inspection and the motion equation needs one resolved component only.
+**7.** No touching, no distance law, no partner: the outward push is
+invented. The correct inventory has the seat, door, or friction
+pushing inward, and the "outward force" is the body's inertia seen
+from a rotating frame, chapter B5's subject. **8.** Because the third
+law makes every force half of a pair, the partner's identity is the
+audit that separates real forces from invented ones: the law that
+pairs the forces is the same law that polices the inventory.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Incline Gains Friction
+
+**Problem.** The $30^\\circ$ incline now has $\\mu_k = 0.30$ with the
+block sliding down. Compute the acceleration, and decide what
+coefficient would hold the block at constant speed.
+
+**Solution.** Inventory: weight, normal, friction *up* the slope
+(kinetic, opposing downward sliding). Along the slope:
+$mg\\sin\\theta - \\mu_k N = ma$ with $N = mg\\cos\\theta$, so
+
+$$
+a = g(\\sin\\theta - \\mu_k\\cos\\theta) = 9.81(0.500 - 0.30 \\times
+0.866) \\approx 9.81 \\times 0.240 \\approx 2.35\\,\\text{m/s}^2
+$$
+
+down the slope. Constant speed needs $a = 0$, that is
+$\\tan\\theta = \\mu_k$, so $\\mu_k = \\tan 30^\\circ \\approx 0.58$:
+the sliding angle, which is how coefficients are actually measured.
+$\\blacksquare$
+
+## Common Pitfalls
+
+- **Inventing forces to explain motion.** Every force in the inventory
+  must pass the three questions; "it is moving, so there is a force"
+  is the Aristotelian relic B2 buried.
+- **Cancelling third-law pairs inside one diagram.** The pairs act on
+  different bodies; the diagram's job is one body, and the partner is
+  always someone else's problem.
+- **Using horizontal-vertical axes on inclines out of habit.** Legal
+  but costly: slope axes solve half the problem by inspection.
+- **Drawing the diagram after choosing the formula.** The diagram *is*
+  the solution's skeleton; the formula is its last line.
+
+## Cross-References
+
+- **[B2: Newton's Three Laws](/course/b2-newtons-three-laws/)**: the
+  laws the inventory serves, and the pairing that polices it.
+- **[B1: Kinematics](/course/b1-kinematics/)**: the $\\mathbf{a}$ the
+  inventory feeds.
+- **[B4: Friction](/course/b4-friction/)**: the next chapter gives
+  $f = \\mu N$ its mechanism.
+- **[A5: Vectors](/course/a5-vectors-and-coordinate-freedom/)**: the
+  coordinate freedom the axis choice spends.
+
+---
+
+## B4 Friction
+URL: https://physics.wyattau.com/course/b4-friction/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage B", "url": "https://physics.wyattau.com/course/"},
+    {"name": "B4: Friction", "url": "https://physics.wyattau.com/course/b4-friction/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: Which is larger, static or kinetic
+friction, and why? Does the friction force depend on the contact area?
+What does friction oppose: motion, or something else? Failure to answer
+is the signal to read closely.
+
+**The Defect.** Friction is taught as a coefficient looked up in a
+table: $\mu$ for rubber, $\mu$ for steel, multiply by normal force,
+done. Three defects hide in that practice. The coefficient belongs to
+the *pair* of surfaces and their condition, not to either material:
+rubber on dry asphalt and rubber on ice are different pairs. The "laws"
+are empirical models, not laws of nature: they hold approximately, over
+limited speed and load ranges, for dry unbonded surfaces. And the
+mechanism, why friction should be proportional to load at all, is
+invisible in the table: without it, the area paradox (wider tyres do
+not grip better) looks like nature being arbitrary.
+
+**The One-Line Reveal.** Friction is the resistance of microscopic
+contact junctions, and the real contact area is thousands of times
+smaller than the apparent one: proportional-to-load, area-independent
+friction is what junctions of that kind must produce.
+
+**History.** Leonardo da Vinci's notebooks (around 1493) record the
+first systematic friction experiments, including the area-independence
+result, written two centuries before Newton. Guillaume Amontons
+rediscovered the laws in 1699, at the Académie where the finding was
+received with suspicion; Charles-Augustin de Coulomb's 1785 memoir
+added the distinction between static and kinetic friction and the load
+proportionality across materials. The mechanism arrived in the 1950s:
+F. P. Bowden and David Tabor, at Cambridge, showed that real surfaces
+touch only at microscopic asperities, that the *real* contact area is
+proportional to load, and that junctions weld or deform there. The
+table's coefficient is the visible shadow of that microscopic picture.
+
+## 1. The Two Laws, Stated as Models
+
+**Static friction** holds a body at rest against an attempted slide,
+and it is an *inequality*:
+
+$$
+f_s \le \mu_s N
+$$
+
+It adjusts itself to whatever the situation needs, up to a ceiling:
+push lightly and friction pushes back lightly; push at the ceiling and
+the body breaks loose. **Kinetic friction** acts during sliding, and it
+is an equality with a direction:
+
+$$
+f_k = \mu_k N \quad \text{opposing the relative sliding}
+$$
+
+Two empirical regularities carry the chapter. First,
+$\mu_s > \mu_k$: once sliding starts, the resistance drops, which is
+why a heavy crate jerks into motion and why anti-lock brakes hold the
+wheel at the edge of slipping, on the stronger side of the boundary.
+Second, friction is approximately independent of the apparent contact
+area, the result Leonardo recorded and Amontons rediscovered, and the
+mechanism below explains why it must be so.
+
+## 2. The Mechanism: Asperities and Real Area
+
+Every surface, however polished, is a mountain range under magnification.
+Two surfaces touch only where their highest asperities meet: the *real*
+contact area is a tiny fraction of the *apparent* one, and it grows in
+proportion to the load, because more load crushes more asperities into
+contact. At those junctions, atoms bond or deform, and sliding must
+shear the junctions. The chain closes: real area $\propto$ load, shear
+strength of junctions roughly constant, so friction $\propto$ load,
+regardless of the apparent area. Area independence is not an accident
+of the model; it is the model's central prediction. The picture also
+explains the pair-dependence: junction chemistry differs between steel
+on steel and steel on ice, so $\mu$ belongs to the couple.
+
+**Ponder (attempt the ordering).** A crate sits on concrete. You push
+below the threshold and nothing happens; you push past it and the same
+crate slides with less resistance than it budged with. Attempt to explain why the
+resistance *drops* on motion, from the junction picture.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+At rest, junctions have time to creep, settle, and partially weld: the
+surfaces cold-weld at the asperities, and breaking those bonds takes
+the larger static force. In motion, each junction is broken before it
+fully re-forms and the surfaces ride on a skimming contact: the
+kinetic coefficient rides below the static one. The gap between
+$\mu_s$ and $\mu_k$ is bonding time made visible, and it is why sudden
+brakes beat slow slides, and why earthquakes (rock faces doing the same
+thing at scale) slip in jumps.
+
+</div>
+</details>
+
+**Ponder (attempt the paradox).** Racing cars use wide tyres, yet the
+model says friction is independent of contact area. Attempt to resolve
+the contradiction precisely: what does the classroom model omit, and
+what does the wide tyre actually buy?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The classroom model assumes dry, unbonded, non-deforming surfaces at
+moderate loads: under those assumptions area genuinely does not
+matter. Racing tyres violate every clause: rubber is deformable and
+viscoelastic, the tread shears and recovers, heating softens it, and
+the real contact area grows with width in a way that adds grip the
+simple model never counted. The resolution is not that the model is
+wrong but that its domain, A1's lesson again, excludes sticky
+deformable pairs. The wide tyre buys real area and rubber's shear
+losses, which the dry-wood-on-stone coefficient table knows nothing
+about.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. State both friction laws with their inequality/equality structure,
+   and say why one is an inequality.
+2. A crate needs $200\\,\\text{N}$ to start sliding and $160\\,
+   \\text{N}$ to keep sliding, with $N = 500\\,\\text{N}$. Compute both
+   coefficients.
+3. Derive the sliding angle: the incline angle $\\theta_s$ at which a
+   block breaks loose, and show $\\tan\\theta_s = \\mu_s$.
+4. Decide whether friction always opposes motion, and give the two
+   standard counterexamples where friction drives the motion.
+5. Trap: "since $\mu_s > \mu_k$, an object once moving is easier to
+   keep moving; therefore friction is less at higher speeds."
+   Distinguish the static-kinetic boundary from speed dependence.
+6. Why do the coefficients belong to the *pair* of surfaces? Give one
+   pairing change that transforms the coefficient.
+7. Compute the maximum speed for a car on an unbanked curve of radius
+   $r = 50\\,\\text{m}$ with $\\mu_s = 0.7$, from $\\mu_s m g = m
+   v^2/r$.
+8. Synthesise with A1: state the friction "laws" as a model with a
+   domain, naming two regime changes the table ignores.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Static: $f_s \\le \\mu_s N$, an inequality because the force
+adjusts to the need up to the ceiling. Kinetic: $f_k = \\mu_k N$, an
+equality because sliding fixes the resistance. **2.**
+$\\mu_s = 200/500 = 0.40$ and $\\mu_k = 160/500 = 0.32$: static above
+kinetic, the ordering the junction picture requires. **3.** At the
+break-loose point $mg\\sin\\theta_s = \\mu_s mg\\cos\\theta_s$, the
+mass cancels, and $\\tan\\theta_s = \\mu_s$: pour sand on a surface
+until it slides and you have measured $\\mu_s$ with a protractor.
+**4.** Friction opposes *relative sliding* of the surfaces. Walking:
+static friction pushes you forward while your foot pushes back. Car
+tyres: the driven tyre's contact patch pushes the car forward against
+its backward slide-attempt. **5.** The $\mu_s$-to-$\mu_k$ drop happens
+at the *breakaway boundary*, not gradually with speed; over ordinary
+speed ranges $\mu_k$ is roughly constant, and the two statements live
+on different sides of the junction-bonding boundary. **6.** Junction
+chemistry and roughness are properties of the couple: steel on ice
+($\\mu \\approx 0.03$) versus steel on steel (dry, $\\mu \\approx
+0.7$, and galling to a welded seizure) is the same metal meeting a
+different partner. **7.** $v = \\sqrt{\\mu_s g r} =
+\\sqrt{0.7 \\times 9.81 \\times 50} \\approx 18.5\\,\\text{m/s}
+\\approx 67\\,\\text{km/h}$: static friction, at its ceiling, is the
+entire cornering force. **8.** The model's domain: dry surfaces,
+unbonded, moderate load and speed, no lubricant film. Regime changes
+it ignores: lubrication (a fluid film replaces junction shearing,
+$\mu$ drops a hundredfold) and ultrahigh vacuum clean-metal contact
+(junctions weld outright, seizure instead of sliding).
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Unbanked Curve
+
+**Problem.** A car of any mass takes a flat curve of radius
+$r = 50\\,\\text{m}$ on dry asphalt ($\\mu_s = 0.7$). Compute the
+maximum speed without sliding, and the same on wet asphalt
+($\\mu_s = 0.4$).
+
+**Solution.** The cornering force is static friction at its ceiling:
+$\\mu_s m g = m v^2/r$. The mass cancels:
+
+$$
+v = \\sqrt{\\mu_s g r} = \\sqrt{0.7 \\times 9.81 \\times 50} \\approx
+18.5\\,\\text{m/s} \\approx 67\\,\\text{km/h}
+$$
+
+Wet: $v = \\sqrt{0.4 \\times 9.81 \\times 50} \\approx 14\\,\\text{m/s}
+\\approx 50\\,\\text{km/h}$. The rain multiplies the square root of the
+coefficient ratio, $\\sqrt{0.4/0.7} \\approx 0.76$: a $24\\%$ speed
+reduction for a $43\\%$ grip loss, because the square root softens
+everything. The mass cancellation is the model's quiet gift: loaded or
+empty, the same curve has the same limit. $\\blacksquare$
+
+## Common Pitfalls
+
+- **Opposing the wrong thing.** Friction opposes *relative sliding of
+  the surfaces*, not motion of the body: the driven wheel and the
+  walking foot are propelled by it.
+- **Applying kinetic friction before the break-loose decision.** Ask
+  first whether the body slides: if not, static friction is whatever
+  the force balance demands, up to $\\mu_s N$.
+- **Trusting the coefficient across conditions.** Wet, icy, dusty, hot,
+  or rolling contact changes the pair; the table's number is for the
+  table's conditions.
+- **Using the normal force carelessly.** $N$ is the surface's push,
+  not always $mg$: on an incline it is $mg\\cos\\theta$, and in an
+  accelerating lift it is neither.
+
+## Cross-References
+
+- **[B3: Force Inventories](/course/b3-force-inventories/)**: the
+  diagram that decides where friction acts and which way it points.
+- **[B2: Newton's Three Laws](/course/b2-newtons-three-laws/)**: the
+  second law that turns $f = \\mu N$ into motion.
+- **[B5: Circular Motion](/course/b5-circular-motion/)**: the curve this
+  chapter's worked example only grazes.
+- **[The Course Map](/hub/)**: Stage B's place in the dependency order.
+
+---
+
+## B5 Circular Motion
+URL: https://physics.wyattau.com/course/b5-circular-motion/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage B", "url": "https://physics.wyattau.com/course/"},
+    {"name": "B5: Circular Motion", "url": "https://physics.wyattau.com/course/b5-circular-motion/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: Does a body in uniform circular
+motion accelerate? What force keeps a car on a flat curve? In which
+frame does a centrifugal force exist? Failure to answer is the signal
+to read closely.
+
+**The Defect.** Two errors share the circular-motion ground. The first
+is the speed trap from B1, hardened into doctrine: "constant speed
+means no acceleration," so a body on a circle should coast off
+tangentially for free. The second is the fix that makes it worse: a
+real-sounding **centrifugal force** that throws bodies outward, cited
+as though some partner body pushed. The repair is to see that uniform
+circular motion is accelerated motion, acceleration of magnitude
+$v^2/r$ pointing at the centre, that the inward acceleration is *demanded
+by* real forces (friction, tension, gravity, a wall), and that the
+outward push exists only inside the rotating frame, as bookkeeping for
+a frame that is itself accelerating.
+
+**The One-Line Reveal.** Steer a velocity arrow around a circle at
+constant magnitude and the change in the arrow, $\Delta \mathbf{v}$,
+points inward every time: uniform circular motion is acceleration
+toward the centre of magnitude $v^2/r$, and *something real* must
+supply it.
+
+**History.** The formula's derivation is Christian Huygens's, completed
+by 1659 and published within the *Horologium Oscillatorium* (1673),
+his clock masterpiece, with Newton deriving the same result
+independently in his annus mirabilis 1665-66: the $1/r^2$ pull of the
+planets was already on his page, sixteen years before the *Principia*.
+The rotating bucket, spinned and watched for the water's concave
+surface, entered Newton's 1689 exchange with Leibniz as his argument
+for absolute space, the frame where the bucket's hollow is real.
+Two and a half centuries later Einstein turned the table: in his
+1907 "happiest thought," a person in free fall does not feel their own
+weight, so an accelerating frame is locally indistinguishable from a
+gravitational one, and the fictitious forces of rotating frames are
+cousins of gravity itself, which is the seed general relativity grew
+from.
+
+## 1. The Geometric Derivation
+
+Take a body moving at constant speed $v$ on a circle of radius $r$.
+Its velocity arrow has constant length $v$ but rotates through an
+angle $\\Delta\\theta = v\\Delta t/r$ each interval. Place the old and
+new velocity arrows tail to tail: the change $\\Delta\\mathbf{v}$
+closes the triangle, points *inward along the radius* (for small
+$\\Delta\\theta$), and has magnitude $|\\Delta\\mathbf{v}| = v\\,
+\\Delta\\theta$. Divide by $\\Delta t$:
+
+$$
+a = \\frac{|\\Delta \\mathbf{v}|}{\\Delta t} = v\\,\\frac{\\Delta\\theta}{\\Delta t} = \\frac{v^2}{r}
+$$
+
+directed toward the centre: **centripetal**, centre-seeking, a
+description of direction rather than a new kind of force. The demand it
+makes is the physics: something *real* must pull inward, or the body
+coasts off along the tangent, its velocity arrow unchanged. The car's
+curve is held by friction, the whirled stone by string tension, the
+satellite by gravity, the loop-the-loop cart by track and weight
+together. Remove the inward supply and the outward path is the tangent,
+straight, immediate.
+
+## 2. Rotating Frames and Their Fictitious Forces
+
+A carousel rider at rest *relative to the carousel* is accelerating in
+the ground frame: the rail pushes inward, $m v^2/r$ worth. In the
+carousel's own rotating frame, the rider sits still, so the frame's
+bookkeeping invents an outward force of $m v^2/r$ to balance the rail:
+the **centrifugal force**, with no partner body, real only inside the
+rotating frame's arithmetic. Two rules decide its use: in an inertial
+frame, never draw it; in a rotating frame, draw it and remember you
+are solving inside the fiction. The rotating frame's second
+invention, the **Coriolis force**, deflects moving objects sideways:
+it is why hurricanes spiral counterclockwise in the northern
+hemisphere, as north-moving air is deflected east and south-moving air
+west, winding the storm. Bathtubs are too small for the deflection to
+beat their plumbing; the Coriolis toilet is a myth.
+
+**Ponder (attempt the derivation).** Attempt Huygens's geometric
+argument yourself: draw the velocity arrows at two nearby points of the
+circle, tail to tail, and construct the change. Where does
+$\\Delta \\mathbf{v}$ point, why does its magnitude grow as
+$v\\,\\Delta\\theta$, and what limit finishes the derivation?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Tail to tail, the two equal-length arrows form an isosceles triangle
+whose apex angle is $\\Delta\\theta$; the closing side points from the
+old tip to the new, along the bisector, which is the inward radius.
+For small $\\Delta\\theta$ the closing side's length approaches the arc
+the tips sweep: $v\\,\\Delta\\theta$. Then $a = v\\,\\Delta\\theta /
+\\Delta t = v\\omega = v^2/r$, inward. The limit is the finisher: the
+isosceles becomes the tangent-plus-radius picture in the instant.
+Every circular-motion problem is this one argument wearing different
+clothes.
+
+</div>
+</details>
+
+**Ponder (attempt the frame switch).** On a carousel, the ground frame
+says the rail pushes you inward at $m v^2/r$ while you accelerate
+inward. Attempt the carousel frame: what does your stillness demand,
+and which frame's ledger can you trust for solving problems?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+In the carousel frame you are at rest, so its ledger demands an
+outward $m v^2/r$ balancing the rail's inward push: the centrifugal
+force, partner-less and frame-born. Both ledgers predict the same
+measurable (you stay on the ride); the ground frame's is honest about
+causes, the rotating frame's trades honesty for convenience, letting
+you use statics inside the fiction. The rule from B3 stands: in the
+inertial frame, the outward force never passes the three inventory
+questions.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the centripetal acceleration of a car at $20\\,\\text{m/s}$
+   on a curve of radius $50\\,\\text{m}$, in units of $g$.
+2. Derive the circular-orbit acceleration in period form,
+   $a = 4\\pi^2 r/T^2$, and evaluate it for a geostationary satellite
+   ($r = 4.2 \\times 10^7\\,\\text{m}$, $T = 86{,}164\\,\\text{s}$).
+3. Derive the ideal banked-curve relation $\\tan\\theta = v^2/(gr)$
+   from the two components of the normal force on a frictionless bank.
+4. A roller-coaster cart passes the top of a loop of radius $r$ at
+   speed $v$. Write the track's normal force there, and derive the
+   minimum speed that keeps contact.
+5. Trap: "the centrifugal force is real: you feel it pressed against
+   the carousel wall." Decide what is real, what is bookkeeping, and
+   which inventory questions the outward force fails.
+6. Decide the hurricane mechanism: why do northern-hemisphere storms
+   spiral counterclockwise, and why does bathtub drainage not follow
+   the same rule?
+7. An astronaut floats weightless inside the station. Decide whether
+   gravity has vanished, what $a = v^2/r$ equals at the station's
+   altitude, and what weightlessness is the absence of.
+8. Synthesise: Einstein's 1907 thought, free fall feels like no force.
+   Decide what that makes fictitious forces and gravity share, and
+   name the theory that grew from taking it seriously.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $a = v^2/r = 400/50 = 8\\,\\text{m/s}^2 \\approx 0.8g$: nearly
+your weight's worth of inward push, supplied by tyre friction, which
+is why hard corners press hard. **2.** $a = 4\\pi^2 r/T^2 \\approx
+4 \\times 9.87 \\times 4.2 \\times 10^7 / (7.4 \\times 10^9)^2\\,
+\\text{(seconds)} \\approx 0.224\\,\\text{m/s}^2$: Earth's gravity at
+that altitude, exactly the pull the orbit needs. The check: the orbit
+exists because the demand matches the supply. **3.** No friction: the
+normal force supplies both the vertical balance $N\\cos\\theta = mg$
+and the inward demand $N\\sin\\theta = mv^2/r$; dividing kills $N$ and
+leaves $\\tan\\theta = v^2/(gr)$. The bank is a curve with friction's
+job built into geometry. **4.** At the top both gravity and the track
+push down: $N + mg = mv^2/r$, so $N = mv^2/r - mg$. Contact fails when
+$N = 0$: $v_\\text{min} = \\sqrt{gr}$, below which the cart leaves
+the track as a projectile. **5.** Real: your body's inertia pressing
+you outward against the wall, and the wall's inward push, a genuine
+pair on genuinely different bodies. Bookkeeping: the outward force
+drawn in the rotating frame, which fails all three inventory
+questions (no touch, no field, no partner). The feeling is real; the
+force naming it is the frame's fiction. **6.** Earth rotates
+eastward; air moving over it is deflected sideways in Earth's frame
+(Coriolis): north-going air drifts east, south-going drifts west,
+winding northern storms counterclockwise. Bathtubs: centimetres of
+basin and seconds of drain overwhelm a deflection that needs hours
+and kilometres, so the spiral is plumbing, not planets. **7.** No:
+gravity at $400\\,\\text{km}$ altitude is still about $0.89g$, and
+$a = v^2/r$ matches it, that *is* the orbit's condition. The
+astronaut is in free fall, falling around Earth at exactly gravity's
+rate, and weightlessness is the absence of normal force, the scale
+reading, not the absence of gravity. **8.** It makes them share a
+mechanism: both are what a frame's acceleration looks like from
+inside. Einstein took the indistinguishability seriously, that no
+local experiment can tell a gravitational field from an accelerating
+frame, and the theory that grew from it is general relativity: gravity
+demoted from force to geometry.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Conical Pendulum
+
+**Problem.** A bob on a $1.0\\,\\text{m}$ string swings in a horizontal
+circle with the string at $\\theta = 30^\\circ$ from vertical. Find the
+period.
+
+**Solution.** Inventory on the bob: tension along the string, weight
+down. The vertical components balance ($T\\cos\\theta = mg$); the
+horizontal component is the inward demand ($T\\sin\\theta = m v^2/r$
+with $r = L\\sin\\theta$). Dividing:
+$\\tan\\theta = v^2/(gr)$, so
+$\\omega^2 = g\\tan\\theta/r = 9.81 \\times 0.577/0.5 \\approx
+11.3$, giving $\\omega \\approx 3.4\\,\\text{rad/s}$ and
+
+$$
+T_\\text{period} = 2\\pi/\\omega \\approx 1.9\\,\\text{s}
+$$
+
+The mass never entered: a heavier bob swings identically, the same
+mass-independence dimensional analysis predicted in A2.
+$\\blacksquare$
+
+## Common Pitfalls
+
+- **Drawing centrifugal forces in inertial frames.** The inertial
+  inventory has real forces with real partners; the outward push
+  belongs to the rotating frame's arithmetic or to nothing.
+- **Confusing the centripetal force with a new force.** "Centripetal"
+  names the *net inward demand*: tension, friction, gravity, or a wall
+  supplies it. Add a separate "centripetal force" to an inventory and
+  you have counted something twice.
+- **Calling circular motion force-free at constant speed.** Constant
+  *speed* is not constant *velocity*: the direction changes every
+  instant, and $v^2/r$ is the bill.
+- **Explaining weightlessness as no gravity.** Orbiting stations are
+  in free fall *under* gravity: the fall is around the planet, and
+  the missing thing is the floor's push.
+
+## Cross-References
+
+- **[B1: Kinematics](/course/b1-kinematics/)**: the velocity-arrow
+  change this chapter turns into $v^2/r$.
+- **[B2: Newton's Three Laws](/course/b2-newtons-three-laws/)**: the
+  frames whose bookkeeping differs.
+- **[B3: Force Inventories](/course/b3-force-inventories/)**: the
+  three questions the centrifugal force fails.
+- **[Stage J: Special Relativity](/hub/)**: where accelerating frames
+  and gravity's equivalence return as Einstein's starting point.
+
+---
+
+## B6 Rotational Kinematics
+URL: https://physics.wyattau.com/course/b6-rotational-kinematics/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage B", "url": "https://physics.wyattau.com/course/"},
+    {"name": "B6: Rotational Kinematics", "url": "https://physics.wyattau.com/course/b6-rotational-kinematics/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: What is the rotational analogue of
+velocity? Of mass? Why does a spinning skater speed up when pulling
+their arms in? What does Kepler's second law claim? Failure to answer
+is the signal to read closely.
+
+**The Defect.** Rotation is taught as a second subject: new symbols
+($\\theta$, $\\omega$, $\\alpha$), new formulas, a new table to
+memorise, as though spinning bodies obey different physics from sliding
+ones. They do not. Every rotational quantity is a linear quantity
+evaluated around an axis: angle in place of distance, angular velocity
+in place of velocity, moment of inertia in place of mass. The defect is
+treating the analogy as a mnemonic rather than as the truth: the
+rotational equations *are* the linear equations, and the chapter's real
+new object, angular momentum, is the conserved quantity that explains
+both the skater and Kepler's planets without any new force law.
+
+**The One-Line Reveal.** Substitute $\\theta$ for $x$, $\\omega$ for
+$v$, $\\alpha$ for $a$, and $I$ for $m$, and every linear equation you
+have learned rewrites itself for rotation: the physics is one calculus
+worn twice.
+
+**History.** Kepler's second law (1609), planets sweeping equal areas
+in equal times, is angular momentum conservation stated forty years
+before Newton and two centuries before the quantity had a name:
+central forces cannot torque an orbiting body, so the area sweep rate
+must be constant. The general quantity arrived with Euler, whose 1776
+formulation of rotational dynamics gave angular momentum its
+independent life apart from linear momentum. The demonstrations are
+domestic: the spinning skater pulling arms inward, the chair-and-
+dumbbell classroom experiment, and every gyroscopic compass and
+reaction wheel since.
+
+## 1. Rotational Kinematics: The Same Calculus, Worn Twice
+
+A rigid body turning about a fixed axis needs one coordinate: the
+angle $\\theta(t)$. Define $\\omega = d\\theta/dt$ (radians per
+second) and $\\alpha = d\\omega/dt$, and the whole linear machinery
+rewrites:
+
+$$
+\\omega = \\omega_0 + \\alpha t, \\qquad \\theta = \\omega_0 t +
+\\tfrac{1}{2}\\alpha t^2, \\qquad \\omega^2 = \\omega_0^2 + 2\\alpha\\theta
+$$
+
+the constant-acceleration equations with substitutions made. Each
+point of the body also carries ordinary linear quantities tied to the
+rotation: a point at radius $r$ moves with speed $v = \\omega r$ and
+tangential acceleration $a_t = \\alpha r$, plus the centripetal
+acceleration $\\omega^2 r$ of chapter B5. The radians matter: the
+relation $v = \\omega r$ is exact only because radian measure counts
+arc per radius directly, which is why physics computes angles in
+radians and converts to revolutions only for display.
+
+## 2. Angular Momentum and Its Conservation
+
+For a point mass circling on a lever arm, angular momentum is
+
+$$
+L = m\\, r_\\perp\\, v
+$$
+
+with $r_\\perp$ the perpendicular distance from the axis to the line
+of motion. The conservation statement: **if no net torque acts,
+$L$ cannot change**. It explains, in one sentence each, the skater
+(pulling arms in shrinks the body's effective radius and moment of
+inertia, so $\\omega$ must rise to keep $L = I\\omega$ fixed), the
+cartwheel's stability (a spinning body resists reorientation because
+changing $L$ needs torque), and Kepler's second law: gravity points
+along the line to the Sun, supplying no torque about it, so each
+planet sweeps area at a constant rate, moving faster when close and
+slower when far, exactly as Kepler measured in 1609.
+
+**Ponder (attempt the energy audit).** A skater spins with arms out at
+$0.5\\,\\text{rev/s}$ and pulls them in, cutting the moment of inertia
+to a quarter. Attempt the conservation bookkeeping: what is the new
+spin rate, and where did the extra rotational energy come from? Nothing
+in the conservation law supplies energy.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+$L = I\\omega$ fixed: $I \\to I/4$ forces $\\omega \\to 4\\omega$, so
+the spin quadruples. But $K = L^2/(2I)$: with $L$ fixed and $I$ down
+to a quarter, the kinetic energy *quadruples*. The energy came from
+the skater's muscles, which did real work hauling mass inward against
+the outward (centrifugal) pull of the spin: the conservation law
+balances angular momentum, not energy, and the audit shows exactly
+which agent paid. The frame-level answer from B5: in the rotating
+frame, the arms are hauled in against the centrifugal force, and that
+work is the invoice.
+
+</div>
+</details>
+
+**Ponder (attempt Kepler).** Kepler's second law says a planet sweeps
+equal areas in equal times. Attempt to connect the swept area to
+angular momentum: for a planet at distance $r$ moving (nearly)
+transversely at speed $v$, what is the area swept per small time
+$dt$, and what does its constancy assert?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The little triangle swept has base $v\\,dt$ and height $r$ (the
+perpendicular distance to the Sun): area $= \\tfrac{1}{2} r v\\,dt$,
+so the sweep rate is $r v/2$, which is exactly $L/(2m)$: angular
+momentum wearing Kepler's clothes. Its constancy asserts zero torque
+about the Sun, which gravity at that distance cannot supply: central
+forces cannot spin the orbit. The equal-areas law was angular momentum
+conservation in 1609, discovered before the concept and explained only
+by Newton's gravity eighty years later.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Convert $120\\,\\text{rpm}$ to radians per second, and state why
+   radians are the native unit of $\\omega$.
+2. A wheel brakes from $30\\,\\text{rad/s}$ to rest with constant
+   $\\alpha = -6\\,\\text{rad/s}^2$. Compute the stopping time and the
+   angle swept.
+3. A record spins at $33\\,\\text{rpm}$ with radius $0.15\\,\\text{m}$.
+   Compute the speed of a point on its rim, via $v = \\omega r$.
+4. A skater at $I = 4.6\\,\\text{kg}\\,\\text{m}^2$ spins at
+   $0.5\\,\\text{rev/s}$ and pulls in to
+   $I = 1.0\\,\\text{kg}\\,\\text{m}^2$. Compute the new spin rate and
+   the ratio of kinetic energies.
+5. Trap: "angular momentum is conserved, so a spinning body's angular
+   velocity never changes." Decide the hidden assumption the trap
+   drops.
+6. Kepler's second law: a comet moves fastest at perihelion. Decide
+   what is conserved that forces this, and what gravity cannot supply.
+7. State the torque definition this chapter's conservation law points
+   toward: what must be zero for $L$ to stay fixed, and what quantity
+   changes $L$ at what rate?
+8. Synthesise with A5: angular momentum is $\\mathbf{r} \\times
+   \\mathbf{p}$, a cross product. Decide why the lever arm's
+   perpendicular component is the one that counts, and what a push
+   along the line to the axis cannot do.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $120 \\times 2\\pi/60 \\approx 12.6\\,\\text{rad/s}$. Radians
+are native because $\\theta$ in radians makes $v = \\omega r$ exact:
+the arc is radius times angle, by definition of radian. **2.**
+$t = 30/6 = 5\\,\\text{s}$; $\\theta = \\tfrac{1}{2} \\times 6 \\times
+25 = 75\\,\\text{rad}$, about twelve revolutions. **3.** $\\omega =
+33 \\times 2\\pi/60 \\approx 3.46\\,\\text{rad/s}$; $v = \\omega r
+\\approx 0.52\\,\\text{m/s}$. **4.** $L$ fixed gives $\\omega_2 =
+\\omega_1 (I_1/I_2) = 0.5 \\times 4.6 = 2.3\\,\\text{rev/s}$; kinetic
+energy scales as $I_1/I_2 = 4.6$ times: the muscles' invoice, per the
+ponder. **5.** The hidden assumption is $I$ constant: conservation
+fixes $L = I\\omega$, and if the body redistributes mass relative to
+the axis, $\\omega$ must change in inverse proportion. **6.** Angular
+momentum about the Sun is conserved: gravity is central, supplying no
+torque, so the sweep rate $L/2m$ cannot vary. What gravity cannot
+supply: a push perpendicular to the Sun-planet line, the only thing
+that would torque the orbit. **7.** Torque $\\tau = r_\\perp F$, the
+lever-arm-weighted force; $\\tau = dL/dt$, so zero net torque holds
+$L$ fixed, and torque changes angular momentum at its own rate, the
+rotational twin of $F = dp/dt$. **8.** The cross product weights the
+momentum by the perpendicular lever arm: motion along the line to the
+axis has $r_\\perp = 0$ and contributes no angular momentum. A push
+along that line, a central push, can change the orbit's size and
+speed but never its angular momentum: the audit that powers Kepler's
+law.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Classroom Chair Spin
+
+**Problem.** A student on a frictionless stool holds two $2\\,
+\\text{kg}$ dumbbells at $0.8\\,\\text{m}$ from the axis, spinning at
+$1\\,\\text{rev/s}$. Approximating the dumbbells as point masses
+(spinning student alone: $I_\\text{body} = 3\\,\\text{kg}\\,
+\\text{m}^2$), compute the total $I$, the spin rate after extending
+nothing but pulling the dumbbells in to $0.2\\,\\text{m}$, and the
+work done.
+
+**Solution.** Before: $I = 3 + 2 \\times 2 \\times 0.8^2 = 3 +
+2.56 = 5.56\\,\\text{kg}\\,\\text{m}^2$; $L = I\\omega = 5.56 \\times
+2\\pi \\approx 34.9\\,\\text{kg}\\,\\text{m}^2/\\text{s}$. After:
+$I' = 3 + 2 \\times 2 \\times 0.2^2 = 3.16$, so $\\omega' = L/I'
+\\approx 11.0\\,\\text{rad/s} \\approx 1.76\\,\\text{rev/s}$. Kinetic
+energy before $\\tfrac{1}{2}I\\omega^2 \\approx 108\\,\\text{J}$,
+after $\\approx 191\\,\\text{J}$: the $83\\,\\text{J}$ difference is
+the student's arms doing work against the centrifugal pull, the same
+invoice the ponder audited. $\\blacksquare$
+
+## Common Pitfalls
+
+- **Degrees instead of radians.** The identities $v = \\omega r$ and
+  $a_t = \\alpha r$ are exact in radians only; degree-mode calculators
+  silently corrupt every rotational formula.
+- **Confusing angular momentum with angular velocity.** $L = I\\omega$:
+  conservation protects the product, and a changing $I$ makes
+  $\\omega$ the adjusting variable, not the conserved one.
+- **Forgetting the perpendicular lever arm.** $L = m r_\\perp v$: a
+  body moving straight toward the axis has speed but no angular
+  momentum about it, the case that powers Kepler's law.
+- **Expecting conservation to supply energy.** $L$ conservation
+  balances angular momentum only; when $I$ shrinks, rotational energy
+  rises, and someone's muscles or springs paid for it.
+
+## Cross-References
+
+- **[B1: Kinematics](/course/b1-kinematics/)**: the linear machinery
+  this chapter substitutes into.
+- **[B5: Circular Motion](/course/b5-circular-motion/)**: the
+  centripetal accounting beneath every spinning point.
+- **[B7: Rotational Dynamics](/course/b7-rotational-dynamics/)**: the
+  moment of inertia's computation and the rolling constraint.
+- **[Stage C: Momentum and Energy](/hub/)**: the conservation
+  bookkeeping's linear twin.
+
+---
+
+## B7 Rotational Dynamics
+URL: https://physics.wyattau.com/course/b7-rotational-dynamics/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage B", "url": "https://physics.wyattau.com/course/"},
+    {"name": "B7: Rotational Dynamics", "url": "https://physics.wyattau.com/course/b7-rotational-dynamics/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: Does a hoop and a solid disc of
+equal mass and radius roll the same way? Where should a doorknob sit,
+and why? What does static friction do at a rolling wheel's contact
+point? Failure to answer is the signal to read closely.
+
+**The Defect.** After Stage A's mass and B2's inertia, the natural
+belief is that a body's response to a push is decided by how *much*
+matter it holds. Rotation breaks this: a hoop and a solid disc of
+identical mass and radius respond to the same torque with different
+accelerations, because the moment of inertia, $I = \\sum m r^2$, is a
+biography of where every piece of mass sits relative to the axis, not
+a count of how much there is. Mass at the rim resists rotation more
+than mass at the centre, with no new force law involved, and once
+bodies *roll*, the link between spin and travel constrains the race so
+thoroughly that the finish order is fixed by shape alone.
+
+**The One-Line Reveal.** $I = \\sum m r^2$ weights every piece of mass
+by the square of its distance from the axis: move mass outward and you
+buy rotational sluggishness quadratically, and the rolling race is the
+experiment that reads the shopping list aloud.
+
+**History.** The compound pendulum, a rigid body swinging about any
+axis, was Huygens's subject in the *Horologium Oscillatorium* (1673),
+where the effective-mass puzzle was first solved geometrically: a
+swinging rod is not a point mass on a string, and Huygens's theorems
+are the parallel-axis idea before the notation. The rolling
+complication bit the founding experiment itself: Galileo's inclined-
+plane timing (1638) used rolling balls, whose rotation quietly absorbs
+a share of the energy, so his measured acceleration was systematically
+below free fall's $g\\sin\\theta$; the correction awaited the moment
+of inertia's formalisation by Euler and Steiner (the parallel-axis
+theorem, published by Jacob Steiner in 1826). The race itself, hoop
+against disc against sphere, became the classic demonstration: same
+ramp, same mass, same radius, same finish order every time.
+
+## 1. The Moment of Inertia: A Biography of the Mass
+
+$$
+I = \\sum_i m_i r_i^2
+$$
+
+weights each piece of mass by the square of its distance from the
+axis. The standard shapes, about their symmetry axes: hoop
+$mr^2$ (all mass at the rim, maximal), solid disc $\\tfrac{1}{2}mr^2$,
+solid sphere $\\tfrac{2}{5}mr^2$ (mass concentrated inward). The
+**parallel-axis theorem** moves the axis:
+
+$$
+I = I_\\text{cm} + Md^2
+$$
+
+rotation about a displaced axis costs the centre-of-mass value plus the
+whole mass at the displacement's square. A doorknob's placement is the
+theorem made domestic: force at the far edge maximises $r_\\perp$, and
+torque $\\tau = r_\\perp F$ does the turning, which is also why long
+spanners loosen stubborn bolts without more muscle.
+
+## 2. Rolling: Translation and Rotation, Locked
+
+A rolling body is doing both jobs at once, and the contact constraint
+locks them: rolling without slipping means $v = \\omega R$ at every
+instant. The energy splits:
+
+$$
+K = \\tfrac{1}{2}Mv^2 + \\tfrac{1}{2}I\\omega^2 = \\tfrac{1}{2}Mv^2\\left(1 + \\frac{I}{MR^2}\\right)
+$$
+
+with the rotational share fixed by shape alone: hoop $\\tfrac{1}{2}$,
+disc $\\tfrac{1}{3}$, sphere $\\tfrac{2}{7}$ of the total. Rolling
+down an incline, gravity's drop must buy both shares, and the
+acceleration comes out
+
+$$
+a = \\frac{g\\sin\\theta}{1 + I/(MR^2)}
+$$
+
+so the sphere (smallest rotational share) wins, the disc trails it,
+and the hoop loses every race: $5/7$, $\\tfrac{2}{3}$, $\\tfrac{1}{2}$
+of $g\\sin\\theta$ respectively. Mass and radius cancel entirely:
+only the *distribution* races.
+
+**Ponder (attempt the race).** Before computing anything, attempt to
+predict the finish order of a hoop, a solid disc, and a solid sphere
+rolling down the same incline, from energy bookkeeping alone: which
+body's gravity drop has the smallest rotational tax to pay?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Order the rotational shares: sphere $2/7$, disc $1/3$, hoop $1/2$ of
+the total kinetic energy locked into spin. The smaller the spin tax,
+the more of the height's energy becomes travel speed: sphere first,
+disc second, hoop last, independent of mass and radius. The finish
+order is a readout of $I/(MR^2)$: the shape, not the weight, races.
+
+</div>
+</details>
+
+**Ponder (attempt the contact point).** A wheel rolls without
+slipping. Attempt to find the speed of the wheel's contact point, and
+decide what work static friction does there, then what that means for
+why a rolling wheel is so hard to stop.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Rolling without slipping makes the contact point momentarily at rest
+against the ground: zero speed, zero work by static friction
+($W = \\mathbf{F} \\cdot \\mathbf{d}$ and the contact point's
+displacement is momentarily nil). Friction supplies the torque that
+keeps $\\omega$ matched to $v$, but it steals no energy, which is why
+rolling beats sliding a thousandfold and why ball bearings changed
+civilisation: slide, and friction bills you; roll, and the contact
+point stands still.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute $I$ for two $3\\,\\text{kg}$ masses on a rod, $0.5\\,
+   \\text{m}$ each side of the axis, and compare with the same masses
+   at $0.25\\,\\text{m}$: state the scaling the comparison exhibits.
+2. Use the parallel-axis theorem: a disc ($I_\\text{cm} =
+   \\tfrac{1}{2}MR^2$, $M = 4\\,\\text{kg}$, $R = 0.2\\,\\text{m}$)
+   pivoted about a point on its rim. Compute $I$.
+3. Order the accelerations of a hoop, solid disc, and solid sphere
+   rolling down the same incline, and give each as a fraction of
+   $g\\sin\\theta$.
+4. State the rolling constraint and use it to eliminate $\\omega$ from
+   $K = \\tfrac{1}{2}Mv^2 + \\tfrac{1}{2}I\\omega^2$ for a sphere
+   ($I = \\tfrac{2}{5}MR^2$), giving $K$ in terms of $v$ alone.
+5. Trap: "a hoop and a disc of equal mass and radius reach the bottom
+   together, since gravity pulls equally." Decide what the trap
+   drops.
+6. Torque application: the same $50\\,\\text{N}$ push applied at the
+   rim versus at half-radius of a wheel. Decide the torque ratio, and
+   connect to the doorknob.
+7. Decide why static friction at a rolling contact point does no work,
+   and what it does instead.
+8. Synthesise with A2: a flywheel stores energy in its spin, and the
+   rim carries most of it. Decide, by $I = \\sum mr^2$ and $K = L^2
+   /2I$, why rim-heavy flywheels are the storage champions.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $I = 2 \\times 3 \\times 0.5^2 = 1.5\\,\\text{kg}\\,
+\\text{m}^2$ versus $0.375\\,\\text{kg}\\,\\text{m}^2$: halving the
+distance quarters the inertia, the $r^2$ scaling in one comparison.
+**2.** $I = \\tfrac{1}{2} \\times 4 \\times 0.04 + 4 \\times 0.04 =
+0.08 + 0.16 = 0.24\\,\\text{kg}\\,\\text{m}^2$: centre-of-mass value
+plus whole mass at the displacement squared. **3.** Sphere
+$\\tfrac{5}{7}g\\sin\\theta \\approx 0.71$, disc
+$\\tfrac{2}{3}g\\sin\\theta \\approx 0.67$, hoop
+$\\tfrac{1}{2}g\\sin\\theta = 0.5$: sphere, disc, hoop, every race,
+every ramp. **4.** $v = \\omega R$ gives $\\omega = v/R$, so
+$K = \\tfrac{1}{2}Mv^2 + \\tfrac{1}{2}\\tfrac{2}{5}MR^2 (v^2/R^2)
+= \\tfrac{1}{2}Mv^2(1 + \\tfrac{2}{5}) = \\tfrac{7}{10}Mv^2$: the
+rotational share, $2/7$, is shape's invoice on speed. **5.** The trap
+drops the distribution: gravity pulls equally but rolling splits the
+energy between travel and spin, and the split is set by
+$I/(MR^2)$, which the hoop's rim-heavy biography makes $1$ against the
+disc's $1/2$. Equal gravity, unequal tax, different arrivals.
+**6.** Rim: $\\tau = R \\times 50$; half-radius: half that. Torque
+scales with the perpendicular lever arm, so the doorknob sits far
+from the hinge for the same reason long spanners work. **7.** The
+contact point is momentarily at rest, so static friction's
+displacement there is zero and its work is zero: what it does instead
+is supply the torque that keeps $\\omega = v/R$ honest, free of
+charge. **8.** Energy at fixed spin rate scales with $I$, and rim
+mass maximises $\\sum mr^2$ for a given mass: a rim-heavy flywheel
+holds the most joules per kilogram, which is why storage flywheels
+are rings on light spokes, not solid discs.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Race Timed
+
+**Problem.** A solid sphere and a hoop roll without slipping down a
+$30^\\circ$ incline for $1.0\\,\\text{m}$ from rest. Compute each
+finish time and the margin.
+
+**Solution.** Sphere: $a = \\tfrac{5}{7}g\\sin\\theta = \\tfrac{5}{7}
+\\times 4.905 \\approx 3.50\\,\\text{m/s}^2$, so
+$t = \\sqrt{2d/a} = \\sqrt{2/3.50} \\approx 0.76\\,\\text{s}$.
+Hoop: $a = \\tfrac{1}{2}g\\sin\\theta \\approx 2.45\\,\\text{m/s}^2$,
+$t = \\sqrt{2/2.45} \\approx 0.90\\,\\text{s}$. Margin:
+$0.14\\,\\text{s}$ over one metre, and the margin grows with ramp
+length because the accelerations differ constantly. The sphere wins
+by its biography: $2/5$ against $1$, the mass placed where the axis
+can least slow it. $\\blacksquare$
+
+## Common Pitfalls
+
+- **Treating $I$ as a material property.** Mass and material set it
+  partly; the geometry of placement sets it mostly: the rim-heavy hoop
+  and the inward-heavy sphere differ by $2.5\\times$ at equal mass and
+  radius.
+- **Adding a friction force to a freely rolling body's drive.** On a
+  friction-free ramp the rolling still happens: gravity's torque about
+  the contact point spins the body, and static friction's work stays
+  zero.
+- **Using $\\tau = rF$ without the perpendicular arm.** The lever arm
+  is $r_\\perp = r\\sin\\theta$ to the force's line: pushing along the
+  spoke turns nothing.
+- **Assuming rolling friction is kinetic friction.** Rolling's contact
+  point is momentarily at rest: the resistance is deformation and
+  hysteresis, a different mechanism with a different coefficient, and
+  orders of magnitude kinder.
+
+## Cross-References
+
+- **[B6: Rotational Kinematics](/course/b6-rotational-kinematics/)**:
+  the $\\theta$-$\\omega$-$\\alpha$ language this chapter loads with
+  real inertia.
+- **[B4: Friction](/course/b4-friction/)**: the contact mechanism, and
+  why rolling's friction is a different beast.
+- **[B2: Newton's Three Laws](/course/b2-newtons-three-laws/)**: the
+  second law, rewritten as $\\tau = I\\alpha$.
+- **[The Course Map](/hub/)**: Stage B's completion point, and Stage C
+  next.
 
 ## Diagnostics
 
