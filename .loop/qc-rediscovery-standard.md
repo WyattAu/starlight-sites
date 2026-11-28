@@ -279,3 +279,33 @@ Batch 5 options: (a) retrofit 12 + run fleet audit re-check on
 topic 3 (python3 .loop/audit-questions-4c.py, compare against the
 baseline 59/39-recall/4-trap), then move to topic 4
 (4-optics-and-waves) with the same survey-batch pattern.
+
+## STAGE A SHIPPED (2026-11-28) - the course is real
+
+The user asked why physics.wyattau.com showed no course (answer:
+track 2 had never been built; 78 queued graph entries, no pages),
+then said 'definitely make it real'. Done: Stage A (Measurement
+and Modelling) is fully written and deployed-bound.
+
+Chapters (course/ directory, born-4c + Defect/Reveal/History
+anatomy matching the math course): a1-models-not-truths (273L),
+a2-units-and-dimensions (291L), a3-uncertainty (~270L), a4-fermi-
+estimation (~250L), a5-vectors-and-coordinate-freedom (~250L).
+Commits 9ff50e7c1, 75b7fdcee, 4be096692, d57dd5fd0.
+
+Wiring: course/ in the physics sidebar (expanded), graph statuses
+A1-A5 flipped queued -> written (validator green), hub course map
+regenerated (5 written so far) via scripts/gen-physics-course-map.py
+(dogfooded from the math generator; --check mode gates staleness).
+
+PENDING: (1) file-12 retrofit script written but NOT executed
+(.loop/retrofit-t3-b5.py - run it, gates, commit); (2) Stage B
+(Motion and Force, 7 chapters: ids B1-B7 in the graph) next build
+batch - one chapter per ~10k tokens of context, commit each;
+(3) after all stages: flip statuses, regen hub, CI build check;
+(4) legacy ladder retrofit fleet + problem-set rewrites remain
+queued behind the course build per user priority.
+
+Build discipline: verify tree visibility before writes; commit +
+push each chapter immediately (dev-tree flapping); graph status
+flip ONLY after the chapter is committed and gates are green.
