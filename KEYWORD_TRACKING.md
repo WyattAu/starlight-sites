@@ -649,4 +649,3 @@ python3 scripts/gsc-ingest.py <export.csv> --dry-run                # preview
 Matching is exact-first, then substring (with an impressions noise floor
 of 10). Existing numeric positions are only replaced by strictly better
 ones, and each run appends a dated snapshot comment for history.
-

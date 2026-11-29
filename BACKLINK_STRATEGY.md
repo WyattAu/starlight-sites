@@ -142,7 +142,7 @@ This document outlines a comprehensive backlink strategy to improve Domain Autho
 ### 6. Infographics and Visual Content
 
 #### 6.1 Create Infographics
-- **Topics**: 
+- **Topics**:
   - "The Complete Guide to AP Computer Science A"
   - "IB vs A-Level vs AP: A Visual Comparison"
   - "The Evolution of Programming Languages"

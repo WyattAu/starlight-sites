@@ -81,8 +81,6 @@ today). This is tracked as the R4 precondition.
 
 ---
 
-
-
 This document (1) inventories the current frontend stack, (2) evaluates every
 candidate package from the provided ecosystem lists, (3) records an explicit
 ADOPT / CONSIDER / REJECT decision per item with rationale, and (4) proposes a
