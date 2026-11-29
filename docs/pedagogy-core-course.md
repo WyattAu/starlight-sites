@@ -412,7 +412,7 @@ it is a transcription exercise wearing a name. The standard:
 3. **Proof attempt**: the reader runs the argument's engine on a
    small case before the general proof lands (Stage K's attempt the
    complex derivative along two directions).
-4. **Reading the historical attempt** — the reader diagnoses why
+4. **Reading the historical attempt**: the reader diagnoses why
    the actual historical attempt failed or stalled (Stage L's fifth
    postulate chase: where does every attempt smuggle in the
    answer).
@@ -422,7 +422,7 @@ it is a transcription exercise wearing a name. The standard:
 - **Answering it is the discovery.** The spoiler's content IS the
   concept; answering the question = constructing the idea, not
   reciting it. (Anti-pattern: "invent the set of elements in
-  both" — the meaning handed over, only symbols requested.)
+  both", the meaning handed over, only symbols requested.)
 - **The difficulty is the real one.** The obstacle posed is the
   same obstacle the mathematicians faced (the two-directional
   limit for holomorphy; the surviving second-order term for Itô),
