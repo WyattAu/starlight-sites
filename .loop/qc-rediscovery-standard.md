@@ -372,3 +372,15 @@ All 4 chapters pushed: D1 apple/moon (9398f5adf), D2 Kepler
 Course now: A(5) + B(7) + C(5) + D(4) = 21 written.
 NEXT: Stage E - 8 chapters (E1 oscillators ... E8 Doppler), per
 graph order E1-E5 then E6-E8.
+
+## STAGE E SHIPPED (2026-11-30)
+
+All 8 chapters pushed: E1 oscillators (ca614e075), E2 resonance
+(da45d00d4), E3 waves (5db158c07), E4 superposition/music
+(3bf80affa), E5 wave equation (0ae5b5083), E6 fluids at rest
+(a79e31d18), E7 fluids in motion (37bb77f88), E8 Doppler
+(f7ba6a73c). Graph flipped, hub reads 29 written of 78 (8b91da638).
+
+Course now: A(5)+B(7)+C(5)+D(4)+E(8) = 29 written, 37% of the
+course. Four stages done in this sprint (C, D, E + B before).
+NEXT: Stage F per graph (check titles), then G-O.
