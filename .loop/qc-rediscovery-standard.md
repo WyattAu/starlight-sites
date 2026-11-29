@@ -406,3 +406,14 @@ capacitors (8c0635a84). Graph flipped, hub reads 40 written of 78
 Course now: 40 of 78 (51%). Stages A-G done (7 of 15).
 NEXT: Stage H - Magnetism and Maxwell's Synthesis (check graph
 for chapter count).
+
+## STAGE H SHIPPED (2026-11-30)
+
+All 7 chapters pushed: H1 current/magnetism (7738ef0ee), H2
+Ampere (3f18b5801), H3 Faraday induction (516c811cf), H4 Maxwell
+synthesis (9ceb1de0c), H5 light as EM wave (993b61ecb), H6 DC
+circuits (ee047c7d0), H7 AC resonance (c55c49395). Graph flipped,
+hub reads 47 written of 78 (ec23a24f0).
+
+Course now: 47 of 78 (60%). Eight stages done (A-H).
+NEXT: Stage I - Optics, then J-O.
