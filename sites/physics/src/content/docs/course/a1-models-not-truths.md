@@ -1,5 +1,5 @@
 ---
-title: "A1: What Physics Asks — Models, Not Truths"
+title: "A1: What Physics Asks - Models, Not Truths"
 description: "The opening chapter of the physics course: why every law of physics is a model with a domain of validity, how the modelling loop turns questions into predictions, and why Newton was not falsified but delimited."
 date: 2026-11-28T00:00:00+00:00
 tags:

@@ -1,5 +1,5 @@
 ---
-title: "A4: Estimation — The Fermi Method"
+title: "A4: Estimation - The Fermi Method"
 description: "How to answer unanswerable-sounding questions to the right order of magnitude: Fermi's piano tuners, decomposition into measurable pieces, geometric-mean reasoning, and the art of being wrong by less than ten."
 date: 2026-11-28T00:00:00+00:00
 tags:

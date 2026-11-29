@@ -64,14 +64,14 @@ def build_section(graph):
     ]
     for s in stages:
         chs = [c for c in chapters if c["stage"] == s["id"]]
-        lines.append(f"**Stage {s['id']} — {s['title']}** ({len(chs)} chapters, {BLURBS[s['id']]})")
+        lines.append(f"**Stage {s['id']}: {s['title']}** ({len(chs)} chapters, {BLURBS[s['id']]})")
         lines.append("")
         for c in chs:
             status = "written" if c["status"] == "written" else "queued"
-            lines.append(f"- {c['title']} — *{status}*")
+            lines.append(f"- {c['title']} *({status})*")
         lines.append("")
     lines.append("**Where to study now:** the reference tracks above are the")
-    lines.append("existing library — every page carries full derivations, worked")
+    lines.append("existing library, every page carrying full derivations, worked")
     lines.append("examples, and common pitfalls. The course path below them is the")
     lines.append("order to read them in once its stages begin shipping.")
     lines.append("")

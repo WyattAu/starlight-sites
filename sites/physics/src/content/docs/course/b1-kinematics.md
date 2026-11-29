@@ -1,5 +1,5 @@
 ---
-title: "B1: Kinematics — Describing Motion Before Explaining It"
+title: "B1: Kinematics - Describing Motion Before Explaining It"
 description: "The precise language of motion: position, velocity, and acceleration as limits of measured ratios, the slope-area duality of graphs, constant-acceleration equations derived rather than memorised, and why kinematics deliberately refuses to explain."
 date: 2026-11-28T00:00:00+00:00
 tags:

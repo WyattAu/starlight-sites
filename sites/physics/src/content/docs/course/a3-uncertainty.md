@@ -1,5 +1,5 @@
 ---
-title: "A3: Uncertainty — Every Measurement Is a Range"
+title: "A3: Uncertainty - Every Measurement Is a Range"
 description: "Why no measurement returns a number: random versus systematic error, significant figures as honesty, uncertainty propagation in quadrature, and the error bar as the load-bearing part of every physical claim."
 date: 2026-11-28T00:00:00+00:00
 tags:

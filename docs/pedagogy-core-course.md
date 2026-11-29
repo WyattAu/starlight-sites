@@ -402,14 +402,14 @@ it is a transcription exercise wearing a name. The standard:
 
 **The four intellectual-ponder shapes.** Every ponder is one of:
 
-1. **Construction** — the reader invents the object or formula from
+1. **Construction**: the reader invents the object or formula from
    the need, with the need stated as a problem they can feel
    (Stage C's "invent the repair yourself": you may not subtract 5
    from 3, but you may describe the would-be difference).
-2. **Failure dissection** — the reader finds where an argument or
+2. **Failure dissection**: the reader finds where an argument or
    construction breaks, on the real instance (Stage B's horse
    autopsy: which herds, which boundary).
-3. **Proof attempt** — the reader runs the argument's engine on a
+3. **Proof attempt**: the reader runs the argument's engine on a
    small case before the general proof lands (Stage K's attempt the
    complex derivative along two directions).
 4. **Reading the historical attempt** — the reader diagnoses why

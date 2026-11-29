@@ -89,7 +89,7 @@ choosing axes that align with the motion is the freedom spent well.
 
 **Hanging mass.** Inventory: weight down, tension up along the rope.
 Statics gives $T = mg$. Two ropes at angles: two tension unknowns, two
-axis equations, solvable — the warehouse of first-year statics.
+axis equations, solvable, the warehouse of first-year statics.
 
 **The Atwood machine.** Two masses $m_1 > m_2$ over a pulley, one rope.
 Inventory each mass separately: $m_1$ has tension up, weight down,
@@ -102,7 +102,7 @@ which surprises everyone the first time.
 **Ponder (attempt the pairing).** A book rests on a table. The table
 pushes up on the book with normal force $N = mg$; the book's weight is
 also $mg$ downward. Attempt the claim "the normal force and the weight
-cancel, so the book is in equilibrium — but then what pushes on the
+cancel, so the book is in equilibrium, but then what pushes on the
 table?" and locate every third-law partner in the full set.
 
 <details class="wn-spoiler">
@@ -131,7 +131,7 @@ decide what the axis-choice rule should be.
 <div class="wn-spoiler-body">
 
 Horizontal-vertical: the normal force needs resolving, the weight is
-clean, and *both* axes carry motion and unknowns — two coupled
+clean, and *both* axes carry motion and unknowns, two coupled
 equations. Slope axes: weight resolves into $mg\\sin\\theta$ (along)
 and $mg\\cos\\theta$ (perpendicular), the normal is already on-axis,
 and the perpendicular equation is solved by inspection
