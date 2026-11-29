@@ -395,3 +395,14 @@ ideal gas (27b687a6e), F3 kinetic theory (c096f8443), F4 first law
 Course now: A(5)+B(7)+C(5)+D(4)+E(8)+F(6) = 35 written, 45%.
 Sprint total this session: B3-B7, C1-C5, D1-D4, E1-E8, F1-F6 =
 28 chapters. NEXT: Stage G - Electrostatics (5 chapters).
+
+## STAGE G SHIPPED (2026-11-30)
+
+All 5 chapters pushed: G1 charge (443b4a0d3), G2 Coulomb/field
+(d907c60d3), G3 Gauss (985a519b2), G4 potential (51ed26a94), G5
+capacitors (8c0635a84). Graph flipped, hub reads 40 written of 78
+(3e27efc60). Halfway mark crossed.
+
+Course now: 40 of 78 (51%). Stages A-G done (7 of 15).
+NEXT: Stage H - Magnetism and Maxwell's Synthesis (check graph
+for chapter count).
