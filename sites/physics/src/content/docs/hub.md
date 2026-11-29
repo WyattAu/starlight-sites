@@ -76,7 +76,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-35 written so far: chapters ship stage by stage, each with full
+40 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -139,11 +139,11 @@ reference notes you can read today.
 
 **Stage G — Electrostatics** (5 chapters, charge, field, potential: Gauss's law and the electrostatic machine)
 
-- Charge: the experimentally invented quantity — *queued*
-- Coulomb's law and the electric field — *queued*
-- Gauss's law: the counting tool — *queued*
-- Potential and energy in the field — *queued*
-- Capacitors and dielectrics — *queued*
+- Charge: the experimentally invented quantity — *written*
+- Coulomb's law and the electric field — *written*
+- Gauss's law: the counting tool — *written*
+- Potential and energy in the field — *written*
+- Capacitors and dielectrics — *written*
 
 **Stage H — Magnetism and Maxwell's Synthesis** (7 chapters, currents, induction, and Maxwell's four equations: light itself derived)
 

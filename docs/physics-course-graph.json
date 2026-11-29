@@ -378,7 +378,7 @@
       "id": "G1",
       "stage": "G",
       "title": "Charge: the experimentally invented quantity",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "A2"
       ]
@@ -387,7 +387,7 @@
       "id": "G2",
       "stage": "G",
       "title": "Coulomb's law and the electric field",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "G1",
         "B2"
@@ -397,7 +397,7 @@
       "id": "G3",
       "stage": "G",
       "title": "Gauss's law: the counting tool",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "G2"
       ]
@@ -406,7 +406,7 @@
       "id": "G4",
       "stage": "G",
       "title": "Potential and energy in the field",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "G2",
         "C2"
@@ -416,7 +416,7 @@
       "id": "G5",
       "stage": "G",
       "title": "Capacitors and dielectrics",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "G4"
       ]

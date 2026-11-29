@@ -40249,7 +40249,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-35 written so far: chapters ship stage by stage, each with full
+40 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -40312,11 +40312,11 @@ reference notes you can read today.
 
 **Stage G — Electrostatics** (5 chapters, charge, field, potential: Gauss's law and the electrostatic machine)
 
-- Charge: the experimentally invented quantity — *queued*
-- Coulomb's law and the electric field — *queued*
-- Gauss's law: the counting tool — *queued*
-- Potential and energy in the field — *queued*
-- Capacitors and dielectrics — *queued*
+- Charge: the experimentally invented quantity — *written*
+- Coulomb's law and the electric field — *written*
+- Gauss's law: the counting tool — *written*
+- Potential and energy in the field — *written*
+- Capacitors and dielectrics — *written*
 
 **Stage H — Magnetism and Maxwell's Synthesis** (7 chapters, currents, induction, and Maxwell's four equations: light itself derived)
 
@@ -53043,6 +53043,1362 @@ $\blacksquare$
   substance of the Carnot and Stirling cycles.
 - **[Stage L: Nuclei](/hub/)**: the nuclear steam supply whose
   thermodynamic tail this chapter's arithmetic caps.
+
+---
+
+## G1 Charge
+URL: https://physics.wyattau.com/course/g1-charge/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage G", "url": "https://physics.wyattau.com/course/"},
+    {"name": "G1: Charge", "url": "https://physics.wyattau.com/course/g1-charge/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: how many kinds of electric charge
+exist, and what do opposite charges do? Is charge created or moved?
+Why does a rubbed balloon stick to a wall it never rubbed? Failure to
+answer is the signal to read closely.
+
+**The Defect.** Charge is taught as a property with two labels, and
+three physics facts go missing. Charge is *quantized*: it comes in
+units of $e$, and Millikan's oil drops measured that unit directly,
+one of the few constants a table can demonstrate. Charge is *never
+created or destroyed in ordinary processes*: rubbing transfers
+electrons, it does not make charge, so "static electricity" is a
+misnomer for charge separated and held apart. And most of static
+electricity's visible drama, the balloon on the wall, the charged comb
+bending a water stream, happens through *polarization*: neutral
+objects responding to charge by rearranging their own, with no
+transfer at all.
+
+**The One-Line Reveal.** Charge is a conserved, quantized bookkeeping
+quantity with two signs; rubbing separates the signs between surfaces
+without creating either, and neutral matter responds to nearby charge
+by polarizing, which is why attraction needs no contact.
+
+**History.** Thales of Miletus noted amber's attraction of chaff
+around 600 BC (the Greek for amber, *elektron*, is the quantity's
+name). William Gilbert's *De Magnete* (1600) distinguished the
+amber effect from magnetism and coined "electric"; Charles du Fay
+reported two kinds of electricity in 1733 (his "vitreous" and
+"resinous" fluids, from glass and amber rubbing). Benjamin Franklin
+simplified the story in the 1740s to a single fluid with an excess
+being "positive" and a deficit "negative," ran his famous kite in a
+thunderstorm in 1752, and fixed the sign convention that still rules
+circuits. The convention guessed wrong about which charges move:
+Franklin's positive fluid corresponds to the heavy, immobile atomic
+nuclei, and the mobile particles are the negative electrons, so every
+circuit diagram carries an arrow that points the wrong way physically
+while remaining algebraically correct. Robert Millikan's oil-drop
+experiment (1909) measured $e$ directly by balancing charged drops
+against gravity, and the debate over whether he published every drop
+is a live case study in data selection.
+
+## 1. The Two Signs and Their Rules
+
+Rub two surfaces and the surfaces acquire equal and opposite charge:
+glass loses electrons to silk (glass goes positive), rubber gains
+them from wool (rubber goes negative). Like charges repel, opposites
+attract, with forces that G2 will quantify, and the rules obey
+conservation: the pair's total is zero before and after. The
+triad-electroscope experiment displays it: charge a rod, touch an
+electroscope, charge spreads through the leaves, and they separate by
+repulsion; bring a hand near (grounded, neutral) and the leaves fall
+as the hand polarizes and drains them. Charge always sits on
+conductors' surfaces and moves freely through them; insulators hold
+it in place, which is why a rubbed plastic comb stays charged for
+hours and a charged metal sphere leaks to the touching hand instantly.
+
+## 2. Induction, Conduction, and Polarization
+
+Charge a neutral conductor by *conduction*: touch it, and charge
+spreads between them. Charge it by *induction*: bring a charged rod
+near, the conductor's charges flee or gather (whatever repels them),
+touch the far side to ground, remove the ground and then the rod, and
+the conductor holds charge opposite to the rod's, without the two
+ever touching. Polarization is induction's cousin in neutral
+insulators: the charged comb bends the water stream because water is
+a polar molecule that rotates to face the charge, and the balloon
+sticks to the wall because its charge shifts the wall's electrons
+slightly, leaving closer opposite charges and farther like charges;
+the closeness wins, and the net force attracts. No charge moved
+between balloon and wall. Polarization explains nearly every
+"static cling" phenomenon a student meets, and it needs no fluid
+model at all.
+
+**Ponder (attempt Franklin's model).** Franklin's one-fluid model
+claims bodies become charged by gaining or losing fluid. Attempt to
+reconstruct the model's successes, then the finding that contradicted
+it (electrons are the movers, and they are negative), and decide why
+physics kept the convention instead of fixing it.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The model's successes: charge conservation (the fluid's total is
+fixed), the two signs, attraction of unlike charges (one gains what the
+other loses), and conduction as fluid flow. The contradiction: by
+Thomson's 1897 electron and Millikan's 1909 measurement, the mobile
+carrier is negative and the "excess fluid" picture points positive.
+Physics kept the convention because every equation is symmetric in
+the sign labels: flipping them changes no prediction, only the
+story. Generations of students then learn "current flows positive to
+negative" while electrons drift the other way, the permanent
+monument to a convention outrunning the mechanism that named it.
+
+</div>
+</details>
+
+**Ponder (attempt the balloon).** A balloon rubbed on hair sticks to
+a wall for minutes. Attempt the full mechanism: what did the rubbing
+do, what does the wall do in response, why is the force attractive
+rather than zero, and what eventually lets the balloon fall?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Rubbing transferred electrons to the balloon (rubber is an insulator
+and holds them). The wall's electrons are repelled slightly,
+exposing positive lattice charge nearer the balloon: a polarized
+layer. The attraction to the near positive layer beats the repulsion
+from the far negative one because Coulomb's force dies with distance,
+so the net force is attractive. The balloon falls when the held
+charge leaks through the humid air or slowly redistributes along the
+rubber's surface: humidity, not gravity, is the enemy, which is why
+static demonstrations fail on muggy days and why textbooks' dry
+winter physics is real physics.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. State the three properties of electric charge that this chapter
+   establishes, and give the experiment behind one of them.
+2. A glass rod is rubbed with silk and acquires $+2.5\,\text{nC}$.
+   Compute the number of electrons transferred and their direction.
+3. Explain the difference between charging by conduction, charging
+   by induction, and polarization, with one demonstration each.
+4. A charged comb attracts neutral paper bits. State the mechanism,
+   and decide whether the paper could be repelled by the same comb
+   at any distance.
+5. Trap: "static electricity means charge that does not move, so
+   conductors cannot hold static charge." Decide the two errors.
+6. Millikan balances a drop of mass $8.0\times10^{-15}\,\text{kg}$
+   against a field of $4.9\times10^4\,\text{V/m}$. Compute the
+   charge, and its value in units of $e$.
+7. Decide why humidity ruins static demonstrations, and what it does
+   to the held charge.
+8. Synthesise with A2 and F2: charge is quantized in units whose size
+   Millikan measured; state why the quantization was invisible in
+   Franklin's era, and what the gas law's mole arithmetic has to do
+   with the same counting logic.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Two signs (du Fay), conservation (every transfer leaves the
+total fixed), quantization in units of $e$ (Millikan's balanced
+drops). **2.** $N = q/e = 2.5\times10^{-9}/1.602\times10^{-19}
+\approx 1.6\times10^{10}$ electrons left the glass for the silk:
+sixteen billion, a number that makes "charge" a counting quantity
+like F2's moles. **3.** Conduction: touch transfers charge (rod
+touches sphere, both share). Induction: near a rod, ground the far
+side, disconnect, remove rod: opposite charge without contact.
+Polarization: neutral water stream bends near a charged comb, no
+charge transferred at all. **4.** Polarization: the paper's charges
+shift, the near side faces the comb with opposite sign, and
+attraction wins by proximity. Repulsion needs *like* charge on the
+paper, which polarization cannot supply: a neutral bit is attracted
+at any distance, weakly. **5.** Error one: "static" describes the
+*separation*, not the charge's motionlessness; charge on an
+insulator can creep. Error two: conductors hold static charge readily
+in isolation (a charged sphere on an insulating stand keeps it
+indefinitely); what conductors cannot do is hold it while touching a
+path to ground, which is a different condition. **6.** $q = mg/E =
+8.0\times10^{-15} \times 9.81/4.9\times10^4 = 1.60\times10^{-19}\,
+\text{C} = 1.00\,e$: a single electron's charge balanced against
+gravity, the experiment's entire point. **7.** Water molecules cling
+to the charged surface and provide conduction paths; the held charge
+leaks in seconds rather than hours. Dry air is a good insulator,
+humid air a poor one, which is why demonstrations and dry climates
+agree. **8.** Quantization was invisible because $e \approx
+1.6\times10^{-19}\,\text{C}$ makes any laboratory-scale charge
+involve $10^{10}$ units at least: the granularity is real and
+unseeable, exactly the situation F2's moles solved for atoms, and
+the same logic (count units, not bulk) is what A2's dimensional
+discipline and Millikan's balance both applied.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: Millikan's Balance
+
+**Problem.** An oil drop of radius $1.25\,\mu\text{m}$ (density
+$900\,\text{kg/m}^3$) hangs motionless between horizontal plates
+$5.0\,\text{mm}$ apart held at $250\,\text{V}$. Compute the field, the
+drop's charge, and its electron count, and state what Millikan
+concluded from watching many drops.
+
+**Solution.** The field between parallel plates is $E = V/d$:
+
+$$
+E = \frac{250}{5.0\times10^{-3}} = 5.0\times10^4\,\text{V/m}
+$$
+
+The drop's mass is $\rho\tfrac{4}{3}\pi r^3 = 900 \times 8.18\times
+10^{-18} \approx 7.4\times10^{-15}\,\text{kg}$. Balance:
+
+$$
+qE = mg \;\Rightarrow\; q = \frac{7.4\times10^{-15} \times 9.81}
+{5.0\times10^4} \approx 1.45\times10^{-18}\,\text{C}
+$$
+
+which is $1.45\times10^{-18}/1.602\times10^{-19} \approx 9.0$
+electron charges: a nine-fold charged drop, held still by an electric
+field it cannot feel as weight but obeys as force. Watching hundreds
+of drops, Millikan found every $q$ an integer multiple of one small
+value: charge is atomic, not continuous, and the counting unit
+$e = 1.602\times10^{-19}\,\text{C}$ entered physics from a pipette
+and two plates. $\blacksquare$
+
+## Common Pitfalls
+
+- **"Charge is created" by rubbing.** Rubbing separates; the total of
+  the pair is zero before and after, and the transferred electrons
+  are counted, not minted.
+- **Explaining all attraction by "opposites attract."** A neutral
+  object has no net charge to attract with; polarization supplies
+  the attraction, and the mechanism matters for predicting what
+  repels and what does not.
+- **Forgetting that electrons are the movers.** Franklin's arrows in
+  circuit diagrams point against the electron drift; the algebra
+  survives, the story does not.
+- **Trusting dry-day static in humid conditions.** Surface water is a
+  conduction path; the held charge leaks, and no trick restores it
+  while the air is wet.
+
+## Cross-References
+
+- **[G2: Coulomb's Law](/course/g2-coulombs-law/)**: the force law
+  behind every attraction this chapter displayed.
+- **[A2: Units and Dimensions](/course/a2-units-and-dimensions/)**:
+  the counting logic charge quantization shares with moles.
+- **[F2: The Ideal Gas](/course/f2-the-ideal-gas/)**: the same
+  granularity, hidden by the numbers, that moles made manageable.
+- **[G4: Potential](/course/g4-potential-and-energy/)**: the energy
+  bookkeeping for charges that this chapter's fields will carry.
+
+---
+
+## G2 Coulombs Law
+URL: https://physics.wyattau.com/course/g2-coulombs-law/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage G", "url": "https://physics.wyattau.com/course/"},
+    {"name": "G2: Coulomb's Law", "url": "https://physics.wyattau.com/course/g2-coulombs-law/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: how does the force between two
+charges depend on their separation? How much stronger is electricity
+than gravity? What is an electric field, and why introduce it when
+forces suffice? Failure to answer is the signal to read closely.
+
+**The Defect.** Coulomb's law is presented as a formula with a
+constant, and two ideas that make electromagnetism learnable are
+skipped. The first is the field: students compute forces between
+pairs of charges and never meet the invention that freed physics from
+action at a distance, the idea that a charge fills space with a
+condition, and a second charge responds to the *local* condition
+wherever it is. Without the field, superposition (G3's Gauss law,
+Maxwell's equations, and light itself) has no language. The second
+skip is the comparison with gravity: students memorise that
+electricity is stronger without absorbing how much stronger, and what
+that strength costs (charge neutrality's strictness).
+
+**The One-Line Reveal.** The force between two charges obeys the same
+inverse square as gravity, but a trillion trillion trillion times
+stronger for equal sources; the field $\mathbf{E} = \mathbf{F}/q$
+turns each charge into the author of a condition filling all space,
+and other charges read the condition locally.
+
+**History.** Charles-Augustin de Coulomb established the law in 1785
+with a torsion balance of his own design, measuring the force's
+dependence on charge and separation to a few per cent; Henry
+Cavendish had verified the inverse square indirectly with spherical
+shells around 1772 but never published, and Maxwell edited the
+notebooks a century later. The law's exponent has since been tested
+to about one part in $10^{16}$ (Williams, Faller, and Hill, 1971),
+making Coulomb's law among the best-verified statements in physics;
+a power different from $2$ would give the photon a nonzero mass,
+which is what the precision experiment actually constrains. The field
+concept is Michael Faraday's: self-taught, bookbinder's apprentice,
+suspicious of action at a distance, he drew *lines of force* filling
+space and insisted that influence travels through the space between,
+at finite speed. James Clerk Maxwell put Faraday's pictures into
+equations, and the field became the deepest object in physics: light,
+Stage H's subject, is a field wave.
+
+## 1. The Law and Its Strength
+
+For point charges $q_1$ and $q_2$ separated by $r$:
+
+$$
+F = k\,\frac{|q_1 q_2|}{r^2}, \qquad k = \frac{1}{4\pi\varepsilon_0}
+= 8.99\times10^9\,\text{N}\,\text{m}^2/\text{C}^2
+$$
+
+attractive for opposite signs, repulsive for like, directed along the
+line between them. Compare gravity $F = Gm_1m_2/r^2$: same
+structure, different strength. For two protons at any distance the
+ratio is
+
+$$
+\frac{F_\text{elec}}{F_\text{grav}} = \frac{k e^2}{G m_p^2}
+\approx 1.2\times10^{36}
+$$
+
+a factor of a trillion trillion trillion. Gravity governs the cosmos
+only because bulk matter is electrically neutral: every atom cancels
+its electrons against its nucleus to one part in $10^{36}$, and the
+slightest imbalance would overpower the planet's gravity. That
+neutrality's precision is itself a fact to explain, and Stage L's
+atomic structure is the answer's outline.
+
+## 2. The Field: Influence as a Local Condition
+
+Define the electric field at a point as the force a small test
+charge would feel there, per unit charge:
+
+$$
+\mathbf{E} = \frac{\mathbf{F}}{q_\text{test}}, \qquad
+\mathbf{E}_\text{point} = k\frac{q}{r^2}\,\hat{\mathbf{r}}
+$$
+
+The test charge must be small enough not to disturb the sources. The
+field is a *vector field*: an arrow at every point of space,
+assembled by superposition (vectors add). Field lines are the
+visualization: they start on positive charge, end on negative, never
+cross, and their density encodes the magnitude. Faraday's lines were
+mocked as mathematics-free pictures until they predicted everything
+G3's Gauss law counts: the field's power is locality, a charge
+responds to the field *at its own position*, and nothing needs to
+reach across space, which is the door Stage H opens onto waves.
+
+**Ponder (attempt the invention).** Forces between charges work fine
+for two charges. Attempt to compute the force on a charge when a
+million charges surround it, then attempt the same computation with
+fields, and decide what the field concept bought.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+With forces: a million pairwise terms, each with its own distance
+and direction, an $N$-body accounting that grows worse as bodies are
+added. With fields: each source contributes its $\mathbf{E}$ at the
+target point, the vectors add once, and the target responds to the
+sum. The field decouples the problem into two halves: sources build
+fields (any number of them), and each charge responds locally. The
+decoupling is what lets G3 count flux instead of pairs and what lets
+Stage H write four equations for all of electromagnetism: the field
+is not a convenience, it is the object the deeper theory is about.
+
+</div>
+</details>
+
+**Ponder (attempt the comparison).** Attempt to explain why gravity,
+a trillion trillion trillion times weaker, rules galaxies while
+electricity rules atoms and gloves. What does bulk neutrality
+accomplish, and what breaks it?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Neutrality cancels electricity's strength: at one part in $10^{36}$,
+cancellation makes residual gravity the only long-range player left
+standing, which is why planets and galaxies obey Newton and Kepler.
+Electricity wins at every scale where charge imbalances exist: atoms
+(binding electrons), surfaces (the balloon), lightning (cloud charge
+separation). What breaks neutrality: friction transfers surface
+electrons, radiation tears charges off atoms, batteries pump them.
+The two forces are not competitors but tenants of different floors:
+electricity on the small and surface scales where imbalance lives,
+gravity on the large scales where neutrality is enforced.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the force between charges $+2\,\mu\text{C}$ and
+   $-3\,\mu\text{C}$ at $5\,\text{cm}$, and state its direction.
+2. Compute the electric field $1.0\,\text{cm}$ from a point charge of
+   $+5\,\text{nC}$, and the force on an electron placed there.
+3. Two charges of $+1\,\mu\text{C}$ sit $10\,\text{cm}$ apart. Compute
+   the field at the midpoint, and decide why the answer is zero.
+4. State the three rules of field lines, and what property of the
+   field each encodes.
+5. Trap: "the electric field at a point depends on the test charge
+   used to measure it." Decide the error, and the role of the test
+   charge's smallness.
+6. Compute the electron-proton force in hydrogen at the Bohr radius
+   $5.29\times10^{-11}\,\text{m}$, and the electron's acceleration.
+7. Decide why the inverse-square exponent's precision matters, and
+   what a deviation would imply about light.
+8. Synthesise with B2 and G1: state Coulomb's law as the third law
+   applied to charges, and identify what G1's polarization does to
+   the "two-body" assumption.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $F = 8.99\times10^9 (2\times10^{-6})(3\times10^{-6})/(0.05)^2
+= 8.99\times10^9 \times 6\times10^{-12}/2.5\times10^{-3} \approx
+21.6\,\text{N}$, attractive, along the line joining them: the force
+of a few kilograms' weight from millionths of a coulomb, electricity's
+strength made visible. **2.** $E = 8.99\times10^9 \times 5\times
+10^{-9}/(0.01)^2 = 4.5\times10^5\,\text{N/C}$ outward; on an
+electron, $F = eE = 1.602\times10^{-19} \times 4.5\times10^5 \approx
+7.2\times10^{-14}\,\text{N}$, inward toward the positive charge.
+**3.** The two fields are equal in magnitude ($k q/r^2$ each,
+$r = 5\,\text{cm}$) and opposite in direction, so they cancel
+exactly: zero. Superposition's cleanest display. **4.** Lines start
+on positive and end on negative charge (they encode where the field
+is sourced), never cross (the field has one direction at each
+point), and crowd where the field is strong (density is magnitude).
+**5.** The field is defined *per unit charge*, a property of the
+source distribution at that point; the test charge's role is only to
+sample it, and it must be small so its own field does not move the
+sources it is measuring. **6.** $F = ke^2/r^2 = 8.99\times10^9
+\times 2.566\times10^{-38}/(2.80\times10^{-21}) \approx 8.2\times
+10^{-8}\,\text{N}$; acceleration $F/m_e \approx 9\times10^{22}\,
+\text{m/s}^2$, about $10^{22}$ times surface gravity: the binding
+that makes chemistry possible. **7.** A non-$2$ exponent would give
+the photon mass, light would travel at speeds depending on
+frequency, and magnetic phenomena would change: the $10^{16}$
+precision is really a measurement of the photon's masslessness.
+**8.** The force on $q_1$ from $q_2$ is equal and opposite to the
+force on $q_2$ from $q_1$, Coulomb's version of Newton's third law,
+with the same instant-pair structure B2 noted; and G1's polarization
+means the "two charges" of the law are rarely alone, since nearby
+neutral matter rearranges and modifies the field, which is why
+dielectrics (G5) enter the story.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Hydrogen Atom's Glue
+
+**Problem.** In the Bohr model, hydrogen's electron orbits its proton
+at $r = 5.29\times10^{-11}\,\text{m}$. Compute the Coulomb force, the
+electron's orbital speed, and the comparison with gravity between
+the same pair.
+
+**Solution.** The force:
+
+$$
+F = k\frac{e^2}{r^2} = 8.99\times10^9 \times
+\frac{(1.602\times10^{-19})^2}{(5.29\times10^{-11})^2} \approx
+8.2\times10^{-8}\,\text{N}
+$$
+
+Setting this as the centripetal force (B5's demand), with electron
+mass $m_e = 9.11\times10^{-31}\,\text{kg}$:
+
+$$
+v = \sqrt{\frac{Fr}{m_e}} = \sqrt{\frac{8.2\times10^{-8} \times
+5.29\times10^{-11}}{9.11\times10^{-31}}} \approx 2.2\times10^6\,
+\text{m/s}
+$$
+
+under $7\%$ of light speed. Gravity between the same pair:
+$F_g = Gm_em_p/r^2 \approx 3.6\times10^{-47}\,\text{N}$, a factor of
+$2\times10^{39}$ weaker: the atom is an electric object with gravity
+as a rounding error, which is why chemistry never needed
+gravitation and why the cosmos's neutrality (G1) is the fact that
+lets gravity run the sky while electricity runs everything small.
+$\blacksquare$
+
+## Common Pitfalls
+
+- **Forgetting the inverse-square's direction.** The force acts along
+  the line between charges; adding magnitudes without directions
+  produces wrong superpositions.
+- **Confusing field with force.** The field is force *per unit
+  charge*, a property of space; the force on a specific charge is
+  field times that charge, and the test charge does not change the
+  field.
+- **Treating field lines as physical objects.** They are a
+  visualization with rules; the density-to-magnitude encoding is the
+  content, and G3 will count flux without drawing a single line.
+- **Applying Coulomb's law inside matter.** The law is for point
+  charges in vacuum; molecules' polarizability (G5's dielectrics)
+  modifies the field inside materials.
+
+## Cross-References
+
+- **[G1: Charge](/course/g1-charge/)**: the quantity the law acts on.
+- **[B5: Circular Motion](/course/b5-circular-motion/)**: the
+  centripetal role Coulomb's force plays in atoms.
+- **[G3: Gauss's Law](/course/g3-gausss-law/)**: the counting tool
+  the field makes possible.
+- **[Stage H: Magnetism and Maxwell](/hub/)**: the field concept
+  grown into four equations and light.
+
+---
+
+## G3 Gausss Law
+URL: https://physics.wyattau.com/course/g3-gausss-law/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage G", "url": "https://physics.wyattau.com/course/"},
+    {"name": "G3: Gauss's Law", "url": "https://physics.wyattau.com/course/g3-gausss-law/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what is electric flux? Does the
+field inside a charged conductor vanish, and why? What can Gauss's
+law compute directly, and what can it not? Failure to answer is the
+signal to read closely.
+
+**The Defect.** Gauss's law is quoted as $\oint \mathbf{E}\cdot
+d\mathbf{A} = Q_\text{enc}/\varepsilon_0$ and demonstrated on the
+sphere, after which it is forgotten. Two defects hide in that
+shrunken treatment. The flux concept, a *counting* of field lines
+through a surface, is skipped, so the law reads as integral-form
+ritual rather than the statement it is: charge is where field lines
+begin or end, so any closed surface counts exactly the charge inside,
+whatever the geometry. And the law's limits are unstated: it always
+holds, but it yields an explicit field only when symmetry makes
+$\mathbf{E}$ constant over a chosen surface, which is why spheres,
+wires, and sheets get one-line answers and a dumbbell gets an
+integral.
+
+**The One-Line Reveal.** Field lines begin on positive charge and end
+on negative charge, so the flux through any closed surface equals the
+enclosed charge divided by $\varepsilon_0$: move the charge inside
+the surface and the flux never changes, which is why the law is a
+counting tool rather than a force formula.
+
+**History.** The theorem appeared in Joseph-Louis Lagrange's 1773
+memoir on gravitational attraction and again in Carl Friedrich
+Gauss's work on the potential theory of gravitating bodies (published
+1813 and 1840), always for gravity before electricity: Newton's shell
+theorem of D1 is the same statement for the $1/r^2$ force. Faraday's
+experimental bent made flux central: he thought in tubes of force
+carrying fixed "tension," and counted them crossing surfaces; James
+Clerk Maxwell translated the tubes into the integral that carries
+Gauss's name and gave it the fourth slot in his electromagnetic set.
+The practical descendants are everywhere: coaxial cable impedance,
+particle accelerator beam pipes, electrostatic precipitators, and the
+Faraday cage that shields every microwave door and cable shield.
+
+## 1. Flux, and the Counting Statement
+
+The flux of a field through a surface is the surface integral of its
+normal component:
+
+$$
+\Phi_E = \oint_S \mathbf{E} \cdot d\mathbf{A}
+$$
+
+Picture field lines: flux is proportional to the number of lines
+piercing the surface, counting signs. Since lines begin on positive
+charge and end on negative charge, a closed surface's net line count
+is decided entirely by the charge it encloses:
+
+$$
+\oint_S \mathbf{E} \cdot d\mathbf{A} = \frac{Q_\text{enc}}{\varepsilon_0}
+$$
+
+with $\varepsilon_0 = 8.85\times10^{-12}\,\text{F/m}$ the permittivity
+of vacuum. The law is exact for any surface, any charge arrangement,
+static or moving; what it does not do, alone, is hand you
+$\mathbf{E}$ at a point. It hands you the *total* piercing, and only
+symmetry converts the total into the local value.
+
+## 2. The Three Canonical Fields
+
+**Sphere or point charge.** Symmetry: $\mathbf{E}$ is radial and
+constant on a sphere of radius $r$. Flux is $E \times 4\pi r^2$,
+so
+
+$$
+E = \frac{kQ}{r^2} = \frac{Q}{4\pi\varepsilon_0 r^2}
+$$
+
+outside any spherically symmetric charge: Coulomb's law, re-derived
+in three lines. Inside a *conducting* sphere, $\mathbf{E} = 0$
+everywhere, because any interior field would drive the free electrons
+until it vanished; the charge rides the surface.
+
+**Infinite line.** Cylindrical symmetry on a coaxial cylinder of
+length $L$: $E \times 2\pi r L = \lambda L/\varepsilon_0$, so
+
+$$
+E = \frac{\lambda}{2\pi\varepsilon_0 r}
+$$
+
+a $1/r$ falloff, slower than the point charge's $1/r^2$, which is why
+transmission-line fields reach further than a spark's.
+
+**Infinite sheet.** Planar symmetry on a pillbox straddling the
+sheet: $2EA = \sigma A/\varepsilon_0$, so
+
+$$
+E = \frac{\sigma}{2\varepsilon_0}
+$$
+
+constant: a uniform field that does not fade with distance, the
+reason parallel plates (G5) make clean capacitors and why the Earth's
+fair-weather field is roughly uniform near the ground.
+
+**Ponder (attempt the invariance).** A point charge sits inside a
+closed balloon, first at the centre, then squashed against the
+inner wall. Attempt to see why the total flux is unchanged, even
+though the local field on the near side is huge, and what the
+squashed case does to the *distribution* of flux.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Field lines begin on the charge and must leave the balloon, however
+it is deformed: a line that leaves eventually crosses the surface
+exactly once (counting signs), so the net count is fixed at
+$Q/\varepsilon_0$. At the centre the flux spreads evenly; against
+the wall, most of the flux exits through the nearby patch at high
+density while the far side carries little: the *total* is invariant,
+the distribution moves. That invariance is why the law is a counting
+statement about topology (lines start and end on charge) rather than
+a formula about geometry.
+
+</div>
+</details>
+
+**Ponder (attempt the cage).** A car is struck by lightning and its
+occupants survive. Attempt the physics: why does the field inside
+the metal body vanish, what does the charge do, and why do bicycle
+frames and trees not offer the same protection?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The strike dumps charge on the car's skin; free electrons rearrange
+until the field *inside* the conductor is zero (Gauss plus conductor
+equilibrium), and the current flows around the exterior to ground.
+The occupants sit in a field-free cavity: a Faraday cage, named for
+Faraday's 1836 room-sized demonstration with an electrified foil
+cube he sat inside. A bicycle's narrow tube offers less surrounding
+metal and no enclosed cavity; a tree is a poor conductor that
+explodes as sap boils. The rule is enclosure by conductor, which is
+why the advice is "get into a car" and not "stand near one."
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the flux through a sphere of radius $20\,\text{cm}$
+   enclosing $+3\,\mu\text{C}$, and the flux through a cube enclosing
+   the same charge.
+2. Derive the field of an infinite line charge from Gauss's law, and
+   compute $E$ at $2\,\text{cm}$ from a line carrying $\lambda = 2\times
+   10^{-7}\,\text{C/m}$.
+3. A uniformly charged insulating sphere of radius $R$ carries total
+   $Q$. State $E$ inside and outside, and where the maximum sits.
+4. State why the field inside a conductor in electrostatic
+   equilibrium is zero, and what that implies for where the charge
+   lives.
+5. Trap: "Gauss's law fails for a dipole because there is no
+   symmetry." Decide what is wrong in that sentence.
+6. Compute Earth's net charge if its fair-weather surface field is
+   $E = 130\,\text{V/m}$ at $R = 6.37\times10^6\,\text{m}$.
+7. Decide why parallel plates with $\pm\sigma$ have field
+   $\sigma/\varepsilon_0$ between them and zero outside, using
+   superposition on Gauss's sheet result.
+8. Synthesise with D1 and G2: state what Newton's shell theorem and
+   Gauss's law share, and what the field concept adds between them.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\Phi = Q/\varepsilon_0 = 3\times10^{-6}/8.85\times10^{-12}
+\approx 3.4\times10^5\,\text{N}\,\text{m}^2/\text{C}$, identical for
+the cube: the flux counts enclosed charge and nothing else, the
+chapter's whole thesis. **2.** Cylinder of length $L$: $E(2\pi rL) =
+\lambda L/\varepsilon_0$ gives $E = \lambda/2\pi\varepsilon_0 r$;
+at $r = 0.02$: $2\times10^{-7}/(2\pi \times 8.85\times10^{-12}
+\times 0.02) \approx 1.8\times10^5\,\text{N/C}$.
+**3.** Outside $E = kQ/r^2$; inside $E = kQr/R^3$, growing linearly
+from the centre; the maximum sits exactly at the surface, $kQ/R^2$.
+**4.** Any interior field would push free electrons, so equilibrium
+is reached only when it vanishes; the charge then sits entirely on
+the surface, which is where the electrons collect without force.
+**5.** The law never fails; what fails is the *derivation of an
+explicit field* from it, since a dipole's field lacks the symmetry
+to make the integral solvable. The law still holds, flux is still
+$Q_\text{enc}/\varepsilon_0$ (zero for a dipole's closed surface):
+holding and solving are different properties. **6.** $Q =
+4\pi\varepsilon_0 R^2 E = R^2 E/k = (6.37\times10^6)^2 \times
+130/8.99\times10^9 \approx 5.9\times10^5\,\text{C}$, six hundred
+thousand coulombs on the whole planet, which the thunderstorms
+pump and the fair-weather leak drains. **7.** Each sheet alone has
+$\sigma/2\varepsilon_0$ on each side; between the plates the two
+fields point the same way and add to $\sigma/\varepsilon_0$, outside
+they oppose and cancel: superposition on top of the counting tool.
+**8.** Both are statements that a spherically symmetric $1/r^2$
+source acts as if its charge (or mass) were concentrated at the
+centre, with zero field inside a uniform shell; the field concept is
+what lets the same theorem be written as a surface integral and
+generalize beyond spheres to every geometry at all.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Coaxial Shield
+
+**Problem.** A coaxial cable has an inner wire of radius
+$a = 0.5\,\text{mm}$ carrying line charge $\lambda = 4\times
+10^{-9}\,\text{C/m}$ and an outer braided shield of radius
+$b = 3.0\,\text{mm}$ carrying $-\lambda$. Compute the field between
+them, the field outside the shield, and the field inside the inner
+wire's copper.
+
+**Solution.** Between $a < r < b$, a coaxial cylinder encloses the
+inner wire's charge only:
+
+$$
+E = \frac{\lambda}{2\pi\varepsilon_0 r} =
+\frac{4\times10^{-9}}{2\pi(8.85\times10^{-12})\,r}
+= \frac{71.9}{r}\,\text{N/C}\quad (r\ \text{in m})
+$$
+
+so at $1\,\text{mm}$ radius the field is about $7.2\times10^4\,
+\text{N/C}$. Outside the shield, any enclosing cylinder captures
+$\lambda - \lambda = 0$: the field is zero, the shield's interior
+charge and its own induced charge canceling exactly. Inside the solid
+inner wire, conductor equilibrium demands zero. The cable's whole
+design is Gauss's law: the signal lives in the annulus, the outside
+world sees nothing, and the shield that carries away interference is
+a counting statement made into hardware. $\blacksquare$
+
+## Common Pitfalls
+
+- **Expecting Gauss's law to solve everything.** It always holds and
+  rarely solves: without symmetry (constant $E$ over a simple
+  surface), the integral is a statement, not a computation.
+- **Enclosing charge that is not there.** The right-hand side counts
+  only charge *inside* the surface; a charge resting on the surface
+  is the boundary case that trick questions use.
+- **Assuming the field inside any charged object is zero.** Zero
+  inside *conductors* at equilibrium; inside a uniformly charged
+  insulating sphere the field grows linearly, and the two cases are
+  distinguished by whether charge is free to move.
+- **Confusing flux with field.** Flux is field times area times
+  alignment, a count through a surface; the field at a point is the
+  local arrow, and the law relates the integral of one to the charge
+  of the other.
+
+## Cross-References
+
+- **[G2: Coulomb's Law](/course/g2-coulombs-law/)**: the law Gauss
+  re-derives for spheres.
+- **[D1: Apple and Moon](/course/d1-apple-and-moon/)**: the shell
+  theorem, Gauss's gravitational ancestor.
+- **[G5: Capacitors](/course/g5-capacitors-and-dielectrics/)**: the
+  parallel-plate field this chapter built.
+- **[Stage H: Magnetism and Maxwell](/hub/)**: the first of the four
+  equations, with the magnetic analogue to come.
+
+---
+
+## G4 Potential And Energy
+URL: https://physics.wyattau.com/course/g4-potential-and-energy/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage G", "url": "https://physics.wyattau.com/course/"},
+    {"name": "G4: Potential", "url": "https://physics.wyattau.com/course/g4-potential-and-energy/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what is voltage, physically? Does
+it cost work to move a charge along an equipotential? How much energy
+does one electron gain crossing a $500\,\text{V}$ gap? Failure to
+answer is the signal to read closely.
+
+**The Defect.** Voltage arrives in daily life ("a nine-volt battery")
+without a definition, and students read it as a substance or a
+pressure. The physics: potential is **energy per unit charge**, a
+scalar field from which the vector field is recovered by a gradient,
+exactly C3's potential-energy-to-force relationship wearing electric
+clothes. Skipping the derivation hides three payoffs: the energy of
+assembling charges (which G5's capacitors will store and discharge),
+the electron-volt as the working currency of the quantum stages, and
+the rule that equipotentials cross field lines everywhere.
+
+**The One-Line Reveal.** A charge's potential energy in a field is
+$U = qV$ with $V = kQ/r$ for a point source: the field
+$\mathbf{E}$ points down the potential's slope, $E = -dV/dx$, so the
+whole vector field is the gradient of one scalar, and moving along
+an equipotential costs nothing.
+
+**History.** The concept descends from C3's potential function:
+Lagrange's gravitational device (1788) and George Green's 1828 essay,
+which named the potential function and derived much of its theory
+for electricity before anyone read it. The unit honours Alessandro
+Volta, whose 1800 pile, a stack of zinc and copper discs separated
+by brine-soaked card, delivered the first steady current and settled
+the Galvani controversy: "animal electricity" was metal electricity,
+and the battery was born as a side effect. Potential difference
+("voltage") entered engineering vocabulary through the nineteenth
+century's telegraph and lighting wars, and the electron-volt became
+particle physics' native currency once Millikan's charge made it a
+fixed quantity of energy.
+
+## 1. Potential Energy and Potential
+
+For two point charges, the work needed to bring $q_2$ from infinity
+to radius $r$ of $q_1$ is
+
+$$
+U = k\frac{q_1 q_2}{r}
+$$
+
+zero at infinity, positive for like charges (they had to be pushed
+together), negative for unlike (they did work on the assembler). The
+**potential** at a point is this energy per unit test charge:
+
+$$
+V = \frac{U}{q_\text{test}} = k\frac{Q}{r}
+$$
+
+a scalar, in volts, with one volt meaning one joule per coulomb.
+Because it is energy-per-charge, $V$ is a **state function**: the
+work moving a charge between two points is $q\,\Delta V$,
+path-independent, however twisted the route. Superposition is scalar
+addition, no components, which makes potential arithmetic lighter
+than field arithmetic, and G3's flux versus G4's gradient gives the
+two roads between charge and field.
+
+## 2. Equipotentials and the Gradient Rule
+
+Surfaces of equal $V$ are **equipotentials**: a sphere around a point
+charge, parallel planes between plates. Moving a charge along one
+costs no work ($\Delta V = 0$, so $W = 0$), which forces the field
+to be perpendicular to them at every point: any parallel component
+would do work along the surface. The local rule connecting the two
+fields:
+
+$$
+E_x = -\frac{dV}{dx}
+$$
+
+the field points down the potential's steepest slope, C3's
+$F = -dU/dx$ divided by charge. Field lines cross equipotentials at
+right angles, and a voltage map *is* the field: potential differences
+can be measured with a voltmeter (which draws no current), while
+fields must be inferred, so the scalar bookkeeping is also the
+practical one.
+
+**Ponder (attempt the assembly).** Attempt to compute the energy
+needed to assemble three charges: $+q$ at $(0,0)$, $-q$ at
+$(d,0)$, $+q$ at $(0,d)$. Sum the three pairs, sign each term, and
+decide where the energy went or came from.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Pairs: $(1,2)$ opposite, $U_{12} = -kq^2/d$; $(1,3)$ like at
+$\sqrt{2}\,d$, $U_{13} = +kq^2/\sqrt{2}d$; $(2,3)$ opposite at
+$\sqrt{2}\,d$, $U_{23} = -kq^2/\sqrt{2}d$. The last two cancel and
+the total is $-kq^2/d$: negative, so the assembly *released* energy.
+The bookkeeping rule: sum every pair once, sign by the product, and
+the total is the configuration's stored energy, energy the charges
+would spend flying apart if released. G5's capacitor and every
+battery's chemistry are bookkeeping of this kind, made macroscopic.
+
+</div>
+</details>
+
+**Ponder (attempt the voltmeter).** Attempt to explain why a
+voltmeter can map a field without disturbing it, while any attempt to
+measure the field directly requires inserting a charge that changes
+the configuration, and decide what this buys experimental physics.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+An ideal voltmeter draws no current: it reads potential difference
+between two points, a scalar that exists whether or not anything
+samples it, and high-impedance meters disturb the circuit
+negligibly. Measuring $\mathbf{E}$ directly needs a test charge,
+which brings its own field, moves the sources it is probing, and
+falsifies the reading. The scalars' advantage is practical: map $V$
+over a surface, differentiate, and the full vector field follows,
+measured without perturbation. Every oscilloscope and potentiometric
+sensor inherits this argument, and it is why G2's "small enough test
+charge" caveat vanishes in the potential language.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the potential $1.0\,\text{cm}$ from a $+5\,\text{nC}$
+   point charge, and the potential energy of an electron there.
+2. Two charges $+3\,\mu\text{C}$ and $-1\,\mu\text{C}$ sit $4\,\text{cm}$
+   apart. Compute the pair's potential energy, and state who did the
+   work as they were brought together.
+3. Derive $E_x = -dV/dx$ from the work-energy relation for a test
+   charge moved through $dx$.
+4. A battery moves $200\,\text{C}$ of charge through $12\,\text{V}$.
+   Compute the energy delivered, and the power if it takes $10\,\text{s}$.
+5. Trap: "a high-voltage line is more dangerous than a car battery
+   because $500{,}000\,\text{V}$ beats $12\,\text{V}$." Decide what
+   the comparison ignores.
+6. Compute the electron-volt in joules, and the energy an electron
+   gains crossing a TV's $25\,\text{kV}$ tube potential.
+7. State why equipotentials and field lines cross at right angles,
+   and what a violation would permit.
+8. Synthesise with C2 and C3: state the electric potential's
+   relation to C3's potential energy diagrams, and what the
+   $E = -dV/dx$ rule shares with the force-slope rule.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $V = 8.99\times10^9 \times 5\times10^{-9}/0.01 = 4.5\times
+10^3\,\text{V}$; the electron's potential energy is $qV = -1.602
+\times10^{-19} \times 4500 \approx -7.2\times10^{-16}\,\text{J}$,
+negative because it is bound: it would *gain* kinetic energy falling
+inward. **2.** $U = -8.99\times10^9 (3\times10^{-6})(10^{-6})/0.04
+\approx -0.67\,\text{J}$; the charges attracted each other, so the
+field did the work and the pair released $0.67\,\text{J}$ (as
+kinetic energy, then heat) as they came together.
+**3.** $W = q\,\Delta V$ for motion along $x$, and $W = F_x\,dx$:
+$F_x\,dx = -q\,dV$, so $E_x = F_x/q = -dV/dx$: the force is the
+charge-weighted downhill slope. **4.** $E = qV = 200 \times 12 =
+2400\,\text{J}$; $P = 2400/10 = 240\,\text{W}$. **5.** Voltage is
+energy per charge; danger is energy *delivered* (current through the
+body times time). A car battery's $12\,\text{V}$ cannot push
+dangerous current through dry skin, and a $500\,\text{kV}$ line at
+microamp leakage is a fence, not a hazard: the ratio that matters is
+energy to the tissue, and both voltage *and* available charge
+current set it. **6.** $1\,\text{eV} = e \times 1\,\text{V} =
+1.602\times10^{-19}\,\text{J}$; $25\,\text{keV} = 4.0\times10^{-15}\,
+\text{J}$, enough for a television's electron beam to paint
+phosphors. **7.** Motion along an equipotential has $\Delta V = 0$,
+so zero work: a field with a component along the surface would do
+work, contradiction. A crossing at an angle less than $90^\circ$
+would let charges slide "for free," which is exactly what conductors
+do at their surfaces until the geometry enforces the right angle.
+**8.** C3's $U(x)$ and its slopes became $V(x)$ and $E = -dV/dx$
+divided by charge: identical mathematics, different units. The
+electron volt is the natural currency because the energies of atoms
+are single electron-volts, which is why the quantum stages will
+never write a joule.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Accelerated Electron
+
+**Problem.** An electron is accelerated from rest through a potential
+difference of $500\,\text{V}$ in a vacuum tube. Compute its final
+kinetic energy in electron-volts and joules, its speed, and decide
+what the same arithmetic does for an X-ray tube at $25{,}000$ times
+the voltage.
+
+**Solution.** Energy gained: $K = e\Delta V = 500\,\text{eV}$:
+
+$$
+K = 500 \times 1.602\times10^{-19} = 8.01\times10^{-17}\,\text{J}
+$$
+
+Speed from $\tfrac{1}{2}m_ev^2 = K$:
+
+$$
+v = \sqrt{\frac{2K}{m_e}} = \sqrt{\frac{1.602\times10^{-16}}
+{9.11\times10^{-31}}} \approx 1.3\times10^7\,\text{m/s}
+$$
+
+about $4.4\%$ of light speed. At $25\,\text{kV}$ the same arithmetic
+gives $25\,\text{keV}$ and $v \approx 9.4\times10^7\,\text{m/s}$
+($31\%$ of $c$), fast enough that hitting a metal target converts
+the kinetic energy into X-rays: the tube's voltage *is* the photon
+energy budget, one electron-volt per volt, and the whole of Stage
+L's accelerators repeat this worked example at eleven more orders of
+magnitude. $\blacksquare$
+
+## Common Pitfalls
+
+- **Reading voltage as energy.** Voltage is energy per charge; the
+  energy a charge carries is $qV$, and the same voltage means
+  different energy for different charges.
+- **Confusing potential with potential energy.** $V$ belongs to the
+  point in space; $U = qV$ belongs to a charge at that point, and
+  the sign of $q$ decides the sign of $U$.
+- **Adding potential like a vector.** It is a scalar: add signed
+  numbers, with no components, which is why G4's bookkeeping beats
+  G2's for complex distributions.
+- **Believing the zero of potential is physical.** Only differences
+  matter; "ground" is a chosen reference, and the same physics comes
+  from any constant shift, exactly C3's potential-zero freedom.
+
+## Cross-References
+
+- **[C3: Potential Energy Diagrams](/course/c3-potential-energy-diagrams/)**:
+  the slope rule this chapter divides by charge.
+- **[G2: Coulomb's Law](/course/g2-coulombs-law/)**: the vector
+  field the gradient recovers.
+- **[G5: Capacitors and Dielectrics](/course/g5-capacitors-and-dielectrics/)**:
+  where stored potential energy becomes a component.
+- **[Stage K: Quantum Foundations](/hub/)**: the electron-volt as
+  the native unit of atomic energies.
+
+---
+
+## G5 Capacitors And Dielectrics
+URL: https://physics.wyattau.com/course/g5-capacitors-and-dielectrics/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage G", "url": "https://physics.wyattau.com/course/"},
+    {"name": "G5: Capacitors", "url": "https://physics.wyattau.com/course/g5-capacitors-and-dielectrics/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what does a capacitor store,
+charge or energy or both? Does inserting an insulator between the
+plates strengthen or weaken the field? Where does the stored energy
+*live*? Failure to answer is the signal to read closely.
+
+**The Defect.** Capacitance is taught as $C = Q/V$ with the plate
+formula attached, and three ideas are skipped. The $Q/V$ ratio is a
+*geometric* property: doubling the charge doubles the voltage and
+leaves $C$ alone, so capacitance says nothing about how full the
+component is, only how big its vessel is. The energy is stored in the
+**field**, not in a pile of charge: the density $\tfrac{1}{2}
+\varepsilon_0 E^2$ localises the energy in the space between plates,
+the statement Maxwell's field energy density generalises to all of
+electromagnetism. And dielectrics weaken the field *inside* while
+raising capacitance, the two facts students most often get backward.
+
+**The One-Line Reveal.** A capacitor is a geometry, $C = \varepsilon_0
+A/d$ for parallel plates; it stores energy in the field between its
+plates with density $\tfrac{1}{2}\varepsilon_0 E^2$, and an inserted
+dielectric polarizes, cancels part of the field, and raises $C$ by
+the factor $\kappa$: more capacity for the same voltage.
+
+**History.** In January 1746, Pieter van Musschenbroek of Leyden
+wrote Europe's most famous shock letter: holding a water-filled jar
+charged by a friction machine, he took the discharge through his own
+arms and reported that it "knocked the knife from my hand" and made
+his whole body convulse, "a new but terrible experiment." Ewald Georg
+von Kleist had found the effect a year earlier, and the Leyden jar
+became electricity's first capacitor and favourite parlour
+demonstration, discharging through chained officers for Louis XV's
+court. Benjamin Franklin named the device's parts and improved the
+plates; Michael Faraday's 1837 experiments with insulators between
+plates established that different materials change the capacitance
+by different factors, coined *dielectric*, and gave his name to the
+constant that scales it. Maxwell's field theory later located the
+stored energy in the dielectric's strained field, not in the plates'
+surfaces, which is the modern answer to where the joules live.
+
+## 1. Capacitance: Geometry, Not Amount
+
+Any pair of conductors holds charge with a voltage, and their ratio
+is the capacitance:
+
+$$
+C = \frac{Q}{V}
+$$
+
+measured in farads ($1\,\text{F} = 1\,\text{C/V}$). For parallel
+plates of area $A$ separated by $d$, G3's sheet field gives $V = Ed
+= \sigma d/\varepsilon_0$, so
+
+$$
+C = \frac{\varepsilon_0 A}{d}
+$$
+
+pure geometry: bigger plates, thinner gaps, more capacitance. Real
+values are small (a square centimetre at a millimetre is about
+$0.9\,\text{pF}$), which is why practical capacitors roll meters of
+foil into tiny cans, use high-$\kappa$ dielectrics, and etch
+nanometre gaps.
+
+## 2. Energy, and Where It Lives
+
+Charging a capacitor through a potential difference takes work,
+integrated as the voltage climbs:
+
+$$
+U = \tfrac{1}{2}CV^2 = \tfrac{1}{2}QV = \tfrac{1}{2}\frac{Q^2}{C}
+$$
+
+The three forms agree, and substituting the plate geometry shows the
+energy sitting in the field:
+
+$$
+U = \tfrac{1}{2}\varepsilon_0 E^2 \times (Ad)
+$$
+
+energy density $u = \tfrac{1}{2}\varepsilon_0 E^2$: the joules live
+in the vacuum between the plates, not on the metal. This is the
+first appearance of field energy, and Stage H's electromagnetic
+waves carry exactly this density through empty space at light speed.
+
+## 3. Dielectrics: Polarization Raises the Capacity
+
+Insert an insulator between the plates and its molecules polarize
+(G1's mechanism at scale): induced surface charge partially cancels
+the field inside,
+
+$$
+E_\text{dielectric} = \frac{E_0}{\kappa}, \qquad C' = \kappa C
+$$
+
+with $\kappa$ the dielectric constant (vacuum $1$, paper about $3$,
+water about $80$, ceramic titanates into the thousands). At fixed
+voltage the charge stored rises by $\kappa$; at fixed charge the
+voltage drops by $\kappa$. The same physics raises every real
+capacitor above its vacuum value and sets the breakdown limit: too
+much field and the dielectric conducts, which is why capacitor
+voltage ratings are stamped on the can.
+
+**Ponder (attempt the jar).** Musschenbroek had charged wires before,
+without terror. Attempt to explain what the jar added: why does
+charge spread across glass-water surfaces hold a jolt that a bare
+wire leaks instantly, and what design lesson did the jar hand to
+every capacitor since?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The jar was two conductors (water inside, hand outside) separated by
+an insulator (the glass): charge on one conductor attracts opposite
+charge on the other, and the dielectric holds them apart at
+nanometre-scale effort, storing the separation. A bare wire has no
+second conductor to face, no capacitance worth the name, and leaks
+or sparks away. The design lesson is the geometry lesson: separate
+conductors closely by an insulator and the capacity climbs as the
+gap shrinks, the formula this chapter's plates obey and every
+ceramic chip implements.
+
+</div>
+</details>
+
+**Ponder (attempt the violence).** A $200\,\mu\text{F}$ flash
+capacitor at $300\,\text{V}$ stores about $9\,\text{J}$, and its
+discharge can weld a screwdriver tip. Attempt the comparison with a
+$9\,\text{V}$ battery delivering the same energy over its shelf
+life, and decide what makes the capacitor's delivery violent and
+the battery's tame.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Same energy, different rate. The capacitor's discharge is limited
+only by the circuit's resistance (milliohms in a short), so
+$9\,\text{J}$ can leave in microseconds at megawatt peak power; the
+battery's chemistry limits current, stretching the same energy over
+hours. Energy density matters less than *power density*: the
+capacitor is a sprinter, the battery a marathoner, and applications
+(cameras, defibrillators, fusion triggers) choose by the shape of
+the delivery curve, not the joule count.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. A parallel-plate capacitor has $A = 25\,\text{cm}^2$, $d =
+   0.50\,\text{mm}$, vacuum gap. Compute $C$, and the charge at
+   $100\,\text{V}$.
+2. Compute the stored energy for the same capacitor at $100\,\text{V}$,
+   and the field energy density between the plates.
+3. A dielectric with $\kappa = 5$ fills the gap at fixed $100\,\text{V}$.
+   Compute the new charge, field inside, and stored energy.
+4. Derive $C = \varepsilon_0 A/d$ from G3's sheet field, and state
+   which two geometry changes raise $C$ and why engineers rarely
+   use the second.
+5. Trap: "capacitance measures how much charge a capacitor holds."
+   Decide the error and what $C$ actually measures.
+6. Three capacitors $C_1 = 2\,\mu\text{F}$, $C_2 = 3\,\mu\text{F}$,
+   $C_3 = 6\,\mu\text{F}$: compute the equivalent capacitance in
+   parallel and in series, and state the rule each obeys.
+7. A DRAM cell stores a bit on a $25\,\text{fF}$ capacitor charged
+   to $0.4\,\text{V}$. Compute the stored charge and the electron
+   count, and why the bit still needs refreshing.
+8. Synthesise with G1 and F3: state what a dielectric's polarization
+   shares with G1's comb-and-water mechanism, and what makes the
+   capacitor's stored energy a *field* quantity like F3's
+   distributed molecular energy rather than a surface pile.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $C = 8.85\times10^{-12} \times 2.5\times10^{-3}/5\times
+10^{-4} \approx 4.4\times10^{-11}\,\text{F} = 44\,\text{pF}$;
+charge $Q = CV = 4.4\,\text{nC}$. **2.** $U = \tfrac{1}{2}CV^2 =
+\tfrac{1}{2}(4.4\times10^{-11})(10^4) \approx 2.2\times10^{-7}\,
+\text{J}$; density $u = U/(Ad) = 2.2\times10^{-7}/(1.25\times
+10^{-6}) \approx 0.18\,\text{J/m}^3$, which equals
+$\tfrac{1}{2}\varepsilon_0 E^2$ with $E = 2\times10^5\,\text{V/m}$.
+**3.** $\kappa = 5$: charge rises to $22\,\text{nC}$, the field
+inside drops to $4\times10^4\,\text{V/m}$ (polarization cancels four
+fifths), and the energy rises to $1.1\,\mu\text{J}$: more stored at
+the same voltage, a weaker field to hold it. **4.** $V = Ed$ with
+$E = \sigma/\varepsilon_0 = Q/\varepsilon_0 A$ gives $C = Q/V =
+\varepsilon_0 A/d$; wider area and thinner gap both raise $C$, but
+thin gaps fail at lower voltage (breakdown field is fixed), so real
+devices trade gap thickness against the rating stamp. **5.** $C$
+measures capacity per volt, a geometric property; the charge held is
+$Q = CV$, which depends on the voltage as well. A "bigger capacitor"
+means a bigger ratio, not a fuller one. **6.** Parallel: sum,
+$11\,\mu\text{F}$ (same $V$, charges add). Series: reciprocal sum,
+$1/C = 1/2 + 1/3 + 1/6 = 1$, so $C = 1\,\mu\text{F}$ (same $Q$,
+voltages add): the mirror image of resistor arithmetic.
+**7.** $Q = CV = 25\times10^{-15} \times 0.4 = 1.0\times10^{-14}\,
+\text{C}$, about $6\times10^4$ electrons; leakage through the
+dielectric drains them in milliseconds, so the bit is rewritten
+thousands of times a second: dynamic memory is a capacitor's
+imperfection industrialised. **8.** Both mechanisms are induced
+dipoles aligning against a field: G1's stream bends because water
+polarizes, and the dielectric's surface charge exists for the same
+reason. The energy is a field quantity because it is stored in the
+space between conductors, distributed as $\tfrac{1}{2}\varepsilon_0
+E^2$, exactly as F3's thermal energy is distributed over molecules
+rather than pooled at a wall: energy lives in the medium, and the
+medium is the field.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Camera Flash
+
+**Problem.** A camera flash charges a $200\,\mu\text{F}$ capacitor to
+$300\,\text{V}$ and dumps it through a xenon tube in $1\,\text{ms}$.
+Compute the stored energy, the peak power, and the peak current if
+the discharge averages $25\,\text{A}$. Decide why the photographer's
+battery alone could not do this.
+
+**Solution.** Stored energy:
+
+$$
+U = \tfrac{1}{2}CV^2 = \tfrac{1}{2}(2.00\times10^{-4})(300)^2
+= 9.0\,\text{J}
+$$
+
+Delivered in $1\,\text{ms}$, the average power is
+
+$$
+P = \frac{9.0}{1.0\times10^{-3}} = 9.0\,\text{kW}
+$$
+
+with peak currents of tens of amperes through the tube. The
+battery's cells cannot source $9\,\text{kW}$ (their chemistry and
+internal resistance cap current well below that), so the circuit
+charges the capacitor slowly over seconds (a few watts from the
+battery) and spends the energy violently in a millisecond: the flash
+is a power amplifier built from the capacitor's sprint. Every strobe,
+defibrillator, and fusion-laser bank runs the same trick, and the
+voltage rating stamped on the can is the dielectric's plea not to be
+the failure point. $\blacksquare$
+
+## Common Pitfalls
+
+- **Reading $C$ as a measure of charge held.** It is charge per
+  volt, set by geometry and dielectric; the charge held also needs
+  the voltage.
+- **Assuming dielectrics strengthen fields.** Polarization opposes
+  the applied field: $E$ drops by $\kappa$, the voltage at fixed
+  charge drops, and the capacitance rises.
+- **Storing the energy "on the plates."** The joules sit in the
+  field between the conductors, and the density formula is what
+  Stage H's waves carry through vacuum.
+- **Ignoring the breakdown rating.** Dielectrics conduct above a
+  threshold field; exceeding the stamp destroys the component, and
+  thin gaps are the first casualties.
+
+## Cross-References
+
+- **[G1: Charge](/course/g1-charge/)**: the polarization that makes
+  dielectrics work.
+- **[G3: Gauss's Law](/course/g3-gausss-law/)**: the sheet field the
+  plate formula stands on.
+- **[G4: Potential](/course/g4-potential-and-energy/)**: the energy
+  bookkeeping this component implements.
+- **[Stage H: Magnetism and Maxwell](/hub/)**: the displacement
+  current and the wave that carries this energy density away.
 
 ## Diagnostics
 
