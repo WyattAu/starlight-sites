@@ -417,3 +417,14 @@ hub reads 47 written of 78 (ec23a24f0).
 
 Course now: 47 of 78 (60%). Eight stages done (A-H).
 NEXT: Stage I - Optics, then J-O.
+
+## STAGE I SHIPPED (2026-11-30)
+
+All 5 chapters pushed: I1 reflection/refraction (58163fcb6), I2
+interference (06e92937b), I3 diffraction (ca4320bfe), I4
+polarisation (1e0475062), I5 lenses/mirrors (3002c12d6). Graph
+flipped, hub reads 52 written of 78 (f0718356e).
+
+Course now: 52 of 78 (67%). Nine stages done (A-I).
+NEXT: Stage J - Special Relativity (4 chapters), then K-Q? (K L M
+N O per graph).
