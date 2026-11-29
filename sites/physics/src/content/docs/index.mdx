@@ -1,9 +1,8 @@
 ---
-
 template: splash
 date: 2026-07-23T22:34:31+01:00
 title: "Physics"
-description: "This section covers physics concepts, definitions, and applications with worked examples and practice problems."
+description: "Two doors: a 78-chapter guided course from measurement to the research frontier, and an encyclopaedia of derivation-based reference tracks across the undergraduate canon."
 sources:
   - text: "Halliday, D., Resnick, R., & Walker, J. (2013). Fundamentals of Physics (10th ed.). Wiley."
   - text: "Serway, R. A., & Jewett, J. W. (2018). Physics for Scientists and Engineers (10th ed.). Cengage Learning."
@@ -11,97 +10,76 @@ sources:
   - text: "Griffiths, D. J. (2017). Introduction to Electrodynamics (4th ed.). Cambridge University Press."
   - text: "Griffiths, D. J., & Schroeter, D. F. (2018). Introduction to Quantum Mechanics (3rd ed.). Cambridge University Press."
 hero:
-  tagline: Undergraduate physics with derivations.
+  tagline: "Physics as a guided course, and a reference library with derivations."
   actions:
-    - text: Browse Notes
-      link: /intro/
+    - text: Start the Course
+      link: /course/
       icon: right-arrow
       variant: primary
+    - text: Browse the Library
+      link: /intro/
+      variant: secondary
 ---
 
-## Intuition
+import { Card, CardGrid } from '@astrojs/starlight/components';
 
-**The most fundamental science:** Physics describes the rules of the universe, from the smallest particles to the largest structures. It is the science of "why things work" at the deepest level, and it provides the foundation for all other sciences and engineering.
+## Choose your door
 
-**Why it matters:** Physics underpins all technology, understanding mechanics lets you build bridges, understanding electromagnetism lets you build computers, and understanding quantum mechanics lets you build lasers and semiconductors.
+This site holds two different things, and it matters which one you open.
 
-**The key insight:** Physics progresses by finding unifications, the more phenomena a single theory explains, the deeper our understanding. This drive for unification is what makes physics the most elegant of the sciences.
+<CardGrid>
+  <Card title="The Course: start here" icon="seti:doc">
+    One guided path, 78 chapters across 15 dependency stages, from
+    measurement and modelling to the research frontier. Every chapter
+    carries a defect in the standard presentation, an anchored history,
+    guided-discovery ponders, and an eight-item QC ladder, and every
+    dependency is machine-checked before a stage ships.
 
-## Why This Matters
+    **Begin at [Stage A: What Physics Asks](/course/a1-models-not-truths/).**
+  </Card>
+  <Card title="The Library: look things up" icon="seti:book">
+    Seven reference tracks arranged by subject: classical mechanics,
+    thermal physics, electromagnetism, optics and waves, modern physics,
+    and more. Every page carries full derivations, worked examples, and
+    common pitfalls. No required order; built for revision and lookup.
 
-Physics is the most fundamental natural science, it seeks to explain the behaviour of matter and energy through mathematical laws. These notes provide rigorous, derivation-based coverage of undergraduate physics, building from classical mechanics through quantum theory. Understanding these concepts is essential for careers in physics, engineering, and related fields. Physics trains you to think precisely about the natural world, to model complex systems with mathematical equations, and to test theories against experimental evidence.
+    **Enter at [the Introduction](/intro/).**
+  </Card>
+</CardGrid>
 
-## What You Will Find
+## Why a course on this site at all
 
-- **Classical Mechanics**: Newton's laws, Lagrangian and Hamiltonian mechanics, oscillations, and central forces. Classical mechanics describes all macroscopic motion through energy and momentum conservation. It is the foundation for engineering, astrophysics, and biomechanics.
-- **Electromagnetism**: Electrostatics, magnetostatics, Maxwell's equations, and electromagnetic radiation. Electromagnetism unifies electricity, magnetism, and light into a single force. It is the foundation for electronics, telecommunications, and optics.
-- **Quantum Mechanics**: Wave functions, operators, angular momentum, perturbation theory, and entanglement. Quantum mechanics governs physics at atomic and subatomic scales. It explains the periodic table, chemical bonding, and semiconductor behaviour.
-- **Thermal Physics**: Thermodynamics, statistical mechanics, and kinetic theory. Thermal physics connects microscopic particle behaviour to macroscopic observables like temperature and pressure. It explains phase transitions, heat engines, and the behaviour of gases.
-- **Optics**: Wave optics, interference, diffraction, and polarisation. Optics describes how light propagates and interacts with matter. Applications include lasers, holography, optical fibres, and imaging systems.
+Because the library's strengths are the course's weaknesses. A reference
+track lets you look up the work-energy theorem; it cannot tell you what
+you needed to read first. The course gives you the order and refuses to
+let a chapter assume anything you have not met: the dependency graph is
+machine-checked on every push, so skipping is a choice you cannot make
+by accident.
 
-## Tracks and prerequisites
+## The course's shape
 
-The tracks are ordered by dependency, not by interest. Classical mechanics
-needs calculus; electromagnetism needs vector calculus; thermal physics needs
-the first law and linear algebra; quantum mechanics needs all of the above.
-
-<div class="table-wrap">
-
-| Track | Needs first | Start here |
-| ----- | ----------- | ---------- |
-| Classical Mechanics | Calculus, vectors | [Newtonian Mechanics Review](/1-classical-mechanics/1_newtonian-mechanics-review/) |
-| Electromagnetism | Vector calculus | [Electromagnetism](/3-electromagnetism/) |
-| Optics and Waves | Oscillations, some EM | [Optics and Waves](/4-optics-and-waves/) |
-| Thermal Physics | Mechanics, linear algebra | [Thermodynamics and Statistical Mechanics](/2-thermal-physics/21_thermodynamics-and-statistical-mechanics/) |
-| Quantum Mechanics | Mechanics, EM, linear algebra | [Postulates of Quantum Mechanics](/5-quantum-mechanics/2_postulates-of-quantum-mechanics/) |
-| Solid State Physics | Quantum mechanics, EM | [Solid State Physics](/6-solid-state-physics/) |
-| Particle Physics and Cosmology | Quantum mechanics, relativity | [Particle Physics and Cosmology](/7-particle-physics-and-cosmology/) |
-
-</div>
-
-**Beyond the degree.** [Symplectic Structure and KAM
-Theory](/1-classical-mechanics/16_symplectic-structure-and-kam-theory/) is the
-research tier: it assumes the Lagrangian and Hamiltonian material and continues
-into integrable systems, the KAM theorem, Arnold diffusion and the open question
-of whether the solar system is actually stable. The wider research tier lives on
-the [mathematics
-site](https://mathematics.wyattau.com/hub/): spectral theory, stochastic
-calculus and SPDEs, representation theory, Ricci flow, and posterior asymptotics.
-
-## Cross-References
-
-- **[Introduction](/intro/)**: Start here for an overview of the notes and how to navigate them.
-- **[Study Hub](/hub/)**: The full table of contents, prerequisite map and the rigour ladder.
-- **[Classical Mechanics](/1-classical-mechanics/)**: Newtonian mechanics and conservation laws form the foundation of physics.
-- **[Quantum Mechanics](/5-quantum-mechanics/)**: Wave functions and operators describe physics at atomic scales.
-- **[How to Use These Notes](https://mathematics.wyattau.com/how-to-use/)**: The method these pages are built on.
+- **Stages A to B**: measurement, modelling, and Newton's laws, the
+  vocabulary and the first engine.
+- **Stages C to D**: momentum, energy, and gravitation, the two great
+  conservation-ledger chapters and their orbital payoff.
+- **Stages E to I**: oscillations, waves, fluids, heat, electromagnetism
+  through Maxwell's synthesis, and optics.
+- **Stages J to O**: relativity, quantum foundations, nuclei and
+  particles, statistical mechanics, condensed matter, and the open
+  problems at the frontier.
 
 ## Common Mistakes
 
-**Confusing units across physical domains:** Mixing CGS and SI units (e.g., Gauss vs Tesla for magnetic fields) gives wrong numerical answers. Always convert to a consistent unit system.
+**Reading the course like the library:** the course chapters are
+sequential; each QC ladder assumes the stages before it. Jumping to
+Maxwell without Stage C's energy ledger is how formulas start feeling
+like sorcery.
 
-**Forgetting that physics equations are only valid in certain regimes:** Newtonian mechanics fails at relativistic speeds; classical electromagnetism fails at quantum scales. Check assumptions before applying formulas.
+**Skipping the QC ladders:** the ponders are the reading comprehension
+and the ladders are the test. A chapter read without its ladder is a
+chapter half-read.
 
-**Neglecting dimensional analysis:** Every valid physics equation must be dimensionally consistent. If units don't balance, the equation is wrong or misapplied.
-
-## How to Study Physics
-
-Physics is not read, it is practised. The order that works:
-
-1. **Read the derivation, not the result.** Every page here derives what it
-   states. If you skip to the formula you are learning the formula's history
-   rather than its reason, and you will not be able to rederive it when the
-   problem is unfamiliar.
-2. **Check units before you check answers.** Dimensional analysis catches most
-   errors in seconds and costs nothing. If the units do not balance, stop.
-3. **Do the worked examples with the solution covered.** The point is to find
-   where you stall, not to confirm that you can follow along.
-4. **Use the recall prompts.** Each flagship page opens with questions to
-   answer from memory *before* reading. Retrieval practice is stronger than
-   re-reading, and the failure to recall is the signal that you should read
-   that section rather than skim it.
-5. **Come back at increasing intervals.** Spacing is what converts reading
-   into knowledge.
-
-The mistakes section above is drawn from what students actually get wrong, and
-is worth reading once before starting a track.
+**Trusting the slogan versions:** every chapter opens with the defect in
+the standard presentation. The familiar sentence ("energy is conserved",
+"nothing travels faster than light") is usually where the imprecision
+lives.
