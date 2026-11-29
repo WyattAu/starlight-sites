@@ -41,6 +41,17 @@ BLURBS = {
 }
 
 
+COURSE_DIR = ROOT / "sites" / "physics" / "src" / "content" / "docs" / "course"
+
+
+def slug_for(chapter_id):
+    """Map a chapter id (B1) to its content file slug (b1-kinematics)."""
+    prefix = chapter_id.lower() + "-"
+    for f in COURSE_DIR.glob(prefix + "*.md"):
+        return f.stem
+    return None
+
+
 def build_section(graph):
     chapters = graph["chapters"]
     stages = graph["stages"]
@@ -67,8 +78,12 @@ def build_section(graph):
         lines.append(f"**Stage {s['id']}: {s['title']}** ({len(chs)} chapters, {BLURBS[s['id']]})")
         lines.append("")
         for c in chs:
-            status = "written" if c["status"] == "written" else "queued"
-            lines.append(f"- {c['title']} *({status})*")
+            if c["status"] == "written":
+                slug = slug_for(c["id"])
+                if slug:
+                    lines.append(f"- [{c['title']}](/course/{slug}/) *(written)*")
+                    continue
+            lines.append(f"- {c['title']} *(queued)*")
         lines.append("")
     lines.append("**Where to study now:** the reference tracks above are the")
     lines.append("existing library, every page carrying full derivations, worked")

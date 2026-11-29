@@ -83,126 +83,126 @@ reference notes you can read today.
 
 **Stage A: Measurement and Modelling** (5 chapters, models, units, orders of magnitude: what physics asks before it answers)
 
-- What physics asks: models, not truths *(written)*
-- Units, dimensions, and dimensional analysis *(written)*
-- Uncertainty: every measurement is a range *(written)*
-- Estimation: the Fermi method *(written)*
-- Vectors and coordinate freedom *(written)*
+- [What physics asks: models, not truths](/course/a1-models-not-truths/) *(written)*
+- [Units, dimensions, and dimensional analysis](/course/a2-units-and-dimensions/) *(written)*
+- [Uncertainty: every measurement is a range](/course/a3-uncertainty/) *(written)*
+- [Estimation: the Fermi method](/course/a4-fermi-estimation/) *(written)*
+- [Vectors and coordinate freedom](/course/a5-vectors-and-coordinate-freedom/) *(written)*
 
 **Stage B: Motion and Force** (7 chapters, kinematics becomes vector mechanics; Newton's laws as the first engine)
 
-- Kinematics: describing motion before explaining it *(written)*
-- Newton's three laws, constructed from experiments *(written)*
-- Force inventories and free-body diagrams *(written)*
-- Friction and the models of contact *(written)*
-- Circular motion and the fictitious forces *(written)*
-- Rotational kinematics and angular momentum *(written)*
-- Rotational dynamics, moment of inertia, and rolling *(written)*
+- [Kinematics: describing motion before explaining it](/course/b1-kinematics/) *(written)*
+- [Newton's three laws, constructed from experiments](/course/b2-newtons-three-laws/) *(written)*
+- [Force inventories and free-body diagrams](/course/b3-force-inventories/) *(written)*
+- [Friction and the models of contact](/course/b4-friction/) *(written)*
+- [Circular motion and the fictitious forces](/course/b5-circular-motion/) *(written)*
+- [Rotational kinematics and angular momentum](/course/b6-rotational-kinematics/) *(written)*
+- [Rotational dynamics, moment of inertia, and rolling](/course/b7-rotational-dynamics/) *(written)*
 
 **Stage C: Momentum and Energy** (5 chapters, momentum and energy: the first great conservation laws)
 
-- Momentum and its conservation, from collisions *(written)*
-- Work, energy, and the first great conserved quantity *(written)*
-- Potential energy diagrams: reading motion from a picture *(written)*
-- Collisions: elastic, inelastic, and what each conserves *(written)*
-- Angular momentum conservation: gyroscopes and stability *(written)*
+- [Momentum and its conservation, from collisions](/course/c1-momentum/) *(written)*
+- [Work, energy, and the first great conserved quantity](/course/c2-work-and-energy/) *(written)*
+- [Potential energy diagrams: reading motion from a picture](/course/c3-potential-energy-diagrams/) *(written)*
+- [Collisions: elastic, inelastic, and what each conserves](/course/c4-collisions/) *(written)*
+- [Angular momentum conservation: gyroscopes and stability](/course/c5-angular-momentum-conservation/) *(written)*
 
 **Stage D: Gravity and Orbits** (4 chapters, one law of gravitation: falling apples and Kepler's orbits unified)
 
-- The falling apple and the orbiting moon: one law *(written)*
-- Kepler's laws from Newton's *(written)*
-- Orbits: circles, ellipses, and escape *(written)*
-- Tides and the three-body problem's door *(written)*
+- [The falling apple and the orbiting moon: one law](/course/d1-apple-and-moon/) *(written)*
+- [Kepler's laws from Newton's](/course/d2-keplers-laws/) *(written)*
+- [Orbits: circles, ellipses, and escape](/course/d3-orbits-and-escape/) *(written)*
+- [Tides and the three-body problem's door](/course/d4-tides-and-three-bodies/) *(written)*
 
 **Stage E: Oscillations, Waves, and Fluids** (8 chapters, oscillations, waves, and fluids: the SHM engine and its travelling forms)
 
-- Oscillators: the harmonic model and its limits *(written)*
-- Damping and forcing: resonance *(written)*
-- Waves: the travelling disturbance *(written)*
-- Superposition, standing waves, and music *(written)*
-- The wave equation, derived *(written)*
-- Fluids at rest: pressure and buoyancy *(written)*
-- Fluids in motion: Bernoulli and flow *(written)*
-- The Doppler effect *(written)*
+- [Oscillators: the harmonic model and its limits](/course/e1-oscillators/) *(written)*
+- [Damping and forcing: resonance](/course/e2-damping-and-resonance/) *(written)*
+- [Waves: the travelling disturbance](/course/e3-waves/) *(written)*
+- [Superposition, standing waves, and music](/course/e4-superposition-and-music/) *(written)*
+- [The wave equation, derived](/course/e5-the-wave-equation/) *(written)*
+- [Fluids at rest: pressure and buoyancy](/course/e6-fluids-at-rest/) *(written)*
+- [Fluids in motion: Bernoulli and flow](/course/e7-fluids-in-motion/) *(written)*
+- [The Doppler effect](/course/e8-the-doppler-effect/) *(written)*
 
 **Stage F: Heat and Thermodynamics** (6 chapters, temperature, heat, entropy: the laws that forbid shortcuts)
 
-- Temperature, heat, and the zeroth laws *(written)*
-- The ideal gas: from experiments to a model *(written)*
-- Kinetic theory: bridging micro and macro *(written)*
-- The first law: energy conservation extended *(written)*
-- The second law: entropy and the arrow of time *(written)*
-- Heat engines and Carnot's bound *(written)*
+- [Temperature, heat, and the zeroth laws](/course/f1-temperature-and-heat/) *(written)*
+- [The ideal gas: from experiments to a model](/course/f2-the-ideal-gas/) *(written)*
+- [Kinetic theory: bridging micro and macro](/course/f3-kinetic-theory/) *(written)*
+- [The first law: energy conservation extended](/course/f4-the-first-law/) *(written)*
+- [The second law: entropy and the arrow of time](/course/f5-the-second-law/) *(written)*
+- [Heat engines and Carnot's bound](/course/f6-heat-engines/) *(written)*
 
 **Stage G: Electrostatics** (5 chapters, charge, field, potential: Gauss's law and the electrostatic machine)
 
-- Charge: the experimentally invented quantity *(written)*
-- Coulomb's law and the electric field *(written)*
-- Gauss's law: the counting tool *(written)*
-- Potential and energy in the field *(written)*
-- Capacitors and dielectrics *(written)*
+- [Charge: the experimentally invented quantity](/course/g1-charge/) *(written)*
+- [Coulomb's law and the electric field](/course/g2-coulombs-law/) *(written)*
+- [Gauss's law: the counting tool](/course/g3-gausss-law/) *(written)*
+- [Potential and energy in the field](/course/g4-potential-and-energy/) *(written)*
+- [Capacitors and dielectrics](/course/g5-capacitors-and-dielectrics/) *(written)*
 
 **Stage H: Magnetism and Maxwell's Synthesis** (7 chapters, currents, induction, and Maxwell's four equations: light itself derived)
 
-- Current and the magnetic interaction *(written)*
-- Ampere's law and magnetic fields *(written)*
-- Faraday's induction: changing fields make fields *(written)*
-- Maxwell's displacement current: the synthesis *(written)*
-- Light as an electromagnetic wave *(written)*
-- DC circuits: Kirchhoff's laws *(written)*
-- AC circuits and resonance *(written)*
+- [Current and the magnetic interaction](/course/h1-current-and-magnetism/) *(written)*
+- [Ampere's law and magnetic fields](/course/h2-amperes-law/) *(written)*
+- [Faraday's induction: changing fields make fields](/course/h3-faradays-induction/) *(written)*
+- [Maxwell's displacement current: the synthesis](/course/h4-maxwells-synthesis/) *(written)*
+- [Light as an electromagnetic wave](/course/h5-light-as-an-em-wave/) *(written)*
+- [DC circuits: Kirchhoff's laws](/course/h6-dc-circuits/) *(written)*
+- [AC circuits and resonance](/course/h7-ac-circuits-and-resonance/) *(written)*
 
 **Stage I: Optics** (5 chapters, interference and diffraction: the wave theory's victory over rays)
 
-- Reflection, refraction, and Fermat's principle *(written)*
-- Interference: Young's experiment *(written)*
-- Diffraction and resolution limits *(written)*
-- Polarisation: the transverse clue *(written)*
-- Lenses, mirrors, and image formation *(written)*
+- [Reflection, refraction, and Fermat's principle](/course/i1-reflection-refraction/) *(written)*
+- [Interference: Young's experiment](/course/i2-interference-youngs-experiment/) *(written)*
+- [Diffraction and resolution limits](/course/i3-diffraction-and-resolution/) *(written)*
+- [Polarisation: the transverse clue](/course/i4-polarisation-the-transverse-clue/) *(written)*
+- [Lenses, mirrors, and image formation](/course/i5-lenses-and-mirrors/) *(written)*
 
 **Stage J: Special Relativity** (4 chapters, the two postulates: time dilation, length contraction, one invariant speed)
 
-- The two postulates and what they cost *(written)*
-- Time dilation and length contraction *(written)*
-- Relativistic energy: E equals mc squared *(written)*
-- Spacetime diagrams and causality *(written)*
+- [The two postulates and what they cost](/course/j1-the-two-postulates/) *(written)*
+- [Time dilation and length contraction](/course/j2-time-dilation-and-length-contraction/) *(written)*
+- [Relativistic energy: E equals mc squared](/course/j3-relativistic-energy/) *(written)*
+- [Spacetime diagrams and causality](/course/j4-spacetime-diagrams-and-causality/) *(written)*
 
 **Stage K: Quantum Foundations** (5 chapters, quantisation, wave-particle duality, the uncertainty principle)
 
-- Blackbody radiation: the ultraviolet catastrophe *(written)*
-- The photoelectric effect: light as quanta *(written)*
-- Matter waves and the double slit *(written)*
-- The Schrodinger equation and probability amplitudes *(written)*
-- The uncertainty principle: not ignorance, structure *(written)*
+- [Blackbody radiation: the ultraviolet catastrophe](/course/k1-blackbody-radiation/) *(written)*
+- [The photoelectric effect: light as quanta](/course/k2-photoelectric-effect/) *(written)*
+- [Matter waves and the double slit](/course/k3-matter-waves-and-the-double-slit/) *(written)*
+- [The Schrodinger equation and probability amplitudes](/course/k4-the-schrodinger-equation/) *(written)*
+- [The uncertainty principle: not ignorance, structure](/course/k5-the-uncertainty-principle/) *(written)*
 
 **Stage L: Atoms, Nuclei, and Particles** (4 chapters, spectra, nuclei, and the particle zoo: what the atom is made of)
 
-- The hydrogen atom: spectra and quantisation *(written)*
-- Spin and the Pauli principle *(written)*
-- Nuclei: binding, decay, and half-lives *(written)*
-- Particles and the standard model's inventory *(written)*
+- [The hydrogen atom: spectra and quantisation](/course/l1-the-hydrogen-atom/) *(written)*
+- [Spin and the Pauli principle](/course/l2-spin-and-the-pauli-principle/) *(written)*
+- [Nuclei: binding, decay, and half-lives](/course/l3-nuclei-binding-decay-and-half-lives/) *(written)*
+- [Particles and the standard model's inventory](/course/l4-particles-and-the-standard-model/) *(written)*
 
 **Stage M: Statistical Mechanics** (5 chapters, Boltzmann's bridge: macroscopic thermodynamics from microscopic counting)
 
-- Counting states: microstates and multiplicity *(written)*
-- Boltzmann's entropy and temperature *(written)*
-- Partition functions: the counting machine *(written)*
-- Quantum statistics: bosons and fermions *(written)*
-- Phase transitions and the states of matter *(written)*
+- [Counting states: microstates and multiplicity](/course/m1-counting-states/) *(written)*
+- [Boltzmann's entropy and temperature](/course/m2-boltzmanns-entropy-and-temperature/) *(written)*
+- [Partition functions: the counting machine](/course/m3-partition-functions/) *(written)*
+- [Quantum statistics: bosons and fermions](/course/m4-quantum-statistics/) *(written)*
+- [Phase transitions and the states of matter](/course/m5-phase-transitions/) *(written)*
 
 **Stage N: Condensed Matter** (4 chapters, bands, phonons, and why solids differ from one another)
 
-- Bonds, bands, and why copper conducts *(written)*
-- Semiconductors and the band gap *(written)*
-- Magnetism in matter *(written)*
-- Superconductivity: the zero-resistance state *(written)*
+- [Bonds, bands, and why copper conducts](/course/n1-bonds-bands-and-why-copper-conducts/) *(written)*
+- [Semiconductors and the band gap](/course/n2-semiconductors-and-the-band-gap/) *(written)*
+- [Magnetism in matter](/course/n3-magnetism-in-matter/) *(written)*
+- [Superconductivity: the zero-resistance state](/course/n4-superconductivity/) *(written)*
 
 **Stage O: The Research Frontier** (4 chapters, the open problems: where the frontier currently sits)
 
-- General relativity: gravity as geometry *(written)*
-- Cosmology: the expanding universe *(written)*
-- Quantum field theory: fields as the substance *(written)*
-- Open problems: dark matter, dark energy, quantum gravity *(written)*
+- [General relativity: gravity as geometry](/course/o1-general-relativity/) *(written)*
+- [Cosmology: the expanding universe](/course/o2-cosmology/) *(written)*
+- [Quantum field theory: fields as the substance](/course/o3-quantum-field-theory/) *(written)*
+- [Open problems: dark matter, dark energy, quantum gravity](/course/o4-open-problems/) *(written)*
 
 **Where to study now:** the reference tracks above are the
 existing library, every page carrying full derivations, worked

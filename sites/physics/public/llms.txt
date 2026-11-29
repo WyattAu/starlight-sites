@@ -226,6 +226,7 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 - [I3 Diffraction And Resolution](https://physics.wyattau.com/course/i3-diffraction-and-resolution/)
 - [I4 Polarisation The Transverse Clue](https://physics.wyattau.com/course/i4-polarisation-the-transverse-clue/)
 - [I5 Lenses And Mirrors](https://physics.wyattau.com/course/i5-lenses-and-mirrors/)
+- [Index](https://physics.wyattau.com/course/)
 - [J1 The Two Postulates](https://physics.wyattau.com/course/j1-the-two-postulates/)
 - [J2 Time Dilation And Length Contraction](https://physics.wyattau.com/course/j2-time-dilation-and-length-contraction/)
 - [J3 Relativistic Energy](https://physics.wyattau.com/course/j3-relativistic-energy/)
