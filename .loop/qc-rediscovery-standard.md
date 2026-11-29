@@ -362,3 +362,13 @@ hub map reads 17 written of 78 (3d397c94b).
 
 Course now: A (5) + B (7) + C (5) = 17 written.
 NEXT: Stage D - Gravity and Orbits (4 chapters).
+
+## STAGE D SHIPPED (2026-11-29)
+
+All 4 chapters pushed: D1 apple/moon (9398f5adf), D2 Kepler
+(31373f4d5), D3 orbits/escape (5c5c9f720), D4 tides/three-body
+(485786cbc). Graph flipped, hub reads 21 written of 78 (87475245d).
+
+Course now: A(5) + B(7) + C(5) + D(4) = 21 written.
+NEXT: Stage E - 8 chapters (E1 oscillators ... E8 Doppler), per
+graph order E1-E5 then E6-E8.
