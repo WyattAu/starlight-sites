@@ -428,3 +428,13 @@ flipped, hub reads 52 written of 78 (f0718356e).
 Course now: 52 of 78 (67%). Nine stages done (A-I).
 NEXT: Stage J - Special Relativity (4 chapters), then K-Q? (K L M
 N O per graph).
+
+## STAGE J SHIPPED (2026-12-01)
+
+All 4 chapters pushed: J1 postulates (624b59185), J2 dilation
+(d2838b942), J3 E=mc2 (a5ef81aab), J4 spacetime/causality
+(1d75ef77a). Graph flipped, hub reads 56 written of 78
+(a55a9332e).
+
+Course now: 56 of 78 (72%). Ten stages done (A-J).
+NEXT: Stage K - Quantum Foundations, then L, M, N, O.
