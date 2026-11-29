@@ -40249,7 +40249,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-47 written so far: chapters ship stage by stage, each with full
+52 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -40330,11 +40330,11 @@ reference notes you can read today.
 
 **Stage I — Optics** (5 chapters, interference and diffraction: the wave theory's victory over rays)
 
-- Reflection, refraction, and Fermat's principle — *queued*
-- Interference: Young's experiment — *queued*
-- Diffraction and resolution limits — *queued*
-- Polarisation: the transverse clue — *queued*
-- Lenses, mirrors, and image formation — *queued*
+- Reflection, refraction, and Fermat's principle — *written*
+- Interference: Young's experiment — *written*
+- Diffraction and resolution limits — *written*
+- Polarisation: the transverse clue — *written*
+- Lenses, mirrors, and image formation — *written*
 
 **Stage J — Special Relativity** (4 chapters, the two postulates: time dilation, length contraction, one invariant speed)
 
@@ -56289,6 +56289,1262 @@ which is why every receiver starts with one.
   transformer's law, and AC's reason to exist.
 - **[Stage I: Optics](/hub/)**: the same wave, now at frequencies
   the eye answers.
+
+---
+
+## I1 Reflection Refraction
+URL: https://physics.wyattau.com/course/i1-reflection-refraction/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage I", "url": "https://physics.wyattau.com/course/"},
+    {"name": "I1: Reflection and Refraction", "url": "https://physics.wyattau.com/course/i1-reflection-refraction/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what stays equal in reflection?
+What changes at a boundary between media? Why does a straw look bent
+in a glass of water? Failure to answer is the signal to read closely.
+
+**The Defect.** Reflection and refraction are taught as two laws to
+memorise, with the refractive index as a table lookup. The deeper
+structure is missing: both laws are consequences of one variational
+sentence, Fermat's principle, that light takes the path of least
+time, and the index of refraction is not a mere constant but the
+ratio $c/v$, the wave's slowness *inside matter*, which is why
+refraction bends, prisms split, and a pond lies about its depth.
+Huygens' wave construction shows *why* the wave bends: each point on
+a wavefront is a source of new wavelets, and the front turns because
+one side of it walks slower.
+
+**The One-Line Reveal.** Light takes the path of least time, and that
+one sentence generates equal angles in reflection, Snell's
+$\sin\theta_1/v_1 = \sin\theta_2/v_2$ in refraction, and total
+internal reflection past the critical angle: geometry as
+economy.
+
+**History.** Hero of Alexandria proved the equal-angles law around
+AD 60 by noting that the least-distance path makes equal angles.
+Ptolemy measured refraction angles and failed to find the linear law;
+Ibn Sahl in Baghdad got the correct relation in 984, and Willebrord
+Snellius rediscovered it around 1621 in a manuscript that was never
+published, surfacing only in 1703, which is why Dutch speakers say
+Snellius and French speakers say Descartes (who published his own
+derivation in 1637, from a (wrong) particle model that nonetheless
+got the ratio right). Pierre de Fermat's least-time principle (1662)
+unified reflection and refraction in one sentence and provoked a
+century's fight over whether nature "chooses" purposes: the
+teleology objection Leibniz and Maupertuis turned into least-action,
+Stage C's grandchild. Huygens' *Traité* (1690) built refraction from
+wavelets and explained the $v < c$ slowness a century before anyone
+measured it.
+
+## 1. The Two Laws
+
+Reflection at a smooth surface: the angle of incidence equals the
+angle of reflection, both measured from the normal. Refraction at a
+boundary between media with indices $n_1$ and $n_2$:
+
+$$
+n_1\sin\theta_1 = n_2\sin\theta_2, \qquad n = \frac{c}{v}
+$$
+
+Light bends *toward* the normal entering a slower medium (air into
+water: $n = 1.00$ to $1.33$) and away leaving it. Past the critical
+angle $\theta_c = \arcsin(n_2/n_1)$, light cannot leave at all and
+reflects totally, the fibre optic's whole trick: a glass thread
+guiding light around corners by keeping every strike above the
+critical angle. Prisms disperse because $n$ varies slightly with
+wavelength (C3's argon chemistry, in effect), fanning white light
+into its components: the rainbow is water droplets running the same
+dispersion with internal reflection.
+
+## 2. Fermat's Principle, and Huygens' Construction
+
+Fermat: of all paths from $A$ to $B$, light takes the one minimizing
+travel time. In one medium, least time equals least distance: equal
+angles, Hero's result. Across a boundary, the straight line is slow
+(some of it in the slow medium) and the bent line is fast, and
+minimizing $t = (L_1/v_1 + L_2/v_2)$ by calculus spits out Snell's
+law. Huygens' construction makes the mechanism visible: each point
+on a wavefront emits a wavelet after $dt$, and the new front is
+their envelope; entering a slower medium, the wavelets on one side
+advance less, the front rotates, and the bend is automatic. The two
+pictures are equivalent, one variational, one constructive, and the
+modern statement of both lives in quantum electrodynamics' path
+integrals, which are Fermat's least-time with all paths summed.
+
+**Ponder (attempt the lifeguard).** A lifeguard runs on sand
+($5\,\text{m/s}$) and swims in water ($1.5\,\text{m/s}$) toward a
+drowning swimmer. Attempt to find the path that arrives soonest,
+and verify that the crossover point obeys Snell's law with
+"indices" $n_\text{sand}/n_\text{water} = v_\text{swim}/v_\text{run}$.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The straight line is not fastest: running farther on fast sand and
+entering the water closer to the swimmer wins, with the entry point
+settling where a small shift changes nothing. Minimizing
+$t = \sqrt{a^2 + x^2}/v_1 + \sqrt{b^2 + (D-x)^2}/v_2$ over the
+entry distance $x$ gives $\sin\theta_1/v_1 = \sin\theta_2/v_2$:
+Snell's law with the slow medium playing the "high index." The
+lifeguard bends exactly as light does, which is Fermat's principle
+made human: neither the guard nor the light aims at the target, and
+the fastest path *looks* aimed.
+
+</div>
+</details>
+
+**Ponder (attempt the lie).** Attempt to explain the apparent depth
+of a pool: why does the floor look at about three-quarters of its
+real depth, from Snell's law at small angles, and what happens to
+the illusion as you move your head?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+A ray from the floor refracts away from the normal leaving the water,
+and the eye back-projects the ray along its final direction, placing
+the floor's image on a shallower ray: for small angles,
+apparent depth $= d/n_\text{water} = d/1.33 \approx 0.75d$. The
+illusion is geometry, not decoration: every ray from the floor bends
+at the surface, and the brain's straight-line assumption reassembles
+them into a virtual image three-quarters deep. Move your head far
+enough and rays arrive at wide angles, where the exact Snell relation
+is no longer linear and the image stretches: the pool lies less
+convincingly from the side.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the speed of light in water ($n = 1.33$) and in glass
+   ($n = 1.5$).
+2. A ray hits an air-glass boundary at $40^\circ$. Compute the
+   refraction angle ($n_\text{glass} = 1.5$).
+3. Compute the critical angle for water-to-air, and state what the
+   underwater swimmer sees looking up at wide angles.
+4. Derive Snell's law from Fermat's principle for a flat boundary.
+5. Trap: "light bends because it speeds up entering glass." Decide
+   the error and the correct sign.
+6. A prism splits white light because $n$ varies with wavelength.
+   State which colour bends most for typical glass, and why.
+7. State why optical fibres keep light inside with no mirrors, and
+   what the critical-angle condition is doing along the length.
+8. Synthesise with H5 and C3: state what the refractive index
+   measures about the wave inside matter, and how dispersion is a
+   resonance story (the response of electrons at different
+   frequencies).
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Water: $v = 3\times10^8/1.33 \approx 2.26\times10^8\,
+\text{m/s}$; glass: $2.0\times10^8\,\text{m/s}$: a quarter to a
+third slower, which is the entire mechanism of bending.
+**2.** $1\sin 40^\circ = 1.5\sin\theta_2$, so $\sin\theta_2 =
+0.643/1.5 = 0.428$ and $\theta_2 \approx 25.4^\circ$: bent toward
+the normal, as every air-to-glass ray is. **3.** $\theta_c =
+\arcsin(1/1.33) \approx 48.8^\circ$; beyond that angle from the
+vertical, light reflects totally off the surface, so the swimmer
+sees a bright mirror-like sheet outside a cone of sky: the
+underwater "Snell's window." **4.** Minimize
+$t = \sqrt{a^2+x^2}/v_1 + \sqrt{b^2+(D-x)^2}/v_2$; setting
+$dt/dx = 0$ gives $x/(v_1 L_1) = (D-x)/(v_2 L_2)$, and reading the
+sines off the geometry gives $\sin\theta_1/v_1 = \sin\theta_2/v_2$:
+the least-time condition *is* Snell's law. **5.** Glass has $n >
+1$, so light is *slower* inside; entering from air it bends toward
+the normal, and the bend direction is set by the speed change, not
+by any acceleration: the wave's front pivots, nothing accelerates
+along the path. **6.** Blue/violet bends most, because $n$ rises as
+wavelength falls (normal dispersion): shorter waves interact more
+strongly with the glass's electronic resonances, fanning the
+colours apart in the order the rainbow repeats.
+**7.** Each strike at the wall exceeds $\theta_c$, so total
+internal reflection returns it to the core; the fibre is a pipeline
+of collisions that never leak, and its "no mirrors" claim is really
+"a mirror at every graze, free of charge."
+**8.** $n = c/v$ measures how much the wave is slowed by matter's
+polarizable electrons, and dispersion measures how that slowing
+varies with frequency near resonances: C3's potentials at optical
+frequencies, H5's wave answering matter.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: Snell's Window
+
+**Problem.** An underwater diver looks upward from just below the
+surface. Compute the half-angle of the bright cone through which the
+sky is visible ($n_\text{water} = 1.33$), and what lies outside it.
+
+**Solution.** Rays from above refract into the water within a cone
+whose edge corresponds to grazing incidence from below,
+$\theta_\text{water} = \theta_c$:
+
+$$
+\theta_c = \arcsin\frac{n_\text{air}}{n_\text{water}} =
+\arcsin\frac{1.00}{1.33} \approx 48.8^\circ
+$$
+
+Inside a $97.6^\circ$ cone (half-angle $48.8^\circ$ from the
+vertical) the diver sees the entire sky, compressed: the whole
+$180^\circ$ hemisphere of sky is squeezed into the cone by
+refraction, with objects near the horizon appearing near the cone's
+rim. Outside the cone, total internal reflection turns the surface
+into a silvered mirror showing the underwater world's own reflection:
+a bright circular window and a mirror filling the rest of the sky.
+The effect needs no special optics, only the critical angle, and
+every snorkeller has seen it without naming it. $\blacksquare$
+
+## Common Pitfalls
+
+- **Measuring angles from the surface.** Both laws use the normal:
+  angles from the surface double-count the geometry and flip the
+  sign of the error.
+- **Bending the wrong way.** Entering a slower medium (higher $n$),
+  light bends toward the normal; leaving it, away. The straw's
+  apparent bend is the eye's back-projection, not the ray's.
+- **Forgetting dispersion's cause.** The index's wavelength
+  dependence is matter's frequency response, which is why prisms and
+  rainbows fan violet farther than red.
+- **Confusing Fermat's principle with aiming.** Light does not know
+  the destination; least time is what survives the interference of
+  all paths, and the "purpose" language is a seventeenth-century
+  fossil.
+
+## Cross-References
+
+- **[H5: Light as an EM Wave](/course/h5-light-as-an-em-wave/)**: the
+  wave that bends.
+- **[C3: Potential Energy Diagrams](/course/c3-potential-energy-diagrams/)**:
+  the resonance language behind dispersion.
+- **[I2: Interference](/course/i2-interference-youngs-experiment/)**:
+  where the ray picture breaks.
+- **[I5: Lenses and Mirrors](/course/i5-lenses-and-mirrors/)**: the
+  laws aimed at image formation.
+
+---
+
+## I2 Interference Youngs Experiment
+URL: https://physics.wyattau.com/course/i2-interference-youngs-experiment/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage I", "url": "https://physics.wyattau.com/course/"},
+    {"name": "I2: Interference", "url": "https://physics.wyattau.com/course/i2-interference-youngs-experiment/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what pattern does light make
+through two narrow slits? What decides the spacing of the fringes?
+Can a single photon interfere? Failure to answer is the signal to
+read closely.
+
+**The Defect.** Interference is taught with the double-slit formula
+$d\sin\theta = m\lambda$, and the concept that makes the formula
+meaningful is skipped: interference is *path-phase* bookkeeping,
+amplitudes adding before intensities do, so two beams can cancel
+where each alone would shine. The second defect is historical:
+Young's 1801 result was ridiculed by the Newtonian establishment and
+only won after Fresnel's mathematics, a fifteen-year delay driven by
+authority, and Poisson's "absurd" bright spot behind a circular
+obstacle remains physics' best story about reductios that backfire.
+
+**The One-Line Reveal.** Where two coherent paths of light meet, the
+*amplitudes* add with their phase difference, and the intensity is
+the squared sum: paths differing by a whole wavelength brighten,
+half a wavelength cancel, and $d\sin\theta = m\lambda$ marks where
+each happens.
+
+**History.** Thomas Young, physician and polymath, presented the
+wave theory and the double-slit experiment in his 1801-1804
+Bakerian Lectures at the Royal Society, deriving the wavelength of
+red light (about $0.7\,\mu\text{m}$) from fringe spacing, the first
+measurement. The reception: Henry Brougham's Edinburgh Review
+articles called Young's papers "destitute of every species of
+merit," and the Newtonian corpuscular consensus buried the work for
+a decade. Augustin-Jean Fresnel's 1818 prize memoir to the French
+Academy supplied the mathematics; judge Siméon Denis Poisson
+deduced a consequence he considered absurd, a bright spot at the
+centre of the shadow of a circular disc, where corpuscular theory
+allowed nothing; Dominique-François-Jean Arago performed the
+experiment and the spot was there, brilliant and dead centre. The
+"Poisson spot" is named for its attempted executioner, and the
+wave theory never looked back. Newton's own rings (1717) had
+whispered the same interference all along.
+
+## 1. Path Difference, Phase, and Fringes
+
+Two slits illuminated by the same wave act as two coherent sources.
+At a point on a distant screen, the paths differ by $\Delta L = d
+\sin\theta$ (slit separation $d$, angle $\theta$ from the centre).
+Constructive interference requires the path difference to be a whole
+number of wavelengths:
+
+$$
+d\sin\theta = m\lambda, \qquad m = 0, \pm 1, \pm 2, \ldots
+$$
+
+destructive interference requires half-integers. On a screen at
+distance $L$, the bright fringes sit spaced
+
+$$
+\Delta y = \frac{\lambda L}{d}
+$$
+
+with red spread wider than blue, white light producing a white
+centre fringe edged with colour. Every interference technology, from
+Newton's rings to holography to LIGO's kilometres-long arms, is this
+arithmetic: measure a fringe shift, measure a path difference a
+thousandth of a wavelength wide.
+
+## 2. Thin Films, Coatings, and the Quarter Wave
+
+A soap bubble's colours come from interference between light
+reflected off its top and bottom surfaces, with the path difference
+$2nt$ (film thickness $t$, index $n$) plus any phase flip at
+reflection. Lens designers exploit the arithmetic: coat a lens with
+a quarter-wave layer whose reflections from front and back surfaces
+arrive half a wavelength apart and cancel, cutting reflection from
+four per cent to under one:
+
+$$
+t = \frac{\lambda}{4n_\text{coat}}
+$$
+
+for green light and magnesium fluoride ($n = 1.38$), the coating is
+about $100\,\text{nm}$ thick: a tenth of a wavelength of
+unglassable fizz, and every multi-element camera lens wears it.
+
+**Ponder (attempt the single photon).** Young's experiment works
+with a beam. Attempt to predict what a beam attenuated to *one
+photon at a time* does: where does each photon land, and what does
+the accumulated pattern show? Then attempt to say what "interferes
+with what" in that experiment.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Each photon lands as a single dot, apparently at random; accumulate
+thousands of dots and the interference fringes emerge, bright bands
+where the wave amplitude said likely and dark bands where it said
+forbidden. No photon interferes with another: the fringes build even
+when photons arrive minutes apart, so *each photon interferes with
+itself*, its two-path amplitudes adding before its single dot is
+chosen probabilistically. The experiment is Stage K's door: the
+amplitude is a wave, the arrival is a particle, and Young's fringes
+are the interference of possibility, measured.
+
+</div>
+</details>
+
+**Ponder (attempt the spot).** Poisson argued that Fresnel's theory
+demands a bright spot at the centre of a disc's shadow, and called
+it absurd. Attempt the reductio's logic, then the experimental
+outcome, and decide what the episode says about calling consequences
+absurd.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The argument: waves diffract around every edge, and paths grazing
+the disc's rim to the shadow's centre are all exactly equal length,
+so they arrive in phase and interfere constructively: a bright spot
+exactly behind the centre. Poisson intended the absurdity to sink
+the wave theory; Arago's experiment found the spot, real and bright,
+and the absurd consequence was the theory's confirmation. The
+episode's lesson is A3's: a consequence's strangeness is not
+evidence against it, and the judge who derives the opponent's
+prediction and tests it does more for science than either side's
+rhetoric.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Two slits $0.20\,\text{mm}$ apart, screen at $1.5\,\text{m}$,
+   green $550\,\text{nm}$: compute the fringe spacing, and the
+   third-order bright angle.
+2. The same apparatus with white light: describe the centre fringe
+   and the first few orders.
+3. State the condition for destructive interference in path
+   difference, and what happens to the *energy* at the dark fringes.
+4. Compute the thickness of a quarter-wave $\text{MgF}_2$ coating
+   ($n = 1.38$) designed for $550\,\text{nm}$.
+5. Trap: "the dark fringes show light being absorbed or blocked."
+   Decide what actually happens to the photons that would have
+   landed there.
+6. Newton's rings form between a lens and a flat plate. Compute the
+   air-gap thickness at the third dark ring for $550\,\text{nm}$.
+7. Two speakers driven in phase emit $686\,\text{Hz}$; state the
+   spacing of loud bands two metres away, and the phase of the
+   quiet bands.
+8. Synthesise with E4 and C1: state what superposition adds (amplitudes
+   or intensities), and why the dark fringe's missing energy
+   appears in the bright ones, the optical twin of C1's redistribution.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\Delta y = \lambda L/d = 5.5\times10^{-7} \times 1.5/2\times
+10^{-4} \approx 4.1\,\text{mm}$; third order at $\sin\theta =
+3\lambda/d = 8.25\times10^{-3}$, $\theta \approx 0.47^\circ$: the
+fringes crowd the centre, which is why $d$ must be tiny for visible
+spacing. **2.** The centre is white (all wavelengths constructive at
+$m = 0$); each order's edges are blue near centre and red outward,
+with orders overlapping into smeared colour after a few: white light
+interference is a few clean fringes then mush. **3.** Path
+difference of $(m + \tfrac{1}{2})\lambda$; the energy is not
+absorbed but redirected to the bright fringes, where the cancelled
+amplitudes of one place reappear as reinforced ones of another:
+superposition moves energy, never destroys it. **4.** $t = \lambda
+/(4n) = 550/(4\times1.38) \approx 100\,\text{nm}$: the coating that
+makes lenses dark-eyed. **5.** Nothing is blocked: the two path
+amplitudes cancel there, and the photons that "would have" landed
+arrive elsewhere, in the bright bands. The dark fringe is where the
+probability is zero, which is C1's redistribution wearing quantum
+amplitudes. **6.** Dark rings satisfy $2t = m\lambda$, so
+$t = m\lambda/2 = 3 \times 275\,\text{nm} = 825\,\text{nm}$ at the
+third: a lens curvature measured in air-gap nanometres, Newton's
+optical gauge. **7.** $\lambda = 343/686 = 0.5\,\text{m}$, loud
+bands every $0.25\,\text{m}$; quiet bands are where the arriving
+waves are half a cycle apart, each cancellation mirrored by a
+reinforcement elsewhere. **8.** Amplitudes add (with sign), then
+squares: the sum can be less than either part. Dark fringes have no
+absorbed energy; their share sits in the bright fringes, exactly as
+C1's collision redistributed momentum without a loss ledger: the
+conservation laws run underneath the interference everywhere.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Camera's Anti-Glare Coat
+
+**Problem.** A lens surface reflects $4\%$ per surface in air.
+Design a single-layer anti-reflection coating for $550\,\text{nm}$:
+choose a coating material by index, compute its thickness, and
+estimate the residual reflection at the design wavelength and why
+the coating looks magenta by eye.
+
+**Solution.** The coating's two reflections (air-to-coat and
+coat-to-glass) must arrive half a wavelength apart in phase to
+cancel. With coat index $n_c$ between air and glass, the thickness
+for green:
+
+$$
+t = \frac{\lambda}{4n_c} = \frac{550\,\text{nm}}{4 \times 1.38}
+\approx 100\,\text{nm}
+$$
+
+At exactly $550\,\text{nm}$ the two reflected amplitudes cancel and
+reflection drops below $1\%$; at red and blue ends the cancellation
+is incomplete, and the residual reflection peaks at those ends,
+which the eye mixes as magenta: the characteristic tint of every
+coated lens. Multilayer stacks (alternating high and low indices)
+flatten the curve across the visible, but each layer is this same
+quarter-wave arithmetic at its design wavelength: interference
+engineering, one nanometre at a time. $\blacksquare$
+
+## Common Pitfalls
+
+- **Adding intensities instead of amplitudes.** Interference is
+  amplitude bookkeeping: two $1\,\text{W}$ beams can make $4\,\text{W}$
+  or zero, depending on phase, and only the total over all fringes
+  is conserved.
+- **Forgetting coherence.** Two independent lamps do not fringe:
+  without a fixed phase relation, the pattern averages away.
+  Interference demands *one* source split in two.
+- **Applying $d\sin\theta = m\lambda$ without the small-angle check.**
+  At large angles the screen spacing formula $\Delta y = \lambda L/d$
+  distorts, and orders crowd the edges.
+- **Calling the dark fringe "blocked."** Nothing blocks: the
+  cancellation is real and the energy is elsewhere, which is why
+  inserting a middle polarizer revives light between crossed ones.
+
+## Cross-References
+
+- **[E4: Superposition and Music](/course/e4-superposition-and-music/)**:
+  the addition rule in sound's costume.
+- **[I1: Reflection and Refraction](/course/i1-reflection-refraction/)**:
+  the boundary behaviour the coatings exploit.
+- **[I3: Diffraction](/course/i3-diffraction-and-resolution/)**: the
+  single-slit twin, and why telescopes have resolution limits.
+- **[Stage K: Quantum Foundations](/hub/)**: the single-photon
+  interference that made the amplitude a probability.
+
+---
+
+## I3 Diffraction And Resolution
+URL: https://physics.wyattau.com/course/i3-diffraction-and-resolution/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage I", "url": "https://physics.wyattau.com/course/"},
+    {"name": "I3: Diffraction", "url": "https://physics.wyattau.com/course/i3-diffraction-and-resolution/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: why do stars twinkle into discs in
+telescopes? What limits how well two close objects can be told
+apart? Can a perfect lens see anything smaller than half a
+wavelength? Failure to answer is the signal to read closely.
+
+**The Defect.** Diffraction is taught as "light bends around
+obstacles," a phrase true and useless. The physics: an aperture
+*never* produces a sharp copy of itself; the outgoing beam spreads
+with an angular width $\lambda/D$, and every image is the aperture's
+diffraction pattern smeared over the object. Resolution is therefore
+not an optical craft skill but a wave property: two points closer
+than roughly $\lambda/2$ in angle are one point, whatever the glass.
+The second defect is the false wall: Abbe's diffraction limit ruled
+microscopy from 1873 until 2000s chemistry (single-molecule
+localization and stimulated depletion) broke it, earning the 2014
+Nobel, a reminder that "impossible" often means "impossible with
+this one trick."
+
+**The One-Line Reveal.** A wave through an aperture spreads by
+$\theta \approx \lambda/D$, so resolving power is aperture size
+divided by wavelength; the single slit's minima sit at $a\sin\theta =
+m\lambda$, and the Rayleigh criterion declares two points resolved
+when one peak falls on the other's first zero.
+
+**History.** Francesco Maria Grimaldi coined *diffraction* in his
+1665 book, having watched light spread into a shadow's edge; Newton
+fought the observation into his corpuscular framework with "inflections," and it survived as the wave theory's quiet clue. Young's
+1803 single-slit analysis gave the minima; Joseph von Fraunhofer's
+1821 gratings turned diffraction into spectroscopy's ruler (his
+letter lines, Stage L's subject, were measured through them). Lord
+Rayleigh's 1879 criterion, two peaks resolved when the first
+dark ring of one lands on the other's peak, gave telescopes their
+law; Ernst Abbe's 1873 limit, resolution capped near $\lambda/2$,
+ruled microscopy for 140 years until Stefan Hell's stimulated
+emission depletion, Eric Betzig's and William Moerner's single-
+molecule localization shared the 2014 Nobel for beating it by an
+order of magnitude.
+
+## 1. The Single Slit and the Circular Aperture
+
+Light through a slit of width $a$ spreads, with destructive
+interference where
+
+$$
+a\sin\theta = m\lambda, \qquad m = \pm 1, \pm 2, \ldots
+$$
+
+so the central bright band is twice as wide as the side bands, and
+*narrowing the slit widens the pattern*: the reciprocity between
+confinement and spread, E5's Fourier coin at work. A circular
+aperture of diameter $D$ gives a disc with angular radius
+
+$$
+\theta = 1.22\frac{\lambda}{D}
+$$
+
+the "1.22" from the Bessel function's first zero, and this number is
+the resolution law of every telescope, microscope, eye, and radio
+array: two point sources are resolved when their separation exceeds
+about this angle.
+
+## 2. The Limits That Ruled, and the One That Fell
+
+Your eye's pupil ($D \approx 3\,\text{mm}$) resolves about $50$
+arcseconds, roughly $0.07\,\text{mm}$ at reading distance: closer
+than that and text blurs, which is the diffraction limit speaking.
+The Hubble Space Telescope ($D = 2.4\,\text{m}$) resolves $0.06$
+arcseconds, enough to read a newspaper at a kilometre. Radio
+interferometry spans continents (the Event Horizon Telescope's
+effective $D$ is Earth-sized), pushing resolution to microarcseconds
+and photographing a black hole's shadow. Abbe's $\lambda/2$ barred
+visible-light microscopes from resolving viruses; the 2014
+super-resolution methods bypassed it by *switching* molecules on and
+off so they never diffract simultaneously, localizing each to
+nanometres: the limit was a statement about simultaneous waves, not
+about nature.
+
+**Ponder (attempt the narrowness paradox).** Attempt to predict what
+happens to a laser spot's width when you narrow the aperture that
+makes it, then check against $a\sin\theta = \lambda$: which way does
+the spot move, and what does the answer say about focusing?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Narrowing the aperture *widens* the far-field spot: with $a$
+smaller, the first minimum $\sin\theta = \lambda/a$ moves outward.
+The reciprocity is Fourier's: confinement in position demands spread
+in momentum, E5's eigenfunctions wearing optics. Focusing tighter
+therefore needs wider apertures, which is why microscope objectives
+are fat, why telescope mirrors want diameter not polish alone, and
+why a pinhole camera is sharp-edged but soft-imaged: every
+attempt to localize light finely costs spread somewhere.
+
+</div>
+</details>
+
+**Ponder (attempt the bypass).** Abbe's limit says two molecules
+closer than $\lambda/2$ cannot be resolved *if they glow
+simultaneously*. Attempt to design a way around it without new
+physics, and check your design against the 2014 Nobel's two
+families.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Make them glow one at a time: if only a few molecules fluoresce in
+any instant, their diffraction spots never overlap, and each spot's
+*centre* can be localized to a few nanometres by fitting (far
+better than its width). Repeating across the sample builds a map
+molecule by molecule: PALM and STORM, Betzig's family. The other
+route switches molecules off optically: a donut-shaped depletion
+beam silences the periphery of each spot, leaving an effective
+emitter squeezed below the diffraction width: STED, Hell's family.
+Both use standard waves; both cheat simultaneity, which is what
+Abbe's limit actually assumed.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the angular resolution of a $100\,\text{mm}$ binocular at
+   $550\,\text{nm}$, in arcseconds.
+2. A single slit of width $0.05\,\text{mm}$ is lit by
+   $600\,\text{nm}$. Compute the first minimum's angle and the
+   central band's full width on a $2\,\text{m}$ screen.
+3. State Rayleigh's criterion in words, and why the factor is 1.22
+   for circles and absent for slits.
+4. Compute the diffraction-limited resolution of a $2.4\,\text{m}$
+   telescope at $550\,\text{nm}$, and the smallest crater it could
+   resolve on the Moon ($3.8\times10^8\,\text{m}$ away).
+5. Trap: "a bigger magnification resolves more detail." Decide what
+   magnification cannot buy, and what actually raises resolution.
+6. Compute the human eye's diffraction limit ($D = 3\,\text{mm}$)
+   and compare with the $0.1\,\text{mm}$ cones' spacing at the
+   fovea: which limit are you living under?
+7. A grating has $600$ lines per millimetre. Compute the first-order
+   angle for $550\,\text{nm}$, and state what makes gratings better
+   dispersers than prisms.
+8. Synthesise with E5 and I2: state the Fourier reciprocity between
+   aperture and spread, and what interference and diffraction share
+   (phase bookkeeping) that reflection lacks.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\theta = 1.22 \times 5.5\times10^{-7}/0.1 = 6.7\times10^{-6}$
+rad $\approx 1.4$ arcsec: sharper than the eye's $46$ arcsec, which
+is why binoculars show detail your naked eye cannot, before
+magnification even enters. **2.** $\sin\theta = \lambda/a =
+6\times10^{-7}/5\times10^{-5} = 0.012$, $\theta \approx 0.69^\circ$;
+full width $2\theta L \approx 4.8\,\text{cm}$: a half-millimetre
+slit fanning to five centimetres. **3.** Two point sources are
+resolved when one's peak sits at the other's first zero; the 1.22
+comes from the circular aperture's Bessel-function zero, and slits
+have their first zero at plain $\lambda/a$, hence no factor.
+**4.** $\theta = 1.22 \times 5.5\times10^{-7}/2.4 \approx 2.8\times
+10^{-7}$ rad; at lunar distance that is $2.8\times10^{-7} \times
+3.8\times10^8 \approx 106\,\text{m}$: Hubble reads Moon craters but
+not Apollo footprints (which need centimetres, and radar or orbiters
+instead). **5.** Magnification enlarges the diffraction blur; it
+buys comfort, not information. Resolution rises with aperture
+diameter, shorter wavelength, or (post-2014) tricks that defeat
+simultaneity: bigger glass, bluer light, or smarter chemistry.
+**6.** Eye limit $\theta = 1.22 \times 5.5\times10^{-7}/3\times
+10^{-3} \approx 2.2\times10^{-4}$ rad $\approx 0.06\,\text{mm}$ at
+$25\,\text{cm}$; foveal cones sample every $0.0025\,\text{mm}$: the
+diffraction limit is twenty times coarser than the retina's wiring,
+so you live under the wave's law, and evolution built retina finer
+than optics need. **7.** $d\sin\theta = m\lambda$ with $d =
+1/600\,\text{mm} = 1.67\,\mu\text{m}$: $\sin\theta = 0.55/1.67 =
+0.33$, $\theta \approx 19.3^\circ$; gratings disperse by *interference*
+between thousands of slits, giving resolving power proportional to
+the line count, orders of magnitude beyond a prism's material
+dispersion. **8.** Confinement and spread trade as Fourier pairs:
+narrow apertures fan wide, wide apertures focus tight. Diffraction
+and interference are the same phase bookkeeping (paths adding with
+their phases), and reflection, which reverses without splitting,
+has no such ledger.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Eye Against the Instrument
+
+**Problem.** Compare the diffraction-limited resolution of the naked
+eye ($D = 3\,\text{mm}$), a $100\,\text{mm}$ amateur telescope, and
+the Keck $10\,\text{m}$ telescope at $550\,\text{nm}$, in arcseconds,
+then compute what each can resolve on the Moon.
+
+**Solution.** Angular limits:
+
+$$
+\theta_\text{eye} = 1.22\frac{5.5\times10^{-7}}{3\times10^{-3}}
+\approx 2.2\times10^{-4}\,\text{rad} \approx 46''
+$$
+
+$$
+\theta_{100\,\text{mm}} \approx 1.4'', \qquad \theta_\text{Keck}
+\approx 0.014''
+$$
+
+On the Moon ($3.8\times10^8\,\text{m}$), the linear resolutions
+follow: the eye, $\sim 8\,\text{km}$ ( maria, not craters ); the
+$100\,\text{mm}$ scope, $\sim 260\,\text{m}$ ( large craters );
+Keck, $\sim 5\,\text{m}$ ( lander hardware, seen in pulses between
+atmospheric shimmer unless adaptive optics closes the loop). The
+ratio is exactly the aperture ratio, because resolution is aperture
+divided by wavelength: the sky's detail is a negotiation between
+your glass's diameter and the wave's length, and every telescope
+ever built is that fraction made of money. $\blacksquare$
+
+## Common Pitfalls
+
+- **Blaming optics for diffraction.** A perfect mirror still blurs:
+  the spread is the wave's, and the aperture's diameter is the only
+  handle short of shorter wavelengths.
+- **Thinking magnification resolves.** It enlarges whatever blur
+  exists; resolution is set by $\lambda/D$ before the eyepiece
+  enters.
+- **Forgetting the slit-aperture distinction.** Slits give factor-
+  1 minima and doubled central bands; circles give 1.22 discs. The
+  shapes differ; the law's logic is one.
+- **Treating Abbe's limit as nature's.** It is a statement about
+  simultaneously glowing emitters; switching, structuring, or
+  counting individually defeats it, as the 2014 chemistry did.
+
+## Cross-References
+
+- **[I2: Interference](/course/i2-interference-youngs-experiment/)**:
+  the phase bookkeeping diffraction runs on.
+- **[E5: The Wave Equation](/course/e5-the-wave-equation/)**: the
+  Fourier reciprocity behind aperture-spread.
+- **[I5: Lenses and Mirrors](/course/i5-lenses-and-mirrors/)**: the
+  image machinery the limit caps.
+- **[Stage N: Condensed Matter](/hub/)**: X-ray diffraction reading
+  crystal lattices at the same arithmetic.
+
+---
+
+## I4 Polarisation The Transverse Clue
+URL: https://physics.wyattau.com/course/i4-polarisation-the-transverse-clue/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage I", "url": "https://physics.wyattau.com/course/"},
+    {"name": "I4: Polarisation", "url": "https://physics.wyattau.com/course/i4-polarisation-the-transverse-clue/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: can sound be polarized? What does
+a polarizing filter pass? At what angle does reflected glare become
+fully polarized? Failure to answer is the signal to read closely.
+
+**The Defect.** Polarization is taught as "filtering light," and the
+fact that makes it profound is dropped: *only transverse waves can
+be polarized*. Polarization is therefore the experimental proof that
+light's oscillation is sideways, perpendicular to travel, and it
+is the clue that forced Huygens' successors to a transverse wave in
+a medium that had to behave like an elastic solid, the contradiction
+that Stage J eventually dissolved. The second drop is the sky: the
+blue overhead is partially polarized by scattering, a compass bees
+read and humans ignore.
+
+**The One-Line Reveal.** Polarization is the direction the electric
+field oscillates in, and because light is transverse, that direction
+can be sorted: filters pass one orientation with $I = I_0\cos^2
+\theta$, reflection polarizes fully at Brewster's angle, and crossed
+filters annihilate what no longitudinal wave could ever do.
+
+**History.** Christiaan Huygens discovered double refraction in
+Iceland spar (calcite) while writing his *Traité* (1690): one ray
+splitting into two, one of which behaved differently when a second
+crystal was rotated. His longitudinal waves could not explain it,
+and Newton's corpuscles gained temporary ground from the puzzle.
+Étienne-Louis Malus, an engineer officer, stumbled on the effect in
+1808 while playing with a calcite crystal against the sunset
+reflecting off the Luxembourg Palace windows: the reflected light
+varied with crystal orientation, and he coined *polarization*,
+deriving his law $I = I_0\cos^2\theta$ two years later. David
+Brewster found the complete-polarization angle in 1815. Fresnel's
+1821 answer, transverse waves, scandalized mechanics (an aether that
+resists sideways shear must be a solid, yet planets sail through it
+freely), a contradiction that stood until relativity retired the
+aether altogether. William Nicol's 1828 prism made polarimetry an
+instrument, and sugar solutions' optical rotation became chemistry's
+first chiral probe.
+
+## 1. Sorting the Sideways Field
+
+Unpolarized light carries all transverse orientations; a polarizer
+passes one. Two filters at relative angle $\theta$ transmit
+
+$$
+I = I_0\cos^2\theta \quad (\text{Malus's law})
+$$
+
+crossed ($90^\circ$) give darkness, and the three-filter puzzle
+shows the strangeness: with two crossed filters blocking all light,
+*inserting* a third at $45^\circ$ between them revives the beam to
+one eighth of its original brightness, because the middle filter
+rotates the polarization into a direction the last can pass. Light
+also polarizes by reflection (glare off water and roads at Brewster's
+angle $\tan\theta_B = n_2/n_1$, about $53^\circ$ off water), by
+scattering (the blue sky, maximally polarized at $90^\circ$ from the
+Sun), and by passing through sugar solutions, which rotate the
+plane proportionally to concentration and chirality.
+
+**Ponder (attempt the calcite).** Attempt to explain double
+refraction with longitudinal waves, and find where it fails: what
+would a compression wave do entering calcite, and what did the two
+images' differing behaviour demand?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+A longitudinal wave has only one orientation available (along its
+travel), so a crystal can offer it no directions to sort: the two
+refracted images would behave identically under rotation, which
+they do not. One image's brightness varied with the second
+crystal's angle while the other's did not, demanding that the wave
+carry a *sideways* arrow the crystal could select on. The
+observation outran the theory for 130 years: Huygens recorded it
+honestly, Newton made an ad hoc corpuscle with "sides," and only
+Fresnel's transverse wave closed the account. The clue was
+experimental; the theory arrived late, and the delay is the price
+of a wrong default assumption.
+
+</div>
+</details>
+
+**Ponder (attempt Brewster).** Attempt to derive Brewster's angle
+geometrically: at what incidence angle is the reflected ray exactly
+perpendicular to the refracted ray, and why does that geometry make
+the reflected light fully polarized?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Set $\theta_r = \theta_1 + \theta_2 = 90^\circ$ (reflected and
+refracted rays at right angles). Snell's law then gives
+$n_1\sin\theta_1 = n_2\sin\theta_2 = n_2\cos\theta_1$, so
+$\tan\theta_1 = n_2/n_1$: Brewster's angle, $53^\circ$ off water,
+$56^\circ$ off glass. At that geometry the reflected ray's electric
+field can only oscillate in the one direction (perpendicular to the
+plane containing all three rays), because in-plane oscillation would
+require the field to point along the ray's own direction of travel,
+which transversality forbids: the reflection is completely
+polarized, which is why polarizing sunglasses at the right angle
+kill water glare while barely dimming the scene.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. State what oscillates in polarized light, and the two
+   perpendicularities that define transversality.
+2. Unpolarized light passes a polarizer. Compute the transmitted
+   intensity, and the result after a second at $30^\circ$.
+3. Compute Brewster's angle for glass ($n = 1.5$) and for water.
+4. The three-filter puzzle: compute the final intensity with all
+   three at $45^\circ$ steps, and compare with two crossed filters.
+5. Trap: "polarizing sunglasses make images dimmer, so they must be
+   coloured filters." Decide what they actually select.
+6. Compute the maximum polarization of skylight by single scattering,
+   and state where in the sky it peaks.
+7. Decide why LCD screens have polarizers at both faces, and what
+   the liquid crystal layer does between them.
+8. Synthesise with I3 and Stage K: state what polarization proves
+   about light's oscillation, and what the single-photon
+   polarization experiment (a photon "passing" a polarizer) prepares
+   the quantum stages for.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The electric field's direction, perpendicular to travel and
+(to linear polarization) lying in one fixed plane; transversality
+is the two perpendicularities, wave direction and field direction.
+**2.** First filter: $50\%$ (unpolarized input, average of
+$\cos^2$). Second at $30^\circ$: $0.5 \times \cos^2 30^\circ =
+0.5 \times 0.75 = 37.5\%$. **3.** Glass: $\arctan 1.5 \approx
+56.3^\circ$; water: $\arctan 1.33 \approx 53.1^\circ$, the fisherman's
+glare angle. **4.** Step one: $I_0/2$; step two: $(I_0/2)\cos^2 45
+= I_0/4$; step three: $(I_0/4)\cos^2 45 = I_0/8$: inserting the
+middle filter changes $0$ to $I_0/8$, the experiment that proves
+filters rotate states rather than merely subtract. **5.** They
+select orientation, not colour: glare (horizontally polarized by
+reflection) is rejected while diffusely lit scenes, weakly
+polarized, pass. The slight tint comes from coating choices, not
+from colour filtering. **6.** Up to $100\%$ for single Rayleigh
+scattering at $90^\circ$ from the Sun, peaking in a ring around the
+antisolar point at $90^\circ$ elevation: bees exploit it, humans
+need two polarizing films to notice. **7.** The back polarizer
+defines one allowed exit direction; the liquid crystal layer rotates
+the polarization of each pixel by an electrically controlled amount,
+so the front polarizer passes a chosen fraction: voltage painting
+with rotation, the flat screen's whole trick. **8.** Polarization
+proves the oscillation is transverse, sideways, sortable by
+orientation; a single photon meeting a polarizer passes with
+probability $\cos^2\theta$ and emerges with its polarization reset
+along the axis: Malus's law as probability, the quantum stages'
+front door.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Revived Beam
+
+**Problem.** Unpolarized light of intensity $I_0$ meets three
+polarizers: the first vertical, the second at $45^\circ$, the third
+horizontal. Compute the final intensity with and without the middle
+filter, and decide what the middle filter physically does.
+
+**Solution.** Without the middle filter, vertical meets horizontal:
+the transmission is exactly zero, $\cos^2 90^\circ = 0$ on top of
+the first filter's $50\%$: darkness. With the middle filter:
+
+$$
+I_1 = \tfrac{1}{2}I_0, \quad I_2 = \tfrac{1}{2}I_0\cos^2 45^\circ =
+\tfrac{1}{4}I_0, \quad I_3 = \tfrac{1}{4}I_0\cos^2 45^\circ =
+\tfrac{1}{8}I_0
+$$
+
+One eighth of the beam survives, where without the insert *none*
+did: adding glass brightened the system. The middle filter's action
+is projection: it collapses each photon's polarization onto its own
+axis with probability $\cos^2 45^\circ$, producing photons *aligned
+at $45^\circ$*, of which the horizontal filter then passes half.
+The paradox is only paradoxical if filters subtract; they actually
+*project*, and sequential projections can revive what a single
+projection would kill: the mathematics Stage K's measurement
+postulate will generalize word for word. $\blacksquare$
+
+## Common Pitfalls
+
+- **Applying Malus's law to unpolarized light directly.** Average
+  first: an unpolarized beam loses half in the first polarizer,
+  whatever its axis.
+- **Calling polarization a colour effect.** It is an orientation
+  effect; sunglasses tint by coating, and select by angle.
+- **Forgetting reflection and scattering as polarizers.** Glare,
+  sky, and rainbows arrive pre-polarized, which is why the angle of
+  your head changes what sunglasses do.
+- **Treating crossed filters as absolute erasers.** Insert a rotated
+  filter between them and light returns: filters project states,
+  they do not absorb "all of it forever," and that sentence is
+  quantum mechanics in optical costume.
+
+## Cross-References
+
+- **[H5: Light as an EM Wave](/course/h5-light-as-an-em-wave/)**:
+  the transverse wave being sorted.
+- **[I2: Interference](/course/i2-interference-youngs-experiment/)**:
+  the amplitude bookkeeping the projections obey.
+- **[I5: Lenses and Mirrors](/course/i5-lenses-and-mirrors/)**: the
+  imaging stack the filters join.
+- **[Stage K: Quantum Foundations](/hub/)**: the measurement
+  postulate this chapter's arithmetic foreshadows.
+
+---
+
+## I5 Lenses And Mirrors
+URL: https://physics.wyattau.com/course/i5-lenses-and-mirrors/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage I", "url": "https://physics.wyattau.com/course/"},
+    {"name": "I5: Lenses and Mirrors", "url": "https://physics.wyattau.com/course/i5-lenses-and-mirrors/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what does a converging lens do to
+parallel rays? What is a virtual image? Why do older eyes need
+reading glasses? Failure to answer is the signal to read closely.
+
+**The Defect.** Lenses are taught through the thin-lens equation with
+a sign convention students survive rather than understand. The
+physical picture is simpler than the conventions: a lens bends rays
+by refraction (I1's Snell at two surfaces), and an "image" is where
+rays (or their back-projections) re-converge. The second defect is
+the eye, the lens students carry everywhere and never study:
+accommodation, near points, and the corrections (myopia's diverging
+lenses, hyperopia's converging ones, presbyopia's inevitability)
+are applied optics at its most personal.
+
+**The One-Line Reveal.** A converging lens brings parallel rays to
+its focal point, and every image is that same geometry solved for
+where rays re-meet: $1/f = 1/d_o + 1/d_i$, with the sign telling you
+which side the meeting is on and whether the image is real (rays
+truly cross) or virtual (their back-projections do).
+
+**History.** Ibn al-Haytham's *Book of Optics* (1021) established
+that light enters the eye from objects (intromission, against the
+Greek emission theory) and analysed the camera obscura; spectacles
+appeared in Italy around 1286; Galileo ground his own lenses and
+turned the telescope skyward in 1609, and van Leeuwenhoek's single-
+bead microscopes opened the microworld. Newton's reflecting
+telescope (1668) was built specifically to escape chromatic
+aberration, the rainbow fringing that refraction's wavelength
+dependence (I1's dispersion) gives every simple lens; achromatic
+doublets (Hall 1733, Dollond 1758) later paired crown and flint
+glass to cancel the dispersion. The modern cautionary tale is
+Hubble's mirror: ground to a prescription whose test rig had a
+1.3-millimetre spacing error, launched in 1990 with spherical
+aberration, and repaired in orbit in 1993 with corrective optics,
+the most expensive null test in history.
+
+## 1. The Thin-Lens Equation and Its Signs
+
+For a lens of focal length $f$, object distance $d_o$, image
+distance $d_i$:
+
+$$
+\frac{1}{f} = \frac{1}{d_o} + \frac{1}{d_i}, \qquad
+m = -\frac{d_i}{d_o}
+$$
+
+Conventions that carry the physics: $f > 0$ for converging lenses,
+$f < 0$ for diverging; $d_i > 0$ places a *real* image on the far
+side (rays genuinely cross, projectable on paper); $d_i < 0$ marks a
+*virtual* image on the object's side (back-projected rays meeting
+only in imagination, but perfectly projectable into your eye).
+Objects inside a converging lens's focal length produce magnified
+virtual images: the magnifying glass, whose magnification at the
+near point is $1 + (25\,\text{cm})/f$. Mirrors obey the same
+equation with their own signs, and the eye's cornea plus lens form
+its own image on the retina, upside down as the brain has always
+known.
+
+## 2. The Human Eye, and Its Corrections
+
+The eye's lens flexes: ciliary muscles relaxed pull it flat for
+distance, squeezed round it for close work (**accommodation**). The
+normal eye focuses infinity on the retina and accommodates down to a
+$25\,\text{cm}$ near point. **Myopia** (eyeball too long) focuses
+distant objects *before* the retina and needs diverging lenses;
+**hyperopia** (too short) focuses close objects *behind* it and
+needs converging ones; **presbyopia** stiffens the lens with age
+until the near point drifts past arm's length, the reading-glasses
+racket that eventually finds everyone. The corrections are thin-lens
+algebra: place a lens that adds the eye's missing converging power
+at infinity or at reading distance.
+
+**Ponder (attempt the flip).** Attempt to explain why your retinal
+image is upside down but the world looks right-side up, and what a
+person wearing inverting prism glasses (the classic experiment)
+experiences after a week.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The eye's lens casts an inverted image on the retina, and the brain
+interprets its input consistently: "up" is defined by whatever
+arrangement of retinal stimulation the body has learned to move
+against. Subjects wearing inverting spectacles first see a world
+flipped; after roughly a week of active adaptation, they function
+in a right-side-up percept (Stratton's 1890s self-experiments,
+modernized with mirrors), and removing the glasses flips them again.
+The lesson: the sign convention of the retina is learned, not
+wired, and the brain calibrates against action rather than against
+anatomical orientation.
+
+</div>
+</details>
+
+**Ponder (attempt Hubble's error).** Attempt to see how a
+1.3-millimetre spacing error in a test rig ruined a
+$2.4$-metre mirror: what the null corrector measures, how the error
+propagated to the edge, and what the 1993 fix added.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The mirror was tested with a null corrector, an assembly of lenses
+and a field lens positioned so that a perfect mirror returns light
+to a point: any surface error shows as light where no light should
+be. A spacing cap sat 1.3 mm off, the rig tested a slightly wrong
+prescription, and the mirror was polished to match it: high too
+much at the edge, spherical aberration of a few microns, tiny by
+machinist standards and fatal to phase. Astronomers diagnosed the
+shape exactly from star images in orbit, and COSTAR's corrective
+mirror pairs pre-aberrated the light for the instruments; later
+cameras carried corrected optics directly. The lesson is A3's:
+measurement rigs are part of the experiment, and a millimetre of
+fixture is worth microns of destiny.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. An object sits $30\,\text{cm}$ from a $10\,\text{cm}$ converging
+   lens. Compute the image distance, magnification, and image type.
+2. The same lens with the object at $5\,\text{cm}$ (inside $f$):
+   compute the image distance and state the type and use.
+3. State the lensmaker's variables, and compute $f$ for a biconvex
+   glass lens ($n = 1.5$, $R_1 = 20\,\text{cm}$, $R_2 = -20\,\text{cm}$).
+4. State why a diverging lens cannot form a real image from a real
+   object, and what it can do in a compound system.
+5. Trap: "a virtual image is not real, so it cannot be photographed."
+   Decide the error.
+6. A myope's far point is $50\,\text{cm}$. Compute the corrective
+   lens power, and its type.
+7. A magnifier has $f = 5\,\text{cm}$. Compute its angular
+   magnification used at the near point, and what limits it.
+8. Synthesise with I1 and I3: state which of I1's laws the lens
+   surface applies twice, and which I3 limit caps the final image's
+   sharpness no matter the prescription.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $1/d_i = 1/10 - 1/30 = 1/15$, so $d_i = 15\,\text{cm}$ on the
+far side; $m = -15/30 = -0.5$: half-size, inverted, real (projectable
+on paper). **2.** $1/d_i = 1/10 - 1/5 = -1/10$, so $d_i = -10\,\text{cm}$:
+virtual, upright, magnified $m = +2$: the magnifying-glass case,
+rays meeting only by back-projection, straight into the eye.
+**3.** $1/f = (n-1)(1/R_1 - 1/R_2) = 0.5(1/0.20 + 1/0.20) = 5$, so
+$f = 0.20\,\text{m}$: symmetry doubled the single surface's power,
+the lensmaker's algebra. **4.** A diverging lens bends rays apart,
+and no real object's rays can be made to cross through it: real
+images need converging power somewhere, which is why telephoto
+systems pair diverging elements with converging ones, the diverging
+lens stretching the effective focal length between them.
+**5.** Virtual images are photographed constantly: your webcam's
+viewfinder, every magnifier shot, your own reflection in a mirror.
+"Virtual" means rays do not cross *there*; the camera's lens re-images
+the virtual object into a real photo without ceremony.
+**6.** The corrective lens must put infinity's rays at the eye's far
+point: $f = -50\,\text{cm}$, power $-2$ dioptres, diverging, pushing
+the eye's focus back out to infinity. **7.** Magnification $= 1 +
+25/5 = 6\times$ at the near point; beyond about $10\times$ simple
+lenses drown in their own aberrations, which is why real microscopes
+are compound and why Leeuwenhoek's beads were a dead end for power.
+**8.** Each surface applies Snell's law (I1) twice per lens, the
+same refraction that bends straws; and I3's diffraction limit caps
+the final sharpness: the perfect prescription still blurs by
+$1.22\lambda/D$, which is why grind quality has a floor and why
+Hubble's fix was corrective optics, not a new prescription alone.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Magnifying Glass
+
+**Problem.** A $5\,\text{cm}$ converging lens is held so a stamp sits
+$4\,\text{cm}$ from it. Compute the image distance, the linear
+magnification, and the angular magnification versus viewing the
+stamp unaided at the $25\,\text{cm}$ near point.
+
+**Solution.** The image distance:
+
+$$
+\frac{1}{d_i} = \frac{1}{5} - \frac{1}{4} = -\frac{1}{20}
+\quad\Rightarrow\quad d_i = -20\,\text{cm}
+$$
+
+virtual, upright, on the stamp's side. Linear magnification is
+$m = -d_i/d_o = 20/4 = 5$: the image is five times larger. Angular
+magnification: unaided, the stamp subtends an angle set by $25\,\text{cm}$;
+with the lens, the eye views the virtual image at $20\,\text{cm}$
+carrying five times the size, so the angular gain is
+$(20/4) \times (25/20) = 25/4 = 6.25$, matching the near-point
+formula's $1 + 25/f = 6$ to within rounding. The stamp reads at six
+times the detail, paid for by the eye's accommodation working at
+$20\,\text{cm}$ instead of $25$: magnification, comfort, and the
+near point trade in every hand lens ever sold. $\blacksquare$
+
+## Common Pitfalls
+
+- **Treating the sign convention as arbitrary.** The signs encode
+  which side rays cross on; flip them and virtual images masquerade
+  as real ones, wrong on every subsequent calculation.
+- **Confusing real with visible.** Both image types enter eyes and
+  cameras; "real" means rays physically cross, which matters for
+  projection and for burning paper, not for seeing.
+- **Forgetting the eye's own lens.** The cornea does most of the
+  focusing; spectacles merely adjust the total power, and
+  prescriptions are additive in dioptres.
+- **Expecting aberrations to vanish with care.** Spherical and
+  chromatic aberration are built into simple surfaces; compound
+  designs and mirrors (Newton's route) manage them, never erase
+  them.
+
+## Cross-References
+
+- **[I1: Reflection and Refraction](/course/i1-reflection-refraction/)**:
+  the surface law applied twice per lens.
+- **[I3: Diffraction](/course/i3-diffraction-and-resolution/)**: the
+  floor under every image's sharpness.
+- **[I4: Polarisation](/course/i4-polarisation-the-transverse-clue/)**:
+  the filters stacked in front of lenses.
+- **[Stage J: Special Relativity](/hub/)**: the aether contradiction
+  Fresnel's transverse wave created, and what resolved it.
 
 ## Diagnostics
 

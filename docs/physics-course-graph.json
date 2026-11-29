@@ -485,7 +485,7 @@
       "id": "I1",
       "stage": "I",
       "title": "Reflection, refraction, and Fermat's principle",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "H5"
       ]
@@ -494,7 +494,7 @@
       "id": "I2",
       "stage": "I",
       "title": "Interference: Young's experiment",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "H5",
         "E4"
@@ -504,7 +504,7 @@
       "id": "I3",
       "stage": "I",
       "title": "Diffraction and resolution limits",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "I2"
       ]
@@ -513,7 +513,7 @@
       "id": "I4",
       "stage": "I",
       "title": "Polarisation: the transverse clue",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "H5"
       ]
@@ -522,7 +522,7 @@
       "id": "I5",
       "stage": "I",
       "title": "Lenses, mirrors, and image formation",
-      "status": "queued"
+      "status": "written"
     },
     {
       "id": "J1",
