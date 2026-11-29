@@ -40249,7 +40249,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-65 written so far: chapters ship stage by stage, each with full
+70 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -40360,11 +40360,11 @@ reference notes you can read today.
 
 **Stage M — Statistical Mechanics** (5 chapters, Boltzmann's bridge: macroscopic thermodynamics from microscopic counting)
 
-- Counting states: microstates and multiplicity — *queued*
-- Boltzmann's entropy and temperature — *queued*
-- Partition functions: the counting machine — *queued*
-- Quantum statistics: bosons and fermions — *queued*
-- Phase transitions and the states of matter — *queued*
+- Counting states: microstates and multiplicity — *written*
+- Boltzmann's entropy and temperature — *written*
+- Partition functions: the counting machine — *written*
+- Quantum statistics: bosons and fermions — *written*
+- Phase transitions and the states of matter — *written*
 
 **Stage N — Condensed Matter** (4 chapters, bands, phonons, and why solids differ from one another)
 
@@ -60989,6 +60989,1313 @@ running since C2. $\blacksquare$
   strong overrules at femtometres.
 - **[Stage O: The Research Frontier](/hub/)**: the open questions the
   completed chart faces.
+
+---
+
+## M1 Counting States
+URL: https://physics.wyattau.com/course/m1-counting-states/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage M", "url": "https://physics.wyattau.com/course/"},
+    {"name": "M1: Counting States", "url": "https://physics.wyattau.com/course/m1-counting-states/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what is the difference between a
+microstate and a macrostate? Why does a shuffled deck never unshuffle?
+How big must a system be before fluctuations vanish? Failure to
+answer is the signal to read closely.
+
+**The Defect.** Thermodynamics describes; it does not explain. The
+second law's "entropy increases" was a law without a mechanism, and
+the mechanism is arithmetic: count the microscopic arrangements
+consistent with each macroscopic description, and the biggest count
+wins. The defect is that the counting is skipped, so entropy stays
+abstract and the resolution of F5's paradoxes (why irreversibility,
+why fluctuations, why the arrow) stays hidden.
+
+**The One-Line Reveal.** A macrostate is a summary; a microstate is a
+complete arrangement, and the multiplicity (the number of
+microstates per macrostate) is astronomically larger for the
+mixed, spread, thermal states: systems wander to the biggest
+count, and irreversibility is that wandering seen from outside.
+
+**History.** Ludwig Boltzmann founded the discipline in 1877 with
+"On the Relation of the Second Law of the Mechanical Theory of Heat
+to Probability Theory," proposing that entropy measures the number
+of microscopic arrangements, $\ln \Omega$, and spending the rest of
+his career defending it against Ernst Mach's positivism ("see atoms?
+you never will"), Wilhelm Ostwald's energetics, and Josef
+Loschmidt's reversibility objection (F5's paradox). The 1898
+*Vorlesungen über Gastheorie* laid the formal base; Boltzmann died
+in 1906, two years before Perrin's Brownian motion measurements
+made his atoms real and took the 1926 Nobel for the vindication.
+The constant $k$ in $S = k\ln\Omega$ was named for him, and the
+formula is carved on his Vienna gravestone, the epitaph of a man
+who won his fight after he left it.
+
+## 1. Macrostates, Microstates, and the Fundamental Postulate
+
+A **macrostate** is what you measure (pressure, temperature, "50
+heads"); a **microstate** is one complete arrangement (which
+particle is where, with what energy). Each macrostate contains a
+multiplicity $\Omega$ of microstates, and the **fundamental
+postulate** of statistical mechanics assigns *equal probability to
+every accessible microstate*: no arrangement is preferred. The
+consequences follow immediately. Probabilities of macrostates
+proportional to their multiplicities; the largest-multiplicity
+macrostate dominates at large $N$; and entropy (F5's $S = k\ln
+\Omega$) is the log of the count. For $N$ coins, the all-heads
+macrostate has $\Omega = 1$; the even split has $\Omega =
+\binom{N}{N/2} \approx 2^N\sqrt{2/(\pi N)}$, and at $N = 100$ the
+even split's probability is about $8\%$ against all-heads'
+$10^{-30}$: the largest count wins by construction, and the win is
+overwhelming precisely when systems are large.
+
+## 2. Fluctuations, and When Statistics Is Visible
+
+The peak's *width* scales as $\sqrt{N}$: relative fluctuations in
+density or energy go as $1/\sqrt{N}$, so a mole's fluctuations are
+one part in $10^{12}$ (invisible), while a pollen grain's Brownian
+jitter (F3, Perrin) is plainly visible because $N$ is small. This
+is the discipline's boundary line: statistical mechanics becomes
+thermodynamics exactly when systems are big, and visible
+fluctuations are the signature of small systems, the regime where
+Brownian motion, shot noise, and quantum measurement live.
+
+**Ponder (attempt the peak).** Attempt the multiplicity calculation
+for $20$ coins: how many microstates favour the $10$-$10$ split,
+what probability does that macrostate carry, and how far below it
+sits the $15$-$5$ split? Then attempt $100$ coins, and state what
+happens to the peak's dominance as $N$ grows.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+$20$ coins: total microstates $2^{20} = 1{,}048{,}576$; the
+$10$-$10$ macrostate holds $\binom{20}{10} = 184{,}756$ of them,
+probability $17.6\%$; the $15$-$5$ macrostate holds $\binom{20}{5}
+= 15{,}504$, probability $1.5\%$: ten times rarer, twelvefold less
+likely. At $100$ coins: even split holds $\binom{100}{50} \approx
+10^{29}$ of $2^{100} \approx 10^{30}$ microstates, probability
+$\approx 8\%$, while all-heads is $10^{-30}$: the peak dominates
+not because other states are impossible but because its count is
+astronomically larger, and the ratio grows with every coin added.
+Dominance is a large-$N$ phenomenon, which is why a single grain
+jitters and a lake does not.
+
+</div>
+</details>
+
+**Ponder (attempt the boundary).** Attempt to decide when statistical
+fluctuations matter: compute the relative density fluctuation
+($1/\sqrt{N}$) for a mole of gas, a micron-sized droplet, and a
+pollen grain's air pocket, and state where thermodynamics' smooth
+laws break into visible noise.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+A mole: $1/\sqrt{6\times10^{23}} \approx 4\times10^{-12}$, utterly
+smooth. A micron droplet ($\sim 10^{13}$ molecules): $3\times
+10^{-7}$, tiny but measurable in scattered light. A pollen grain's
+air pocket ($\sim 10^4$ molecules): $1\%$, plainly visible as
+jitter, Perrin's microscope subject. Thermodynamics' smooth laws
+are large-$N$ statements; the noise floor rises as systems shrink,
+which is why nanofluidics, small-channel electronics, and every
+single-molecule experiment live in the noisy regime and why
+thermodynamics' textbooks quietly assume you never look too
+closely.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Define microstate, macrostate, and multiplicity, with one
+   example each for a gas in a box.
+2. Compute the number of microstates of $10$ distinguishable coins,
+   and the multiplicity of the $5$-$5$ split.
+3. State the fundamental postulate, and what it makes equally
+   likely.
+4. Compute the entropy change of F5's free expansion ($1$ mole into
+   doubled volume) from the multiplicity ratio, and compare with
+   the answer there.
+5. Trap: "the most probable macrostate is the only state the system
+   can be in." Decide what large $N$ actually guarantees, and what
+   fluctuations do to the claim.
+6. Compute the relative energy fluctuation of a system of $10^{18}$
+   particles, and state the experimental regime it describes.
+7. Decide why irreversibility strengthens with system size, from
+   the multiplicity ratio's scaling.
+8. Synthesise with F5 and C5: state what M1's counting supplies
+   that F5's thermodynamic entropy lacked, and which conservation
+   law the wandering respects while it explores.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Microstate: every molecule's position and momentum listed
+(the complete specification). Macrostate: "pressure $P$,
+temperature $T$" (the summary). Multiplicity: the number of
+microstates consistent with the summary, e.g. $\binom{N}{N/2}$
+for the even split.
+**2.** $2^{10} = 1024$ microstates; $\binom{10}{5} = 252$ for the
+even split, probability $24.6\%$: visible but not overwhelming at
+$N = 10$, which is why small systems fluctuate and casinos stay in
+business at large $N$.
+**3.** Every accessible microstate of an isolated system has equal
+probability: the postulate that turns counting into prediction,
+with "accessible" meaning consistent with total energy and
+particle number.
+**4.** Each molecule doubles its available volume, so
+$\Omega' = 2^N \Omega$, and $\Delta S = k\ln 2^N = Nk\ln 2 =
+8.314 \times \ln 2 \approx 5.8\,\text{J/K}$ per mole: matching F5's
+$nR\ln 2$ exactly, the counting and the thermodynamics agreeing to
+the decimal.
+**5.** Large $N$ makes the peak's *probability* approach one as a
+practical matter, not a certainty: fluctuations of relative size
+$1/\sqrt{N}$ persist forever, and Poincaré recurrence (F5) still
+exists at absurd timescales. The guarantee is statistical, and
+stating it otherwise is the trap.
+**6.** $1/\sqrt{10^{18}} = 10^{-9}$: parts per billion, the regime
+of precision shot-noise measurements and gravitational-wave
+detectors, where thermodynamics' smoothness is still perfect but
+the noise floor is the experiment.
+**7.** The multiplicity ratio between mixed and unmixed macrostates
+grows as $2^N$: the probability of spontaneous unmixing falls as
+$2^{-N}$, so doubling the system doubles the exponent and halves
+the chance's log again: irreversibility is a size amplifier.
+**8.** The counting supplies entropy's *mechanism* (F5 had the
+law, M1 has the why: more arrangements win), and the wandering
+respects energy conservation throughout: every explored microstate
+has the same total energy, and C5's angular momentum conserved
+alongside: statistics inside a fixed energy shell.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Two-State Solid
+
+**Problem.** A model solid has $100$ distinguishable sites, each
+holding energy $0$ or $\varepsilon$. Compute the multiplicity of
+the macrostate with exactly $50$ excitations, the total number of
+microstates, the entropy of the $50$-$50$ state, and the probability
+of finding $70$ excitations instead.
+
+**Solution.** Multiplicity of the $50$-excitation macrostate:
+
+$$
+\Omega(50) = \binom{100}{50} \approx 1.01\times10^{29}
+$$
+
+Total microstates: $2^{100} \approx 1.27\times10^{30}$, so the
+$50$-$50$ macrostate carries about $8\%$ of the probability. Its
+entropy:
+
+$$
+S = k\ln\Omega = 1.381\times10^{-23} \times \ln(1.01\times10^{29})
+\approx 9.2\times10^{-22}\,\text{J/K}
+$$
+
+The $70$-excitation macrostate holds $\binom{100}{70} \approx 2.9
+\times10^{25}$ microstates, probability about $2.3\times10^{-5}$:
+four thousand times rarer than the peak. The model is statistical
+mechanics' first exercise because the entropy is *computable* from
+counting, the most probable energy distribution emerges from pure
+arithmetic, and temperature (M2's arrival) will be read off the
+slope of $S$ against energy: the discipline's whole machinery in
+one hundred sites. $\blacksquare$
+
+## Common Pitfalls
+
+- **Confusing the two states' levels.** Microstates are complete
+  arrangements; macrostates are summaries, and the multiplicity is
+  a property of the summary, not of any single arrangement.
+- **Reading the most probable macrostate as mandatory.** Large $N$
+  makes other macrostates rare, never impossible; fluctuation theorems
+  exist precisely because small systems visit rare states.
+- **Forgetting distinguishability.** Coin flips distinguish sites;
+  quantum particles of the same species do not (L2's statistics),
+  and M4's Bose and Fermi counting changes the arithmetic.
+- **Dropping the postulate.** Equal a priori probability is the
+  discipline's axiom; everything downstream (M2's temperature, M3's
+  partition function) inherits it, and its justification is the
+  ergodic hypothesis's hard problem.
+
+## Cross-References
+
+- **[F5: The Second Law](/course/f5-the-second-law/)**: the law whose
+  mechanism this counting supplies.
+- **[F3: Kinetic Theory](/course/f3-kinetic-theory/)**: the molecular
+  reality whose arrangements are counted.
+- **[M2: Boltzmann's Entropy](/course/m2-boltzmanns-entropy-and-temperature/)**:
+  the temperature read from the counting's slope.
+- **[M4: Quantum Statistics](/course/m4-quantum-statistics/)**: the
+  counting redone for indistinguishable particles.
+
+---
+
+## M2 Boltzmanns Entropy And Temperature
+URL: https://physics.wyattau.com/course/m2-boltzmanns-entropy-and-temperature/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage M", "url": "https://physics.wyattau.com/course/"},
+    {"name": "M2: Boltzmann's Entropy and Temperature", "url": "https://physics.wyattau.com/course/m2-boltzmanns-entropy-and-temperature/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what is temperature, once the
+counting is done? Can a temperature be negative, and what would
+that mean? What does heat flow from hot to cold look like in
+entropy's language? Failure to answer is the signal to read closely.
+
+**The Defect.** Temperature arrives as "how hot," calibrated by
+thermometers, and entropy as "disorder." The physics: temperature is
+a *slope*, $1/T = \partial S/\partial E$, the rate at which entropy
+grows as energy is added, and once entropy is multiplicity (M1),
+temperature becomes a property of the counting. That reading makes
+negative temperatures sensible (not colder than zero but *hotter
+than infinity*), explains why heat flows the way it does, and gives
+temperature its microscopic identity beyond F3's gas-specific
+kinetic energy.
+
+**The One-Line Reveal.** Temperature is the inverse of entropy's
+slope, $1/T = \partial S/\partial E$: systems where entropy grows
+slowly with energy are hot, and a system whose entropy *falls* with
+added energy has negative temperature, hotter than any positive
+temperature in the sense that heat flows from it to everything.
+
+**History.** The slope definition is Gibbs's and Boltzmann's
+jointly: Boltzmann's 1877 counting plus Gibbs's 1902 *Elementary
+Principles of Statistical Mechanics* formalized $S$ and its
+derivatives, and Planck's constant-fitting gave $k$ its value.
+Negative temperatures were understood by the 1950s and realized in
+nuclear spin systems (Purcell and Pound, 1951): a spin population
+inverted carries a negative absolute temperature, and the concept
+stopped being exotic the day the laser (a population-inverted
+medium) became engineering. Temperature's slope reading also
+clarifies the third law: as $E$ approaches the ground state's
+ceiling from above, $\partial S/\partial E$ diverges, so absolute
+zero is a limit approached, never crossed.
+
+## 1. The Slope Definition
+
+From M1's counting, entropy is $S(E) = k\ln\Omega(E)$ with $\Omega$
+the multiplicity at energy $E$. Define temperature by
+
+$$
+\frac{1}{T} = \frac{\partial S}{\partial E}
+$$
+
+The reading: adding energy to a cold system (few ways to spend it)
+buys lots of new microstates, steep slope, small $T$; adding energy
+to a hot system (already spread over many states) buys few, flat
+slope, large $T$. Heat flow's direction drops out of the second law
+in one line: contact two systems and the combined entropy grows
+only if energy moves from steep-slope (cold) to flat-slope (hot),
+which is "hot to cold" rewritten in counting. For the ideal gas
+this slope reproduces F3's $\tfrac{3}{2}kT$; for other systems it
+generalizes, which is the point.
+
+## 2. Negative Temperature: Hotter Than Infinity
+
+A system whose entropy *decreases* as energy is added has negative
+$T$. The two-state solid does it: with most sites excited, adding
+energy *reduces* the number of arrangements (fewer empty slots
+remain), so $\partial S/\partial E < 0$. Population inversion in a
+laser's gain medium is the same arithmetic: more atoms in the upper
+level than the lower, negative absolute temperature, and the
+ordering of temperatures runs
+
+$$
+0^+ \; < \; \ldots \; < \; +\infty \; < \; -\infty \; < \; \ldots
+\; < \; 0^-
+$$
+
+Negative temperatures sit *above* positive infinity on the hotness
+scale: heat flows from a $-50\,\text{K}$ spin system to any positive-
+temperature body it touches. The catch: negative temperature needs
+a bounded spectrum (a maximum energy), which is why gases, whose
+kinetic energy is unbounded, never reach it.
+
+**Ponder (attempt the slope).** Attempt to derive heat flow's
+direction from the slope definition: two systems at $T_1 < T_2$
+exchange energy $\delta E$; write the total entropy change and
+decide which way $\delta E$ must run for it to be positive.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Total entropy change: $\delta S = \left(\frac{1}{T_1} -
+\frac{1}{T_2}\right)\delta E$ with $\delta E$ the energy *gained by
+system 1*. For $T_1 < T_2$, $1/T_1 > 1/T_2$, so $\delta S > 0$
+requires $\delta E > 0$: energy flows *into* the colder (steeper)
+system. The second law is the slope comparison, and heat flow's
+folk direction ("hot to cold") is its consequence, not its
+definition. With a negative temperature in the mix, energy flows
+from the negative system to every positive one, the slope
+comparison's automatic verdict.
+
+</div>
+</details>
+
+**Ponder (attempt the inversion).** Attempt to read the temperature
+of M1's two-state solid as a function of the excited fraction $f$:
+compute $T$ at $f = 10\%$, $50\%$, and $70\%$, and decide what the
+laser's population inversion demands.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+$S = k\ln\binom{N}{Nf}$ gives, via Stirling, $1/T = (k/\varepsilon)
+\ln\left(\frac{1-f}{f}\right)$, so $T = \varepsilon/(k\ln((1-f)/f))$.
+At $f = 10\%$: $T = \varepsilon/(k \times 2.20) \approx
+0.45\,\varepsilon/k$, cold. At $f = 50\%$: $\ln 1 = 0$,
+$T = \infty$, the flattest slope. At $f = 70\%$: $T =
+\varepsilon/(k \times (-0.847)) \approx -1.18\,\varepsilon/k$,
+negative: the $70\%$ system is hotter than the $50\%$ system,
+which is hotter than any finite positive temperature. A laser's
+gain medium needs $f > 50\%$ to amplify: pumping past infinity,
+the industry's strangest temperature requirement.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the slope definition's reading for the ideal gas: show
+   $1/T = 3Nk/2E$, and recover F3's energy.
+2. State which entropy changes when heat flows, and why the second
+   law picks the direction.
+3. Compute the temperature of M1's two-state solid at $60\%$
+   excited fraction, and its sign.
+4. State the two conditions negative temperature requires, and why
+   an ideal gas can never reach one.
+5. Trap: "negative temperature is below absolute zero." Decide the
+   ordering on the hotness scale.
+6. Compute the entropy of mixing for equal moles of two ideal
+   gases, and connect to F5's free-expansion answer.
+7. Decide why the third law follows from the slope reading: what
+   happens to $\partial S/\partial E$ near the ground state's
+   ceiling?
+8. Synthesise with F3 and K1: state what F3's kinetic temperature
+   is a special case of, and what K1's Planck counting shares with
+   M2's slope.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** For an ideal gas $S = Nk\ln(E^{3/2}) + \ldots$, so
+$1/T = \partial S/\partial E = 3Nk/2E$, giving $E = \tfrac{3}{2}
+NkT$: the kinetic identity derived from counting, not assumed.
+**2.** Both entropies change; the total rises when energy leaves
+the flatter slope for the steeper one: the direction chosen by
+which comparison makes $\delta S$ positive.
+**3.** $T = \varepsilon/(k\ln(0.4/0.6)) = \varepsilon/(k \times
+(-0.405)) \approx -2.5\,\varepsilon/k$: negative, and hotter than
+every positive temperature.
+**4.** Negative temperature needs a bounded spectrum (a maximum
+energy) and internal equilibrium; the ideal gas's kinetic energy
+is unbounded, so its slope never goes negative: gases have no
+ceiling to invert against.
+**5.** Negative temperatures are *above* positive infinity: they
+dump heat into any positive system. "Below zero" reads the wrong
+axis; the temperature axis wraps through infinity.
+**6.** $\Delta S_\text{mix} = -nR(x_1\ln x_1 + x_2\ln x_2)$, and
+for a 50-50 mix per mole pair: $2R\ln 2 \approx 11.5\,\text{J/K}$
+per mole of each: the free expansion's $nR\ln 2$ again, mixing
+being many small expansions at once.
+**7.** Near the ground state, adding energy creates a
+disproportionate burst of new arrangements, so the slope
+$\partial S/\partial E$ diverges and $T \to 0^+$: absolute zero is
+infinite slope, approachable from above, never reached (the third
+law as slope arithmetic).
+**8.** F3's $\tfrac{3}{2}kT$ kinetic reading is the ideal gas's
+special case of the slope definition; K1's Planck counting shares
+the exact move (multiply the count, take the log): entropy and
+temperature are counting's slope, in every system from spin solid
+to star.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Spin System's Thermometer
+
+**Problem.** M1's $100$-site two-state solid sits at $60\%$
+excitation. Compute its temperature in units of $\varepsilon/k$,
+its entropy, and what happens when it is brought into contact with
+a fresh $10\%$-excited solid of equal size.
+
+**Solution.** The temperature:
+
+$$
+T = \frac{\varepsilon}{k\ln\left(\frac{1 - f}{f}\right)} =
+\frac{\varepsilon}{k\ln(0.4/0.6)} \approx -2.47\,\frac{\varepsilon}{k}
+$$
+
+negative, and hotter than any positive-temperature body. Entropy of
+the $60$-excitation macrostate: $S = k\ln\binom{100}{60} \approx
+k \times 27.0 \approx 3.7\times10^{-22}\,\text{J/K}$. On contact,
+the combined system's $100$ sites hold $64$ excitations ($70 + 10$
+spread over $200$ sites: $f = 40\%$), which is *positive*
+temperature: the inverted solid dumps energy into the fresh one
+until both equilibrate at $40\%$, heat flowing from the negative
+system to the positive one exactly as the slope comparison demands.
+The exercise is a laser's energy accounting in a hundred sites:
+population inversion as a negative-temperature thermometer, and
+equilibrium as the slope's equalization. $\blacksquare$
+
+## Common Pitfalls
+
+- **Reading negative temperature as "colder."** The hotness scale
+  runs through infinity; negative sits above all positive, and
+  contact proves it by energy's direction.
+- **Assuming temperature equals average kinetic energy everywhere.**
+  That identity is ideal-gas specific; spin systems, radiation
+  fields, and two-level media have temperatures their kinetic
+  energies know nothing about.
+- **Forgetting the bounded spectrum requirement.** Negative
+  temperature needs a ceiling; unbounded kinetic spectra cannot
+  invert, which is why the phenomenon lives in spins, radiation,
+  and lasers.
+- **Treating the third law as unreachable trivia.** The slope
+  diverges near the ground state: absolute zero's unattainability
+  is the same arithmetic, with cryogenics' dilution refrigerators
+  as the engineering of approaching it.
+
+## Cross-References
+
+- **[M1: Counting States](/course/m1-counting-states/)**: the
+  multiplicities whose slope this is.
+- **[F5: The Second Law](/course/f5-the-second-law/)**: the law the
+  slope comparison restates.
+- **[K1: Blackbody Radiation](/course/k1-blackbody-radiation/)**: the
+  Planck counting the slope generalizes.
+- **[M3: Partition Functions](/course/m3-partition-functions/)**: the
+  counting machine that computes $S(E)$ in one integral.
+
+---
+
+## M3 Partition Functions
+URL: https://physics.wyattau.com/course/m3-partition-functions/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage M", "url": "https://physics.wyattau.com/course/"},
+    {"name": "M3: Partition Functions", "url": "https://physics.wyattau.com/course/m3-partition-functions/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what is the Boltzmann factor?
+What does one function need to store to give all of thermodynamics?
+Why does a state's population fall exponentially with its energy?
+Failure to answer is the signal to read closely.
+
+**The Defect.** Statistical mechanics is taught as a parade of
+ensembles with separate derivations, and the unifying machine is
+lost: for a system in contact with a heat bath at temperature $T$,
+*every* equilibrium quantity (average energy, heat capacity,
+pressure, entropy, free energy) is computed from one sum, the
+**partition function** $Z = \sum_i e^{-E_i/kT}$. The second defect:
+the Boltzmann factor $e^{-E/kT}$ is quoted without its derivation,
+which M2's slope definition supplies in three lines: the factor is
+what the reservoir's entropy bookkeeping decrees for a subsystem.
+
+**The One-Line Reveal.** A subsystem in a bath at $T$ occupies
+state $i$ with probability $P_i = e^{-E_i/kT}/Z$, the Boltzmann
+factor normalized; the sum $Z$ is thermodynamics' generator, and
+differentiating it once gives energy, twice gives heat capacity,
+and a logarithm gives the free energy.
+
+**History.** Josiah Willard Gibbs built the ensemble formalism in
+*Elementary Principles of Statistical Mechanics* (1902), his last
+book, unifying Boltzmann's gas work and Maxwell's distribution into
+the canonical, microcanonical, and grand-canonical machines. Gibbs's
+notation survives intact, and Einstein, who called Gibbs's book the
+greatest he had read, used it as scaffolding for his own fluctuation
+calculations. The Boltzmann factor's empirical life predates the
+machine (K1's spectrum is it applied to radiation), and the
+partition function's quantum version, summing over energy levels
+instead of classical states, was Sommerfeld's and Planck-school
+work in the 1910s: the machine predates quantum mechanics and
+absorbed it without changing shape.
+
+## 1. The Boltzmann Factor, Derived from the Slope
+
+Put a small subsystem (one atom, one oscillator) in contact with a
+reservoir at temperature $T$. The probability that the subsystem
+holds energy $E_i$ is proportional to the reservoir's multiplicity
+when it keeps $E_i$ for itself: $\Omega_\text{res}(E_\text{tot} -
+E_i)$. Take the log and expand to first order in $E_i$:
+
+$$
+\ln\Omega_\text{res} = \ln\Omega_0 - \frac{E_i}{kT}
+\quad\Longrightarrow\quad
+P_i = \frac{e^{-E_i/kT}}{Z}
+$$
+
+using M2's slope $1/T = \partial S/\partial E$: the Boltzmann factor
+is the reservoir's entropy bookkeeping seen from inside the
+subsystem. High-energy states are exponentially rare, and the
+rarity's rate is the temperature: cold baths punish excited states,
+hot baths tolerate them. The partition function
+
+$$
+Z = \sum_i e^{-E_i/kT}
+$$
+
+normalizes the probabilities, and its derivatives generate
+everything:
+
+$$
+\langle E\rangle = -\frac{\partial \ln Z}{\partial \beta}, \qquad
+F = -kT\ln Z, \qquad \beta = \frac{1}{kT}
+$$
+
+energy, free energy, and by more differentiating, entropy, pressure,
+heat capacity: one sum, all of equilibrium thermodynamics.
+
+**Ponder (attempt the two-level machine).** Attempt the canonical
+arithmetic for a two-level system ($0$, $\varepsilon$): compute $Z$,
+the excited-state probability, the average energy at high and low
+temperature, and check both limits against your physical intuition.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+$Z = 1 + e^{-\beta\varepsilon}$. Excited probability $P_e =
+e^{-\beta\varepsilon}/Z$. Average energy $\langle E\rangle =
+\varepsilon P_e = \varepsilon/(e^{\beta\varepsilon} + 1)$. Limits:
+$\beta\varepsilon \to \infty$ (cold) gives $Z \to 1$, $P_e \to 0$,
+$\langle E\rangle \to 0$: everyone in the ground state, no energy
+to spend. $\beta\varepsilon \to 0$ (hot) gives $Z \to 2$,
+$P_e \to 1/2$, $\langle E\rangle \to \varepsilon/2$: half the
+subsystems excited, the classical limit where every level is
+equally affordable. The machine's arithmetic matches the physics at
+both ends, and M4's Bose and Fermi versions will show what
+indistinguishability does to the middle.
+
+</div>
+</details>
+
+**Ponder (attempt the generator).** Attempt to verify that the
+partition function is more than a normalizer: differentiate $\ln Z$
+with respect to $\beta$ for the two-level system and recover
+$\langle E\rangle$, then decide what one more differentiation
+gives.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+$\ln Z = \ln(1 + e^{-\beta\varepsilon})$, so $-\partial \ln
+Z/\partial \beta = \varepsilon e^{-\beta\varepsilon}/(1 +
+e^{-\beta\varepsilon}) = \langle E\rangle$: the first derivative is
+the mean energy. The second derivative gives the heat capacity:
+$C = \partial\langle E\rangle/\partial T = k(\beta\varepsilon)^2
+e^{\beta\varepsilon}/(1 + e^{\beta\varepsilon})^2$, which peaks
+near $\beta\varepsilon \approx 2.4$ and vanishes at both extremes
+(a Schottky anomaly, measured in spin systems). The generator's
+claim is literal: every thermodynamic observable is a derivative
+of one logarithm, which is why the partition function is the
+discipline's single object of worship.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Define the canonical ensemble's setting, and what distinguishes
+   it from M1's isolated counting.
+2. Compute $Z$ for a three-level ladder ($0$, $\varepsilon$,
+   $2\varepsilon$) and the ground-state probability at
+   $\beta\varepsilon = 2$.
+3. Derive the Boltzmann factor from M2's slope, and state where the
+   reservoir's entropy enters.
+4. Compute the average energy of the two-level system at
+   $\beta\varepsilon = 1$, and the excited fraction.
+5. Trap: "the partition function is just the normalization, so it
+   carries no physics." Decide what the derivatives actually give.
+6. State Einstein's and Debye's use of the partition function for
+   solids, and what the Einstein model gets right and wrong.
+7. Decide why the equipartition theorem (F3's $\tfrac{1}{2}kT$ per
+   degree) emerges from the partition function at high temperature,
+   and when it fails (K1's catastrophe).
+8. Synthesise with K1 and F6: state which of K1's spectra is the
+   radiation field's partition function, and what F6's engines
+   compute with $F = -kT\ln Z$.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Fixed temperature (contact with a reservoir), fluctuating
+energy; M1's microcanonical counting fixed energy instead, and the
+canonical trades exact energy for a temperature: the experimental
+norm.
+**2.** $Z = 1 + e^{-2} + e^{-4} \approx 1.1547$; ground
+probability $1/Z \approx 86.6\%$: the ladder's bottom floor takes
+the crowd, as Boltzmann's exponential demands.
+**3.** Subsystem energy $E_i$ leaves the reservoir
+$\Omega_\text{res}(E_\text{tot} - E_i)$, whose log's slope is
+$-1/kT$: expanding to first order gives the factor $e^{-E_i/kT}$,
+the reservoir's bookkeeping as the subsystem's fate.
+**4.** $\langle E\rangle = \varepsilon/(e + 1) \approx
+0.269\varepsilon$, excited fraction $e^{-1}/(1 + e^{-1}) \approx
+26.9\%$: a quarter excited at one quantum of thermal energy, the
+crossover M1's $hf = kT$ border described.
+**5.** $Z$ is the generator: $\ln Z$ differentiates to mean energy,
+free energy, entropy, pressure, and heat capacity, each derivative
+one observable deeper: the normalizer view misses the entire
+output side of the machine.
+**6.** Einstein's 1907 solid model summed independent oscillators,
+predicting heat capacity's fall at low temperature (classical
+Dulong-Petit's $3R$ breaking down): right on the fall, wrong on the
+shape, and Debye's 1912 phonon spectrum fixed the curve.
+**7.** At $kT \gg$ level spacing, $e^{-\beta E} \approx 1 -
+\beta E$, and the average energy per quadratic degree becomes
+$\tfrac{1}{2}kT$: equipartition is the machine's high-temperature
+expansion, failing exactly when levels stop being affordable,
+K1's cutoff in another costume.
+**8.** K1's Planck spectrum is the radiation field's partition
+function summed over oscillator modes (the same exponential
+occupancy); F6's engines compute work from free-energy differences
+$F = -kT\ln Z$, so the Carnot bound and the partition function are
+the same thermodynamics in two costumes.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Two-Level Thermometer
+
+**Problem.** A spin-1/2 paramagnet in a magnetic field is a two-level
+system with splitting $\Delta E = g\mu_B B \approx 2\,\text{J/mol}$
+at one tesla. Compute the partition function per spin at $4\,\text{K}$,
+the excited fraction, the average energy, and the heat capacity's
+peak position, and decide what the magnetometer measures.
+
+**Solution.** $\beta\Delta E = \Delta E/(RT)$ per mole units:
+$2/(8.314 \times 4) \approx 0.060$, so
+
+$$
+Z = 1 + e^{-0.060} \approx 1.942, \qquad
+f_\text{excited} = \frac{e^{-0.060}}{1.942} \approx 48.4\%
+$$
+
+Average energy per mole: $\langle E\rangle = \Delta E
+f_\text{excited} \approx 0.97\,\text{J/mol}$, nearly half the
+splitting's value: at $4\,\text{K}$ the splitting is already small
+against thermal energy, and the spins are almost evenly split. The
+heat capacity peaks where $\beta\Delta E \approx 2.4$, that is
+$T \approx 0.1\,\text{K}$: the Schottky anomaly's position is a
+thermometer, and measuring its height calibrates the spin density.
+Paramagnetic salt thermometers, working down to millikelvins in
+dilution refrigerators, are this worked example wearing a
+thermometer sticker: one exponent, one field, and the temperature
+read off the anomaly's shape. $\blacksquare$
+
+## Common Pitfalls
+
+- **Treating $Z$ as bookkeeping.** It is the generator; every
+  thermodynamic quantity is a derivative of its logarithm, and
+  "just normalizing" forfeits the machine.
+- **Summing classical states for quantum systems.** Indistinguishable
+  particles overcount; M4's Bose and Fermi sums replace the
+  classical $Z$, and the corrections are exactly the quantum
+  statistics' content.
+- **Forgetting the reservoir.** The canonical ensemble presumes
+  contact with a bath; isolated systems live in M1's microcanonical
+  counting, and mixing the two produces wrong fluctuations.
+- **Applying equipartition below the crossover.** $\tfrac{1}{2}kT$
+  per degree holds when $kT$ dwarfs the level spacing: frozen modes
+  (K1's catastrophe, M4's statistics) drop out of $Z$ and out of
+  the heat capacity.
+
+## Cross-References
+
+- **[M2: Boltzmann's Entropy](/course/m2-boltzmanns-entropy-and-temperature/)**:
+  the slope the factor is derived from.
+- **[K1: Blackbody Radiation](/course/k1-blackbody-radiation/)**: the
+  radiation field's partition function.
+- **[M4: Quantum Statistics](/course/m4-quantum-statistics/)**: the
+  machine rebuilt for indistinguishability.
+- **[F6: Heat Engines](/course/f6-heat-engines/)**: the free energy
+  engines spend.
+
+---
+
+## M4 Quantum Statistics
+URL: https://physics.wyattau.com/course/m4-quantum-statistics/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage M", "url": "https://physics.wyattau.com/course/"},
+    {"name": "M4: Quantum Statistics", "url": "https://physics.wyattau.com/course/m4-quantum-statistics/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: can two photons occupy the same
+state? Can two electrons? What is a Bose-Einstein condensate? Failure
+to answer is the signal to read closely.
+
+**The Defect.** Quantum statistics is taught as two distribution
+formulas, Bose-Einstein and Fermi-Dirac, with the counting behind
+them compressed. The physics: *indistinguishability* changes the
+arithmetic fundamentally. Identical bosons (integer spin) can share
+states and their multiplicity counts combinations, producing
+clumping and condensation; identical fermions (half-integer spin)
+cannot, producing exclusion and degeneracy pressure. The second
+defect is the reach: the same two distributions explain blackbody
+radiation, the electron gas in metals, white dwarfs, neutron stars,
+superfluid helium, and the laser, which is why M4 is the stage
+where the course's quantum and thermal threads knit.
+
+**The One-Line Reveal.** Indistinguishable particles obey two
+statistical laws: bosons clump into shared states with mean
+occupancy $1/(e^{\beta(E-\mu)} - 1)$ (condensing at low
+temperature into one collective state), fermions fill states one
+per quantum with occupancy $1/(e^{\beta(E-\mu)} + 1)$ up to the
+Fermi energy, and between the two statistics the universe's matter
+and light divide themselves completely.
+
+**History.** Satyendra Nath Bose sent Einstein a 1924 paper deriving
+Planck's law by counting indistinguishable photons, with no
+quantization postulate; Einstein translated it, extended the
+counting to atoms, and predicted in 1925 that a gas could condense
+into a single quantum state. Enrico Fermi and Paul Dirac
+independently produced the exclusion-based statistics in 1926, and
+Pauli's 1940 spin-statistics theorem made the integer/half-integer
+split a theorem rather than a rule. Subrahmanyan Chandrasekhar's
+1930s work computed white dwarfs standing on fermion degeneracy
+(Nobel 1983), and the Bose-Einstein condensate was finally made in
+1995: rubidium at $170\,\text{nK}$ (Cornell and Wieman) and sodium
+at $2\,\mu\text{K}$ (Ketterle), sharing the 2001 Nobel, seventy
+years after the prediction. Bose died in 1974, unaware his
+three-page letter had opened a branch of physics.
+
+## 1. Two Countings, Two Distributions
+
+Counting indistinguishable particles among energy levels changes
+the multiplicities. **Bosons** (photons, helium-4, gluons) may pile
+into one state, and the mean occupancy of a level of energy $E$ is
+
+$$
+\bar{N} = \frac{1}{e^{\beta(E - \mu)} - 1}
+$$
+
+**Fermions** (electrons, protons, neutrons) fill states once each:
+
+$$
+\bar{N} = \frac{1}{e^{\beta(E - \mu)} + 1}
+$$
+
+with $\mu$ the chemical potential, the energy that changes the
+particle count. At zero temperature the fermion distribution is a
+step: every state below the **Fermi energy** filled, none above,
+and the filled sea's pressure (K5's confinement bill) is what
+resists compression. Planck's law (K1) is the boson counting
+applied to radiation: Bose's original derivation, with no
+equipartition and no ad-hoc quantization, the mode occupancy
+formula doing all the work.
+
+## 2. Condensates and Degenerate Stars
+
+Cool a boson gas and the occupancy of the ground state grows; at a
+critical temperature
+
+$$
+T_c \approx \frac{3.3\,\hbar^2 n^{2/3}}{mk}
+$$
+
+a macroscopic fraction of all atoms occupies a single quantum
+state: the **Bose-Einstein condensate**, millions of atoms behaving
+as one wavefunction. Superfluid helium-4 is a condensate's cousin
+(frictionless flow, quantized vortices); lasers are photon
+condensates' practical cousins (photons in one mode). Degenerate
+fermion matter holds the cosmos's corpses together: a white dwarf
+is electron-degenerate matter with pressure independent of
+temperature, and Chandrasekhar's limit ($1.4$ solar masses) marks
+where even fermion pressure loses to gravity, collapsing the core
+toward neutron degeneracy, and past that, the black hole.
+
+**Ponder (attempt Bose's counting).** Attempt to derive Planck's law
+Bose's way: count indistinguishable photons among modes, compute the
+mean occupancy, and verify that no ad-hoc quantization assumption
+entered.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Bose counted the ways to distribute $N$ indistinguishable photons
+among modes of energy $h\nu$: the multiplicity is a combinations
+count, and maximizing entropy with fixed total energy gives mean
+occupancy $\bar{N} = 1/(e^{h\nu/kT} - 1)$ directly. Multiplying by
+the mode density ($8\pi\nu^2/c^3$ from H5's counting) gives
+Planck's law exactly, with no $E = hf$ assumption inserted: the
+quantum emerges from indistinguishability plus discreteness of
+modes. The economy stunned Einstein: Planck's 1900 postulate was
+derivable from statistics alone, which is why Einstein translated
+the paper and immediately extended it.
+
+</div>
+</details>
+
+**Ponder (attempt the corpse).** Attempt to explain a white dwarf's
+resistance to gravity without any force: a solar mass compressed to
+Earth's size, electrons packed to degeneracy. Compute the Fermi
+energy's order of magnitude and decide why the Pauli principle, not
+pressure laws, holds the star.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<details class="wn-spoiler-body">
+
+White-dwarf densities put electrons a tenth of an angstrom apart,
+so the Fermi energy $\approx \hbar^2/(2m_e\Delta x^2)$ (K5's
+confinement energy) reaches megaelectronvolts, corresponding to
+$10^9\,\text{K}$ of classical temperature: the electrons are a
+degenerate gas whose pressure is set by the Pauli-filled sea, not
+by heat. No temperature law is needed: compression shrinks
+$\Delta x$, raising the Fermi energy and the pressure
+mechanically. The star stands on symmetry, and when gravity
+exceeds the electron degeneracy ceiling (Chandrasekhar's $1.4$
+solar masses), the electrons merge with protons into neutrons:
+the next floor, held by the same principle with a heavier fermion.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. State the occupancy formulas for bosons and fermions, and what
+   the $+1$ versus $-1$ encodes.
+2. Compute the Bose-Einstein condensation temperature for
+   rubidium-87 ($n = 10^{14}\,\text{cm}^{-3}$, $m = 1.44\times
+   10^{-25}\,\text{kg}$), and compare with the $170\,\text{nK}$
+   achieved.
+3. Compute the Fermi energy of copper's conduction electrons
+   ($n = 8.5\times10^{28}\,\text{m}^{-3}$).
+4. State which statistics governs photons, helium-4, and electrons,
+   and what the spin-statistics theorem says about the split.
+5. Trap: "bosons attract each other, that's why they condense."
+   Decide the actual mechanism.
+6. Compute a $2\,\text{eV}$ electron's probability of occupying a
+   state $0.5\,\text{eV}$ above the Fermi level at room temperature,
+   from Fermi-Dirac.
+7. Decide why the laser is "bosons at work" and the transistor is
+   "fermions at work," from each device's occupancy need.
+8. Synthesise with L2 and K1: state what the spin-statistics theorem
+   connects, and what K1's blackbody spectrum is in this chapter's
+   language.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Bosons: $1/(e^{\beta(E-\mu)} - 1)$, the minus sign allowing
+occupancy above one (clumping); fermions: $1/(e^{\beta(E-\mu)} +
+1)$, the plus sign capping occupancy at one (exclusion): the sign
+is the statistics.
+**2.** $T_c = 3.3\hbar^2 n^{2/3}/(mk) \approx 3.3(1.055\times
+10^{-34})^2 (10^{20})^{2/3}/(1.44\times10^{-25} \times 1.38\times
+10^{-23}) \approx 100\,\text{nK}$: the achieved $170\,\text{nK}$
+with evaporative cooling matches, and the condensed fraction grew
+past half.
+**3.** $E_F = \hbar^2(3\pi^2n)^{2/3}/2m \approx 7.0\,\text{eV}$:
+copper's electrons form a degenerate sea with Fermi velocity
+$1.6\times10^6\,\text{m/s}$, and N1's conductivity reads off this
+sea.
+**4.** Photons and helium-4: bosons; electrons: fermions. The
+spin-statistics theorem (Pauli 1940): integer spin demands Bose
+statistics, half-integer demands Fermi, a consequence of
+relativistic quantum field theory that no nonrelativistic
+argument can derive.
+**5.** Bosons do not attract: identical bosons' amplitudes
+*reinforce* when sharing a state, so shared states carry more
+probability than separate ones. The clumping is statistics, not
+force, which is why the condensate forms at zero interaction
+energy in principle.
+**6.** $f = 1/(e^{(E - E_F)/kT} + 1) = 1/(e^{0.5/0.026} + 1) =
+1/(e^{19.2} + 1) \approx 4.6\times10^{-9}$: a few parts per
+billion above the Fermi level are occupied at room temperature,
+and that thin excited tail *is* the transistor's current.
+**7.** A laser needs many photons in one mode: bosons oblige, so
+stimulated emission piles into the same state. A transistor needs
+a controllable thin electron tail above a Fermi sea: fermions
+oblige with exponentially sharp edges. One device spends boson
+clumping, the other spends fermion exclusion.
+**8.** The theorem ties spin's integer-ness to the statistics, the
+rule L2's fermions obeyed and M4's bosons obey inversely; and K1's
+blackbody spectrum is precisely Bose counting plus mode density:
+Planck's law stated as a photon occupancy curve.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: Planck's Law, Bose's Way
+
+**Problem.** Derive the radiation spectrum by counting
+indistinguishable photons in the electromagnetic modes: compute the
+mean occupancy per mode at temperature $T$, assemble the spectral
+energy density, and compare its high-frequency limit with Wien's
+and its low-frequency limit with Rayleigh's.
+
+**Solution.** Mean occupancy of a mode at energy $h\nu$:
+
+$$
+\bar{N} = \frac{1}{e^{h\nu/kT} - 1}
+$$
+
+Mode density: $8\pi\nu^2/c^3$ per volume per frequency. Spectral
+energy density:
+
+$$
+u(\nu) = \frac{8\pi h\nu^3}{c^3}\,\frac{1}{e^{h\nu/kT} - 1}
+$$
+
+High frequency: the $-1$ in the denominator drops out, giving
+Wien's exponential falloff. Low frequency: expand the exponential,
+$e^{x} - 1 \approx x$, giving the Rayleigh-Jeans form with the
+quantum's $h$ cancelling and the classical counting surviving: both
+historical limits fall out of one occupancy formula. K1's
+catastrophe is here visible as the low-frequency expansion's
+failure at high frequency, cured by the $-1$ that Bose's
+indistinguishability counting supplies. The whole spectrum, the
+whole controversy, and the whole quantum, in one occupancy curve.
+$\blacksquare$
+
+## Common Pitfalls
+
+- **Reading statistics as attraction.** Bosons' clumping is
+  amplitude reinforcement, not force; fermions' exclusion is
+  symmetry, not repulsion. Neither needs an interaction term.
+- **Forgetting indistinguishability changes the count.** Classical
+  statistics double-counts identical particles; the Bose and Fermi
+  multiplicities differ from Maxwell-Boltzmann's by exactly the
+  occupancy signs, and the differences are measurable.
+- **Assuming degeneracy pressure needs cold.** Degenerate matter is
+  temperature-independent: the pressure comes from filling, not
+  from heat, which is why white dwarfs cool without shrinking.
+- **Confusing condensation with liquefaction.** A BEC is millions of
+  atoms in *one quantum state* at nanokelvin temperatures; it is
+  not a droplet, and its coherence (one wavefunction for the cloud)
+  is the property that matters.
+
+## Cross-References
+
+- **[M1: Counting States](/course/m1-counting-states/)**: the
+  distinguishable counting this chapter replaces.
+- **[L2: Spin and Pauli](/course/l2-spin-and-the-pauli-principle/)**:
+  the spin side of the statistics theorem.
+- **[K1: Blackbody Radiation](/course/k1-blackbody-radiation/)**: the
+  spectrum re-derived without postulate.
+- **[N4: Superconductivity](/course/n4-superconductivity/)**: fermions
+  pairing into bosons, and condensing.
+
+---
+
+## M5 Phase Transitions
+URL: https://physics.wyattau.com/course/m5-phase-transitions/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage M", "url": "https://physics.wyattau.com/course/"},
+    {"name": "M5: Phase Transitions", "url": "https://physics.wyattau.com/course/m5-phase-transitions/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what happens at a substance's
+triple point? What is a supercritical fluid? Why do different
+substances' phase transitions show the same exponents? Failure to
+answer is the signal to read closely.
+
+**The Defect.** Phase transitions are taught as lines on a diagram
+with latent heats memorized, and the two deep facts are skipped.
+First: phases *end*. Above the critical point, liquid and gas are
+one substance, indistinguishable, and the boiling line stops:
+no boundary exists to cross. Second: at transitions
+matter displays **critical opalescence** (clouds of density
+fluctuations at every scale) and its exponents turn out *universal*,
+shared by magnets, fluids, and mixtures, a fact that needed
+Kadanoff and Wilson's renormalization group to explain and earned
+the 1982 Nobel.
+
+**The One-Line Reveal.** A phase diagram is a map of which
+macrostate wins the multiplicity contest, and phase boundaries are
+where two winners tie: latent heat is the multiplicity jump's
+price, the critical point is where the distinction dies, and near
+it, universality makes every substance behave the same.
+
+**History.** Thomas Andrews mapped carbon dioxide's isotherms in
+1869 and discovered the critical point: above $31^\circ\text{C}$
+the liquid-gas boundary vanished, and the gas could not be
+liquefied by pressure alone. Van der Waals's 1873 thesis (F2's
+equation) described the loops, and Maxwell's 1875 construction
+replaced the unphysical loops with a straight line, deriving the
+coexistence conditions. Gibbs's phase rule (1875-78) organized all
+equilibria by counting degrees of freedom. Heike Kamerlingh Onnes
+liquefied helium in 1908 (Nobel 1913), opening the cryogenic
+regime where N4's superconductivity waited. Friedrich Reinitzer
+found liquid crystals in 1888 (cholesterol from carrots, double
+melting points) and the fourth state of solid-fluid order entered
+the display industry. Kenneth Wilson's renormalization group
+(1971, Nobel 1982) explained universality: at criticality, systems
+become scale-invariant, and all microscopic details wash out.
+
+## 1. The Phase Diagram: a Map of Winning Macrostates
+
+Each region of a pressure-temperature diagram is a phase whose
+free energy is lowest there; boundaries are ties, and crossings pay
+**latent heat** (the multiplicity jump's energy price: water's
+$2.26\,\text{MJ/kg}$ evaporating). The **triple point** is where
+solid, liquid, and gas coexist (water's: $0.01^\circ\text{C}$,
+$611.7\,\text{Pa}$, the kelvin's defining point); the **critical
+point** is where liquid and gas become identical (water's:
+$374^\circ\text{C}$, $218\,\text{atm}$), beyond which a
+**supercritical fluid** fills the map: liquid-like density, gas-like
+flow, no boundary to cross. Supercritical carbon dioxide
+($31^\circ\text{C}$, $73.8\,\text{atm}$) decaffeinates coffee,
+dry-cleans, and extracts hops: the critical point as an industry.
+Water's own diagram has the famous anomalies (ice floats, melting
+line tilts backwards, $15$ known solid phases), each one a
+hydrogen-bond geometry's fingerprint.
+
+## 2. Universality: the Same Exponents Everywhere
+
+Near a critical point, quantities follow power laws: density
+difference $\propto (T_c - T)^{0.325}$, correlation length grows
+without bound, and fluctuations appear at every scale (critical
+opalescence: the fluid clouds). The shock, proven by the
+renormalization group: the exponents depend not on the substance
+but on *symmetry and dimension*. A magnet's spin transition and a
+fluid's critical point share exponents because both reduce to the
+same coarse-grained mathematics (the Ising model, L2's lattice
+cousin): universality is the statement that microscopic detail
+dies at criticality, and the phase transition is the most
+democratic phenomenon in physics.
+
+**Ponder (attempt the vanishing).** Attempt to see what happens at
+the critical point: why does the meniscus disappear, what does
+critical opalescence look like, and what is the fluid's density
+there?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+At the critical temperature, liquid and gas densities *equalize*:
+there is no density difference for the meniscus to mark, so the
+boundary fades and vanishes. Near the point, density fluctuations
+appear at every scale, scattering light of all wavelengths: the
+fluid turns milky (opalescence), the visual signature of a
+correlation length diverging. At the critical density the fluid is
+supercritical: about $0.3$ to $0.5\,\text{g/cm}^3$, liquid-like
+density with gas-like viscosity, a solvent that diffuses through
+solids and dissolves like a liquid, which is why decaffeination,
+dry cleaning, and chromatography run on it. The phases do not
+transform at the critical point; they *merge*, and the distinction
+itself dies.
+
+</div>
+</details>
+
+**Ponder (attempt the universality).** Attempt to see why a magnet
+and a fluid share critical exponents: what could a nickel lattice's
+spin alignment and a kettle's density fluctuations possibly have in
+common, and what does the renormalization group's coarse-graining
+say?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+At criticality the correlation length diverges: fluctuations exist
+at every scale, from atomic to macroscopic. Coarse-grain the
+system, replacing blocks of atoms with blocks of blocks, and the
+description stays *the same shape*: only two things survive the
+washing, the symmetry of the order parameter and the dimension of
+space. Nickel's spins and a fluid's density both live in the
+two-dimensional order-parameter, three-dimensional space class,
+so both share exponents: the Ising universality class. The
+renormalization group is the machine that formalizes the washing,
+and its prediction that exponents are universal, independent of
+microscopic chemistry, is one of physics' deepest verified claims.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. State water's triple point conditions, and why the kelvin is
+   anchored near it.
+2. Compute the pressure at which water boils on Everest's summit
+   ($P \approx 0.35\,\text{atm}$), from the Clausius-Clapeyron
+   relation's direction, and state what temperature results.
+3. Define supercritical fluid, and state its two contradictory
+   properties.
+4. State Gibbs' phase rule $F = C - P + 2$, and compute the degrees
+   of freedom at water's triple point.
+5. Trap: "at the critical point the substance is part liquid and
+   part gas." Decide the error and the correct statement.
+6. Compute the energy to vaporize $1\,\text{kg}$ of water at
+   $100^\circ\text{C}$, and compare with heating it from $0^\circ
+   \text{C}$: state what the difference's size means.
+7. Decide why liquid crystals have a phase of their own, and what
+   the order parameter is there.
+8. Synthesise with F5 and M4: state which law the phase boundary
+   ties equalize (free energies), and which statistics helium-4's
+   superfluid transition runs on.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $0.01^\circ\text{C}$ at $611.7\,\text{Pa}$: three phases
+coexist, and the triple point's temperature is reproducible to
+microkelvin by any laboratory, which is why the kelvin was defined
+there (now via $k_B$, with the water point preserved as a
+calibration).
+**2.** Lower pressure means lower boiling temperature: near
+$0.35\,\text{atm}$ water boils around $72^\circ\text{C}$, which is
+why mountain tea is weak and pressure cookers reverse the trick by
+raising the pressure to $2\,\text{atm}$ and the boiling point to
+$120^\circ\text{C}$.
+**3.** A fluid above its critical temperature and pressure, beyond
+the boiling line: liquid-like density (dissolving power) with
+gas-like viscosity and diffusivity (penetrating solids). Neither
+phase, one substance.
+**4.** $F = C - P + 2$: components minus phases plus two. At
+water's triple point, $F = 1 - 3 + 2 = 0$: no freedom at all, the
+pressure and temperature are fixed, which is why triple points
+make laboratory standards.
+**5.** At the critical point the substance is *neither*: the
+distinction between liquid and gas ceases to exist, densities
+merge, and calling it "part liquid, part gas" imports a boundary
+that has evaporated with the meniscus.
+**6.** Vaporizing: $2.26\,\text{MJ}$; heating $0$ to $100^\circ
+\text{C}$: $419\,\text{kJ}$. Breaking hydrogen bonds costs five
+times the warming, which is why steam burns worse than boiling
+water and why sweating works: the latent heat is the coolant.
+**7.** Liquid crystals flow like fluids but keep orientational
+order: the order parameter is the average molecular alignment,
+zero in the isotropic liquid, nonzero in the nematic phase. The
+display industry runs on electric fields tilting that order
+parameter pixel by pixel.
+**8.** Phase boundaries tie free energies (M3's $F = -kT\ln Z$),
+which is the second law's bookkeeping in diagram form; and
+helium-4's superfluid transition is Bose statistics condensing
+(M4's counting at $2.2\,\text{K}$), with helium-3's fermion
+version needing pairs (N4's cousin).
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Coffee Decaffeinator
+
+**Problem.** Supercritical $\text{CO}_2$ extracts caffeine with
+water as co-solvent at $90^\circ\text{C}$ and $250\,\text{atm}$.
+Confirm the fluid is supercritical ($T_c = 31.1^\circ\text{C}$,
+$P_c = 73.8\,\text{atm}$), compute how far past the critical
+coordinates the process runs, and decide why the solvent is ideal
+for food.
+
+**Solution.** The process runs at $90/31.1 \approx 2.9$ times the
+critical temperature and $250/73.8 \approx 3.4$ times the critical
+pressure: deep in the supercritical region, where $\text{CO}_2$ has
+liquid-like density (dissolving caffeine) and gas-like diffusivity
+(walking into solid coffee beans). The solvent's virtues: carbon
+dioxide is non-toxic, cheap, chemically inert at these conditions,
+and *removes itself* when the pressure drops, sublimating out of
+the decaffeinated beans with zero residue. The critical point's
+engineering is invisible to the coffee drinker and complete in the
+physics: past $31^\circ\text{C}$ and $73.8\,\text{atm}$, the
+liquid-gas distinction that constrains every ordinary solvent has
+ceased to exist, and extraction runs in the merged phase's
+properties. $\blacksquare$
+
+## Common Pitfalls
+
+- **Drawing the boiling line past the critical point.** The line
+  terminates; beyond it, no boiling exists because no distinction
+  exists, and "heating a liquid at fixed pressure past $T_c$" is
+  crossing a line that isn't there.
+- **Confusing the triple point with the freezing point.** The
+  triple point is a pressure-temperature coordinate where three
+  phases coexist; water's freezing point at one atmosphere is a
+  different, ordinary landmark.
+- **Reading latent heat as temperature change.** Latent heat changes
+  the *phase* at constant temperature, which is why the
+  Clausius-Clapeyron relation ties it to the boundary's slope.
+- **Expecting exponents to depend on the substance.** Universality
+  says otherwise: the exponents depend on symmetry and dimension,
+  and every Ising-class system shares them.
+
+## Cross-References
+
+- **[F2: The Ideal Gas](/course/f2-the-ideal-gas/)**: van der Waals'
+  corrections and the loops.
+- **[M4: Quantum Statistics](/course/m4-quantum-statistics/)**: the
+  condensation that superfluidity runs on.
+- **[F5: The Second Law](/course/f5-the-second-law/)**: the entropy
+  jumps latent heats price.
+- **[Stage N: Condensed Matter](/hub/)**: the solid phases, bands,
+  and magnets next door.
 
 ## Diagnostics
 

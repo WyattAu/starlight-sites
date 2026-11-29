@@ -653,7 +653,7 @@
       "id": "M1",
       "stage": "M",
       "title": "Counting states: microstates and multiplicity",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "F3"
       ]
@@ -662,7 +662,7 @@
       "id": "M2",
       "stage": "M",
       "title": "Boltzmann's entropy and temperature",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "M1",
         "F4"
@@ -672,7 +672,7 @@
       "id": "M3",
       "stage": "M",
       "title": "Partition functions: the counting machine",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "M2"
       ]
@@ -681,7 +681,7 @@
       "id": "M4",
       "stage": "M",
       "title": "Quantum statistics: bosons and fermions",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "M3",
         "L2"
@@ -691,7 +691,7 @@
       "id": "M5",
       "stage": "M",
       "title": "Phase transitions and the states of matter",
-      "status": "queued"
+      "status": "written"
     },
     {
       "id": "N1",

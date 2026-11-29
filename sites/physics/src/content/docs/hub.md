@@ -76,7 +76,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-65 written so far: chapters ship stage by stage, each with full
+70 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -187,11 +187,11 @@ reference notes you can read today.
 
 **Stage M — Statistical Mechanics** (5 chapters, Boltzmann's bridge: macroscopic thermodynamics from microscopic counting)
 
-- Counting states: microstates and multiplicity — *queued*
-- Boltzmann's entropy and temperature — *queued*
-- Partition functions: the counting machine — *queued*
-- Quantum statistics: bosons and fermions — *queued*
-- Phase transitions and the states of matter — *queued*
+- Counting states: microstates and multiplicity — *written*
+- Boltzmann's entropy and temperature — *written*
+- Partition functions: the counting machine — *written*
+- Quantum statistics: bosons and fermions — *written*
+- Phase transitions and the states of matter — *written*
 
 **Stage N — Condensed Matter** (4 chapters, bands, phonons, and why solids differ from one another)
 
