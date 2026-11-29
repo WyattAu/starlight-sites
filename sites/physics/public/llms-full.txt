@@ -40249,7 +40249,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-52 written so far: chapters ship stage by stage, each with full
+56 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -40338,10 +40338,10 @@ reference notes you can read today.
 
 **Stage J — Special Relativity** (4 chapters, the two postulates: time dilation, length contraction, one invariant speed)
 
-- The two postulates and what they cost — *queued*
-- Time dilation and length contraction — *queued*
-- Relativistic energy: E equals mc squared — *queued*
-- Spacetime diagrams and causality — *queued*
+- The two postulates and what they cost — *written*
+- Time dilation and length contraction — *written*
+- Relativistic energy: E equals mc squared — *written*
+- Spacetime diagrams and causality — *written*
 
 **Stage K — Quantum Foundations** (5 chapters, quantisation, wave-particle duality, the uncertainty principle)
 
@@ -57545,6 +57545,1071 @@ near point trade in every hand lens ever sold. $\blacksquare$
   the filters stacked in front of lenses.
 - **[Stage J: Special Relativity](/hub/)**: the aether contradiction
   Fresnel's transverse wave created, and what resolved it.
+
+---
+
+## J1 The Two Postulates
+URL: https://physics.wyattau.com/course/j1-the-two-postulates/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage J", "url": "https://physics.wyattau.com/course/"},
+    {"name": "J1: The Two Postulates", "url": "https://physics.wyattau.com/course/j1-the-two-postulates/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: are two events simultaneous for
+everyone? What is the speed of light for a passenger chasing a light
+beam? What did the Michelson-Morley experiment fail to find? Failure
+to answer is the signal to read closely.
+
+**The Defect.** Special relativity is introduced as a list of
+paradoxes, twins and shrinking rulers, with the two postulates
+mentioned once and the derivation never run. Running it is the whole
+point: from (1) the laws of physics are identical in all inertial
+frames and (2) light's speed is the same in all inertial frames,
+follows the relativity of *simultaneity*, which is the price of the
+second postulate and the root of every effect that follows. The
+historical defect: the aether's failure (Michelson-Morley 1887) was
+patched for eighteen years with ad-hoc contraction before Einstein
+removed the cause, and the removal cost physics the notion that
+"simultaneous" is a fact of nature.
+
+**The One-Line Reveal.** Hold both postulates and "at the same time"
+becomes frame-dependent: two flashes that strike a moving train's
+ends together for one observer strike separately for another, and no
+experiment inside a closed laboratory can say who is really moving.
+
+**History.** The aether, light's assumed medium, faced its crisis
+in Michelson and Morley's 1887 interferometer: Earth's motion
+through the aether should change light's round-trip times by parts
+per hundred million, and the fringes did not shift. FitzGerald
+(1889) and Lorentz (1892) proposed that motion through the aether
+*contracts* matter along its motion, ad hoc but numerically exact;
+Lorentz's 1904 transformations made the mathematics complete, and
+Poincaré named the principle and nearly read its meaning. The paper
+that reorganized everything came from outside physics entirely:
+Albert Einstein, a 26-year-old technical expert third class at the
+Bern patent office, published "Zur Elektrodynamik bewegter Körper"
+in 1905 with no aether, no Michelson citation, no academic
+affiliation, and no references beyond a nod to friends. Hermann
+Minkowski, Einstein's old Zurich professor, recast the result in
+1908 as geometry: "space by itself and time by itself are doomed to
+fade away into mere shadows, and only a kind of union of the two
+will preserve an independent reality."
+
+## 1. The Postulates, and the Cost
+
+**Postulate 1.** The laws of physics are the same in every inertial
+frame: no experiment inside a closed lab reveals absolute motion
+(Galileo's ship, extended to electromagnetism).
+
+**Postulate 2.** Light travels at $c$ in every inertial frame,
+regardless of the source's or observer's motion: no adding of
+speeds, no medium to define rest.
+
+Postulate 2 is the audacity: Galilean velocity addition says a
+passenger chasing a light beam gains on it, and the postulate
+refuses. The cost is immediate. Consider Einstein's train: two
+lightning strikes hit the train's front and rear; the observer on
+the embankment, equidistant when the strikes land, sees them
+simultaneously. The train's midpoint observer *moves toward the
+front flash's light and away from the rear's*, so the front flash
+arrives first, and the train observer concludes: front strike first.
+Both are right: simultaneity is not a fact about the events but
+about the frame, and the relativity of simultaneity is the price
+the postulates exact.
+
+## 2. The Lorentz Transformations
+
+The transformations that respect both postulates (Lorentz 1904,
+Einstein 1905, derived independently) replace Galileo's
+$x' = x - vt$:
+
+$$
+x' = \gamma(x - vt), \qquad t' = \gamma\left(t - \frac{vx}{c^2}\right),
+\qquad \gamma = \frac{1}{\sqrt{1 - v^2/c^2}}
+$$
+
+The $t$-mixing term is the relativity of simultaneity in equation
+form: whether two distant events share a $t'$ depends on their
+separation $x$. At everyday speeds $\gamma \approx 1$ and Newton
+returns exactly; the transforms' low-speed limit is Galileo's, which
+is why three centuries of mechanics never noticed. Minkowski's
+reading: the transformations are *rotations* in a four-dimensional
+spacetime with metric $c^2t^2 - x^2$, and the invariant quantity is
+the spacetime interval, not the time or the length separately.
+
+**Ponder (attempt the train).** Attempt the simultaneity derivation
+quantitatively: a train moving at $v$, flashes emitted together at
+its midpoint (train frame), mirrors at both ends equidistant. Show
+that the train frame's simultaneous arrivals are, in the ground
+frame, rear-first, and compute the time gap for $v = 0.6c$ and car
+length $20\,\text{m}$.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+In the train frame both mirrors sit $10\,\text{m}$ from the emitter
+and the flashes arrive together at $t = 10/c$. In the ground frame
+the rear mirror *approaches* the light while the front *recedes*:
+the rear arrival takes $10/(c + v)$ and the front takes $10/(c -
+v)$ in train-length units, a gap of $10\left(\frac{1}{c-v} -
+\frac{1}{c+v}\right) = \frac{20v}{c^2 - v^2}$ seconds. At $v =
+0.6c$: gap $= 20 \times 0.6c/(c^2(1 - 0.36)) = 12/(0.64c) \approx
+62\,\text{ns}$, about $19\,\text{m}$ of light travel: the rear
+flash lands first by a margin no measurement inside either frame
+can dispute. Neither observer is wrong; "simultaneous" was never
+frame-free.
+
+</div>
+</details>
+
+**Ponder (attempt the aether's funeral).** Attempt to save the
+aether with the contraction patch: what does the Michelson-Morley
+null demand, what does the patch explain and what does it leave
+unexplained, and what does Einstein's removal buy?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The null demands that the parallel and perpendicular arms' round-
+trip times match despite Earth's motion; the contraction patch
+makes them match by shrinking the parallel arm exactly as needed.
+But the patch says nothing about *why* matter contracts, does
+nothing for moving sources, and needs a second patch (local time)
+for every new effect, patches all the way down. Einstein's removal
+keeps the transforms, drops the cause: no medium, no absolute rest,
+light's speed from the postulate alone, and the contraction
+*derives* rather than assumes (J2). The buy is economy: one
+principle replacing a family of patches, and every paradox resolving
+rather than accumulating.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. State both postulates, and which one contradicts Galilean speed
+   addition.
+2. A passenger moving at $0.9c$ chases a light beam. Compute the
+   light's speed in the passenger's frame, and what Galileo would
+   have said.
+3. Derive the time gap in the train's simultaneous-arrival case, and
+   its sign convention.
+4. Compute $\gamma$ at $0.6c$, $0.99c$, and everyday $30\,\text{m/s}$,
+   and state where Newton's mechanics lives.
+5. Trap: "relativity says everything is relative." Decide what the
+   theory actually holds invariant.
+6. State what the Michelson-Morley null result demanded of any
+   theory, and how Einstein's answer differed from Lorentz's.
+7. The spacetime interval $c^2\Delta t^2 - \Delta x^2$ is invariant.
+   Verify it for the two frame descriptions of one event pair under
+   a Lorentz transformation, and state what it replaces.
+8. Synthesise with B2 and H4: state which frames the first postulate
+   protects (inertial only), and what H4's constancy of $c$ supplied
+   to the second.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Same laws in all inertial frames; light's speed is $c$ in all
+inertial frames regardless of source or observer motion. The second
+breaks Galilean addition ($c' = c - v$ fails).
+**2.** Still $c$: the postulate forbids catching up; Galileo would
+have said $0.1c$. Every measurement agrees with Einstein, which is
+why police radar works and why chasing light is futile.
+**3.** $\Delta t = 2Lv/(c^2 - v^2)$ with $L$ the half-length, rear
+first (the rear mirror approaches the light); the sign flips if the
+train moves the other way, which is the relativity: neither ordering
+is privileged.
+**4.** $\gamma(0.6c) = 1/\sqrt{0.64} = 1.25$; $\gamma(0.99c) =
+1/\sqrt{1 - 0.9801} \approx 7.09$; $\gamma(30\,\text{m/s}) =
+1/(2\sqrt{5\times10^{-18}}) \approx 1 + 5\times10^{-18}$: Newton is
+the $\gamma \to 1$ limit, alive and well below jet speeds.
+**5.** The theory holds the spacetime interval, the speed $c$, the
+laws' form, and proper quantities (a clock's own elapsed time, an
+object's own length) invariant: *some* things are absolute, and the
+theory says precisely which.
+**6.** The null demanded that light's speed not depend on Earth's
+motion through any medium. Lorentz kept the medium and patched
+matter; Einstein dropped the medium and kept the speed: same
+transformations, radically different ontology.
+**7.** Apply $x' = \gamma(x - vt)$, $t' = \gamma(t - vx/c^2)$ to
+$(c\Delta t, \Delta x)$: expanding gives
+$c^2\Delta t'^2 - \Delta x'^2 = c^2\Delta t^2 - \Delta x^2$
+identically, the cross terms cancelling. The invariant interval
+replaces separate absolute time and length: Minkowski's union.
+**8.** The first postulate protects inertial frames only; a rocket
+burning or a carousel rider (B5's fictitious forces) lives outside
+it, which is why gravity (an accelerating frame, B5's equivalence
+foreshadow) needed general relativity. H4's synthesis already
+implied the constancy: Maxwell's $c = 1/\sqrt{\varepsilon_0\mu_0}$
+named no frame, and the second postulate takes that seriously.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Light Clock Preview
+
+**Problem.** A clock consists of two mirrors separated by $d$, with
+a light pulse bouncing between them: each bounce pair is one tick.
+The clock flies past you at $v$. Show that its ticks lengthen by the
+factor $\gamma$, and compute the stretch at $v = 0.6c$.
+
+**Solution.** In the clock's own frame, one tick (up and down) takes
+$\Delta t_0 = 2d/c$, the *proper time*. In your frame the clock
+moves, so the light travels a diagonal whose length per leg is
+$\sqrt{d^2 + (v\,t_\text{leg})^2}$, still at speed $c$:
+
+$$
+\frac{2\sqrt{d^2 + (v\Delta t/2)^2}}{c} = \Delta t
+\quad\Longrightarrow\quad
+\Delta t = \frac{2d/c}{\sqrt{1 - v^2/c^2}} = \gamma\,\Delta t_0
+$$
+
+At $v = 0.6c$, $\gamma = 1.25$: the moving clock ticks $25\%$ slow,
+and ten seconds aboard become $12.5$ seconds on your clock. Nothing
+is wrong with the moving clock; the geometry of a constant-speed
+signal in a moving frame demands the diagonal, and time
+dilation is that diagonal's arithmetic, derived rather than
+declared. J2 pushes the same transforms through length, energy, and
+the twin. $\blacksquare$
+
+## Common Pitfalls
+
+- **"Everything is relative."** The theory's genius is naming what is
+  *invariant*: the interval, $c$, proper times and lengths. The
+  relativity applies to simultaneity, lengths, and clock rates as
+  measured across frames.
+- **Reading the postulates as assumptions in need of proof.** They
+  are the axioms; the derivations are the proofs, and the
+  century of experiments since (particle lifetimes, GPS clocks,
+  muon flights) is the audit.
+- **Blending relativity with the aether.** No medium, no rest frame,
+  no wind: the transformations stand on the postulates alone, which
+  is why they survived the aether's death intact.
+- **Forgetting the low-speed limit.** Newton's mechanics is not
+  wrong; it is the $\gamma \to 1$ case, and its three centuries of
+  success are why the deviation was so hard to see.
+
+## Cross-References
+
+- **[H4: Maxwell's Synthesis](/course/h4-maxwells-synthesis/)**: the
+  constant $c$ the second postulate elevates.
+- **[B2: Newton's Three Laws](/course/b2-newtons-three-laws/)**: the
+  inertial frames the first postulate protects.
+- **[J2: Time Dilation](/course/j2-time-dilation-and-length-contraction/)**:
+  the effects this chapter's transforms contain.
+- **[J4: Spacetime Diagrams](/course/j4-spacetime-diagrams-and-causality/)**:
+  Minkowski's geometry, drawn.
+
+---
+
+## J2 Time Dilation And Length Contraction
+URL: https://physics.wyattau.com/course/j2-time-dilation-and-length-contraction/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage J", "url": "https://physics.wyattau.com/course/"},
+    {"name": "J2: Time Dilation", "url": "https://physics.wyattau.com/course/j2-time-dilation-and-length-contraction/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: does a moving observer see their
+own clock run slow? Do moving objects *look* contracted? Why does
+GPS need relativity? Failure to answer is the signal to read closely.
+
+**The Defect.** Time dilation is quoted as a formula with the twin
+paradox attached as a joke. The physics: the formulas fall straight
+out of J1's transforms, the *proper time* along a worldline is the
+invariant that resolves the twin, and the muon is the experimental
+proof every student can compute. The second defect is the phrase
+"length contraction is an illusion": it is neither illusion nor
+optical appearance. It is what different frames *measure* (and what
+photographs show is subtler still: Terrell showed moving objects
+appear rotated, not squashed), and the measurement is as physical as
+any rulers can make it.
+
+**The One-Line Reveal.** Moving clocks run slow by $\gamma$ and
+moving lengths shrink by $\gamma$, as measured in the other frame;
+each observer's *own* clocks and lengths are normal, the invariant
+proper time along each traveller's path settles who really aged,
+and the muon that reaches the sea has both descriptions telling one
+truth.
+
+**History.** The evidence arrived before the fame. Bruno Rossi and
+David Hall's 1941 cosmic-ray measurement showed muons (rest lifetime
+$2.2\,\mu\text{s}$, which should die within a kilometre even at
+light speed) arriving at sea level from $10$-$15\,\text{km}$
+altitudes: time dilation by factors near ten, measured in the
+atmosphere. The 1971 Hafele-Keating experiment flew cesium clocks
+around the world on airliners and found them offset by tens of
+nanoseconds, agreeing with the combined special and general
+predictions. GPS is the permanent demonstration: satellite clocks
+gain about $7\,\mu\text{s/day}$ from special-relativistic dilation
+and lose about $45\,\mu\text{s/day}$ to gravitational blueshift
+(general relativity), for a net $38\,\mu\text{s/day}$; uncorrected,
+positions would drift by ten kilometres per day. The twin paradox,
+Langevin's 1911 formulation, was resolved in the literature by the
+asymmetry of the travellers' worldlines: the stay-at-home's path is
+straight, the traveller's bends, and proper time counts the bend.
+
+## 1. Time Dilation
+
+A clock moving relative to you runs slow by the factor $\gamma$:
+
+$$
+\Delta t = \gamma\,\Delta\tau, \qquad \gamma = \frac{1}{\sqrt{1 -
+v^2/c^2}}
+$$
+
+with $\Delta\tau$ the *proper time*: the time read by the clock
+itself, along its own path. Symmetry holds frame by frame (each of
+two passing observers sees the other's clock slow), and the
+resolution of any apparent contradiction is that they are measuring
+*different event pairs*; the invariant interval from J1 keeps the
+ledger consistent. The numbers worth knowing: $\gamma = 1.25$ at
+$0.6c$, $2$ at $0.87c$, $7.1$ at $0.99c$, $22.4$ at $0.999c$. Muons
+at the top of the atmosphere carry $\gamma$ of tens, which is why
+they survive the trip.
+
+## 2. Length Contraction, and the Muon's Two Stories
+
+Length along the direction of motion contracts:
+
+$$
+L = \frac{L_0}{\gamma}
+$$
+
+with $L_0$ the *proper length*, measured in the object's own rest
+frame. Perpendicular lengths do not contract. The muon story has two
+equally valid tellings: in Earth's frame, the muon's clock runs slow
+($\gamma \approx 22$ stretches $2.2\,\mu\text{s}$ to $48\,\mu\text{s}$,
+enough for $14\,\text{km}$ at $0.999c$); in the muon's frame, its
+clock is normal but the *atmosphere is contracted* to a few hundred
+metres, and the trip is short. Both frames agree the muon arrives:
+the invariant is the interval, and the two stories are its shadow in
+different coordinate systems. The same logic resolves the
+pole-and-barn paradox: orderings of distant events are frame
+facts, and the doors' closing never contradicts the pole's
+intactness.
+
+**Ponder (attempt the twin).** Two twins part at $0.8c$ and reunite
+five Earth-years later. Attempt to resolve the paradox: the
+traveller says the Earth twin's clock ran slow, so why is the
+*traveller* younger? Identify the asymmetry, and compute the ages
+for a four-light-year round trip.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The situation is not symmetric: the traveller accelerates at the
+turnaround, changing inertial frames, while the Earth twin's
+worldline stays straight. Proper time is the invariant along each
+path, and the bent path accumulates less: to a star two light-years
+away and back at $0.8c$ ($\gamma = 5/3$), the Earth twin ages
+$2.5$ years per leg, $5$ total, while the traveller ages
+$2.5/\gamma = 1.5$ years per leg, $3$ total. The traveller returns
+two years younger, and no symmetric argument can be mounted, because
+only one twin turned around. The acceleration is not what "causes"
+the aging difference directly; it marks whose worldline bends, and
+the straight path is the longest proper time.
+
+</div>
+</details>
+
+**Ponder (attempt the two stories).** Attempt the muon's arrival
+twice: once with the muon's clock dilated in Earth's frame, once
+with the atmosphere contracted in the muon's frame, and verify both
+give the same invariant statement about what happened.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Earth frame: lifetime dilated to $\gamma \times 2.2\,\mu\text{s}$,
+covering $\gamma v \tau_0 \approx 14\,\text{km}$ at $0.999c$ with
+$\gamma = 22$: arrival with time to spare. Muon frame: the
+atmosphere's $14\,\text{km}$ contracts to $14/\gamma \approx
+640\,\text{m}$, and the muon crosses it in $2.1\,\mu\text{s}$, just
+within its undilated lifetime: arrival, barely. Same events, same
+arrival, different coordinates; the invariant interval between
+"created" and "detected" is identical in both descriptions, and
+neither story is more real. This is the shape of every relativity
+"paradox": two coordinate tellings of one invariant fact.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute $\gamma$ and the dilated lifetime of a muon at $0.99c$
+   ($\tau_0 = 2.2\,\mu\text{s}$), and the distance covered.
+2. A spaceship passes at $0.8c$. Compute the length of a $100\,\text{m}$
+   ship as measured from Earth, and state which dimension does not
+   contract.
+3. State whose clock reads proper time, and why both passing
+   observers can each see the other's clock slow without
+   contradiction.
+4. Derive the muon's survival in both frames, and state the
+   invariant that makes the two descriptions agree.
+5. Trap: "if you travel fast enough you will see the universe's
+   clocks slow and come back younger than your own birthdate."
+   Decide the two errors.
+6. GPS satellites orbit at $3.9\,\text{km/s}$. Compute the
+   special-relativistic rate loss per day, and state which theory
+   supplies the bigger $45\,\mu\text{s/day}$ correction.
+7. The pole-and-barn: a $20\,\text{m}$ pole, a $10\,\text{m}$ barn,
+   $\gamma = 2$. State each frame's story and what protects the
+   pole from contradiction.
+8. Synthesise with J1 and C5: state what the Lorentz transformations
+   and the rotation of a vector share, and why the twin's bent
+   worldline echoes the skater's bent arms.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\gamma = 1/\sqrt{1 - 0.9801} \approx 7.09$; lifetime
+$\approx 15.6\,\mu\text{s}$; distance $0.99c \times 15.6\,\mu\text{s}
+\approx 4.6\,\text{km}$ per lifetime, and multiple lifetimes of
+survival statistically: sea-level muons are the ones that got
+lucky, and there are enough of them. **2.** $L = 100/\gamma$ with
+$\gamma = 5/3$: $60\,\text{m}$; perpendicular (vertical) dimension
+unchanged, so the ship is squashed, not shrunk. **3.** The clock's
+own frame: proper time is what the clock reads along its own
+worldline. Both observers see the other slow because they compare
+*different pairs of events*, and the invariant interval makes both
+comparisons honest. **4.** Earth frame: dilated lifetime covers the
+$14\,\text{km}$; muon frame: contracted atmosphere fits the
+undilated lifetime. Invariant: the spacetime interval between
+creation and detection, identical in both frames.
+**5.** Error one: your own clocks always read normal proper time;
+you never see yourself dilated. Error two: the universe's clocks
+are in various frames; you cannot come back younger than your own
+birthday (proper time is always forward and positive, $\Delta\tau >
+0$). **6.** $\gamma - 1 \approx v^2/2c^2 = (3.9\times10^3)^2/(2
+\times 9\times10^{16}) \approx 8.4\times10^{-11}$; per day that is
+$8.6\times10^4\,\text{s} \times 8.4\times10^{-11} \approx
+7.2\,\mu\text{s}$ slow. General relativity supplies the larger
+gravitational blueshift: the satellites sit higher in Earth's
+potential well. **7.** Barn frame: the $20\,\text{m}$ pole
+contracts to $10\,\text{m}$ and fits, doors can close together.
+Pole frame: the barn contracts to $5\,\text{m}$ and never contains
+the pole, but the doors' closings are not simultaneous there. What
+protects the pole is the relativity of simultaneity: "both doors
+closed while the pole was inside" is not a frame-invariant
+statement, and the invariant (the pole never intersects a closed
+door) holds in both. **8.** Lorentz transformations are hyperbolic
+rotations in spacetime, preserving the interval the way ordinary
+rotations preserve length: time and space are coordinates of one
+object. The twin's bent worldline accumulates less proper time the
+way the skater's pulled-in arms raised spin: geometry's
+bookkeeping, in spacetime now instead of on the stool.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: GPS Without Relativity
+
+**Problem.** GPS satellites broadcast timestamps accurate to
+nanoseconds; receivers compute position from light-travel times at
+about $30\,\text{cm}$ per nanosecond. Compute the special-
+relativistic clock error per day, the resulting position drift if
+uncorrected, and the total relativistic correction including
+gravity.
+
+**Solution.** Orbital speed $v = 3.87\,\text{km/s}$ gives
+
+$$
+\frac{\Delta f}{f} = \frac{v^2}{2c^2} \approx 8.3\times10^{-11}
+$$
+
+so per day the satellite clock loses
+$8.3\times10^{-11} \times 86{,}400\,\text{s} \approx 7.2\,\mu\text{s}$.
+The gravitational effect (general relativity, higher potential
+faster clocks) gains $45.7\,\mu\text{s/day}$. Net: clocks run fast
+by $38.5\,\mu\text{s/day}$. Light travels $38.5\,\mu\text{s} \times
+3\times10^8\,\text{m/s} \approx 11.6\,\text{km}$ in that error:
+uncorrected GPS positions would drift by kilometres *per day*, and
+the receiver's firmware carries the correction as a fixed constant.
+The system works because both relativistic theories were designed
+in from the start, which is why J1's abstract postulates are, at
+this hour, keeping your phone's blue dot honest. $\blacksquare$
+
+## Common Pitfalls
+
+- **Dilating your own clock.** Proper time is normal by definition:
+  you never observe yourself slowed, only others.
+- **Confusing measurement with appearance.** Length contraction is
+  what a frame measures with synchronized clocks; what a camera
+  *sees* is a rotated object (the Terrell-Penrose effect), and
+  neither statement contradicts the other.
+- **Treating the twin paradox as unresolved.** The asymmetry is the
+  acceleration's worldline bend; proper time along each path is
+  invariant, and the ages are computed, not debated.
+- **Forgetting gravity in real clocks.** GPS's dominant correction
+  is general-relativistic; special relativity alone gets the sign
+  right and the size wrong by a factor of six.
+
+## Cross-References
+
+- **[J1: The Two Postulates](/course/j1-the-two-postulates/)**: the
+  transforms whose consequences these are.
+- **[F3: Kinetic Theory](/course/f3-kinetic-theory/)**: the muon's
+  statistical survival, lifetimes as populations.
+- **[J3: E = mc²](/course/j3-relativistic-energy/)**: the same
+  $\gamma$ in the energy ledger.
+- **[J4: Spacetime Diagrams](/course/j4-spacetime-diagrams-and-causality/)**:
+  the worldlines on which proper time is drawn.
+
+---
+
+## J3 Relativistic Energy
+URL: https://physics.wyattau.com/course/j3-relativistic-energy/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage J", "url": "https://physics.wyattau.com/course/"},
+    {"name": "J3: E = mc^2", "url": "https://physics.wyattau.com/course/j3-relativistic-energy/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what does the c² in E = mc² do to
+the scale of things? Where does the Sun's energy come from? Why
+don't chemical reactions show measurable mass loss? Failure to
+answer is the signal to read closely.
+
+**The Defect.** E = mc² is quoted as a slogan, most often about bombs,
+with the derivation skipped and the sign of its importance missed.
+The physics: relativistic kinetic energy and momentum force a
+redefinition in which every mass carries a rest energy $mc^2$, and
+every energy release is a *decrease in total mass* somewhere, from
+burning wood to burning hydrogen. The scale, one kilogram to nine
+times ten petajoules, is why nuclei power stars and chemistry does
+not: chemical energies shift masses by parts in ten billion, nuclear
+shifts by parts per thousand.
+
+**The One-Line Reveal.** Energy has mass and mass is energy: a body's
+total energy is $\gamma mc^2$, its rest energy alone is $mc^2$, and
+any process that releases energy leaves its products measurably
+lighter by $E/c^2$, which is why the Sun converts four million
+tonnes of itself into light every second.
+
+**History.** Einstein published the equivalence in September 1905,
+three months after the relativity paper, in a three-page note asking
+whether a body's inertia depends on its energy content, and
+deriving the answer from the transformation of light emission: no
+$E = mc^2$ sentence appears in the paper; the conclusion is stated
+as "the mass of a body is a measure of its energy content." The
+experimental confirmation waited for nuclei: Cockcroft and Walton's
+1932 lithium reaction checked the mass-energy balance across a
+nuclear transmutation, and Arthur Eddington's 1920 address had
+already guessed the stellar source: "a store of energy... at the
+substance's disposal." Francis Aston's precise mass measurements
+(1919, mass spectrograph) supplied the mass defects, and Hans
+Bethe's 1939 proton-proton chain mapped the Sun's ledger. The
+cultural history, the bomb and the "Einstein made the bomb"
+mythology, belongs to Stage L; the physics here is a conservation
+law's extra ledger line.
+
+## 1. Relativistic Momentum and Energy
+
+Conservation of momentum under Lorentz transformations forces
+
+$$
+\mathbf{p} = \gamma m \mathbf{v}
+$$
+
+and integrating the force yields the total energy
+
+$$
+E = \gamma mc^2 = mc^2 + K, \qquad K = (\gamma - 1)mc^2
+$$
+
+The $\gamma mc^2$ term is the total; at rest ($\gamma = 1$) a body
+still carries $mc^2$, its **rest energy**: the mass *is* an energy
+account with a colossal exchange rate. Two limits check the
+structure: at low speed $K \to \tfrac{1}{2}mv^2$ (Newton restored),
+and as $v \to c$, $\gamma \to \infty$ and the energy diverges,
+which is why no massive body reaches light speed: it is not a
+speed limit so much as an energy wall, and particle accelerators
+spend gigaelectronvolts climbing a $\gamma$ that grows without
+bound.
+
+## 2. Mass Defect: the Ledger of Stars and Reactors
+
+Weigh a helium-4 nucleus: two protons and two neutrons bound
+together weigh *less* than the four free particles, by $0.7\%$.
+That difference is the binding energy radiated when the nucleus
+formed:
+
+$$
+\Delta m \,c^2 = E_\text{bind}, \qquad E = \Delta m\,c^2
+$$
+
+Iron sits at the binding-energy summit (Stage L's subject), so
+fusion up to iron and fission down to it both release energy: the
+Sun converts $4.3$ million tonnes of mass to radiation every second
+($0.7\%$ of each fused helium's mass), and a fission reactor turns
+about one gram of uranium's mass defect into a city's electricity
+per gram consumed. Chemistry runs on the same ledger with a tiny
+pen: burning releases electron-volts per molecule, shifting mass by
+parts in ten billion, unweighable but nonzero.
+
+**Ponder (attempt the derivation).** Attempt Einstein's 1905
+argument: a body at rest emits two light pulses in opposite
+directions (total energy $E$), so it stays at rest. Viewed from a
+frame moving slowly toward it, momentum conservation with
+transformed light energies forces the body's kinetic energy change
+to imply a mass change $\Delta m = E/c^2$. Attempt the pieces, and
+identify which postulate enters where.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+In the moving frame the two pulses' energies transform unequally
+(the receding one redshifts, the approaching blueshifts), so their
+total momentum is $Ev/c^2$ directed opposite the emission. The body
+must recoil with momentum $-Ev/c^2$, and at low speed momentum is
+$mv$, so during the emission its velocity changed by $E/(mc^2)$ per
+unit... read as: the body's inertial mass *decreased* by $E/c^2$
+when it lost energy $E$. The second postulate (light's invariant
+speed, H4's $c$) enters through the light's transformation; the
+first (frame equivalence) licenses viewing the rest emission from
+the moving frame. Mass and energy are the same ledger's two
+columns, and the column exchange rate is $c^2$.
+
+</div>
+</details>
+
+**Ponder (attempt the chemistry gap).** Attempt to compute the mass
+defect of burning a mole of methane ($890\,\text{kJ/mol}$), compare
+with a nuclear defect, and decide why chemistry's masses need a
+million-fold better balance than Aston's to see.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+$\Delta m = E/c^2 = 8.9\times10^5/(9\times10^{16}) \approx 10^{-11}$
+kg per mole: one hundredth of a microgram's billionth, against the
+mole's $16$ grams, a part in $10^{13}$. Nuclear defects are parts
+per thousand: a million-fold larger, and visible on Aston's 1919
+balance. The c² in the denominator is why chemistry never sees
+relativity: every joule you have ever burned weighed $10^{-17}$
+kilograms, real and unweighable, the same ledger at a resolution
+the table can't reach.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the rest energy of one gram of matter, and its TNT
+   equivalent ($4.2\,\text{GJ/t}$).
+2. Compute the kinetic energy of a proton at $\gamma = 2$, and its
+   speed.
+3. State what happens to a body's acceleration as $v \to c$ under
+   constant applied force, and why $c$ is an energy wall.
+4. Compute the mass defect of deuterium ($2.22\,\text{MeV}$ binding
+   energy) in kilograms and in atomic mass units.
+5. Trap: "E = mc² means mass can be converted into energy, so mass
+   is not conserved." Decide the modern reading and what actually
+   is conserved.
+6. The Sun's luminosity is $3.8\times10^{26}\,\text{W}$. Compute its
+   mass-conversion rate, and how many kilograms the Sun has spent
+   in five billion years.
+7. Decide why fission of heavy nuclei and fusion of light nuclei
+   both release energy, and what sits at the summit between them.
+8. Synthesise with C2 and F4: state the first law's ledger with the
+   rest-energy row added, and why every stage before J could ignore
+   it.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $E = mc^2 = 10^{-3} \times 9\times10^{16} = 9\times10^{13}\,
+\text{J} \approx 21$ kilotons of TNT: one gram, one Hiroshima, the
+scale sentence every history of the formula reaches for.
+**2.** $K = (\gamma - 1)mc^2 = mc^2 \approx 938\,\text{MeV}$ for a
+proton (rest energy $1.67\times10^{-27} \times 9\times10^{16} \approx
+1.5\times10^{-10}\,\text{J}$); speed $v = c\sqrt{1 - 1/4} \approx
+0.87c$. **3.** Acceleration falls toward zero: $F = \gamma^3 ma$ at
+constant $F$ along the motion, so $a$ vanishes as $\gamma$ diverges;
+$c$ is the wall the energy integral runs into, reachable only with
+infinite energy. **4.** $2.22\,\text{MeV} = 3.55\times10^{-13}\,
+\text{J}$; $\Delta m = 3.55\times10^{-13}/9\times10^{16} \approx
+3.9\times10^{-30}\,\text{kg} \approx 0.0024\,\text{u}$, about $0.12\%$
+of deuterium's mass: the deuteron weighs measurably less than its
+parts. **5.** The modern reading: mass *is* energy content; total
+energy is conserved, and "mass-energy" is the unified ledger. A
+reacting system's rest mass decreases exactly as its released
+energy increases elsewhere: nothing vanishes, and the exchange rate
+is $c^2$. **6.** $L/c^2 = 3.8\times10^{26}/9\times10^{16} \approx
+4.2\times10^9\,\text{kg/s}$, four million tonnes per second; over
+$1.6\times10^{17}\,\text{s}$: about $6.8\times10^{23}\,\text{kg}$,
+$0.03\%$ of the Sun's mass, radiated since its birth.
+**7.** Binding energy per nucleon rises toward iron: fusing light
+nuclei climbs the curve (releasing the difference), splitting heavy
+ones descends it (same), and iron's nucleus is the summit no
+reaction can profit from, which is why stellar cores end as iron
+and supernovae must supply the heavier elements.
+**8.** F4's $\Delta U = Q - W$ gains a row: $U$ now includes
+$\sum mc^2$, and reactions trade rest energy for kinetic, light,
+and heat on the same ledger. Every earlier stage ignored the row
+because chemistry's defects are parts in $10^{13}$: the ledger was
+always balanced, one column never showed at this resolution.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Sun's Diet
+
+**Problem.** The Sun radiates $3.8\times10^{26}\,\text{W}$. Compute
+its mass loss per second and per year, the fraction of its mass
+consumed over its $10$-billion-year main sequence, and the fraction
+of each fused hydrogen's mass that becomes light.
+
+**Solution.** Mass per second:
+
+$$
+\frac{dM}{dt} = \frac{L}{c^2} = \frac{3.8\times10^{26}}{9\times10^{16}}
+\approx 4.2\times10^9\,\text{kg/s}
+$$
+
+four million tonnes of solar substance per second, converted to
+photons. Per year: $1.3\times10^{17}\,\text{kg}$; over $10^{10}$
+years: $1.3\times10^{27}\,\text{kg}$, about $0.07\%$ of the Sun's
+$2\times10^{30}\,\text{kg}$. The fusion ledger: four protons to one
+helium-4 releases $26.7\,\text{MeV}$ against $4 \times 938\,
+\text{MeV}$ of rest mass, a defect of $0.7\%$, of which the Sun's
+planetary diet spends barely a tenth in the helium now sitting in
+its core. The star burns slowly *because* the Coulomb barrier makes
+fusion a rare tunnelling event per proton, and the c² exchange rate
+is why the rare event still lights the sky: one gram of solar
+hydrogen outweighs a tonne of coal's chemistry, and the ledger
+always closes. $\blacksquare$
+
+## Common Pitfalls
+
+- **Reading the formula as an industry.** "Converting mass to
+  energy" describes any energy release; the conversion rate is
+  fixed by $c^2$, and the engineering difficulty is concentrating
+  the process, not discovering the equivalence.
+- **Using "relativistic mass."** The modern currency is invariant
+  rest mass; $\gamma m$ describes momentum and inertia, and mixing
+  the two vocabularies produces paradoxes that vanish under
+  $\gamma mc^2$.
+- **Forgetting the low-speed limit.** $K = (\gamma - 1)mc^2$
+  collapses to $\tfrac{1}{2}mv^2$ for $\gamma \approx 1$: Newton's
+  kinetics survived inside the new formula, and C2's theorem is its
+  shadow.
+- **Treating the Sun's $0.7\%$ as small.** It is small per fusion
+  and astronomical per second: the Sun's whole plan is scale.
+
+## Cross-References
+
+- **[J2: Time Dilation](/course/j2-time-dilation-and-length-contraction/)**:
+  the $\gamma$ this chapter squares away.
+- **[C2: Work and Energy](/course/c2-work-and-energy/)**: the ledger
+  the rest-energy row joins.
+- **[F4: The First Law](/course/f4-the-first-law/)**: conservation
+  with the unified column.
+- **[Stage L: Nuclei](/hub/)**: binding-energy curves, fission, and
+  fusion as measured facts.
+
+---
+
+## J4 Spacetime Diagrams And Causality
+URL: https://physics.wyattau.com/course/j4-spacetime-diagrams-and-causality/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage J", "url": "https://physics.wyattau.com/course/"},
+    {"name": "J4: Spacetime and Causality", "url": "https://physics.wyattau.com/course/j4-spacetime-diagrams-and-causality/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: can anything outrun light? If two
+ships each move at $0.8c$ toward each other, what do they measure?
+What lives inside a light cone? Failure to answer is the signal to
+read closely.
+
+**The Defect.** Relativity's causality is taught as the slogan
+"nothing travels faster than light," which is false as stated
+(shadows, laser spots, and phase patterns can outrun light; none of
+them carry information) and obscures the real structure. The
+physics: spacetime splits into three causal zones relative to any
+event, and the zone boundaries are light's own worldlines. The
+forbidden thing is not speed but *causal influence outside the
+cone*: a faster-than-light signal lets some frames see a reply
+arrive before its message was sent, and physics' ability to say
+"before" is what keeps the universe's history consistent.
+
+**The One-Line Reveal.** Draw time upward and space sideways, and
+each event carries a double cone of possible influence: worldlines
+inside the cone are causal, worldlines outside belong to "elsewhere,"
+and the velocity-addition formula is the geometry that keeps every
+worldline inside its cone.
+
+**History.** Hermann Minkowski delivered "Raum und Zeit" to the
+1908 Congress of German Scientists, opening with the sentence that
+made the four-dimensional union permanent ("henceforth space by
+itself and time by itself are doomed to fade away into mere
+shadows") and recasting Einstein's algebra as geometry: worldlines,
+light cones, and the interval. Einstein initially dismissed the
+formalism as superfluous bookkeeping, then built general relativity
+(1915) inside it, and spacetime diagrams became physics' native
+language. The velocity-addition formula's experimental verification
+arrives hourly: every accelerator adding beam velocities, every
+GPS calculation, every pion experiment adding pion speed to light
+speed and getting less than $c$. The tachyon telephone is Richard
+Tolman's 1917 illustration of why the causal structure is not
+negotiable.
+
+## 1. Worldlines, Light Cones, and Elsewhere
+
+In a spacetime diagram (one space dimension against time, scaled so
+light's worldlines sit at $45^\circ$), every object traces a
+**worldline**, and the speed's slope can never exceed $45^\circ$.
+Each event carries a **light cone**: its future cone collects every
+point it can influence, its past cone every point that could have
+influenced it. Everything outside both cones is **elsewhere**:
+events that can neither touch nor have touched the given event,
+because reaching them would require speed beyond $c$. The interval
+sign sorts the zones: timelike separations (inside the cone) admit
+causal order with a frame-independent before-and-after; spacelike
+separations (elsewhere) have *no* invariant order, which is why
+relativity of simultaneity cannot cause contradictions: nothing
+causal lives there.
+
+## 2. Velocity Addition, and the Causal Wall
+
+Compose velocities relativistically:
+
+$$
+u = \frac{v + u'}{1 + vu'/c^2}
+$$
+
+Two ships closing at $0.8c$ each measure the other at $0.976c$, not
+$1.6c$: the denominator grows exactly as fast as the numerator, and
+no sum of sub-light speeds escapes. The cleaner addition law is
+*rapidity* ($\varphi = \operatorname{artanh}(v/c)$), which adds
+linearly: the ships' rapidities sum to $2.20$, and $\tanh(2.20) =
+0.976$. Rapidity is why accelerators speak of it, and the formula's
+message is geometric: Lorentz transformations are hyperbolic
+rotations, and hyperbolic angles add; the light cone is the fixed
+diagonal no rotation crosses. Tolman's tachyon telephone shows the
+wall's purpose: a signal instant in one frame arrives *before it
+was sent* in another (J1's simultaneity mixing applied to spacelike
+signals), enabling a reply to precede the original, and with it
+logical catastrophe. The ban on superluminal *signals* is
+causality's insurance policy.
+
+**Ponder (attempt the telephone).** Attempt Tolman's loop: Alice
+sends an instantaneous FTL signal to Bob moving away at $v$; Bob
+replies instantaneously in *his* frame. Attempt to show that
+Alice receives the reply before she sent the original, and identify
+which J1 fact the loop exploits.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+"Instantaneous" means lying along a constant-time line in the
+sender's frame; but Bob's constant-time lines are tilted (J1's
+simultaneity mixing), so Alice's outgoing signal, instantaneous in
+her frame, lands in Bob's *past* by his accounting, and his
+instantaneous reply lands in Alice's past too: the reply arrives
+before the question. The loop exploits exactly the relativity of
+simultaneity: for spacelike separations (and instantaneous
+transfer is maximally spacelike), before-and-after is not
+invariant, so an FTL signal can be "before its own cause." The
+cone's rule is not a speed police; it is the only wall that keeps
+"reply precedes question" impossible, and every speculative FTL
+scheme (wormholes with time machines, tachyons) runs into the same
+bookkeeping.
+
+</div>
+</details>
+
+**Ponder (attempt the addition).** Attempt to derive the velocity-
+addition formula from the Lorentz transformations: compose two
+transformations ($u'$ in a frame moving at $v$), and verify that
+$0.8c + 0.8c$ becomes $0.976c$, and that any $u' = c$ stays $c$.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Apply both transformations: $x'' = \gamma_v(x' + vt')$ with
+$x' = \gamma_u(x_\text{rest} + u't')$; solving for the composed
+speed gives $u = (v + u')/(1 + vu'/c^2)$, the denominator arising
+from the $t'$-mixing term (J1's cost, again). Check: $0.8 + 0.8$
+over $1 + 0.64$ gives $1.6/1.64 = 0.976c$; and with $u' = c$,
+$u = (v + c)/(1 + v/c) = c$ exactly, the formula's built-in
+promise that light leads every race in every frame: the second
+postulate is the velocity law's fixed point.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Sketch the three causal zones of an event, and state what can
+   cross into each.
+2. Compute the composed speed of $0.6c$ and $0.6c$, and the same via
+   rapidities.
+3. State why spacelike-separated events have no invariant order,
+   and why that cannot cause causal contradictions.
+4. A muon lives $2.2\,\mu\text{s}$ proper. Compute its rapidity if
+   $\gamma = 10$, and its speed.
+5. Trap: "relativity forbids anything from moving faster than
+   light." Decide what is forbidden, and give two things that do
+   move faster without carrying information.
+6. Two events are simultaneous in one frame and separated by
+   $3\times10^8\,\text{m}$. Compute their interval's sign, and
+   state which zone they occupy.
+7. Decide why the light cone's $45^\circ$ boundary is the same line
+   in every frame, and what that means for the cone's universality.
+8. Synthesise with J1 and D1: state which postulate sets the cone's
+   opening, and what the cone does to J1's "elsewhere" versus D1's
+   gravity reach (which extends without limit).
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Future cone (influenceable), past cone (could have
+influenced), elsewhere (neither); only worldlines *inside* the
+cones connect causally, and crossing into elsewhere requires speed
+beyond $c$. **2.** $(0.6 + 0.6)/(1 + 0.36) = 1.2/1.36 \approx
+0.882c$; rapidities: $2\times\operatorname{artanh}(0.6) =
+2\times0.693 = 1.386$, $\tanh(1.386) = 0.882$: same answer, the
+linear way. **3.** No invariant order: some frames rank A before B,
+others reverse them, and none is wrong, because no signal links
+them. Causal contradictions need causal links, and spacelike pairs
+have none. **4.** $\gamma = \cosh\varphi = 10$ gives $\varphi =
+\operatorname{arcosh}10 \approx 2.99$; $v/c = \tanh(2.99) \approx
+0.995$: the muon's rapidity is the additive thing its engineers
+track. **5.** Forbidden: *signals*, anything carrying cause to
+effect. Shadows sweeping a wall, a laser spot across the Moon's
+face, and phase velocities all exceed $c$ while carrying no
+information: the ban is on causality's messengers, not on geometry.
+**6.** $\Delta t = 0$ gives interval $=-\Delta x^2 < 0$
+(spacelike): the pair lies in each other's elsewhere, orderable
+either way, causal to neither. **7.** Light's worldlines are the
+fixed diagonals because $c$ is invariant under every Lorentz
+transformation: the cone is not a frame's property but spacetime's,
+identical for all observers through every event. **8.** The second
+postulate sets the cone's opening angle ($c$ is the slope); J1's
+"elsewhere" is the cone's outside, where simultaneity is
+negotiable because causality is absent, while D1's gravity reaches
+without limit (general relativity's field extends everywhere at
+the speed $c$ in changes, and static fields fill spacetime): the
+cone governs news, not the field's quiet presence.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Two Ships
+
+**Problem.** Two ships approach a station from opposite sides, each
+moving at $0.8c$ relative to the station. Compute each ship's speed
+relative to the other, the closing rate in the station's frame, and
+decide what relativity changed about the "obvious" answer.
+
+**Solution.** Relative speed via the addition formula with $v = u' =
+0.8c$:
+
+$$
+u = \frac{0.8c + 0.8c}{1 + 0.64} = \frac{1.6}{1.64}\,c \approx
+0.976c
+$$
+
+The station, of course, sees the gap closing at $1.6c$: *closing
+rates are not velocities*, and nothing in relativity forbids a
+distance between two objects from shrinking faster than light,
+because a shrinking distance is not a thing moving and carries no
+information. What relativity changed is the ships' mutual
+measurement: each sees the other at $0.976c$, gamma $4.6$, and each
+ship's own light cone remains uncrossed. The separation rate's
+$1.6c$ and the velocity's $0.976c$ are different quantities wearing
+similar clothes, and the confusion between them is half of all
+"relativity allows superluminal" claims on the internet. $\blacksquare$
+
+## Common Pitfalls
+
+- **Confusing closing rates with velocities.** Distances between
+  two moving objects can shrink at any rate; velocities are
+  worldline slopes, and only they are capped.
+- **Forgetting which frames the formulas connect.** The addition
+  formula composes two inertial frames; accelerating ships need
+  rapidity bookkeeping piecewise, which is how real trajectory
+  software works.
+- **Imagining the light cone as a light beam.** It is the causal
+  boundary, the set of all possible $c$-speed worldlines through an
+  event; light merely travels at the boundary because photons are
+  massless.
+- **Reading the block universe as a physics claim about fatalism.**
+  The four-dimensional union says all events sit in one geometry;
+  what "now" means across the cosmos is outside physics' ledger,
+  and the theory is silent where measurement is absent.
+
+## Cross-References
+
+- **[J1: The Two Postulates](/course/j1-the-two-postulates/)**: the
+  postulates whose transformations this geometry is.
+- **[J2: Time Dilation](/course/j2-time-dilation-and-length-contraction/)**:
+  the proper times along these worldlines.
+- **[D1: Apple and Moon](/course/d1-apple-and-moon/)**: gravity's
+  reach versus the cone's limit.
+- **[Stage K: Quantum Foundations](/hub/)**: entanglement's
+  correlations, which ride no worldline and carry no signal.
 
 ## Diagnostics
 

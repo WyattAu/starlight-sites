@@ -76,7 +76,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-52 written so far: chapters ship stage by stage, each with full
+56 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -165,10 +165,10 @@ reference notes you can read today.
 
 **Stage J — Special Relativity** (4 chapters, the two postulates: time dilation, length contraction, one invariant speed)
 
-- The two postulates and what they cost — *queued*
-- Time dilation and length contraction — *queued*
-- Relativistic energy: E equals mc squared — *queued*
-- Spacetime diagrams and causality — *queued*
+- The two postulates and what they cost — *written*
+- Time dilation and length contraction — *written*
+- Relativistic energy: E equals mc squared — *written*
+- Spacetime diagrams and causality — *written*
 
 **Stage K — Quantum Foundations** (5 chapters, quantisation, wave-particle duality, the uncertainty principle)
 

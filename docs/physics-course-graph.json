@@ -528,7 +528,7 @@
       "id": "J1",
       "stage": "J",
       "title": "The two postulates and what they cost",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "H5"
       ]
@@ -537,7 +537,7 @@
       "id": "J2",
       "stage": "J",
       "title": "Time dilation and length contraction",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "J1"
       ]
@@ -546,7 +546,7 @@
       "id": "J3",
       "stage": "J",
       "title": "Relativistic energy: E equals mc squared",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "J2",
         "C2"
@@ -556,7 +556,7 @@
       "id": "J4",
       "stage": "J",
       "title": "Spacetime diagrams and causality",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "J2"
       ]
