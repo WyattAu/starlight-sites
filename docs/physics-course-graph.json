@@ -173,7 +173,7 @@
       "id": "C1",
       "stage": "C",
       "title": "Momentum and its conservation, from collisions",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "B2"
       ]
@@ -182,7 +182,7 @@
       "id": "C2",
       "stage": "C",
       "title": "Work, energy, and the first great conserved quantity",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "B1",
         "B2"
@@ -192,7 +192,7 @@
       "id": "C3",
       "stage": "C",
       "title": "Potential energy diagrams: reading motion from a picture",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "C2"
       ]
@@ -201,7 +201,7 @@
       "id": "C4",
       "stage": "C",
       "title": "Collisions: elastic, inelastic, and what each conserves",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "C1",
         "C2"
@@ -211,7 +211,7 @@
       "id": "C5",
       "stage": "C",
       "title": "Angular momentum conservation: gyroscopes and stability",
-      "status": "queued"
+      "status": "written"
     },
     {
       "id": "D1",

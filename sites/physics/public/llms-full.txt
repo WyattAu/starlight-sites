@@ -40249,7 +40249,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-12 written so far: chapters ship stage by stage, each with full
+17 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -40277,11 +40277,11 @@ reference notes you can read today.
 
 **Stage C — Momentum and Energy** (5 chapters, momentum and energy: the first great conservation laws)
 
-- Momentum and its conservation, from collisions — *queued*
-- Work, energy, and the first great conserved quantity — *queued*
-- Potential energy diagrams: reading motion from a picture — *queued*
-- Collisions: elastic, inelastic, and what each conserves — *queued*
-- Angular momentum conservation: gyroscopes and stability — *queued*
+- Momentum and its conservation, from collisions — *written*
+- Work, energy, and the first great conserved quantity — *written*
+- Potential energy diagrams: reading motion from a picture — *written*
+- Collisions: elastic, inelastic, and what each conserves — *written*
+- Angular momentum conservation: gyroscopes and stability — *written*
 
 **Stage D — Gravity and Orbits** (4 chapters, one law of gravitation: falling apples and Kepler's orbits unified)
 
@@ -46591,6 +46591,1406 @@ can least slow it. $\\blacksquare$
   second law, rewritten as $\\tau = I\\alpha$.
 - **[The Course Map](/hub/)**: Stage B's completion point, and Stage C
   next.
+
+---
+
+## C1 Momentum
+URL: https://physics.wyattau.com/course/c1-momentum/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage C", "url": "https://physics.wyattau.com/course/"},
+    {"name": "C1: Momentum", "url": "https://physics.wyattau.com/course/c1-momentum/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: What quantity does a collision conserve
+that lets you predict outcomes without knowing the impact forces? Is it a
+scalar or a vector? When is it *not* conserved? Failure to answer is the
+signal to read closely.
+
+**The Defect.** Momentum is introduced as a formula, $p = mv$, and then
+used as a calculator: multiply mass by speed, add up the numbers, set
+before equal to after. Three defects hide in that practice. The quantity
+is a **vector**, and Descartes' scalar version of the conservation law
+was wrong precisely because he dropped the direction. The conservation
+law is a statement about a **system**, not about a body: it holds when no
+external force acts on the system, and the wall in a bouncing-ball
+problem breaks it. And the law's power is that it needs **no information
+about the forces** during the collision, which is exactly the information
+a collision withholds: the impact force rises and falls in milliseconds
+and nobody can measure its shape.
+
+**The One-Line Reveal.** Inside an isolated system every force comes in a
+third-law pair, the pair's two impulses cancel exactly, and the vector
+sum of the momenta cannot change: a collision only redistributes a fixed
+total.
+
+**History.** René Descartes published the first conservation claim in the
+*Principia philosophiae* (1644): "quantity of motion," mass times speed,
+added up over the universe, is constant. The claim was bold and wrong,
+because Descartes summed speeds as scalars and had no account of
+direction. The correction came from collision experiments: Christiaan
+Huygens, John Wallis, and Christopher Wren each presented rules for
+elastic impact to the Royal Society in 1668-69, and Huygens' rule is the
+one that survives, the relative velocity of approach equals the relative
+velocity of separation. Newton absorbed the result into the *Principia*
+(1687) as a corollary of his laws. Meanwhile Leibniz's *vis viva* paper
+(1686) argued that the conserved quantity was $mv^2$, not $mv$, and the
+dispute ran for half a century until Émilie du Châtelet's 1740s
+commentary on Newton showed that both are conserved, $mv$ when no
+external impulse acts and $mv^2$ when no external work does. The two
+conservation laws of Stage C are the two sides of that settlement.
+
+## 1. Momentum as a Vector, and Impulse
+
+Momentum is $\mathbf{p} = m\mathbf{v}$, a vector pointing along the
+velocity. Newton's second law in its original form is a statement about
+it:
+
+$$
+\mathbf{F}_\text{net} = \frac{d\mathbf{p}}{dt}
+$$
+
+Integrate over the collision interval and the forces' details collapse
+into a single quantity, the **impulse**:
+
+$$
+\mathbf{J} = \int_{t_1}^{t_2} \mathbf{F}\,dt = \Delta \mathbf{p}
+$$
+
+The impulse-momentum theorem is the engineering workhorse. A car stopping
+from $20\,\text{m/s}$ must absorb a fixed $\Delta p$; the airbag and the
+crumple zone stretch $\Delta t$, and since $F_\text{avg} = \Delta p/\Delta t$,
+stretching the time by ten cuts the peak force by ten. The passenger's
+momentum change is non-negotiable; only its duration is a design choice.
+
+## 2. Why Internal Forces Cannot Change the Total
+
+Take a system of two colliding carts and add their momenta:
+$\mathbf{P} = \mathbf{p}_1 + \mathbf{p}_2$. Differentiate:
+
+$$
+\frac{d\mathbf{P}}{dt} = \mathbf{F}_{1,\text{net}} + \mathbf{F}_{2,\text{net}}
+= (\mathbf{F}_\text{ext,1} + \mathbf{F}_{2\to1}) + (\mathbf{F}_\text{ext,2} + \mathbf{F}_{1\to2})
+$$
+
+The internal pair $\mathbf{F}_{2\to1}$ and $\mathbf{F}_{1\to2}$ is a
+third-law pair, equal and opposite, so the two terms cancel identically,
+at every instant, whatever the force law between the carts. What
+survives is
+
+$$
+\frac{d\mathbf{P}}{dt} = \mathbf{F}_\text{ext,total}
+$$
+
+Momentum is conserved exactly when the net external force is zero. The
+cancellation is the reason a collision is solvable: the messy internal
+forces, the ones nobody can measure, are guaranteed to drop out. B3's
+inventory rule becomes a conservation theorem: every force has a partner,
+and inside the system the partners annihilate.
+
+**Ponder (attempt the pairing).** A ball bounces off a wall and returns
+with the same speed. Attempt the conservation audit: is the ball's
+momentum conserved? Is the ball-plus-wall system's? What is the external
+force, and where did the momentum go?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The ball's momentum reverses, from $+mv$ to $-mv$: a change of $2mv$,
+so the ball alone is not a conserved system. The wall supplies the
+external impulse, and the wall-plus-Earth recoils by exactly $2mv$,
+which is unmeasurably small for a wall but exactly there. Choose the
+system as ball plus wall plus Earth and momentum is conserved with
+nothing left over. The lesson: conservation is a claim about a chosen
+boundary, and the boundary must contain every partner of every force
+that acts.
+
+</div>
+</details>
+
+**Ponder (attempt the frame).** Two carts collide. Attempt to find the
+frame in which the total momentum is zero, and then attempt to say what
+is special about the collision as seen from that frame: what is the same
+before and after, even in an inelastic collision?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The centre-of-mass frame moves at $\mathbf{V} = \mathbf{P}/M_\text{total}$,
+and in it the total momentum is zero by construction. Before the
+collision the two carts approach with equal and opposite momenta; after,
+they recede with equal and opposite momenta. The total stays zero at
+every instant, so inelastic or not, the *shape* of the outcome is
+symmetric. In an elastic collision the extra fact is that the approach
+speed equals the recession speed, Huygens' rule; in a perfectly
+inelastic one the two bodies end at rest in this frame, which is the
+cleanest definition of "they stuck together."
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the momentum of a $0.145\,\text{kg}$ baseball at
+   $40\,\text{m/s}$, and of a $1200\,\text{kg}$ car at $2\,\text{m/s}$.
+   Which is larger, and what does the comparison say about mass?
+2. State the impulse-momentum theorem, and compute the average force on
+   a $70\,\text{kg}$ driver stopping from $15\,\text{m/s}$ in
+   $0.10\,\text{s}$, then in $1.0\,\text{s}$ with an airbag.
+3. Derive $d\mathbf{P}/dt = \mathbf{F}_\text{ext}$ for three bodies,
+   naming each internal pair that cancels.
+4. A $3\,\text{kg}$ cart at $4\,\text{m/s}$ hits a stationary
+   $1\,\text{kg}$ cart and they lock together. Compute the final
+   velocity two ways: with momentum conservation and with the
+   centre-of-mass frame.
+5. Trap: "momentum is conserved in every collision." Decide the two
+   hidden conditions the trap drops, and give a case where the law
+   fails for the system as stated.
+6. A rocket in deep space accelerates by throwing gas backward. Decide
+   which system conserves momentum, and why the rocket still
+   accelerates.
+7. A $60\,\text{kg}$ skater pushes off a $40\,\text{kg}$ skater on
+   frictionless ice; they separate at $3\,\text{m/s}$ relative. Compute
+   each speed from momentum conservation plus the relative-velocity
+   constraint.
+8. Synthesise with B2: state momentum conservation as a corollary of
+   the third law, and decide what happens to the law if the third law
+   were violated for a pair of particles.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $p = 5.8\,\text{kg}\,\text{m/s}$ for the ball, $2400\,\text{kg}\,
+\text{m/s}$ for the car: the car's mass wins by four hundredfold, which
+is why momentum measures "how hard to stop" and mass alone does not.
+**2.** $J = \Delta p = 1050\,\text{N}\,\text{s}$; $F_\text{avg} =
+1050/0.10 \approx 10.5\,\text{kN}$ without the bag, and
+$1.05\,\text{kN}$ with it. The same impulse, a tenth of the peak force.
+**3.** $\mathbf{P} = \mathbf{p}_1 + \mathbf{p}_2 + \mathbf{p}_3$; the
+pairs $(1,2)$, $(1,3)$, $(2,3)$ each appear twice with opposite signs
+and cancel, leaving only the three external forces. The proof is
+identical for any number of bodies, which is why the law scales.
+**4.** Momentum: $12 = 4v$, so $v = 3\,\text{m/s}$. Centre-of-mass
+frame: $V = 12/4 = 3\,\text{m/s}$, the carts' final common velocity, and
+in that frame the total momentum is zero before and after: both
+routes give $3\,\text{m/s}$.
+**5.** The trap drops isolation (net external force zero) and the
+system boundary (the conservation holds for the *chosen* system, not
+for any body inside it). A ball bouncing off a wall, with the ball as
+the system, conserves nothing: the wall's impulse is external.
+**6.** Rocket plus exhausted gas conserves momentum: the gas carries
+backward momentum exactly equal to the rocket's forward gain. The
+rocket accelerates because the gas it expels pushes on it through the
+combustion chamber, an internal force that redistributes the fixed
+total.
+**7.** $60v_1 = 40v_2$ and $v_1 + v_2 = 3$: substituting gives
+$v_1 = 1.2\,\text{m/s}$ and $v_2 = 1.8\,\text{m/s}$, the lighter skater
+faster, both directions opposite.
+**8.** The third law pairs the internal forces, so the corollary *is*
+the third law integrated over the system. Violate the third law for one
+pair and the total momentum drifts at a rate equal to the imbalance:
+conservation of momentum and Newton's third law are the same statement
+seen at different scales.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Two Skaters
+
+**Problem.** Two skaters stand together on frictionless ice. The $60\,
+\text{kg}$ skater pushes the $40\,\text{kg}$ skater away, and they
+separate with relative speed $3.0\,\text{m/s}$. Find each skater's speed
+and the kinetic energy created, and name its source.
+
+**Solution.** The system is the two skaters; the push is internal, so
+total momentum stays zero:
+
+$$
+60v_1 = 40v_2, \qquad v_1 + v_2 = 3.0\,\text{m/s}
+$$
+
+Substituting $v_2 = 1.5v_1$ gives $2.5v_1 = 3.0$, so
+$v_1 = 1.2\,\text{m/s}$ and $v_2 = 1.8\,\text{m/s}$. Kinetic energy
+after:
+
+$$
+K = \tfrac{1}{2}(60)(1.2)^2 + \tfrac{1}{2}(40)(1.8)^2 = 43.2 + 64.8
+= 108\,\text{J}
+$$
+
+Zero before, $108\,\text{J}$ after: the skaters' muscles supplied it.
+Momentum conservation fixed the *distribution* of the motion; it says
+nothing about the energy budget, which is C2's subject. The separation
+speed is the data that closes the system, and a push of any strength
+that achieves $3.0\,\text{m/s}$ gives the same speeds. $\blacksquare$
+
+## Common Pitfalls
+
+- **Treating momentum as a scalar.** Adding speeds without signs is
+  Descartes' error: a head-on collision and a rear-end collision with
+  the same speeds have different totals, because one momentum is
+  negative.
+- **Applying conservation to a body with an external force.** The
+  bouncing ball, the braking car, the falling apple: each has a net
+  external force, and each momentum changes at rate $F_\text{ext}$.
+- **Confusing momentum with kinetic energy.** Momentum is a vector,
+  conserved when no external impulse acts; kinetic energy is a scalar,
+  conserved only in elastic collisions. A collision can conserve one,
+  the other, both, or neither, depending on the system and the
+  elasticity.
+- **Forgetting that a collision's internal forces are unknown by
+  design.** If a solution needs the impact force's magnitude, momentum
+  conservation is being used wrongly: the law exists to make that
+  force unnecessary.
+
+## Cross-References
+
+- **[B2: Newton's Three Laws](/course/b2-newtons-three-laws/)**: the
+  third law whose pairing the conservation theorem integrates.
+- **[B3: Force Inventories](/course/b3-force-inventories/)**: the
+  partner-naming discipline that becomes the cancellation proof.
+- **[C2: Work and Energy](/course/c2-work-and-energy/)**: the scalar
+  conservation law and its own conditions.
+- **[C4: Collisions](/course/c4-collisions/)**: elastic against
+  inelastic, and which law each one keeps.
+
+---
+
+## C2 Work And Energy
+URL: https://physics.wyattau.com/course/c2-work-and-energy/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage C", "url": "https://physics.wyattau.com/course/"},
+    {"name": "C2: Work and Energy", "url": "https://physics.wyattau.com/course/c2-work-and-energy/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: What does it mean for a force to do
+work, and when does a force do none? What is the difference between the
+work-energy theorem and conservation of energy? Is mechanical energy
+always conserved? Failure to answer is the signal to read closely.
+
+**The Defect.** Energy arrives as a vocabulary of formulas, $K =
+\tfrac{1}{2}mv^2$ and $U = mgh$, plus a slogan, "energy is conserved,"
+recited as though it were a law of arithmetic. The slogan hides its own
+conditions, and the formulas hide their own derivation. Three defects
+follow. Work is computed as force times distance even when the force is
+perpendicular to the motion, so the normal force on a sliding block
+appears to do work it cannot do. The work-energy theorem, which holds
+always, is confused with conservation of mechanical energy, which holds
+only when every force is conservative. And the deep result, that heat is
+motion and not a substance, is skipped, leaving "energy" as a name for
+whatever the equations balance.
+
+**The One-Line Reveal.** Work is the component of force along the
+displacement, the net work equals the change in kinetic energy, and when
+every force can be written as the drop of a stored quantity, the sum of
+the two is constant: energy conservation is Newton's law integrated over
+space, not a separate axiom.
+
+**History.** The word *work* in its mechanical sense is Gaspard-Gustave
+de Coriolis's, from his 1829 *Du calcul de l'effet des machines*, where
+it named force times distance as the measure of a machine's effect.
+Energy conservation as a universal principle arrived in the 1840s from
+three directions at once: Julius Robert Mayer's 1842 paper on the
+mechanical equivalent of heat, James Prescott Joule's paddle-wheel
+measurements (1843, presented to the British Association in 1847), and
+Hermann von Helmholtz's 1847 memoir. The controversy was caloric theory:
+heat was believed to be a conserved fluid, so a paddle wheel churning
+water should not warm it. Joule's measurement, $4.18\,\text{J}$ of
+mechanical work per calorie, was resisted by William Thomson, who
+became Joule's collaborator and later admitted the conversion. The
+resolution made heat a form of motion, and the first law of
+thermodynamics, the subject of the thermal track, is the accounting
+that followed.
+
+## 1. Work Is a Projection
+
+For a constant force over a straight displacement,
+
+$$
+W = \mathbf{F} \cdot \mathbf{d} = Fd\cos\theta
+$$
+
+only the component along the displacement moves energy into or out of
+the body. Three consequences, each a standard error in reverse. The
+normal force on a sliding block is perpendicular to the motion, so it
+does no work, however large it is. The tension on a stone whirled at
+constant speed is always perpendicular to the velocity, so it does no
+work and the speed cannot change, exactly as B5 required. Carrying a
+suitcase horizontally does no work against gravity, because the
+displacement has no vertical component, though your muscles burn
+energy holding the weight: the body's internal bookkeeping is not the
+suitcase's. For a varying force the sum becomes an integral,
+
+$$
+W = \int_{x_1}^{x_2} F_x\,dx
+$$
+
+and the area under the force-displacement graph is the work.
+
+## 2. The Work-Energy Theorem
+
+Apply Newton's second law along the direction of motion and integrate
+over displacement. For constant $F$ in one dimension:
+
+$$
+W_\text{net} = F\Delta x = (ma)\Delta x = m a \frac{v_2^2 - v_1^2}{2a}
+= \tfrac{1}{2}mv_2^2 - \tfrac{1}{2}mv_1^2 = \Delta K
+$$
+
+using $v_2^2 = v_1^2 + 2a\Delta x$ from B1. The general version, with
+$F$ varying, follows from the same substitution with the integral
+carried through. The theorem is unconditional: **the net work done on a
+body equals its change in kinetic energy**, whatever the forces, and it
+is exactly Newton's law with time traded for space.
+
+## 3. Potential Energy: Work That Depends Only on Endpoints
+
+Gravity's work on a body moving from height $h_1$ to $h_2$ is
+$mg(h_1 - h_2)$, independent of the path: up a ramp, down a shaft, or
+along any curve, only the endpoints matter. A force with that property
+is **conservative**, and it licenses a stored quantity:
+
+$$
+U_2 - U_1 = -W_\text{cons}
+$$
+
+so that $K + U$ is constant when only conservative forces act. The
+condition is the whole content. Friction's work depends on the path
+length, longer routes cost more, so no $U$ exists for it and mechanical
+energy is not conserved: the energy goes into the surfaces' thermal
+motion, which is Joule's discovery in a different costume. Power is the
+rate of working, $P = dW/dt = \mathbf{F}\cdot\mathbf{v}$, and it is
+what separates a stair climb from an escalator ride at equal energy.
+
+**Ponder (attempt the zero-work audit).** Three forces look busy and do
+no work: the normal force on a block sliding down an incline, the
+tension on a stone whirled at constant speed, gravity on a satellite in
+a circular orbit. Attempt to say, for each, which geometric fact makes
+its work zero, and then attempt to find the case where gravity *does*
+work on an orbit.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+In each case the force is perpendicular to the velocity at every
+instant: the normal is perpendicular to the incline's surface and the
+block moves along it; the tension points to the centre and the stone
+moves tangentially; gravity points to Earth's centre and the circular
+orbit's velocity is tangential. Perpendicular forces change direction,
+never speed. Gravity does work the moment the orbit is not circular: in
+an ellipse the velocity has a radial component, the angle between
+gravity and velocity is not $90^\circ$, and the satellite speeds up
+falling inward and slows climbing outward. Kepler's varying speed is
+gravity's work being paid and refunded once per orbit.
+
+</div>
+</details>
+
+**Ponder (attempt the friction audit).** A crate slides down a rough
+incline and stops. Attempt the full energy ledger: where did the
+initial potential energy go, why does the answer depend on the path
+length, and what would a reversible, frictionless world have done
+differently?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The potential energy became thermal energy in the crate and the
+incline, distributed over the contact area: microscopic kinetic energy
+of atoms, which is heat. Friction's work is $\mu_k N$ times the
+distance slid, so a longer, gentler ramp with the same height converts
+the same potential energy but over more length at a smaller force, and
+a route that doubles back pays twice. No potential function exists
+because the work is not endpoint-determined: the ledger needs the path.
+A frictionless world would convert all of it to kinetic energy at the
+bottom and hand it back on the climb, which is why pendulums and
+planets run for billions of years and sliding crates do not.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the work done by a $50\,\text{N}$ push at $30^\circ$ below
+   horizontal over $4\,\text{m}$, and the work done by the normal force
+   over the same displacement.
+2. A $2\,\text{kg}$ block slides from rest down a frictionless
+   $5\,\text{m}$ ramp inclined at $20^\circ$. Compute the bottom speed
+   by the work-energy theorem, then by kinematics, and compare.
+3. Derive the work-energy theorem for a constant force in one
+   dimension, starting from $v^2 = v_0^2 + 2a\Delta x$.
+4. State the condition for mechanical energy conservation, and give one
+   force that satisfies it and one that does not.
+5. Trap: "the Moon does no work, so Earth's gravity does nothing to
+   it." Decide what is true in the circular approximation, what fails
+   in the real elliptical orbit, and what changes for the Moon.
+6. A $70\,\text{kg}$ climber ascends $300\,\text{m}$ in $30$ minutes.
+   Compute the work against gravity and the average power, and decide
+   why the metabolic cost exceeds both.
+7. A spring with $k = 200\,\text{N/m}$ is compressed $0.10\,\text{m}$.
+   Compute the stored energy, and the speed it gives a $0.5\,\text{kg}$
+   ball.
+8. Synthesise with C1: momentum conservation needs zero external
+   impulse; energy conservation needs zero external work and no
+   dissipation. Decide why the two conditions differ, and give a
+   collision that conserves one but not the other.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $W = 50 \times 4 \times \cos 30^\circ \approx 173\,\text{J}$; the
+normal force is perpendicular, so $0\,\text{J}$. **2.** $W =
+mg\sin 20^\circ \times 5 \approx 33.5\,\text{J}$, so
+$v = \sqrt{2W/m} = \sqrt{33.5} \approx 5.8\,\text{m/s}$; kinematics
+gives $a = g\sin 20^\circ \approx 3.35\,\text{m/s}^2$ and
+$v = \sqrt{2 \times 3.35 \times 5} \approx 5.8\,\text{m/s}$: the same
+number, because the theorem *is* the kinematics integrated.
+**3.** $F\Delta x = ma\Delta x$ and $2a\Delta x = v^2 - v_0^2$, so
+$W = \tfrac{1}{2}m(v^2 - v_0^2)$. **4.** Every force must be
+conservative, no friction, no drag, no applied push: gravity and
+springs qualify, kinetic friction does not. **5.** In the circular
+approximation gravity is perpendicular to the velocity and does zero
+work, so the orbital speed is constant; in the real ellipse the radial
+component lets gravity work, and the Moon speeds up at perigee. What
+changes is the orbit's eccentricity, not the law. **6.**
+$W = 70 \times 9.81 \times 300 \approx 206\,\text{kJ}$,
+$P \approx 206\,\text{kJ}/1800\,\text{s} \approx 114\,\text{W}$; the
+body runs at roughly a quarter efficiency, so the metabolic bill is
+four to five times the mechanical work, and holding the posture costs
+more still. **7.** $U = \tfrac{1}{2}kx^2 = \tfrac{1}{2}(200)(0.01) =
+1\,\text{J}$, so $v = \sqrt{2/m} \approx 2\,\text{m/s}$. **8.**
+Impulse is force integrated over time, work is force integrated over
+space, so the conditions differ in what the surroundings supply. A
+perfectly inelastic collision of two carts conserves momentum (no
+external impulse) and loses kinetic energy (deformation work):
+exactly the split that C4's taxonomy makes precise.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Loop-the-Loop Minimum Height
+
+**Problem.** A cart starts from rest at height $h$ on a frictionless
+track that ends in a vertical loop of radius $R$. Find the minimum $h$
+that keeps the cart on the track at the top, and decide how much of
+that height is spent on speed.
+
+**Solution.** Contact at the top requires the track's normal force to
+stay non-negative. At the top both weight and normal point down, and
+together they supply the centripetal demand from B5:
+
+$$
+N + mg = \frac{mv^2}{R} \quad\Rightarrow\quad N = \frac{mv^2}{R} - mg
+$$
+
+so the minimum speed is $v^2 = gR$. Now the energy ledger, from the
+start (at rest, height $h$) to the top (height $2R$, speed $v$):
+
+$$
+mgh = mg(2R) + \tfrac{1}{2}mv^2 = 2mgR + \tfrac{1}{2}mgR = \tfrac{5}{2}mgR
+$$
+
+so $h = 2.5R$, not $2R$: the extra half-radius buys the speed the top
+demands. A cart released at exactly $2R$ reaches the top with zero
+speed, loses contact just before, and becomes a projectile; the
+difference between the naive answer and the right one is B5's
+centripetal bill. $\blacksquare$
+
+## Common Pitfalls
+
+- **Computing work without the angle.** $W = Fd\cos\theta$, and the
+  cosine is where perpendicular forces are acquitted: normal forces,
+  tension in circular motion, gravity on a level path.
+- **Reciting "energy is conserved" without conditions.** Total energy
+  is conserved always; *mechanical* energy only when no dissipative
+  force acts, and the difference goes somewhere specific: thermal
+  motion in the contact, sound in the air, deformation in the bodies.
+- **Using the work-energy theorem as if it needed conservation.** The
+  theorem holds with friction, with applied forces, always: it is the
+  net work that changes $K$, and the net work includes the friction.
+- **Forgetting the zero point's freedom.** Potential energy is defined
+  up to a constant, and only differences enter: choosing the floor or
+  the table as $h = 0$ changes no prediction.
+
+## Cross-References
+
+- **[C1: Momentum](/course/c1-momentum/)**: the vector conservation
+  law, and the collision that keeps it while losing energy.
+- **[B5: Circular Motion](/course/b5-circular-motion/)**: the
+  centripetal demand that sets the loop's minimum speed.
+- **[C3: Potential Energy Diagrams](/course/c3-potential-energy-diagrams/)**:
+  reading the whole motion from a graph of $U(x)$.
+- **[Stage E: Thermal Physics](/hub/)**: where the dissipated
+  mechanical energy reappears as heat, and Joule's equivalent becomes
+  a law.
+
+---
+
+## C3 Potential Energy Diagrams
+URL: https://physics.wyattau.com/course/c3-potential-energy-diagrams/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage C", "url": "https://physics.wyattau.com/course/"},
+    {"name": "C3: Potential Energy Diagrams", "url": "https://physics.wyattau.com/course/c3-potential-energy-diagrams/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: What does the slope of a potential
+energy graph tell you? Where on the graph is a body fastest, and where
+does it stop? What distinguishes a stable equilibrium from an unstable
+one? Failure to answer is the signal to read closely.
+
+**The Defect.** Potential energy is introduced as a formula to be
+evaluated, $mgh$ or $\tfrac{1}{2}kx^2$, and the graph of $U(x)$ is drawn
+as an illustration of the formula. It is not an illustration. The graph
+*is* the problem: slope gives force, height differences give speed, and
+curvature gives stability, so a single curve answers questions that
+would otherwise need the equation of motion integrated. The defect is
+that students can compute $U$ and cannot read it, so a question phrased
+as a picture (where does this body turn around? is this position
+stable?) looks like a different subject from the algebra they practised.
+
+**The One-Line Reveal.** Force is minus the slope of the potential
+energy, so $U(x)$ is a landscape and the body is a marble rolling on it:
+the energy line marks the marble's altitude, the crossings are its
+turning points, and the curvature of a valley floor is the spring
+constant of the small oscillations inside it.
+
+**History.** The potential function entered mechanics as Joseph-Louis
+Lagrange's device in the *Mécanique analytique* (1788), where forces
+deriving from a single position-dependent function made the equations
+uniform; George Green gave the object its modern name in his 1828
+*Essay on the Application of Mathematical Analysis to the Theories of
+Electricity and Magnetism*, an essay printed privately and ignored for
+two decades. The stability question was settled in the same period by
+Samuel Earnshaw's 1842 theorem: no arrangement of static charges can be
+a stable equilibrium, because a potential can never have a minimum in
+free space, only saddle points. Earnshaw's result is the diagram's
+second-derivative rule applied to three dimensions, and it is why
+magnetic levitation needs diamagnets, superconductors, or active
+feedback rather than a clever arrangement of permanent magnets.
+
+## 1. Force Is Minus the Slope
+
+Work done by a conservative force is the drop in potential energy,
+$W = -\Delta U$, and work over a small displacement is $F_x\,dx$, so
+
+$$
+F_x\,dx = -dU \quad\Longrightarrow\quad F_x = -\frac{dU}{dx}
+$$
+
+The minus sign is the whole physics: the force points *downhill*. A
+body at the bottom of a well feels no force at all, a body on a slope
+feels a force proportional to the steepness, and a body on a flat
+plateau feels nothing and stays where it is put.
+
+## 2. Turning Points and the Allowed Region
+
+Total energy $E = K + U$ is fixed, and $K \ge 0$, so the body can only
+be where $U(x) \le E$. Draw the horizontal line at height $E$: the
+body moves inside the segments below it, and the crossings $U(x) = E$
+are the **turning points**, where $K = 0$ and the body reverses. Speed
+is greatest where the curve is lowest, by $v = \sqrt{2(E - U)/m}$, so
+the shape of the well *is* the speed profile. If $E$ rises above a rim,
+the motion escapes to infinity and the body is unbound: bound orbits
+below the rim, scattering above it, the same picture that will separate
+planets from comets in Stage D.
+
+## 3. Equilibrium and Stability from Curvature
+
+Equilibrium needs $F = 0$, that is $dU/dx = 0$: a flat point. Whether
+the equilibrium survives a nudge is decided by the second derivative.
+At a minimum, $d^2U/dx^2 > 0$, a displacement meets a restoring force
+and the body oscillates: **stable**. At a maximum, $d^2U/dx^2 < 0$,
+the force pushes the displacement further: **unstable**. At an
+inflection, the leading behaviour is cubic and the equilibrium is
+marginal, neither restoring nor expelling to first order. Near a
+stable minimum the curve is a parabola with curvature $k = d^2U/dx^2$,
+so the small oscillations are simple harmonic with
+
+$$
+\omega = \sqrt{\frac{U''(x_0)}{m}}
+$$
+
+which is how a complicated potential becomes a spring for small
+disturbances: the approximation that built the whole of molecular
+spectroscopy and, later, quantum field theory.
+
+**Ponder (attempt the landscape).** A marble sits in a valley whose rim
+on the left is lower than its rim on the right. Attempt to read the
+full behaviour from the graph: where is it fastest, where does it turn
+if released from the left rim, what happens if released from the right
+rim, and what distinguishes the two outcomes?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Fastest at the valley floor, where $U$ is least and the slope is zero.
+Released from the left rim, the marble has just enough energy to reach
+the floor, climb the right slope, and stop at the same height on the
+right side, a turning point inside the well: it oscillates forever
+between the two points at equal height, the left rim being the energy
+line's height. Released from the right rim, the energy line sits above
+the left rim, so the marble crosses the left crest and escapes: bound
+oscillation becomes unbounded escape, and the difference is a single
+comparison of heights.
+
+</div>
+</details>
+
+**Ponder (attempt Earnshaw).** Attempt to see why a static arrangement
+of electric charges cannot trap a charge in three dimensions. Start
+from the shape of a single charge's potential, then attempt to build a
+bowl for a test charge out of other charges, and watch what the
+superposition does to the curvatures.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The potential of one point charge is $kq/r$, a function that curves
+*up* away from a positive charge in every direction and *down* toward
+it for a negative one: its second derivatives cannot all share the
+sign a bowl needs. Summing many charges sums curvatures in each
+direction independently, and the electrostatic potential in empty
+space obeys Laplace's equation, $\nabla^2 U = 0$, so the three
+curvatures must sum to zero. A sum of three numbers that vanishes
+cannot be positive in all three: at least one direction curves down.
+Every equilibrium is a saddle, stable in some directions and unstable
+in at least one, which is Earnshaw's theorem. Trapping needs a
+non-Laplacian field: diamagnetism, a superconductor's expulsion, or
+active feedback.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. A potential is $U(x) = \tfrac{1}{2}kx^2$ with $k = 40\,\text{N/m}$.
+   Compute the force at $x = 0.2\,\text{m}$, and state its direction.
+2. For $U(x) = ax^4 - bx^2$ with $a, b > 0$, find every equilibrium
+   and classify each by the second derivative.
+3. A particle of total energy $E = 5\,\text{J}$ moves in a well whose
+   minimum is $0\,\text{J}$ at $x = 0$. Compute its speed at the
+   bottom for $m = 0.5\,\text{kg}$, and describe the turning points.
+4. State why the body cannot be found where $U(x) > E$, in classical
+   mechanics, and name the theory where the statement fails.
+5. Trap: "at the bottom of the well the force is zero, so a body
+   placed there stays at rest forever." Decide what the trap confuses,
+   and what happens to a body given a small push.
+6. A bond potential has $U''(r_0) = 57\,\text{J/m}^2$ and the reduced
+   mass is $1.6 \times 10^{-26}\,\text{kg}$. Compute the vibrational
+   angular frequency and convert it to a wavenumber in $\text{cm}^{-1}$.
+7. Decide, from the graph alone, how the period of oscillation in a
+   well changes as the energy line rises, and why the harmonic
+   approximation fails first at large amplitude.
+8. Synthesise with C2: the loop-the-loop's minimum height came from a
+   speed condition. Decide how the same problem looks on a $U(x)$
+   diagram along the track, and where the turning point sits.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $F = -kx = -8\,\text{N}$, toward $x = 0$: the restoring sign the
+minus in $-dU/dx$ supplies. **2.** $U' = 4ax^3 - 2bx = 0$ gives
+$x = 0$ and $x = \pm\sqrt{b/(2a)}$; at $x = 0$, $U'' = -2b < 0$,
+unstable (a hilltop between two wells); at the two outer points,
+$U'' = 12ax^2 - 2b = 4b > 0$, stable: a double well, the shape behind
+spontaneous symmetry breaking. **3.** $v = \sqrt{2E/m} =
+\sqrt{20} \approx 4.5\,\text{m/s}$; turning points where $U = 5$,
+symmetric about the bottom, and the body oscillates between them.
+**4.** $K = E - U$ would be negative, and kinetic energy cannot be
+negative. Quantum mechanics breaks the statement: a particle leaks into
+the classically forbidden region with exponentially small amplitude,
+the tunnel effect. **5.** The trap confuses equilibrium (zero force)
+with stability (restoring force after a displacement). A small push at
+the bottom meets a restoring force and the body oscillates about the
+bottom; a push at a hilltop meets an expelling force and the body
+leaves. **6.** $\omega = \sqrt{57/1.6\times10^{-26}} \approx
+6.0 \times 10^{13}\,\text{rad/s}$; the wavenumber is
+$\omega/(2\pi c) \approx 6.0\times10^{13}/(1.88\times10^{11})
+\approx 317\,\text{cm}^{-1}$. **7.** The period grows with energy in
+every well that flattens near its rim, because the body spends longer
+in the shallow outer regions; the harmonic approximation assumes
+constant curvature, and rising energy samples the curvature's
+variation, so the period becomes energy-dependent, the anharmonicity
+that molecular spectra measure as overtone shifts. **8.** Plot
+$U(y) = mgy$ along the track with the loop's top at height $2R$; the
+energy line must clear the top *and* leave enough kinetic energy there
+for the centripetal demand, so the turning point of the motion is the
+release height and the constraint enters as a minimum speed at the
+loop's apex rather than as a wall: the graph carries the energy
+bookkeeping, B5's force condition carries the contact.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Argon Dimer
+
+**Problem.** Two argon atoms interact through the Lennard-Jones
+potential
+
+$$
+U(r) = 4\varepsilon\left[\left(\frac{\sigma}{r}\right)^{12} -
+\left(\frac{\sigma}{r}\right)^{6}\right]
+$$
+
+with $\varepsilon = 1.66 \times 10^{-21}\,\text{J}$ and
+$\sigma = 3.40 \times 10^{-10}\,\text{m}$. Find the equilibrium
+separation, the well depth, and the small-oscillation frequency for
+two argon atoms (each $40\,\text{u}$).
+
+**Solution.** Equilibrium sets $dU/dr = 0$:
+
+$$
+\frac{dU}{dr} = \frac{4\varepsilon}{\sigma}\left(-12x^{-13} +
+6x^{-7}\right) = 0 \quad\Rightarrow\quad x^6 = 2,
+\qquad r_0 = 2^{1/6}\sigma \approx 3.82 \times 10^{-10}\,\text{m}
+$$
+
+The depth at $r_0$ is $U(r_0) = 4\varepsilon(1/4 - 1/2) = -\varepsilon$:
+$1.66 \times 10^{-21}\,\text{J}$, about $120\,\text{K}$ in temperature
+units, which is why argon liquefies only when cooled below roughly
+$150\,\text{K}$. The curvature at the bottom:
+
+$$
+U''(r_0) = \frac{4\varepsilon}{\sigma^2}\left(156x^{-14} -
+42x^{-8}\right) \approx \frac{57\,\varepsilon}{\sigma^2} \approx
+0.82\,\text{N/m}
+$$
+
+and with the reduced mass $\mu = 20\,\text{u} = 3.3 \times
+10^{-26}\,\text{kg}$,
+
+$$
+\omega = \sqrt{\frac{U''}{\mu}} \approx 5.0 \times
+10^{12}\,\text{rad/s}, \qquad \tilde\nu = \frac{\omega}{2\pi c}
+\approx 27\,\text{cm}^{-1}
+$$
+
+in the range the argon dimer's vibrational spectrum shows. One curve
+gave a bond length, a binding energy, and a vibration frequency; the
+experiment that measures the third confirms the curvature of the first
+two. $\blacksquare$
+
+## Common Pitfalls
+
+- **Dropping the minus sign in $F = -dU/dx$.** The force points
+  downhill, and the sign is the difference between a restoring spring
+  and a runaway.
+- **Calling a zero-force point stable.** $U' = 0$ is equilibrium; the
+  second derivative decides whether the equilibrium survives a nudge.
+- **Reading turning points as stopping places.** The body reverses
+  there; it does not rest, and the speed is zero for an instant only.
+- **Treating $U$ as an absolute quantity.** Only differences and slopes
+  enter, so the zero of the graph is a choice, and the same physics
+  comes from any vertical shift.
+
+## Cross-References
+
+- **[C2: Work and Energy](/course/c2-work-and-energy/)**: the
+  work-energy theorem whose endpoint-independence defines $U$.
+- **[B5: Circular Motion](/course/b5-circular-motion/)**: the
+  centripetal condition that the loop-the-loop graph must carry.
+- **[C4: Collisions](/course/c4-collisions/)**: the same energy line,
+  now read for two bodies at once.
+- **[Stage D: Gravity and Orbits](/hub/)**: the $1/r$ well whose bound
+  and unbound branches separate planets from comets.
+
+---
+
+## C4 Collisions
+URL: https://physics.wyattau.com/course/c4-collisions/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage C", "url": "https://physics.wyattau.com/course/"},
+    {"name": "C4: Collisions", "url": "https://physics.wyattau.com/course/c4-collisions/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: Which quantity is conserved in every
+collision between isolated bodies? Which is conserved only sometimes?
+What number decides whether a ball bounces or splats? Failure to answer
+is the signal to read closely.
+
+**The Defect.** Collisions are taught as two recipes, one for elastic and
+one for perfectly inelastic, with the coefficient of restitution left out
+or mentioned in passing. Students then match problems to recipes, apply
+the elastic formula to a lump of clay, and cannot say *why* the energy
+disappeared or where it went. The deeper defect is that a collision has
+two unknowns (the two final velocities) and one conservation law, so a
+second condition is mandatory, and that condition is empirical: how much
+of the relative motion the bodies give back. Naming that dial turns two
+recipes into one continuum, and it turns "energy is lost" from a rule
+into an accounting.
+
+**The One-Line Reveal.** Momentum is conserved in every isolated
+collision; the coefficient of restitution $e$ fixes the remaining degree
+of freedom, from $e = 1$ (elastic, kinetic energy intact) through $e = 0$
+(bodies stick, the maximum loss), and the lost kinetic energy is
+exactly the kinetic energy of the relative motion in the centre-of-mass
+frame.
+
+**History.** Impact was the seventeenth century's hardest problem, and
+Galileo got it wrong in an instructive way: he argued that the "force of
+percussion" is infinite, since a hammer stopping a nail in zero time
+would need infinite force, and the claim stalled a quantitative theory of
+impact. The Royal Society's 1668-69 collision papers (Wallis, Wren,
+Huygens) replaced force-during-impact with momentum across it, and
+Newton's *Principia* (1687) defined the restitution that measures the
+rebound. The measurement that made the abstraction practical was
+Benjamin Robins's ballistic pendulum, published in *New Principles of
+Gunnery* (1742): a bullet fired into a hanging block, the block's swing
+height measured, and from it the bullet's speed, the first reliable
+measurement of a projectile's velocity. Robins' instrument is this
+chapter's worked example, and it is the reason artillery tables became
+science rather than folklore.
+
+## 1. Momentum Always, Plus One Condition
+
+For two bodies colliding in one dimension with no external impulse:
+
+$$
+m_1 v_1 + m_2 v_2 = m_1 v_1' + m_2 v_2'
+$$
+
+One equation, two unknowns. The second condition is the **coefficient of
+restitution**:
+
+$$
+e = \frac{v_2' - v_1'}{v_1 - v_2} = \frac{\text{separation speed}}{\text{approach speed}}
+$$
+
+$e = 1$ is perfectly elastic, the relative motion fully returned;
+$e = 0$ is perfectly inelastic, the bodies move together; real materials
+sit between, steel near $0.9$, rubber near $0.8$, putty at $0$. The
+coefficient is a property of the pair and the impact speed, measured,
+not derived: the same empirical status as friction's $\mu$, and the same
+reason (it summarises microscopic processes the model does not resolve).
+
+## 2. Where the Energy Goes
+
+Solve the two equations and the kinetic energy change is clean in the
+centre-of-mass frame, where the total momentum is zero and the two
+bodies carry equal and opposite momenta. The kinetic energy there is
+
+$$
+K_\text{cm} = \tfrac{1}{2}\mu v_\text{rel}^2, \qquad \mu = \frac{m_1 m_2}{m_1 + m_2}
+$$
+
+with $\mu$ the reduced mass and $v_\text{rel}$ the relative speed. An
+elastic collision returns all of it; a perfectly inelastic one returns
+none, so the loss is exactly $K_\text{cm}$, independent of the frame you
+watch from. The energy becomes deformation, heat, and sound: the dent in
+the car, the warmth of the clay, the click of the balls. This is the
+cleanest statement of why a collision can conserve momentum and lose
+energy at once: momentum is a vector sum that internal forces cannot
+change, while kinetic energy is a scalar that deformation can drain.
+
+## 3. The Special Cases Worth Knowing
+
+**Equal masses, elastic:** the two velocities exchange. A cue ball
+striking a stationary ball stops dead and the target leaves at the cue
+ball's speed, the fact Newton's cradle displays. **Heavy target:** a ball
+bouncing off Earth returns at nearly its incoming speed, because the
+recoil is negligible; the wall's momentum change is twice the ball's.
+**Light target:** the projectile ploughs through nearly unchanged, which
+is why a bullet's path barely bends when it clips a leaf. **Perfectly
+inelastic:** the final velocity is the momentum-weighted average,
+$v' = (m_1v_1 + m_2v_2)/(m_1+m_2)$, and the energy loss is largest when
+the masses are comparable, because the reduced mass peaks there.
+
+**Ponder (attempt Newton's cradle).** Five steel balls hang in a row.
+Lift one and release it: one ball leaves the far side at the same speed.
+Attempt to explain why the outcome is one ball at the original speed,
+and why "all five leaving at a fifth of the speed" is forbidden even
+though it conserves momentum.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Momentum alone permits any split: five balls at $v/5$ carries the same
+total. Energy decides. The elastic collision conserves kinetic energy,
+and the original energy is $\tfrac{1}{2}mv^2$; five balls at $v/5$
+carry $\tfrac{1}{2}(5m)(v/5)^2 = \tfrac{1}{10}mv^2$, a tenth of the
+original, which an elastic collision cannot produce. The one-ball
+outcome carries exactly $\tfrac{1}{2}mv^2$. Two conservation laws
+together pin the unique solution, and the cradle is a machine for
+demonstrating that one law is never enough.
+
+</div>
+</details>
+
+**Ponder (attempt the wall).** A rubber ball bounces elastically off a
+stationary wall at $5\,\text{m/s}$ and returns at $5\,\text{m/s}$.
+Attempt the same collision with the wall receding at $1\,\text{m/s}$:
+switch to the wall's frame, use the elastic result there, and translate
+back.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+In the wall's frame the ball approaches at $5 - 1 = 4\,\text{m/s}$ and
+leaves at $4\,\text{m/s}$ the other way (elastic, infinite mass).
+Translate back: $-4 + 1 = -3\,\text{m/s}$, so the ball returns at
+$3\,\text{m/s}$ rather than $5$. A receding wall takes speed, an
+approaching wall adds it, and the bookkeeping is one frame change. The
+same arithmetic, with a planet as the wall, is the gravity assist that
+robotic probes use to gain speed without fuel.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. A $2\,\text{kg}$ cart at $6\,\text{m/s}$ hits a stationary
+   $4\,\text{kg}$ cart and they stick. Compute the final velocity and
+   the kinetic energy lost.
+2. The same carts collide elastically. Compute both final velocities
+   from momentum plus $e = 1$, and check that kinetic energy is
+   unchanged.
+3. Derive the perfectly inelastic loss $K_\text{cm} =
+   \tfrac{1}{2}\mu v_\text{rel}^2$ for the two carts above, and compare
+   with your answer to item 1.
+4. Compute the reduced mass for a $1\,\text{kg}$ and a
+   $1000\,\text{kg}$ body, and explain why the light body's energy
+   change is nearly all of the loss.
+5. Trap: "in an inelastic collision the momentum is lost along with
+   the energy." Decide which law the trap misapplies, and give the
+   ledger for a clay ball hitting a wall.
+6. A ball dropped from $1.0\,\text{m}$ rebounds to $0.64\,\text{m}$.
+   Compute $e$ from the height ratio, and state the assumption that
+   makes the ratio $e^2$.
+7. Two identical carts approach each other at $3\,\text{m/s}$ each and
+   stick. Compute the final state, and decide which frame makes the
+   answer look trivial.
+8. Synthesise with C1 and C2: state the three conservation statements
+   this chapter uses, their conditions, and the one collision that
+   conserves all three.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $v' = 12/6 = 2\,\text{m/s}$; $K_\text{before} = 36\,\text{J}$,
+$K_\text{after} = 12\,\text{J}$, so $24\,\text{J}$ lost to
+deformation. **2.** Momentum $12 = 2v_1' + 4v_2'$ and
+$v_2' - v_1' = 6$: solving gives $v_1' = -2\,\text{m/s}$ and
+$v_2' = 4\,\text{m/s}$; $K_\text{after} = 4 + 32 = 36\,\text{J}$,
+unchanged. **3.** $\mu = 8/6 = 1.33\,\text{kg}$,
+$v_\text{rel} = 6\,\text{m/s}$, so $K_\text{cm} = \tfrac{1}{2}(1.33)(36)
+= 24\,\text{J}$: the loss item 1 measured, predicted without solving
+for the final velocity. **4.** $\mu = 1000/1001 \approx 1\,\text{kg}$,
+so the light body carries nearly all the centre-of-mass kinetic
+energy; the heavy body's share of the loss is its tiny recoil.
+**5.** Momentum is never lost in an isolated collision: the clay ball
+plus wall plus Earth conserves it exactly, the wall's share being
+unmeasurably small but real. Energy is what the clay converts to heat,
+and the two ledgers are independent. **6.** $e = \sqrt{h'/h} =
+\sqrt{0.64} = 0.8$; the ratio is $e^2$ because the rebound height
+scales as the square of the rebound speed, and gravity is the only
+force after contact. **7.** Equal and opposite momenta sum to zero, so
+they stop: $v' = 0$, all $18\,\text{J}$ lost. In the centre-of-mass
+frame, which is the ground frame here, the answer is immediate.
+**8.** Momentum (zero external impulse), mechanical energy (no
+dissipation, every force conservative), and angular momentum (zero
+external torque, C5's subject). The perfectly elastic head-on
+collision of two spheres conserves all three, and real collisions
+conserve momentum and angular momentum always while losing some
+energy.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: Robins' Ballistic Pendulum
+
+**Problem.** A $10\,\text{g}$ bullet at $400\,\text{m/s}$ embeds in a
+$2.0\,\text{kg}$ block hanging from light strings. Find the block's speed
+just after impact, the height it rises, and the fraction of the bullet's
+kinetic energy that survives.
+
+**Solution.** Two stages, two different laws, in strict order. During
+the impact the block has not moved, so the strings exert no horizontal
+impulse: momentum is conserved and energy is not.
+
+$$
+v' = \frac{mv}{m + M} = \frac{0.010 \times 400}{2.010} \approx
+1.99\,\text{m/s}
+$$
+
+After impact the block swings with only gravity and tension acting, both
+conservative or perpendicular, so energy is conserved and momentum is
+not (gravity supplies an external impulse):
+
+$$
+h = \frac{v'^2}{2g} = \frac{3.96}{19.6} \approx 0.20\,\text{m}
+$$
+
+The energy ledger: $K_\text{before} = \tfrac{1}{2}(0.010)(400)^2 =
+800\,\text{J}$; $K_\text{after} = \tfrac{1}{2}(2.010)(1.99)^2 \approx
+3.98\,\text{J}$. Half a percent survives, $796\,\text{J}$ went into
+deforming the block and heating it. The instrument works because the
+surviving fraction is small and the swing height is measurable; a
+pendulum that kept the energy would swing metres and be useless as a
+gauge. $\blacksquare$
+
+## Common Pitfalls
+
+- **Applying energy conservation through the impact.** During contact
+  the bodies deform, and deformation is dissipative: momentum crosses
+  the impact, energy does not, and the two stages need separate ledgers.
+- **Applying the elastic formula to a sticking collision.** The elastic
+  condition $e = 1$ is a claim about the material pair, and clay's is
+  zero; the formula's answer (bodies passing through each other) is the
+  signal that it was the wrong tool.
+- **Thinking momentum is lost when energy is.** Momentum is conserved
+  in every isolated collision; only the *system boundary* can remove
+  it, and a wall is a boundary, not a violation.
+- **Forgetting the frame.** Relative speeds, restitution, and the
+  energy loss are frame-independent; individual velocities are not, and
+  a "the ball stops" result is often a centre-of-mass statement wearing
+  a ground-frame costume.
+
+## Cross-References
+
+- **[C1: Momentum](/course/c1-momentum/)**: the conservation law that
+  holds through every impact.
+- **[C2: Work and Energy](/course/c2-work-and-energy/)**: the ledger
+  that runs between impacts and after them.
+- **[C3: Potential Energy Diagrams](/course/c3-potential-energy-diagrams/)**:
+  the swing stage drawn as a well.
+- **[C5: Angular Momentum](/course/c5-angular-momentum-conservation/)**:
+  the third conserved quantity, and the one that keeps a spinning
+  projectile steady.
+
+---
+
+## C5 Angular Momentum Conservation
+URL: https://physics.wyattau.com/course/c5-angular-momentum-conservation/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage C", "url": "https://physics.wyattau.com/course/"},
+    {"name": "C5: Gyroscopes and Stability", "url": "https://physics.wyattau.com/course/c5-angular-momentum-conservation/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: Why does a spinning top not fall over?
+What does a torque perpendicular to angular momentum change: the
+magnitude, or the direction? Which of a book's three axes is unstable
+when you toss it spinning? Failure to answer is the signal to read
+closely.
+
+**The Defect.** Angular momentum conservation is delivered as one
+sentence plus the skater, and then gyroscopes arrive as magic: the top
+leans but does not fall, the bicycle stays up, the compass holds north,
+the bullet flies straight. The defect is a missing vector fact. Torque
+perpendicular to $\mathbf{L}$ cannot change $|\mathbf{L}|$; it changes
+the *direction* of $\mathbf{L}$, and a direction that rotates at a fixed
+angle from vertical is a cone, which is precession. Without that
+picture, students invent a "gyroscopic force" that opposes gravity,
+which is wrong twice: gravity's torque is fully present, and it is
+spent turning the axis sideways rather than tipping it down. The second
+missing fact is that spin stability depends on *which* axis is spun, and
+the middle one is a trap.
+
+**The One-Line Reveal.** A torque perpendicular to a large angular
+momentum rotates it rather than removing it, so the axis sweeps a cone
+at rate $\Omega = \tau/L$, and among a body's three principal axes the
+largest and smallest are stable while the intermediate one tumbles.
+
+**History.** Hipparchus discovered the precession of the equinoxes
+around 127 BC by comparing star coordinates with Babylonian records,
+finding that the whole celestial frame drifts by about one degree per
+century; the motion is Earth's own gyroscopic precession, 26,000 years
+per circuit, explained only after Newton. Léon Foucault built and named
+the gyroscope in 1852, suspending a spinning rotor so that it held its
+axis while Earth turned beneath it, the first laboratory demonstration
+of the planet's rotation. Hermann Anschütz-Kaempfe's 1908 gyrocompass
+turned the demonstration into navigation, and the ensuing patent dispute
+with Elmer Sperry drew in Albert Einstein as an expert witness, a
+reminder that a conserved vector is worth arguing over in court. The
+intermediate-axis instability has a modern face: Vladimir Dzhanibekov
+watched a wingnut flip over and over aboard Soyuz T-13 in 1985, the
+effect now named for him, and the same theorem governs every tumbling
+satellite.
+
+## 1. Torque Turns the Axis
+
+Differentiate $\mathbf{L} = I\boldsymbol{\omega}$ for a symmetric body
+spinning fast about its symmetry axis. The torque is
+
+$$
+\boldsymbol{\tau} = \frac{d\mathbf{L}}{dt}
+$$
+
+and for a torque perpendicular to $\mathbf{L}$, the change $d\mathbf{L}$
+is perpendicular to $\mathbf{L}$: the vector swings without growing or
+shrinking. Its tip traces a circle, so the axis sweeps a cone of
+half-angle $\theta$ at the precession rate
+
+$$
+\Omega = \frac{\tau}{L} = \frac{Mgr}{I\omega}
+$$
+
+for a top whose centre of mass sits a distance $r$ from the pivot. Fast
+spin means large $L$, which means slow precession: a top spun hard
+wobbles lazily, and a top spun slowly wobbles fast and then falls, which
+is the observation that makes the formula believable. Earth precesses by
+the same arithmetic, with the Moon and Sun torquing the equatorial bulge
+and $L$ enormous, giving one circuit in 26,000 years.
+
+## 2. Stability Belongs to the Axis
+
+A rigid body has three principal axes with moments $I_1 \le I_2 \le I_3$.
+Spin it about the largest or the smallest and it holds; spin it about the
+intermediate one and any wobble grows, the body flipping end over end at
+intervals. The reason is the same vector picture: a small perturbation
+adds a component of $\mathbf{L}$ about another axis, and the torque it
+generates either restores the axis (stable) or drives it further
+(unstable). This is why a thrown book or phone spun about its long axis
+or its thin axis flies cleanly, while the same object spun about the
+middle axis tumbles, and why satellites are spin-stabilised about their
+maximum-inertia axis with nutation dampers to kill the wobble.
+
+## 3. What Spin Buys, and What It Does Not
+
+Spin stabilisation is everywhere: rifling spins a bullet so that
+aerodynamic torques precess instead of tumbling it; a football's spiral
+does the same; reaction wheels on a spacecraft trade the wheel's angular
+momentum against the body's to point a telescope without firing
+thrusters; a gyrocompass finds north because Earth's rotation torques a
+spinning rotor toward alignment. The bicycle is the honest case.
+Gyroscopic precession contributes, but a bicycle whose wheels are
+replaced by counter-rotating pairs, cancelling the gyroscopic term,
+still self-stabilises: steering geometry, the fork's trail, and the
+rider's balance carry most of the effect. The demonstration is a
+reminder that "it stays up because of the gyroscope" is a popular
+explanation that outruns the measurement, exactly the class of claim
+Stage A's models chapter warned about.
+
+**Ponder (attempt the top).** A top spins fast and leans at $20^\circ$
+from vertical. Gravity pulls down on its centre of mass, so a torque
+exists about the pivot. Attempt to say why the top does not fall, what
+the torque actually does, and what changes when the spin slows.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Gravity's torque points horizontally, perpendicular to the spin axis,
+and the angular momentum is nearly along the axis. A perpendicular
+torque cannot shorten $\mathbf{L}$, so the axis rotates about the
+vertical instead of tipping toward the ground: precession. Nothing
+cancels gravity; the torque is fully present and is spent turning the
+axis. As spin decays, $L$ falls, $\Omega = \tau/L$ rises (the top
+wobbles faster), and the lean angle grows until friction and the
+support can no longer keep the motion conical and the top falls. The
+sequence is the formula's two predictions, in the order a real top
+shows them.
+
+</div>
+</details>
+
+**Ponder (attempt the toss).** Toss a book spinning about each of its
+three axes in turn. Attempt to predict which spins are clean and which
+tumble, using only the idea that a perturbation's torque either restores
+or reinforces the axis, and decide which axis is the trap.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Spin about the longest axis (smallest $I$) and the shortest axis
+(largest $I$) are stable: a wobble produces a torque that pulls the
+axis back. Spin about the middle axis and the wobble's torque drives
+the axis further, so the book flips: the intermediate-axis theorem.
+The trap is that the middle axis looks like a sensible choice, being
+between two stable ones, and the flip is fast enough to surprise
+anyone who has not tried it. The same theorem makes a tumbling
+satellite's orientation unpredictable until nutation dampers are
+fitted.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. A top with $I = 2.0 \times 10^{-4}\,\text{kg}\,\text{m}^2$ spins at
+   $150\,\text{rad/s}$, its centre of mass $0.04\,\text{m}$ from the
+   pivot, mass $0.05\,\text{kg}$. Compute the precession rate in
+   rad/s and in revolutions per second.
+2. A bicycle wheel of $I = 0.20\,\text{kg}\,\text{m}^2$ spins at
+   $50\,\text{rad/s}$ and is held by one axle end, centre of mass
+   $0.30\,\text{m}$ out, mass $2.0\,\text{kg}$. Compute $\Omega$, and
+   the time for one revolution.
+3. State why a torque perpendicular to $\mathbf{L}$ cannot change
+   $|\mathbf{L}|$, using the dot product $d(\mathbf{L}\cdot\mathbf{L})$.
+4. Earth's precession takes 26,000 years. Compute the angular rate in
+   rad/s, and state which torque supplies it.
+5. Trap: "the gyroscope stays up because its spin cancels gravity's
+   torque." Decide the error, and say what the torque actually does.
+6. A phone is tossed spinning about its long axis, its thin axis, and
+   its middle axis. Rank the outcomes by stability, and name the
+   theorem.
+7. A spacecraft points a telescope by spinning a reaction wheel. Decide
+   which angular momentum is conserved, and why the body turns the
+   other way.
+8. Synthesise with B6 and C4: the skater's spin-up, the rifle's
+   bullet, and the elastic collision's angular momentum. Decide what
+   all three share, and what each one adds that the others do not.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\Omega = Mgr/(I\omega) = (0.05)(9.81)(0.04)/((2.0\times10^{-4})
+(150)) = 0.0196/0.030 \approx 0.65\,\text{rad/s}$, about $0.10$ rev/s:
+one wobble per ten seconds, the lazy precession of a well-spun top.
+**2.** $\Omega = (2.0)(9.81)(0.30)/((0.20)(50)) = 5.89/10 \approx
+0.59\,\text{rad/s}$, one revolution in $2\pi/0.59 \approx 11\,\text{s}$:
+slow enough to watch, the classic lecture demonstration.
+**3.** $d(\mathbf{L}\cdot\mathbf{L})/dt = 2\mathbf{L}\cdot
+d\mathbf{L}/dt = 2\mathbf{L}\cdot\boldsymbol{\tau}$, which vanishes
+when the torque is perpendicular: the magnitude is fixed and only the
+direction moves. **4.** $2\pi/(26{,}000 \times 3.156\times10^7)
+\approx 7.7 \times 10^{-12}\,\text{rad/s}$; the torque comes from the
+Sun and Moon pulling on Earth's equatorial bulge, which is why the
+axis traces a cone in the sky. **5.** The torque is not cancelled: it
+is present and perpendicular, so it rotates $\mathbf{L}$'s direction.
+"Gyroscopic force" is a name for the resulting constraint on the
+axis, not a force opposing gravity. **6.** Long and thin axes stable,
+middle axis tumbles: the intermediate-axis (tennis-racket) theorem,
+demonstrated by Dzhanibekov's wingnut. **7.** The spacecraft plus
+wheel conserve total angular momentum; the wheel spins up one way and
+the body turns the other, which is why a reaction wheel can point a
+telescope with no propellant. **8.** All three use $\mathbf{L}$
+conserved with zero external torque, and all three are statements
+about a vector, not a number. The skater adds the $I$ change, the
+bullet adds spin stabilisation against aerodynamic torque, and the
+collision adds the transfer of $\mathbf{L}$ between bodies, the
+angular analogue of C4's momentum exchange.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Held Bicycle Wheel
+
+**Problem.** A bicycle wheel with $I = 0.20\,\text{kg}\,\text{m}^2$ and
+mass $2.0\,\text{kg}$ spins at $50\,\text{rad/s}$ about its axle, which
+is held horizontally at one end. Find the precession rate and period,
+and decide what happens to both if the spin doubles.
+
+**Solution.** The centre of mass sits $0.30\,\text{m}$ from the support,
+so gravity's torque is
+
+$$
+\tau = Mgr = 2.0 \times 9.81 \times 0.30 \approx 5.89\,\text{N}\,\text{m}
+$$
+
+and the angular momentum is $L = I\omega = 0.20 \times 50 = 10\,
+\text{kg}\,\text{m}^2/\text{s}$. The precession rate:
+
+$$
+\Omega = \frac{\tau}{L} = \frac{5.89}{10} \approx 0.59\,\text{rad/s},
+\qquad T = \frac{2\pi}{\Omega} \approx 10.7\,\text{s}
+$$
+
+Doubling the spin doubles $L$ and halves $\Omega$: the faster wheel
+precesses more slowly and feels stiffer to the hand, which is the
+sensation that makes the demonstration convincing. The wheel's weight is
+unchanged throughout; only the rate at which its axis can be turned has
+changed, and that rate is what "gyroscopic stiffness" means. $\blacksquare$
+
+## Common Pitfalls
+
+- **Inventing a force that opposes gravity.** Gravity's torque is
+  present and unopposed; it turns the axis rather than tipping it, and
+  no extra force enters the inventory.
+- **Assuming any spin stabilises.** Stability depends on the axis: the
+  intermediate principal axis is unstable, and a body spun about it
+  flips at regular intervals.
+- **Treating angular momentum as a scalar.** $L = I\omega$ is a
+  magnitude relation for a fixed axis; the vector nature is the entire
+  content of precession and of the tumbling theorem.
+- **Over-crediting the gyroscope for the bicycle.** Gyroscopic terms
+  contribute, but steering geometry and rider control dominate, and a
+  counter-rotating-wheel bicycle still rides: check the mechanism
+  before naming it.
+
+## Cross-References
+
+- **[B6: Rotational Kinematics](/course/b6-rotational-kinematics/)**:
+  the $L = I\omega$ and conservation statement this chapter extends to
+  vectors.
+- **[B7: Rotational Dynamics](/course/b7-rotational-dynamics/)**: the
+  moments of inertia that order the three axes.
+- **[C1: Momentum](/course/c1-momentum/)**: the linear conservation
+  law whose cross-product analogue this chapter has been using.
+- **[Stage D: Gravity and Orbits](/hub/)**: the torque that precesses
+  Earth, computed from the same $\tau/L$.
 
 ## Diagnostics
 

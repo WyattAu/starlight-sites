@@ -76,7 +76,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-12 written so far: chapters ship stage by stage, each with full
+17 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -104,11 +104,11 @@ reference notes you can read today.
 
 **Stage C — Momentum and Energy** (5 chapters, momentum and energy: the first great conservation laws)
 
-- Momentum and its conservation, from collisions — *queued*
-- Work, energy, and the first great conserved quantity — *queued*
-- Potential energy diagrams: reading motion from a picture — *queued*
-- Collisions: elastic, inelastic, and what each conserves — *queued*
-- Angular momentum conservation: gyroscopes and stability — *queued*
+- Momentum and its conservation, from collisions — *written*
+- Work, energy, and the first great conserved quantity — *written*
+- Potential energy diagrams: reading motion from a picture — *written*
+- Collisions: elastic, inelastic, and what each conserves — *written*
+- Angular momentum conservation: gyroscopes and stability — *written*
 
 **Stage D — Gravity and Orbits** (4 chapters, one law of gravitation: falling apples and Kepler's orbits unified)
 
