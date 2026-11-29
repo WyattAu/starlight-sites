@@ -448,3 +448,15 @@ All 5 chapters pushed: K1 blackbody (ea5cc4f96), K2 photoelectric
 
 Course now: 61 of 78 (78%). Eleven stages done (A-K).
 NEXT: Stage L - Nuclei/Atoms/Particles (4 chapters), then M, N, O.
+
+## STAGE M SHIPPED (2026-12-01)
+
+All 5 chapters pushed: M1 counting states (8b990d969), M2
+Boltzmann entropy/temperature (fa0ac5841), M3 partition functions
+(2afc55ff2), M4 quantum statistics (e5967f180), M5 phase
+transitions (b2cf00200). Graph flipped, hub reads 70 written of
+78 (342cb3247).
+
+Course now: 70 of 78 (90%). Twelve stages done (A-M).
+NEXT: Stage N - Condensed Matter (4 chapters), then Stage O (4)
+finishes the course.
