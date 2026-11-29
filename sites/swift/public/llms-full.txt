@@ -5667,11 +5667,6 @@ Use Swift Package Manager (SPM), Apple's built-in dependency manager. Add depend
 ## Index
 URL: https://swift.wyattau.com/
 
-sources:
-  - text: Standard textbook reference
-
-
-
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
 Swift is a programming language with a rich type system and ecosystem. Work through the Swift sections in order, starting with Advanced and Basics and building toward Advanced, Basics, Functions Closures, Intro and Oop, then check yourself with the practice problems for each topic.

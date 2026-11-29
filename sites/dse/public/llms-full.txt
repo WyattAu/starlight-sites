@@ -353,7 +353,6 @@ URL: https://dse.wyattau.com/hub/
 
 ## Why This Guide Exists
 
-
 :::note[Heading to university next?]
 These notes are calibrated to your exam. University mathematics and physics are
 not: they assume you can read a proof, define a limit from the epsilon-delta
@@ -3903,7 +3902,6 @@ Higher biodiversity generally leads to greater ecosystem stability:
 
 concepts, experimental evidence, and real-world applications.
 
-
 **Key concepts include:**
 
 - Mendelian inheritance
@@ -3914,7 +3912,6 @@ concepts, experimental evidence, and real-world applications.
 
 Success requires the ability to recall specific factual content, apply knowledge to novel scenarios,
 and evaluate experimental evidence critically.
-
 
 ## Worked Examples
 
@@ -14422,7 +14419,6 @@ species, each adapted to a different ecological niche.
 
 experimental evidence, and real-world applications.
 
-
 **Key concepts include:**
 
 - cell structure (prokaryotic vs eukaryotic)
@@ -14433,7 +14429,6 @@ experimental evidence, and real-world applications.
 
 Success requires the ability to recall specific factual content, apply knowledge to novel scenarios,
 and evaluate experimental evidence critically.
-
 
 ## Worked Examples
 
@@ -16460,7 +16455,6 @@ PCR is a technique used to amplify a specific region of DNA in vitro (outside a 
 
 experimental evidence, and real-world applications.
 
-
 **Key concepts include:**
 
 - Mendelian inheritance
@@ -16471,7 +16465,6 @@ experimental evidence, and real-world applications.
 
 Success requires the ability to recall specific factual content, apply knowledge to novel scenarios,
 and evaluate experimental evidence critically.
-
 
 ## Worked Examples
 
@@ -17875,7 +17868,6 @@ During the fight-or-flight response, the adrenal medulla releases adrenaline, wh
 
 experimental evidence, and real-world applications.
 
-
 **Key concepts include:**
 
 - photosynthesis (light-dependent and independent)
@@ -17886,7 +17878,6 @@ experimental evidence, and real-world applications.
 
 Success requires the ability to recall specific factual content, apply knowledge to novel scenarios,
 and evaluate experimental evidence critically.
-
 
 ## Worked Examples
 
@@ -20032,7 +20023,6 @@ $$
 
 experimental evidence, and real-world applications.
 
-
 **Key concepts include:**
 
 - the nervous system and synaptic transmission
@@ -20043,7 +20033,6 @@ experimental evidence, and real-world applications.
 
 Success requires the ability to recall specific factual content, apply knowledge to novel scenarios,
 and evaluate experimental evidence critically.
-
 
 ## Worked Examples
 
@@ -22120,7 +22109,6 @@ under 35; decreasing to less than 5% for women over 42).
 
 key concepts, experimental evidence, and real-world applications.
 
-
 **Key concepts include:**
 
 - Mendelian inheritance
@@ -22131,7 +22119,6 @@ key concepts, experimental evidence, and real-world applications.
 
 Success requires the ability to recall specific factual content, apply knowledge to novel scenarios,
 and evaluate experimental evidence critically.
-
 
 ## Worked Examples
 
@@ -23567,7 +23554,6 @@ $$
 
 1. Using anecdotal evidence or small sample sizes as though they constitute robust scientific data.
 
-
 2. Misinterpreting graphs by confusing the independent and dependent variables or reading scales
    incorrectly.
 
@@ -23594,10 +23580,6 @@ linked above.
 
 ## Index
 URL: https://dse.wyattau.com/biology/1-cell-biology/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. If Cell Biology feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
@@ -23634,7 +23616,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -23654,10 +23635,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/biology/2-ecology/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. The Biology section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
@@ -23695,7 +23672,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -23715,10 +23691,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/biology/3-genetics/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Work through Genetics alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
 
@@ -23755,7 +23727,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -23780,10 +23751,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://dse.wyattau.com/biology/4-human-physiology/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Work through Human Physiology alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
 
 # Human Physiology
@@ -23807,7 +23774,6 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 Use the diagnostic tests to find out whether Human Physiology needs another pass before your exam, rather than revising topics you have already mastered.
 Use the cross-references to link related concepts across subjects where applicable.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -23827,10 +23793,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/biology/5-plant-biology/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. The Biology section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
@@ -23868,7 +23830,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -23888,9 +23849,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/biology/6-evolution/
-
-sources:
-  - text: Standard textbook reference
 
 This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. The Biology section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
@@ -23944,10 +23902,6 @@ Use the cross-references to link related concepts across subjects where applicab
 ## Index
 URL: https://dse.wyattau.com/biology/7-nervous-system-and-immunology/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Use the diagnostic tests to find out whether Nervous System And Immunology needs another pass before your exam, rather than revising topics you have already mastered.
 
 # Nervous System And Immunology
@@ -23984,7 +23938,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -24004,10 +23957,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/biology/diagnostics/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Revision works best in one direction here: read Diagnostics, attempt the practice problems cold, and only then check the worked solutions.
 
@@ -24037,7 +23986,6 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 Use the diagnostic tests to find out whether Diagnostics needs another pass before your exam, rather than revising topics you have already mastered.
 Use the cross-references to link related concepts across subjects where applicable.
-
 
 ## Overview
 
@@ -26165,7 +26113,6 @@ contamination of cultures and protect the operator from potentially pathogenic o
 
 key concepts, experimental evidence, and real-world applications.
 
-
 **Key concepts include:**
 
 - Mendelian inheritance
@@ -26176,7 +26123,6 @@ key concepts, experimental evidence, and real-world applications.
 
 Success requires the ability to recall specific factual content, apply knowledge to novel scenarios,
 and evaluate experimental evidence critically.
-
 
 ## Worked Examples
 
@@ -27521,7 +27467,6 @@ LTP is the cellular basis of learning and memory:
 
 experimental evidence, and real-world applications.
 
-
 **Key concepts include:**
 
 - key biological principles and concepts
@@ -27532,7 +27477,6 @@ experimental evidence, and real-world applications.
 
 Success requires the ability to recall specific factual content, apply knowledge to novel scenarios,
 and evaluate experimental evidence critically.
-
 
 ## Worked Examples
 
@@ -29682,7 +29626,6 @@ in shortest supply (the **limiting factor**).
 
 experimental evidence, and real-world applications.
 
-
 **Key concepts include:**
 
 - photosynthesis (light-dependent and independent)
@@ -29693,7 +29636,6 @@ experimental evidence, and real-world applications.
 
 Success requires the ability to recall specific factual content, apply knowledge to novel scenarios,
 and evaluate experimental evidence critically.
-
 
 ## Worked Examples
 
@@ -34287,7 +34229,6 @@ $$
 m(\text{CaCl}_2) = 0.100 \times 111 = 11.1\,\text{g}
 $$
 
-
 ## See Also
 
 - [Organic Chemistry](./)
@@ -35593,7 +35534,6 @@ $$
 m(\text{CaCl}_2) = 0.100 \times 111 = 11.1\,\text{g}
 $$
 
-
 ## See Also
 
 - [Equilibrium](./)
@@ -36844,7 +36784,6 @@ $2.0 \times 10^{-3}\,\text{mol\,dm}^{-3}\text{s}^{-1}$. Calculate $k$.
 $$
 k = \frac{\text{rate}}{[\text{A}][\text{B}]^2} = \frac{2.0 \times 10^{-3}}{(0.10)(0.20)^2} = \frac{2.0 \times 10^{-3}}{4.0 \times 10^{-3}} = 0.50\,\text{mol}^{-2}\,\text{dm}^6\text{s}^{-1}
 $$
-
 
 ## Cross-References
 
@@ -43645,9 +43584,6 @@ Atomic structure is like a building: the nucleus is the foundation (protons + ne
 ## Index
 URL: https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/
 
-sources:
-  - text: Standard textbook reference
-
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. The Chemistry section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Atomic Structure And Bonding
@@ -43700,10 +43636,6 @@ Use the cross-references to link related concepts across subjects where applicab
 ## Index
 URL: https://dse.wyattau.com/chemistry/2-stoichiometry/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. The Chemistry section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Stoichiometry
@@ -43739,7 +43671,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -43763,10 +43694,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. The Chemistry section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
@@ -43804,7 +43731,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -43824,10 +43750,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/chemistry/4-equilibrium/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. Work through Equilibrium alongside the practice problems for Chemistry, then let the diagnostic tests tell you whether it stuck.
 
@@ -43864,7 +43786,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -43888,10 +43809,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/chemistry/5-acids-bases/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. Work through Acids Bases alongside the practice problems for Chemistry, then let the diagnostic tests tell you whether it stuck.
 
@@ -43928,7 +43845,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -43952,9 +43868,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/
-
-sources:
-  - text: Standard textbook reference
 
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. Revision works best in one direction here: read Redox And Electrochemistry, attempt the practice problems cold, and only then check the worked solutions.
 
@@ -44008,10 +43921,6 @@ Use the cross-references to link related concepts across subjects where applicab
 ## Index
 URL: https://dse.wyattau.com/chemistry/7-organic-chemistry/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. Work through Organic Chemistry alongside the practice problems for Chemistry, then let the diagnostic tests tell you whether it stuck.
 
 # Organic Chemistry
@@ -44048,7 +43957,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -44068,9 +43976,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/chemistry/diagnostics/
-
-sources:
-  - text: Standard textbook reference
 
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. The Chemistry section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
@@ -44118,9 +44023,6 @@ Use the cross-references to link related concepts across subjects where applicab
 
 ## Index
 URL: https://dse.wyattau.com/chemistry/
-
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -45359,7 +45261,6 @@ $\mathrm{C}_8\mathrm{H}_{16}\mathrm{O}_3$.
 
 including key reactions, underlying theories, and practical applications.
 
-
 **Key concepts include:**
 
 - key chemical principles and theories
@@ -45370,7 +45271,6 @@ including key reactions, underlying theories, and practical applications.
 
 Mastery of these concepts requires both theoretical understanding and the ability to apply knowledge
 to unfamiliar contexts, particularly in calculation and practical questions.
-
 
 ## Worked Examples
 
@@ -48472,7 +48372,6 @@ $\blacksquare$
 
 </div>
 
-
 | [Redox Reactions]  | DSE     | [View](https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/1_redox-and-electrochemistry/) |
 
 ## See Also
@@ -50138,7 +50037,6 @@ If you get this wrong, revise: [Opportunity Cost](#opportunity-cost)
 
 including key models, evidence, and policy implications.
 
-
 **Key concepts include:**
 
 - economic models and theories
@@ -50149,7 +50047,6 @@ including key models, evidence, and policy implications.
 
 The ability to apply these theories to real-world data and evaluate policy decisions is central to
 success in this subject.
-
 
 ## Worked Examples
 
@@ -51771,7 +51668,6 @@ If you get this wrong, revise: [Price Controls and Welfare](/economics/2-demand-
 ## Common Pitfalls
 
 1. Failing to evaluate both strengths and weaknesses of economic models, not just listing them.
-
 
 2. Confusing a movement along a curve with a shift of the curve. Movements are caused by price
    changes; shifts by non-price determinants.
@@ -58495,7 +58391,6 @@ If you get this wrong, revise: [Supply-Side Policy](/economics/6-government-poli
 
 policy, including key models, evidence, and policy implications.
 
-
 **Key concepts include:**
 
 - aggregate demand and supply
@@ -58506,7 +58401,6 @@ policy, including key models, evidence, and policy implications.
 
 The ability to apply these theories to real-world data and evaluate policy decisions is central to
 success in this subject.
-
 
 ## Worked Examples
 
@@ -58611,10 +58505,6 @@ Microeconomics studies individual decision-making: consumers maximising utility,
 ## Index
 URL: https://dse.wyattau.com/economics/1-basic-economic-concepts/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section covers microeconomic and macroeconomic theory, from market structures to fiscal policy. These models provide the analytical framework for evaluating real-world economic questions.
 
 # Basic Economic Concepts
@@ -58650,7 +58540,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -58674,10 +58563,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/economics/2-demand-supply-markets/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers microeconomic and macroeconomic theory, from market structures to fiscal policy. These models provide the analytical framework for evaluating real-world economic questions.
 
@@ -58714,7 +58599,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -58738,9 +58622,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/economics/3-market-structure/
-
-sources:
-  - text: Standard textbook reference
 
 This section covers microeconomic and macroeconomic theory, from market structures to fiscal policy. These models provide the analytical framework for evaluating real-world economic questions.
 
@@ -58794,9 +58675,6 @@ Use the cross-references to link related concepts across subjects where applicab
 ## Index
 URL: https://dse.wyattau.com/economics/4-market-failure/
 
-sources:
-  - text: Standard textbook reference
-
 This section covers microeconomic and macroeconomic theory, from market structures to fiscal policy. These models provide the analytical framework for evaluating real-world economic questions.
 
 # Market Failure
@@ -58849,10 +58727,6 @@ Use the cross-references to link related concepts across subjects where applicab
 ## Index
 URL: https://dse.wyattau.com/economics/5-macroeconomic-indicators/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section covers microeconomic and macroeconomic theory, from market structures to fiscal policy. These models provide the analytical framework for evaluating real-world economic questions.
 
 # Macroeconomic Indicators
@@ -58888,7 +58762,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -58912,9 +58785,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/economics/6-government-policy/
-
-sources:
-  - text: Standard textbook reference
 
 This section covers microeconomic and macroeconomic theory, from market structures to fiscal policy. These models provide the analytical framework for evaluating real-world economic questions.
 
@@ -58968,10 +58838,6 @@ Use the cross-references to link related concepts across subjects where applicab
 ## Index
 URL: https://dse.wyattau.com/economics/7-international-trade/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section covers microeconomic and macroeconomic theory, from market structures to fiscal policy. These models provide the analytical framework for evaluating real-world economic questions.
 
 # International Trade
@@ -59007,7 +58873,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -59031,10 +58896,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/economics/8-money-and-banking/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers microeconomic and macroeconomic theory, from market structures to fiscal policy. These models provide the analytical framework for evaluating real-world economic questions.
 
@@ -59071,7 +58932,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -59095,10 +58955,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/economics/diagnostics/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers microeconomic and macroeconomic theory, from market structures to fiscal policy. These models provide the analytical framework for evaluating real-world economic questions.
 
@@ -59129,7 +58985,6 @@ This section covers microeconomic and macroeconomic theory, from market structur
 Work through the DSE sections in order, starting with Biology and Chemistry and building toward Biology, Chemistry, Economics, Geography, History, Ict, Maths, Physics and Zh, then check yourself with the practice problems for each topic.
 Use the cross-references to link related concepts across subjects where applicable.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -59149,9 +59004,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/economics/
-
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -59187,7 +59039,6 @@ sources:
 </script>
 
 ## DSE Economics
-
 
 :::note[Going further with economics?]
 These pages teach the exam: diagrams, evaluation structure, and the
@@ -62613,7 +62464,6 @@ If you get this wrong, revise: [Information Asymmetry](#information-asymmetry)
 
 underlying theory, practical implementation, and key applications.
 
-
 **Key concepts include:**
 
 - core concepts and terminology
@@ -62621,7 +62471,6 @@ underlying theory, practical implementation, and key applications.
 - practical implementation
 - security and ethical considerations
 - applications in the real world
-
 
 ## Worked Examples
 
@@ -64801,7 +64650,6 @@ If you get this wrong, revise:
 
 theory of the firm, including key models, evidence, and policy implications.
 
-
 **Key concepts include:**
 
 - economic models and theories
@@ -64812,7 +64660,6 @@ theory of the firm, including key models, evidence, and policy implications.
 
 The ability to apply these theories to real-world data and evaluate policy decisions is central to
 success in this subject.
-
 
 ## Worked Examples
 
@@ -66631,7 +66478,6 @@ If you get this wrong, revise: [Financial Development](/economics/8-money-and-ba
 
 including key models, evidence, and policy implications.
 
-
 **Key concepts include:**
 
 - economic models and theories
@@ -66642,7 +66488,6 @@ including key models, evidence, and policy implications.
 
 The ability to apply these theories to real-world data and evaluate policy decisions is central to
 success in this subject.
-
 
 ## Worked Examples
 
@@ -70274,9 +70119,6 @@ Geography connects people to place. Think of it as understanding why things are 
 ## Index
 URL: https://dse.wyattau.com/geography/
 
-sources:
-  - text: Standard textbook reference
-
 This section provides study materials and resources for geography. The Geography section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Geography
@@ -72664,9 +72506,6 @@ European imperialism in Asia was like a game of Monopoly where one player keeps 
 ## Index
 URL: https://dse.wyattau.com/history/
 
-sources:
-  - text: Standard textbook reference
-
 This section provides study materials and resources for history. If History feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # History
@@ -74403,7 +74242,6 @@ following factors are also critical:
 
 systems, including key principles and practical applications.
 
-
 **Key concepts include:**
 
 - core concepts and definitions
@@ -74411,7 +74249,6 @@ systems, including key principles and practical applications.
 - practical applications
 - common techniques and methods
 - evaluation and critical analysis
-
 
 ## Intuition
 
@@ -75372,7 +75209,6 @@ easy-to-use Privacy dashboard.
 
 including key principles and practical applications.
 
-
 **Key concepts include:**
 
 - core concepts and definitions
@@ -75380,7 +75216,6 @@ including key principles and practical applications.
 - practical applications
 - common techniques and methods
 - evaluation and critical analysis
-
 
 ## Intuition
 
@@ -76934,7 +76769,6 @@ $$
 
 including key principles and practical applications.
 
-
 **Key concepts include:**
 
 - core concepts and definitions
@@ -76942,7 +76776,6 @@ including key principles and practical applications.
 - practical applications
 - common techniques and methods
 - evaluation and critical analysis
-
 
 ## Intuition
 
@@ -79242,10 +79075,6 @@ ICT fundamentals are like the anatomy of a computer. Just as a doctor needs to k
 ## Index
 URL: https://dse.wyattau.com/ict/3-programming-and-databases/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section provides study materials and resources for programming and databases. Use the diagnostic tests to find out whether Programming And Databases needs another pass before your exam, rather than revising topics you have already mastered.
 
 # Programming And Databases
@@ -79269,7 +79098,6 @@ This section provides study materials and resources for programming and database
 If Programming And Databases feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 Use the cross-references to link related concepts across subjects where applicable.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -79289,10 +79117,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/ict/diagnostics/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section provides study materials and resources for diagnostics. If Diagnostics feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
@@ -79322,7 +79146,6 @@ This section provides study materials and resources for diagnostics. If Diagnost
 If Diagnostics feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 Use the cross-references to link related concepts across subjects where applicable.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -79342,9 +79165,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/ict/
-
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -80791,7 +80611,6 @@ Internet -- Modem -- Router -- Central Switch
 
 communications, including key principles and practical applications.
 
-
 **Key concepts include:**
 
 - core concepts and definitions
@@ -80799,7 +80618,6 @@ communications, including key principles and practical applications.
 - practical applications
 - common techniques and methods
 - evaluation and critical analysis
-
 
 ## Intuition
 
@@ -81791,7 +81609,6 @@ The doctor could also face disciplinary action from the medical regulatory body.
 
 underlying theory, practical implementation, and key applications.
 
-
 **Key concepts include:**
 
 - Big O notation and complexity analysis
@@ -81799,7 +81616,6 @@ underlying theory, practical implementation, and key applications.
 - sorting algorithms (bubble, merge, quick)
 - graph algorithms (Dijkstra, BFS, DFS)
 - dynamic programming
-
 
 ## Worked Examples
 
@@ -83091,7 +82907,6 @@ because they render more on projectors and screens, especially at larger sizes a
 
 depth, including key principles and practical applications.
 
-
 **Key concepts include:**
 
 - core concepts and definitions
@@ -83099,7 +82914,6 @@ depth, including key principles and practical applications.
 - practical applications
 - common techniques and methods
 - evaluation and critical analysis
-
 
 ## Worked Examples
 
@@ -84169,7 +83983,6 @@ to work correctly.
 
 productivity, including key principles and practical applications.
 
-
 **Key concepts include:**
 
 - core concepts and definitions
@@ -84177,7 +83990,6 @@ productivity, including key principles and practical applications.
 - practical applications
 - common techniques and methods
 - evaluation and critical analysis
-
 
 ## Worked Examples
 
@@ -87040,7 +86852,6 @@ END
 
 theory, practical implementation, and key applications.
 
-
 **Key concepts include:**
 
 - Big O notation and complexity analysis
@@ -87048,7 +86859,6 @@ theory, practical implementation, and key applications.
 - sorting algorithms (bubble, merge, quick)
 - graph algorithms (Dijkstra, BFS, DFS)
 - dynamic programming
-
 
 ## Intuition
 
@@ -88023,7 +87833,6 @@ and then switch completely. This limits risk without the burden of full parallel
 
 including key principles and practical applications.
 
-
 **Key concepts include:**
 
 - core concepts and definitions
@@ -88031,7 +87840,6 @@ including key principles and practical applications.
 - practical applications
 - common techniques and methods
 - evaluation and critical analysis
-
 
 ## Worked Examples
 
@@ -89317,7 +89125,6 @@ after POST processing, so the Back button returns to the form, not the POST requ
 
 multimedia, including key theories, case studies, and management strategies.
 
-
 **Key concepts include:**
 
 - geographical concepts and theories
@@ -89328,7 +89135,6 @@ multimedia, including key theories, case studies, and management strategies.
 
 Using specific case studies and data to support arguments is essential for achieving the highest
 marks in geography assessments.
-
 
 ## Worked Examples
 
@@ -105424,9 +105230,6 @@ Mathematical thinking is about abstraction and pattern recognition. Numbers, sha
 ## Index
 URL: https://dse.wyattau.com/maths/
 
-sources:
-  - text: Standard textbook reference
-
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
@@ -106464,8 +106267,6 @@ requires using previous work.
    sides or dividing by variables).
 
 ## Summary
-
-
 
 ## Intuition
 
@@ -129353,10 +129154,6 @@ and past paper questions, is essential for success in examinations.
 ## Index
 URL: https://dse.wyattau.com/physics/1-mechanics/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section covers key physical principles, from classical mechanics to modern physics. Use the diagnostic tests to find out whether Mechanics needs another pass before your exam, rather than revising topics you have already mastered.
 
 # Mechanics
@@ -129380,7 +129177,6 @@ This section covers key physical principles, from classical mechanics to modern 
 Use the diagnostic tests to find out whether Mechanics needs another pass before your exam, rather than revising topics you have already mastered.
 Use the cross-references to link related concepts across subjects where applicable.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -129400,10 +129196,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/physics/2-waves/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers key physical principles, from classical mechanics to modern physics. The Physics section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
@@ -129428,7 +129220,6 @@ This section covers key physical principles, from classical mechanics to modern 
 The Physics section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 Use the cross-references to link related concepts across subjects where applicable.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -129448,10 +129239,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/physics/3-electricity-and-magnetism/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers key physical principles, from classical mechanics to modern physics. If Electricity And Magnetism feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
@@ -129476,7 +129263,6 @@ This section covers key physical principles, from classical mechanics to modern 
 Revision works best in one direction here: read Electricity And Magnetism, attempt the practice problems cold, and only then check the worked solutions.
 Use the cross-references to link related concepts across subjects where applicable.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -129496,10 +129282,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/physics/4-thermal-physics/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers key physical principles, from classical mechanics to modern physics. Revision works best in one direction here: read Thermal Physics, attempt the practice problems cold, and only then check the worked solutions.
 
@@ -129536,7 +129318,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -129556,10 +129337,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/physics/5-nuclear-physics/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers key physical principles, from classical mechanics to modern physics. If Nuclear Physics feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
@@ -129596,7 +129373,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -129620,9 +129396,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://dse.wyattau.com/physics/diagnostics/
-
-sources:
-  - text: Standard textbook reference
 
 This section covers key physical principles, from classical mechanics to modern physics. Revision works best in one direction here: read Diagnostics, attempt the practice problems cold, and only then check the worked solutions.
 
@@ -129670,9 +129443,6 @@ Use the cross-references to link related concepts across subjects where applicab
 
 ## Index
 URL: https://dse.wyattau.com/physics/
-
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -140881,11 +140651,6 @@ Physics reveals that nature follows mathematical laws at every scale. Matter is 
 ## Index
 URL: https://dse.wyattau.com/zh/
 
-sources:
-  - text: Standard textbook reference
-
-
-
 ## DSE 学习笔记
 
 针对香港中学文凭试的全面学习资料，包含数学、物理、化学、生物和信息技术等科目。
@@ -140929,77 +140694,27 @@ sources:
 - [信息技术](../ict/)
 
 ---
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 *此页面为中文版本。部分内容可能尚未完全翻译。*
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 ## 学习建议
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 1. **理解优先**：不要死记硬背公式，要理解每个公式的推导过程和应用场景。
-sources:
-  - text: Standard textbook reference
 2. **多做练习**：DSE考试注重应用能力，只有通过大量练习才能熟练掌握各种题型。
-sources:
-  - text: Standard textbook reference
 3. **建立联系**：各学科之间相互关联，物理需要数学工具，化学需要物理基础，生物需要化学知识。
-sources:
-  - text: Standard textbook reference
 4. **注意细节**：考试中常常因为粗心大意而失分，养成仔细审题和检查答案的习惯。
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 ## Common Mistakes
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 **Assuming language affects concept difficulty:** Technical concepts are universal. The language of instruction doesn't change the underlying physics, chemistry, or biology.
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 **Not using both English and Chinese resources:** Some concepts are better explained in one language. Use both to deepen understanding. For example, some mathematical terms are more intuitive in Chinese, while scientific terminology is often standardised in English.
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 **Forgetting that DSE exams are in English:** Even if you study in Chinese, practice answering in English to prepare for the actual exam format. Technical vocabulary in English is essential.
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 ## Cross-References
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 - **[Biology](../biology/cell-biology):** 生物学研究生命体的结构和功能
-sources:
-  - text: Standard textbook reference
 - **[Chemistry](../chemistry/atomic-structure-and-bonding):** 化学研究物质的组成、结构和变化
-sources:
-  - text: Standard textbook reference
 - **[Physics](../physics/diagnostics/diag-mechanics):** 物理学研究自然界的基本规律
-sources:
-  - text: Standard textbook reference
 - **[Mathematics](../maths/flashcards-compulsory):** 数学是所有理科科目的工具基础
-sources:
-  - text: Standard textbook reference

@@ -1656,7 +1656,6 @@ If you get this wrong, revise: [Opportunity Cost](#opportunity-cost)
 
 including key models, evidence, and policy implications.
 
-
 **Key concepts include:**
 
 - economic models and theories
@@ -1667,7 +1666,6 @@ including key models, evidence, and policy implications.
 
 The ability to apply these theories to real-world data and evaluate policy decisions is central to
 success in this subject.
-
 
 ## Worked Examples
 

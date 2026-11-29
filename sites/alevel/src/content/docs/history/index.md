@@ -1,8 +1,5 @@
 ---
 
-sources:
-  - text: Standard textbook reference
-
 title: "A-Level History"
 description: "A-Level History notes covering key definitions, core concepts, worked examples, and practice questions for rigorous revision and exam readiness."
 date: 2026-05-12T00:00:00.000Z
@@ -10,8 +7,6 @@ tags:
   - History
   - ALevel
 ---
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">

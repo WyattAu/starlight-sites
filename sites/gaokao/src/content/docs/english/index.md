@@ -1,14 +1,9 @@
 ---
 
-sources:
-  - text: Standard textbook reference
 title: "English"
 description: "This section covers english concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---
-sources:
-  - text: Standard textbook reference
-
 
 This section covers literary analysis, language techniques, and critical writing skills. If English feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
@@ -45,7 +40,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 ## Further Reading
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
-
 
 ## Overview
 

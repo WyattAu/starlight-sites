@@ -1274,7 +1274,6 @@ because they render more on projectors and screens, especially at larger sizes a
 
 depth, including key principles and practical applications.
 
-
 **Key concepts include:**
 
 - core concepts and definitions
@@ -1282,7 +1281,6 @@ depth, including key principles and practical applications.
 - practical applications
 - common techniques and methods
 - evaluation and critical analysis
-
 
 ## Worked Examples
 

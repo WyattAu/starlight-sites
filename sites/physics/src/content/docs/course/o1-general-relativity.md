@@ -285,4 +285,3 @@ who answers. $\blacksquare$
   gravity being geometrized.
 - **[O2: Cosmology](/course/o2-cosmology/)**: the field equations
   applied to the universe's whole.
-

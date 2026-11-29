@@ -1,16 +1,11 @@
 ---
 
-sources:
-  - text: Standard textbook reference
-
 title: "IB Mathematics"
 description: "Complete IB Mathematics revision notes covering algebra, functions, trigonometry, calculus, probability, statistics, vectors, and matrices. Worked examples,"
 date: 2024-01-01T00:00:00Z
 tags:
   - ib
 ---
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -171,4 +166,3 @@ Each page in this section includes:
 - **Elaboration**: Explain concepts in your own words
 
 ## Exam Preparation
-

@@ -1,13 +1,9 @@
 ---
 
-sources:
-  - text: Standard textbook reference
 title: "Literary Analysis"
 description: "This section covers literary analysis concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---
-sources:
-  - text: Standard textbook reference
 
 This section covers literary analysis, language techniques, and critical writing skills. Revision works best in one direction here: read Literary Analysis, attempt the practice problems cold, and only then check the worked solutions.
 

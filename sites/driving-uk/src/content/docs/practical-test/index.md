@@ -1,14 +1,9 @@
 ---
 
-sources:
-  - text: Standard textbook reference
 title: "Practical Test"
 description: "This section covers practical test concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---
-sources:
-  - text: Standard textbook reference
-
 
 This section covers driving theory and practical knowledge required for the driving test. Understanding traffic rules, hazard perception, and vehicle handling is essential for safe driving.
 
@@ -44,7 +39,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 ## Further Reading
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
-
 
 ## Overview
 

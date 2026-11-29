@@ -279,4 +279,3 @@ dossier fits on one photographic plate. $\blacksquare$
   Doppler read of spectral positions.
 - **[L2: Spin and Pauli](/course/l2-spin-and-the-pauli-principle/)**:
   the quantum numbers beyond $n$, and why helium resists.
-

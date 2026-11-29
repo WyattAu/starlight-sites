@@ -1,8 +1,5 @@
 ---
 
-sources:
-  - text: Standard textbook reference
-
 title: "GCSE Computer Science"
 description: "This section covers gcse computer science concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-04-14
@@ -12,8 +9,6 @@ tags:
 categories:
   - gcse-computer-science
 ---
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -157,4 +152,3 @@ Each page in this section includes:
 - **Elaboration**: Explain concepts in your own words
 
 ## Exam Preparation
-

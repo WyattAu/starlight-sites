@@ -1,16 +1,12 @@
 ---
 template: splash
 
-sources:
-  - text: Standard textbook reference
 title: "UK Driving Test"
 description: Complete UK driving test preparation covering theory test, hazard perception, and practical driving test.
 date: 2026-01-01T00:00:00Z
 tags:
   - test-prep
 ---
-sources:
-  - text: Standard textbook reference
 
 # UK Driving Test
 

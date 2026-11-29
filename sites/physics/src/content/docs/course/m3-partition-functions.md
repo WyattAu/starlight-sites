@@ -262,4 +262,3 @@ read off the anomaly's shape. $\blacksquare$
   machine rebuilt for indistinguishability.
 - **[F6: Heat Engines](/course/f6-heat-engines/)**: the free energy
   engines spend.
-

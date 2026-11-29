@@ -25976,11 +25976,6 @@ Use Maven or Gradle for dependency management and build automation. Maven uses a
 ## Index
 URL: https://java.wyattau.com/
 
-sources:
-  - text: Standard textbook reference
-
-
-
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
 Java is a programming language with a rich type system and ecosystem. Work through the Java sections in order, starting with Best Practices and Build Tools and building toward Best Practices, Build Tools, Collections, Concurrency, Exceptions, Fundamentals, Generics Reflection, Io Nio, Jvm Internals, Modern Java, Object Oriented, Streams and Testing, then check yourself with the practice problems for each topic.
@@ -27897,7 +27892,7 @@ public class Main {
 
 **Correct: B** (index 1)
 
-`reduce(1, (a, b) -> a * b)` computes the product: 1 * 1 * 2 * 3 * 4 * 5 = 120. The identity value is 1 (multiplicative identity). `IntStream.rangeClosed(1, 5)` produces the stream 1, 2, 3, 4, 5.
+`reduce(1, (a, b) -> a * b)` computes the product: 1 *1* 2 *3* 4 * 5 = 120. The identity value is 1 (multiplicative identity). `IntStream.rangeClosed(1, 5)` produces the stream 1, 2, 3, 4, 5.
 
 `easy`1 mark
 

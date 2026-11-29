@@ -1335,7 +1335,6 @@ LTP is the cellular basis of learning and memory:
 
 experimental evidence, and real-world applications.
 
-
 **Key concepts include:**
 
 - key biological principles and concepts
@@ -1346,7 +1345,6 @@ experimental evidence, and real-world applications.
 
 Success requires the ability to recall specific factual content, apply knowledge to novel scenarios,
 and evaluate experimental evidence critically.
-
 
 ## Worked Examples
 

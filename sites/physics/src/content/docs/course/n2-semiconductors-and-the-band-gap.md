@@ -274,4 +274,3 @@ $\blacksquare$
   the photon statistics of emitted light.
 - **[N4: Superconductivity](/course/n4-superconductivity/)**: the
   other extreme of conduction, zero resistance.
-

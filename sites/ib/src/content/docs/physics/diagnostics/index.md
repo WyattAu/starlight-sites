@@ -1,13 +1,9 @@
 ---
 
-sources:
-  - text: Standard textbook reference
 title: "Diagnostics"
 description: "Diagnostic test notes for ib Diagnostics covering key concepts, worked examples, and practice problems for exam preparation."
 date: 2026-01-01T00:00:00Z
 ---
-sources:
-  - text: Standard textbook reference
 
 This section covers key physical principles, from classical mechanics to modern physics. Revision works best in one direction here: read Diagnostics, attempt the practice problems cold, and only then check the worked solutions.
 
@@ -30,7 +26,6 @@ This section covers key physical principles, from classical mechanics to modern 
 - [Diag Thermodynamics](/physics/diagnostics/diag-thermodynamics/)
 - [Diag Wave Properties](/physics/diagnostics/diag-wave-properties/)
 - [Diagnostic Guide](/physics/diagnostics/diagnostic-guide/)
-
 
 ## Overview
 

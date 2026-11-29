@@ -1,14 +1,9 @@
 ---
 
-sources:
-  - text: Standard textbook reference
 title: "Concurrency"
 description: "This section covers concurrency concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---
-sources:
-  - text: Standard textbook reference
-
 
 This section covers language learning, proficiency levels, and assessment frameworks. These materials support preparation for standardised language examinations and communicative competence development.
 
@@ -44,7 +39,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 ## Further Reading
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
-
 
 ## Overview
 

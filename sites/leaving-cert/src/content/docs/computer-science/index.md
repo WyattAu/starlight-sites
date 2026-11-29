@@ -1,8 +1,5 @@
 ---
 
-sources:
-  - text: Standard textbook reference
-
 title: "Irish LC Computer Science"
 description: "Leaving Certificate Computer Science covers hardware, programming, databases, networking, and computational thinking. The course combines theoretical"
 date: 2026-04-14
@@ -12,8 +9,6 @@ tags:
 categories:
   - ilc-computer-science
 ---
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">

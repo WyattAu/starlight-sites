@@ -675,7 +675,6 @@ Section 4; 5: Section 5).
 5. State the units theorem for $\mathbb{Z}/p$ and Fermat's little
    theorem.
 
-
 <details class="wn-spoiler">
 <summary>Gate answers</summary>
 <div class="wn-spoiler-body">

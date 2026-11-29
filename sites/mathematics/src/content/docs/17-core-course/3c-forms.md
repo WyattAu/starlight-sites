@@ -186,7 +186,6 @@ coefficients are unique at every point, so there is nothing to check). Write
 $\Omega^k(U)$ for the vector space of smooth $k$-form fields on $U$, and
 $\Omega^0(U) = C^\infty(U)$.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -197,8 +196,6 @@ $\Omega^0(U) = C^\infty(U)$.
 5. What is the wedge of two fields?
 
 *Answers:* **1.** The determinant of the matrix of their I-indexed coordinates. **2.** When j occurs in I (a repeated row). **3.** The sorting sign times dx of the merged increasing sequence (Lemma 1.1). **4.** Evaluation on increasing tuples extracts unique coefficients (Proposition 1.2). **5.** Pairwise coefficient products times the basis wedges.
-
-
 
 :::
 **Ponder (invent the derivative of forms).** On functions, the derivative $df$ is Stage J's differential. Attempt to invent $d$ on 1-forms: what should $d(f \, dx)$ be, if the rule "differentiate the coefficient, wedge with the differential" and the product rule $d(fg) = f \, dg + g \, df$ are your only guides?
@@ -307,7 +304,6 @@ $$
 
 and summing gives $(-1)^k\, \omega \wedge d\eta$. $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -318,8 +314,6 @@ and summing gives $(-1)^k\, \omega \wedge d\eta$. $\blacksquare$
 5. What is d of (a dx^I)?
 
 *Answers:* **1.** 2xy dx plus x squared dy. **2.** Mixed partials agree, and the antisymmetric pairing cancels the terms (Theorem 2.2, Clairaut). **3.** d of a wedge = d of the first wedge the second, plus minus one to the degree of the first, times the first wedge d of the second (Theorem 2.3). **4.** The dy-wedge-dx term and the dx-wedge-dy term cancel by antisymmetry. **5.** Sum over j of the j-th partial times dx^j wedge dx^I.
-
-
 
 :::
 ## 3. Pullbacks and Coordinate Independence
@@ -414,7 +408,6 @@ $\omega = \sum_i (-1)^{i-1} F_i\, dx^1 \wedge \cdots \widehat{dx^i} \cdots
 \wedge dx^n$, it yields $(\operatorname{div} F)\, dx^1 \wedge \cdots \wedge
 dx^n$, a computation included as a self-test.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -425,8 +418,6 @@ dx^n$, a computation included as a self-test.
 5. What is the pullback of (g times omega)?
 
 *Answers:* **1.** The pulled-back coefficient times the wedge of the pulled-back differentials. **2.** d squared equals zero on functions (Theorem 2.2). **3.** The chain rule (Theorem 3.1's first sum). **4.** The chart-wise d satisfies the compatibility condition because d commutes with transitions (Theorem 3.2). **5.** (g composed with f) times the pullback of omega.
-
-
 
 :::
 ## 4. Problems

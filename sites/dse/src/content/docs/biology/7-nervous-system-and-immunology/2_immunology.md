@@ -1422,7 +1422,6 @@ $$
 
 1. Using anecdotal evidence or small sample sizes as though they constitute robust scientific data.
 
-
 2. Misinterpreting graphs by confusing the independent and dependent variables or reading scales
    incorrectly.
 

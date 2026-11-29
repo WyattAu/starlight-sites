@@ -1,8 +1,5 @@
 ---
 
-sources:
-  - text: Standard textbook reference
-
 title: "Scottish Highers Chemistry"
 description: "Higher Chemistry covers chemical reactions, bonding, energy changes, acids and bases, organic chemistry, and analytical techniques. The course builds on"
 date: 2026-04-14
@@ -12,8 +9,6 @@ tags:
 categories:
   - highers-chemistry
 ---
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">

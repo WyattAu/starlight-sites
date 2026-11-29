@@ -1,14 +1,10 @@
 ---
 
-sources:
-  - text: Standard textbook reference
 date: 2026-07-23T21:57:32+01:00
 title: "DSE Economics"
 description: "DSE Economics notes covering key definitions, core concepts, worked examples, and practice questions for in-depth study and examination practice."
 tableOfContents: false
 ---
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -44,7 +40,6 @@ sources:
 </script>
 
 ## DSE Economics
-
 
 :::note[Going further with economics?]
 These pages teach the exam: diagrams, evaluation structure, and the

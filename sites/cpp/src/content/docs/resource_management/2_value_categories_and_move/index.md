@@ -1,14 +1,9 @@
 ---
 
-sources:
-  - text: Standard textbook reference
 title: "2_value_categories_and_move"
 description: "This section provides study materials and resources for 2_value_categories_and_move. Work through the C++ sections in order, starting with Compilation Model and Concurrency and building toward Compilation Model, Concurrency, Enviroment And Toolchain, Function Architecture, Object Oriented, Resource Management, Standard Library, Templates And Metaprogramming and Types, then check yourself with the practice problems for each topic."
 date: 2026-01-01T00:00:00Z
 ---
-sources:
-  - text: Standard textbook reference
-
 
 This section provides study materials and resources for 2_value_categories_and_move. If 2_value_categories_and_move feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
@@ -34,7 +29,6 @@ This section provides study materials and resources for 2_value_categories_and_m
 
 The Resource Management section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 Use the cross-references to link related concepts across subjects where applicable.
-
 
 ## Overview
 

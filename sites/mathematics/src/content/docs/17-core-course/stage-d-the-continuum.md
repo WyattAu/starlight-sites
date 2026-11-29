@@ -754,7 +754,6 @@ Sections 4 and 5; 5: Section 6).
 5. State the axiom of choice, Zorn's lemma, and which theorem proves
    which.
 
-
 <details class="wn-spoiler">
 <summary>Gate answers</summary>
 <div class="wn-spoiler-body">

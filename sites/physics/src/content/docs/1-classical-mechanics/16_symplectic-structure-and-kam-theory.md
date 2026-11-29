@@ -344,4 +344,3 @@ ergodic; common in statistical mechanics reasoning; is unjustified.
 </details>
 
 :::
-

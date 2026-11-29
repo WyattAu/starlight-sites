@@ -1,8 +1,5 @@
 ---
 
-sources:
-  - text: Standard textbook reference
-
 title: "A-Level Psychology"
 description: "A-Level Psychology notes covering key definitions, core concepts, worked examples, and practice questions for targeted exam preparation and mastery."
 date: 2026-05-12T00:00:00.000Z
@@ -10,8 +7,6 @@ tags:
   - Psychology
   - ALevel
 ---
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">

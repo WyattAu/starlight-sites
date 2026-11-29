@@ -1,8 +1,5 @@
 ---
 
-sources:
-  - text: Standard textbook reference
-
 title: "Scottish Highers Biology"
 description: "Higher Biology explores cell biology, metabolism, multicellular organisms, genetics, and evolution. The course emphasises scientific inquiry, data analysis,"
 date: 2026-04-14
@@ -12,8 +9,6 @@ tags:
 categories:
   - highers-biology
 ---
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">

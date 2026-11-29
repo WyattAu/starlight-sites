@@ -265,4 +265,3 @@ exactly that with the real potential. $\blacksquare$
   eigenvalue mathematics inherited.
 - **[L1: The Hydrogen Atom](/course/l1-the-hydrogen-atom/)**: the
   real potential, and the spectrum that verified it.
-

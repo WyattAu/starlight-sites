@@ -1854,7 +1854,6 @@ contamination of cultures and protect the operator from potentially pathogenic o
 
 key concepts, experimental evidence, and real-world applications.
 
-
 **Key concepts include:**
 
 - Mendelian inheritance
@@ -1865,7 +1864,6 @@ key concepts, experimental evidence, and real-world applications.
 
 Success requires the ability to recall specific factual content, apply knowledge to novel scenarios,
 and evaluate experimental evidence critically.
-
 
 ## Worked Examples
 

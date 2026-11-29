@@ -1597,7 +1597,6 @@ If you get this wrong, revise: [Supply-Side Policy](/economics/6-government-poli
 
 policy, including key models, evidence, and policy implications.
 
-
 **Key concepts include:**
 
 - aggregate demand and supply
@@ -1609,6 +1608,4 @@ policy, including key models, evidence, and policy implications.
 The ability to apply these theories to real-world data and evaluate policy decisions is central to
 success in this subject.
 
-
 ## Worked Examples
-

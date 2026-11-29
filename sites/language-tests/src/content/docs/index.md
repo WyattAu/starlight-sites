@@ -1,16 +1,12 @@
 ---
 template: splash
 
-sources:
-  - text: Standard textbook reference
 title: "Language Proficiency Tests | language-tests"
 description: Complete preparation for language proficiency tests from A1 to C2 levels.
 date: 2026-01-01T00:00:00Z
 tags:
   - test-prep
 ---
-sources:
-  - text: Standard textbook reference
 
 # Language Proficiency Tests
 

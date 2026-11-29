@@ -87,7 +87,6 @@ today; $\mathbf{Top}$ and $\mathbf{Vect}_k$ become fully built examples in their
 own levels, and the table is a map of where the course is going, not a list of
 prerequisites.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -98,8 +97,6 @@ prerequisites.
 5. What does the type $\operatorname{Hom}(B,C) \times \operatorname{Hom}(A,B) \to \operatorname{Hom}(A,C)$ encode about composability?
 
 *Answers:* **1.** Associativity; an identity morphism for every object. **2.** The identity function $\operatorname{id}_A$. **3.** $\mathbf{Mat}_k$: objects are natural numbers, morphisms are matrices. **4.** Exactly one (Theorem 1.1). **5.** The codomain of the first arrow must be the domain of the second.
-
-
 
 :::
 ## 2. Monomorphisms, Epimorphisms, and Isomorphisms
@@ -157,7 +154,6 @@ everywhere. But the inclusion is not an isomorphism: a retraction
 $\mathbb{Z} \to \mathbb{N}$ would have to send $-1$ to a natural number $n$
 with $n + 1 = 0$, and there is no such natural number.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -168,8 +164,6 @@ with $n + 1 = 0$, and there is no such natural number.
 5. What is a split epimorphism?
 
 *Answers:* **1.** $f \circ g_1 = f \circ g_2$ forces $g_1 = g_2$, for all pairs into the domain. **2.** Composing with the inverse $g$ cancels $f$. **3.** A homomorphism out of $\mathbb{Z}$ is pinned by $f(1)$, since $f(-1)$ is the unique two-sided inverse of $f(1)$. **4.** Mono is injective and epi is surjective there. **5.** There is $g$ with $f \circ g = \operatorname{id}_B$.
-
-
 
 :::
 **Ponder (invent the universal property).** Many constructions are "the right one" without any formula singling them out. Attempt the pattern: what must a claim like "the product of $X$ and $Y$" promise so that *any other* candidate is automatically the same thing as yours?
@@ -227,7 +221,6 @@ isomorphism) solution to a certain mapping problem.* The problem is always of
 one shape: be the target of exactly one arrow from every object in a certain
 configuration.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -238,8 +231,6 @@ configuration.
 5. How does the disjoint union dualise the product?
 
 *Answers:* **1.** Terminal: every object has exactly one arrow to it; initial: exactly one from it. **2.** An isomorphism $T \cong T'$, and it is the only one compatible with the universal arrows. **3.** Projections $\pi_A, \pi_B$; every pair $f: C \to A$, $g: C \to B$ factors uniquely through $h: C \to A \times B$. **4.** Every $k: K \to G$ with $\varphi \circ k$ trivial factors uniquely through $\ker \varphi \to G$. **5.** Every pair of maps from $A$ and from $B$ extends uniquely to a map $A \sqcup B \to C$.
-
-
 
 :::
 ## 4. Functors
@@ -278,7 +269,6 @@ $g \circ f = \operatorname{id}$" – the functorial axioms do the rest.
   induce group homomorphisms, and composition of maps induces composition of
   homomorphisms.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -289,8 +279,6 @@ $g \circ f = \operatorname{id}$" – the functorial axioms do the rest.
 5. Give one functor from this page and one thing it preserves or forgets.
 
 *Answers:* **1.** $F(\operatorname{id}_A) = \operatorname{id}_{F(A)}$ and $F(g \circ f) = F(g) \circ F(f)$. **2.** Carry them to isomorphisms (Theorem 4.1). **3.** The group structure; it keeps the underlying set and functions. **4.** Continuous pointed maps induce group homomorphisms, compatibly with composition. **5.** For instance: $U$ forgets; $\pi_1$ preserves loop composition.
-
-
 
 :::
 ## 5. Natural Transformations and Adjunctions
@@ -347,7 +335,6 @@ structure. Adjunctions formalise this efficiency, and they appear throughout
 mathematics: the tensor-hom adjunction in algebra, the product-hom adjunction
 in topology, the base-change adjunction in geometry.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -358,8 +345,6 @@ in topology, the base-change adjunction in geometry.
 5. In words: what does $\operatorname{Hom}_{\mathbf{Grp}}(F(S), G) \cong \operatorname{Hom}_{\mathbf{Set}}(S, U(G))$ say?
 
 *Answers:* **1.** $G(f) \circ \eta_A = \eta_B \circ F(f)$. **2.** A bijection $\operatorname{Hom}_{\mathcal{D}}(F(A), B) \cong \operatorname{Hom}_{\mathcal{C}}(A, G(B))$. **3.** $\Phi_{A',B}(h \circ F(a)) = \Phi_{A,B}(h) \circ a$ and $\Phi_{A,B'}(b \circ h) = G(b) \circ \Phi_{A,B}(h)$. **4.** An adjunction $F \dashv U$. **5.** A homomorphism from the free group on $S$ is exactly a function from $S$ into $G$.
-
-
 
 :::
 ## 6. Problems

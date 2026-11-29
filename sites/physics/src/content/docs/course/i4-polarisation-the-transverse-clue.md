@@ -239,4 +239,3 @@ postulate will generalize word for word. $\blacksquare$
   imaging stack the filters join.
 - **[Stage K: Quantum Foundations](/hub/)**: the measurement
   postulate this chapter's arithmetic foreshadows.
-

@@ -1,13 +1,9 @@
 ---
 
-sources:
-  - text: Standard textbook reference
 title: "Advanced Topics"
 description: "This section provides study materials and resources for advanced topics. Work through the Tools sections in order, starting with Algorithms and Diagnostics and building toward Algorithms, Diagnostics, General, Git, Licensing, Probabilisticml and Zh, then check yourself with the practice problems for each topic."
 date: 2026-01-01T00:00:00Z
 ---
-sources:
-  - text: Standard textbook reference
 
 This section provides study materials and resources for advanced topics. The Git section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
@@ -51,4 +47,3 @@ Use the cross-references to link related concepts across subjects where applicab
 - Cross-references to related topics
 
 ## Study Tips
-

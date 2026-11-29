@@ -1,13 +1,9 @@
 ---
 
-sources:
-  - text: Standard textbook reference
 title: "Pre 1900 Poetry"
 description: "This section covers pre 1900 poetry concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---
-sources:
-  - text: Standard textbook reference
 
 This section covers literary analysis, language techniques, and critical writing skills. Use the diagnostic tests to find out whether Pre 1900 Poetry needs another pass before your exam, rather than revising topics you have already mastered.
 

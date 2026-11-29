@@ -2143,7 +2143,6 @@ in shortest supply (the **limiting factor**).
 
 experimental evidence, and real-world applications.
 
-
 **Key concepts include:**
 
 - photosynthesis (light-dependent and independent)
@@ -2154,7 +2153,6 @@ experimental evidence, and real-world applications.
 
 Success requires the ability to recall specific factual content, apply knowledge to novel scenarios,
 and evaluate experimental evidence critically.
-
 
 ## Worked Examples
 

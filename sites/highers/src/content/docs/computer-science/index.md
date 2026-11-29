@@ -1,8 +1,5 @@
 ---
 
-sources:
-  - text: Standard textbook reference
-
 title: Scottish Highers Computer Science
 description: "Higher Computer Science covers hardware, software development, databases, algorithms, and web technologies. The course combines theoretical understanding"
 date: 2026-04-14
@@ -12,8 +9,6 @@ tags:
 categories:
   - highers-computer-science
 ---
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">

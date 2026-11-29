@@ -2063,7 +2063,6 @@ under 35; decreasing to less than 5% for women over 42).
 
 key concepts, experimental evidence, and real-world applications.
 
-
 **Key concepts include:**
 
 - Mendelian inheritance
@@ -2074,7 +2073,6 @@ key concepts, experimental evidence, and real-world applications.
 
 Success requires the ability to recall specific factual content, apply knowledge to novel scenarios,
 and evaluate experimental evidence critically.
-
 
 ## Worked Examples
 

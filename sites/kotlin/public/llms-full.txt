@@ -639,7 +639,6 @@ extension functions -- the concepts that make Kotlin different from Java, each
 defined from the ground up with the Java intuition named and upgraded.
 :::
 
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -892,11 +891,6 @@ Use Gradle with Kotlin DSL. It is the recommended build system for Kotlin projec
 ## Index
 URL: https://kotlin.wyattau.com/
 
-sources:
-  - text: Standard textbook reference
-
-
-
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
 Kotlin is a programming language with a rich type system and ecosystem. Work through the Kotlin sections in order, starting with Advanced and Basics and building toward Advanced, Basics and Intermediate, then check yourself with the practice problems for each topic.
@@ -975,7 +969,6 @@ URL: https://kotlin.wyattau.com/intro/
 
 import Citations from '@components/Citations.astro'
 
-
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
@@ -991,7 +984,6 @@ first. It covers null safety, data classes, sealed classes, coroutines, and
 extension functions -- the concepts that make Kotlin different from Java, each
 defined from the ground up with the Java intuition named and upgraded.
 :::
-
 
 ## Overview
 
@@ -6728,10 +6720,6 @@ implementation, and key applications.
 ## Index
 URL: https://kotlin.wyattau.com/intermediate/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section provides study materials and resources for intermediate. The Intermediate section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Intermediate
@@ -6757,7 +6745,6 @@ This section provides study materials and resources for intermediate. The Interm
 
 The Intermediate section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 Use the cross-references to link related concepts across subjects where applicable.
-
 
 ## Overview
 

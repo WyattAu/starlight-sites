@@ -262,4 +262,3 @@ properties. $\blacksquare$
   jumps latent heats price.
 - **[Stage N: Condensed Matter](/hub/)**: the solid phases, bands,
   and magnets next door.
-

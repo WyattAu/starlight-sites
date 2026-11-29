@@ -28,7 +28,6 @@ from first principles, defines every term before it is used, and ends with a
 self-test so confident readers can skip by assessment rather than by trust.
 :::
 
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -66,8 +65,6 @@ These notes follow the standard undergraduate physics curriculum: from Newtonian
 - [Cross-Site Resources](#cross-site-resources)
 - [Problem-Solving Strategy](#problem-solving-strategy)
 - [FAQ](/hub/)
-
-
 
 <!-- COURSE-MAP:START -->
 ## The Course Map

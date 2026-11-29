@@ -1710,11 +1710,6 @@ Consult the recommended textbooks and additional resources.
 ## Index
 URL: https://licensing.wyattau.com/
 
-sources:
-  - text: Standard textbook reference
-
-
-
 ## What This Site Covers
 
 Practical software licensing guidance: choosing between MIT, GPL, Apache, and other licenses; understanding copyleft vs permissive models; handling license compatibility when combining third-party code; and navigating compliance requirements for commercial and open-source projects.

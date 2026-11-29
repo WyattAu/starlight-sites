@@ -1985,7 +1985,7 @@ Prime ideals are the ring-theoretic analogue of prime numbers: $I$ is prime if $
 URL: https://mathematics.wyattau.com/1-abstract-algebra/
 
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -4462,7 +4462,7 @@ The Fubini and Tonelli theorems justify the interchange of the order of integrat
 URL: https://mathematics.wyattau.com/10-measure-theory/
 
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -7802,7 +7802,7 @@ Functional analysis developed from concrete problems in integral equations, quan
 URL: https://mathematics.wyattau.com/11-functional-analysis/
 
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -10077,7 +10077,7 @@ convergent sequences.
 **Example.** In $L^2([0,1])$, the integral operator $(Tf)(x) = \int_0^1 K(x, y) f(y)\, dy$ with
 $K \in L^2([0,1]^2)$ is compact. If $f_n \rightharpoonup f$, then $T f_n \to T f$ in $L^2$.
 
-#**Example.** In $L^2([0,1])$, the integral operator $(Tf)(x) = \int_0^1 K(x, y) f(y)\, dy$ with
+# **Example.** In $L^2([0,1])$, the integral operator $(Tf)(x) = \int_0^1 K(x, y) f(y)\, dy$ with
 $K \in L^2([0,1]^2)$ is compact. If $f_n \rightharpoonup f$, then $T f_n \to T f$ in $L^2$.
 
 ## Proofs
@@ -12336,7 +12336,7 @@ theory is the repair, and it is a genuinely different subject.
 URL: https://mathematics.wyattau.com/12-differential-geometry/
 
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -17163,7 +17163,6 @@ today; $\mathbf{Top}$ and $\mathbf{Vect}_k$ become fully built examples in their
 own levels, and the table is a map of where the course is going, not a list of
 prerequisites.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -17174,8 +17173,6 @@ prerequisites.
 5. What does the type $\operatorname{Hom}(B,C) \times \operatorname{Hom}(A,B) \to \operatorname{Hom}(A,C)$ encode about composability?
 
 *Answers:* **1.** Associativity; an identity morphism for every object. **2.** The identity function $\operatorname{id}_A$. **3.** $\mathbf{Mat}_k$: objects are natural numbers, morphisms are matrices. **4.** Exactly one (Theorem 1.1). **5.** The codomain of the first arrow must be the domain of the second.
-
-
 
 :::
 ## 2. Monomorphisms, Epimorphisms, and Isomorphisms
@@ -17233,7 +17230,6 @@ everywhere. But the inclusion is not an isomorphism: a retraction
 $\mathbb{Z} \to \mathbb{N}$ would have to send $-1$ to a natural number $n$
 with $n + 1 = 0$, and there is no such natural number.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -17244,8 +17240,6 @@ with $n + 1 = 0$, and there is no such natural number.
 5. What is a split epimorphism?
 
 *Answers:* **1.** $f \circ g_1 = f \circ g_2$ forces $g_1 = g_2$, for all pairs into the domain. **2.** Composing with the inverse $g$ cancels $f$. **3.** A homomorphism out of $\mathbb{Z}$ is pinned by $f(1)$, since $f(-1)$ is the unique two-sided inverse of $f(1)$. **4.** Mono is injective and epi is surjective there. **5.** There is $g$ with $f \circ g = \operatorname{id}_B$.
-
-
 
 :::
 **Ponder (invent the universal property).** Many constructions are "the right one" without any formula singling them out. Attempt the pattern: what must a claim like "the product of $X$ and $Y$" promise so that *any other* candidate is automatically the same thing as yours?
@@ -17303,7 +17297,6 @@ isomorphism) solution to a certain mapping problem.* The problem is always of
 one shape: be the target of exactly one arrow from every object in a certain
 configuration.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -17314,8 +17307,6 @@ configuration.
 5. How does the disjoint union dualise the product?
 
 *Answers:* **1.** Terminal: every object has exactly one arrow to it; initial: exactly one from it. **2.** An isomorphism $T \cong T'$, and it is the only one compatible with the universal arrows. **3.** Projections $\pi_A, \pi_B$; every pair $f: C \to A$, $g: C \to B$ factors uniquely through $h: C \to A \times B$. **4.** Every $k: K \to G$ with $\varphi \circ k$ trivial factors uniquely through $\ker \varphi \to G$. **5.** Every pair of maps from $A$ and from $B$ extends uniquely to a map $A \sqcup B \to C$.
-
-
 
 :::
 ## 4. Functors
@@ -17354,7 +17345,6 @@ $g \circ f = \operatorname{id}$" – the functorial axioms do the rest.
   induce group homomorphisms, and composition of maps induces composition of
   homomorphisms.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -17365,8 +17355,6 @@ $g \circ f = \operatorname{id}$" – the functorial axioms do the rest.
 5. Give one functor from this page and one thing it preserves or forgets.
 
 *Answers:* **1.** $F(\operatorname{id}_A) = \operatorname{id}_{F(A)}$ and $F(g \circ f) = F(g) \circ F(f)$. **2.** Carry them to isomorphisms (Theorem 4.1). **3.** The group structure; it keeps the underlying set and functions. **4.** Continuous pointed maps induce group homomorphisms, compatibly with composition. **5.** For instance: $U$ forgets; $\pi_1$ preserves loop composition.
-
-
 
 :::
 ## 5. Natural Transformations and Adjunctions
@@ -17423,7 +17411,6 @@ structure. Adjunctions formalise this efficiency, and they appear throughout
 mathematics: the tensor-hom adjunction in algebra, the product-hom adjunction
 in topology, the base-change adjunction in geometry.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -17434,8 +17421,6 @@ in topology, the base-change adjunction in geometry.
 5. In words: what does $\operatorname{Hom}_{\mathbf{Grp}}(F(S), G) \cong \operatorname{Hom}_{\mathbf{Set}}(S, U(G))$ say?
 
 *Answers:* **1.** $G(f) \circ \eta_A = \eta_B \circ F(f)$. **2.** A bijection $\operatorname{Hom}_{\mathcal{D}}(F(A), B) \cong \operatorname{Hom}_{\mathcal{C}}(A, G(B))$. **3.** $\Phi_{A',B}(h \circ F(a)) = \Phi_{A,B}(h) \circ a$ and $\Phi_{A,B'}(b \circ h) = G(b) \circ \Phi_{A,B}(h)$. **4.** An adjunction $F \dashv U$. **5.** A homomorphism from the free group on $S$ is exactly a function from $S$ into $G$.
-
-
 
 :::
 ## 6. Problems
@@ -17673,7 +17658,6 @@ maps to zero (the kernel) and the part that maps injectively (the extension).
 The splitting is possible by basis extension, and then the theorem is just
 counting.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -17684,8 +17668,6 @@ counting.
 5. What does basis extension give?
 
 *Answers:* **1.** Associative commutative addition with identity and inverses; $1v = v$; $(\alpha\beta)v = \alpha(\beta v)$; two distributivities. **2.** A dependent member can be deleted while still spanning, contradicting minimality (Theorem 1.2). **3.** An independent list in a finitely spanned space has length at most the spanning list (Lemma 1.3). **4.** Lemma 1.3 applied in both directions between two bases (Corollary 1.4). **5.** Any independent list extends, using pieces of a spanning list, to a basis (Lemma 1.5).
-
-
 
 :::
 **Ponder (invent the dual basis).** Given a basis $e_1, \ldots, e_n$ of $V$, attempt to invent linear functionals $e^1, \ldots, e^n$ on $V$ that "read off" coordinates: what must $e^i(e_j)$ be for the reading to work, and why do the $e^i$ form a basis of the dual?
@@ -17778,7 +17760,6 @@ transformation from the identity functor to the double-dual functor: the
 square above is exactly the commuting square from the definition of a natural
 transformation.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -17789,8 +17770,6 @@ transformation.
 5. Compute $e^3(v)$ for $v = 2e_1 - e_3$.
 
 *Answers:* **1.** Functionals $e^j$ with $e^j(e_i) = \delta_{ij}$. **2.** $\operatorname{ev}$ uses no choice of basis; the isomorphism $V \cong V^*$ needs one. **3.** $T^*(\varphi) = \varphi \circ T$. **4.** $T^{**} \circ \operatorname{ev}_V = \operatorname{ev}_W \circ T$: the square commutes. **5.** $-1$.
-
-
 
 :::
 ## 3. Quotient Spaces
@@ -17829,7 +17808,6 @@ $V/U$ has the form $\pi(v)$ (surjectivity, Theorem 3.1), so any $\bar{S}$
 with $\bar{S} \circ \pi = T$ must send $\pi(v)$ to $T(v)$; there is no
 freedom left. $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -17840,10 +17818,6 @@ freedom left. $\blacksquare$
 5. What makes a map out of the quotient well defined?
 
 *Answers:* **1.** v + U = v' + U exactly when v - v' lies in U. **2.** The quotient map sends v to U exactly when v lies in U. **3.** A map killing U factors uniquely through the quotient map (Theorem 3.2). **4.** dim V minus dim U. **5.** It must take the same value on every representative: its pre-composition must kill U.
-
-
-
-
 
 :::
 ## 4. Alternating Forms and the Determinant
@@ -18098,7 +18072,6 @@ one exists (Theorem 4.7), so the determinant exists and is unique, and the
 Leibniz formula is exactly what uniqueness dictates. Multiplicativity then
 falls out of composing an alternating form with a linear map.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -18109,10 +18082,6 @@ falls out of composing an alternating form with a linear map.
 5. What is the determinant of the inverse in terms of the determinant?
 
 *Answers:* **1.** sigma P equals the sign times P, for P the product of (x_i - x_j) over i less than j (Proposition 4.3). **2.** Signs multiply: a transposition has sign minus one (Proposition 4.3). **3.** An alternating n-form is the Leibniz form times its value on the basis (Theorem 4.6). **4.** Only the identity permutation survives the delta coordinates. **5.** Its reciprocal: the two determinants multiply to the determinant of the identity, which is one.
-
-
-
-
 
 :::
 ## 5. The Exterior Algebra
@@ -18279,7 +18248,6 @@ is a short universal-property argument, constructed when it is first needed
 for differential forms; the individual powers built here are what the
 intervening levels use.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -18291,8 +18259,6 @@ intervening levels use.
 6. Write $v_1 \wedge \cdots \wedge v_n$ in terms of the determinant.
 
 *Answers:* **1.** The coset in $F/R$ of a tuple's symbol. **2.** Expand $(v+w) \wedge (v+w) = 0$ (Theorem 5.1). **3.** Substitute the dependence; every resulting term repeats a factor (Corollary 5.2). **4.** Alternating $k$-linear maps factor uniquely through the wedge (Theorem 5.3). **5.** $\binom{n}{k}$; and $\bigwedge^k V = 0$ (Theorem 5.4). **6.** $v_1 \wedge \cdots \wedge v_n = \det(B)\, e_1 \wedge \cdots \wedge e_n$ (Corollary 5.5).
-
-
 
 :::
 ## 6. Problems
@@ -18694,7 +18660,6 @@ one-dimensional.
 where the induction hypothesis applies. **4.** $\chi_T(0) = (-1)^n \det T$.
 **5.** Degree $n$: its own characteristic polynomial.
 
-
 :::
 ## 6. Problems
 
@@ -18893,7 +18858,6 @@ as a quadratic in $t$; nonnegativity forces a nonpositive discriminant.
 **5.** The inner product: $2\langle u, v \rangle = \|u+v\|^2 - \|u\|^2 -
 \|v\|^2$.
 
-
 :::
 **Ponder (invent the projection subtractions).** Given two independent vectors $v, w$, attempt to invent a modified $w'$ that is orthogonal to $v$ while still spanning (with $v$) the same plane. What combination of $v$ and $w$ works, and what must you divide by?
 
@@ -18994,7 +18958,6 @@ the same successive spans. **4.** Otherwise $w_i$ would lie in the previous
 span, contradicting independence. **5.** The inner products $\langle v, e_i
 \rangle$ (Theorem 2.5).
 
-
 :::
 ## 3. Orthogonal Complements and Projection
 
@@ -19053,7 +19016,6 @@ decomposition (Theorem 3.1). **3.** The unique $W$-component of $v$.
 **4.** Pythagoras (Lemma 2.1) on the split $v - w = (v - p_W) + (p_W - w)$.
 **5.** Exactly when $w = p_W(v)$ (the second Pythagoras summand vanishes).
 
-
 :::
 ## 4. Adjoints
 
@@ -19106,7 +19068,6 @@ matrix (Theorem 4.1). **3.** $T^* = T$. **4.** If two adjoints differed,
 their difference applied to some $v$ would be a nonzero vector orthogonal
 to every vector, including itself: norm zero, contradiction. **5.** Not in
 arbitrary bases; only in orthonormal ones (Proposition 4.2).
-
 
 :::
 ## 5. The Spectral Theorem
@@ -19205,7 +19166,6 @@ for $x \in E_\lambda$, $y \perp E_\lambda$. **4.** It makes the
 characteristic polynomial split (via the declared fundamental theorem of
 algebra) while Lemma 5.1 pulls the eigenvalues back to the reals. **5.** $A
 = Q D Q^T$ with $Q$ orthogonal, $D$ real diagonal (Corollary 5.3).
-
 
 :::
 ## 6. Problems
@@ -19394,7 +19354,6 @@ unions of open balls (Definition above, justified by Propositions 1.1 and
   sets is cofinite. Finite intersections: the complement of a finite
   intersection is a finite union of finite complements, finite. $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -19405,8 +19364,6 @@ unions of open balls (Definition above, justified by Propositions 1.1 and
 5. What is a base, and what does second countable mean?
 
 *Answers:* **1.** Every point has a ball around it contained in the set. **2.** Yes; yes. Infinite intersections can fail. **3.** $\bigcap_n (-1/n, 1/n) = \{0\}$, not open. **4.** Opens are the empty set and complements of finite sets. **5.** A base is opens whose unions give every open set; second countable means a countable base.
-
-
 
 :::
 ## 2. Continuity and Homeomorphism
@@ -19462,7 +19419,6 @@ unions of intervals: open. $\blacksquare$
 bijection property are the elementary-calculus inputs from the Scope. So the
 whole real line is, topologically, a finite interval. $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -19473,8 +19429,6 @@ whole real line is, topologically, a finite interval. $\blacksquare$
 5. Which theorem makes $\varepsilon$–$\delta$ equal to the open-set definition?
 
 *Answers:* **1.** The preimage of every open set is open. **2.** $(g \circ f)^{-1}(U) = f^{-1}(g^{-1}(U))$ and preimages inherit openness step by step (Theorem 2.1). **3.** A continuous bijection with continuous inverse. **4.** Any two nonempty open intervals, by affine maps; also $(0,1) \cong \mathbb{R}$ via $\tan$. **5.** Theorem 2.2.
-
-
 
 :::
 ## 3. Closed Sets, Interior, Closure
@@ -19520,7 +19474,6 @@ $(x-1)/2$ lies above $1$. $\blacksquare$
 meets $A$ in some point *other than $x$ itself*; points of $A$ that are not
 limit points of $A$ are **isolated**.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -19531,8 +19484,6 @@ limit points of $A$ are **isolated**.
 5. What does a point outside $\overline{A}$ have?
 
 *Answers:* **1.** Its complement is open. **2.** The smallest closed superset; equivalently, the set of points whose every neighbourhood meets $A$. **3.** A point whose every neighbourhood meets $A$ in a point other than itself. **4.** $[0, 1]$ (Proposition 3.2's example method). **5.** A neighbourhood disjoint from $A$.
-
-
 
 :::
 ## 4. Subspaces and Products
@@ -19582,7 +19533,6 @@ This is a universal property in the sense of [Level
 pair of maps into the factors, with continuity requiring nothing extra. The
 product is the categorical product in $\mathbf{Top}$.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -19593,8 +19543,6 @@ product is the categorical product in $\mathbf{Top}$.
 5. State the product's characteristic property.
 
 *Answers:* **1.** Intersections $A \cap U$ with $U$ open in $X$. **2.** Exactly when its composite with the inclusion $A \hookrightarrow X$ is (Proposition 4.1). **3.** $U \times V$ with $U$, $V$ open. **4.** All unions of boxes. **5.** $f$ into $X \times Z$ is continuous iff both components are (Proposition 4.2).
-
-
 
 :::
 ## 5. Hausdorff Spaces
@@ -19616,7 +19564,6 @@ and $x_n \to y$ with $x \neq y$, the disjoint neighbourhoods $U \ni x$,
 $V \ni y$ each contain a tail; but two tails of one sequence overlap, and the
 overlap lies in $U \cap V = \emptyset$: contradiction. $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -19627,8 +19574,6 @@ overlap lies in $U \cap V = \emptyset$: contradiction. $\blacksquare$
 5. Is the indiscrete two-point space Hausdorff?
 
 *Answers:* **1.** Distinct points have disjoint neighbourhoods. **2.** Balls of radius $d(x,y)/2$ separate (Proposition 5.1). **3.** Closed. **4.** At most one limit. **5.** No: the only nonempty open set is the whole space.
-
-
 
 :::
 ## 6. Connectedness
@@ -19714,7 +19659,6 @@ This is the first crack in the arithmetic line: connectedness is a property
 of *completed* space. It distinguishes $\mathbb{R}$ from $\mathbb{Q}$
 topologically, before any measure or limit theory.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -19725,8 +19669,6 @@ topologically, before any measure or limit theory.
 5. Is $\mathbb{Q}$ connected?
 
 *Answers:* **1.** A separation is a cover by two disjoint nonempty opens; connected means none exists. **2.** A separation of the image pulls back to one of the domain (Theorem 6.2). **3.** A hypothetical separation restricts to a closed subinterval, contradicting Theorem 6.1. **4.** Nonattainment of the intermediate value splits $[a,b]$ into two preimage half-spaces, a separation (Corollary 6.4). **5.** No: split at $\sqrt{2}$ (Proposition 6.6).
-
-
 
 :::
 ## 7. Compactness
@@ -19834,7 +19776,6 @@ directions, both properties are topological invariants. Connectedness
 separates $\mathbb{R}$ from $\mathbb{Q}$ (Proposition 6.6); compactness
 separates $[0, 2\pi]$ from $[0, 2\pi)$.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -19846,8 +19787,6 @@ separates $[0, 2\pi]$ from $[0, 2\pi)$.
 6. Why is $[0, 2\pi)$ not compact?
 
 *Answers:* **1.** Every open cover has a finite subcover. **2.** Add the complement to the cover; a finite subcover minus the complement covers the subset (Theorem 7.2 i). **3.** Pull the cover back, take a finite subcover, push it forward (Theorem 7.2 ii). **4.** Each outside point separates finitely from the set (Theorem 7.2 iii). **5.** The image is compact, hence closed and bounded; the supremum is then attained (Corollary 7.3). **6.** The cover $\{(-1, 2\pi - 1/n)\}$ has no finite subcover (wrap-map example).
-
-
 
 :::
 ## 8. Problems
@@ -20591,7 +20530,6 @@ on arbitrarily small neighbourhoods of $a$: restricting the domain to a
 smaller open set changes nothing at interior points. Both directions are
 this one remark. $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -20602,8 +20540,6 @@ this one remark. $\blacksquare$
 5. Which functions were proved smooth with no calculus input?
 
 *Answers:* **1.** The unique linear $L$ with $\|f(a+h) - f(a) - Lh\| = o(\|h\|)$. **2.** Yes, when the derivative exists: the entries are the partials (Proposition 1.1). **3.** No: the Caution's counterexample has every directional derivative and no derivative. **4.** $h(a)\, g'(a) + g(a)\, h'(a)$ (Proposition 1.2). **5.** Polynomials and rational functions on their domains (Corollary 1.3).
-
-
 
 :::
 ## 2. Topological Manifolds
@@ -20674,7 +20610,6 @@ open $U$ agree), so $\varphi(W)$ is open in $\varphi(U)$, hence open in
 $\mathbb{R}^n$, and $\varphi|_W: W \to \varphi(W)$ is a homeomorphism:
 charts cover $W$. $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -20685,8 +20620,6 @@ charts cover $W$. $\blacksquare$
 5. Why is $\mathbb{R}^n$ second countable?
 
 *Answers:* **1.** Hausdorff; second countable; locally Euclidean of dimension $n$. **2.** A base is opens whose unions give all opens; second countable means a countable base. **3.** It is not Hausdorff: the two origins cannot be separated. **4.** Yes, with the restricted charts (Proposition 2.2). **5.** Balls with rational centres and rational radii (Proposition 2.1).
-
-
 
 :::
 **Ponder (attempt the atlas on the sphere).** Attempt to cover the whole sphere with a single chart (one bijection from the sphere to an open piece of the plane). Where does the attempt fail, and what does the failure force?
@@ -20814,7 +20747,6 @@ smooth structure; charts of the maximal atlas are **admissible**. A subset
 is open in the manifold exactly when it is open in the underlying topology:
 the smooth structure adds no topology.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -20825,8 +20757,6 @@ the smooth structure adds no topology.
 5. What repairs transitivity, and how does Theorem 3.2 use it?
 
 *Answers:* **1.** A homeomorphism onto an open subset of $\mathbb{R}^n$; an atlas is charts covering $M$. **2.** $\psi \circ \varphi^{-1}$ on $\varphi(U \cap V)$. **3.** Both transition directions are smooth. **4.** No: the $\theta(t) = t + \frac{1}{4}|t-1|^3$ counterexample is compatible with $\psi$ but not with $\varphi$. **5.** Compatibility through a common covering atlas, applied locally (Proposition 3.1); that is what makes $\operatorname{Max}(\mathcal{A})$ consistent and unique (Theorem 3.2).
-
-
 
 :::
 ## 4. Examples
@@ -20929,7 +20859,6 @@ pairing lemma (Lemma 1.4) applied to the two smooth transition maps. So the
 product charts form a smooth atlas, and Theorem 3.2 extends it.
 $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -20940,8 +20869,6 @@ $\blacksquare$
 5. What did the sphere construction not need?
 
 *Answers:* **1.** $\psi_N(y) = (2y/(\|y\|^2+1),\ (\|y\|^2-1)/(\|y\|^2+1))$. **2.** $y \mapsto y/\|y\|^2$ on $\mathbb{R}^n \setminus \{0\}$. **3.** It is a subspace of $\mathbb{R}^{n+1}$ (Proposition 2.1). **4.** Product charts form a smooth atlas (Theorem 4.1); dimension $m + n$. **5.** No trigonometry: only rational functions and algebra.
-
-
 
 :::
 ## 5. Smooth Maps Between Manifolds
@@ -21063,7 +20990,6 @@ This is why the definition of a manifold fixes one dimension $n$ per
 component and never needs to defend it: the inverse function theorem plus
 rank–nullity make the dimension unforgeable.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -21074,8 +21000,6 @@ rank–nullity make the dimension unforgeable.
 5. Why is dimension a diffeomorphism invariant?
 
 *Answers:* **1.** Some chart at $p$ carries inside a chart at $f(p)$ with a smooth chart representation. **2.** Two lines: factor $f$ as $\psi^{-1}$ after representation after $\varphi$ on the chart domain (Proposition 5.1). **3.** Continuity lets domains shrink; transitions are smooth; the chain rule finishes (Proposition 5.2). **4.** A smooth bijection with smooth inverse. **5.** The chain rule gives $BA = I_n$ and $AB = I_m$; rank–nullity forces $n = m$ (Theorem 5.4).
-
-
 
 :::
 ## 6. Problems
@@ -21291,7 +21215,6 @@ x_i}\big|_a$: it acts by $\frac{\partial}{\partial x_i}\big|_a [f] =
 \partial_i f(a)$. Theorem 1.3 says these $n$ operators form a basis of the
 space of derivations.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -21302,8 +21225,6 @@ space of derivations.
 5. Which two declared analysis inputs enter Hadamard's proof?
 
 *Answers:* **1.** They agree on some neighbourhood of a. **2.** D of the product is D(f) g(a) plus f(a) D(g). **3.** D(1) = D(1 times 1) = 2 D(1), so D(1) = 0 (Lemma 1.1). **4.** f(x) = f(a) + sum (x_i - a_i) g_i(x) with g_i smooth, g_i(a) the i-th partial at a (Lemma 1.2). **5.** The fundamental theorem of calculus; differentiation under the integral sign.
-
-
 
 :::
 **Ponder (invent the derivation reading).** On the line, a tangent vector $v$ acts on a function $f$ by producing $f'(p) \cdot v$. Attempt to invent, for a manifold, an operator on smooth functions capturing "the derivative of $f$ in the direction of $v$" using only what charts provide, and check the product rule it must satisfy.
@@ -21452,7 +21373,6 @@ $\frac{\partial}{\partial x^i}$ changes by the *Jacobian of the transition
 map*, which is why the same physical direction acquires different
 coordinate descriptions in different charts.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -21463,8 +21383,6 @@ coordinate descriptions in different charts.
 5. What is the dimension of the tangent space?
 
 *Answers:* **1.** The derivations of the germ algebra at p. **2.** X maps to the list of X applied to the coordinate germs, an isomorphism onto R^n. **3.** A germ f maps to the i-th partial of f composed with phi inverse, at phi(p). **4.** By the Jacobian matrix of the transition map (Theorem 2.2). **5.** n: the transport is a linear isomorphism.
-
-
 
 :::
 ## 3. The Differential
@@ -21551,7 +21469,6 @@ derivatives), which is exactly the derivative of the coordinate
 description of the curve: the abstract definition returns the familiar
 one, chart by chart. $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -21562,8 +21479,6 @@ one, chart by chart. $\blacksquare$
 5. What is the velocity of a curve gamma at t?
 
 *Answers:* **1.** Applied to a germ g at the target, it evaluates X on the germ of g composed with f. **2.** Representatives agreeing near the target compose with f to germs agreeing near p (continuity of f). **3.** The Jacobian matrix of the chart representation (Theorem 3.2). **4.** The differential of the composition is the composition of the differentials (Theorem 3.3). **5.** The differential d gamma_t applied to the standard basis derivation.
-
-
 
 :::
 ## 4. The Inverse Function Theorem on Manifolds
@@ -21609,7 +21524,6 @@ the matrix of $f'(p)$ by 3A's Proposition 1.1. The manifold definitions
 recover the Euclidean ones verbatim, which is the consistency check any new
 definition must pass. $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -21620,8 +21534,6 @@ definition must pass. $\blacksquare$
 5. What is a diffeomorphism's differential at each point?
 
 *Answers:* **1.** An isomorphism df_p makes f a local diffeomorphism at p (Theorem 4.1). **2.** The Euclidean inverse function theorem; the chart transport isomorphism of Theorem 2.1. **3.** It is the identity on the tangent space. **4.** It is F applied to an open subset of its domain, and F is a homeomorphism there. **5.** An isomorphism: the chain rule on f composed with its inverse gives the identity matrices.
-
-
 
 :::
 ## 5. Problems
@@ -21873,7 +21785,6 @@ coefficients are unique at every point, so there is nothing to check). Write
 $\Omega^k(U)$ for the vector space of smooth $k$-form fields on $U$, and
 $\Omega^0(U) = C^\infty(U)$.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -21884,8 +21795,6 @@ $\Omega^0(U) = C^\infty(U)$.
 5. What is the wedge of two fields?
 
 *Answers:* **1.** The determinant of the matrix of their I-indexed coordinates. **2.** When j occurs in I (a repeated row). **3.** The sorting sign times dx of the merged increasing sequence (Lemma 1.1). **4.** Evaluation on increasing tuples extracts unique coefficients (Proposition 1.2). **5.** Pairwise coefficient products times the basis wedges.
-
-
 
 :::
 **Ponder (invent the derivative of forms).** On functions, the derivative $df$ is Stage J's differential. Attempt to invent $d$ on 1-forms: what should $d(f \, dx)$ be, if the rule "differentiate the coefficient, wedge with the differential" and the product rule $d(fg) = f \, dg + g \, df$ are your only guides?
@@ -21994,7 +21903,6 @@ $$
 
 and summing gives $(-1)^k\, \omega \wedge d\eta$. $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -22005,8 +21913,6 @@ and summing gives $(-1)^k\, \omega \wedge d\eta$. $\blacksquare$
 5. What is d of (a dx^I)?
 
 *Answers:* **1.** 2xy dx plus x squared dy. **2.** Mixed partials agree, and the antisymmetric pairing cancels the terms (Theorem 2.2, Clairaut). **3.** d of a wedge = d of the first wedge the second, plus minus one to the degree of the first, times the first wedge d of the second (Theorem 2.3). **4.** The dy-wedge-dx term and the dx-wedge-dy term cancel by antisymmetry. **5.** Sum over j of the j-th partial times dx^j wedge dx^I.
-
-
 
 :::
 ## 3. Pullbacks and Coordinate Independence
@@ -22101,7 +22007,6 @@ $\omega = \sum_i (-1)^{i-1} F_i\, dx^1 \wedge \cdots \widehat{dx^i} \cdots
 \wedge dx^n$, it yields $(\operatorname{div} F)\, dx^1 \wedge \cdots \wedge
 dx^n$, a computation included as a self-test.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -22112,8 +22017,6 @@ dx^n$, a computation included as a self-test.
 5. What is the pullback of (g times omega)?
 
 *Answers:* **1.** The pulled-back coefficient times the wedge of the pulled-back differentials. **2.** d squared equals zero on functions (Theorem 2.2). **3.** The chain rule (Theorem 3.1's first sum). **4.** The chart-wise d satisfies the compatibility condition because d commutes with transitions (Theorem 3.2). **5.** (g composed with f) times the pullback of omega.
-
-
 
 :::
 ## 4. Problems
@@ -22267,7 +22170,6 @@ apply verbatim, since the chain rule underlies them and extends to the
 boundary (both the representation and its extension restrict to the same
 map on the half-space part).
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -22278,8 +22180,6 @@ map on the half-space part).
 5. Which deep theorem would make the boundary clause automatic?
 
 *Answers:* **1.** The set of points with nonnegative last coordinate; the hyperplane where it is zero. **2.** Extendable to a smooth map on an open subset of the full space. **3.** Transitions carry the boundary hyperplane into itself. **4.** An (n minus 1)-dimensional manifold with the restricted charts. **5.** Invariance of domain (algebraic topology; outside this course).
-
-
 
 :::
 ## 2. Orientation
@@ -22357,7 +22257,6 @@ differ by a positive factor, 1B), and the boundary basis is positively
 oriented with respect to one outward vector iff with respect to the other.
 $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -22368,8 +22267,6 @@ $\blacksquare$
 5. Why is it independent of the chosen outward vector?
 
 *Answers:* **1.** One of the two classes of bases under positive-determinant equivalence. **2.** Every transition has positive Jacobian determinant. **3.** Those mapping to negative last coordinate in one (hence any, Lemma 2.1) chart. **4.** The outward vector followed by the boundary basis is positively oriented in the ambient tangent space. **5.** The change-of-basis between two outward vectors is triangular with positive determinant (Lemma 2.2).
-
-
 
 :::
 **Ponder (attempt the coordinate change).** Attempt to integrate the 2-form $dx \wedge dy$ over a region and then over the same region read through the map $(x, y) \mapsto (2x, 3y)$. What must happen to the form for the integral to be invariant, and what object computes the correction?
@@ -22462,7 +22359,6 @@ the rearrangement being legitimate because locally only finitely many
 terms are nonzero (local finiteness), so all sums are finite over the
 support of $\omega$. $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -22473,8 +22369,6 @@ support of $\omega$. $\blacksquare$
 5. Which three analysis facts are declared for integration?
 
 *Answers:* **1.** The support is compact inside one positively oriented chart domain. **2.** The change-of-variables formula with positive Jacobian (Proposition 3.1). **3.** A locally finite smooth family between zero and one, supports in chart domains, summing to one. **4.** Refine both partitions through the pairwise products and apply Proposition 3.1 (Proposition 3.2). **5.** Fubini; the change-of-variables formula; existence of smooth partitions of unity.
-
-
 
 :::
 ## 4. The Local Stokes Theorem
@@ -22573,7 +22467,6 @@ minus sign ($\int \partial_n a = -a(\cdot, 0)$), and the boundary
 orientation's $(-1)^n$. They combine to match exactly; a proof of Stokes
 whose signs "come out right" without this audit is not a proof.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -22584,8 +22477,6 @@ whose signs "come out right" without this audit is not a proof.
 5. How many terms survive for a single basis summand?
 
 *Answers:* **1.** The integral of the derivative over the half-space equals the integral of the form over its boundary (Theorem 4.1). **2.** A missing index other than the last: the compactly supported derivative integrates to zero over the whole line. **3.** The insertion sign; the fundamental theorem's minus; the boundary orientation's sign. **4.** Fubini reduces the integral to the last-coordinate antiderivative evaluated at the boundary. **5.** Exactly one: the term whose missing index is the last coordinate.
-
-
 
 :::
 ## 5. The Generalised Stokes Theorem
@@ -22649,7 +22540,6 @@ sense of 3A), then $\int_M d\omega = 0$ for every $(n-1)$-form $\omega$.
 **Proof.** $\partial M = \emptyset$ and the boundary integral is zero by
 definition. $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -22660,8 +22550,6 @@ definition. $\blacksquare$
 5. Why is the boundary orientation convention essential to the assembly?
 
 *Answers:* **1.** The integral of the derivative over M equals the integral of the form over the boundary (Theorem 5.1). **2.** The form is the sum of the cut-off pieces; apply the local statement to each and sum. **3.** Their supports miss the boundary hyperplane, so the trace vanishes. **4.** A compact oriented manifold without boundary has zero integral of every exact top form. **5.** The local statement uses the half-space convention; Section 2 defines the boundary orientation as its transport, so the signs agree.
-
-
 
 :::
 ## 6. The Classical Theorems as Coordinates of Stokes
@@ -22708,7 +22596,6 @@ orientation normal. $\blacksquare$
 
 One theorem, four costumes.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -22719,8 +22606,6 @@ One theorem, four costumes.
 5. Which corollary covers the boundaryless case?
 
 *Answers:* **1.** The fundamental theorem of calculus. **2.** The difference of the partials, times the area form. **3.** The divergence, times the volume form. **4.** The surface integral of the curl against the circulation of the boundary. **5.** Corollary 5.2.
-
-
 
 :::
 ## 7. Problems
@@ -24346,7 +24231,7 @@ URL: https://mathematics.wyattau.com/17-core-course/
 import CountUp from '../../../components/CountUp';
 import FadeReveal from '../../../components/FadeReveal';
 
-{/* Breadcrumb Schema for SEO */}
+{/*Breadcrumb Schema for SEO*/}
 <script
   type="application/ld+json"
   dangerouslySetInnerHTML={{
@@ -24625,8 +24510,6 @@ The reference tracks in the sidebar remain the encyclopaedia; this course is
 the path through it.
 {/* COURSE-MAP:END */}
 
-
-
 <FadeReveal>
 
 ## The Mastery Methodology
@@ -24711,8 +24594,6 @@ is a documented reality.
 
 Levels 4–5 are under construction. The dependency graph above shows the
 planned structure.
-
-
 
 </FadeReveal>
 
@@ -27603,7 +27484,6 @@ Section 4; 5: Section 5).
 5. State the units theorem for $\mathbb{Z}/p$ and Fermat's little
    theorem.
 
-
 <details class="wn-spoiler">
 <summary>Gate answers</summary>
 <div class="wn-spoiler-body">
@@ -28425,7 +28305,6 @@ Sections 4 and 5; 5: Section 6).
 5. State the axiom of choice, Zorn's lemma, and which theorem proves
    which.
 
-
 <details class="wn-spoiler">
 <summary>Gate answers</summary>
 <div class="wn-spoiler-body">
@@ -28868,7 +28747,6 @@ factorizations.
 </details>
 
 :::
-
 
 ## Problems
 
@@ -34228,7 +34106,7 @@ Linear algebra studies vector spaces and linear maps between them. A vector spac
 URL: https://mathematics.wyattau.com/2-linear-algebra/
 
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -38881,7 +38759,7 @@ and [Riemann Integration](/3-real-analysis/6_riemann-integration/).
    increasing, and deduce that a function with $f' = 0$ everywhere is constant.
 4. (Taylor.) Show that $\sin x = x - x^3/6 + o(x^4)$ and use it to compute
    $\lim_{x \to 0} \frac{\sin x - x}{x^3}$.
-5. (Darboux.) Show that $f'(x) = 2x \sin(1/x) - \cos(1/x)$ for $x 
+5. (Darboux.) Show that $f'(x) = 2x \sin(1/x) - \cos(1/x)$ for $x
 e 0$,
    $f'(0) = 0$ has the intermediate value property but is discontinuous at $0$.
 
@@ -39032,7 +38910,7 @@ Real analysis is where calculus gets rigorous, every epsilon, every delta, every
 URL: https://mathematics.wyattau.com/3-real-analysis/
 
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -41310,7 +41188,6 @@ URL: https://mathematics.wyattau.com/3-real-analysis/1_the-real-number-system/
 }
 </script>
 
-
 ## Recall prompts
 
 Attempt these from memory *before* reading.
@@ -42108,7 +41985,7 @@ Multivariable calculus extends single-variable calculus to functions of several 
 URL: https://mathematics.wyattau.com/4-multivariable-calculus/
 
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -44577,7 +44454,7 @@ Therefore $\phi(x,y,z) = x^2 y + xz^2 + y^2 z + C$. $\blacksquare$
   field has continuous partial derivatives on the region (including interior). If there are
   singularities inside the region, the theorems do not apply directly; the singularity must be
   handled separately.
-- ** connected domains.** The condition $\nabla \times \mathbf{F} = \mathbf{0}$ guarantees that
+- **connected domains.** The condition $\nabla \times \mathbf{F} = \mathbf{0}$ guarantees that
   $\mathbf{F}$ is conservative only on a connected domain. For example,
   $\mathbf{F} = \frac{(-y, x)}{x^2 + y^2}$ has zero curl on $\mathbb{R}^2 \setminus \\{(0,0)\\}$ but
   is not conservative there (the domain is not connected).
@@ -45491,7 +45368,7 @@ $\sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6}$. $\blacksquare$
 URL: https://mathematics.wyattau.com/5-ordinary-differential-equations/
 
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -50567,7 +50444,7 @@ Complex analysis studies functions of complex numbers, and the surprise is how m
 URL: https://mathematics.wyattau.com/6-complex-analysis/
 
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -52270,7 +52147,6 @@ Squares mod 4 are 0 and 1, so a sum of two squares is $0, 1$ or $2 \pmod 4$; nev
 
 Residue classes are preserved by polynomial evaluation: if $a \equiv b \pmod n$ then $f(a) \equiv f(b) \pmod n$ for any integer polynomial $f$. Verify for $f(x) = x^2 + x + 1$ with $a = 2$, $b = 5$, $n = 3$ before using it in proofs.
 
-
 $$
 a \equiv b \pmod n, \quad c \equiv d \pmod n \Longrightarrow ac \equiv bd \pmod n
 $$
@@ -52403,7 +52279,6 @@ identity $p_3 q_2 - p_2 q_3 = (-1)^3$.
 - [Pell's Equation and Sums of Squares](/7-number-theory/9_sums-of-squares-and-pells-equation/)
 - [The Distribution of Primes](/7-number-theory/10_distribution-of-primes/)
 - [Primitive Roots and Discrete Logarithms](/7-number-theory/7_primitive-roots-and-discrete-logarithms/)
-
 
 $$
 \left| \alpha - \frac{p_k}{q_k} \right| < \frac{1}{q_k q_{k+1}} \leq \frac{1}{q_k^2}
@@ -52609,7 +52484,6 @@ the $s \to 1$ edge of that analytic theory.
 
 Estimate $\pi(10^8)$ using $x/\ln x$ and $\mathrm{Li}(x)$: $10^8/\ln 10^8 \approx 5{,}428{,}681$ against the true $\pi(10^8) = 5{,}761{,}455$; $\mathrm{Li}(10^8) \approx 5{,}762{,}209$ is dramatically closer. Comment on why $\mathrm{Li}$ stays closer for every measurable $x$.
 
-
 $$
 \pi(x) \approx \frac{x}{\ln x - 1}
 $$
@@ -52755,7 +52629,7 @@ arithmetic stand.
 
 > **Exercise 0.4.** Prove the division algorithm for $b < 0$ by reducing to the case $b > 0$.
 > What changes in the inequality $0 \leq r < |b|$?
-
+>
 > **Exercise 0.5.** Show that for any integer $a$, $a^2 - a$ is divisible by 3.
 > *Hint:* $a \equiv 0, 1, \text{ or } 2 \pmod 3$; but you can also prove it by factoring
 > $a^2 - a = a(a - 1)$ and checking two consecutive integers.
@@ -52807,7 +52681,7 @@ a gcd; it proves a structural theorem about the integers.
 > **Exercise 0.6.** Find $\gcd(12, 42)$ and Bézout coefficients. Then find *all* solutions to
 > $12x + 42y = 6$.
 > *Answer:* $\gcd = 6$; $12(-3) + 42(1) = 6$; all solutions are $x = -3 + 7t$, $y = 1 - 2t$.
-
+>
 > **Exercise 0.7.** Show that $\gcd(a, b) = \gcd(a, b - a) = \gcd(a, a + b)$.
 > *Why this matters:* this is the mathematical basis of the subtraction-based Euclidean algorithm
 > that Euclid actually wrote down (Elements, Book VII, Propositions 1–2).
@@ -53291,7 +53165,6 @@ congruence.
 
 Solve $x \equiv 1 \pmod 6$, $x \equiv 7 \pmod{10}$: $\gcd(6, 10) = 2$ and $1 \equiv 7 \equiv 1 \pmod 2$, so solutions exist. Combine into $x \equiv 7 \pmod{\mathrm{lcm}(6,10) = 30}$, i.e. $x = 7, 37, \ldots$
 
-
 $$
 x = a_1 M_1 y_1 + a_2 M_2 y_2, \qquad M_i = M/m_i, \quad M = m_1 m_2
 $$
@@ -53422,7 +53295,6 @@ using $c_1^a = g^{ka} = A^k$. Security rests on the Diffie–Hellman problem.
 - [Primitive Roots and Discrete Logarithms](/7-number-theory/7_primitive-roots-and-discrete-logarithms/)
 - [Linear Congruences and the Chinese Remainder Theorem](/7-number-theory/5_linear-congruences-and-the-chinese-remainder-theorem/)
 
-
 $$
 m^{ed} \equiv m \pmod n \quad \text{whenever } ed \equiv 1 \pmod{\varphi(n)}
 $$
@@ -53530,7 +53402,7 @@ is a prime not in the list; contradiction. $\blacksquare$
 
 Note the proof gives **no efficient method** for producing new primes: $p_1 \cdots p_k + 1$ need
 not be prime (the products are called *Euclid numbers*; $2 \cdot 3 \cdot 5 \cdot 7 \cdot 11 \cdot 13
-+ 1 = 30031 = 59 \times 509$ is composite).
+- 1 = 30031 = 59 \times 509$ is composite).
 
 ### 2.3 The Fundamental Theorem of Arithmetic
 
@@ -53719,7 +53591,6 @@ $\gcd(k, p-1) = 1$.
 
 Solve $3^x \equiv 5 \pmod 7$ using index tables base 3: $\operatorname{ind}_3(5) = 5$ and $\operatorname{ind}_3(3) = 1$, so $x \equiv 5 \pmod 6$; the linear-congruence method from the CRT page.
 
-
 $$
 \operatorname{ind}_g(ab) \equiv \operatorname{ind}_g(a) + \operatorname{ind}_g(b)
 \pmod{\varphi(n)}
@@ -53728,7 +53599,6 @@ $$
 Index arithmetic converts multiplication problems into linear congruences. To compute
 $3^{17} \pmod{7}$ when 3 has order 6: reduce the exponent 17 modulo 6 to 5, and read off
 $3^5 \equiv 5 \pmod 7$ from the power table. State the order reduction step explicitly.
-
 
 $$
 \operatorname{ind}_g(ab) \equiv \operatorname{ind}_g(a) + \operatorname{ind}_g(b)
@@ -53844,7 +53714,6 @@ Euler: $(-1)^{(p-1)/2} = 1$ iff $p \equiv 1 \pmod 4$.
 
 Mod 11, the QRs are $\{1, 3, 4, 5, 9\}$; exactly $(11-1)/2 = 5$ classes. Verify by squaring $1, \ldots, 10$ and note the symmetry $x$ and $11 - x$ share a square.
 
-
 $$
 \left(\frac{a}{p}\right) \equiv a^{(p-1)/2} \pmod p
 $$
@@ -53852,7 +53721,6 @@ $$
 Euler's criterion doubles as a computation recipe: exponentiate and read the sign. For
 $p = 23$, $a = 5$: $5^{11} \equiv -1 \pmod{23}$, so 5 is a non-residue and $x^2 \equiv 5$ has
 no solution. Pair this with reciprocity for a two-mark derivation.
-
 
 $$
 \left(\frac{a}{p}\right) \equiv a^{(p-1)/2} \pmod p
@@ -53976,7 +53844,6 @@ the form $4^a(8b + 7)$.
 - [Congruences](/7-number-theory/3_congruences/)
 - [Quadratic Residues](/7-number-theory/8_quadratic-residues/)
 - [The Distribution of Primes](/7-number-theory/10_distribution-of-primes/)
-
 
 $$
 x_k + y_k \sqrt{D} = (x_1 + y_1 \sqrt{D})^k
@@ -54524,7 +54391,6 @@ only provides evidence against $H_0$; absence of evidence is not evidence of abs
 distinction is critical in scientific Reasoning.
 :::
 
-
 ## Counterexamples worth knowing by name
 
 <div class="table-wrap">
@@ -54676,7 +54542,7 @@ Probability theory provides the mathematical framework for quantifying uncertain
 URL: https://mathematics.wyattau.com/8-probability-and-statistics/
 
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -55004,7 +54870,7 @@ Theory](/10-measure-theory/3_lebesgue-outer-measure-and-caratheodory-extension/)
    of a sum of independent variables.
 3. (Probability.) Show that the bivariate normal with correlation $
 ho$ has
-   conditional mean $\mu_Y + 
+   conditional mean $\mu_Y +
 ho rac{\sigma_Y}{\sigma_X}(x - \mu_X)$, and
    explain why this is the regression line.
 4. (Limit theorems.) Use the CLT and the delta method to find the asymptotic
@@ -55213,7 +55079,7 @@ e^{-it\sqrt{n}\mu/\sigma}.
 $$
 
 Expanding around zero, $\varphi_X(s) = 1 + i\mu s - \frac{(\sigma^2+\mu^2)s^2}{2}
-+ o(s^2)$, so with $s = t/(\sigma\sqrt n)$,
+- o(s^2)$, so with $s = t/(\sigma\sqrt n)$,
 
 $$
 \varphi_n(t) = \left[1 + \frac{i\mu t}{\sigma\sqrt n} -
@@ -58780,7 +58646,6 @@ $t_{0.05, 24} = 1.711$. Since $1.875 > 1.711$, reject $H_0$ at the 5% level.
 
 $\blacksquare$
 
-
 ```mermaid
 flowchart TD
     A[5_Transformations And Convolutions] --> B[Key Definitions]
@@ -60323,7 +60188,7 @@ The pasting lemma requires that the two pieces agree on their intersection and t
 URL: https://mathematics.wyattau.com/9-topology/
 
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -62968,7 +62833,6 @@ graph TD
     C --> D[Integration]
 ```
 
-
 **Binomial**: An algebraic expression with two terms, such as (a + b). The binomial theorem provides a formula for expanding (a + b)ⁿ.
 
 **Completing the Square**: A method for solving quadratic equations by rewriting ax² + bx + c in the form a(x - h)² + k. Used to derive the quadratic formula.
@@ -63580,7 +63444,6 @@ written to be skimmed by confident readers: take the self-test at the end, and
 only study the sections whose answers surprise you.
 :::
 
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -64152,7 +64015,6 @@ written to be skimmed by confident readers: take the self-test at the end, and
 only study the sections whose answers surprise you.
 :::
 
-
 ## Mathematics
 
 Welcome to the mathematics notes. These notes cover proof-based undergraduate mathematics, from foundational algebraic structures to advanced analysis and geometry.
@@ -64267,7 +64129,7 @@ The proof techniques themselves are not arbitrary logical exercises. Direct proo
 URL: https://mathematics.wyattau.com/overview/
 
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -65859,7 +65721,7 @@ uncountable (the Cantor set).
 URL: https://mathematics.wyattau.com/demos/
 
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 
 This section covers essential mathematical techniques and theories. If index feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
@@ -66366,8 +66228,7 @@ URL: https://mathematics.wyattau.com/diagnostics/diag-linear-algebra/
 URL: https://mathematics.wyattau.com/diagnostics/
 
 sources:
-  - text: Spivak - Calculus
-
+- text: Spivak - Calculus
 
 # Diagnostics
 
@@ -66440,9 +66301,7 @@ Hub](/hub/), which also carries the prerequisite map and the rigour ladder.
 URL: https://mathematics.wyattau.com/zh/
 
 sources:
-  - text: Spivak - Calculus
-
-
+- text: Spivak - Calculus
 
 ## 数学学习笔记
 
@@ -66480,22 +66339,22 @@ sources:
 
 ---
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 *此页面为中文版本。部分内容可能尚未完全翻译。*
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 ## Cross-References
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 - **[Abstract Algebra](../abstract-algebra)**: 群、环和域是现代数学许多分支的代数基础。
 sources:
   - text: Spivak - Calculus
@@ -66507,25 +66366,25 @@ sources:
   - text: Spivak - Calculus
 
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 ## Common Mistakes
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 **Assuming English and Chinese mathematical terminology correspond 1:1:** While most concepts translate directly, some terms differ in scope. For example, "代数" in Chinese can mean both "algebra" (the field) and "algebra" (a structure with operations). Always verify which meaning is intended in context.
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 **Confusing simplified and traditional character forms in mathematical notation:** Some LaTeX commands render differently depending on the font configuration. When mixing Chinese text with mathematical formulas, ensure the encoding is consistent (UTF-8) and test the output in the browser rather than assuming terminal rendering matches.
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus
 **Neglecting that mathematical proofs are language-independent:** The logical structure of a proof does not change with translation. However, cultural conventions in mathematical writing differ, Chinese mathematical texts often provide more intermediate steps. Adapt your reading strategy to the style rather than assuming the proof structure differs.
 sources:
-  - text: Spivak - Calculus
+- text: Spivak - Calculus

@@ -267,4 +267,3 @@ on its decimals. $\blacksquare$
   arithmetic cosmology scales up.
 - **[O4: Open Problems](/course/o4-open-problems/)**: dark energy,
   dark matter, and the Hubble tension.
-

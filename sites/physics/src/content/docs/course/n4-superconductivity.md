@@ -282,4 +282,3 @@ course balancing a paperweight. $\blacksquare$
   supercurrents expel and sustain.
 - **[Stage O: The Research Frontier](/hub/)**: the room-temperature
   prize and the theory still owed.
-

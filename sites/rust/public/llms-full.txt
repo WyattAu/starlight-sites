@@ -14059,11 +14059,6 @@ For most applications, no. Safe Rust provides everything you need. Unsafe Rust i
 ## Index
 URL: https://rust.wyattau.com/
 
-sources:
-  - text: Standard textbook reference
-
-
-
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
 Rust is a programming language with a rich type system and ecosystem. Work through the Rust sections in order, starting with Cargo Ecosystem and Concurrency and building toward Cargo Ecosystem, Concurrency, Error Handling, Fundamentals, Ownership Borrowing, Structs Enums and Traits Generics, then check yourself with the practice problems for each topic.

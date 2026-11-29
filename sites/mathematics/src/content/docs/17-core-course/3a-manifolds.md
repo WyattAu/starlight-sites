@@ -177,7 +177,6 @@ on arbitrarily small neighbourhoods of $a$: restricting the domain to a
 smaller open set changes nothing at interior points. Both directions are
 this one remark. $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -188,8 +187,6 @@ this one remark. $\blacksquare$
 5. Which functions were proved smooth with no calculus input?
 
 *Answers:* **1.** The unique linear $L$ with $\|f(a+h) - f(a) - Lh\| = o(\|h\|)$. **2.** Yes, when the derivative exists: the entries are the partials (Proposition 1.1). **3.** No: the Caution's counterexample has every directional derivative and no derivative. **4.** $h(a)\, g'(a) + g(a)\, h'(a)$ (Proposition 1.2). **5.** Polynomials and rational functions on their domains (Corollary 1.3).
-
-
 
 :::
 ## 2. Topological Manifolds
@@ -260,7 +257,6 @@ open $U$ agree), so $\varphi(W)$ is open in $\varphi(U)$, hence open in
 $\mathbb{R}^n$, and $\varphi|_W: W \to \varphi(W)$ is a homeomorphism:
 charts cover $W$. $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -271,8 +267,6 @@ charts cover $W$. $\blacksquare$
 5. Why is $\mathbb{R}^n$ second countable?
 
 *Answers:* **1.** Hausdorff; second countable; locally Euclidean of dimension $n$. **2.** A base is opens whose unions give all opens; second countable means a countable base. **3.** It is not Hausdorff: the two origins cannot be separated. **4.** Yes, with the restricted charts (Proposition 2.2). **5.** Balls with rational centres and rational radii (Proposition 2.1).
-
-
 
 :::
 **Ponder (attempt the atlas on the sphere).** Attempt to cover the whole sphere with a single chart (one bijection from the sphere to an open piece of the plane). Where does the attempt fail, and what does the failure force?
@@ -400,7 +394,6 @@ smooth structure; charts of the maximal atlas are **admissible**. A subset
 is open in the manifold exactly when it is open in the underlying topology:
 the smooth structure adds no topology.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -411,8 +404,6 @@ the smooth structure adds no topology.
 5. What repairs transitivity, and how does Theorem 3.2 use it?
 
 *Answers:* **1.** A homeomorphism onto an open subset of $\mathbb{R}^n$; an atlas is charts covering $M$. **2.** $\psi \circ \varphi^{-1}$ on $\varphi(U \cap V)$. **3.** Both transition directions are smooth. **4.** No: the $\theta(t) = t + \frac{1}{4}|t-1|^3$ counterexample is compatible with $\psi$ but not with $\varphi$. **5.** Compatibility through a common covering atlas, applied locally (Proposition 3.1); that is what makes $\operatorname{Max}(\mathcal{A})$ consistent and unique (Theorem 3.2).
-
-
 
 :::
 ## 4. Examples
@@ -515,7 +506,6 @@ pairing lemma (Lemma 1.4) applied to the two smooth transition maps. So the
 product charts form a smooth atlas, and Theorem 3.2 extends it.
 $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -526,8 +516,6 @@ $\blacksquare$
 5. What did the sphere construction not need?
 
 *Answers:* **1.** $\psi_N(y) = (2y/(\|y\|^2+1),\ (\|y\|^2-1)/(\|y\|^2+1))$. **2.** $y \mapsto y/\|y\|^2$ on $\mathbb{R}^n \setminus \{0\}$. **3.** It is a subspace of $\mathbb{R}^{n+1}$ (Proposition 2.1). **4.** Product charts form a smooth atlas (Theorem 4.1); dimension $m + n$. **5.** No trigonometry: only rational functions and algebra.
-
-
 
 :::
 ## 5. Smooth Maps Between Manifolds
@@ -649,7 +637,6 @@ This is why the definition of a manifold fixes one dimension $n$ per
 component and never needs to defend it: the inverse function theorem plus
 rank–nullity make the dimension unforgeable.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -660,8 +647,6 @@ rank–nullity make the dimension unforgeable.
 5. Why is dimension a diffeomorphism invariant?
 
 *Answers:* **1.** Some chart at $p$ carries inside a chart at $f(p)$ with a smooth chart representation. **2.** Two lines: factor $f$ as $\psi^{-1}$ after representation after $\varphi$ on the chart domain (Proposition 5.1). **3.** Continuity lets domains shrink; transitions are smooth; the chain rule finishes (Proposition 5.2). **4.** A smooth bijection with smooth inverse. **5.** The chain rule gives $BA = I_n$ and $AB = I_m$; rank–nullity forces $n = m$ (Theorem 5.4).
-
-
 
 :::
 ## 6. Problems

@@ -258,4 +258,3 @@ equilibrium as the slope's equalization. $\blacksquare$
   Planck counting the slope generalizes.
 - **[M3: Partition Functions](/course/m3-partition-functions/)**: the
   counting machine that computes $S(E)$ in one integral.
-

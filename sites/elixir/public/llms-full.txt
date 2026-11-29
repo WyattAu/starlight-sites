@@ -6041,11 +6041,6 @@ Use Mix releases for deployment. `mix release` builds a self-contained release w
 ## Index
 URL: https://elixir.wyattau.com/
 
-sources:
-  - text: Standard textbook reference
-
-
-
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
 Elixir is a programming language with a rich type system and ecosystem. Work through the Elixir sections in order, starting with Advanced and Basics and building toward Advanced, Basics, Concurrency, Functions Modules and Intro, then check yourself with the practice problems for each topic.

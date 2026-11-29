@@ -271,4 +271,3 @@ sight. $\blacksquare$
   resolution law that gives electron microscopes their edge.
 - **[K4: The Schrödinger Equation](/course/k4-the-schrodinger-equation/)**:
   the wave equation these amplitudes obey.
-

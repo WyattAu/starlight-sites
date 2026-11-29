@@ -293,4 +293,3 @@ carried since Rubin's plots went on the wall. $\blacksquare$
   the amplitudes, the uncertainty, and the measurement question.
 - **[L4: The Standard Model](/course/l4-particles-and-the-standard-model/)**:
   the $5\%$ the inventory covers.
-

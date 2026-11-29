@@ -11,7 +11,7 @@ tags:
 description: "Study notes for Hamiltonian Mechanics: Advanced Topics with worked examples, practice problems, and key concepts for exam preparation."
 ---
 sources:
-  - text: "Halliday, D., Resnick, R., & Walker, J. (2013). Fundamentals of Physics (10th ed.). Wiley."
+- text: "Halliday, D., Resnick, R., & Walker, J. (2013). Fundamentals of Physics (10th ed.). Wiley."
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -292,4 +292,3 @@ Hamiltonian mechanics reformulates Newton's laws in terms of energy rather than 
 </details>
 
 :::
-

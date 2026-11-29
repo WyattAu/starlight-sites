@@ -289,4 +289,3 @@ the number to five significant figures. $\blacksquare$
   the cone Bell's correlations respect.
 - **[L3: Nuclei](/course/l3-nuclei-binding-decay-and-half-lives/)**:
   the decay law tunnelling explains.
-

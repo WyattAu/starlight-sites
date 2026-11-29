@@ -1526,7 +1526,6 @@ If you get this wrong, revise: [Information Asymmetry](#information-asymmetry)
 
 underlying theory, practical implementation, and key applications.
 
-
 **Key concepts include:**
 
 - core concepts and terminology
@@ -1534,7 +1533,6 @@ underlying theory, practical implementation, and key applications.
 - practical implementation
 - security and ethical considerations
 - applications in the real world
-
 
 ## Worked Examples
 

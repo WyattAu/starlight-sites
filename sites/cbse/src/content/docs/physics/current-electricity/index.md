@@ -1,14 +1,9 @@
 ---
 
-sources:
-  - text: Standard textbook reference
-
 date: 2026-07-23T21:57:32+01:00
 title: "Current Electricity"
 description: "This section covers current electricity concepts, definitions, and applications with worked examples and practice problems."
 ---
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">

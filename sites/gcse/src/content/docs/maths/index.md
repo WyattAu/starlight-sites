@@ -1,8 +1,5 @@
 ---
 
-sources:
-  - text: Standard textbook reference
-
 title: "GCSE Maths"
 description: "This section covers gcse maths concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-04-14
@@ -12,8 +9,6 @@ tags:
 categories:
   - gcse-maths
 ---
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -162,6 +157,5 @@ Each page in this section includes:
 - **Elaboration**: Explain concepts in your own words
 
 ## Exam Preparation
-
 
 Practice interactively: [Interactive Maths Practice](/maths-practice-interactive/).

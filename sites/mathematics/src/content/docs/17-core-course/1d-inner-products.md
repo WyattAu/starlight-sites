@@ -138,7 +138,6 @@ as a quadratic in $t$; nonnegativity forces a nonpositive discriminant.
 **5.** The inner product: $2\langle u, v \rangle = \|u+v\|^2 - \|u\|^2 -
 \|v\|^2$.
 
-
 :::
 **Ponder (invent the projection subtractions).** Given two independent vectors $v, w$, attempt to invent a modified $w'$ that is orthogonal to $v$ while still spanning (with $v$) the same plane. What combination of $v$ and $w$ works, and what must you divide by?
 
@@ -239,7 +238,6 @@ the same successive spans. **4.** Otherwise $w_i$ would lie in the previous
 span, contradicting independence. **5.** The inner products $\langle v, e_i
 \rangle$ (Theorem 2.5).
 
-
 :::
 ## 3. Orthogonal Complements and Projection
 
@@ -298,7 +296,6 @@ decomposition (Theorem 3.1). **3.** The unique $W$-component of $v$.
 **4.** Pythagoras (Lemma 2.1) on the split $v - w = (v - p_W) + (p_W - w)$.
 **5.** Exactly when $w = p_W(v)$ (the second Pythagoras summand vanishes).
 
-
 :::
 ## 4. Adjoints
 
@@ -351,7 +348,6 @@ matrix (Theorem 4.1). **3.** $T^* = T$. **4.** If two adjoints differed,
 their difference applied to some $v$ would be a nonzero vector orthogonal
 to every vector, including itself: norm zero, contradiction. **5.** Not in
 arbitrary bases; only in orthonormal ones (Proposition 4.2).
-
 
 :::
 ## 5. The Spectral Theorem
@@ -450,7 +446,6 @@ for $x \in E_\lambda$, $y \perp E_\lambda$. **4.** It makes the
 characteristic polynomial split (via the declared fundamental theorem of
 algebra) while Lemma 5.1 pulls the eigenvalues back to the reals. **5.** $A
 = Q D Q^T$ with $Q$ orthogonal, $D$ real diagonal (Corollary 5.3).
-
 
 :::
 ## 6. Problems

@@ -1,14 +1,9 @@
 ---
 
-sources:
-  - text: Standard textbook reference
 title: "Fundamentals"
 description: "This section provides study materials and resources for fundamentals. Work through the Python sections in order, starting with Advanced Topics and Async and building toward Advanced Topics, Async, Best Practices, Data Structures, Fundamentals, Object Oriented and Standard Library, then check yourself with the practice problems for each topic."
 date: 2026-01-01T00:00:00Z
 ---
-sources:
-  - text: Standard textbook reference
-
 
 This section provides study materials and resources for fundamentals. Work through Fundamentals alongside the practice problems for Fundamentals, then let the diagnostic tests tell you whether it stuck.
 
@@ -35,7 +30,6 @@ This section provides study materials and resources for fundamentals. Work throu
 
 The Fundamentals section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 Use the cross-references to link related concepts across subjects where applicable.
-
 
 ## Overview
 

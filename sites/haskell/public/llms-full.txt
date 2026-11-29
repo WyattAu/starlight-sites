@@ -6360,7 +6360,6 @@ recursion as the loop, and higher-order functions from the ground up, and ends
 with a self-test so confident readers can skip by assessment.
 :::
 
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -6613,11 +6612,6 @@ If you want to learn pure functional programming concepts, Haskell is the best c
 ## Index
 URL: https://haskell.wyattau.com/
 
-sources:
-  - text: Standard textbook reference
-
-
-
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
 Haskell is a programming language with a rich type system and ecosystem. Work through the Haskell sections in order, starting with Advanced and Basics and building toward Advanced, Basics, Intro, Monads, Pattern Matching and Type Classes, then check yourself with the practice problems for each topic.
@@ -6714,7 +6708,6 @@ rebuilds expressions-versus-statements, types as contracts, immutability,
 recursion as the loop, and higher-order functions from the ground up, and ends
 with a self-test so confident readers can skip by assessment.
 :::
-
 
 ## Haskell
 

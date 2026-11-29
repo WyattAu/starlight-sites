@@ -1395,7 +1395,6 @@ During the fight-or-flight response, the adrenal medulla releases adrenaline, wh
 
 experimental evidence, and real-world applications.
 
-
 **Key concepts include:**
 
 - photosynthesis (light-dependent and independent)
@@ -1406,7 +1405,6 @@ experimental evidence, and real-world applications.
 
 Success requires the ability to recall specific factual content, apply knowledge to novel scenarios,
 and evaluate experimental evidence critically.
-
 
 ## Worked Examples
 

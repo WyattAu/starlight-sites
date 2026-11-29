@@ -90,7 +90,6 @@ apply verbatim, since the chain rule underlies them and extends to the
 boundary (both the representation and its extension restrict to the same
 map on the half-space part).
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -101,8 +100,6 @@ map on the half-space part).
 5. Which deep theorem would make the boundary clause automatic?
 
 *Answers:* **1.** The set of points with nonnegative last coordinate; the hyperplane where it is zero. **2.** Extendable to a smooth map on an open subset of the full space. **3.** Transitions carry the boundary hyperplane into itself. **4.** An (n minus 1)-dimensional manifold with the restricted charts. **5.** Invariance of domain (algebraic topology; outside this course).
-
-
 
 :::
 ## 2. Orientation
@@ -180,7 +177,6 @@ differ by a positive factor, 1B), and the boundary basis is positively
 oriented with respect to one outward vector iff with respect to the other.
 $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -191,8 +187,6 @@ $\blacksquare$
 5. Why is it independent of the chosen outward vector?
 
 *Answers:* **1.** One of the two classes of bases under positive-determinant equivalence. **2.** Every transition has positive Jacobian determinant. **3.** Those mapping to negative last coordinate in one (hence any, Lemma 2.1) chart. **4.** The outward vector followed by the boundary basis is positively oriented in the ambient tangent space. **5.** The change-of-basis between two outward vectors is triangular with positive determinant (Lemma 2.2).
-
-
 
 :::
 **Ponder (attempt the coordinate change).** Attempt to integrate the 2-form $dx \wedge dy$ over a region and then over the same region read through the map $(x, y) \mapsto (2x, 3y)$. What must happen to the form for the integral to be invariant, and what object computes the correction?
@@ -285,7 +279,6 @@ the rearrangement being legitimate because locally only finitely many
 terms are nonzero (local finiteness), so all sums are finite over the
 support of $\omega$. $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -296,8 +289,6 @@ support of $\omega$. $\blacksquare$
 5. Which three analysis facts are declared for integration?
 
 *Answers:* **1.** The support is compact inside one positively oriented chart domain. **2.** The change-of-variables formula with positive Jacobian (Proposition 3.1). **3.** A locally finite smooth family between zero and one, supports in chart domains, summing to one. **4.** Refine both partitions through the pairwise products and apply Proposition 3.1 (Proposition 3.2). **5.** Fubini; the change-of-variables formula; existence of smooth partitions of unity.
-
-
 
 :::
 ## 4. The Local Stokes Theorem
@@ -396,7 +387,6 @@ minus sign ($\int \partial_n a = -a(\cdot, 0)$), and the boundary
 orientation's $(-1)^n$. They combine to match exactly; a proof of Stokes
 whose signs "come out right" without this audit is not a proof.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -407,8 +397,6 @@ whose signs "come out right" without this audit is not a proof.
 5. How many terms survive for a single basis summand?
 
 *Answers:* **1.** The integral of the derivative over the half-space equals the integral of the form over its boundary (Theorem 4.1). **2.** A missing index other than the last: the compactly supported derivative integrates to zero over the whole line. **3.** The insertion sign; the fundamental theorem's minus; the boundary orientation's sign. **4.** Fubini reduces the integral to the last-coordinate antiderivative evaluated at the boundary. **5.** Exactly one: the term whose missing index is the last coordinate.
-
-
 
 :::
 ## 5. The Generalised Stokes Theorem
@@ -472,7 +460,6 @@ sense of 3A), then $\int_M d\omega = 0$ for every $(n-1)$-form $\omega$.
 **Proof.** $\partial M = \emptyset$ and the boundary integral is zero by
 definition. $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -483,8 +470,6 @@ definition. $\blacksquare$
 5. Why is the boundary orientation convention essential to the assembly?
 
 *Answers:* **1.** The integral of the derivative over M equals the integral of the form over the boundary (Theorem 5.1). **2.** The form is the sum of the cut-off pieces; apply the local statement to each and sum. **3.** Their supports miss the boundary hyperplane, so the trace vanishes. **4.** A compact oriented manifold without boundary has zero integral of every exact top form. **5.** The local statement uses the half-space convention; Section 2 defines the boundary orientation as its transport, so the signs agree.
-
-
 
 :::
 ## 6. The Classical Theorems as Coordinates of Stokes
@@ -531,7 +516,6 @@ orientation normal. $\blacksquare$
 
 One theorem, four costumes.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -542,8 +526,6 @@ One theorem, four costumes.
 5. Which corollary covers the boundaryless case?
 
 *Answers:* **1.** The fundamental theorem of calculus. **2.** The difference of the partials, times the area form. **3.** The divergence, times the volume form. **4.** The surface integral of the curl against the circulation of the boundary. **5.** Corollary 5.2.
-
-
 
 :::
 ## 7. Problems

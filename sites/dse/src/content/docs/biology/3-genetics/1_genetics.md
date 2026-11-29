@@ -1969,7 +1969,6 @@ PCR is a technique used to amplify a specific region of DNA in vitro (outside a 
 
 experimental evidence, and real-world applications.
 
-
 **Key concepts include:**
 
 - Mendelian inheritance
@@ -1980,7 +1979,6 @@ experimental evidence, and real-world applications.
 
 Success requires the ability to recall specific factual content, apply knowledge to novel scenarios,
 and evaluate experimental evidence critically.
-
 
 ## Worked Examples
 

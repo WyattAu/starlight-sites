@@ -1,8 +1,5 @@
 ---
 
-sources:
-  - text: Standard textbook reference
-
 title: "AP Statistics"
 description: "This section covers ap statistics concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-04-14
@@ -12,8 +9,6 @@ tags:
 categories:
   - ap-statistics
 ---
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">

@@ -261,4 +261,3 @@ one hundred sites. $\blacksquare$
   the temperature read from the counting's slope.
 - **[M4: Quantum Statistics](/course/m4-quantum-statistics/)**: the
   counting redone for indistinguishable particles.
-

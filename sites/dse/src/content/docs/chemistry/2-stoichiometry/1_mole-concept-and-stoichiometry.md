@@ -1080,7 +1080,6 @@ $\mathrm{C}_8\mathrm{H}_{16}\mathrm{O}_3$.
 
 including key reactions, underlying theories, and practical applications.
 
-
 **Key concepts include:**
 
 - key chemical principles and theories
@@ -1091,7 +1090,6 @@ including key reactions, underlying theories, and practical applications.
 
 Mastery of these concepts requires both theoretical understanding and the ability to apply knowledge
 to unfamiliar contexts, particularly in calculation and practical questions.
-
 
 ## Worked Examples
 

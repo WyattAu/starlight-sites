@@ -251,4 +251,3 @@ the experiment the Nobel committee cited when it gave Einstein the
   electron-volt as the native unit of $\phi$.
 - **[K3: Matter Waves](/course/k3-matter-waves-and-the-double-slit/)**:
   the reverse exchange: electrons behaving as waves.
-

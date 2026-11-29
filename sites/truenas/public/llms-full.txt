@@ -7776,11 +7776,6 @@ ZFS will automatically repair data during a resilver when you replace a failed d
 ## Index
 URL: https://truenas.wyattau.com/
 
-sources:
-  - text: Standard textbook reference
-
-
-
 ## What This Site Covers
 
 TrueNAS configuration and administration: ZFS pool management, dataset and zvol creation, SMB/NFS sharing, snapshots and replication, cloud sync, user management, and performance tuning. Covers both TrueNAS CORE (FreeBSD-based) and TrueNAS SCALE (Linux-based).

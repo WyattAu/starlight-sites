@@ -2388,9 +2388,6 @@ When working with imo preparation, follow a structured approach:
 ## Index
 URL: https://admissions.wyattau.com/
 
-sources:
-- text: Standard textbook reference
-
 ## What This Site Covers
 
 Comprehensive preparation for UK university admissions, including admissions test strategies (TMUA, MAT, ENGAA, NSAA), personal statement writing, Oxbridge interview technique, and application timeline management. Structured from foundational concepts through to exam-day tactics.

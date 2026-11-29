@@ -254,4 +254,3 @@ ordering, and the periodic table is the output. $\blacksquare$
   magnetic moments behind NMR's frequencies.
 - **[Stage N: Condensed Matter](/hub/)**: the statistics that build
   metals, magnets, and superfluids.
-

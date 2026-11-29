@@ -268,4 +268,3 @@ running since C2. $\blacksquare$
   strong overrules at femtometres.
 - **[Stage O: The Research Frontier](/hub/)**: the open questions the
   completed chart faces.
-

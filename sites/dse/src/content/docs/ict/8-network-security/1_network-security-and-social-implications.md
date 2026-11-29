@@ -970,7 +970,6 @@ The doctor could also face disciplinary action from the medical regulatory body.
 
 underlying theory, practical implementation, and key applications.
 
-
 **Key concepts include:**
 
 - Big O notation and complexity analysis
@@ -978,7 +977,6 @@ underlying theory, practical implementation, and key applications.
 - sorting algorithms (bubble, merge, quick)
 - graph algorithms (Dijkstra, BFS, DFS)
 - dynamic programming
-
 
 ## Worked Examples
 

@@ -262,4 +262,3 @@ emptiest thing in physics has a grip. $\blacksquare$
   the inventory as field content.
 - **[O4: Open Problems](/course/o4-open-problems/)**: the vacuum
   energy problem, where the counting overpredicts by $120$ orders.
-

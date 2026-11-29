@@ -1259,7 +1259,6 @@ Internet -- Modem -- Router -- Central Switch
 
 communications, including key principles and practical applications.
 
-
 **Key concepts include:**
 
 - core concepts and definitions
@@ -1267,7 +1266,6 @@ communications, including key principles and practical applications.
 - practical applications
 - common techniques and methods
 - evaluation and critical analysis
-
 
 ## Intuition
 

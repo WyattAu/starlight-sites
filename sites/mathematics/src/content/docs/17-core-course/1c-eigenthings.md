@@ -337,7 +337,6 @@ one-dimensional.
 where the induction hypothesis applies. **4.** $\chi_T(0) = (-1)^n \det T$.
 **5.** Degree $n$: its own characteristic polynomial.
 
-
 :::
 ## 6. Problems
 

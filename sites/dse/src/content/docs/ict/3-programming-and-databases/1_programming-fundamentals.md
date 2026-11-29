@@ -1252,7 +1252,6 @@ END
 
 theory, practical implementation, and key applications.
 
-
 **Key concepts include:**
 
 - Big O notation and complexity analysis
@@ -1260,7 +1259,6 @@ theory, practical implementation, and key applications.
 - sorting algorithms (bubble, merge, quick)
 - graph algorithms (Dijkstra, BFS, DFS)
 - dynamic programming
-
 
 ## Intuition
 

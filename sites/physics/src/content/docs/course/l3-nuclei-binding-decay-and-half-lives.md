@@ -260,4 +260,3 @@ remaining sample per $5730$ years. $\blacksquare$
   the nucleons' quantum states inside the well.
 - **[L4: The Standard Model](/course/l4-particles-and-the-standard-model/)**:
   the weak force's carrier, and the deeper inventory.
-

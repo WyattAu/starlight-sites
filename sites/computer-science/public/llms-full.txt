@@ -585,8 +585,8 @@ Algorithm design is the art of solving problems efficiently. Divide and conquer 
 URL: https://computer-science.wyattau.com/1-algorithms/complexity-theory/
 
 sources:
-  - text: "Cormen, T. H., Leiserson, C. E., Rivest, R. L., & Stein, C. (2022). Introduction to Algorithms (4th ed.). MIT Press."
-  - text: "Knuth, D. E. (1997). The Art of Computer Programming, Volumes 1-3. Addison-Wesley."
+- text: "Cormen, T. H., Leiserson, C. E., Rivest, R. L., & Stein, C. (2022). Introduction to Algorithms (4th ed.). MIT Press."
+- text: "Knuth, D. E. (1997). The Art of Computer Programming, Volumes 1-3. Addison-Wesley."
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -1033,8 +1033,8 @@ Complexity theory classifies problems by their inherent difficulty. P contains p
 URL: https://computer-science.wyattau.com/1-algorithms/data-structures/
 
 sources:
-  - text: "Cormen, T. H., Leiserson, C. E., Rivest, R. L., & Stein, C. (2022). Introduction to Algorithms (4th ed.). MIT Press."
-  - text: "Sedgewick, R., & Wayne, K. (2011). Algorithms (4th ed.). Addison-Wesley."
+- text: "Cormen, T. H., Leiserson, C. E., Rivest, R. L., & Stein, C. (2022). Introduction to Algorithms (4th ed.). MIT Press."
+- text: "Sedgewick, R., & Wayne, K. (2011). Algorithms (4th ed.). Addison-Wesley."
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -2397,7 +2397,7 @@ Graphs model relationships between entities. BFS explores level by level, findin
 URL: https://computer-science.wyattau.com/1-algorithms/
 
 sources:
-  - text: Cormen et al - Introduction to Algorithms
+- text: Cormen et al - Introduction to Algorithms
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -3713,7 +3713,7 @@ Graph theory studies networks of vertices connected by edges. Paths, cycles, and
 URL: https://computer-science.wyattau.com/1-discrete-mathematics/
 
 sources:
-  - text: Cormen et al - Introduction to Algorithms
+- text: Cormen et al - Introduction to Algorithms
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -11362,7 +11362,7 @@ $\\{A, B, C, D, E\\}$. Cost: 14.
 URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/
 
 sources:
-  - text: Cormen et al - Introduction to Algorithms
+- text: Cormen et al - Introduction to Algorithms
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -13397,7 +13397,7 @@ Computer systems are about **how hardware and software cooperate** to execute pr
 URL: https://computer-science.wyattau.com/2-systems/
 
 sources:
-  - text: Cormen et al - Introduction to Algorithms
+- text: Cormen et al - Introduction to Algorithms
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -17419,7 +17419,7 @@ Computer networks are about **how data travels between machines**. The internet 
 URL: https://computer-science.wyattau.com/3-computer-networks/
 
 sources:
-  - text: Cormen et al - Introduction to Algorithms
+- text: Cormen et al - Introduction to Algorithms
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -21423,7 +21423,7 @@ The theory of computation asks: **what can and cannot be computed, and how effic
 URL: https://computer-science.wyattau.com/3-theory/
 
 sources:
-  - text: Cormen et al - Introduction to Algorithms
+- text: Cormen et al - Introduction to Algorithms
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -22694,7 +22694,6 @@ FUNCTION(args) OVER (
     [frame_clause]
 )
 
-
 **Frame specification:**
 
 $$
@@ -22747,7 +22746,6 @@ SELECT salesperson, month, amount,
        ) AS running_total
 FROM Sales;
 
-
 Result: | salesperson | month | amount | running_total |
 
 <div class="table-wrap">
@@ -22768,7 +22766,6 @@ SELECT salesperson, month, amount,
        ROW_NUMBER() OVER (PARTITION BY salesperson ORDER BY amount DESC) AS rn
 FROM Sales;
 
-
 If Alice had amounts 7000, 7000, 5000: RANK = (1, 1, 3), DENSE_RANK = (1, 1, 2), ROW_NUMBER = (1, 2,
 3).
 
@@ -22786,14 +22783,12 @@ SELECT salesperson,
 FROM Sales
 GROUP BY salesperson;
 
-
 **Unpivoting (columns to rows):**
 
 sql
 SELECT salesperson, month, amount
 FROM MonthlySales
 UNPIVOT (amount FOR month IN (jan_total, feb_total, mar_total));
-
 
 **Gaps and Islands.** Identifying consecutive sequences (e.g., consecutive login days):
 
@@ -22802,13 +22797,12 @@ WITH numbered AS (
     SELECT user_id, login_date,
            login_date - ROW_NUMBER() OVER (
                PARTITION BY user_id ORDER BY login_date
-           ) * INTERVAL '1 day' AS grp
+           ) *INTERVAL '1 day' AS grp
     FROM Logins
 )
 SELECT user_id, MIN(login_date) AS streak_start, MAX(login_date) AS streak_end, COUNT(*) AS streak_length
 FROM numbered
 GROUP BY user_id, grp;
-
 
 ### 2.3 Recursive CTEs for Graph Traversal
 
@@ -22822,7 +22816,6 @@ WITH RECURSIVE reachable(node, depth, path) AS (
     WHERE NOT (e.end_node = ANY(r.path))  -- prevent cycles
 )
 SELECT * FROM reachable WHERE depth <= 5;
-
 
 :::caution
 Always include a cycle check (e.g., tracking the path or visited nodes) or a depth limit. PostgreSQL
@@ -23333,13 +23326,11 @@ full. Split.
 
 Final R-tree:
 
-
          Root (MBR: 1,1,8,7)
         /                   \
   [R1,R2] (1,1,4,4)    [R3,R4] (5,1,8,7)
                           |        \
                       [R3]      [R4]   [R5] (1,5,3,7)
-
 
 Wait, this structure doesn't work cleanly. R-trees require careful split algorithms. The key
 takeaway is that R-trees group nearby spatial objects together and split when nodes overflow.
@@ -23380,7 +23371,6 @@ WITH RECURSIVE hierarchy AS (
 )
 SELECT * FROM hierarchy ORDER BY level, name;
 
-
 ### 11.2 Window Functions for Time Series
 
 **Moving average:**
@@ -23394,7 +23384,6 @@ SELECT date, value,
 FROM StockPrices
 WHERE symbol = 'AAPL';
 
-
 **Year-over-year growth:**
 
 sql
@@ -23404,7 +23393,6 @@ SELECT year, quarter, revenue,
            / LAG(revenue, 4) OVER (PARTITION BY symbol ORDER BY year, quarter) * 100 AS yoy_pct
 FROM Financials
 WHERE symbol = 'ACME';
-
 
 ### 11.3 Materialised Views
 
@@ -23447,7 +23435,6 @@ UPDATE Accounts SET balance = balance - 200 WHERE id = 2;
 ROLLBACK TO sp1;
 UPDATE Accounts SET balance = balance - 50 WHERE id = 2;
 COMMIT;
-
 
 ### 12.2 Isolation Level Anomalies
 
@@ -23680,7 +23667,6 @@ SELECT department_id,
 FROM Employee
 GROUP BY department_id;
 
-
 **PERCENTILE_CONT** interpolates (continuous); **PERCENTILE_DISC** returns an actual value from the
 data set (discrete).
 
@@ -23698,7 +23684,6 @@ MATCH_RECOGNIZE (
     DEFINE A AS A.price < PREV(A.price),
            B AS B.price > PREV(B.price)
 ) AS v_shaped;
-
 
 This finds "V-shaped" price patterns (consecutive decreases followed by consecutive increases).
 
@@ -23723,7 +23708,6 @@ SELECT * FROM Employee FOR SYSTEM_TIME AS OF '2025-01-01 00:00:00';
 -- Query all historical changes
 SELECT * FROM Employee FOR SYSTEM_TIME FROM '2025-01-01' TO '2025-12-31';
 
-
 ### 17.4 JSON and XML Support
 
 **JSON functions (PostgreSQL):**
@@ -23746,7 +23730,6 @@ WHERE data->>'type' = 'click';
 -- Index on JSONB
 CREATE INDEX idx_events_type ON events USING gin ((data->>'type'));
 
-
 **Theorem 17.1.** JSONB in PostgreSQL stores data in a decomposed binary format, enabling efficient
 indexing and querying. JSON (without the B) stores the exact text, which is faster to insert but
 slower to query.
@@ -23754,7 +23737,6 @@ slower to query.
 ## 18. Distributed Transactions: Two-Phase Commit Details
 
 ### 18.1 2PC Message Flow
-
 
 Coordinator          Participant 1        Participant 2
     |                      |                    |
@@ -23768,7 +23750,6 @@ Coordinator          Participant 1        Participant 2
     |--- COMMIT ----------------------------->|
     |<-- ACK -------------|                    |
     |<-- ACK ----------------------------------|
-
 
 **Failure scenarios:**
 
@@ -23834,7 +23815,6 @@ bank accounts where the invariant "total balance >= 0" is violated.
 
 **Problem 10.** A database uses ARIES recovery. The log contains (at the time of crash):
 
-
 [LSN 001] BEGIN T1
 [LSN 002] UPDATE T1 A: old=5, new=10
 [LSN 003] BEGIN T2
@@ -23842,7 +23822,6 @@ bank accounts where the invariant "total balance >= 0" is violated.
 [LSN 005] COMMIT T1
 [LSN 006] UPDATE T2 C: old=1, new=4
 [LSN 007] CHECKPOINT (dirty: A, B, C; active: T2)
-
 
 Describe the analysis, redo, and undo phases.
 
@@ -24028,7 +24007,6 @@ flowchart TD
     E --> P[Data Vault]
     E --> Q[Slowly Changing Dimensions]
     F --> R[CP vs AP Systems]
-
 
 ## Summary
 
@@ -24529,7 +24507,7 @@ snapshot but may still see phantoms (rows appearing/disappearing in range querie
 URL: https://computer-science.wyattau.com/4-databases/
 
 sources:
-  - text: Cormen et al - Introduction to Algorithms
+- text: Cormen et al - Introduction to Algorithms
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -28012,7 +27990,7 @@ I/O systems are the nervous system connecting the CPU to the outside world. Poll
 URL: https://computer-science.wyattau.com/5-operating-systems/
 
 sources:
-  - text: Cormen et al - Introduction to Algorithms
+- text: Cormen et al - Introduction to Algorithms
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -32630,7 +32608,6 @@ modern verifiable computation possible.
 - [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/); the concrete
   algorithms whose running times populate the complexity classes.
 
-
 ## Cross-References
 
 - [Turing Machines](/6-theory-of-computation/4_turing-machines/) -- Complexity classes are defined in terms of Turing machine resources, connecting computational models to complexity.
@@ -33439,7 +33416,7 @@ The theory of computation explores **the fundamental limits of what can be compu
 URL: https://computer-science.wyattau.com/6-theory-of-computation/
 
 sources:
-  - text: Cormen et al - Introduction to Algorithms
+- text: Cormen et al - Introduction to Algorithms
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -37907,7 +37884,7 @@ void wifi_send(frame *f) {
         wait(SIFS);
         wait_for_ACK(timeout);
         if (!received_ACK()) {
-            backoff = choose_random(0, 2^min(n,10) - 1) * slot_time;
+            backoff = choose_random(0, 2^min(n,10) - 1)* slot_time;
             wait(backoff);
             retry_count++;
         }
@@ -44088,7 +44065,6 @@ Read **[Before You Begin: Abstractions CS Assumes You Already Have](/before-you-
 from first principles, defines every term before it is used, and ends with a
 self-test so confident readers can skip by assessment rather than by trust.
 :::
-
 
 Welcome to the computer-science notes.
 

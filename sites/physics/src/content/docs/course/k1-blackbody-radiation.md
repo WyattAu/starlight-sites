@@ -278,4 +278,3 @@ $\blacksquare$
   where the quantum becomes light's own.
 - **[Stage M: Statistical Mechanics](/hub/)**: the Bose-Einstein
   counting that generalizes Planck's law.
-

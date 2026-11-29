@@ -1,8 +1,5 @@
 ---
 
-sources:
-  - text: Standard textbook reference
-
 title: "A-Level English"
 date: 2026-01-15T00:00:00.000Z
 tags:
@@ -12,8 +9,6 @@ categories:
   - alevel-english
 description: "A-Level English notes covering key definitions, core concepts, worked examples, and practice questions for detailed revision and examination preparation."
 ---
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">

@@ -321,7 +321,6 @@ URL: https://ib.wyattau.com/hub/
 
 ## Why This Guide Exists
 
-
 :::note[Heading to university next?]
 These notes are calibrated to your exam. University mathematics and physics are
 not: they assume you can read a proof, define a limit from the epsilon-delta
@@ -10008,7 +10007,6 @@ Most parsimonious tree (based on fewest changes):
 
 E (outgroup)
 
-
 Node 1 (root): splits E from {A,B,C,D}. Synapomorphy: character 1. Node 2: splits {A,B} from {C,D}.
 Synapomorphy: character 2. Node 3: splits A from B. No unambiguous synapomorphy (character 4 in A
 and character 5 in B are Autapomorphies or homoplasies). Node 4: splits C from D. No clear
@@ -10608,12 +10606,10 @@ Gene B (fast clock, rate $= 5 \times 10^{-9}$ substitutions/site/year):
 (a) **Gene A**: the smallest distance is between species 2 and 3 ($6/1000$). The larger distances
 are Species 1 vs 2 ($12/1000$) and species 1 vs 3 ($18/1000$). Since $12 + 6 = 18$ The tree is:
 
-
      ┌── Species 2 (6 substitutions from node)
 ─────┤
      └────── Species 3 (12 from node)
          (root)── Species 1
-
 
 Species 2 and 3 are sister taxa; species 1 is the outgroup.
 
@@ -18679,10 +18675,6 @@ and evaluate experimental evidence critically.
 ## Index
 URL: https://ib.wyattau.com/biology/2-molecular-biology/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. If Molecular Biology feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Molecular Biology
@@ -18718,7 +18710,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -18742,10 +18733,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/biology/3-genetics/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Work through Genetics alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
 
@@ -18783,7 +18770,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -18803,10 +18789,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/biology/4-ecology/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. The Biology section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
@@ -18843,7 +18825,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -18867,10 +18848,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/biology/5-evolution-and-biodiversity/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. The Biology section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
@@ -18907,7 +18884,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -18927,10 +18903,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/biology/6-human-physiology/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Work through Human Physiology alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
 
@@ -18967,7 +18939,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -18991,10 +18962,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/biology/7-plant-biology/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. The Biology section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
@@ -19031,7 +18998,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -19055,10 +19021,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/biology/8-nervous-system-and-immunology/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Use the diagnostic tests to find out whether Nervous System And Immunology needs another pass before your exam, rather than revising topics you have already mastered.
 
@@ -19096,7 +19058,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -19116,10 +19077,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/biology/diagnostics/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Revision works best in one direction here: read Diagnostics, attempt the practice problems cold, and only then check the worked solutions.
 
@@ -19148,7 +19105,6 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 Use the diagnostic tests to find out whether Diagnostics needs another pass before your exam, rather than revising topics you have already mastered.
 Use the cross-references to link related concepts across subjects where applicable.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -19168,9 +19124,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/biology/
-
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -41835,10 +41788,6 @@ Think of stoichiometry as a recipe. The balanced equation is the recipe card tha
 ## Index
 URL: https://ib.wyattau.com/chemistry/1-stoichiometry/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. The Chemistry section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Stoichiometry
@@ -41875,7 +41824,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -41895,10 +41843,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/chemistry/10-organic-chemistry/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. Work through Organic Chemistry alongside the practice problems for Chemistry, then let the diagnostic tests tell you whether it stuck.
 
@@ -41936,7 +41880,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -41956,9 +41899,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/
-
-sources:
-  - text: Standard textbook reference
 
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. Work through Measurement And Data Processing alongside the practice problems for Chemistry, then let the diagnostic tests tell you whether it stuck.
 
@@ -42012,10 +41952,6 @@ Use the cross-references to link related concepts across subjects where applicab
 ## Index
 URL: https://ib.wyattau.com/chemistry/2-atomic-structure/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. If Atomic Structure feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Atomic Structure
@@ -42052,7 +41988,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -42072,9 +42007,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/chemistry/3-periodicity/
-
-sources:
-  - text: Standard textbook reference
 
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. If Periodicity feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
@@ -42128,10 +42060,6 @@ Use the cross-references to link related concepts across subjects where applicab
 ## Index
 URL: https://ib.wyattau.com/chemistry/4-chemical-bonding/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. If Chemical Bonding feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Chemical Bonding
@@ -42168,7 +42096,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -42188,9 +42115,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/chemistry/5-energetics/
-
-sources:
-  - text: Standard textbook reference
 
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. If Energetics feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
@@ -42244,9 +42168,6 @@ Use the cross-references to link related concepts across subjects where applicab
 ## Index
 URL: https://ib.wyattau.com/chemistry/6-kinetics/
 
-sources:
-  - text: Standard textbook reference
-
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. If Kinetics feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Kinetics
@@ -42298,9 +42219,6 @@ Use the cross-references to link related concepts across subjects where applicab
 
 ## Index
 URL: https://ib.wyattau.com/chemistry/7-equilibrium/
-
-sources:
-  - text: Standard textbook reference
 
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. Work through Equilibrium alongside the practice problems for Chemistry, then let the diagnostic tests tell you whether it stuck.
 
@@ -42354,10 +42272,6 @@ Use the cross-references to link related concepts across subjects where applicab
 ## Index
 URL: https://ib.wyattau.com/chemistry/8-acids-and-bases/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. If Acids And Bases feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Acids And Bases
@@ -42394,7 +42308,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -42414,10 +42327,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/chemistry/9-redox/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. If index feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
@@ -42442,7 +42351,6 @@ This section covers fundamental chemical principles, from atomic structure and b
 Use the diagnostic tests to find out whether index needs another pass before your exam, rather than revising topics you have already mastered.
 Use the cross-references to link related concepts across subjects where applicable.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -42462,10 +42370,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/chemistry/diagnostics/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. The Chemistry section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
@@ -42496,7 +42400,6 @@ This section covers fundamental chemical principles, from atomic structure and b
 Use the diagnostic tests to find out whether Diagnostics needs another pass before your exam, rather than revising topics you have already mastered.
 Use the cross-references to link related concepts across subjects where applicable.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -42516,9 +42419,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/chemistry/
-
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -50455,7 +50355,6 @@ stateDiagram-v2
     g1 --> l1 : Condensation (heat out)
     s1 --> g1 : Sublimation (heat in)
     g1 --> s1 : Deposition (heat out)
-
 
 Energy flows **in** for solid → liquid → gas and flows **out** for the reverse; the direction of
 each arrow's heat label is examinable.
@@ -63195,7 +63094,6 @@ CREATE TABLE Student (
     gpa FLOAT CHECK (gpa >= 0.0 AND gpa <= 4.0)
 );
 
-
 **Constraints:**
 
 <div class="table-wrap">
@@ -63218,12 +63116,10 @@ ALTER TABLE Student ADD COLUMN phone VARCHAR(20);
 ALTER TABLE Student DROP COLUMN phone;
 ALTER TABLE Student MODIFY COLUMN email VARCHAR(200);
 
-
 **DROP TABLE:**
 
 sql
 DROP TABLE Student;
-
 
 ### Data Manipulation Language (DML)
 
@@ -63236,7 +63132,6 @@ VALUES (1, 'Alice', 'Smith', 'alice@school.edu', '2005-06-15');
 INSERT INTO Student (studentID, firstName, lastName)
 VALUES (2, 'Bob', 'Jones');
 
-
 **UPDATE:**
 
 sql
@@ -63246,14 +63141,10 @@ sql
 UPDATE Student SET email = 'newemail@school.edu'
 WHERE lastName = 'Jones' AND firstName = 'Bob';
 
-
-
-
 **DELETE:**
 
 sql
 DELETE FROM Student WHERE studentID = 2;
-
 
 :::caution
 TABLE Student deletes both the data and the table structure. Be certain which one you intend.
@@ -63269,14 +63160,12 @@ sql
 SELECT firstName, lastName, gpa FROM Student;
 SELECT * FROM Student;
 
-
 **WHERE clause:**
 
 sql
 SELECT firstName, lastName, gpa
 FROM Student
 WHERE gpa >= 3.5 AND enrollmentYear = 2023;
-
 
 **Comparison operators in WHERE:** =, <>, <, >, $\le$, $\ge$, BETWEEN, LIKE, IN
 IS NULL, IS NOT NULL.
@@ -63288,12 +63177,10 @@ SELECT firstName, lastName, gpa
 FROM Student
 ORDER BY gpa DESC, lastName ASC;
 
-
 **DISTINCT:**
 
 sql
 SELECT DISTINCT department FROM Teacher;
-
 
 **LIMIT:**
 
@@ -63302,7 +63189,6 @@ SELECT firstName, lastName, gpa
 FROM Student
 ORDER BY gpa DESC
 LIMIT 10;
-
 
 ### Worked Example: Writing SQL Queries
 
@@ -63339,7 +63225,6 @@ FROM Student
 WHERE gradeLevel = 11 AND gpa > 3.5
 ORDER BY gpa DESC;
 
-
 Result: Carol Williams (3.9), Alice Smith (3.8)
 
 **Query 2: Count of students per grade level**
@@ -63349,7 +63234,6 @@ SELECT gradeLevel, COUNT(*) AS numStudents
 FROM Student
 GROUP BY gradeLevel
 ORDER BY gradeLevel;
-
 
 Result:
 
@@ -63370,7 +63254,6 @@ SELECT firstName, lastName, gpa
 FROM Student
 WHERE gpa = (SELECT MAX(gpa) FROM Student);
 
-
 Result: Carol Williams (3.9)
 
 Alternative using subquery comparison:
@@ -63379,7 +63262,6 @@ sql
 SELECT firstName, lastName, gpa
 FROM Student
 WHERE gpa >= ALL (SELECT gpa FROM Student);
-
 
 </details>
 
@@ -63407,7 +63289,6 @@ SELECT department, COUNT(*) AS numTeachers, AVG(salary) AS avgSalary
 FROM Teacher
 GROUP BY department;
 
-
 **HAVING:** Filters groups after GROUP BY. HAVING operates on aggregated values; WHERE operates on
 Individual rows before grouping.
 
@@ -63416,7 +63297,6 @@ SELECT department, COUNT(*) AS numTeachers
 FROM Teacher
 GROUP BY department
 HAVING COUNT(*) >= 3;
-
 
 ### Joins
 
@@ -63430,7 +63310,6 @@ FROM Student
 INNER JOIN Enrollment ON Student.studentID = Enrollment.studentID
 INNER JOIN Course ON Enrollment.courseID = Course.courseID;
 
-
 **LEFT JOIN (LEFT OUTER JOIN):** Returns all rows from the left table, and matched rows from the
 Right table. Unmatched rows from the right table are filled with NULL.
 
@@ -63439,7 +63318,6 @@ SELECT Student.firstName, Student.lastName, Course.courseName
 FROM Student
 LEFT JOIN Enrollment ON Student.studentID = Enrollment.studentID
 LEFT JOIN Course ON Enrollment.courseID = Course.courseID;
-
 
 This returns all students, including those who are not enrolled in any course (their courseName will
 be NULL).
@@ -63455,7 +63333,6 @@ FROM Student
 FULL OUTER JOIN Enrollment ON Student.studentID = Enrollment.studentID
 FULL OUTER JOIN Course ON Enrollment.courseID = Course.courseID;
 
-
 **Self-join:** A table joined with itself. Useful for hierarchical data or finding relationships
 Within the same entity.
 
@@ -63463,7 +63340,6 @@ sql
 SELECT e1.firstName AS employee, e2.firstName AS manager
 FROM Employee e1
 INNER JOIN Employee e2 ON e1.managerID = e2.employeeID;
-
 
 ### Comparison of Join Types
 
@@ -63513,7 +63389,6 @@ SELECT Student.firstName, Enrollment.courseID, Enrollment.grade
 FROM Student
 LEFT JOIN Enrollment ON Student.studentID = Enrollment.studentID
 ORDER BY Student.firstName, Enrollment.courseID;
-
 
 <details>
 <summary>Solution</summary>
@@ -63581,7 +63456,6 @@ FROM Enrollment
 GROUP BY studentID
 HAVING COUNT(*) > 1;
 
-
 **Result:**
 
 <div class="table-wrap">
@@ -63610,7 +63484,6 @@ SELECT firstName, lastName, gpa
 FROM Student
 WHERE gpa > (SELECT AVG(gpa) FROM Student);
 
-
 **Subquery with IN:**
 
 sql
@@ -63619,7 +63492,6 @@ FROM Student
 WHERE studentID IN (
     SELECT studentID FROM Enrollment WHERE courseID = 101
 );
-
 
 **Subquery with EXISTS:**
 
@@ -63630,7 +63502,6 @@ WHERE EXISTS (
     SELECT 1 FROM Enrollment e
     WHERE e.studentID = s.studentID AND e.grade = 'F'
 );
-
 
 EXISTS returns TRUE if the subquery returns at least one row. It is efficient because it stops
 Searching as soon as a match is found.
@@ -63645,7 +63516,6 @@ WHERE gpa > (
     SELECT AVG(gpa) FROM Student
     WHERE department = s.department
 );
-
 
 This finds students whose GPA exceeds the average GPA of their own department.
 
@@ -63672,7 +63542,6 @@ WHERE studentID IN (
     SELECT studentID FROM Enrollment WHERE grade = 'A'
 );
 
-
 The subquery returns {1, 3}. The outer query finds Alice and Carol.
 
 **(b) INNER JOIN with DISTINCT:**
@@ -63682,7 +63551,6 @@ SELECT DISTINCT Student.firstName, Student.lastName
 FROM Student
 INNER JOIN Enrollment ON Student.studentID = Enrollment.studentID
 WHERE Enrollment.grade = 'A';
-
 
 DISTINCT is needed because a student could have multiple A grades, which would produce duplicate
 Rows without it.
@@ -63703,7 +63571,6 @@ SELECT firstName, lastName, gpa
 FROM Student
 WHERE gpa >= 3.5
 ORDER BY gpa DESC;
-
 
 **Updatable views:** A view is updatable if it meets certain conditions: it is based on a single
 Table, it does not contain DISTINCT, GROUP BY, HAVING, or aggregate functions, and it includes the
@@ -63752,12 +63619,10 @@ UPDATE Account SET balance = balance + 100 WHERE accountID = 'B';
 
 COMMIT;
 
-
 If an error occurs before COMMIT:
 
 sql
 ROLLBACK;
-
 
 ### Worked Example: Transaction with ROLLBACK
 
@@ -63775,7 +63640,6 @@ UPDATE Account SET balance = balance + 100 WHERE accountID = 'B';
 
 -- What happens now?
 
-
 <details>
 <summary>Solution</summary>
 
@@ -63783,7 +63647,6 @@ Because the second UPDATE fails, the transaction must be rolled back:
 
 sql
 ROLLBACK;
-
 
 After ROLLBACK:
 
@@ -63804,7 +63667,6 @@ If both statements had succeeded:
 
 sql
 COMMIT;
-
 
 The changes would be permanent (**Durability**).
 
@@ -63850,7 +63712,6 @@ CREATE TABLE Enrollment (
         ON DELETE RESTRICT
 );
 
-
 Deleting a student cascades to delete their enrollment records. Deleting a course that has
 enrollments is restricted (blocked).
 
@@ -63882,7 +63743,6 @@ To delete the course, you must first delete (or reassign) all enrollments that r
 sql
 DELETE FROM Enrollment WHERE courseID = 101;
 DELETE FROM Course WHERE courseID = 101;
-
 
 </details>
 
@@ -63921,7 +63781,6 @@ CREATE TABLE Employee (
     deptID INTEGER,
     FOREIGN KEY (deptID) REFERENCES Department(deptID)
 );
-
 
 <details>
 <summary>Solution</summary>
@@ -64232,7 +64091,6 @@ CREATE TABLE Enrollment (
         ON DELETE RESTRICT
 );
 
-
 Key decisions:
 
 - Composite primary key {studentID, courseID} -- a student can enroll in a course only once
@@ -64269,7 +64127,6 @@ SELECT firstName, lastName, gpa
 FROM Student
 ORDER BY gpa DESC
 LIMIT 3;
-
 
 Result:
 
@@ -64318,7 +64175,6 @@ FROM Student
 WHERE COUNT(*) > 1
 GROUP BY gradeLevel;
 
-
 Correct:
 
 sql
@@ -64326,7 +64182,6 @@ SELECT gradeLevel, COUNT(*) AS numStudents
 FROM Student
 GROUP BY gradeLevel
 HAVING COUNT(*) > 1;
-
 
 The WHERE clause is evaluated before rows are grouped, so aggregate functions like COUNT(*) are
 not Yet defined. HAVING is evaluated after grouping, when aggregates are available.
@@ -64360,7 +64215,6 @@ WHERE studentID NOT IN (
     SELECT studentID FROM Enrollment
 );
 
-
 Alternative using LEFT JOIN:
 
 sql
@@ -64368,7 +64222,6 @@ SELECT Student.firstName, Student.lastName
 FROM Student
 LEFT JOIN Enrollment ON Student.studentID = Enrollment.studentID
 WHERE Enrollment.studentID IS NULL;
-
 
 Alternative using NOT EXISTS:
 
@@ -64379,7 +64232,6 @@ WHERE NOT EXISTS (
     SELECT 1 FROM Enrollment e
     WHERE e.studentID = s.studentID
 );
-
 
 All three approaches return the same result. NOT EXISTS is the most efficient for large Datasets
 because it stops searching as soon as a match is found.
@@ -64406,7 +64258,6 @@ What does the following SQL statement do? Is it dangerous?
 sql
 UPDATE Student SET gpa = 4.0;
 
-
 <details>
 <summary>Solution</summary>
 
@@ -64417,7 +64268,6 @@ The safe version:
 
 sql
 UPDATE Student SET gpa = 4.0 WHERE studentID = 3;
-
 
 Always double-check UPDATE and DELETE statements for a WHERE clause before executing them. In
 production systems, you can wrap destructive operations in a transaction and use SELECT first to
@@ -64458,7 +64308,6 @@ SELECT * FROM Student WHERE email IS NULL;
 
 -- Find rows where column has a value
 SELECT * FROM Student WHERE email IS NOT NULL;
-
 
 </details>
 
@@ -64521,7 +64370,6 @@ sql
 SELECT Student.firstName, Course.courseName
 FROM Student
 CROSS JOIN Course;
-
 
 If Student has 5 rows and Course has 3 rows, how many rows are in the result?
 
@@ -64605,7 +64453,6 @@ WHERE e1.salary > (
     WHERE e2.departmentID = e1.departmentID
 );
 
-
 This requires a **correlated subquery** because the average must be computed **per department**, and
 the Department changes for each row in the outer query. The inner query references e1.departmentID
 from The outer query, so it is re-evaluated for each employee.
@@ -64642,7 +64489,6 @@ SELECT Student.firstName, Student.lastName, Enrollment.grade
 FROM Student
 INNER JOIN Enrollment ON Student.studentID = Enrollment.studentID
 WHERE Enrollment.courseID = 101;
-
 
 **Advantage:** Security -- teachers of other courses cannot see the full Student table. They only
 see The subset of data relevant to course 101 through this view.
@@ -64699,7 +64545,6 @@ CREATE TABLE Membership (
     FOREIGN KEY (clubID) REFERENCES Club(clubID) ON DELETE CASCADE
 );
 
-
 Answer all parts:
 
 (a) Explain the effect of ON DELETE SET NULL on the Club table's teacherID foreign key. (b) Write
@@ -64723,7 +64568,6 @@ INNER JOIN Membership ON Student.studentID = Membership.studentID
 GROUP BY Student.studentID, Student.name
 HAVING COUNT(*) >= 2;
 
-
 **(c)**
 
 sql
@@ -64732,7 +64576,6 @@ FROM Club
 INNER JOIN Membership ON Club.clubID = Membership.clubID
 GROUP BY Club.clubID, Club.clubName
 HAVING COUNT(*) > 5;
-
 
 **(d)** The teacherID column in any Club row where teacherID = 3 is set to NULL. The club record
 is preserved; only the reference to the teacher is cleared. If ON DELETE CASCADE had been used
@@ -65001,10 +64844,6 @@ Think of a computer as a layered onion. The outermost layer is the software you 
 ## Index
 URL: https://ib.wyattau.com/computer-science/1-system-fundamentals/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section covers computational thinking, data structures, algorithms, and systems. The Computer Science section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # System Fundamentals
@@ -65041,7 +64880,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -65061,9 +64899,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/computer-science/2-computer-organization/
-
-sources:
-  - text: Standard textbook reference
 
 This section covers computational thinking, data structures, algorithms, and systems. If Computer Organization feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
@@ -65117,9 +64952,6 @@ Use the cross-references to link related concepts across subjects where applicab
 ## Index
 URL: https://ib.wyattau.com/computer-science/3-networks/
 
-sources:
-  - text: Standard textbook reference
-
 This section covers computational thinking, data structures, algorithms, and systems. The Computer Science section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Networks
@@ -65172,10 +65004,6 @@ Use the cross-references to link related concepts across subjects where applicab
 ## Index
 URL: https://ib.wyattau.com/computer-science/4-computational-thinking/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section covers computational thinking, data structures, algorithms, and systems. The Computer Science section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Computational Thinking
@@ -65212,7 +65040,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -65232,9 +65059,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/computer-science/5-abstract-data-structures/
-
-sources:
-  - text: Standard textbook reference
 
 This section covers computational thinking, data structures, algorithms, and systems. Revision works best in one direction here: read Abstract Data Structures, attempt the practice problems cold, and only then check the worked solutions.
 
@@ -65288,9 +65112,6 @@ Use the cross-references to link related concepts across subjects where applicab
 ## Index
 URL: https://ib.wyattau.com/computer-science/6-resource-management/
 
-sources:
-  - text: Standard textbook reference
-
 This section covers computational thinking, data structures, algorithms, and systems. The Computer Science section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Resource Management
@@ -65342,9 +65163,6 @@ Use the cross-references to link related concepts across subjects where applicab
 
 ## Index
 URL: https://ib.wyattau.com/computer-science/7-control/
-
-sources:
-  - text: Standard textbook reference
 
 This section covers computational thinking, data structures, algorithms, and systems. Use the diagnostic tests to find out whether Control needs another pass before your exam, rather than revising topics you have already mastered.
 
@@ -65398,9 +65216,6 @@ Use the cross-references to link related concepts across subjects where applicab
 ## Index
 URL: https://ib.wyattau.com/computer-science/8-object-oriented-programming/
 
-sources:
-  - text: Standard textbook reference
-
 This section covers computational thinking, data structures, algorithms, and systems. Revision works best in one direction here: read Object Oriented Programming, attempt the practice problems cold, and only then check the worked solutions.
 
 # Object Oriented Programming
@@ -65452,9 +65267,6 @@ Use the cross-references to link related concepts across subjects where applicab
 
 ## Index
 URL: https://ib.wyattau.com/computer-science/
-
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -79965,10 +79777,6 @@ Nash equilibrium is the "no regrets" outcome: given what everyone else is doing,
 ## Index
 URL: https://ib.wyattau.com/economics/1-microeconomics/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section covers microeconomic and macroeconomic theory, from market structures to fiscal policy. These models provide the analytical framework for evaluating real-world economic questions.
 
 # Microeconomics
@@ -79993,7 +79801,6 @@ This section covers microeconomic and macroeconomic theory, from market structur
 Work through the IB sections in order, starting with Biology and Chemistry and building toward Biology, Chemistry, Computer Science, Economics, English, Geography, History, I18n, Mathematics, Maths, Physics, Psychology and Zh, then check yourself with the practice problems for each topic.
 Use the cross-references to link related concepts across subjects where applicable.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -80013,10 +79820,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/economics/2-macroeconomics/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers microeconomic and macroeconomic theory, from market structures to fiscal policy. These models provide the analytical framework for evaluating real-world economic questions.
 
@@ -80042,7 +79845,6 @@ This section covers microeconomic and macroeconomic theory, from market structur
 Work through the IB sections in order, starting with Biology and Chemistry and building toward Biology, Chemistry, Computer Science, Economics, English, Geography, History, I18n, Mathematics, Maths, Physics, Psychology and Zh, then check yourself with the practice problems for each topic.
 Use the cross-references to link related concepts across subjects where applicable.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -80062,10 +79864,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/economics/3-international-economics/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers microeconomic and macroeconomic theory, from market structures to fiscal policy. These models provide the analytical framework for evaluating real-world economic questions.
 
@@ -80090,7 +79888,6 @@ This section covers microeconomic and macroeconomic theory, from market structur
 Work through the IB sections in order, starting with Biology and Chemistry and building toward Biology, Chemistry, Computer Science, Economics, English, Geography, History, I18n, Mathematics, Maths, Physics, Psychology and Zh, then check yourself with the practice problems for each topic.
 Use the cross-references to link related concepts across subjects where applicable.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -80110,10 +79907,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/economics/4-development-economics/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers microeconomic and macroeconomic theory, from market structures to fiscal policy. These models provide the analytical framework for evaluating real-world economic questions.
 
@@ -80138,7 +79931,6 @@ This section covers microeconomic and macroeconomic theory, from market structur
 Work through the IB sections in order, starting with Biology and Chemistry and building toward Biology, Chemistry, Computer Science, Economics, English, Geography, History, I18n, Mathematics, Maths, Physics, Psychology and Zh, then check yourself with the practice problems for each topic.
 Use the cross-references to link related concepts across subjects where applicable.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -80158,10 +79950,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/economics/5-quantitative-economics/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers microeconomic and macroeconomic theory, from market structures to fiscal policy. These models provide the analytical framework for evaluating real-world economic questions.
 
@@ -80199,7 +79987,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -80219,10 +80006,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/economics/6-game-theory/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers microeconomic and macroeconomic theory, from market structures to fiscal policy. These models provide the analytical framework for evaluating real-world economic questions.
 
@@ -80259,7 +80042,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -80283,10 +80065,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/economics/diagnostics/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers microeconomic and macroeconomic theory, from market structures to fiscal policy. These models provide the analytical framework for evaluating real-world economic questions.
 
@@ -80323,7 +80101,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -80343,9 +80120,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/economics/
-
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -80381,7 +80155,6 @@ sources:
 </script>
 
 ## Intuition
-
 
 :::note[Going further with economics?]
 These pages teach the exam: diagrams, evaluation structure, and the
@@ -97427,10 +97200,6 @@ When analysing texts for ib english assessment and analytical techniques, follow
 ## Index
 URL: https://ib.wyattau.com/english/comparitives/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section covers literary analysis, language techniques, and critical writing skills. The English section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Comparitives
@@ -97466,7 +97235,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -97486,10 +97254,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/english/diagnostics/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers literary analysis, language techniques, and critical writing skills. Revision works best in one direction here: read Diagnostics, attempt the practice problems cold, and only then check the worked solutions.
 
@@ -97526,7 +97290,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -97546,9 +97309,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/english/
-
-sources:
-  - text: Standard textbook reference
 
 This section covers literary analysis, language techniques, and critical writing skills. If English feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
@@ -106752,9 +106512,6 @@ paper 1.
 ## Index
 URL: https://ib.wyattau.com/geography/
 
-sources:
-  - text: Standard textbook reference
-
 This section provides study materials and resources for geography. The Geography section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Geography
@@ -114746,9 +114503,6 @@ Well-suited topics for IB History independent research include:
 ## Index
 URL: https://ib.wyattau.com/history/
 
-sources:
-  - text: Standard textbook reference
-
 This section provides study materials and resources for history. If History feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # History
@@ -120121,7 +119875,6 @@ This introduction provides comprehensive coverage of I18n content for the Ib qua
 
 - [Zh](./)
 
-
 ## Advanced Content
 
 This section provides detailed coverage of advanced concepts, including full derivations, proofs, and extended examples.
@@ -120801,10 +120554,6 @@ A question bank serves as a diagnostic tool. Each question tests a specific skil
 ## Index
 URL: https://ib.wyattau.com/mathematics/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section covers essential mathematical techniques and theories. Use the diagnostic tests to find out whether Mathematics needs another pass before your exam, rather than revising topics you have already mastered.
 
 # Mathematics
@@ -120840,7 +120589,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 ## Further Reading
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
-
 
 ## Overview
 
@@ -129106,7 +128854,6 @@ text
    |----------------
      1   1   -6    0
 
-
 Result: $x^2 + x - 6 = (x+3)(x-2)$.
 
 So $x^3 + 2x^2 - 5x - 6 = (x+1)(x+3)(x-2)$.
@@ -129671,10 +129418,6 @@ linked above.
 ## Index
 URL: https://ib.wyattau.com/maths/5-calculus/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section provides study materials and resources for calculus. Use the diagnostic tests to find out whether Calculus needs another pass before your exam, rather than revising topics you have already mastered.
 
 # Calculus
@@ -129701,7 +129444,6 @@ This section provides study materials and resources for calculus. Use the diagno
 Work through Calculus alongside the practice problems for Maths, then let the diagnostic tests tell you whether it stuck.
 Use the cross-references to link related concepts across subjects where applicable.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -129721,9 +129463,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/maths/diagnostics/
-
-sources:
-  - text: Standard textbook reference
 
 This section provides study materials and resources for diagnostics. Work through Diagnostics alongside the practice problems for Maths, then let the diagnostic tests tell you whether it stuck.
 
@@ -129749,7 +129488,6 @@ This section provides study materials and resources for diagnostics. Work throug
 - [Diag Vectors](/maths/diagnostics/diag-vectors/)
 - [Diagnostic Guide](/maths/diagnostics/diagnostic-guide/)
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -129769,9 +129507,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/maths/
-
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -146640,7 +146375,7 @@ The IB Mathematics AA syllabus is structured like a journey from concrete to abs
 |  | Definite Integration | SL & HL | Evaluating the definite integral using the Fundamental Theorem of Calculus. | \int_a^b f(x)\,dx = [F(x)]_a^b = F(b) - F(a) |
 |  | Area Under a Curve | SL & HL | Using definite integration to find the area between a curve and the x-axis. | A = \int_a^b f(x)\,dx when f(x) \ge 0; split at roots where f(x) changes sign |
 |  | Area Between Two Curves | SL & HL | Finding the enclosed area between two functions over a given interval. | A = \int_a^b [f(x) - g(x)]\,dx where f(x) \ge g(x) on [a, b] |
-|  | Trapezoidal Rule | SL & HL | Numerical approximation of a definite integral; accuracy increases with more trapezia. | \int_a^b f(x)\,dx \approx (h/2)[y_0 + 2y_1 + 2y_2 + \cdots + 2y_{n-1} + y_n] where h = (b-a)/n |
+|  | Trapezoidal Rule | SL & HL | Numerical approximation of a definite integral; accuracy increases with more trapezia. | \int_a^b f(x)\,dx \approx [h/2](y_0 + 2y_1 + 2y_2 + \cdots + 2y_{n-1} + y_n) where h = (b-a)/n |
 |  | Kinematics: Displacement and Velocity | SL & HL | Displacement, velocity, and acceleration as functions of time. | v = ds/dt; a = dv/dt = d^2s/dt^2; s = \int v\,dt; v = \int a\,dt |
 |                                   | Kinematics: Total Distance Travelled         | SL & HL | Finding total distance travelled from a velocity-time graph.                                                                    | Total distance = \int_a^b                                                                                                                                            | v(t)                                               | \,dt; split where v(t) changes sign                                          |                                  |                                |                     |     |
 |  | Implicit Differentiation | HL Only | Differentiating equations where y is defined implicitly as a function of x. | d/dx[y^n] = ny^{n-1}\,dy/dx; d/dx[xy] = y + x\,dy/dx |
@@ -147264,7 +146999,7 @@ Exam Tip When sketching trig graphs, always label axis intercepts, maximum/minim
 And show at least one full period .
 </Aside>
 
-{/* prettier-ignore */}
+{/*prettier-ignore*/}
 <DesmosGraph client:only="solid-js" title="Trigonometric Functions: y = A sin(Bx + C) + D" expressions={["A\sin(Bx+C)+D", "A\cos(Bx+C)+D", "A\tan(Bx+C)+D"]} width={800} height={500}  />
 
 Use the sliders to see how changing $a$, $b$, $c$ And $d$ in $y = a\sin(bx + c) + d$ affects the
@@ -162789,10 +162524,6 @@ From Newton's apple to quantum particles, physics explains how the world works t
 ## Index
 URL: https://ib.wyattau.com/physics/1-space-time-and-motion/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section covers key physical principles, from classical mechanics to modern physics. The Physics section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Space Time And Motion
@@ -162818,7 +162549,6 @@ This section covers key physical principles, from classical mechanics to modern 
 Revision works best in one direction here: read Space Time And Motion, attempt the practice problems cold, and only then check the worked solutions.
 Use the cross-references to link related concepts across subjects where applicable.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -162838,10 +162568,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/physics/2-particulate-nature-of-matter/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers key physical principles, from classical mechanics to modern physics. The Physics section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
@@ -162867,7 +162593,6 @@ This section covers key physical principles, from classical mechanics to modern 
 Use the diagnostic tests to find out whether Particulate Nature Of Matter needs another pass before your exam, rather than revising topics you have already mastered.
 Use the cross-references to link related concepts across subjects where applicable.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -162887,10 +162612,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/physics/3-wave-behaviour/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers key physical principles, from classical mechanics to modern physics. The Physics section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
@@ -162916,7 +162637,6 @@ This section covers key physical principles, from classical mechanics to modern 
 Use the diagnostic tests to find out whether Wave Behaviour needs another pass before your exam, rather than revising topics you have already mastered.
 Use the cross-references to link related concepts across subjects where applicable.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -162936,10 +162656,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/physics/4-fields/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers key physical principles, from classical mechanics to modern physics. Revision works best in one direction here: read index, attempt the practice problems cold, and only then check the worked solutions.
 
@@ -162965,7 +162681,6 @@ This section covers key physical principles, from classical mechanics to modern 
 If index feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 Use the cross-references to link related concepts across subjects where applicable.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -162985,10 +162700,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/
-
-sources:
-  - text: Standard textbook reference
-
 
 This section covers key physical principles, from classical mechanics to modern physics. The Physics section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
@@ -163026,7 +162737,6 @@ This section introduces fundamental concepts that form the foundation for advanc
 
 For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -163046,9 +162756,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/physics/diagnostics/
-
-sources:
-  - text: Standard textbook reference
 
 This section covers key physical principles, from classical mechanics to modern physics. Revision works best in one direction here: read Diagnostics, attempt the practice problems cold, and only then check the worked solutions.
 
@@ -163072,7 +162779,6 @@ This section covers key physical principles, from classical mechanics to modern 
 - [Diag Wave Properties](/physics/diagnostics/diag-wave-properties/)
 - [Diagnostic Guide](/physics/diagnostics/diagnostic-guide/)
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -163092,9 +162798,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/physics/
-
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
@@ -180963,10 +180666,6 @@ Human behaviour emerges from the interaction of biological, cognitive, and socia
 ## Index
 URL: https://ib.wyattau.com/psychology/biological/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section provides study materials and resources for biological. If Biological feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Biological
@@ -180991,7 +180690,6 @@ This section provides study materials and resources for biological. If Biologica
 The Psychology section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 Use the cross-references to link related concepts across subjects where applicable.
 
-
 ## Overview
 
 This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
@@ -181011,9 +180709,6 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## Index
 URL: https://ib.wyattau.com/psychology/
-
-sources:
-  - text: Standard textbook reference
 
 # Psychology
 
@@ -181288,10 +180983,6 @@ Keep practising and reviewing to master this topic.
 ## Index
 URL: https://ib.wyattau.com/psychology/sociocultural/
 
-sources:
-  - text: Standard textbook reference
-
-
 This section provides study materials and resources for sociocultural. Revision works best in one direction here: read Sociocultural, attempt the practice problems cold, and only then check the worked solutions.
 
 # Sociocultural
@@ -181315,7 +181006,6 @@ This section provides study materials and resources for sociocultural. Revision 
 
 Use the diagnostic tests to find out whether Sociocultural needs another pass before your exam, rather than revising topics you have already mastered.
 Use the cross-references to link related concepts across subjects where applicable.
-
 
 ## Overview
 
@@ -185096,11 +184786,6 @@ Human behaviour emerges from the interaction of biological, cognitive, and socia
 ## Index
 URL: https://ib.wyattau.com/zh/
 
-sources:
-  - text: Standard textbook reference
-
-
-
 ## IB 学习笔记
 
 针对 IB 国际文凭文凭课程的全面学习资料，涵盖数学、科学和人文科目。
@@ -185169,95 +184854,33 @@ IB 课程还强调国际视野和文化理解。通过学习不同学科，学�
 **实践出真知**: 理论知识需要通过实践来巩固。多做 past papers，熟悉考试题型和时间管理。练习题不仅帮助你检验知识，还帮助你发展考试技巧。
 
 ---
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 *此页面为中文版本。部分内容可能尚未完全翻译。我们持续添加新的中文内容，以满足中文使用者的学习需求。*
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 ## Common Mistakes
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 **Assuming language affects concept difficulty:** Technical concepts are universal. The language of instruction doesn't change the underlying science or mathematics. A triangle is a triangle whether you call it "triangle" or "三角形". The formulas, laws, and principles are the same regardless of the language used to describe them.
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 **Not using both English and Chinese resources:** Some concepts are better explained in one language. Use both to deepen understanding. English resources may have more detailed explanations for some topics, while Chinese resources may provide clearer examples for others. Bilingual study is a strength, not a weakness.
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 **Forgetting that IB exams are in English:** Even if you study in Chinese, practice answering in English to prepare for the actual exam format. This includes learning the technical vocabulary in English for each subject. Start building your English academic vocabulary early.
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 **Neglecting cross-subject connections:** IB rewards students who can connect concepts across subjects. For example, understanding statistical methods (Maths) helps in Psychology research methods; understanding chemical bonding (Chemistry) helps in Biology molecular biology. These connections demonstrate deep understanding.
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 **Not practising with past papers:** Understanding concepts is necessary but not sufficient. IB exams require specific question-answering techniques that can only be developed through practice with actual exam questions. Past papers are the best preparation tool available. Complete at least two full past papers under timed conditions for each subject before the exam.
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 **Over-relying on translation:** While translating concepts can help initial understanding, try to think in English for technical terms. This builds the academic language skills needed for exam success and university study. Start with the most important terms for each subject and gradually expand your vocabulary.
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 **Ignoring command terms:** IB exams use specific command terms (explain, evaluate, discuss, compare) that require different types of answers. Learn what each command term means and structure your answers accordingly. A common mistake is providing description when evaluation is required.
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 **Not managing time effectively:** IB exams are time-pressured. Practice answering questions within the time limits. If a question is worth 10 marks, it should take approximately 15 minutes. Allocate time proportionally and move on if you get stuck.
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 ## Cross-References
-sources:
-  - text: Standard textbook reference
 
-sources:
-  - text: Standard textbook reference
 - **[Biology](../biology/flashcards-cell-biology):** 生物学研究生命体的结构、功能和相互关系
-sources:
-  - text: Standard textbook reference
 - **[Chemistry](../chemistry/flashcards-atomic-structure):** 化学研究物质的组成、结构、性质和变化规律
-sources:
-  - text: Standard textbook reference
 - **[Physics](../physics/flashcards-kinematics):** 物理学研究物质运动和能量的基本规律
-sources:
-  - text: Standard textbook reference
 - **[Mathematics](../maths/flashcards-calculus):** 数学是科学的语言，提供定量分析工具
-sources:
-  - text: Standard textbook reference
 - **[Psychology](../psychology/flashcards-cognitive):** 心理学研究人类行为和心理过程
-sources:
-  - text: Standard textbook reference
 - **[Geography](../geography/flashcards-climate-change):** 地理学研究人类与环境的相互关系
-sources:
-  - text: Standard textbook reference
 - **[Economics](../economics/flashcards-microeconomics):** 经济学研究资源配置和人类选择行为
-sources:
-  - text: Standard textbook reference

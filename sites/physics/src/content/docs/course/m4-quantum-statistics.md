@@ -284,4 +284,3 @@ $\blacksquare$
   spectrum re-derived without postulate.
 - **[N4: Superconductivity](/course/n4-superconductivity/)**: fermions
   pairing into bosons, and condensing.
-

@@ -266,4 +266,3 @@ engineering, one nanometre at a time. $\blacksquare$
   single-slit twin, and why telescopes have resolution limits.
 - **[Stage K: Quantum Foundations](/hub/)**: the single-photon
   interference that made the amplitude a probability.
-

@@ -259,4 +259,3 @@ $\blacksquare$
   the slope Curie's law measures.
 - **[N4: Superconductivity](/course/n4-superconductivity/)**: the
   perfect diamagnet, and where $\chi$ hits its floor.
-

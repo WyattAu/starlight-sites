@@ -1725,7 +1725,6 @@ Higher biodiversity generally leads to greater ecosystem stability:
 
 concepts, experimental evidence, and real-world applications.
 
-
 **Key concepts include:**
 
 - Mendelian inheritance
@@ -1736,7 +1735,6 @@ concepts, experimental evidence, and real-world applications.
 
 Success requires the ability to recall specific factual content, apply knowledge to novel scenarios,
 and evaluate experimental evidence critically.
-
 
 ## Worked Examples
 

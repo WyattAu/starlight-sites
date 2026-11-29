@@ -258,4 +258,3 @@ optical career is decided. $\blacksquare$
   the optics the gap decides.
 - **[N2: Semiconductors](/course/n2-semiconductors-and-the-band-gap/)**:
   the gap, engineered.
-

@@ -1268,7 +1268,6 @@ after POST processing, so the Back button returns to the form, not the POST requ
 
 multimedia, including key theories, case studies, and management strategies.
 
-
 **Key concepts include:**
 
 - geographical concepts and theories
@@ -1279,7 +1278,6 @@ multimedia, including key theories, case studies, and management strategies.
 
 Using specific case studies and data to support arguments is essential for achieving the highest
 marks in geography assessments.
-
 
 ## Worked Examples
 

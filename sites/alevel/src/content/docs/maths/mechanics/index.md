@@ -1,14 +1,9 @@
 ---
 
-sources:
-  - text: Standard textbook reference
-
 date: 2026-07-23T21:57:32+01:00
 title: "Mechanics"
 description: "A-Level Maths Mechanics notes covering key definitions, core concepts, worked examples, and practice questions for systematic exam preparation and revision."
 ---
-sources:
-  - text: Standard textbook reference
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">

@@ -173,7 +173,6 @@ maps to zero (the kernel) and the part that maps injectively (the extension).
 The splitting is possible by basis extension, and then the theorem is just
 counting.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -184,8 +183,6 @@ counting.
 5. What does basis extension give?
 
 *Answers:* **1.** Associative commutative addition with identity and inverses; $1v = v$; $(\alpha\beta)v = \alpha(\beta v)$; two distributivities. **2.** A dependent member can be deleted while still spanning, contradicting minimality (Theorem 1.2). **3.** An independent list in a finitely spanned space has length at most the spanning list (Lemma 1.3). **4.** Lemma 1.3 applied in both directions between two bases (Corollary 1.4). **5.** Any independent list extends, using pieces of a spanning list, to a basis (Lemma 1.5).
-
-
 
 :::
 **Ponder (invent the dual basis).** Given a basis $e_1, \ldots, e_n$ of $V$, attempt to invent linear functionals $e^1, \ldots, e^n$ on $V$ that "read off" coordinates: what must $e^i(e_j)$ be for the reading to work, and why do the $e^i$ form a basis of the dual?
@@ -278,7 +275,6 @@ transformation from the identity functor to the double-dual functor: the
 square above is exactly the commuting square from the definition of a natural
 transformation.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -289,8 +285,6 @@ transformation.
 5. Compute $e^3(v)$ for $v = 2e_1 - e_3$.
 
 *Answers:* **1.** Functionals $e^j$ with $e^j(e_i) = \delta_{ij}$. **2.** $\operatorname{ev}$ uses no choice of basis; the isomorphism $V \cong V^*$ needs one. **3.** $T^*(\varphi) = \varphi \circ T$. **4.** $T^{**} \circ \operatorname{ev}_V = \operatorname{ev}_W \circ T$: the square commutes. **5.** $-1$.
-
-
 
 :::
 ## 3. Quotient Spaces
@@ -329,7 +323,6 @@ $V/U$ has the form $\pi(v)$ (surjectivity, Theorem 3.1), so any $\bar{S}$
 with $\bar{S} \circ \pi = T$ must send $\pi(v)$ to $T(v)$; there is no
 freedom left. $\blacksquare$
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -340,10 +333,6 @@ freedom left. $\blacksquare$
 5. What makes a map out of the quotient well defined?
 
 *Answers:* **1.** v + U = v' + U exactly when v - v' lies in U. **2.** The quotient map sends v to U exactly when v lies in U. **3.** A map killing U factors uniquely through the quotient map (Theorem 3.2). **4.** dim V minus dim U. **5.** It must take the same value on every representative: its pre-composition must kill U.
-
-
-
-
 
 :::
 ## 4. Alternating Forms and the Determinant
@@ -598,7 +587,6 @@ one exists (Theorem 4.7), so the determinant exists and is unique, and the
 Leibniz formula is exactly what uniqueness dictates. Multiplicativity then
 falls out of composing an alternating form with a linear map.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -609,10 +597,6 @@ falls out of composing an alternating form with a linear map.
 5. What is the determinant of the inverse in terms of the determinant?
 
 *Answers:* **1.** sigma P equals the sign times P, for P the product of (x_i - x_j) over i less than j (Proposition 4.3). **2.** Signs multiply: a transposition has sign minus one (Proposition 4.3). **3.** An alternating n-form is the Leibniz form times its value on the basis (Theorem 4.6). **4.** Only the identity permutation survives the delta coordinates. **5.** Its reciprocal: the two determinants multiply to the determinant of the identity, which is one.
-
-
-
-
 
 :::
 ## 5. The Exterior Algebra
@@ -779,7 +763,6 @@ is a short universal-property argument, constructed when it is first needed
 for differential forms; the individual powers built here are what the
 intervening levels use.
 
-
 **Quick check.**
 :::note[Quick check]
 
@@ -791,8 +774,6 @@ intervening levels use.
 6. Write $v_1 \wedge \cdots \wedge v_n$ in terms of the determinant.
 
 *Answers:* **1.** The coset in $F/R$ of a tuple's symbol. **2.** Expand $(v+w) \wedge (v+w) = 0$ (Theorem 5.1). **3.** Substitute the dependence; every resulting term repeats a factor (Corollary 5.2). **4.** Alternating $k$-linear maps factor uniquely through the wedge (Theorem 5.3). **5.** $\binom{n}{k}$; and $\bigwedge^k V = 0$ (Theorem 5.4). **6.** $v_1 \wedge \cdots \wedge v_n = \det(B)\, e_1 \wedge \cdots \wedge e_n$ (Corollary 5.5).
-
-
 
 :::
 ## 6. Problems

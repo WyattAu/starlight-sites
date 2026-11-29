@@ -1,14 +1,9 @@
 ---
 
-sources:
-  - text: Standard textbook reference
 title: "Intermediate"
 description: "This section provides study materials and resources for intermediate. Work through the Kotlin sections in order, starting with Advanced and Basics and building toward Advanced, Basics and Intermediate, then check yourself with the practice problems for each topic."
 date: 2026-01-01T00:00:00Z
 ---
-sources:
-  - text: Standard textbook reference
-
 
 This section provides study materials and resources for intermediate. The Intermediate section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
@@ -35,7 +30,6 @@ This section provides study materials and resources for intermediate. The Interm
 
 The Intermediate section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 Use the cross-references to link related concepts across subjects where applicable.
-
 
 ## Overview
 

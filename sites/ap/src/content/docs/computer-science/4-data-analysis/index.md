@@ -1,13 +1,9 @@
 ---
 
-sources:
-  - text: Standard textbook reference
 title: "Data Analysis"
 description: "This section covers data analysis concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---
-sources:
-  - text: Standard textbook reference
 
 This section covers computational thinking, data structures, algorithms, and systems. Work through Data Analysis alongside the practice problems for Computer Science, then let the diagnostic tests tell you whether it stuck.
 
