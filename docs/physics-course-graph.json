@@ -614,7 +614,7 @@
       "id": "L1",
       "stage": "L",
       "title": "The hydrogen atom: spectra and quantisation",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "K4",
         "K5"
@@ -624,7 +624,7 @@
       "id": "L2",
       "stage": "L",
       "title": "Spin and the Pauli principle",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "L1",
         "K5"
@@ -634,7 +634,7 @@
       "id": "L3",
       "stage": "L",
       "title": "Nuclei: binding, decay, and half-lives",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "J3"
       ]
@@ -643,7 +643,7 @@
       "id": "L4",
       "stage": "L",
       "title": "Particles and the standard model's inventory",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "L3",
         "L2"
