@@ -76,7 +76,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-70 written so far: chapters ship stage by stage, each with full
+74 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -195,10 +195,10 @@ reference notes you can read today.
 
 **Stage N — Condensed Matter** (4 chapters, bands, phonons, and why solids differ from one another)
 
-- Bonds, bands, and why copper conducts — *queued*
-- Semiconductors and the band gap — *queued*
-- Magnetism in matter — *queued*
-- Superconductivity: the zero-resistance state — *queued*
+- Bonds, bands, and why copper conducts — *written*
+- Semiconductors and the band gap — *written*
+- Magnetism in matter — *written*
+- Superconductivity: the zero-resistance state — *written*
 
 **Stage O — The Research Frontier** (4 chapters, the open problems: where the frontier currently sits)
 

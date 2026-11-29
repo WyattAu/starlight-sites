@@ -40249,7 +40249,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-70 written so far: chapters ship stage by stage, each with full
+74 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -40368,10 +40368,10 @@ reference notes you can read today.
 
 **Stage N — Condensed Matter** (4 chapters, bands, phonons, and why solids differ from one another)
 
-- Bonds, bands, and why copper conducts — *queued*
-- Semiconductors and the band gap — *queued*
-- Magnetism in matter — *queued*
-- Superconductivity: the zero-resistance state — *queued*
+- Bonds, bands, and why copper conducts — *written*
+- Semiconductors and the band gap — *written*
+- Magnetism in matter — *written*
+- Superconductivity: the zero-resistance state — *written*
 
 **Stage O — The Research Frontier** (4 chapters, the open problems: where the frontier currently sits)
 
@@ -62296,6 +62296,1063 @@ properties. $\blacksquare$
   jumps latent heats price.
 - **[Stage N: Condensed Matter](/hub/)**: the solid phases, bands,
   and magnets next door.
+
+---
+
+## N1 Bonds Bands And Why Copper Conducts
+URL: https://physics.wyattau.com/course/n1-bonds-bands-and-why-copper-conducts/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage N", "url": "https://physics.wyattau.com/course/"},
+    {"name": "N1: Bonds and Bands", "url": "https://physics.wyattau.com/course/n1-bonds-bands-and-why-copper-conducts/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: why does copper conduct and glass
+not, when both contain oceans of electrons? What is a band? What
+does the Fermi energy (M4) do in a solid? Failure to answer is the
+signal to read closely.
+
+**The Defect.** Metals are explained as "electron gases," which is
+half a theory with a famous failure list. Drude's 1900 classical
+gas got Ohm's law and the Wiedemann-Franz law (conductivity's ratio
+to heat conductivity) right and got metals' heat capacity wrong by
+a factor of a thousand, because it forgot that electrons are
+fermions (L2's exclusion fills a Fermi sea whose only movers are
+the M4 tail). The second defect: bands are drawn without their
+origin, which is arithmetic: $N$ atoms bring $N$ atomic levels,
+level spacing shrinks as the atoms crowd, and the levels smear into
+*bands*, with filled bands unable to conduct and partially filled
+bands conducting freely.
+
+**The One-Line Reveal.** Crowding atoms splits each atomic level
+into a band of $N$ closely spaced levels; a band completely filled
+with paired electrons cannot conduct (nowhere to go), a partially
+filled band conducts at Fermi speed, and the gap between bands is
+why diamond is a rock, silicon is a semiconductor, and copper is a
+wire.
+
+**History.** Paul Drude applied Maxwell's kinetic theory to metals
+in 1900, treating electrons as a classical gas: Ohm's law emerged,
+the ratio of electrical to thermal conductivity (Wiedemann-Franz)
+matched experiment within $10\%$, and the specific heat prediction
+failed spectacularly (metals' electrons contributed almost nothing,
+against the classical $3kT/2$ per electron). The failures waited
+for quantum mechanics: Sommerfeld's 1927 revision imposed Fermi
+statistics (M4's sea), solving the heat capacity instantly, and
+Felix Bloch's 1928 theorem described electron waves in periodic
+lattices (Bloch waves, plane waves modulated by the lattice's
+periodicity). Alan Wilson's 1931 band theory classified conductors,
+semiconductors, and insulators by filling and gap, and the
+transistor's 1947 invention (N2) grew directly from Wilson's
+classification.
+
+## 1. Bonds First: Ionic, Covalent, Metallic
+
+Solids hold together by three bond families. **Ionic** (salt):
+electrons transfer, ions attract electrostatically (G2's law
+through the lattice), brittle and high-melting. **Covalent**
+(diamond, silicon): electrons shared between neighbours, bonds
+directional and strong, the crystal an extended molecule. **Metallic**
+(copper): the valence electrons detach and roam, leaving ion cores
+in a shared sea; the bond is nondirectional, which is why metals
+bend rather than shatter, and the sea *is* the conductor. Van der
+Waals bonding (M5's liquid crystals, graphite's layers) holds
+neutral bodies by induced dipoles, weakest of the four.
+
+## 2. Bands: Where the Levels Went
+
+Bring $N$ atoms together and each atom's discrete level splits $N$
+ways by the Pauli principle (L2: no two electrons share a state).
+At solid-state spacing ($2$-$3\,\text{Å}$), the splittings are so
+dense that each atomic level becomes a continuous **band**, with
+gaps between bands where no states exist. Filling order: each band
+holds $2N$ electrons (two spins per level). **Metals** have a
+partially filled band (copper's $4s$ band is half-full): electrons
+at the Fermi surface can absorb any small energy and move, so a
+field accelerates them and current flows. **Insulators** have a
+filled band separated from the next band by a large gap (glass:
+about $9\,\text{eV}$): thermal energies cannot promote electrons,
+and the filled band cannot carry net current by symmetry. **Semiconductors**
+are small-gap insulators (silicon: $1.1\,\text{eV}$), where
+thermal excitation across the gap is rare but nonzero, and N2
+controls it by doping.
+
+**Ponder (attempt Drude's ledger).** Attempt Drude's classical
+ledger honestly: list the model's three successes and three
+failures, and decide which failure the Fermi sea fixed and how.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Successes: Ohm's law with a sensible relaxation time; the
+Wiedemann-Franz ratio within ten per cent; the qualitative response
+to fields. Failures: electron heat capacity predicted at
+$\tfrac{3}{2}kT$ per electron (a thousand times too big);
+electronic mean free paths demanded (classically) absurd hundreds
+of lattice spacings; and sign puzzles in the Hall effect. Sommerfeld's
+fix: electrons fill a Fermi sea (M4), so only the $\sim 1\%$ within
+$kT$ of the Fermi energy participate, killing the heat capacity
+excess, and the Fermi velocity (not thermal velocity) sets the
+transport, dissolving the mean-free-path puzzle: the classical
+model was right about collisions and wrong about who was moving.
+
+</div>
+</details>
+
+**Ponder (attempt the bands).** Attempt to see the band's birth: two
+hydrogen atoms bring two $1s$ levels that split into bonding and
+antibonding (C3's well, doubled); four atoms split four ways. Extrapolate
+to $10^{23}$ atoms and decide what happens to the spacing and the
+bands.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Two atoms: two levels split by the interaction, bonding lower,
+antibonding higher. $N$ atoms: $N$ levels spread across the same
+total energy range, spacing $\propto 1/N$, so at $10^{23}$ atoms
+the spacing is $10^{-23}$ of the band width, far below any
+resolvable energy: a continuum, a band. K4's two-level ponder
+(1.2 Å argon, 27 cm^-1) is the $N = 2$ case; the solid is the same
+arithmetic with $10^{23}$ atoms, and the band's width measures the
+overlap while the gap measures the isolation: chemistry grown
+continuous by repetition.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. State the three bond families and their representative solids.
+2. Compute the density of states argument: how many electron states
+   fit in copper's $4s$ band if copper has $10^{23}$ atoms, and how
+   many conduction electrons it has.
+3. State why a completely filled band carries no net current, from
+   the symmetry of filled states.
+4. Compute the band gap of silicon in joules, and the wavelength of
+   the photon that can promote an electron across it.
+5. Trap: "metals conduct because their electrons are free, while
+   insulators have none." Decide the error and the correct
+   distinction.
+6. Compute copper's Fermi velocity from $E_F = 7\,\text{eV}$
+   (M4), and compare with drift velocity (H1).
+7. Decide why diamond is transparent and silicon is opaque, from
+   the gap and visible light's energy.
+8. Synthesise with M4 and L2: state what the Fermi sea owes to the
+   Pauli principle, and why only the $kT$-tail near $E_F$
+   participates in conduction.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Ionic (NaCl), covalent (diamond, silicon), metallic (copper),
+with van der Waals as the fourth, weakest family (graphite layers,
+M5's liquid crystals).
+**2.** One $4s$ level per atom gives $10^{23}$ levels, $2\times
+10^{23}$ electron slots; copper contributes one conduction electron
+per atom: $10^{23}$ electrons in $2\times10^{23}$ slots, a half-
+filled band, the metal's fingerprint.
+**3.** In a filled band every state pairs with a state of opposite
+velocity ($\pm k$), so for every electron moving right another
+moves left: net current zero, and no small field can change that
+because there are no empty states to redistribute into.
+**4.** Silicon's gap $1.1\,\text{eV} \approx 1.76\times10^{-19}\,
+\text{J}$; the promoting photon needs $\lambda \le hc/E \approx
+1.1\,\mu\text{m}$: infrared and shorter wavelengths are absorbed,
+visible light partially penetrates (silicon's faint red sheen).
+**5.** Both classes have oceans of electrons; the difference is
+band filling. Metals: partially filled band, states available at
+the Fermi surface. Insulators: full bands plus a gap too wide for
+thermal promotion: availability, not abundance.
+**6.** $v_F = \sqrt{2E_F/m} = \sqrt{2 \times 7 \times 1.6\times
+10^{-19}/9.11\times10^{-31}} \approx 1.6\times10^6\,\text{m/s}$,
+against drift's $0.7\,\text{mm/s}$: the sea ripples at Fermi speed
+while the current crawls, two speeds for two questions.
+**7.** Diamond's gap $5.5\,\text{eV}$ exceeds visible photons'
+$1.8$-$3.1\,\text{eV}$, so visible light cannot promote electrons
+and passes through: transparent. Silicon's $1.1\,\text{eV}$ is
+below visible, so visible photons promote electrons and are
+absorbed: opaque. Transparency is band-gap arithmetic, which is
+why glass (like diamond) is an oxide with a wide gap.
+**8.** The Fermi sea is Pauli's sea: two electrons per level,
+climbing to $E_F$ (L2's arithmetic at $10^{23}$ scale). Conduction
+involves only electrons within $kT \approx 0.025\,\text{eV}$ of
+$E_F$, one part in $250$ at room temperature: M4's tail is who
+moves, and the sea's depth is why metals' heat capacity looked
+classically impossible (Drude's error).
+
+</div>
+</details>
+
+:::
+
+## Worked Example: Why Diamond Sparkles and Silicon Doesn't
+
+**Problem.** Diamond's band gap is $5.5\,\text{eV}$; silicon's is
+$1.1\,\text{eV}$. Compute each against the visible spectrum's
+photon energies ($1.8$ to $3.1\,\text{eV}$), state what fraction of
+visible light each absorbs, and decide why jewellery and solar
+cells chose different stones.
+
+**Solution.** Diamond: every visible photon carries less than
+$5.5\,\text{eV}$, so none can promote an electron across the gap;
+visible light passes without absorption, and only ultraviolet
+($\lambda < 225\,\text{nm}$) is stopped. The crystal is transparent,
+and its sparkle is all refraction (I1's high index, $n = 2.4$,
+giving a $24.4^\circ$ critical angle and total internal
+reflection's glitter). Silicon: every visible photon exceeds
+$1.1\,\text{eV}$, so all visible light is absorbed promoting
+electrons, and only infrared passes. The crystal is opaque, and the
+same absorption makes it a solar cell: photons above the gap
+generate electron-hole pairs that the junction collects. One
+number, $E_g$, separates a gemstone from a power plant: jewellery
+wants the wide gap (transparency), photovoltaics want the narrow
+one (absorption), and the band's edge is where each material's
+optical career is decided. $\blacksquare$
+
+## Common Pitfalls
+
+- **Explaining conductivity by "free electrons" alone.** The sea is
+  everywhere; conduction needs an *unfilled band*, and the
+  availability of empty states at the Fermi surface is the metal's
+  actual credential.
+- **Forgetting Pauli in the solid.** The $N$-fold level splitting is
+  exclusion's demand: without it, all electrons would sit in one
+  level and no bands would form.
+- **Confusing band gap with bond strength.** Diamond's gap is about
+  electronic excitation; its hardness is covalent bond geometry.
+  The same crystal can be hard, transparent, and an insulator for
+  three separate reasons.
+- **Applying the free-electron model everywhere.** It works for
+  simple metals; semiconductors' doped bands, transition metals'
+  $d$-bands, and every real band structure need Bloch's periodic
+  potential, and the corrections are N2's subject.
+
+## Cross-References
+
+- **[M4: Quantum Statistics](/course/m4-quantum-statistics/)**: the
+  Fermi sea and its tail.
+- **[L2: Spin and Pauli](/course/l2-spin-and-the-pauli-principle/)**:
+  the exclusion that splits the levels.
+- **[I1: Reflection and Refraction](/course/i1-reflection-refraction/)**:
+  the optics the gap decides.
+- **[N2: Semiconductors](/course/n2-semiconductors-and-the-band-gap/)**:
+  the gap, engineered.
+
+---
+
+## N2 Semiconductors And The Band Gap
+URL: https://physics.wyattau.com/course/n2-semiconductors-and-the-band-gap/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage N", "url": "https://physics.wyattau.com/course/"},
+    {"name": "N2: Semiconductors", "url": "https://physics.wyattau.com/course/n2-semiconductors-and-the-band-gap/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what does doping silicon with
+phosphorus do? What happens where p-type meets n-type? Why does
+current flow through a diode one way? Failure to answer is the
+signal to read closely.
+
+**The Defect.** Semiconductors are explained as "materials that
+sometimes conduct," which hides the whole industry. The physics:
+semiconductors are *engineerable*, and that is their entire
+advantage. Doping adds one impurity atom per million and multiplies
+conductivity a millionfold; joining p-type to n-type builds a
+built-in electric field that passes current one way (the diode);
+stacking junctions makes amplification (the transistor); and the
+band gap itself is a design dial (N1's number), tunable by alloy to
+emit any colour of light. The second defect is historical: the
+transistor's December 1947 demonstration was three men, one
+paperclip, and a germanium slab, and the Nobel and the industry
+both followed.
+
+**The One-Line Reveal.** Doping turns silicon's $10^{10}$ thermal
+carriers per cubic centimetre into $10^{16}$, a millionfold
+amplification from one impurity atom per million; a p-n junction's
+depletion region carries a built-in $0.7\,\text{V}$ field that
+gates current one way, and the band gap, alloyed, emits any colour
+of light you can name.
+
+**History.** John Bardeen, Walter Brattain, and William Shockley at
+Bell Labs pursued a solid-state amplifier through 1947; on 23
+December, Brattain and Bardeen's point-contact device (a germanium
+slab, a gold foil triangle cut with a razor, a paperclip spring)
+amplified a signal by changing contact voltage: the transistor.
+Shockley's junction transistor (1951) made it manufacturable; all
+three shared the 1956 Nobel, and Shockley's later trajectory
+(founding Fairchild, then Silicon Valley's darkest scientific
+footnote as a race theorist) is a standing warning that technical
+brilliance travels separately from judgment. Jack Kilby (1958,
+germanium, wires by hand) and Robert Noyce (1959, silicon, printed
+connections) built the integrated circuit, sharing patents in court
+and the 2000 Nobel with Kilby alone. Gordon Moore's 1965 observation
+(doubling every two years) became the industry's law. Shuji
+Nakamura's 1993 indium-gallium-nitride blue LED completed the colour
+triangle (Nobel 2014 with Akasaki and Amano) and made white
+lighting from semiconductors possible.
+
+## 1. Doping: a Millionfold from One-in-a-Million
+
+Pure silicon holds about $10^{10}$ thermally promoted carriers per
+cubic centimetre (the $1.1\,\text{eV}$ gap's leakage). Doping with
+phosphorus (five valence electrons, one spare) plants a donor level
+just below the conduction band: each phosphorus donates its extra
+electron at room temperature, and one part-per-million doping lifts
+the carrier count to $10^{16}$-$10^{17}$: **n-type**. Doping with
+boron (three valence electrons) creates holes, missing electrons
+that behave as positive carriers: **p-type**. The Fermi level
+(M4's sea surface) shifts toward the conduction or valence band
+respectively, and the carrier arithmetic, not the atom count, is
+what the device reads.
+
+## 2. The Junction: a Built-in Field
+
+Join p-type and n-type: electrons diffuse into the p side, holes
+into the n side, and the departing charges leave a **depletion
+region** of fixed ionized dopants straddling the junction. Its
+field (about $0.7\,\text{V}$ across silicon's junction) opposes
+further diffusion, and equilibrium freezes the barrier in.
+Forward bias (positive on p) shrinks the barrier and current flows
+exponentially; reverse bias grows it, and only the tiny leakage
+remains: the diode. A solar cell is the same junction run
+backwards: absorbed photons (N1's gap arithmetic) create
+electron-hole pairs, the built-in field separates them, and the
+voltage is the light's harvest. An LED is the diode's emission:
+forward-injected electrons recombine across the gap, and the photon
+carries the gap's energy, which is why LED colour is set by the
+band gap and alloying is colour tuning.
+
+**Ponder (attempt the junction).** Attempt to see the depletion
+region's birth: two doped crystals joined, carriers diffusing down
+their gradients, and the ionized dopants left behind. Attempt to
+compute why the built-in field stops the diffusion exactly at
+$0.7\,\text{V}$ rather than some other number.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The built-in voltage equals the Fermi levels' difference before
+contact: it is set by the doping densities through
+$V_\text{bi} = (kT/q)\ln(N_A N_D/n_i^2)$, logarithmic in the doping
+and anchored by the intrinsic carrier concentration $n_i$. For
+silicon's $n_i = 10^{10}$ and dopes of $10^{16}$-$10^{17}$, the
+logarithm is near $28$, and $kT/q$ at room temperature is
+$25.9\,\text{mV}$: the product lands near $0.7\,\text{V}$. The
+number is thermodynamics' (M3's chemical potential difference),
+not metallurgy's: change the doping by tenfold and the barrier
+moves by $60\,\text{mV}$, which is why diode thresholds cluster
+and why germanium's smaller gap gives $0.3\,\text{V}$.
+
+</div>
+</details>
+
+**Ponder (attempt the blue LED).** Attempt to see why blue LEDs took
+thirty years after red ones (1962 to 1993): what does a $2.7$ to
+$3.4\,\text{eV}$ gap demand of the crystal, and what did Nakamura's
+two-flow MOCVD growth fix?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Blue needs a wide-gap material with a *good crystal*: gallium
+nitride's $3.4\,\text{eV}$ is right, but growing its lattice
+without dislocations defeated every substrate (sapphire's lattice
+mismatch spawns defects that swallow carriers before they emit).
+Nakamura's two-flow MOCVD fed reactants horizontally then
+vertically, growing a low-defect buffer layer, and doping tricks
+(slightly indium-rich active regions) localized the emission: blue
+at last, then white (blue LED plus yellow phosphor), then the
+lighting industry's rewrite. The band gap dial was always there;
+the crystal growth was the thirty-year wall, and materials science
+was the bottleneck that no circuit design could route around.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute silicon's intrinsic carrier density's ratio to its atom
+   density ($5\times10^{22}\,\text{cm}^{-3}$), and what a
+   $10^{16}$ doping does to it.
+2. State what n-type and p-type doping contribute, and which
+   impurity family (valence) each comes from.
+3. Compute the current ratio through a diode when forward bias
+   changes from $0.5\,\text{V}$ to $0.7\,\text{V}$ ($I \propto
+   e^{qV/kT}$).
+4. State what the depletion region is made of, and why its field
+   gates current.
+5. Trap: "doping adds electrons permanently, so the semiconductor
+   becomes a metal." Decide the two errors.
+6. Compute the wavelength of an LED made from a $2.26\,\text{eV}$
+   gap material, and its colour.
+7. Decide why solar cells and LEDs are the same junction run
+   backward, and what sets each one's efficiency limit.
+8. Synthesise with N1 and M3: state which band property doping
+   shifts (the Fermi level), and what M3's partition arithmetic
+   computes for the junction's carrier populations.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Intrinsic ratio: $10^{10}/5\times10^{22} = 2\times10^{-13}$:
+two electrons per ten trillion atoms conduct intrinsically; doping
+to $10^{16}$ raises the conducting fraction to $2\times10^{-7}$,
+a millionfold lift from a millionfold dilution.
+**2.** n-type: donor electrons (phosphorus, five valence);
+p-type: acceptor holes (boron, three valence). The spare electron
+and the missing electron are the two currencies.
+**3.** $I_2/I_1 = e^{q(0.7-0.5)/kT} = e^{0.2/0.0259} \approx
+e^{7.7} \approx 2200$: two hundred millivolts of forward bias
+multiplies current two-thousandfold, the diode equation's
+exponential tyranny that makes voltage thresholds so sharp.
+**4.** Fixed ionized dopant atoms (negative acceptors on the p
+side, positive donors on the n side) with no mobile carriers: an
+insulating layer carrying the built-in field, the gate that
+passes current only when the external bias overcomes it.
+**5.** Error one: the donated electrons are mobile, but the
+ionized donors stay fixed, and the crystal remains a
+semiconductor with an engineered Fermi level. Error two: even at
+metallike carrier density, the electrons sit in a *doped*
+band structure, not a partially filled metal band: doping moves
+the Fermi level, it does not create a metal.
+**6.** $\lambda = 1240/2.26 \approx 549\,\text{nm}$: yellow-green,
+the phosphor-friendly region, and why indium alloying shifting the
+gap upward gives blue while aluminium shifting it downward gives
+red.
+**7.** Same junction, opposite energy flow: the LED turns
+electrical work into photons at the gap's energy; the solar cell
+turns photons above the gap into separated electron-hole pairs and
+voltage. Each is capped by thermodynamics (the LED by I2's
+entropy-free emission needing current above threshold, the cell by
+the gap-versus-spectrum compromise that lands the practical
+maximum near $33\%$, the Shockley-Queisser bound).
+**8.** Doping shifts the Fermi level's position inside the gap
+(M4's sea surface, moved); and M3's partition arithmetic sets the
+carrier populations at the junction's local band edges, the
+same exponential that becomes the diode equation's
+$e^{qV/kT}$.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Blue LED's Colour
+
+**Problem.** An indium-gallium-nitride LED has an active-region gap
+of $2.76\,\text{eV}$. Compute the emission wavelength and colour,
+the forward voltage needed to inject carriers, and why the LED's
+efficiency collapses if the gap is alloyed down to
+$2.2\,\text{eV}$.
+
+**Solution.** Emission wavelength:
+
+$$
+\lambda = \frac{hc}{E_g} = \frac{1240\,\text{eV}\,\text{nm}}
+{2.76\,\text{eV}} \approx 450\,\text{nm}
+$$
+
+blue. Forward injection needs roughly the gap's voltage:
+$V_f \approx E_g/e \approx 2.8\,\text{V}$ plus resistive overheads,
+which is why blue LEDs run near $3\,\text{V}$ while red ones
+($1.9\,\text{eV}$) run near $2\,\text{V}$. Alloying *down* to
+$2.2\,\text{eV}$ ($\lambda \approx 564\,\text{nm}$, green) in a
+nitride crystal backfires: high indium content strains the lattice
+and creates defects, and carriers recombine *without* photons
+(non-radiative loss), so efficiency collapses instead of shifting
+cleanly. Nakamura's Nobel was the growth recipe that kept the
+crystal perfect at the wide gap; the physics says the colour dial
+and the crystal quality are the same dial, and every white bulb in
+the room runs on $450\,\text{nm}$ blue pumping yellow phosphor.
+$\blacksquare$
+
+## Common Pitfalls
+
+- **Reading "semiconductor" as "half conductor."** Intrinsic
+  silicon conducts a trillion times worse than copper; doped
+  silicon conducts exponentially better per impurity atom, and the
+  word describes the band gap, not the quality.
+- **Forgetting the junction's own voltage.** The $0.7\,\text{V}$
+  built-in field is thermodynamic (M3's chemical potential
+  difference), not a battery; it gates current and cannot power
+  anything by itself.
+- **Assuming doping is permanent in every sense.** The dopant atoms
+  stay put, but carriers recombine, drift, and are re-supplied:
+  a doped semiconductor in equilibrium is a dynamic population, not
+  a charged capacitor.
+- **Expecting LED colour from the current.** Colour is the gap;
+  current is the count of photons. Dim the current and the colour
+  stays, which is why phosphors and alloys, not dimmers, tune LED
+  light.
+
+## Cross-References
+
+- **[N1: Bonds and Bands](/course/n1-bonds-bands-and-why-copper-conducts/)**:
+  the band structure doping engineers.
+- **[M3: Partition Functions](/course/m3-partition-functions/)**: the
+  exponential the diode equation inherits.
+- **[I2: Interference](/course/i2-interference-youngs-experiment/)**:
+  the photon statistics of emitted light.
+- **[N4: Superconductivity](/course/n4-superconductivity/)**: the
+  other extreme of conduction, zero resistance.
+
+---
+
+## N3 Magnetism In Matter
+URL: https://physics.wyattau.com/course/n3-magnetism-in-matter/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage N", "url": "https://physics.wyattau.com/course/"},
+    {"name": "N3: Magnetism in Matter", "url": "https://physics.wyattau.com/course/n3-magnetism-in-matter/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: are all metals magnetic? What
+temperature kills iron's magnetism? Why isn't every iron nail a
+magnet? Failure to answer is the signal to read closely.
+
+**The Defect.** Magnetism in matter is taught as a zoo of names
+(para, ferro, dia) with no organizing principle. The organizing
+principle is L2's electron spins in three arrangements: aligned
+with the field (paramagnetism, weak), locked aligned in domains
+(ferromagnetism, strong), and paired into cancellation
+(diamagnetism, weaker still, present everywhere and swamped
+wherever the stronger responses appear). The second defect: ferromagnetism's *domains* (Weiss's
+1907 hypothesis, confirmed by powder-pattern imaging) explain both
+why iron magnets stick and why every iron nail is not a magnet.
+
+**The One-Line Reveal.** All magnetism in matter is electron spins:
+unpaired spins align with fields (paramagnetism, $\chi \propto 1/T$),
+exchange forces lock them into domains whose orientations decide
+whether the bulk is a magnet (ferromagnetism), paired electrons
+generate a feeble opposing response (diamagnetism), and temperature
+destroys alignment at the Curie point, iron's being $770^\circ\text{C}$.
+
+**History.** Pierre Curie's 1895 doctoral thesis measured
+paramagnetic susceptibility falling as $1/T$ (Curie's law) and
+ferromagnetism's sudden death at high temperature (the Curie
+point). Pierre Weiss hypothesized domains in 1907: regions of
+locked alignment whose walls move under external fields; the
+powder patterns of 1931 (Bitter figures) made the walls visible,
+and Louis Néel added antiferromagnetism (1930s) and ferrimagnetism
+(Nobel 1970): lattices of opposing spins that cancel or
+half-cancel. The modern magnet record belongs to
+neodymium-iron-boron (1984), whose energy product is ten times
+alnico's, and whose rare-earth price is the electric-vehicle
+motor's supply-chain headline.
+
+## 1. The Zoo, Organized by Spins
+
+**Diamagnetism** (all matter): paired electrons respond to a field
+by induced orbital currents that oppose it, $\chi < 0$ at around
+$10^{-5}$: copper, gold, water, and the frog that levitated in
+Nijmegen's $16\,\text{T}$ magnet. **Paramagnetism** (unpaired
+spins): spins align with the field against thermal chaos, $\chi >
+0$ and $\propto 1/T$ (Curie's law), around $10^{-3}$ in salts.
+**Ferromagnetism** (iron, nickel, cobalt): quantum exchange forces
+neighbouring spins to lock parallel within domains of $10^{12}$-
+$10^{15}$ atoms; the domains' random orientations cancel in bulk,
+and an external field grows favourably-oriented domains at others'
+expense until saturation. **Antiferromagnetism/ferrimagnetism**
+(chromium, magnetite): opposing sublattices cancel completely, or
+cancel incompletely (magnetite's ferrous-ferric imbalance, the
+original lodestone's magnetism).
+
+## 2. Domains, Hysteresis, and the Curie Point
+
+A domain wall is a transition region where spin alignment rotates
+from one domain's direction to another's; walls cost energy (the
+wall's area times wall energy density) but dividing into domains
+cuts the external field's energy, so the equilibrium domain size is
+a compromise. External fields move walls (soft magnets: easy,
+reversible, transformer cores) or pin them (hard magnets: hysteresis
+loops wide, permanent magnets). Heating past the **Curie
+temperature** thermalizes the alignment: iron's domains dissolve at
+$770^\circ\text{C}$, nickel's at $355^\circ\text{C}$, cobalt's at
+$1115^\circ\text{C}$, and the magnetism returns on cooling as fresh
+domains form, which is the induction cooktop's safety logic and the
+demagnetizer's trick.
+
+**Ponder (attempt the nail).** Attempt to explain why an iron nail
+sits unmagnetized: what are its domains doing, what does a nearby
+magnet do to them, and why does stroking with a magnet leave the
+nail magnetized?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The nail's domains point every which way, cancelling in bulk:
+randomization costs no energy, and a single-domain nail would carry
+a large external field whose energy the domain walls avoid.
+Bringing a magnet near pushes favourably-oriented domains to grow
+at their neighbours' expense (walls move), magnetizing the nail
+temporarily. Stroking drags the walls bodily along the nail,
+leaving the domains aligned along the stroke: permanent
+magnetization by wall positioning, which is why soft iron loses it
+(walls spring back) and hard steel keeps it (defects pin the walls,
+which is why hard steel and permanent magnets are the same
+material science).
+
+</div>
+</details>
+
+**Ponder (attempt Curie's law).** Attempt to derive paramagnetic
+susceptibility's $1/T$ dependence: spins aligning against thermal
+chaos, the competition whose ratio Curie measured, and the
+connection to M2's temperature arithmetic.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Each spin's energy in the field is $\pm\mu B$, and the thermal
+competition is Boltzmann's: the aligned fraction exceeds the
+anti-aligned by $e^{2\mu B/kT}$. For weak fields the magnetization
+becomes $M \propto (\mu B/kT)$: doubling the field doubles
+alignment, doubling the temperature halves it, and
+$\chi = C/T$ falls out with Curie's constant $C$ set by the spin
+density and moment. The $1/T$ is entropy versus energy, M2's
+slope arithmetic at one spin: alignment orders (entropy cost),
+heat punishes ordering (thermal chaos), and Curie's law is the
+exchange rate measured.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. List the five magnetic behaviours with one material each, and
+   rank them by strength.
+2. Compute iron's Curie temperature in kelvin, and state what
+   happens to a magnetized screwdriver heated past it in a bonfire.
+3. State what exchange force does and what distinguishes
+   ferromagnetism from paramagnetism.
+4. Compute a domain's linear size for $10^{13}$ spins at iron's
+   atomic density ($8.5\times10^{28}\,\text{m}^{-3}$).
+5. Trap: "all metals are attracted to magnets." Decide which
+   families the claim covers and what copper and gold do.
+6. State what hysteresis means for a transformer core, and why
+   laminations and soft iron are chosen.
+7. Decide why diamagnetism is called "universal and invisible
+   in normal settings," and which famous demonstration made it
+   visible.
+8. Synthesise with L2 and H2: state which L2 property all of this
+   chapter's magnetism runs on, and which H2 counting the domains
+   amplify.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Ferromagnetic (iron, strongest; domains lock), ferrimagnetic
+(magnetite; sublattices half-cancel), paramagnetic (aluminium;
+spins align, $\chi \propto 1/T$), antiferromagnetic (chromium;
+sublattices cancel), diamagnetic (copper, water, everything;
+induced opposition, $\chi < 0$, weakest): five families, one spin
+origin.
+**2.** $1043\,\text{K}$ ($770^\circ\text{C}$); the screwdriver's
+domains thermalize into disorder and the tool demagnetizes in the
+fire, recovering its iron but not its memory: the Curie point is
+why quenching and heat treatment rewrite magnet history.
+**3.** Exchange (a quantum effect favouring parallel neighbour
+spins in iron) locks spins into domains *without* a field;
+paramagnetism aligns only against a field and forgets when it
+leaves. Ferromagnetism remembers; paramagnetism does not.
+**4.** $n_d = 10^{13}/8.5\times10^{28} \approx 1.2\times
+10^{-16}\,\text{m}^3$, cube root $\approx 5\times10^{-6}\,\text{m}$:
+five microns, matching the powder-pattern domains Bitter's figures
+imaged in 1931.
+**5.** The claim covers ferromagnets (iron, nickel, cobalt) and
+weakly paramagnets (aluminium, platinum); copper, gold, silver,
+and bismuth are diamagnetic, *repelled* feebly, and water's
+diamagnetism is the frog levitation's physics: "metals are
+magnetic" covers two families out of five.
+**6.** Hysteresis is the magnetization lagging the field, and the
+loop's area is energy burned per cycle: transformer cores want
+narrow loops (soft iron, laminated to cut eddy currents), so the
+ AlternatingCurrent cycle heats the core as little as possible.
+**7.** Diamagnetism exists in everything (paired electrons respond
+oppositely) but loses to stronger responses; it became visible
+when Andre Geim levitated a live frog in a $16\,\text{T}$ magnet
+(2000, Ig Nobel then real Nobel 2010 for graphene): diamagnetism's
+moment, lifting biology with pure $\chi < 0$.
+**8.** Every behaviour runs on electron spin's magnetic moment
+(L2's intrinsic $\hbar/2$ plus orbital contributions), and the
+domains multiply the response by H2's counting: the coil's field
+aligns domains, and the domains' alignment builds fields a
+thousandfold, the amplifier that made electromagnets, motors, and
+recording possible.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Induction Cooktop's Secret
+
+**Problem.** An induction cooktop heats a ferromagnetic pan but
+ignores an aluminium one. Compute how the pan's Curie temperature
+bounds its use, why the pan must be ferromagnetic for the eddy
+currents to couple efficiently, and what happens at the pot's
+centre where the field is strongest.
+
+**Solution.** The cooktop's coil (H2's field at
+$20$-$100\,\text{kHz}$) drives eddy currents in the pan's base; the
+heating is resistive ($I^2R$) in the pan's own metal, and
+coupling's efficiency depends on the pan's high magnetic
+permeability concentrating the field lines through the base. Iron's
+$\mu_r \approx 4000$ concentrates the flux; aluminium's $\mu_r
+\approx 1$ passes it unattended, so the aluminium pan sees almost
+no induced current: the cooktop is a transformer with the pan as
+its shorted secondary, and the pan must be the iron-bearing half.
+The pan's temperature cannot exceed iron's Curie point while it
+remains ferromagnetic: past $770^\circ\text{C}$ the permeability
+collapses, coupling drops, and heating self-throttles. The pot's
+centre field is strongest at the coil's core, so the base's outer
+ring heats first, and the cooktop's temperature sensors read the
+curie-limited plateau: the physics of this chapter, running dinner.
+$\blacksquare$
+
+## Common Pitfalls
+
+- **Thinking spin alignment needs a magnet in ferromagnets.**
+  Exchange locks domains spontaneously; the external field only
+  chooses *which* domains grow.
+- **Calling every attraction "magnetic."** Paper sticking to a
+  charged comb is electrostatic polarization (G1); iron sticking
+  to a magnet is ferromagnetic domain growth (this chapter): same
+  verb, different physics.
+- **Forgetting diamagnetism's universality.** Every material has
+  it; it is *visible* only where the stronger responses are absent,
+  which is why the frog levitated and the copper pipe slows magnets
+  (H3's eddy currents doing the braking instead).
+- **Confusing Curie temperature with melting point.** Iron melts at
+  $1538^\circ\text{C}$ but forgets its magnetism at
+  $770^\circ\text{C}$: the magnetic death comes long before the
+  material's.
+
+## Cross-References
+
+- **[L2: Spin and Pauli](/course/l2-spin-and-the-pauli-principle/)**:
+  the spins this chapter arranges.
+- **[H2: Ampere's Law](/course/h2-amperes-law/)**: the fields the
+  domains amplify.
+- **[M2: Boltzmann's Entropy](/course/m2-boltzmanns-entropy-and-temperature/)**:
+  the slope Curie's law measures.
+- **[N4: Superconductivity](/course/n4-superconductivity/)**: the
+  perfect diamagnet, and where $\chi$ hits its floor.
+
+---
+
+## N4 Superconductivity
+URL: https://physics.wyattau.com/course/n4-superconductivity/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage N", "url": "https://physics.wyattau.com/course/"},
+    {"name": "N4: Superconductivity", "url": "https://physics.wyattau.com/course/n4-superconductivity/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: is a superconductor just a wire
+with zero resistance? What does a superconductor do to a magnetic
+field inside it? Why do electrons pair? Failure to answer is the
+signal to read closely.
+
+**The Defect.** Superconductivity is summarized as "zero
+resistance," which misses the defining property: superconductors
+*expel* magnetic fields (the Meissner effect), making them perfect
+diamagnets, and levitation follows from expulsion, not from
+conduction. The second defect: zero resistance sounds like
+"frictionless electrons," when the mechanism is electrons *pairing
+into bosons* and condensing (M4's statistics run by lattice waves),
+one of quantum theory's least intuitive and best-verified stories.
+
+**The One-Line Reveal.** Below a critical temperature, electrons
+pair into bosonic Cooper pairs riding lattice vibrations, and the
+pairs condense into one collective state with zero resistance and
+expelled magnetic fields: a macroscopic quantum state you can hold
+in tongs (with gloves, at liquid-helium or liquid-nitrogen
+temperature).
+
+**History.** Heike Kamerlingh Onnes, having liquefied helium in
+1908 (Nobel 1913), measured mercury's resistance at cryogenic
+temperatures in 1911 expecting a gradual decline toward zero and
+found instead an abrupt plunge at $4.2\,\text{K}$: resistance
+*vanishing*, a new state of matter. Meissner and Ochsenfeld's 1933
+discovery (field expelled from the interior) showed the state was
+more than perfect conduction. The theory waited forty-six years:
+Bardeen, Cooper, and Schrieffer's 1957 BCS theory paired electrons
+through lattice vibrations (phonons), explained the isotope effect,
+and won the 1972 Nobel; Brian Josephson's 1962 tunnelling prediction
+(Nobel 1973) built the SQUID magnetometer. The ceiling stood near
+$23\,\text{K}$ until Bednorz and Müller's 1986 cuprate at $35\,
+\text{K}$ (Nobel 1987, the fastest physics Nobel ever awarded);
+YBCO crossed liquid nitrogen's $77\,\text{K}$ in 1987, and the
+record, hydrogen sulfide at $250\,\text{K}$ under $200$
+gigapascals of pressure (2015-2019), still demands a diamond anvil,
+not a kitchen.
+
+## 1. The State, and Its Two Signatures
+
+**Zero resistance:** persistent currents in superconducting rings
+have flowed for decades without decay, bounding the resistivity
+below $10^{-25}\,\Omega\,\text{m}$ (copper's is $10^{-8}$). Current
+is carried by **Cooper pairs**: two electrons bound by the
+lattice's deformation (one electron pulls positive ions, the
+denser ions attract the second), with integer spin, behaving as
+bosons and condensing into one collective wavefunction (M4's
+statistics). Because the condensate moves as one object, scattering
+off impurities cannot remove energy without breaking pairs: below
+the gap, there is nothing to scatter.
+
+**The Meissner effect:** a superconductor expels interior magnetic
+fields, screening them with surface supercurrents: perfect
+diamagnetism, not merely perfect conduction. Levitation follows:
+the expelled field's pressure ($P = B^2/2\mu_0$, N2's geometry in
+magnetic costume) supports the superconductor above the magnet.
+The effect also sets the critical field, above which
+superconductivity dies, and with the critical current, defines the
+three-number operating envelope every magnet engineer reads.
+
+## 2. High Temperature, and What "High" Means
+
+The cuprates (copper-oxide ceramics) broke the phonon-pairing
+paradigm: their mechanism is still debated, their critical
+temperatures reach $135\,\text{K}$ at ambient pressure, and they
+work in liquid nitrogen ($77\,\text{K}$), a hundred times cheaper
+than liquid helium. Hydrogen sulfide under $200\,\text{GPa}$
+reached $250\,\text{K}$; room-temperature claims have circulated
+and been retracted, and the honest summary is: ambient-pressure
+room-temperature superconductivity remains undiscovered, and its
+discovery would be the largest engineering revolution since
+electricity's. Meanwhile MRI scanners, the LHC's dipoles, fusion
+tokamak coils, and the maglev's guideways all run on the low-
+temperature state, with the MRI's $60\,\text{km}$ of niobium-titanium
+wire as the industry's quiet monument.
+
+**Ponder (attempt the 1911 surprise).** Attempt Onnes' experiment
+as he saw it: cooling mercury to measure how resistance vanishes at
+absolute zero, and what the abrupt $4.2\,\text{K}$ jump implied
+about the state he had found.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Every theory expected resistance to decline gradually toward zero
+as thermal scattering died, perhaps reaching zero only at absolute
+zero itself. Onnes' mercury fell normally to $4.2\,\text{K}$, then
+dropped by ten thousandfold in a fraction of a degree: a
+*transition*, not a trend. Abruptness implied a new phase with its
+own boundary, like freezing, and the next decades found the
+boundary's siblings (critical field, critical current) while the
+mechanism waited until 1957. The lesson of abrupt transitions:
+nature's phases have boundaries, and thermodynamics' job is to map
+them.
+
+</div>
+</details>
+
+**Ponder (attempt the pairing).** Attempt to see why electrons, which
+repel each other via Coulomb, bind into pairs: what the lattice's
+deformation does between them, why the pair's spin makes it bosonic
+(M4), and what temperature does to the pairing.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+One electron passing deforms the lattice (positive ions pull
+toward it); the deformation lingers briefly, and a second electron
+riding through finds the region *positively dense*, an attraction
+mediated by the lattice's spring, the phonon. The pair is weak
+(millielectronvolts, against copper's thermal energy at room
+temperature, which is why the state dies at tens of kelvin) but
+has integer spin: a boson, condensable into the collective
+wavefunction by M4's counting. Heat breaks pairs: above the
+critical temperature the phonon glue is thermalized away, the
+condensate evaporates, and resistance returns in a sharp step, the
+mirror image of Onnes' discovery.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the magnetic pressure supporting a levitated
+   superconductor under a $0.1\,\text{T}$ field, and the mass it
+   can hold per square metre.
+2. State the Meissner effect, and why it distinguishes
+   superconductors from perfect conductors.
+3. Compute BCS pair binding energy in kelvin for a
+   $1\,\text{meV}$ gap, and compare with the critical
+   temperature's typical value.
+4. State the three critical numbers every superconducting magnet
+   engineer must respect.
+5. Trap: "high-temperature superconductors work at room
+   temperature." Decide the record, and what "high temperature"
+   means in the field.
+6. Compute the energy gap a Josephson junction's photons need, and
+   state what SQUIDs measure with them.
+7. Decide why persistent currents decay (or rather, why they do
+   not), and what the decade-long experiments bounded.
+8. Synthesise with M4 and L2: state what the Cooper pair's bosonic
+   nature owes to its spins, and which statistics its condensation
+   runs.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $P = B^2/2\mu_0 = 0.01/(2 \times 4\pi\times10^{-7})
+\approx 4000\,\text{Pa}$, supporting about $400\,\text{kg}$ per
+square metre: the maglev's arithmetic, ten times more at
+$0.3\,\text{T}$.
+**2.** Expulsion of interior magnetic fields by surface
+supercurrents, at any field below the critical one. A perfect
+conductor would *retain* its interior field; a superconductor
+*removes* it, which is why levitation is Meissner's signature and
+not conduction's.
+**3.** $\Delta E/k = 10^{-3}\,\text{eV} \times 1.16\times10^4\,
+\text{K/eV} \approx 11.6\,\text{K}$: the pairing energy sits in the
+tens of kelvin, so room temperature's $25\,\text{meV}$ thermal
+energy shreds conventional pairs and only the exotic cuprates
+survive higher.
+**4.** Critical temperature (the state's existence), critical field
+(the Meissner's ceiling), critical current (the surface
+supercurrents' capacity): exceed any one and the superconductor
+quenches to ordinary resistive metal, often violently in a magnet
+full of stored megajoules.
+**5.** The pressure-side record is $250\,\text{K}$ at $200\,\text{GPa}$
+(diamond-anvil laboratory conditions); the ambient-pressure record
+is $135\,\text{K}$ in cuprates; "high temperature" in the field
+means *above liquid nitrogen's* $77\,\text{K}$: room-temperature
+superconductivity at ambient pressure remains an undiscovered
+material.
+**6.** The Josephson junction's photons need the pair-gap energy
+(millielectronvolts), placing its radiation in the microwave-to-
+terahertz band; SQUIDs measure magnetic fields to $10^{-15}\,
+\text{T}$, a billionth of Earth's field, which is why they read
+brains and hearts.
+**7.** The condensate carries current as one collective object with
+no scattering states below the gap: resistance is not small but
+zero, and decade-long ring experiments bound the decay time above
+$100{,}000$ years, the only resistance measurement ever reported
+as a lower limit.
+**8.** Each electron carries spin $\hbar/2$; the pair's two spins
+sum to an integer, making it bosonic, so M4's Bose counting and
+condensation run the state: L2's fermion arithmetic pairing into
+M4's statistics, with the lattice as the matchmaker.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Levitating Cube
+
+**Problem.** A small superconducting cube of face area
+$4\,\text{cm}^2$ levitates above a magnet with $0.15\,\text{T}$
+field at its base. Compute the supporting pressure, the maximum
+mass the cube can carry, and decide what happens if the cube warms
+past its critical temperature mid-flight.
+
+**Solution.** Magnetic pressure:
+
+$$
+P = \frac{B^2}{2\mu_0} = \frac{0.0225}{2 \times 4\pi\times10^{-7}}
+\approx 8950\,\text{Pa}
+$$
+
+Over $4\,\text{cm}^2$ ($4\times10^{-4}\,\text{m}^2$), the force is
+
+$$
+F = PA \approx 8950 \times 4\times10^{-4} \approx 3.6\,\text{N}
+$$
+
+supporting $m = F/g \approx 360\,\text{g}$: a cube of a few tens of
+grams levitates with margin, and heavier loads sink toward the
+field until $B^2/2\mu_0$ balances their weight. If the cube warms
+past $T_c$, pairs break, the Meissner currents die, and the
+support vanishes in milliseconds: the cube drops, which is why the
+demonstration uses YBCO (critical temperature $92\,\text{K}$, well
+above liquid nitrogen's $77\,\text{K}$) and why the dewar's
+boiling nitrogen is the performance's clock. The levitation is
+Meissner's pressure, J3's energy discipline in the currents, and
+M4's condensate holding the field out: three chapters of this
+course balancing a paperweight. $\blacksquare$
+
+## Common Pitfalls
+
+- **Equating superconductivity with perfect conductivity.** The
+  Meissner effect is the defining property; a hypothetical perfect
+  conductor would trap fields, while a superconductor expels them,
+  and the two behaviours differ in every magnetic experiment.
+- **Assuming room-temperature superconductors exist.** The verified
+  ambient-pressure ceiling is $135\,\text{K}$; claims above it have
+  required pressure or have failed replication, and the field's
+  history of retractions is part of the physics.
+- **Forgetting the three critical numbers.** Temperature, field,
+  and current each kill the state; magnet design is the art of
+  staying inside all three, and quenches happen when one is
+  forgotten.
+- **Explaining high-$T_c$ with phonons.** The cuprates' pairing
+  mechanism is unresolved; phonon-mediated BCS describes the
+  conventional superconductors, and applying it to cuprates is
+  the field's standing temptation.
+
+## Cross-References
+
+- **[M4: Quantum Statistics](/course/m4-quantum-statistics/)**: the
+  condensation the pairs run.
+- **[L2: Spin and Pauli](/course/l2-spin-and-the-pauli-principle/)**:
+  the spins that sum to bosonic.
+- **[H2: Ampere's Law](/course/h2-amperes-law/)**: the fields the
+  supercurrents expel and sustain.
+- **[Stage O: The Research Frontier](/hub/)**: the room-temperature
+  prize and the theory still owed.
 
 ## Diagnostics
 

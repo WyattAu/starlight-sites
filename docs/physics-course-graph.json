@@ -697,7 +697,7 @@
       "id": "N1",
       "stage": "N",
       "title": "Bonds, bands, and why copper conducts",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "M4"
       ]
@@ -706,7 +706,7 @@
       "id": "N2",
       "stage": "N",
       "title": "Semiconductors and the band gap",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "N1"
       ]
@@ -715,7 +715,7 @@
       "id": "N3",
       "stage": "N",
       "title": "Magnetism in matter",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "H2",
         "N1"
@@ -725,7 +725,7 @@
       "id": "N4",
       "stage": "N",
       "title": "Superconductivity: the zero-resistance state",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "M4",
         "N2"
