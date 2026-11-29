@@ -76,7 +76,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-74 written so far: chapters ship stage by stage, each with full
+78 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -202,10 +202,10 @@ reference notes you can read today.
 
 **Stage O — The Research Frontier** (4 chapters, the open problems: where the frontier currently sits)
 
-- General relativity: gravity as geometry — *queued*
-- Cosmology: the expanding universe — *queued*
-- Quantum field theory: fields as the substance — *queued*
-- Open problems: dark matter, dark energy, quantum gravity — *queued*
+- General relativity: gravity as geometry — *written*
+- Cosmology: the expanding universe — *written*
+- Quantum field theory: fields as the substance — *written*
+- Open problems: dark matter, dark energy, quantum gravity — *written*
 
 **Where to study now:** the reference tracks above are the
 existing library — every page carries full derivations, worked

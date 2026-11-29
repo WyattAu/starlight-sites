@@ -735,7 +735,7 @@
       "id": "O1",
       "stage": "O",
       "title": "General relativity: gravity as geometry",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "J4",
         "D1"
@@ -745,7 +745,7 @@
       "id": "O2",
       "stage": "O",
       "title": "Cosmology: the expanding universe",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "O1",
         "H5"
@@ -755,7 +755,7 @@
       "id": "O3",
       "stage": "O",
       "title": "Quantum field theory: fields as the substance",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "K4",
         "L4"
@@ -765,7 +765,7 @@
       "id": "O4",
       "stage": "O",
       "title": "Open problems: dark matter, dark energy, quantum gravity",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "O2",
         "O3"

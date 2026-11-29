@@ -40249,7 +40249,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-74 written so far: chapters ship stage by stage, each with full
+78 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -40375,10 +40375,10 @@ reference notes you can read today.
 
 **Stage O — The Research Frontier** (4 chapters, the open problems: where the frontier currently sits)
 
-- General relativity: gravity as geometry — *queued*
-- Cosmology: the expanding universe — *queued*
-- Quantum field theory: fields as the substance — *queued*
-- Open problems: dark matter, dark energy, quantum gravity — *queued*
+- General relativity: gravity as geometry — *written*
+- Cosmology: the expanding universe — *written*
+- Quantum field theory: fields as the substance — *written*
+- Open problems: dark matter, dark energy, quantum gravity — *written*
 
 **Where to study now:** the reference tracks above are the
 existing library — every page carries full derivations, worked
@@ -63353,6 +63353,1097 @@ course balancing a paperweight. $\blacksquare$
   supercurrents expel and sustain.
 - **[Stage O: The Research Frontier](/hub/)**: the room-temperature
   prize and the theory still owed.
+
+---
+
+## O1 General Relativity
+URL: https://physics.wyattau.com/course/o1-general-relativity/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage O", "url": "https://physics.wyattau.com/course/"},
+    {"name": "O1: General Relativity", "url": "https://physics.wyattau.com/course/o1-general-relativity/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what did the astronaut floating in
+the ISS feel? What bends near a mass: light, or space? What did
+LIGO hear in 2015? Failure to answer is the signal to read closely.
+
+**The Defect.** General relativity is treated as advanced trivia:
+"Einstein curved spacetime," recited with no content. The physics:
+the equivalence principle (B5's seed) says free fall is locally
+indistinguishable from zero gravity, so gravity cannot be a force
+in the ordinary sense; it is *geometry*, with masses curving
+spacetime and free objects following the straightest available
+paths. The second defect is the experimental record: the theory was
+confirmed three times in its first decade (Mercury's perihelion,
+starlight bending, gravitational redshift), and the fourth test,
+gravitational waves, took a hundred years and a billion-dollar
+interferometer, heard on 14 September 2015 as a chirp from two
+black holes colliding a billion light-years away.
+
+**The One-Line Reveal.** Mass tells spacetime how to curve and
+curvature tells mass how to move: gravity is not a force but the
+shape of spacetime, free fall is the straightest path through the
+curve, and every "gravitational effect" is geometry wearing a
+force's costume.
+
+**History.** Einstein's 1907 "happiest thought" (a person falling
+feels no gravity) germinated for eight years into the general
+theory, published in November 1915 after a bitter race with David
+Hilbert, whose Göttingen seminar derived similar equations days
+earlier; the priority dispute consumed their friendship for years.
+The theory explained Mercury's perihelion (the $43$ arcseconds per
+century Newtonian gravity could not absorb, D2's crack) without any
+tuning: the first hit. Arthur Eddington's 1919 eclipse expedition
+measured starlight bending near the Sun at $1.75$ arcseconds as
+predicted, and London headlines announced "Revolution in Science,"
+making Einstein the century's first scientific celebrity. Robert
+Pound and Glen Rebka's 1959 Harvard tower measured gravitational
+redshift across $22.5\,\text{m}$ using Mössbauer photons, and LIGO's
+2015 detection of gravitational waves (barrier-strain
+$10^{-21}$, Nobel 2017) completed the checklist: every prediction,
+verified.
+
+## 1. The Equivalence Principle, and Curvature
+
+The equivalence principle: in a small freely falling laboratory,
+physics is indistinguishable from zero gravity. Gravity therefore
+cannot be an ordinary force (a force would be felt); it is the
+*frame's* property. The price: gravity must affect light (light has
+no mass and cannot feel a force, but it follows spacetime's
+straightest lines, and near a mass those lines bend), and uniform
+gravity can be transformed away only *locally*: across extended
+regions, tidal effects (neighbouring free-fallers separating)
+remain, and tides are curvature itself. Mass and energy curve
+spacetime through Einstein's field equations, and free objects
+follow **geodesics**, the straightest available paths. Earth's
+orbit is the Moon's geodesic; the apple's fall is the geodesic's
+lower segment; nothing pulls anything.
+
+## 2. The Verified Predictions
+
+**Mercury's perihelion:** the curved spacetime advances the orbit's
+closest point by $43''$ per century, exactly the residual D2 left.
+**Light bending:** $1.75''$ at the Sun's limb (half from space
+curvature, half from time curvature), Eddington's 1919 measurement
+and today's gravitational lensing, which maps dark matter (O4's
+subject) by its bending alone. **Gravitational redshift:** clocks
+higher in a gravitational well run faster; Pound-Rebka measured it
+across a stairwell, and GPS's $45\,\mu\text{s/day}$ correction (J2)
+is the same effect at $20{,}000\,\text{km}$. **Gravitational waves:**
+accelerating masses wrinkle spacetime, and the wrinkles cross
+light-years to squeeze LIGO's arms by a thousandth of a proton
+width: the chirp of two $30$-solar-mass black holes merging,
+conversion of three solar masses into pure gravitational energy in
+a fifth of a second.
+
+**Ponder (attempt the elevator).** Attempt the equivalence
+argument's two directions: in a closed elevator accelerating
+upward in deep space, what do you feel, and what falls when a ball
+is dropped? Then attempt the same elevator in free fall above
+Earth. Decide what measurement could tell the two apart, and over
+what distance.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Accelerating elevator: you feel a floor pressing up, and a dropped
+ball "falls" at $g$ toward the floor. Free-falling elevator: you
+float, the ball floats, everything is weightless. The two are
+indistinguishable *locally*: no experiment inside detects the
+difference, which is the equivalence principle and the reason
+gravity is geometry. The one tell: over a large elevator, two
+free-floating balls drift *toward each other* (both falling toward
+Earth's centre), a tidal effect no uniform acceleration mimics.
+Locally gravity vanishes; globally its curvature is the residue,
+and the residue is what field equations describe.
+
+</div>
+</details>
+
+**Ponder (attempt the bending).** Attempt to see why light bends
+near a mass in two equivalent ways: as a wave slowing near the mass
+(refractive view, I1's index raised), and as a geodesic following
+curved spacetime. Then attempt to compute the Sun's bending from
+the equivalence principle alone, and what half it misses.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Refractive view: near the Sun, time runs slower and space is
+stretched, so light's effective speed is reduced and the medium's
+"index" rises, bending the ray toward the mass (I1's Snell
+arithmetic). Geodesic view: the ray follows the straightest line
+through curved spacetime, which passes near the mass. The
+equivalence principle alone (time dilation near the mass) gives
+$0.87''$; the full theory adds space's curvature for $1.75''$,
+twice the half-answer. That factor of two was exactly what the
+1919 eclipse tested: Newtonian-corpuscle bending predicted
+$0.87''$, Einstein $1.75''$, and Eddington's plates (however
+cloudy the analysis) chose the geometry.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. State the equivalence principle, and what it forbids gravity
+   from being.
+2. Compute the Schwarzschild radius of Earth ($M = 6\times
+   10^{24}\,\text{kg}$) and of the Sun, and state what it marks.
+3. State why an orbiting astronaut is weightless (J2's answer) and
+   how general relativity rewords it.
+4. Compute how much slower GPS satellite clocks run per day from
+   gravitational redshift alone ($r = 2.66\times10^7\,\text{m}$).
+5. Trap: "relativity says gravity is a force that bends
+   light." Decide the two errors.
+6. The ISS free-falls at $8.7\,\text{m/s}^2$ (D1). Decide why the
+   crew feels nothing and what measurement inside would detect the
+   fall.
+7. State what LIGO measures and how small the strain is, and what
+   event produced the 2015 chirp.
+8. Synthesise with B5 and D4: state what the equivalence principle
+   does to B5's fictitious forces, and which D4 tidal arithmetic
+   becomes curvature itself.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Locally, free fall is indistinguishable from zero gravity:
+no experiment in a small closed lab tells falling from floating.
+It forbids gravity being a force (forces are felt and
+frame-dependent in the wrong way).
+**2.** $r_s = 2GM/c^2$: Earth $8.9\,\text{mm}$, the Sun
+$3.0\,\text{km}$: the size each mass would need to trap its own
+light, compressed inside its Schwarzschild radius. Earth would fit
+in a marble's shadow; nothing of the sort happens at normal
+density.
+**3.** J2 said the crew floats because everything falls together;
+general relativity says the crew follows a geodesic, the straightest
+path through curved spacetime, and feels nothing because no force
+acts: the fall is the natural motion, not an acceleration to
+explain.
+**4.** $d\tau/dt \approx 1 - GM/(rc^2)$, so the satellite's clock
+*runs faster* by $GM/(rc^2)$ per unit: $3.986\times10^{14}/
+(2.66\times10^7 \times 9\times10^{16}) \approx 1.7\times10^{-10}$,
+or $14.5\,\mu\text{s/day}$ gained, the bigger half of GPS's $38$
+microsecond correction (J2).
+**5.** Error one: general relativity *demoted* gravity from force
+to geometry; masses follow geodesics through curvature, and no
+force term acts. Error two: light does not bend because a force
+pushes it; it follows the straightest path in curved spacetime,
+which happens to pass bent.
+**6.** The crew feels nothing because they and the station share
+the same geodesic: no normal force, no sensation of weight. Inside,
+a measurement *would* detect the fall: two freely floating masses
+slowly drift together (tidal curvature), and a plumb bob shows a
+tiny residual, the difference between free fall and the orbit's
+curvature, measurable with an accelerometer but invisible to the
+inner ear.
+**7.** LIGO measures the strain $\Delta L/L$, detected at
+$10^{-21}$: its four-kilometre arms changing by a thousandth of a
+proton's width. The chirp came from two black holes of roughly
+$29$ and $36$ solar masses spiralling together $1.3$ billion
+light-years away, radiating three solar masses of energy as
+gravitational waves in a fifth of a second.
+**8.** The equivalence principle *derives* the fictitious forces:
+in a freely falling frame, gravity and pseudo-forces are locally
+the same thing, which is why B5's carousel fields were bookkeeping.
+D4's tidal arithmetic (the difference of gravity across a body)
+becomes curvature itself: tides are what "curved" means measured
+across a finite size, and the two chapters' gradients are the same
+object before and after Einstein.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Black Hole's Border
+
+**Problem.** Compute the Schwarzschild radius of a $10$-solar-mass
+black hole, the time dilation factor at $1.1$ times that radius,
+and decide what an outside observer watches happen to a probe
+lowered toward the horizon.
+
+**Solution.** The Schwarzschild radius:
+
+$$
+r_s = \frac{2GM}{c^2} = \frac{2 \times 6.674\times10^{-11} \times
+10 \times 1.989\times10^{30}}{9\times10^{16}} \approx 29.5\,\text{km}
+$$
+
+At $r = 1.1\,r_s$, the time dilation factor (gravitational
+redshift):
+
+$$
+\frac{dt_\infty}{d\tau} = \frac{1}{\sqrt{1 - r_s/r}} =
+\frac{1}{\sqrt{1 - 1/1.1}} \approx 3.4
+$$
+
+The probe's clock runs $3.4$ times slow as seen from outside, and
+at $1.01\,r_s$ the factor is ten, at $1.001\,r_s$ thirty-two: the
+observer watches the probe's light redden and its clock freeze,
+receiving ever-fewer photons per second, while the probe's own
+frame crosses the horizon in finite proper time and meets the
+singularity's physics (whatever that is) in hours. The two
+descriptions are the same spacetime geometry in different
+coordinates, and the horizon's strangeness is J1's relativity of
+simultaneity at its extreme: "when" the probe crosses depends on
+who answers. $\blacksquare$
+
+## Common Pitfalls
+
+- **Keeping gravity as a force.** The field equations describe
+  curvature; "gravitational force" survives as a coordinate
+  description for weak fields, and Newton's law is the
+  low-curvature limit, exact enough for bridges and approximate
+  for planets.
+- **Thinking only "very strong gravity" matters.** GPS's nanosecond
+  arithmetic, gravitational redshift across a stairwell, and
+  Mercury's arcseconds are general relativity at human scale, and
+  the theory earns its keep daily.
+- **Forgetting the local/global split.** Gravity vanishes locally
+  (equivalence) but its tides remain globally (curvature): the
+  distinction explains both the floating astronaut and the ocean's
+  tides.
+- **Asserting black holes "suck."** Outside the horizon, a black
+  hole's gravity is that of its mass: swap the Sun for a
+  same-mass black hole and Earth's orbit is unchanged. The drama
+  is at the horizon and inside, not in some cosmic vacuum cleaner.
+
+## Cross-References
+
+- **[J1: The Two Postulates](/course/j1-the-two-postulates/)**: the
+  special relativity this theory generalizes.
+- **[B5: Circular Motion](/course/b5-circular-motion/)**: the
+  equivalence principle's seed.
+- **[D1: Apple and Moon](/course/d1-apple-and-moon/)**: the Newtonian
+  gravity being geometrized.
+- **[O2: Cosmology](/course/o2-cosmology/)**: the field equations
+  applied to the universe's whole.
+
+---
+
+## O2 Cosmology
+URL: https://physics.wyattau.com/course/o2-cosmology/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage O", "url": "https://physics.wyattau.com/course/"},
+    {"name": "O2: Cosmology", "url": "https://physics.wyattau.com/course/o2-cosmology/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: where is the universe's centre?
+What is the cosmic microwave background? Why did the 1998 supernova
+data shock everyone? Failure to answer is the signal to read
+closely.
+
+**The Defect.** The big bang is taught as an explosion, which gets it
+wrong twice. The physics: space itself *expands* (galaxies are not
+flying through space away from a point; the distance between any two
+points grows everywhere at once), and the hot dense beginning is
+verified by three independent lines of evidence, not by extrapolated
+movies. The second defect: the expansion's discovery is a four-act
+drama (Slipher's redshifts, Hubble's relation, Lemaître's and
+Friedmann's solutions, the microwave background's accidental find),
+and the 1998 acceleration discovery is the modern act whose cause
+(dark energy) is physics' largest open ledger.
+
+**The One-Line Reveal.** The universe expands everywhere at once,
+with recession speed proportional to distance ($v = H_0 d$); the
+cosmic microwave background is the primordial fireball's cooled
+afterglow filling all space at $2.725\,\text{K}$, and the
+lightest elements' cosmic abundances were cooked in the first
+three minutes: three independent proofs of one hot beginning.
+
+**History.** Vesto Slipher measured nebular redshifts from 1912
+onward, most receding; Edwin Hubble, with Milton Humason's
+spectra, published the velocity-distance relation in 1929: farther
+galaxies recede proportionally faster, $v = H_0 d$. Georges
+Lemaître (1927) and Alexander Friedmann (1922) had derived the
+expanding-universe solutions from Einstein's equations (Einstein
+had added a cosmological constant to force a static universe, and
+retracted it as his "biggest blunder"); Fred Hoyle, champion of the
+rival steady-state model, mocked the rival theory as the "big bang"
+on BBC radio in 1949, and the sneer became the name. The decisive
+evidence arrived in 1964-65: Arno Penzias and Robert Wilson's horn
+antenna at Holmdel detected a persistent $3\,\text{K}$ hiss they
+could not remove (they even cleaned pigeon droppings from the
+horn), which Robert Dicke's Princeton group identified as the
+primordial radiation. The 1998 supernova surveys (Perlmutter,
+Schmidt, Riess, Nobel 2011) found distant supernovae dimmer than
+expected: the expansion is *accelerating*, driven by dark energy
+comprising $68\%$ of the universe's budget.
+
+## 1. Expansion, Redshift, and the Age
+
+Space's expansion stretches light's wavelength by the scale
+factor's growth: redshift measures *how much the universe grew*
+while the light travelled (D2's formula). Hubble's law,
+$v = H_0 d$ with $H_0 \approx 70\,\text{km/s/Mpc}$, holds for
+moderate distances; at cosmological distances the full expansion
+history is needed, and the race between expansion and gravity's
+pull gave three possible fates (big crunch, coast, forever
+expansion) until 1998 added a fourth: acceleration by dark energy.
+Running the expansion backward gives the age: $13.8$ billion
+years, cross-checked by the oldest star clusters and the CMB's
+acoustic peaks. The **big bang** was not an explosion at a point:
+space itself began expanding everywhere, and the "centre" is
+nowhere, because every observer sees every other receding by the
+same law.
+
+## 2. The Three Pillars, and the Microwave Background
+
+**Redshift-distance:** Hubble's law, measured now through Type Ia
+supernovae as standard candles. **Nucleosynthesis:** the universe's
+first three minutes cooked hydrogen ($75\%$), helium ($25\%$), and
+traces of lithium in ratios that Big Bang nucleosynthesis predicts
+and spectroscopy finds: no stellar generation could have made the
+cosmic helium floor. **The microwave background:** at $380{,}000$
+years the plasma cooled enough for atoms to form, and light
+decoupled, expanding to $2.725\,\text{K}$ today: a blackbody
+spectrum (K1's curve, measured perfectly by COBE and WMAP) with
+microkelvin hot and cold spots that are the seeds of every galaxy.
+Three lines, no common author: the hot big bang is the best-evidenced
+event in cosmology.
+
+**Ponder (attempt the balloon).** Attempt the balloon analogy
+honestly: galaxies as dots on an inflating balloon's surface. Where
+is the expansion's centre, what does every dot see, and why does
+the analogy's *surface* (not the interior) carry the physics?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<details class="wn-spoiler-body">
+
+No dot is central: from every dot, all other dots recede with
+speed proportional to distance (the balloon's geometry), which is
+Hubble's law without a centre. The analogy's physics lives on the
+*surface* (a two-dimensional universe): the balloon's interior and
+the inflating breath are props, and the question "where did it
+start?" has the answer "everywhere and nowhere," because space
+itself is what grows. The three-dimensional universe presumably
+behaves as the surface does: expansion without a privileged point,
+which is why the Copernican principle (we are not central) is
+built into every cosmological equation.
+
+</div>
+</details>
+</details>
+
+**Ponder (attempt the pillars).** Attempt to imagine the big bang
+*without* one pillar at a time: keep redshifts and drop the CMB, or
+keep the CMB and drop nucleosynthesis, and decide which alternative
+histories each deletion allows.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Without the CMB, a hot beginning could still be argued from
+redshifts and nucleosynthesis, but the "how did it cool" record
+vanishes, and steady-state models revive (their 1950s argument was
+precisely that no relic existed). Without nucleosynthesis, the
+CMB alone still demands a hot dense phase but says nothing about
+element origins, and stellar nucleosynthesis alone cannot make the
+$25\%$ helium floor (stars would need more than a Hubble time and
+would overproduce heavier elements). Without redshifts, the whole
+expansion framework collapses. The three pillars are independent
+and jointly load-bearing: remove any one and a rival history
+becomes constructible, which is exactly why all three were
+needed before the debate closed.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the recession velocity of a galaxy at $100\,\text{Mpc}$
+   with $H_0 = 70\,\text{km/s/Mpc}$, and its redshift at small
+   distances.
+2. State what Hubble's law says happens at every point, and why
+   the universe has no centre.
+3. Compute the CMB's peak wavelength and photon energy, and state
+   which K1 law it obeys.
+4. State the three pillars of the hot big bang, and one observation
+   behind each.
+5. Trap: "the big bang happened at a point in space, so there must
+   be a direction pointing at it." Decide the errors.
+6. Compute how much the universe has stretched since the CMB's
+   emission ($z \approx 1100$), and what the $2.725\,\text{K}$
+   background was then.
+7. Decide what the 1998 supernova data showed, and what dark
+   energy's share of the cosmic budget is.
+8. Synthesise with O1 and K1: state which equations O2 runs on,
+   and which K1 law identifies the microwave background's origin.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $v = 70 \times 100 = 7000\,\text{km/s} \approx 0.023c$;
+redshift $z \approx v/c \approx 0.023$ at these distances: every
+$1\,\text{Mpc}$ adds $70\,\text{km/s}$ of recession.
+**2.** Expansion happens *between* all points simultaneously: from
+any galaxy, all others recede proportionally to distance, so every
+vantage is equivalent and no centre exists (the balloon's surface).
+**3.** Peak at $2.9\,\text{mm}\,\text{K}/2.725\,\text{K} \approx
+1.06\,\text{mm}$, photon energy $\approx 1.2\,\text{meV}$; the
+spectrum is a perfect K1 blackbody at $2.725\,\text{K}$, the
+measure of a thermal origin.
+**4.** Redshift-distance (Hubble 1929, supernovae today);
+primordial nucleosynthesis (the $75/25$ hydrogen-helium ratio);
+microwave background (Penzias-Wilson 1965): three independent
+witnesses of one beginning.
+**5.** Error one: space itself began expanding everywhere; the
+"point" was not in space but is every point's past. Error two: any
+direction would point at "the origin," but every observer sees
+recession in every direction: the question's geometry is the
+balloon's surface, which has no inside direction.
+**6.** Stretch factor $1 + z = 1101$: wavelengths have grown
+$1101$-fold, so the background was emitted at $2.725\,\text{K}
+\times 1101 \approx 3000\,\text{K}$, the plasma's recombination
+temperature: the universe's baby photo, taken at $380{,}000$ years.
+**7.** Distant Type Ia supernovae are dimmer than a decelerating
+universe predicts: the expansion accelerated over the last five
+billion years. Dark energy carries about $68\%$ of the energy
+budget, dark matter $27\%$, ordinary matter $5\%$ (O4's ledger).
+**8.** Cosmology runs on O1's field equations with the universe's
+symmetry assumed (homogeneous and isotropic), whose solutions are
+Friedmann's expanding metrics; and K1's Planck law identifies the
+microwave background as thermal radiation from a hot origin: the
+blackbody curve is the birth certificate.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Universe's Age
+
+**Problem.** Estimate the universe's age from the Hubble constant
+alone ($H_0 = 70\,\text{km/s/Mpc}$), convert $H_0$ to SI units,
+compute the Hubble time $1/H_0$, and decide why the accepted age
+($13.8$ billion years) differs slightly.
+
+**Solution.** Convert: $70\,\text{km/s/Mpc} = 70{,}000\,\text{m/s}
+/ 3.086\times10^{22}\,\text{m} \approx 2.27\times10^{-18}\,
+\text{s}^{-1}$. The Hubble time:
+
+$$
+t_H = \frac{1}{H_0} \approx 4.4\times10^{17}\,\text{s} \approx
+14\,\text{billion years}
+$$
+
+The crude estimate treats expansion speed as constant; in truth the
+expansion *decelerated* under gravity for nine billion years, then
+accelerated under dark energy, and the exact integration gives
+$13.8$ billion years, matching the CMB's acoustic-peak measurement
+independently. Two methods (counting backward from today's rate,
+reading forward from the microwave background's spectrum) agreeing
+within a few per cent is cosmology's proudest consistency check,
+and the Hubble time's simplicity is why one number, $H_0$, is the
+most contested measurement in the field: the universe's age hangs
+on its decimals. $\blacksquare$
+
+## Common Pitfalls
+
+- **Picturing an explosion at a point.** The big bang happened
+  everywhere; the observable universe's homogeneity is the
+  evidence, and the balloon's surface is the honest picture.
+- **Thinking galaxies fly through space.** They are carried by
+  expanding space; recession speeds can exceed $c$ at great
+  distances without violating relativity, because no object moves
+  through its local space (J4's cone is local).
+- **Reading Hubble's law as exact at all distances.** It is the
+  local, low-redshift limit; cosmological distances need the full
+  expansion history, which is why the Hubble constant's local and
+  cosmic measurements disagree by nine per cent (the "Hubble
+  tension," O4's live problem).
+- **Confusing the observable universe with the universe.** Light
+  has had $13.8$ billion years to reach us, so we see a $46$-
+  billion-light-year-radius bubble (comoving distance), with more
+  universe plausibly beyond: the horizon is a limit on *sight*,
+  not on existence.
+
+## Cross-References
+
+- **[O1: General Relativity](/course/o1-general-relativity/)**: the
+  equations the universe obeys.
+- **[K1: Blackbody Radiation](/course/k1-blackbody-radiation/)**: the
+  spectrum that identified the fireball.
+- **[D2: Kepler's Laws](/course/d2-keplers-laws/)**: the redshift
+  arithmetic cosmology scales up.
+- **[O4: Open Problems](/course/o4-open-problems/)**: dark energy,
+  dark matter, and the Hubble tension.
+
+---
+
+## O3 Quantum Field Theory
+URL: https://physics.wyattau.com/course/o3-quantum-field-theory/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage O", "url": "https://physics.wyattau.com/course/"},
+    {"name": "O3: Quantum Field Theory", "url": "https://physics.wyattau.com/course/o3-quantum-field-theory/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what is empty space made of? What
+is a virtual particle? Why does the electron's magnetic moment agree
+with theory to twelve digits? Failure to answer is the signal to
+read closely.
+
+**The Defect.** Particles are taught as the fundamental objects
+(there are electrons, and there is an electron field), which
+inverts the modern picture. The physics: *fields* are the
+substance, one field per particle species filling all space, and
+particles are the fields' quantized excitations: two electrons
+anywhere in the universe are quanta of the *same* electron field,
+and their indistinguishability (M4's statistics) is the field's
+unity seen from inside. The second defect: virtual particles are
+explained as ghostly real particles popping in and out, when they
+are internal lines in perturbation calculations, bookkeeping for
+amplitudes, not observable objects.
+
+**The One-Line Reveal.** The universe is quantum fields at their
+lowest state; particles are the fields' ripples; interactions are
+field couplings; and empty space is the fields' ground state,
+teeming with fluctuations that push real plates together and shift
+real energy levels.
+
+**History.** Paul Dirac's 1928 equation merged quantum mechanics
+with special relativity and demanded, without asking, a positive
+electron: Anderson found the positron in 1932, the first particle
+predicted by theory alone (K3's symmetry in reverse). Quantum
+electrodynamics then faced a crisis: naive calculations gave
+infinite answers for the electron's self-energy. Julian Schwinger,
+Richard Feynman, and Sin-Itiro Tomonaga solved it independently
+around 1948 through *renormalization*, absorbing infinities into
+measured parameters, and Feynman's diagrams made the bookkeeping
+visible. The vindication is physics' most precise agreement: the
+electron's anomalous magnetic moment computed to twelve
+significant digits against experiment (g-2, measured to
+$10^{-13}$). Freeman Dyson proved the three versions equivalent in
+1949, and the standard model (L4) is three quantum field theories
+woven together. The Casimir effect (1948, measured 1997) turned
+vacuum fluctuations into force.
+
+## 1. Fields First, Particles as Quanta
+
+Every species is a field filling space: the electron field, the
+photon field (H4's electromagnetic field quantized), the quark
+fields, the Higgs field. A particle is an excitation, one quantum
+of its field; annihilation returns the excitation, and pair
+creation (a photon becoming electron plus positron) is one field's
+energy exciting two others. Interactions are *couplings*: the
+electron field couples to the photon field, and the amplitude for
+emission is the coupling's strength, drawn as Feynman diagrams
+(each vertex one coupling constant, each internal line a virtual
+particle). The picture explains why all electrons are identical
+(M4's puzzle): there is one electron field, and every electron is
+the same field's quantum.
+
+## 2. Virtual Particles, Vacuum Fluctuations, and the Casimir Force
+
+Internal diagram lines are *virtual*: they carry energy-momentum
+arbitrarily and exist only within the calculation, violating the
+mass-shell relation freely. The vacuum's ground state teems with
+such fluctuations, and they have measurable teeth. The **Casimir
+effect**: two parallel conducting plates restrict which vacuum
+modes fit between them, so the vacuum *outside* presses harder
+than the vacuum *inside*, and the plates attract with force per
+area $\pi^2\hbar c/(240 d^4)$: about $1.3\,\text{mPa}$ at
+$1\,\mu\text{m}$, rising as the fourth power of the inverse
+distance. The **Lamb shift** (L1's demand) is vacuum fluctuation
+smearing of the electron's position; **Hawking radiation** (O4)
+is vacuum fluctuation at a horizon. Empty space is the fields'
+ground state, and its fluctuations are among the best-measured
+phenomena in physics.
+
+**Ponder (attempt the field-first flip).** Attempt to state the
+classical picture (particles as fundamental, fields as their
+influence), then the quantum field picture (fields as fundamental,
+particles as quanta), and decide which picture explains M4's
+identical-electron puzzle.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Classical picture: electrons are tiny objects, and their
+indistinguishability is a mystery (two electrons are two different
+things that happen to be identical, like billiard balls from the
+same factory). Field picture: there is one electron field, and
+every electron is a quantum of it, two ripples on one ocean;
+identical-ness is unity seen twice. The field picture also
+explains pair creation and annihilation (excitations moving
+between fields), which no particle-object model can: the
+direction of fundamentality is fields first, and the particles of
+every earlier chapter were the fields' standing waves all along.
+
+</div>
+</details>
+
+**Ponder (attempt the plates).** Attempt to derive the Casimir
+force's logic: which vacuum modes fit between plates separated by
+$d$, which fit outside, and why the imbalance pushes the plates
+together. Then attempt the scaling: what happens to the force when
+$d$ halves?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Between plates, only modes with wavelengths fitting $d$ (standing
+waves) exist; outside, all modes exist. Fewer modes inside means
+less vacuum energy inside, and the outside's excess presses the
+plates together, with $F/A = \pi^2\hbar c/(240d^4)$. Halving $d$
+multiplies the force by $2^4 = 16$: the fourth power is why the
+effect is negligible at micrometres (MEMS engineers fight it as
+stiction) and dominant at nanometres, and why measuring it (1997,
+Lamoreaux) required atomic-scale precision on a force quantum
+mechanics predicted from empty space.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. State the field-first inversion in one sentence, and what it
+   explains about identical particles.
+2. Compute the minimum photon energy for electron-positron pair
+   creation, and state what must supply it.
+3. Define virtual particles precisely, and decide whether they can
+   be detected.
+4. Compute the Casimir force per area at $100\,\text{nm}$, and the
+   scaling when $d$ doubles.
+5. Trap: "virtual particles violate energy conservation
+   momentarily, borrowing from the vacuum." Decide the better
+   statement.
+6. State the electron's g-factor anomaly's agreement with theory,
+   and what the QED calculation series means.
+7. Decide what renormalization does, and why "absorbing infinities"
+   is not cheating.
+8. Synthesise with H4 and L4: state what the photon field is in
+   H4's language, and which L4 inventory entries are fields in
+   this chapter's picture.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Fields are fundamental, particles are their quantized
+excitations: one electron field means every electron is the same
+object's ripple, and indistinguishability is unity, not
+coincidence. **2.** $2m_ec^2 = 1.022\,\text{MeV}$ minimum; the
+energy comes from a photon (in a nucleus's field, for momentum
+balance), a collision, or a virtual fluctuation near a real
+system. **3.** Virtual particles are internal lines in
+perturbation calculations: amplitude bookkeeping carrying energy
+and momentum off-shell. They cannot be detected, because detection
+makes them real on-shell particles; what experiments measure are
+their integrated effects. **4.** $F/A = \pi^2\hbar c/(240d^4)$ at
+$100\,\text{nm}$: $\approx 13\,\text{Pa}$; doubling $d$ divides
+the force by $16$, the fourth-power steepness that confines the
+effect to nanoscale engineering. **5.** The better statement: the
+uncertainty relation $\Delta E\,\Delta t \ge \hbar/2$ allows
+intermediate states off-shell within perturbation theory; nothing
+"borrows," and the total energy of every amplitude's external
+legs is exactly conserved. The borrowing image is a heuristic for
+off-shellness, not a bank transaction. **6.** The electron's
+anomalous magnetic moment agrees with QED's series to twelve
+significant digits (measured to $10^{-13}$ precision): the most
+precise theory-experiment match in science, each diagram one order
+in the fine-structure constant. **7.** Renormalization absorbs the
+divergent short-distance contributions into the measured mass and
+charge, leaving finite, measurable predictions; it is not hiding
+infinity but recognizing that bare parameters are unobservable,
+and the renormalization group (M5's universality) tracks how the
+parameters run with scale. **8.** H4's electromagnetic field,
+quantized, *is* the photon field, and light is its ripples; every
+L4 entry (electron field, quark fields, gluon fields, Higgs field)
+is a field whose quanta are the chart's particles: the standard
+model is the fields' rulebook.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: Empty Space Squeezes
+
+**Problem.** Two parallel conducting plates of area
+$1\,\text{cm}^2$ sit $1\,\mu\text{m}$ apart in vacuum. Compute the
+Casimir force, its comparison with the plates' weight if they are
+$10\,\mu\text{m}$ thick aluminium, and the force at
+$100\,\text{nm}$ separation, and decide why MEMS engineers care.
+
+**Solution.** Force per area:
+
+$$
+\frac{F}{A} = \frac{\pi^2\hbar c}{240\,d^4} =
+\frac{3.14 \times 1.055\times10^{-34} \times 3\times10^8}
+{240 \times (10^{-6})^4} \approx 1.3\,\text{mPa}
+$$
+
+Total force: $1.3\times10^{-3} \times 10^{-4} \approx 1.3\times
+10^{-7}\,\text{N}$, against the plates' weight of $\rho \times
+10^{-4}\,\text{m}^2 \times 10^{-5}\,\text{m} \times 9.81 \approx
+2.6\times10^{-6}\,\text{N}$ (aluminium, $2700\,\text{kg/m}^3$): the
+vacuum pushes with five per cent of the plates' weight. At
+$100\,\text{nm}$ separation the force per area rises sixteen-
+thousandfold to $13\,\text{Pa}$, enough to slam nanoscale
+structures together: MEMS engineers call it stiction and design
+anti-Casimir spacers. The vacuum's ground state, the field's lowest
+setting, exerts measurable, engineered force on real matter: the
+emptiest thing in physics has a grip. $\blacksquare$
+
+## Common Pitfalls
+
+- **Picturing virtual particles as tiny real ones.** They are
+  calculation bookkeeping for amplitudes; the measurable content
+  is in shifts and forces (Lamb shift, Casimir), not in trapped
+  specimens.
+- **Inverting the fundamentality.** Particles are field quanta,
+  not the reverse; every "particle-based" intuition (billiard
+  balls, trajectories) fails at the field level.
+- **Ignoring renormalization's logic.** The infinities live in
+  unobservable bare quantities; the renormalized ones are measured
+  and finite, and the procedure's success (twelve digits) is the
+  evidence.
+- **Confusing vacuum energy with usable energy.** The vacuum's
+  ground state cannot be depleted: extracting energy from it is
+  the perpetual-motion error in quantum costume (F6's ledger
+  applies).
+
+## Cross-References
+
+- **[H4: Maxwell's Synthesis](/course/h4-maxwells-synthesis/)**: the
+  classical field the photon field quantizes.
+- **[K4: The Schrödinger Equation](/course/k4-the-schrodinger-equation/)**:
+  the amplitude mathematics extended to fields.
+- **[L4: The Standard Model](/course/l4-particles-and-the-standard-model/)**:
+  the inventory as field content.
+- **[O4: Open Problems](/course/o4-open-problems/)**: the vacuum
+  energy problem, where the counting overpredicts by $120$ orders.
+
+---
+
+## O4 Open Problems
+URL: https://physics.wyattau.com/course/o4-open-problems/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage O", "url": "https://physics.wyattau.com/course/"},
+    {"name": "O4: Open Problems", "url": "https://physics.wyattau.com/course/o4-open-problems/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what fraction of the universe's
+energy budget is ordinary matter? Why do galaxies' rotation curves
+stay flat? Why can't quantum mechanics and general relativity be
+merged yet? Failure to answer is the signal to read closely.
+
+**The Defect.** Popular science presents open problems as solved
+mysteries awaiting geniuses, which misrepresents both. The physics:
+the evidence for dark matter and dark energy is *positive and
+reproducible* (rotation curves, lensing, the microwave background's
+acoustic peaks), while the identities remain unknown; and quantum
+gravity's difficulty is structural, not incremental: the two
+theories that govern the twentieth century resist each other's
+mathematics at the Planck scale, where no experiment has ever
+reached. This chapter is the course's honest ending: physics'
+frontier, written as a ledger of what is measured, what is
+guessed, and what is still owed.
+
+**The One-Line Reveal.** $95\%$ of the universe's energy budget is
+unknown substance (dark matter $27\%$, dark energy $68\%$), the
+quantum and the geometric descriptions of nature have never been
+reconciled at the Planck scale, and the measurement problem
+(K4's amplitude-to-outcome step) remains the deepest open question
+in all of science.
+
+**History.** Fritz Zwicky noticed in 1933 that the Coma cluster's
+galaxies move too fast for their visible mass and coined *dunkle
+Materie*; Vera Rubin and Kent Ford's 1970s spectroscopy showed
+galaxy rotation curves staying flat to their edges instead of
+falling as Kepler demands, and the discrepancy became undeniable.
+Dark energy arrived in 1998 from the supernova surveys (O2), and
+the vacuum energy problem (quantum field theory's zero-point energy
+overpredicting the cosmological constant by $120$ orders of
+magnitude) has been called the worst prediction in physics.
+Quantum gravity's wall: general relativity is not renormalizable
+as a quantum field theory, and the Planck scale ($1.6\times
+10^{-35}\,\text{m}$, where quantum gravity's effects peak) is
+seventeen orders below any collider's reach. String theory and
+loop quantum gravity offer competing mathematical structures with
+no experimental verdict, and the measurement problem has stood
+open since 1927 (K4, K5), tested through Bell (no local hidden
+variables) but not closed.
+
+## 1. Dark Matter: the Evidence and the Candidates
+
+**The evidence:** flat rotation curves (galaxies rotate at constant
+speed to their edges, demanding mass that light does not show);
+gravitational lensing (clusters bend light more than their visible
+matter allows; the Bullet Cluster shows lensing centred *away* from
+the gas, at the putative dark matter); the microwave background's
+acoustic peaks (their shape pins dark matter at $27\%$ of the
+budget, L4's inventory extended); and structure formation (galaxies
+could not have formed by now without dark matter's gravitational
+scaffolding). **The candidates:** weakly interacting massive
+particles (WIMPs: forty years of direct-detection experiments,
+empty); axions (a light boson from a symmetry solution to another
+problem); primordial black holes; and the heterodox modifications
+of gravity (MOND), which fit rotation curves but fail the Bullet
+Cluster and the acoustic peaks. Ordinary matter is excluded by
+nucleosynthesis and the CMB: dark matter is not dim stars or rogue
+planets, it is something not in L4's inventory.
+
+## 2. Dark Energy, Quantum Gravity, and the Measurement Question
+
+**Dark energy** is the accelerated expansion's cause, behaving as a
+cosmological constant (Einstein's resurrected blunder) with
+negative pressure; every measurement is consistent with a
+featureless constant, whose quantum-field-theory prediction
+overfires by $120$ orders of magnitude. **Quantum gravity** faces
+the wall: general relativity's smooth spacetime conflicts with
+quantum uncertainty at the Planck scale, where spacetime itself
+should fluctuate; string theory (vibrating strings, extra
+dimensions, a landscape of $10^{500}$ vacua) and loop quantum
+gravity (spacetime as spin networks) are mathematical edifices
+awaiting any experimental contact. **The measurement problem**
+(K4): how amplitudes become outcomes remains open, with
+interpretations (Copenhagen, many-worlds, pilot-wave,
+objective-collapse) agreeing on predictions and disagreeing on
+reality, and recent collapse-model experiments slowly fencing the
+options.
+
+**Ponder (attempt the flat curve).** Attempt Vera Rubin's analysis:
+a galaxy's visible mass falls off with radius, so Kepler (D2)
+predicts rotation speeds falling as $1/\sqrt{r}$. Attempt the
+computation of what a flat curve at $200\,\text{km/s}$ at $10\,
+\text{kpc}$ demands, and how much unseen mass it implies.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Flat curve: $v = 200\,\text{km/s}$ at $r = 10\,\text{kpc}$ ($3.1
+\times10^{20}\,\text{m}$). Enclosed mass from centripetal balance:
+$M = v^2 r/G = (2\times10^5)^2 \times 3.1\times10^{20}/6.674
+\times10^{-11} \approx 1.9\times10^{41}\,\text{kg} \approx 9.5
+\times10^{10}$ solar masses, against roughly $10^{10}$ solar
+masses of visible stars and gas: ten times more unseen mass than
+seen. Kepler's falling curve would need the enclosed mass to
+shrink; the observed flatness demands it keep growing linearly
+with radius, and the growth continues past the visible disc: a
+dark halo several hundred kiloparsecs wide.
+
+</div>
+</details>
+
+**Ponder (attempt the wall).** Attempt to merge quantum mechanics
+with general relativity, and locate the two clashes: what happens
+to spacetime's smoothness under quantum uncertainty, and what
+happens to quantum superpositions under gravity's field equations?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Clash one: general relativity assumes a smooth spacetime metric,
+but quantum uncertainty forbids any position from being exact, so
+at the Planck scale ($1.6\times10^{-35}\,\text{m}$) spacetime
+should fluctuate into a foam, and the smooth differential geometry
+loses its footing. Clash two: superpositions of large masses
+create superpositions of *curvature*, which general relativity's
+classical field equations cannot represent. The Planck scale is
+the only place both theories break simultaneously, and reaching it
+needs a collider of astronomical size (a LHC ring around the
+galaxy): the experiment that cannot be built, which is why the
+candidates (strings, loops) compete on mathematics, elegance, and
+consistency rather than on data.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. State the cosmic energy budget's three shares, and which shares
+   have identified constituents.
+2. List four independent dark-matter observations, and state why
+   ordinary matter is excluded.
+3. Compute the enclosed mass a flat rotation curve demands at
+   $50\,\text{kpc}$, and the halo's growth pattern.
+4. Name the dark-matter candidates and their detection strategies,
+   and state the WIMP searches' forty-year score.
+5. Trap: "dark matter must be ordinary matter that is dark, like
+   rogue planets." Decide which measurements exclude that.
+6. State the vacuum energy problem's size, and what the $120$
+   orders of magnitude mean for quantum field theory's prestige.
+7. Decide why the Planck scale is experimentally unreachable, and
+   what energy a Planck-scale collider would need.
+8. Synthesise with K4 and J4: state what the measurement problem
+   asks, what Bell's experiments ruled out, and which J4 principle
+   entanglement's non-signalling preserves.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Dark energy $68\%$ (unknown mechanism, consistent with a
+cosmological constant), dark matter $27\%$ (unknown particle or
+modification), ordinary matter $5\%$ (fully inventoried in L4's
+chart): only the $5\%$ has identified constituents.
+**2.** Flat rotation curves (Rubin), cluster lensing including the
+Bullet Cluster's offset (dark matter separated from gas), CMB
+acoustic peaks (pinning $27\%$), and structure formation's timing
+(galaxies need the scaffolding). Ordinary matter is excluded by
+nucleosynthesis's helium floor and the CMB's baryon density: dark
+matter cannot be made of L4's known particles.
+**3.** $M = v^2r/G \approx 9.5\times10^{11}$ solar masses at
+$50\,\text{kpc}$, five times the $10\,\text{kpc}$ value: the halo
+grows linearly with radius through and well past the visible disc,
+the flatness's direct demand.
+**4.** WIMPs (direct detection in underground tanks, indirect
+detection in space, production at colliders: forty years, zero
+confirmed signals), axions (cavity detectors tuning frequencies),
+primordial black holes (microlensing surveys), modified gravity
+(rotation curves fit, Bullet Cluster and CMB fail). The WIMP
+score: nothing, which is why axions and primordial black holes
+absorbed the field's attention.
+**5.** Nucleosynthesis fixes the baryonic density at $5\%$ of the
+budget, and the CMB's peaks independently agree: rogue planets,
+dead stars, and dim gas are all baryonic and all already counted.
+Dark matter interacts too weakly to be any known particle, which
+is what "dark" means in the technical sense.
+**6.** Quantum field theory's vacuum energy overpredicts the
+observed cosmological constant by $10^{120}$: the worst
+quantitative prediction in physics, and the reason many
+cosmologists suspect the counting itself (or gravity's response to
+it) is misunderstood.
+**7.** The Planck energy is $1.2\times10^{19}\,\text{GeV}$: a
+collider reaching it with LHC-like technology would need a ring of
+galactic diameter (and a power plant of planetary scale), which is
+why no experiment has probed quantum gravity's native regime and
+why cosmological relics (gravitational waves from inflation) are
+the field's only window.
+**8.** The measurement problem asks how superpositions become
+single outcomes (K4's amplitudes to K3's dots); Bell's experiments
+ruled out *local* hidden variables, leaving nonlocality,
+many-worlds, and collapse as live options; and entanglement's
+correlations carry no signal, preserving J4's causal cone: the
+mystery is real, the cone is intact, and the ledger stays open.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Rotation Curve's Demand
+
+**Problem.** A spiral galaxy shows a flat rotation curve of
+$220\,\text{km/s}$ from $5\,\text{kpc}$ to $40\,\text{kpc}$. Compute
+the enclosed mass at $5$ and at $40\,\text{kpc}$, the ratio of dark
+to visible mass if stars and gas total $6\times10^{10}$ solar
+masses, and decide what the flatness's persistence to the edge
+says about where the dark halo ends.
+
+**Solution.** Enclosed mass at radius $r$: $M(r) = v^2r/G$ with
+$v = 2.2\times10^5\,\text{m/s}$:
+
+$$
+M(5\,\text{kpc}) = \frac{(2.2\times10^5)^2 \times 1.54\times
+10^{20}}{6.674\times10^{-11}} \approx 1.1\times10^{41}\,\text{kg}
+\approx 5.6\times10^{10}\,M_\odot
+$$
+
+$$
+M(40\,\text{kpc}) \approx 8\times M(5\,\text{kpc}) \approx 4.5
+\times10^{41}\,\text{kg} \approx 2.3\times10^{11}\,M_\odot
+$$
+
+The mass grows eightfold from $5$ to $40\,\text{kpc}$ while the
+visible matter is all inside $15\,\text{kpc}$: beyond the stars,
+$4\times10^{11}\,M_\odot$ of unseen mass must keep the curve flat,
+nearly four times the visible total and still climbing at the
+measurement's edge. The halo does not end where the light does;
+the flat curve's persistence says the dark component extends
+several times farther, and every galaxy surveyed shows the same:
+mass that gravitates, does not glow, and is not in the inventory.
+The curve is dark matter's fingerprint, measured in a semester of
+spectroscopy, and explaining it is the assignment physics has
+carried since Rubin's plots went on the wall. $\blacksquare$
+
+## Common Pitfalls
+
+- **Treating dark matter as "matter we haven't found yet" in the
+  ordinary sense.** Baryonic candidates are excluded by
+  nucleosynthesis and the CMB: whatever it is, it is outside L4's
+  known particle inventory, or gravity's description needs
+  surgery.
+- **Reading the Hubble tension as a crisis of relativity.** The
+  $9\%$ disagreement between local and cosmic measurements of
+  $H_0$ is a precision problem inside a working framework, not a
+  falsification; the framework's failures would look like O1's
+  1915 moment, not like error bars.
+- **Citing the measurement problem as solved by any interpretation.**
+  Copenhagen, many-worlds, pilot-wave, and objective-collapse all
+  reproduce the predictions; the experiments (collapse models,
+  macroscopic superpositions) are narrowing the options, and the
+  problem remains open by construction.
+- **Expecting string theory's verdict soon.** Its Planck-scale
+  subject is seventeen orders beyond experiment; the field's
+  progress is mathematical consistency and unexpected spinoffs,
+  not yet contact with data.
+
+## Cross-References
+
+- **[O1: General Relativity](/course/o1-general-relativity/)**: the
+  geometry dark energy drives.
+- **[O2: Cosmology](/course/o2-cosmology/)**: the expansion the dark
+  sector dominates.
+- **[K4-K5: Quantum Foundations](/course/k4-the-schrodinger-equation/)**:
+  the amplitudes, the uncertainty, and the measurement question.
+- **[L4: The Standard Model](/course/l4-particles-and-the-standard-model/)**:
+  the $5\%$ the inventory covers.
 
 ## Diagnostics
 
