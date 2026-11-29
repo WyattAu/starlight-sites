@@ -438,3 +438,13 @@ All 4 chapters pushed: J1 postulates (624b59185), J2 dilation
 
 Course now: 56 of 78 (72%). Ten stages done (A-J).
 NEXT: Stage K - Quantum Foundations, then L, M, N, O.
+
+## STAGE K SHIPPED (2026-12-01)
+
+All 5 chapters pushed: K1 blackbody (ea5cc4f96), K2 photoelectric
+(862ac4c50), K3 matter waves (7b15deaa3), K4 Schrodinger
+(f07a79aa4), K5 uncertainty (a8767af67). Graph flipped, hub reads
+61 written of 78 (e12003f1b).
+
+Course now: 61 of 78 (78%). Eleven stages done (A-K).
+NEXT: Stage L - Nuclei/Atoms/Particles (4 chapters), then M, N, O.
