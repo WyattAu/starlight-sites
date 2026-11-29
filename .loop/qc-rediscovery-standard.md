@@ -460,3 +460,14 @@ transitions (b2cf00200). Graph flipped, hub reads 70 written of
 Course now: 70 of 78 (90%). Twelve stages done (A-M).
 NEXT: Stage N - Condensed Matter (4 chapters), then Stage O (4)
 finishes the course.
+
+## STAGE N SHIPPED (2026-12-01)
+
+All 4 chapters pushed: N1 bonds/bands (6bd09cb05), N2
+semiconductors (fd09b9d6f), N3 magnetism in matter (add3a572e),
+N4 superconductivity (e833e475b). Graph flipped, hub reads 74
+written of 78 (4f3f678c0).
+
+Course now: 74 of 78 (95%). Thirteen stages done (A-N).
+FINAL SPRINT: Stage O - General relativity, Cosmology, QFT, Open
+problems (4 chapters) completes the course.
