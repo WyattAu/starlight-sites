@@ -320,7 +320,7 @@
       "id": "F1",
       "stage": "F",
       "title": "Temperature, heat, and the zeroth laws",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "A3"
       ]
@@ -329,7 +329,7 @@
       "id": "F2",
       "stage": "F",
       "title": "The ideal gas: from experiments to a model",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "F1",
         "A2"
@@ -339,7 +339,7 @@
       "id": "F3",
       "stage": "F",
       "title": "Kinetic theory: bridging micro and macro",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "F2",
         "B2"
@@ -349,7 +349,7 @@
       "id": "F4",
       "stage": "F",
       "title": "The first law: energy conservation extended",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "C2",
         "F1"
@@ -359,7 +359,7 @@
       "id": "F5",
       "stage": "F",
       "title": "The second law: entropy and the arrow of time",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "F4"
       ]
@@ -368,7 +368,7 @@
       "id": "F6",
       "stage": "F",
       "title": "Heat engines and Carnot's bound",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "F4",
         "F5"

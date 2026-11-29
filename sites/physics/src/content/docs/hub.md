@@ -76,7 +76,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-29 written so far: chapters ship stage by stage, each with full
+35 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -130,12 +130,12 @@ reference notes you can read today.
 
 **Stage F — Heat and Thermodynamics** (6 chapters, temperature, heat, entropy: the laws that forbid shortcuts)
 
-- Temperature, heat, and the zeroth laws — *queued*
-- The ideal gas: from experiments to a model — *queued*
-- Kinetic theory: bridging micro and macro — *queued*
-- The first law: energy conservation extended — *queued*
-- The second law: entropy and the arrow of time — *queued*
-- Heat engines and Carnot's bound — *queued*
+- Temperature, heat, and the zeroth laws — *written*
+- The ideal gas: from experiments to a model — *written*
+- Kinetic theory: bridging micro and macro — *written*
+- The first law: energy conservation extended — *written*
+- The second law: entropy and the arrow of time — *written*
+- Heat engines and Carnot's bound — *written*
 
 **Stage G — Electrostatics** (5 chapters, charge, field, potential: Gauss's law and the electrostatic machine)
 

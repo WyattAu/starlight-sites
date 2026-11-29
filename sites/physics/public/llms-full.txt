@@ -40249,7 +40249,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-29 written so far: chapters ship stage by stage, each with full
+35 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -40303,12 +40303,12 @@ reference notes you can read today.
 
 **Stage F — Heat and Thermodynamics** (6 chapters, temperature, heat, entropy: the laws that forbid shortcuts)
 
-- Temperature, heat, and the zeroth laws — *queued*
-- The ideal gas: from experiments to a model — *queued*
-- Kinetic theory: bridging micro and macro — *queued*
-- The first law: energy conservation extended — *queued*
-- The second law: entropy and the arrow of time — *queued*
-- Heat engines and Carnot's bound — *queued*
+- Temperature, heat, and the zeroth laws — *written*
+- The ideal gas: from experiments to a model — *written*
+- Kinetic theory: bridging micro and macro — *written*
+- The first law: energy conservation extended — *written*
+- The second law: entropy and the arrow of time — *written*
+- Heat engines and Carnot's bound — *written*
 
 **Stage G — Electrostatics** (5 chapters, charge, field, potential: Gauss's law and the electrostatic machine)
 
@@ -51398,6 +51398,1651 @@ astronomy inherit the same geometry: the shift measures the motion
   redshift stretches.
 - **[Stage J: Special Relativity](/hub/)**: the time dilation that
   deepens light's shift beyond sound's.
+
+---
+
+## F1 Temperature And Heat
+URL: https://physics.wyattau.com/course/f1-temperature-and-heat/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage F", "url": "https://physics.wyattau.com/course/"},
+    {"name": "F1: Temperature and Heat", "url": "https://physics.wyattau.com/course/f1-temperature-and-heat/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what is the difference between heat
+and temperature? Why can a thermometer measure anything at all? What
+does "thermal equilibrium" mean precisely? Failure to answer is the
+signal to read closely.
+
+**The Defect.** Temperature and heat are used interchangeably in daily
+speech, and the confusion leaks into physics: students say a sparkler
+is "hotter" than a bathtub, heat flows "because hot things contain more
+heat," and a thermometer is trusted without asking what entitles it.
+The deeper defect is historical: thermodynamics presupposed thermal
+equilibrium for two centuries before anyone stated the rule that makes
+thermometers valid, and it had to be added as the *zeroth* law in 1939,
+renumbering the field because the first law was taken.
+
+**The One-Line Reveal.** Temperature is the condition that stops
+changing when bodies exchange energy; two bodies each in equilibrium
+with a third are in equilibrium with each other, and that transitivity
+is the whole licence for a thermometer; heat is energy in transit,
+measured in joules, not a substance a body contains.
+
+**History.** Galileo's thermoscope (around 1592) showed expansion but
+had no scale; Santorio applied a scale to it for medicine. Daniel
+Gabriel Fahrenheit's mercury thermometer and scale arrived in 1724,
+with $0$ at an ice-salt brine and human body temperature at $96$ (a
+number he later trimmed toward $98.6$ by recalibration). Anders
+Celsius proposed his centigrade scale in 1742 *inverted*: $0$ at
+boiling water, $100$ at freezing; the flip to the modern direction is
+credited to colleagues after his death. William Thomson's absolute
+scale (1848) came from Carnot's engine theory, fixing the zero where
+molecular motion bottoms out, $-273.15^\circ\text{C}$. The zeroth law
+was stated by Ralph Fowler and Edward Guggenheim in 1939, because
+textbooks that built everything on "bodies in equilibrium have the same
+temperature" suddenly noticed the statement had never been legislated:
+a law born of accounting tidiness, two hundred years late.
+
+## 1. Temperature: the Equilibrium Condition
+
+When a hot body touches a cold one, energy flows until further
+exchange changes nothing: that final state is **thermal equilibrium**,
+and the observable that is equal in it is temperature. The
+**zeroth law** states its transitivity: if body A is in equilibrium
+with body C (a thermometer) and body B is too, then A and B are in
+equilibrium with each other. That sentence is the thermometer's
+entitlement: a device that reaches equilibrium quickly and reports a
+number that orders bodies consistently can rank the world. Without
+the zeroth law, a thermometer's reading would be a statement about
+the thermometer.
+
+## 2. Heat: Energy in Transit
+
+Heat is not what a body contains; it is energy flowing because of a
+temperature difference, measured in joules. The energy a body stores
+at temperature $T$ is internal energy, and the amount needed to raise
+its temperature is set by its heat capacity:
+
+$$
+Q = mc\,\Delta T
+$$
+
+with $c$ the specific heat (water's $4186\,\text{J/(kg}\,\text{K)}$ is
+the largest common value, which is why coastal climates are mild and
+why a kettle takes minutes while a pan of oil takes seconds). Heat
+moves by conduction (contact), convection (bulk flow), and radiation
+(all bodies, always, at a rate $\propto T^4$ that Stage G's light
+will derive); mixing is the simplest lab, and the mixing rule is
+energy bookkeeping:
+
+$$
+m_1 c_1 (T_1 - T_f) = m_2 c_2 (T_f - T_2)
+$$
+
+The sparkler paradox resolves: a spark at $1500^\circ\text{C}$ carries
+almost no energy (its mass is tiny), while a bathtub at $40^\circ$
+carries a swimming pool's worth, so the spark stings and the bath
+scalds. Temperature measures the *intensity* of thermal energy, not
+its *quantity*.
+
+**Ponder (attempt the scale).** Attempt to reconstruct Celsius's 1742
+scale with $0$ at boiling and $100$ at freezing, and decide what a
+weather report would sound like in it. Then attempt to decide why the
+flip happened and which convention is the arbitrary one.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+In Celsius's original direction, a cold winter's day reads $-80$ and a
+summer afternoon $-25$: the numbers grow as the world cools, which
+readers found intolerable. The flip makes numbers grow with warmth,
+matching most physical properties (expansion, reaction rates,
+radiation). Neither direction is more fundamental: the choice of
+which fixed point is zero is pure convention, and the *absolute*
+scale is the one physics actually prefers, whose zero is the
+temperature at which classical molecular motion runs out, $-273.15$
+on the flipped scale. The moral: scales are conventions until an
+anchor (absolute zero) fixes them physically.
+
+</div>
+</details>
+
+**Ponder (attempt the licence).** Attempt to run a physics course
+without the zeroth law: write the first law's energy balance for two
+bodies, and try to justify the claim that your thermometer's reading
+applies to the sample. Decide exactly what sentence you need and why
+it earned its number.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The first law balances energies between two bodies; nothing in it
+says the thermometer's state after touching a sample tells you
+anything about the sample's future interactions with *other* bodies.
+You need transitivity: thermometer-in-equilibrium-with-sample, and
+thermometer-in-equilibrium-with-reference, implies
+sample-in-equilibrium-with-reference. That is not the first law,
+not the second, and not derivable from either, which is why Fowler
+and Guggenheim legislated it as law zero: the precondition the other
+laws silently used.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Convert $25^\circ\text{C}$ to Fahrenheit and to kelvin.
+2. A $250\,\text{g}$ aluminium block ($c = 900\,\text{J/(kg}\,
+   \text{K)}$) absorbs $20\,\text{kJ}$. Compute its temperature rise.
+3. $200\,\text{g}$ of water at $80^\circ\text{C}$ mixes with $300\,
+   \text{g}$ at $20^\circ\text{C}$. Compute the final temperature.
+4. State why the same "hot" applies to a $1500^\circ\text{C}$ spark
+   and a $40^\circ\text{C}$ bath with different consequences.
+5. Trap: "heat flows from hot to cold because cold bodies have a
+   shortage of heat-fluid." Decide the era of that sentence, the
+   theory it belonged to, and the observation that killed it.
+6. A copper rod ($k = 400\,\text{W/(m}\,\text{K)}$, $L = 0.5\,\text{m}$,
+   $A = 1\times10^{-4}\,\text{m}^2$) spans $100^\circ\text{C}$ to
+   $20^\circ\text{C}$. Compute the conducted power.
+7. Decide what the Puy-de-Dôme result (F1's D-stage cousin, the 1648
+   barometer ascent) and Fowler's zeroth law have in common as
+   scientific moves.
+8. Synthesise with E2 and Stage A: a thermometer is a low-Q or high-Q
+   device? Decide which serves measurement, and connect to A3's
+   uncertainty discipline for reading it.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $77^\circ\text{F}$ ($25 \times 9/5 + 32$) and
+$298.15\,\text{K}$. **2.** $\Delta T = Q/(mc) = 20000/(0.25 \times
+900) \approx 89\,\text{K}$: aluminium heats fast for its price,
+which is why pans use it as a core under a stainless skin.
+**3.** $T_f = (200 \times 80 + 300 \times 20)/500 = 44^\circ\text{C}$,
+the mass-weighted average, since both share $c$.
+**4.** Temperature is energy per degree per kilogram (intensity);
+the bath's total energy is mass times that intensity, and mass wins:
+the spark has intensity without quantity. **5.** The caloric theory
+(eighteenth century), heat as a self-repellent conserved fluid whose
+flow needed no temperature difference to be explained. Count Rumford's
+1798 cannon-boring observations (heat generated indefinitely by
+friction) and Joule's paddle wheel killed it: heat is work's cousin,
+not a substance. **6.** $P = kA\Delta T/L = 400 \times 10^{-4} \times
+80/0.5 = 6.4\,\text{W}$: quiet, steady, and the reason copper
+cold-fingers feel colder than wood at the same room temperature.
+**7.** Both are corrections to an unexamined presupposition: Pascal's
+team showed the barometer column tracks the atmosphere rather than
+vacuum's appetites; Fowler and Guggenheim showed the thermometer
+tracks equilibrium rather than its own whims. Science advances by
+auditing the sentences nobody wrote down. **8.** A good thermometer
+is low-Q in E2's sense: it damps quickly, settles fast, and reads
+the bath without ringing its own history; and A3's discipline
+applies because the reading has an uncertainty set by its own heat
+capacity's disturbance of the sample, the reason small thermometers
+are better thermometers.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Calorimeter Mix
+
+**Problem.** A $150\,\text{g}$ copper block ($c_\text{Cu} = 385\,
+\text{J/(kg}\,\text{K)}$) at $200^\circ\text{C}$ is dropped into
+$400\,\text{g}$ of water at $15^\circ\text{C}$ in an ideal
+calorimeter. Compute the final temperature and the entropy-style
+verdict on which body gained what.
+
+**Solution.** Energy balance, copper's loss equals water's gain:
+
+$$
+m_\text{Cu}c_\text{Cu}(200 - T_f) = m_w c_w(T_f - 15)
+$$
+
+$$
+0.150 \times 385(200 - T_f) = 0.400 \times 4186(T_f - 15)
+$$
+
+$$
+57.75(200 - T_f) = 1674(T_f - 15) \;\Rightarrow\;
+11550 - 57.75T_f = 1674T_f - 25110
+$$
+
+$$
+T_f = \frac{36660}{1731.75} \approx 21.2^\circ\text{C}
+$$
+
+The copper fell $179^\circ$ and the water rose $6.2^\circ$: the
+water's larger heat capacity ($400 \times 4186$ against $150 \times
+385$) means it dominates the compromise, absorbing energy with only a
+small temperature climb. That asymmetry, $c_w/c_\text{Cu} \approx 11$,
+is why water is the working fluid of engines, reactors, and radiators,
+and why a hot copper ingot quenches with barely a ripple: the ledger
+is energy, but the temperature's split is set by heat capacity.
+$\blacksquare$
+
+## Common Pitfalls
+
+- **Equating heat with temperature.** Heat is joules in transit;
+  temperature is the intensity that drives the transit, and the two
+  separate whenever mass or heat capacity differs.
+- **Reading a thermometer without its licence.** The zeroth law is
+  what makes the reading transferable; a device that disturbs the
+  sample (large thermal mass) reports itself, not the sample.
+- **Forgetting absolute zero's meaning.** Kelvin's zero is not cold
+  weather in fancy units; it is where classical thermal motion runs
+  out, and Stage M will show why quantum motion keeps a floor there
+  regardless.
+- **Mixing caloric-era language into modern accounts.** "Heat content,"
+  "cold flows in," and "using up heat" all smuggle back the conserved
+  fluid that Rumford and Joule evicted.
+
+## Cross-References
+
+- **[A3: Uncertainty](/course/a3-uncertainty/)**: the measurement
+  discipline a thermometer's reading obeys.
+- **[F2: The Ideal Gas](/course/f2-the-ideal-gas/)**: the model that
+  turns temperature into molecular speed.
+- **[F4: The First Law](/course/f4-the-first-law/)**: heat's role in
+  the energy ledger that conservation rewrites.
+- **[F6: Heat Engines](/course/f6-heat-engines/)**: the temperature
+  difference as the resource engines spend.
+
+---
+
+## F2 The Ideal Gas
+URL: https://physics.wyattau.com/course/f2-the-ideal-gas/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage F", "url": "https://physics.wyattau.com/course/"},
+    {"name": "F2: The Ideal Gas", "url": "https://physics.wyattau.com/course/f2-the-ideal-gas/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what happens to a gas's pressure
+when its volume halves at constant temperature? What does "one mole"
+mean, and how much space does it fill? When does the ideal gas law
+fail? Failure to answer is the signal to read closely.
+
+**The Defect.** $PV = nRT$ is presented as a formula to rearrange, with
+the three empirical laws it fused left as history and the model's
+assumptions left unstated. The student who cannot say what the law
+*assumes* (point particles, no forces between them except collisions)
+cannot say when it breaks, why real gases condense, or why the same
+law that describes air at room conditions says nothing at all about a
+liquid. The second defect is Avogadro's, the human one: the hypothesis
+that equal volumes hold equal numbers of molecules was published in
+1811 and ignored for nearly fifty years, because it required the
+unpalatable claim that hydrogen's molecules are pairs, not atoms.
+
+**The One-Line Reveal.** Three separate regularities, one each in
+$PV$, $VT$, and $PT$, fuse into a single equation $PV = nRT$ whose
+constant is the same for every gas, and the universality of $R$ is
+the first clue that gas particles are all the same species:
+points, colliding elastically, carrying temperature as motion.
+
+**History.** Robert Boyle, working with Robert Hooke's improved air
+pump, published the pressure-volume law in 1662 (MARIotte's later
+independent 1676 version is why French speakers say Mariotte's law):
+doubling the pressure halves the volume, the spring of air. Jacques
+Charles found the volume-temperature law around 1787 and did not
+publish it; Joseph-Louis Gay-Lussac published the pressure law in 1802
+and credited Charles for the earlier result, which is why the volume
+law carries Charles's name by courtesy. Amedeo Avogadro's 1811
+hypothesis, equal volumes of gas hold equal numbers of molecules, was
+rescued from oblivion by Stanislao Cannizzaro's 1858 pamphlet and
+adopted at the 1860 Karlsruhe Congress; the number itself was first
+estimated decently by Josef Loschmidt in 1865. The ideal law's
+successor, allowing for molecular size and attraction, is Johannes
+Diderik van der Waals's 1873 doctoral thesis, which earned the Nobel
+Prize and whose $a$ and $b$ are every real-gas correction since.
+
+## 1. The Empirical Laws, Then the Fusion
+
+Each law holds one quantity fixed:
+
+| Fixed | Law | Statement |
+|---|---|---|
+| $T, n$ | Boyle (1662) | $P \propto 1/V$ |
+| $P, n$ | Charles (1787) | $V \propto T$ |
+| $V, n$ | Gay-Lussac (1802) | $P \propto T$ |
+
+with $T$ in kelvin, the scale F1 built. Any two imply the third, and
+the full fusion is
+
+$$
+PV = nRT, \qquad R = 8.314\,\text{J/(mol}\,\text{K)}
+$$
+
+The remarkable fact is $R$'s universality: the same constant for
+hydrogen, oxygen, argon, steam. The law does not know what the gas
+is made of, which is the empirical footprint of the ideal model: if
+particles are points with no mutual forces, only their *count*
+matters, and one mole of anything carries $N_A = 6.022\times10^{23}$
+of them. At standard conditions one mole fills $22.4\,\text{L}$,
+a fact worth memorising as a Fermi anchor.
+
+## 2. What the Model Assumes, and Where It Breaks
+
+The ideal model assumes: particles with negligible size compared with
+their spacing; no forces except during elastic collisions; classical
+mechanics throughout. Break each assumption and a correction appears.
+Sizable molecules resist compression: van der Waals's $b$ subtracts
+the molecules' own volume from $V$. Attractions pull molecules
+together and soften the pressure: his $a$ adds a term. Cool far
+enough and attractions win outright: the gas condenses, and the ideal
+law's prediction of $V \to 0$ as $T \to 0$ is the model's most
+flagrant lie, contradicted by every liquid and solid in the room.
+The deviations are not failures of the exercise; they are data
+about the molecules, which is exactly how F3 will read temperature
+as motion.
+
+**Ponder (attempt the fusion).** Attempt to derive $PV = nRT$ from
+the three empirical laws yourself: argue that $V$ must be
+proportional to some universal function of $T$, then use the two
+linear laws to pin the function, and identify the step where the
+kelvin scale earns its keep.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Charles's law says $V \propto f(T)$ at fixed pressure and
+Gay-Lussac's says $P \propto f(T)$ at fixed volume, so the
+temperature dependence must be a *common* function, and experiment
+shows it is linear, $f(T) = CT$, extrapolating to zero volume at one
+specific temperature. That extrapolation is where kelvin earns its
+keep: on Celsius the zero of volume would sit at $-273.15$, an
+arbitrary offset; on kelvin the zero is *the* point where the model's
+volume vanishes. With $T$ so defined, $PV \propto T$ plus Boyle's
+$PV \propto 1/V$-independence of substance gives $PV = nRT$, and the
+universality of the proportionality is the empirical surprise that
+F3 explains.
+
+</div>
+</details>
+
+**Ponder (attempt the deviation).** Attempt to predict which deviates
+more from the ideal law at room conditions: helium, nitrogen, or
+steam, and then attempt to say what van der Waals's $a$ and $b$ would
+rank, and why steam at $100^\circ\text{C}$ is the worst behaved of
+the three.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Helium behaves best: tiny atoms, weak attractions, so both
+corrections are near zero. Nitrogen shows small deviations near
+condensation. Steam is the worst: water molecules are polar, their
+attractions are strong (steam condenses to water with the release of
+$2.26\,\text{MJ/kg}$, a huge latent heat), and hydrogen bonding means
+$a$ is large. Rank by attractions and size, not by molecular weight:
+the ideal law's universality fails in proportion to how sociable the
+molecules are, which is why the same $PV = nRT$ is a laboratory
+workhorse for air and a caricature for steam.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. A $2.0\,\text{L}$ bottle at $1.0\,\text{atm}$ and
+   $20^\circ\text{C}$: compute the moles and the molecule count.
+2. Boyle: a gas at $100\,\text{kPa}$ and $500\,\text{cm}^3$ is
+   compressed to $200\,\text{cm}^3$ isothermally. Compute the new
+   pressure, and the work done if it is done reversibly.
+3. A car tyre reads $30\,\text{psi}$ (gauge) at $20^\circ\text{C}$.
+   Compute the reading at $40^\circ\text{C}$, and state why the
+   kelvin conversion is mandatory.
+4. Derive $R$'s universality's meaning from Avogadro's hypothesis in
+   one sentence, and give the volume one mole occupies at STP.
+5. Trap: "at constant volume, doubling the Celsius temperature
+   doubles the pressure." Decide the error and the correct statement.
+6. van der Waals: state what $a$ and $b$ correct, and predict which
+   is dominant near the critical point where gas and liquid
+   merge.
+7. A diver's air tank holds $200\,\text{bar}$ in $12\,\text{L}$.
+   Compute the gas volume at $1\,\text{atm}$ surface pressure, and
+   the dive-time logic that follows.
+8. Synthesise with A1 and F1: state the ideal gas law as a model with
+   a domain, the observable that defines its temperature, and the
+   deviation that measures molecular sociability.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $n = PV/RT = 101325 \times 0.002/(8.314 \times 293) \approx
+0.083\,\text{mol}$, carrying $0.083 \times 6.022\times10^{23} \approx
+5.0\times10^{22}$ molecules: a few tens of thousand trillion trillion,
+the reason gas mechanics needs statistics. **2.** $P_2 = 100 \times
+500/200 = 250\,\text{kPa}$; reversible work $W = \int P\,dV = nRT
+\ln(V_2/V_1) = 50 \times \ln(0.4) \approx -46\,\text{J}$ from the
+gas's side (you do $+46\,\text{J}$ on it).
+**3.** Absolute: $30 + 14.7 = 44.7\,\text{psi}$ at $293\,\text{K}$;
+at $313\,\text{K}$: $44.7 \times 313/293 \approx 47.7$ absolute,
+$33\,\text{psi}$ gauge. The gauge must read absolute for the ratio;
+Celsius offsets would corrupt the multiplication. **4.** Equal
+volumes hold equal numbers, so pressure depends only on the count,
+not the species, and one constant $R$ per mole serves all: at STP,
+$22.4\,\text{L}$. **5.** Doubling $20^\circ\text{C}$ gives
+$40^\circ\text{C}$, a ratio of $313/293$, only $7\%$; the correct
+statement is in kelvin: doubling $293\,\text{K}$ to $586\,\text{K}$
+($313^\circ\text{C}$) doubles the pressure. The Celsius zero is a
+weather convention, not the model's zero. **6.** $b$ corrects
+molecules' own volume (short-range repulsion), $a$ their mutual
+attraction; near the critical point the two are comparable and the
+distinction between gas and liquid blurs, which is exactly why the
+critical point is where $a$ and $b$ together make the isotherms
+inflect. **7.** $V = P_1V_1/P_2 = 200 \times 12 \approx 2400\,\text{L}$
+at surface pressure; the tank's supply is compressed air's bookkeeping,
+and depth multiplies the consumption rate by the ambient pressure
+ratio, so the dive-time logic is $PV$ budgets, not minutes.
+**8.** Domain: gases far from condensation; observable: temperature
+is the parameter all three laws share, defined by F1's equilibrium;
+deviation: the van der Waals corrections grow with the molecules'
+size and attraction, turning "ideal" into a measurable sociability
+scale.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Tyre's Summer
+
+**Problem.** A tyre reads $32\,\text{psi}$ gauge on a $20^\circ\text{C}$
+morning and the day peaks at $38^\circ\text{C}$. Compute the afternoon
+reading, the change as a percentage, and decide whether the "check
+tyre pressure cold" instruction is about physics or habit.
+
+**Solution.** Convert to absolute: $32 + 14.7 = 46.7\,\text{psi}$ at
+$293.15\,\text{K}$. Gay-Lussac's law with $n, V$ fixed:
+
+$$
+P_2 = 46.7 \times \frac{311.15}{293.15} \approx 49.6\,\text{psi}
+\;\Rightarrow\; 34.9\,\text{psi gauge}
+$$
+
+a $2.9\,\text{psi}$, $6\%$ rise from an $18^\circ$ warming. The
+instruction is physics: pressure readings are only comparable at
+comparable temperatures, and the manufacturer's target assumes cold
+tyres, since driving warms them by several tens of degrees and the
+same $6\%$ error is available every morning. The kelvin conversion is
+not pedantry; without it the ratio is nonsense, which is the whole
+reason F1 built the absolute scale before this chapter could exist.
+$\blacksquare$
+
+## Common Pitfalls
+
+- **Using Celsius in the gas law.** Every $T$ in $PV = nRT$ is
+  absolute; the Celsius zero is a convention and the law's zero is
+  $-273.15^\circ\text{C}$.
+- **Confusing gauge and absolute pressure.** The law needs absolute;
+  gauges report the difference from atmosphere, and the $14.7\,\text{psi}$
+  offset must be added before any ratio.
+- **Applying the law near condensation.** Below the boiling point, at
+  high pressure, or for polar molecules, the deviations dominate and
+  van der Waals or steam tables take over.
+- **Reading $22.4\,\text{L}$ as universal.** It is the one-mole volume
+  at STP only; at any other conditions the law computes it, and
+  "molar volume" is not a constant of nature.
+
+## Cross-References
+
+- **[F1: Temperature and Heat](/course/f1-temperature-and-heat/)**:
+  the kelvin scale this law consumes.
+- **[F3: Kinetic Theory](/course/f3-kinetic-theory/)**: the model that
+  derives $R$ from molecular motion instead of measuring it.
+- **[A2: Units and Dimensions](/course/a2-units-and-dimensions/)**:
+  why $R$ has the units it has, and the dimensional check on every
+  rearrangement.
+- **[F6: Heat Engines](/course/f6-heat-engines/)**: the isothermal and
+  adiabatic processes this gas undergoes in cycles.
+
+---
+
+## F3 Kinetic Theory
+URL: https://physics.wyattau.com/course/f3-kinetic-theory/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage F", "url": "https://physics.wyattau.com/course/"},
+    {"name": "F3: Kinetic Theory", "url": "https://physics.wyattau.com/course/f3-kinetic-theory/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what is temperature, physically?
+How fast is a nitrogen molecule moving in this room? Why did it take
+until 1908 to prove atoms exist? Failure to answer is the signal to
+read closely.
+
+**The Defect.** The gas law of F2 is used with no account of what its
+symbols *are*: pressure becomes a number, temperature a setting, and
+the molecular reality underneath is skipped, so the student cannot say
+why temperature is the same for all gases or why pressure pushes.
+The deeper defect is historical: the kinetic picture was proposed
+repeatedly (Bernoulli in 1738) and dismissed for over a century,
+because "atoms" were speculation and the macroscopic laws were
+measured facts; the bridge between them needed statistics, and
+statistics needed believers.
+
+**The One-Line Reveal.** Pressure is molecular momentum delivered to
+walls per second, and matching that expression to $PV = nRT$ forces
+$\tfrac{1}{2}m\langle v^2 \rangle = \tfrac{3}{2}kT$: temperature *is*
+the mean kinetic energy per molecule, and the gas law stops being an
+empirical formula and becomes a theorem about bouncing points.
+
+**History.** Daniel Bernoulli sketched the bouncing-molecule picture
+in *Hydrodynamica* (1738); John Herapath developed a version in 1820
+with a numerical slip, and John James Waterstone's 1845 memoir was
+rejected by the Royal Society as "nothing but nonsense," sitting
+unread until Lord Rayleigh dug it out in 1891. Rudolf Clausius's 1857
+paper made the model respectable and introduced the mean free path;
+James Clerk Maxwell's 1860 paper derived the speed distribution that
+still carries his name, the first statistical law in physics; Ludwig
+Boltzmann's 1872 H-theorem proved the distribution's irreversibility
+from reversible mechanics, and Josef Loschmidt's 1876 objection
+("how can reversibility produce irreversibility?") opened the door
+F5 walks through. The endgame was microscopic: Jean Perrin's 1908
+experiments on Brownian motion measured Avogadro's number directly,
+closing the atom debate and taking the 1926 Nobel.
+
+## 1. Pressure from Bouncing
+
+A molecule of mass $m$ at speed $v_x$ hits a wall and reverses,
+delivering $2mv_x$ of momentum. Sum over all molecules in a box and
+average over directions ($\langle v_x^2\rangle = \tfrac{1}{3}
+\langle v^2\rangle$ by symmetry), and the wall pressure is
+
+$$
+P = \tfrac{1}{3}\frac{N}{V}m\langle v^2\rangle
+$$
+
+Matching F2's empirical law $PV = NkT$ term by term:
+
+$$
+\tfrac{1}{2}m\langle v^2\rangle = \tfrac{3}{2}kT
+$$
+
+with $k = R/N_A = 1.381\times10^{-23}\,\text{J/K}$ the Boltzmann
+constant. Temperature is now a mechanical quantity: mean kinetic
+energy per molecule, three degrees of freedom sharing $\tfrac{1}{2}kT$
+each (equipartition). The universality of $R$, which F2 found
+puzzling, becomes obvious: any collection of freely moving points,
+whatever their mass, carries kinetic energy proportional to $T$,
+and the mass-dependence lives in the speed instead.
+
+## 2. How Fast, and Why Faster Than Sound
+
+The root-mean-square speed is
+
+$$
+v_\text{rms} = \sqrt{\frac{3RT}{M}}
+$$
+
+For nitrogen ($M = 0.028\,\text{kg/mol}$) at $300\,\text{K}$:
+$v_\text{rms} \approx 517\,\text{m/s}$, faster than sound's
+$343\,\text{m/s}$ and comparable to a rifle bullet. The speeds are
+not uniform: Maxwell's distribution,
+
+$$
+f(v) = 4\pi \left(\frac{m}{2\pi kT}\right)^{3/2} v^2
+e^{-mv^2/2kT}
+$$
+
+has a most-probable speed below the mean below the rms, a long tail
+toward the fast side, and it is why evaporation cools (the tail's
+fastest molecules escape first) and why sound travels slower than
+the molecules carrying it: a sound wave is a *pattern* moving through
+a swarm, and its speed is set by the medium's stiffness and inertia,
+not by the swarm's raw pace.
+
+## 3. Mean Free Path: Why Gases Feel Continuous
+
+Between collisions a molecule travels freely; at atmospheric pressure
+the mean free path is about $68\,\text{nm}$, roughly a thousand
+molecular diameters, with collision rates near a billion per second.
+That gap between step size and scale is why air flows like a
+continuous fluid (E6, E7) while remaining mostly empty space: the
+molecules occupy about a thousandth of the volume, and the "gas" is
+almost entirely nothing, made continuous by speed and collision
+statistics. Evacuate to $10^{-6}\,\text{Pa}$ and the mean free path
+grows to tens of metres, at which point the fluid picture fails:
+vacuum systems, electron microscopes, and satellites live in that
+regime.
+
+**Ponder (attempt the resistance).** Kinetic theory was proposed in
+1738 and accepted around 1860. Attempt to reconstruct the case
+against it: what evidence was missing, what rival theory explained
+the same laws, and what finally settled the matter?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Against: no atom had ever been seen, weighed, or counted, and the
+caloric theory explained the same gas laws with a pressure-bearing
+fluid, so the kinetic picture was machinery without evidence. The
+settlement came in pieces: Maxwell's 1860 distribution made testable
+predictions (viscosity independent of density, confirmed 1866),
+Boltzmann's statistics linked entropy to molecule-counting, and
+Perrin's 1908 Brownian motion experiments counted Avogadro's number
+from grains' random walks, making the molecular swarm visible through
+its noise. The lesson is A1's again: a model wins when its hidden
+machinery makes a new prediction, not when it explains the known
+laws.
+
+</div>
+</details>
+
+**Ponder (attempt Loschmidt's paradox).** Boltzmann's H-theorem
+derives that a gas settles toward Maxwell's distribution, never
+spontaneously un-settling. But the underlying mechanics is
+reversible: reverse every velocity and the film runs backward.
+Attempt the paradox: where did irreversibility enter, and what does
+the answer demand about probability?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Boltzmann's answer: the H-theorem uses the assumption that molecular
+velocities are uncorrelated at collision, a probabilistic postulate
+no reversible mechanics contains. With it, overwhelmingly more
+microstates correspond to the mixed, equilibrated distribution than
+to any sorted one, so a system *typical* of its energy wanders into
+equilibrium and stays: irreversibility is not in the laws but in the
+counting. Reversed-velocity states exist but are astronomically
+atypical, and Poincaré recurrence times for a mole of gas exceed the
+age of the universe by hundreds of orders of magnitude. The answer
+demands probability as physics, the move that built F5's entropy and
+M-stage statistical mechanics, and it is why the second law is
+called statistical rather than mechanical.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute $v_\text{rms}$ for oxygen ($M = 0.032\,\text{kg/mol}$) at
+   $300\,\text{K}$, and the corresponding temperature the same speed
+   would need for hydrogen ($M = 0.002$).
+2. Derive $\langle v_x^2\rangle = \tfrac{1}{3}\langle v^2\rangle$
+   from isotropy, and state why the argument fails for a gas with a
+   drift wind.
+3. Compute the mean kinetic energy of a molecule at $300\,\text{K}$,
+   and the total thermal energy of a mole of monatomic gas.
+4. Maxwell's distribution: state the ordering of $v_p$, $\bar v$,
+   $v_\text{rms}$, and why the tail is the interesting part for
+   evaporation.
+5. Trap: "temperature is how fast the molecules move." Decide what is
+   right, what is incomplete, and what happens to each half of the
+   sentence for a mixture of light and heavy gases.
+6. Air's mean free path at STP is $68\,\text{nm}$. Compute it at
+   $100\,\text{kPa}$ lower pressure, and decide when the fluid
+   picture fails for a laboratory apparatus.
+7. State what Perrin measured in 1908 and why Brownian motion could
+   not be explained without molecules.
+8. Synthesise with F2 and E2: the kinetic picture derives $R$ rather
+   than measuring it. Decide what the derivation's probabilistic
+   input was, and what a low-Q gas of collisions does to sound.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $v_\text{rms} = \sqrt{3 \times 8.314 \times 300/0.032} \approx
+484\,\text{m/s}$; hydrogen at the same speed needs
+$T = Mv^2/3R = 0.002 \times 484^2/(3 \times 8.314) \approx
+18.8\,\text{K}$: light molecules run fast at low temperature, which
+is why hydrogen escapes planetary atmospheres first.
+**2.** Isotropy gives the three directions equal shares, summing to
+$\langle v^2\rangle$; with a drift, add the bulk velocity separately
+and the thermal part keeps the isotropic split: temperature measures
+the *random* part, which is why a fan does not heat the room it
+stirs.
+**3.** $\tfrac{3}{2}kT = \tfrac{3}{2}(1.381\times10^{-23})(300)
+\approx 6.2\times10^{-21}\,\text{J}$ per molecule; a monatomic mole
+carries $\tfrac{3}{2}RT \approx 3.7\,\text{kJ}$, the number that
+becomes F4's internal energy.
+**4.** $v_p < \bar v < v_\text{rms}$ (about $1 : 1.13 : 1.22$); the
+tail matters because evaporation, chemical reactions, and
+atmospheric escape all sample the extremes, so the distribution's
+shape, not just its average, does physical work.
+**5.** Right for an ideal monatomic gas: $T \propto \langle
+mv^2\rangle$. Incomplete because it hides the mass: a mixture in
+equilibrium has equal mean *energies*, so hydrogen moves faster than
+nitrogen at the same temperature; "how fast" without "per mass"
+predicts the wrong mixture. And the sentence fails at quantum cold,
+where zero-point motion survives at $T = 0$.
+**6.** Mean free path scales inversely with density:
+$\lambda \propto 1/P$, so at $1\,\text{kPa}$ it grows to about
+$6.8\,\mu\text{m}$, and at $10^{-3}\,\text{Pa}$ to metres; the fluid
+picture fails when $\lambda$ approaches the apparatus size, the
+regime of vacuum pumps and molecular beams.
+**7.** Perrin measured the vertical distribution and displacement
+statistics of resin grains in water, matching Einstein's 1905
+prediction for random walks driven by molecular bombardment, and
+extracted $N_A$; without discrete molecules the bombardment averages
+to zero and grains would not jitter, so the jitter *was* the
+molecules.
+**8.** The derivation assumed collision-by-collision randomness
+(statistical independence), the same assumption Loschmidt's paradox
+pokes at; and a gas's collisions are near-elastic, so sound rides a
+low-loss medium, which is why a trumpet carries across a field while
+the same note dies in a soft-walled room.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Room's Swarm
+
+**Problem.** A $50\,\text{m}^3$ room holds air at $20^\circ\text{C}$,
+$1\,\text{atm}$. Compute the number of molecules, the total thermal
+kinetic energy (air is nearly diatomic, $\tfrac{5}{2}kT$ per
+molecule), and the speed a single molecule would need to carry it
+all.
+
+**Solution.** Moles: $n = PV/RT = 101325 \times 50/(8.314 \times
+293) \approx 2081\,\text{mol}$, so $N \approx 1.25\times10^{27}$
+molecules. Thermal energy:
+
+$$
+E = \tfrac{5}{2}NkT = \tfrac{5}{2} \times 1.25\times10^{27} \times
+1.381\times10^{-23} \times 293 \approx 12.7\,\text{MJ}
+$$
+
+One molecule carrying it all would need
+$v = \sqrt{2E/m}$ with $m = 4.8\times10^{-26}\,\text{kg}$:
+$v \approx \sqrt{2 \times 12.7\times10^6/4.8\times10^{-26}} \approx
+2.3\times10^{16}\,\text{m/s}$, eight orders of magnitude past light
+speed. The arithmetic is the demonstration: no molecule carries the
+room's heat; seven billion trillion trillion of them each carry
+about $10^{-20}\,\text{J}$, and the macroscopic quantity is the
+*sum*, which is why thermodynamics works with averages and why F5's
+entropy, which counts configurations, is the natural language of
+heat. $\blacksquare$
+
+## Common Pitfalls
+
+- **Saying temperature is speed.** It is mean kinetic *energy*: light
+  and heavy molecules share the energy and differ in speed, and the
+  distinction is the difference between a thermometer and a
+  speedometer.
+- **Forgetting the drift.** Temperature measures random motion; add a
+  wind or a jet and the bulk velocity is separate bookkeeping, not
+  heat.
+- **Treating the Maxwell distribution as a minor correction.** The
+  tail runs evaporation, chemistry, and atmospheric escape; averages
+  alone miss the processes that live at the extremes.
+- **Reading the second law as mechanics.** Loschmidt's paradox shows
+  it cannot be: the arrow of time enters through probability and
+  counting, the pivot F5 turns.
+
+## Cross-References
+
+- **[F2: The Ideal Gas](/course/f2-the-ideal-gas/)**: the empirical
+  law this chapter derives.
+- **[F4: The First Law](/course/f4-the-first-law/)**: the internal
+  energy whose molecular identity is $\tfrac{1}{2}m\langle v^2\rangle$.
+- **[F5: The Second Law](/course/f5-the-second-law/)**: the
+  irreversibility Loschmidt's paradox demands.
+- **[Stage M: Statistical Mechanics](/hub/)**: the full machinery
+  behind equipartition and the Maxwell distribution.
+
+---
+
+## F4 The First Law
+URL: https://physics.wyattau.com/course/f4-the-first-law/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage F", "url": "https://physics.wyattau.com/course/"},
+    {"name": "F4: The First Law", "url": "https://physics.wyattau.com/course/f4-the-first-law/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what is the difference between the
+internal energy of a gas and the heat it absorbs? Why do heat and work
+depend on the path while energy depends only on the endpoints? What
+does "adiabatic" forbid, and what does it allow? Failure to answer is
+the signal to read closely.
+
+**The Defect.** The first law is quoted as $\Delta U = Q - W$ and used
+as an accounting identity, with the physics buried in two defects. The
+sign conventions are memorised instead of defined, so "work done *by*
+the gas" and "work done *on* the gas" flip the equation silently. And
+the state-function distinction, the deepest content of the chapter, is
+left implicit: internal energy depends on the state, heat and work
+depend on the route between states, and that distinction is the whole
+reason entropy (F5) has to exist.
+
+**The One-Line Reveal.** Energy conservation extended to thermal
+systems: $\Delta U = Q - W$, where $U$ is a property of the state
+alone, $Q$ and $W$ are the two ways energy crosses the boundary, and
+the law's content is that no process has ever created energy from
+nothing.
+
+**History.** The caloric theory (heat as a conserved fluid) was still
+orthodoxy when Benjamin Thompson, Count Rumford, supervised cannon
+boring at the Munich arsenal in 1798 and watched the brass grow
+endlessly hot: if heat were a fluid confined to a fixed quantity in
+the metal, boring should exhaust it, and it did not. His 1798 paper
+concluded heat was motion, a conclusion the establishment declined to
+share. Humphry Davy rubbed two ice blocks together in 1799 and melted
+them with friction alone, against caloric's accounting. Julius Robert
+Mayer, a ship's doctor, noticed sailors' venous blood brighter red in
+the tropics (less oxygen burned) and published the energy equivalence
+in 1842, with physiology's confidence and physics' neglect. James
+Joule's paddle-wheel measurements (1843-1849) fixed the mechanical
+equivalent of heat at $4.19\,\text{J/cal}$ with an accuracy that stood
+for decades, and Hermann von Helmholtz's 1847 memoir stated
+conservation as universal. Rudolf Clausius's 1850 paper organised it
+all into the first law and, in 1865, named entropy: the second law's
+subject.
+
+## 1. State Functions Versus Path Functions
+
+A gas at a given $T$ and $V$ has a definite internal energy $U$,
+whatever brought it there: $U$ is a **state function**, like a
+mountain's elevation. Heat $Q$ and work $W$ are **path functions**,
+like distance walked: climb by the gentle ramp or the vertical cliff
+and the elevation change is identical while the effort differs
+completely. The first law states the ledger:
+
+$$
+\Delta U = Q - W
+$$
+
+with $Q$ the energy that enters as heat and $W$ the energy the system
+does on its surroundings (expanding gas: $W > 0$; compressed gas: $W
+< 0$). Because $Q$ and $W$ are path-dependent, "the heat in a body" is
+meaningless; only "the heat transferred along this process" is.
+
+## 2. The Ideal Gas's Processes
+
+For an ideal gas, $U = \tfrac{3}{2}nRT$ (monatomic), a function of
+temperature alone. Three standard processes then read off the ledger:
+
+**Isothermal** ($T$ fixed): $\Delta U = 0$, so $Q = W$, all absorbed
+heat emerges as work, with $W = nRT\ln(V_2/V_1)$.
+
+**Isochoric** ($V$ fixed): $W = 0$, so $Q = \Delta U = nC_V\Delta T$,
+with $C_V = \tfrac{3}{2}R$ for a monatomic gas.
+
+**Adiabatic** ($Q = 0$): $\Delta U = -W$, the gas spends its own
+internal energy to expand and cools, and compression heats it:
+$TV^{\gamma - 1} = \text{const}$ with $\gamma = C_P/C_V$. The
+difference between the heat capacities is the boundary work's price:
+
+$$
+C_P - C_V = R
+$$
+
+for one mole of ideal gas, the arithmetic fact that engines exploit
+and that F6's efficiency bound will spend.
+
+**Ponder (attempt Rumford).** Attempt the caloric theorist's defence
+against the cannon experiment: can a fixed quantity of heat-fluid
+explain unlimited heating during boring? Attempt the rescue, and
+attempt the observation that defeats every rescue.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The rescue: boring shaves metal into fine chips, and chips "release"
+the caloric that bulk metal held, so a fixed inventory could still
+supply heat if the chips' capacity were lower. Rumford anticipated
+the defence and tested the premise: the shavings' heat capacity
+equaled the bulk's, so no inventory change accompanied the heat. The
+further rescue (caloric condensing from the air, friction lowering
+capacity) each failed a quantitative check, and Davy's 1799
+ice-rubbing, melting at temperatures *below* the surroundings,
+removed even the ambient source. Defeated rescues are the signature
+of a dying theory: each patch is specific, and none survive the next
+experiment.
+
+</div>
+</details>
+
+**Ponder (attempt the two currencies).** Attempt to show by explicit
+computation that two paths between the same states of an ideal gas
+(a: isothermal expansion from $(P_1, V_1)$ to $(P_2, V_2)$, then
+isochoric cooling; b: isochoric cooling then isothermal expansion)
+exchange identical $\Delta U$ and wildly different $Q$ and $W$, and
+decide what makes the totals balance.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Path a: isothermal leg does $nRT_1\ln(V_2/V_1)$ of work and absorbs
+the same heat; the isochoric leg then removes $nC_V(T_1 - T_2)$ as
+heat. Path b: the isochoric leg first removes $nC_V(T_1 - T_2)$ at
+volume $V_1$; the isothermal leg then does $nRT_2\ln(V_2/V_1)$,
+less work than path a's isotherm because $T_2 < T_1$. The totals:
+$\Delta U$ identical (state function, same endpoints), $Q$ and $W$
+different (path functions, different routes). The balance is the
+first law: $Q - W = \Delta U$ in both cases, so the ledger closes
+even though its two entries differ: the distinction that makes
+entropy necessary, since some heat's fate is decided by the path and
+a law must decide which paths are possible at all.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. A gas absorbs $500\,\text{J}$ of heat and does $200\,\text{J}$ of
+   work. Compute $\Delta U$, and the case where the work is done
+   *on* the gas instead.
+2. Compute $C_V$ and $C_P$ for one mole of monatomic ideal gas, and
+   verify $C_P - C_V = R$.
+3. An isothermal expansion doubles a gas's volume at $300\,\text{K}$,
+   $n = 1\,\text{mol}$. Compute the work done, and the heat absorbed.
+4. Derive $C_P - C_V = R$ for an ideal gas, and state where the
+   extra heat at constant pressure went.
+5. Trap: "adiabatic means the temperature stays constant because no
+   heat enters or leaves." Decide the error and the correct
+   statement.
+6. A diesel engine compresses air adiabatically by a factor of 18
+   from $293\,\text{K}$ ($\gamma = 1.4$). Compute the final
+   temperature, and decide what the fuel injectors rely on.
+7. State Rumford's and Davy's results in one sentence each, and why
+   Joule's precision mattered more than either.
+8. Synthesise with C2 and F3: state the first law as C2's work-energy
+   theorem with F3's molecular $U$ substituted, and identify what
+   "heat" becomes at the molecular level.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\Delta U = 500 - 200 = +300\,\text{J}$; with the work done
+*on* the gas, $W = -200$, so $\Delta U = 500 + 200 = 700\,\text{J}$.
+The sign convention is the physics: energy entering as heat is
+positive, energy leaving as work is positive by the gas.
+**2.** $C_V = \tfrac{3}{2}R = 12.47\,\text{J/(mol}\,\text{K)}$,
+$C_P = \tfrac{5}{2}R = 20.79\,\text{J/(mol}\,\text{K)}$, difference
+exactly $R = 8.314$. **3.** $W = nRT\ln 2 = 8.314 \times 300 \times
+0.693 \approx 1729\,\text{J}$; $\Delta U = 0$, so $Q = 1729\,\text{J}$
+absorbed. **4.** At constant pressure the gas expands while heating:
+$\Delta U = nC_V\Delta T$ and the boundary work is $P\Delta V =
+nR\Delta T$, so $Q = n(C_V + R)\Delta T$, defining $C_P$; the extra
+heat paid for the expansion work, not for extra temperature.
+**5.** Adiabatic forbids *heat* exchange, not temperature change:
+compression does work on the gas, which raises $U$ and therefore
+$T$; the fire-starter plunger and the diesel rely on exactly that.
+**6.** $T_2 = 293 \times 18^{0.4} = 293 \times 3.18 \approx 930\,
+\text{K} \approx 657^\circ\text{C}$, hot enough to ignite injected
+fuel without spark plugs: compression ignition is the first law's
+arithmetic in a cylinder. **7.** Rumford 1798: cannon boring heats
+without limit, so heat is motion, not a conserved fluid. Davy 1799:
+friction melts ice below ambient, removing the ambient source. Joule
+gave the conversion a *number*, $4.19\,\text{J/cal}$, and precision
+is what turns a claim into a law. **8.** C2's net work equals kinetic
+change; F4's version replaces the body's single $K$ with the gas's
+internal $U$, the sum of molecular kinetic energies F3 derived, and
+"heat" becomes energy transferred by molecular collisions at the
+boundary, motion all the way down.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Adiabatic Compression
+
+**Problem.** Air ($\gamma = 1.4$, treat as ideal with $C_V = \tfrac{5}
+{2}R$ for its diatomic molecules) enters a diesel cylinder at
+$293\,\text{K}$ and is compressed adiabatically by a factor of $18$.
+Compute the final temperature and pressure ratio, and the work done
+per mole.
+
+**Solution.** Adiabatic compression obeys $T_2 = T_1 (V_1/V_2)^{
+\gamma - 1}$:
+
+$$
+T_2 = 293 \times 18^{0.4} \approx 293 \times 3.18 \approx 930\,
+\text{K} \approx 657^\circ\text{C}
+$$
+
+The pressure climbs harder than the volume ratio, since both the
+volume shrink and the temperature rise act:
+
+$$
+\frac{P_2}{P_1} = \left(\frac{V_1}{V_2}\right)^\gamma = 18^{1.4}
+\approx 57
+$$
+
+The work done *on* the gas equals its internal-energy gain:
+$W_\text{on} = nC_V\Delta T = 1 \times \tfrac{5}{2}(8.314)(930 -
+293) \approx 13.2\,\text{kJ}$ per mole, stored as molecular motion,
+waiting for fuel to burn into it. Compression ignition's whole trick
+is this chapter: no spark plug, just the adiabatic ledger doing
+$\Delta U = -W$ with a sign that favours the engineer. $\blacksquare$
+
+## Common Pitfalls
+
+- **Flipping the sign convention mid-problem.** Decide once (this
+  course: $W$ is work done *by* the gas) and carry it through;
+  half of thermodynamics' folklore errors are sign errors.
+- **Treating $Q$ and $W$ as state properties.** "The gas contains
+  heat" is caloric's ghost: bodies contain $U$; $Q$ and $W$ are
+  transactions.
+- **Calling any insulated process isothermal.** No heat does not mean
+  no temperature change; it means the change comes from work alone,
+  which is why adiabats are steeper than isotherms on the $P$-$V$
+  diagram.
+- **Using $\gamma = 1.4$ for every gas.** Monatomic gases have
+  $\gamma = 5/3$, polyatomic less than $1.4$; the ratio counts
+  molecular degrees of freedom, and F3's equipartition supplies them.
+
+## Cross-References
+
+- **[C2: Work and Energy](/course/c2-work-and-energy/)**: the energy
+  ledger this law extends to thermal systems.
+- **[F3: Kinetic Theory](/course/f3-kinetic-theory/)**: the molecular
+  identity of $U$.
+- **[F5: The Second Law](/course/f5-the-second-law/)**: why path
+  dependence needs a law about allowed directions.
+- **[F6: Heat Engines](/course/f6-heat-engines/)**: the processes of
+  this chapter assembled into cycles.
+
+---
+
+## F5 The Second Law
+URL: https://physics.wyattau.com/course/f5-the-second-law/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage F", "url": "https://physics.wyattau.com/course/"},
+    {"name": "F5: The Second Law", "url": "https://physics.wyattau.com/course/f5-the-second-law/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: why does heat flow from hot to
+cold and never the reverse? Can entropy decrease anywhere? What is
+"the arrow of time" and what makes it point? Failure to answer is the
+signal to read closely.
+
+**The Defect.** The second law is taught as a slogan, "entropy always
+increases," with entropy left as a word. Three defects follow. The
+slogan's domain, *isolated* systems, is dropped, so refrigerators look
+like violations. Entropy as "disorder" imports a pop cliché that fails
+on real cases (crystals, protein folding, oil droplets). And the law's
+deepest claim, that it is *statistical* rather than mechanical, is
+omitted, so students never meet the question that made Boltzmann's
+life hard: how does irreversibility emerge from reversible laws?
+
+**The One-Line Reveal.** Entropy counts microstates, $S = k\ln W$:
+isolated systems evolve toward the macrostate with the most
+microstates, never reliably away from it, and that one-sidedness, not
+any force, is the arrow of time.
+
+**History.** Sadi Carnot published *Réflexions sur la puissance
+motrice du feu* in 1824, sixteen years before the first law, and his
+efficiency bound was derived using the caloric theory: the insight
+survived the physics it was built on, a rare trophy. Rudolf Clausius
+put the law on its modern footing in 1850 and coined *entropy* in
+1865, deliberately mixing energy's root with the Greek for
+transformation; his formulation, "heat does not spontaneously flow
+from cold to hot," is the law's cleanest sentence. Maxwell imagined
+his demon in 1867, a molecular gatekeeper that seemed to cheat the
+law. Ludwig Boltzmann gave entropy its meaning in 1877, $S = k\ln W$,
+the formula carved on his Vienna gravestone after his 1906 suicide;
+Loschmidt's 1876 reversibility objection had made his case hard, and
+the fight with Ernst Mach's positivism made it harder. The demon's
+settlement came from Landauer's 1961 principle: erasing information
+costs $kT\ln 2$ per bit, so the demon's memory is where the entropy
+bill lands.
+
+## 1. The Law's Two Faces
+
+**Clausius's statement:** no process's sole result is heat flowing
+from a colder body to a hotter one. **Kelvin's statement:** no cycle's
+sole result is converting heat entirely into work. They are
+equivalent, and both are consequences of one statistical fact: heat
+flows to cold because the combined macrostate of a hot body and a
+cold body has *fewer* microstates than the mixed state, so the mixed
+state is where the system goes. The quantitative law:
+
+$$
+\Delta S = \int \frac{\delta Q_\text{rev}}{T}, \qquad
+S = k\ln W
+$$
+
+with $W$ the number of microstates consistent with the macrostate.
+Entropy has units of $\text{J/K}$, and its molecular meaning is the
+logarithm of the count.
+
+## 2. What Increases, What May Decrease
+
+The second law applies to **isolated** systems. Everything else is
+bookkeeping across a boundary: a refrigerator decreases the entropy
+of its interior by pumping heat outward, and the heat it dumps plus
+the work it consumes more than compensates. The "disorder" cliché
+fails precisely here: crystallisation, freezing, and protein folding
+all decrease entropy locally while the surroundings' gains exceed the
+loss. The honest statement is about totals, and computing totals is
+where the physics lives. Consider a cup cooling: the water loses
+entropy, the room gains more, and the sum rises, always, by exactly
+the mechanism Loschmidt's paradox demanded: the final state
+corresponds to vastly more molecular arrangements.
+
+**Ponder (attempt the demon).** A demon at a tiny gate sorts fast
+molecules to one side and slow ones to the other, building a
+temperature difference without work. Attempt the violation, then
+attempt its audit: what does the demon *do*, and where does the
+entropy bill arrive?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The demon must *measure* each molecule's speed, store the verdict,
+and open or close the gate: measurement and memory are physical acts.
+Finite memory fills, and erasing it is the irreversible step:
+Landauer's principle prices erasure at $kT\ln 2$ per bit dissipated
+as heat, and the demon's erasures generate at least as much entropy
+as its sorting removes. Smoluchowski saw the fluctuation problem in
+1912 (the demon itself is jostled by thermal noise); Bennett's 1982
+analysis fixed the memory account. The second law survives because
+*information is physical*: the demon is a refrigerator whose
+compressor is its memory.
+
+</div>
+</details>
+
+**Ponder (attempt the tombstone).** A shuffled deck of cards is
+sorted or not; a gas is mixed or not. Attempt to apply $S = k\ln W$
+to two boxes of gas, one vacuum and one full, connected by an opened
+tap: compute which macrostate wins and by what margin, and decide
+why the gas never re-becomes "all in one box."
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+With $N$ molecules and two boxes, the "all in the left box" state has
+exactly $1$ arrangement; the evenly split state has
+$\binom{N}{N/2}$ arrangements, roughly $2^N/N$ for large $N$. For a
+mole, $W_\text{even}/W_\text{all} \sim 2^{N_A}$, and
+$k\ln(2^{N_A}) = N_A k\ln 2 \approx 5.8\,\text{J/K}$ of entropy
+favour the spread state: free expansion's entropy gain. The gas never
+returns because no physical process favours a single arrangement
+among $2^{N_A}$: the probability, at one shuffle per molecular
+collision, would be $1$ in $10^{10^{23}}$, a number that dwarfs the
+age of the universe squared. Not impossible; unbeatable, which is
+what "statistical law" means.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the entropy change when $1\,\text{kg}$ of ice melts at
+   $0^\circ\text{C}$ ($L = 334\,\text{kJ/kg}$), and state why the
+   answer is exact despite ice being a solid.
+2. A cup of $0.30\,\text{kg}$ water cools from $95^\circ\text{C}$ to
+   $25^\circ\text{C}$ in a room at $25^\circ\text{C}$. Compute the
+   water's $\Delta S$, the room's, and the total.
+3. State the Clausius and Kelvin forms, and show why violating one
+   violates the other.
+4. Compute the entropy gained when a mole of ideal gas doubles its
+   volume freely, and decide where the "heat" came from.
+5. Trap: "entropy is disorder, so crystals forming must violate the
+   second law." Decide the two errors.
+6. Landauer's principle: compute the minimum energy to erase one bit
+   at room temperature, and decide why present-day chips dissipate
+   millions of times more per operation.
+7. A heat pump moves $5\,\text{kJ}$ from $5^\circ\text{C}$ outdoors
+   into $20^\circ\text{C}$ indoors. Compute the entropy change of
+   (a) the transfer if done reversibly and (b) the total including
+   the compressor's $1\,\text{kJ}$ of work dumped indoors.
+8. Synthesise with C5 and F3: the Earth receives low-entropy sunlight
+   and radiates high-entropy infrared. Decide why life's local
+   ordering is no violation, and which conservation/inequality laws
+   the biosphere's ledger uses.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\Delta S = mL/T = 334000/273.15 \approx 1223\,\text{J/K}$;
+exact because the phase change is isothermal, so the integral's
+$1/T$ is constant: the cleanest case in the chapter.
+**2.** Water: $\Delta S = mc\ln(T_2/T_1) = 0.30 \times 4186 \times
+\ln(298/368) = 1256 \times (-0.2113) \approx -265\,\text{J/K}$. Room:
+the same energy enters at $298\,\text{K}$: $Q/T = 0.30 \times 4186
+\times 70/298 \approx 295\,\text{J/K}$. Total: $+30\,\text{J/K}$,
+positive, the arrow of time in a coffee cup. **3.** Clausius: no
+process's sole result is heat from cold to hot. Kelvin: no cycle's
+sole result is heat entirely into work. A Kelvin violation (one
+reservoir, full conversion) could drive a refrigerator that violates
+Clausius with its output: the two statements fail together.
+**4.** $\Delta S = nR\ln 2 \approx 5.8\,\text{J/K}$; no heat entered
+(free expansion, $Q = 0$): the entropy rose because the *state
+count* rose, which is why the definition needs reversible heat only
+as a measuring device, not as the mechanism. **5.** Error one: the
+law governs isolated totals, and crystallisation dumps latent heat
+into surroundings whose entropy rises more. Error two: "disorder" is
+a metaphor, and the honest quantity counts microstates; a crystal's
+ordered lattice can be the largest-count macrostate at its
+temperature, which is why proteins fold and salts solidify without
+appeals.
+**6.** $E = kT\ln 2 = 1.381\times10^{-23} \times 300 \times 0.693
+\approx 2.9\times10^{-21}\,\text{J}$ per bit; a modern CMOS gate
+switching spends femtojoules to attojoules, thousands to millions of
+times the Landauer floor, because the floor is a *minimum* and
+engineering overheads dominate.
+**7.** (a) Reversible transfer: $5000/293 - 5000/278 = 17.06 -
+17.99 = -0.92\,\text{J/K}$, slightly negative, which is the
+violation a reversible heat pump from cold to hot would commit;
+real pumps dump compressor work indoors. (b) With $1\,\text{kJ}$ of
+work also delivered indoors: $6000/293 - 5000/278 = 20.48 - 17.99 =
++2.5\,\text{J/K}$: the compressor's wage pays the second law, which
+is why heat pumps need input work and cannot run on their own
+temperature difference.
+**8.** The biosphere is not isolated: it sits between a hot photon
+source and a cold radiative sink, so its local decreases are paid
+for by the sunlight-to-infrared entropy export, roughly $10^{14}\,\text{W}$
+of throughput. The ledger uses C5's angular momentum-free energy
+accounting, F4's first law for the balances, and F5's second law for
+the direction: no conservation law forbids order, only isolation
+does.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Cooling Cup
+
+**Problem.** $0.25\,\text{kg}$ of coffee (treat as water,
+$c = 4186\,\text{J/(kg}\,\text{K)}$) cools from $85^\circ\text{C}$ to
+room temperature, $22^\circ\text{C}$. Compute the coffee's entropy
+change, the room's, and the total, and decide where the arrow of
+time lives in the arithmetic.
+
+**Solution.** The coffee's entropy change:
+
+$$
+\Delta S_\text{coffee} = mc\ln\frac{T_2}{T_1} = 0.25 \times 4186
+\times \ln\frac{295.15}{358.15} = 1046.5 \times (-0.1943)
+\approx -203\,\text{J/K}
+$$
+
+The same heat energy, $Q = mc\Delta T = 0.25 \times 4186 \times 63
+\approx 65.9\,\text{kJ}$, enters the room at $295\,\text{K}$:
+
+$$
+\Delta S_\text{room} = \frac{Q}{T_\text{room}} = \frac{65930}{295.15}
+\approx +223\,\text{J/K}
+$$
+
+The room's gain exceeds the coffee's loss by $21\,\text{J/K}$: the
+total rises, always. The arrow of time is not in either term alone;
+it is in the inequality between them. A cup that warmed itself back
+up would need the room's thermal energy to sort itself into the
+cup's direction, and $S = k\ln W$ prices that sorting at a number of
+microstates so large the universe cannot afford it: the coffee
+cools, the room warms, and nothing in Newton's laws, all reversible,
+forced the direction. $\blacksquare$
+
+## Common Pitfalls
+
+- **Dropping "isolated."** Every refrigerator, heat pump, and living
+  cell decreases its own entropy; the law's content is that the
+  surroundings' increase exceeds the local decrease.
+- **Using "disorder" as a definition.** The count of microstates is
+  the definition; disorder is a rough translation that fails for
+  crystals, folded proteins, and phase separations.
+- **Expecting entropy to forbid local decrease.** It forbids *net*
+  decrease in isolation, a weaker and stranger statement than the
+  pop version, and a much more useful one.
+- **Reading the arrow of time as a force.** Nothing pushes the future;
+  the future is the direction where more microstates lie, and the
+  laws are symmetric while the statistics are not.
+
+## Cross-References
+
+- **[F4: The First Law](/course/f4-the-first-law/)**: the ledger the
+  second law constrains.
+- **[F3: Kinetic Theory](/course/f3-kinetic-theory/)**: Loschmidt's
+  paradox, answered by this chapter's statistics.
+- **[F6: Heat Engines](/course/f6-heat-engines/)**: Carnot's bound,
+  the law's engineering face.
+- **[Stage M: Statistical Mechanics](/hub/)**: $S = k\ln W$ generalised
+  to the full machinery Boltzmann built.
+
+---
+
+## F6 Heat Engines
+URL: https://physics.wyattau.com/course/f6-heat-engines/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage F", "url": "https://physics.wyattau.com/course/"},
+    {"name": "F6: Heat Engines", "url": "https://physics.wyattau.com/course/f6-heat-engines/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: why can no engine convert heat
+entirely into work? What does an engine *have* to do with its waste
+heat? Can a machine move heat uphill for free? Failure to answer is
+the signal to read closely.
+
+**The Defect.** Efficiency is taught as a definition, $\eta = W/Q_h$,
+with Carnot's limit attached as a fact to memorise. The derivation
+that makes the limit *inevitable* is skipped, so students cannot say
+why reversibility maximises efficiency, why the limit depends only on
+two temperatures, or why the fraction of the world's fuel that must
+be dumped as low-grade heat is not an engineering failure but a law
+of nature. The second defect is the reversed engine: the refrigerator
+and the heat pump are the same cycle running backward, and the
+arithmetic that makes a heat pump deliver three joules of heat per
+joule of work is the same arithmetic that caps the power plant.
+
+**The One-Line Reveal.** Any engine working between temperatures
+$T_h$ and $T_c$ has efficiency at most $\eta = 1 - T_c/T_h$: the
+bound is set by the *temperatures alone*, not by the fuel, the
+materials, or the engineers, because waste heat is the entropy tax
+that must be paid somewhere.
+
+**History.** The Industrial Revolution ran ahead of its physics:
+Thomas Newcomen's atmospheric engine (1712) drained mines with
+roughly $0.5\%$ efficiency, and James Watt's separate condenser
+(1769) quadrupled it by the simple insight of keeping the cylinder
+hot and the condenser cold. Sadi Carnot, son of a revolutionary
+minister and an artillery officer, published *Réflexions* in 1824
+asking the question that engine builders had answered only by
+practice: is there a limit to the motive power of heat, independent
+of the working substance? His answer, the bound, was derived with
+caloric theory and remained true when the theory fell. Robert
+Stirling's hot-air engine (1816) predates Carnot's analysis; Rudolf
+Diesel's 1893 patent chased the bound with compression ignition and
+landed near $26\%$ in his era, above $50\%$ today. The modern
+combined-cycle gas plant, gas turbine plus steam bottoming cycle,
+reaches about $62\%$, the highest efficiency of any heat engine, and
+it is still under Carnot's arithmetic.
+
+## 1. The Engine Model and the Bound
+
+An engine absorbs $Q_h$ from a hot reservoir at $T_h$, dumps $Q_c$
+into a cold reservoir at $T_c$, and delivers $W = Q_h - Q_c$ per
+cycle. Efficiency is $\eta = 1 - Q_c/Q_h$. The second law (F5)
+requires the total entropy change per cycle to be non-negative:
+
+$$
+\frac{Q_c}{T_c} - \frac{Q_h}{T_h} \ge 0 \quad\Longrightarrow\quad
+\frac{Q_c}{Q_h} \ge \frac{T_c}{T_h}
+$$
+
+$$
+\eta \le 1 - \frac{T_c}{T_h}
+$$
+
+with equality for a **reversible** engine. The Carnot cycle achieves
+the bound with two isotherms (heat exchange at the reservoirs'
+temperatures) and two adiabats (no entropy generated), and no engine
+between the same temperatures can beat it, because beating it would
+run the second law backward. The bound is arithmetic on the two
+temperatures: a plant burning fuel at $800\,\text{K}$ rejecting to
+$300\,\text{K}$ tops out at $\eta = 1 - 300/800 = 62.5\%$, and the
+$40\%$ real plants pay the rest in friction, turbulence, and
+irreversible heat transfer.
+
+## 2. The Reversed Engine: Refrigerators and Heat Pumps
+
+Run the cycle backward and the machine absorbs $Q_c$ from the cold
+side and delivers $Q_h$ to the hot side, at the cost of work $W$. Its
+figures of merit are
+
+$$
+\text{COP}_\text{fridge} = \frac{Q_c}{W} \le \frac{T_c}{T_h - T_c},
+\qquad
+\text{COP}_\text{pump} = \frac{Q_h}{W} \le \frac{T_h}{T_h - T_c}
+$$
+
+A heat pump moving heat from a $5^\circ\text{C}$ garden into a
+$20^\circ\text{C}$ house has a reversible COP of
+$293/15 \approx 20$: twenty joules delivered per joule of work, in
+principle, and three to four in practice, still far above the $1.0$
+of a resistance heater, which turns work directly into heat. The
+distinction is moving heat against making it, and the second law
+prices exactly that.
+
+**Ponder (attempt the bound).** Attempt to see why irreversibility
+must lower an engine's efficiency: take a Carnot engine and degrade
+one leg by letting heat flow through a finite temperature drop, then
+account where the lost work went.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Let heat $Q_h$ drop from $T_h$ to a slightly cooler $T_h'$ before
+entering the engine. The entropy generated in that drop is $Q_h(1/T_h'
+- 1/T_h) > 0$, entropy the engine did not convert to work; the engine
+itself now runs between $T_h'$ and $T_c$, with a lower bound. The
+lost work is exactly $T_c$ times the entropy generated, $W_\text{lost}
+= T_c\,\Delta S_\text{gen}$: the Gouy-Stodola theorem. Every
+irreversibility, friction, finite-difference heat transfer, mixing,
+has this price tag, and the bill is always payable only in waste heat
+at $T_c$. That is why reversibility maximises efficiency: reversible
+means $\Delta S_\text{gen} = 0$, the tax bill at zero.
+
+</div>
+</details>
+
+**Ponder (attempt the heater).** Attempt to decide, from the second
+law alone, whether a heater should convert electricity to heat
+directly or run a heat pump, and at what outdoor temperature the
+heat pump's advantage vanishes.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Direct resistance heating turns one joule of work into one joule of
+heat at $T_h$: COP $= 1$. A reversible heat pump between $T_c$ and
+$T_h$ turns one joule into $T_h/(T_h - T_c)$ joules. The advantage
+vanishes as $T_c \to T_h$ (nothing to lift) and inverts never: the
+COP exceeds $1$ whenever $T_c < T_h$, which is always. In practice
+frost, compressor losses, and the Carnot gap drag real COPs from $20$
+to about $3$, and the vanishing is economic rather than legal: when
+the lift is small the capital cost dominates. The second law's
+verdict: moving heat is always cheaper than making it, in
+principle.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. An engine absorbs $900\,\text{J}$ at $600\,\text{K}$ and rejects
+   $400\,\text{J}$ at $300\,\text{K}$. Compute its efficiency, its
+   total entropy change, and whether it is possible.
+2. Compute the Carnot efficiency for a steam turbine with steam at
+   $810\,\text{K}$ rejecting to $300\,\text{K}$, and compare with a
+   real plant's $40\%$.
+3. State why the bound depends only on temperatures, in one sentence,
+   and what quantity the temperatures price.
+4. A refrigerator holds $4^\circ\text{C}$ against a
+   $25^\circ\text{C}$ kitchen. Compute the maximum COP, and the
+   minimum work to remove $1\,\text{kJ}$.
+5. Trap: "a Carnot engine with $T_h = T_c$ still delivers work if
+   the cycle is run very slowly." Decide the error.
+6. The Stirling engine's regenerator stores heat internally. Decide
+   whether it can beat Carnot, and what its real efficiency limit
+   is.
+7. A coal plant produces $1\,\text{GW}$ electric at $40\%$
+   efficiency. Compute the heat rejected per second, and the river's
+   temperature rise if cooled by $50\,\text{m}^3/\text{s}$ of water.
+8. Synthesise with F5 and F4: state where entropy is generated in an
+   Otto cycle, what the exhaust's temperature says about the
+   irreversible loss, and which law caps the plant that F4's
+   processes run.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\eta = 500/900 \approx 55.6\%$; entropy change
+$400/300 - 900/600 = 1.333 - 1.5 = -0.167\,\text{J/K}$ per cycle,
+negative, so the engine is impossible: it would run the second law
+backward. A reversible engine there absorbs at most $600\,\text{J}$
+from the hot side for the same output. **2.** $\eta = 1 - 300/810
+\approx 63\%$; real plants convert about $40\%$, the gap spent on
+turbine blade losses, boiler irreversibility, and condenser transfer,
+all $T_c\Delta S_\text{gen}$ by the Gouy-Stodola accounting.
+**3.** Because the bound is the entropy balance written in
+temperatures: the reservoirs' entropy changes are $Q/T$, and
+temperatures are the exchange rates of entropy with heat, the only
+properties the law sees. **4.** $\text{COP}_\text{max} = T_c/(T_h -
+T_c) = 277/21 \approx 13.2$; minimum work $1000/13.2 \approx
+76\,\text{J}$ per kilojoule removed, against roughly $300\,\text{J}$
+for a real unit. **5.** With $T_h = T_c$ the bound is $\eta = 0$:
+there is no entropy gradient to spend, and slowness only reduces
+irreversible losses, which cannot lift a zero. The error is reading
+reversibility as a substitute for the temperature difference.
+**6.** No: Carnot's bound is universal. The Stirling cycle with a
+perfect regenerator *reaches* the bound (its heat exchange is
+internal and reversible), which is its elegance; real regenerators
+leak and mix, so Stirling engines run well below Carnot, chasing
+bound they cannot cross. **7.** Input heat $1000/0.4 = 2.5\,\text{GW}$
+thermal, rejection $1.5\,\text{GW}$; $\Delta T = 1.5\times10^9/
+(50\times10^3 \times 4186) \approx 7.2\,\text{K}$, a river warmed
+seven degrees, the thermal pollution that cooling towers exist to
+avoid. **8.** Entropy is generated in combustion (fuel and air
+mixing at high $T$), across the exhaust valve's pressure drop, and
+in every heat transfer at a finite difference; the exhaust's
+$700$-$900\,\text{K}$ temperature is the unconverted work, worth
+$T_c\Delta S_\text{gen}$ exactly; and F6's engines run on F4's
+processes capped by F5's inequality, with Carnot as the bridge
+between them.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Power Plant's Honest Ledger
+
+**Problem.** A coal plant burns fuel releasing $2.4\,\text{GW}$
+thermal, produces $960\,\text{MW}$ electric, and rejects the rest to
+a cooling tower at $300\,\text{K}$. Steam enters the turbine at
+$810\,\text{K}$. Compute the plant's efficiency, its Carnot bound,
+the entropy generated per joule of fuel, and the revenue lost to
+irreversibility.
+
+**Solution.** Efficiency: $\eta = 960/2400 = 40\%$. The Carnot bound:
+
+$$
+\eta_\text{Carnot} = 1 - \frac{300}{810} = 62.96\%
+$$
+
+A reversible plant between those temperatures would produce
+$0.6296 \times 2400 = 1511\,\text{MW}$, so $551\,\text{MW}$ of
+potential work is destroyed. The entropy generated, per the
+Gouy-Stodola accounting:
+
+$$
+\Delta S_\text{gen} = \frac{W_\text{lost}}{T_c} =
+\frac{5.51\times10^8}{300} \approx 1.84\times10^6\,\text{J/K}
+$$
+
+per second: nearly two megajoules per kelvin flowing to waste, every
+second, in boiler transfer drops, turbine blade friction, and the
+exhaust stack. The numbers are why combined cycles stack a second
+engine on the exhaust: the gas turbine's rejection at $800\,\text{K}$
+is another engine's fuel, and stacking is the only legal way past
+$40\%$, since no single cycle between $810$ and $300\,\text{K}$ can
+exceed $63\%$ and $40\%$ is what honest irreversibility costs.
+$\blacksquare$
+
+## Common Pitfalls
+
+- **Reading the bound as an engineering challenge.** $\eta \le 1 -
+  T_c/T_h$ is not a target to out-engineer; it is the second law
+  written as an efficiency, and beating it would run time backward.
+- **Forgetting the absolute temperatures.** $\eta = 1 - T_c/T_h$
+  needs kelvin: a $20^\circ\text{C}$ to $100^\circ\text{C}$ engine is
+  not $1 - 20/100 = 80\%$ but $1 - 293/373 \approx 21\%$.
+- **Calling heat pumps a violation.** They move heat and pay with
+  work; the second law requires the payment, and the COP's ceiling is
+  the same Carnot arithmetic.
+- **Chasing the bound with the wrong lever.** Efficiency improves by
+  raising $T_h$ (hotter materials, combined cycles) or lowering
+  $T_c$ (bigger cooling towers, colder rivers), not by cleverer
+  piston design inside the same two temperatures.
+
+## Cross-References
+
+- **[F4: The First Law](/course/f4-the-first-law/)**: the processes
+  engines are assembled from.
+- **[F5: The Second Law](/course/f5-the-second-law/)**: the
+  inequality this chapter converts into engineering.
+- **[F2: The Ideal Gas](/course/f2-the-ideal-gas/)**: the working
+  substance of the Carnot and Stirling cycles.
+- **[Stage L: Nuclei](/hub/)**: the nuclear steam supply whose
+  thermodynamic tail this chapter's arithmetic caps.
 
 ## Diagnostics
 
