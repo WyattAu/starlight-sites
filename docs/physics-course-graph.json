@@ -217,7 +217,7 @@
       "id": "D1",
       "stage": "D",
       "title": "The falling apple and the orbiting moon: one law",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "B2",
         "C2"
@@ -227,7 +227,7 @@
       "id": "D2",
       "stage": "D",
       "title": "Kepler's laws from Newton's",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "D1"
       ]
@@ -236,7 +236,7 @@
       "id": "D3",
       "stage": "D",
       "title": "Orbits: circles, ellipses, and escape",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "D1",
         "C2"
@@ -246,7 +246,7 @@
       "id": "D4",
       "stage": "D",
       "title": "Tides and the three-body problem's door",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "D1",
         "C1"

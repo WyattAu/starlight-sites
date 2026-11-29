@@ -40249,7 +40249,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-17 written so far: chapters ship stage by stage, each with full
+21 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -40285,10 +40285,10 @@ reference notes you can read today.
 
 **Stage D — Gravity and Orbits** (4 chapters, one law of gravitation: falling apples and Kepler's orbits unified)
 
-- The falling apple and the orbiting moon: one law — *queued*
-- Kepler's laws from Newton's — *queued*
-- Orbits: circles, ellipses, and escape — *queued*
-- Tides and the three-body problem's door — *queued*
+- The falling apple and the orbiting moon: one law — *written*
+- Kepler's laws from Newton's — *written*
+- Orbits: circles, ellipses, and escape — *written*
+- Tides and the three-body problem's door — *written*
 
 **Stage E — Oscillations, Waves, and Fluids** (8 chapters, oscillations, waves, and fluids: the SHM engine and its travelling forms)
 
@@ -47991,6 +47991,1144 @@ changed, and that rate is what "gyroscopic stiffness" means. $\blacksquare$
   law whose cross-product analogue this chapter has been using.
 - **[Stage D: Gravity and Orbits](/hub/)**: the torque that precesses
   Earth, computed from the same $\tau/L$.
+
+---
+
+## D1 Apple And Moon
+URL: https://physics.wyattau.com/course/d1-apple-and-moon/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage D", "url": "https://physics.wyattau.com/course/"},
+    {"name": "D1: Apple and Moon", "url": "https://physics.wyattau.com/course/d1-apple-and-moon/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: What force keeps the Moon in orbit?
+Is it the same force that pulls an apple down? Why does the Moon not
+fall? Failure to answer is the signal to read closely.
+
+**The Defect.** Gravity is taught as the reason things fall *here*, and
+orbits are taught as a separate subject with its own vocabulary,
+centripetal force, orbital velocity, weightlessness, as though the sky
+ran on different physics. The defect is the split itself. The Moon is
+falling toward Earth at every instant; its sideways speed is large
+enough to keep it missing. Once that sentence is believed, the inverse-square
+law and Kepler's laws follow from one force law, and "zero gravity" joins
+the list of phrases that describe a feeling rather than a field.
+
+**The One-Line Reveal.** The Moon falls about $1.4\,\text{mm}$ every
+second, and the apple falls $4.9\,\text{m}$ in its first second: the
+ratio is the square of the distance ratio, $60^2 = 3600$, which is
+Newton's moon test and the discovery that the heavens and the orchard
+obey one law.
+
+**History.** Newton dated the insight to his *annus mirabilis*,
+1665-66, when Cambridge closed for the plague and he worked at
+Woolsthorpe; the apple story comes from his own recollection, told to
+William Stukeley and published in 1752, long after the fact. The first
+moon test did not fit: the calculated fall was off by roughly fifteen
+per cent, and Newton set the matter aside. Robert Hooke's 1679 letters
+pressed the inverse-square idea and prompted Newton to redo the
+arithmetic with better values, and Edmond Halley's 1684 visit, asking
+what curve an inverse-square force produces, produced the answer
+"an ellipse" and then the *Principia* (1687), financed by Halley
+himself. The priority dispute with Hooke was bitter enough that Newton
+struck Hooke's name from later editions; the physics survived the
+quarrel, and the apple survived as the story everyone remembers.
+
+## 1. The Moon Test
+
+The Moon orbits at $r = 60.3$ Earth radii with period
+$T = 27.32\,\text{days}$. Its centripetal acceleration, from B5:
+
+$$
+a_\text{Moon} = \frac{4\pi^2 r}{T^2} \approx
+\frac{4\pi^2 (3.84 \times 10^8)}{(2.36 \times 10^6)^2} \approx
+2.7 \times 10^{-3}\,\text{m/s}^2
+$$
+
+Compare with $g = 9.81\,\text{m/s}^2$ at Earth's surface: the ratio is
+about $3600 = 60^2$. The Moon's acceleration is the surface value
+divided by the square of the distance ratio, which is the inverse-square
+law measured in one step, without knowing $G$, without knowing Earth's
+mass, and without leaving the armchair. In one second the Moon falls
+$\tfrac{1}{2}at^2 \approx 1.4\,\text{mm}$, while the apple falls
+$4.9\,\text{m}$: the same fall, scaled.
+
+## 2. Why the Moon Does Not Land
+
+The Moon's sideways speed is $v = 2\pi r/T \approx 1.02\,\text{km/s}$.
+In one second it moves about a kilometre sideways while falling
+$1.4\,\text{mm}$; the surface of Earth curves away by the same
+$1.4\,\text{mm}$ over that kilometre, so the fall and the curve cancel
+and the Moon stays at the same altitude. Newton's cannon in the
+*Principia* makes the logic visible: fire a projectile horizontally
+faster and faster, and it lands farther and farther away, until at about
+$7.9\,\text{km/s}$ the ground's curvature matches the fall and the
+projectile never lands, and at $11.2\,\text{km/s}$ it does not return at
+all. Orbiting is falling with a large enough horizontal component to
+keep missing; escape is falling faster than the well's rim.
+
+## 3. The Law, and What Makes It Inverse-Square
+
+$$
+F = \frac{G m_1 m_2}{r^2}, \qquad G = 6.674 \times 10^{-11}\,
+\text{N}\,\text{m}^2/\text{kg}^2
+$$
+
+The inverse square is not an independent postulate: take a circular
+orbit, set the gravitational force equal to the centripetal demand,
+$GMm/r^2 = mv^2/r$, and Kepler's third law follows,
+$T^2 \propto r^3$, which is what the observations showed. The exponent
+is therefore measured through Kepler, not assumed. $G$ itself was
+measured by Henry Cavendish in 1798 with a torsion balance, an
+experiment often described as "weighing the Earth," and it is the
+weakest-measured constant in physics because gravity is so feeble
+between laboratory masses. The shell theorem, proved by Newton, keeps
+the arithmetic honest: a spherically symmetric body pulls as though all
+its mass sat at the centre, and a body inside a uniform shell feels no
+net pull at all.
+
+**Ponder (attempt the test).** Before reading the numbers above,
+attempt Newton's calculation with the data he had: the Moon at about
+$60$ Earth radii, period $27.3$ days, surface gravity $9.8\,\text{m/s}^2$.
+Compute the Moon's centripetal acceleration from the period, compare
+with $g/3600$, and decide how convincing the agreement is.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+$r = 60 \times 6.37\times10^6 \approx 3.82\times10^8\,\text{m}$;
+$T = 27.3 \times 86400 \approx 2.36\times10^6\,\text{s}$;
+$a = 4\pi^2 r/T^2 \approx 2.7\times10^{-3}\,\text{m/s}^2$. And
+$g/3600 = 9.8/3600 \approx 2.7\times10^{-3}$. The agreement is to the
+precision of the inputs, which is why the test is convincing: two
+numbers from completely different domains, an orchard and a calendar,
+agree at the third digit. Newton's first attempt failed because his
+Earth radius was too small, and the failure is instructive: the law
+was right and the data was wrong, the reverse of the usual story.
+
+</div>
+</details>
+
+**Ponder (attempt the cannon).** Attempt Newton's thought experiment
+without the numbers: why does a faster horizontal launch produce a
+longer arc, and why is there a speed at which the arc closes into a
+circle? What would an observer standing on the ground see, and what
+would the projectile feel?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Every launch falls at the same rate; a faster launch covers more ground
+before the fall takes it down, so the landing point recedes. Earth's
+surface curves downward by $d^2/(2R)$ over a horizontal distance $d$,
+and the fall over the same time is $\tfrac{1}{2}g t^2 = \tfrac{1}{2}g
+(d/v)^2$; setting them equal gives $v = \sqrt{gR}$, the circular-orbit
+speed. Above it the projectile overshoots the curve and the orbit
+becomes an ellipse; at $\sqrt{2gR}$ the ellipse opens and the
+projectile escapes. The projectile feels weight the entire time, the
+same pull as the apple; what it lacks is ground to stop it. An observer
+riding along would feel weightless, and an observer on the ground would
+see it circling overhead.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute $g$ at the altitude of the International Space Station
+   ($400\,\text{km}$), and state whether the crew is in "zero gravity."
+2. Use Kepler's third law to find the orbital radius of a
+   geostationary satellite ($T = 24\,\text{h}$), and its speed.
+3. Derive $T^2 \propto r^3$ for a circular orbit from
+   $GMm/r^2 = mv^2/r$.
+4. Compute the escape speed from Earth's surface, and the orbital
+   speed at the surface, and state their ratio.
+5. Trap: "the Moon does not fall because it is beyond Earth's
+   gravity." Decide the two errors, and give the observation that
+   refutes the second.
+6. A body sits at the centre of a uniform spherical shell. Decide the
+   net force, and why the shell theorem makes the interior of a planet
+   a different problem from its surface.
+7. Decide why $G$ is so much harder to measure than $g$, and what
+   Cavendish's torsion balance actually measured.
+8. Synthesise with C2: the Moon's kinetic energy is constant on a
+   circular orbit. Decide what gravity's work is, and how an elliptical
+   orbit changes the ledger.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $g' = 9.81(6371/6771)^2 \approx 8.7\,\text{m/s}^2$: about
+$89\%$ of surface gravity, so the station is not in zero gravity. The
+crew floats because they and the station fall together, and
+weightlessness is the absence of a supporting normal force. **2.**
+$r = (GMT^2/4\pi^2)^{1/3} \approx 4.22\times10^7\,\text{m}$ from
+Earth's centre, about $35{,}800\,\text{km}$ altitude;
+$v = 2\pi r/T \approx 3.07\,\text{km/s}$. **3.** $v^2 = GM/r$ and
+$v = 2\pi r/T$ give $4\pi^2 r^2/T^2 = GM/r$, so $T^2 =
+(4\pi^2/GM)r^3$: the constant is set by the central mass, which is why
+Kepler's ratio differs between the Sun's planets and Jupiter's moons.
+**4.** $v_\text{orb} = \sqrt{GM/R} \approx 7.9\,\text{km/s}$,
+$v_\text{esc} = \sqrt{2GM/R} \approx 11.2\,\text{km/s}$, ratio
+$\sqrt{2}$. **5.** Error one: the Moon is inside Earth's gravity, which
+extends without limit and falls off as $1/r^2$. Error two: "no gravity"
+would mean no orbit; the refutation is the Moon's measured
+$2.7\times10^{-3}\,\text{m/s}^2$ acceleration, exactly the inverse-square
+prediction. **6.** Zero net force: the shell's pulls from opposite
+sides cancel exactly, and the same holds for any point inside a
+uniform shell. Inside a planet, only the mass within the current radius
+pulls, so gravity falls linearly toward the centre, and a tunnel
+through Earth would be a harmonic oscillator. **7.** $g$ is measured by
+dropping something, with Earth's whole mass supplying the force; $G$
+requires measuring the attraction between laboratory masses, and the
+force between two kilogram spheres is about $10^{-10}\,\text{N}$,
+which needs a torsion balance to see. Cavendish measured the tiny
+deflection and from it Earth's density, hence its mass. **8.** On a
+circular orbit gravity is perpendicular to the velocity and does zero
+work, so $K$ is constant. In an ellipse the velocity has a radial
+component, gravity does positive work falling inward and negative work
+climbing outward, and $K$ oscillates once per orbit with the total
+$K + U$ fixed: C2's ledger applied to the sky.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Station's Numbers
+
+**Problem.** The International Space Station orbits at
+$400\,\text{km}$ altitude. Compute the gravitational acceleration there,
+the orbital speed, and the period, and decide how much of surface $g$
+the crew still experiences.
+
+**Solution.** With $r = 6.371\times10^6 + 4.0\times10^5 =
+6.771\times10^6\,\text{m}$:
+
+$$
+g' = g\left(\frac{R_E}{r}\right)^2 = 9.81\left(\frac{6371}{6771}\right)^2
+\approx 8.69\,\text{m/s}^2
+$$
+
+so the crew lives under $0.89g$, not zero. The orbital speed:
+
+$$
+v = \sqrt{\frac{GM}{r}} = \sqrt{\frac{3.986\times10^{14}}{6.771\times10^6}}
+\approx 7.67\,\text{km/s}
+$$
+
+and the period $T = 2\pi r/v \approx 5546\,\text{s} \approx 92\,
+\text{min}$, which is why the station circles Earth sixteen times a day
+and the crew sees sixteen sunrises. The arithmetic that surprises is
+the first line: the station is only four hundred kilometres up, a
+six-percent increase in distance, and gravity has barely weakened. The
+crew floats because the station and everything in it share the same
+fall, not because the field has gone. $\blacksquare$
+
+## Common Pitfalls
+
+- **"Zero gravity" in orbit.** The field is nearly full strength; what
+  vanishes is the normal force, because everything falls together.
+- **Treating orbit as a balance of forces.** There is no outward force
+  to balance gravity: gravity *is* the centripetal force, and C5's
+  fictitious-force warning applies to every "centrifugal balance"
+  explanation.
+- **Assuming the inverse square.** It is measured through Kepler's
+  third law; a different exponent gives a different $T^2$ versus $r^3$
+  relation, and the data chose the exponent.
+- **Forgetting the shell theorem.** Outside a sphere, all the mass acts
+  at the centre; inside, only the enclosed mass acts, which is why
+  gravity weakens linearly on the way to Earth's core rather than
+  diverging.
+
+## Cross-References
+
+- **[B5: Circular Motion](/course/b5-circular-motion/)**: the
+  centripetal demand that gravity supplies for every orbit.
+- **[C2: Work and Energy](/course/c2-work-and-energy/)**: the energy
+  ledger that decides bound from unbound.
+- **[C3: Potential Energy Diagrams](/course/c3-potential-energy-diagrams/)**:
+  the $1/r$ well whose rim is the escape speed.
+- **[D2: Kepler's Laws](/course/d2-keplers-laws/)**: the three
+  regularities this law reproduces.
+
+---
+
+## D2 Keplers Laws
+URL: https://physics.wyattau.com/course/d2-keplers-laws/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage D", "url": "https://physics.wyattau.com/course/"},
+    {"name": "D2: Kepler's Laws", "url": "https://physics.wyattau.com/course/d2-keplers-laws/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: state Kepler's three laws from
+memory. Which one says something about speed? What does the constant in
+the third law depend on? Failure to answer is the signal to read closely.
+
+**The Defect.** Kepler's laws are taught as three empirical rules to
+memorise, and Newton's derivation arrives as a separate miracle, so the
+student carries two unrelated bodies of knowledge: the sky's regularities
+and the ground's laws. The defect is that the laws *are* the ground's
+laws, applied to a $1/r^2$ force. The ellipse is the orbit's shape under
+that force; equal areas is C5's zero torque; and the third law is the
+force balance rewritten, with its constant $4\pi^2/GM$ carrying the
+central mass. Without that, the third law looks like numerology, the
+constant looks arbitrary, and the fact that the laws are approximations,
+exact only for two bodies, is never stated.
+
+**The One-Line Reveal.** Kepler measured three consequences of one force
+law, and Newton showed which conservation each one is: shape from the
+inverse square, area rate from zero torque, and period from the balance
+that also lets you weigh the Sun with a stopwatch and a ruler.
+
+**History.** Tycho Brahe spent two decades measuring Mars's position to
+arcminute precision from his island observatory; Kepler inherited the
+data in 1601 and fought it for years. His *Astronomia Nova* (1609)
+records the war: circular orbits missed Mars's observed positions by
+eight arcminutes, within Tycho's error bars but outside Kepler's
+patience, and that discrepancy forced the ellipse. The equal-areas law
+appeared in the same book; the harmonic law, $T^2 \propto a^3$, arrived
+in *Harmonices Mundi* (1619), a book that also contained Kepler's
+music-of-the-spheres speculations, and the good law outlived the
+mysticism. Newton's *Principia* (1687) derived the ellipse from the
+inverse-square force, settling the shape question that Hooke, Wren, and
+Halley had all guessed at, and the derivation's difficulty is why Newton
+had to invent the calculus to write it down. The laws are not exact:
+planetary perturbations, and the $43$ arcseconds per century of
+Mercury's perihelion precession, are the cracks that general relativity
+later filled.
+
+## 1. The Ellipse, and Where the Sun Sits
+
+An ellipse is the set of points whose distances to two foci sum to a
+constant, $2a$. Kepler's first law puts the Sun at *one focus*, not at
+the centre, which is the point most often misremembered. With
+eccentricity $e$ and semi-major axis $a$, the closest and farthest
+approaches are
+
+$$
+r_p = a(1 - e), \qquad r_a = a(1 + e)
+$$
+
+and the orbit's polar equation is $r = a(1 - e^2)/(1 + e\cos\theta)$.
+Circular orbits are the special case $e = 0$; most planets sit near it,
+Earth at $e = 0.017$, while comets run the full range.
+
+## 2. Equal Areas Is Zero Torque
+
+The line from the Sun to the planet sweeps area at rate $dA/dt =
+\tfrac{1}{2}r^2\dot\theta = L/(2m)$, and gravity points along that line,
+supplying no torque, so $L$ is fixed and the rate is constant. The
+planet moves fastest at perihelion and slowest at aphelion, with
+$r_p v_p = r_a v_a$ for the perpendicular components. This is C5's
+Kepler derivation returning with the ellipse's numbers attached, and it
+is the cleanest example in the course of a conservation law predicting a
+motion pattern before any force law is solved.
+
+## 3. The Third Law, and What Its Constant Weighs
+
+For a circular orbit, $GMm/r^2 = mv^2/r$ with $v = 2\pi r/T$ gives
+
+$$
+T^2 = \frac{4\pi^2}{GM}\,r^3
+$$
+
+and for an ellipse the same relation holds with $r$ replaced by $a$:
+$T^2 = (4\pi^2/GM)a^3$. The constant is not universal: its value is set by the
+central mass, which is why the moons of Jupiter obey a different constant
+from the planets of the Sun, and why measuring a moon's period and
+radius weighs its planet. Kepler's original statement, that the ratio is
+the same for all planets, is the statement that the Sun's mass dominates
+and the planets' masses are negligible corrections.
+
+## 4. The Vis-Viva Formula
+
+The orbital energy $E = K + U = \tfrac{1}{2}mv^2 - GMm/r$ is fixed, and
+for a bound orbit it equals $-GMm/(2a)$, so
+
+$$
+v^2 = GM\left(\frac{2}{r} - \frac{1}{a}\right)
+$$
+
+the **vis-viva** ("living force") equation, Newton's own name for it.
+Set $r = a$ and it returns the circular speed; set $r = r_p$ and it
+gives the perihelion speed; let $a \to \infty$ and it gives the escape
+speed from any radius. One formula covers every conic section, and it is
+the fastest route through most orbital problems.
+
+**Ponder (attempt the speed ratio).** A comet's perihelion is one tenth
+of its aphelion. Attempt to find the ratio of its speeds at the two
+points, using only equal areas, and then attempt to say where the
+kinetic energy came from during the fall inward.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Equal areas gives $r_p v_p = r_a v_a$, so $v_p/v_a = r_a/r_p = 10$: the
+comet is ten times faster at perihelion. The kinetic energy came from
+the potential well: falling from $r_a$ to $r_p$ converts
+$GMm(1/r_p - 1/r_a)$ of potential energy into motion, and the climb back
+out converts it again. Nothing is created; the ellipse is a machine for
+trading $U$ for $K$ twice per orbit.
+
+</div>
+</details>
+
+**Ponder (attempt the constant).** Attempt to predict how the constant
+$T^2/a^3$ compares for the Moon around Earth and for Earth around the
+Sun, then compute both from known data and check the prediction.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The constant is $4\pi^2/GM$ with $M$ the central mass, so the Moon's
+constant is larger than Earth's by the mass ratio $M_\text{Sun}/
+M_\text{Earth} \approx 3.3\times10^5$. Check: Earth's $a = 1.496\times
+10^{11}\,\text{m}$, $T = 3.156\times10^7\,\text{s}$, giving
+$T^2/a^3 \approx 2.97\times10^{-19}\,\text{s}^2/\text{m}^3$; the Moon's
+$a = 3.84\times10^8\,\text{m}$, $T = 2.36\times10^6\,\text{s}$, giving
+$9.4\times10^{-14}$, larger by $3.2\times10^5$. The agreement is why the
+third law doubles as a mass scale: find a satellite, time its orbit,
+and you have weighed its primary.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. An orbit has $a = 4.0\,\text{AU}$ and $e = 0.5$. Compute the
+   perihelion and aphelion distances, and the period in years.
+2. Compute the ratio of speeds at perihelion and aphelion for the orbit
+   in item 1.
+3. Use vis-viva with $GM = 4\pi^2\,\text{AU}^3/\text{yr}^2$ to compute
+   Earth's orbital speed at $r = 1\,\text{AU}$, in km/s.
+4. State which focus holds the Sun, and what the other focus means
+   geometrically (nothing physical, or something?).
+5. Trap: "Kepler's third law is $T^2 = r^3$, so a satellite twice as
+   far out has a period eight times longer, in any units." Decide the
+   two errors.
+6. An orbit has $a = 1.0\,\text{AU}$ and $e = 0.6$. Compute the
+   perihelion and aphelion speeds by vis-viva, and check their ratio
+   against equal areas.
+7. Decide why Kepler's laws are exact for two bodies and approximate
+   for the Solar System, and name the observation that first exposed
+   the approximation.
+8. Synthesise with C3: draw the effective potential $U_\text{eff}(r) =
+   -GMm/r + L^2/(2mr^2)$ and decide what the centrifugal term does to
+   the shape of the well, and what it forbids.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $r_p = 4(0.5) = 2\,\text{AU}$, $r_a = 4(1.5) = 6\,\text{AU}$;
+$T = a^{3/2} = 8$ years. **2.** $v_p/v_a = r_a/r_p = 3$: three times
+faster at perihelion. **3.** $v = 2\pi\,\text{AU}/\text{yr} \approx
+6.28\,\text{AU/yr} \times 4.74\,\text{km/s per AU/yr} \approx
+29.8\,\text{km/s}$, Earth's measured value. **4.** The Sun sits at one
+focus; the other focus is empty space, a geometric partner with no
+body in it, which is why "the Sun is at the centre" is wrong.
+**5.** Error one: the constant is $4\pi^2/GM$, not one, so the equation
+needs consistent units and the right central mass. Error two: doubling
+$r$ gives $T$ larger by $2^{3/2} \approx 2.83$, not eight; eight is
+the factor for $T^2$, not $T$. **6.** $r_p = 0.4\,\text{AU}$ and $r_a = 1.6\,\text{AU}$;
+$v_p^2 = 39.48(5 - 1) = 157.9$, so $v_p \approx 12.6\,\text{AU/yr}
+\approx 59.6\,\text{km/s}$, and $v_a^2 = 39.48(1.25 - 1) = 9.87$, so
+$v_a \approx 3.14\,\text{AU/yr} \approx 14.9\,\text{km/s}$. The ratio
+is $4 = r_a/r_p$, exactly what equal areas demands: two routes, one
+answer.
+**7.** Exact for two bodies because the two-body problem has a closed
+solution; approximate with three or more because each body pulls on the
+others, perturbing the ellipse. The first exposure was the Moon's
+motion and the outer planets' residuals, and Mercury's perihelion
+precession is the modern residue that Newtonian gravity cannot absorb.
+**8.** The centrifugal term $L^2/(2mr^2)$ rises steeply at small $r$,
+lifting the well's inner wall and creating a minimum at finite $r$: the
+circular orbit. It forbids reaching $r = 0$ with nonzero $L$, which is
+why a comet with angular momentum swings around rather than falling
+into the Sun, and why the effective well's shape (not the bare $1/r$)
+sets the orbit's radial motion.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: Halley's Comet
+
+**Problem.** Halley's comet has $a = 17.8\,\text{AU}$ and
+$e = 0.967$. Find its perihelion and aphelion distances, its period,
+and its speed at perihelion, using $GM_\text{Sun} = 4\pi^2\,
+\text{AU}^3/\text{yr}^2$.
+
+**Solution.** Perihelion $a(1-e) = 17.8 \times 0.033 \approx
+0.59\,\text{AU}$, aphelion $17.8 \times 1.967 \approx 35\,\text{AU}$:
+the comet dives inside Venus's orbit and retreats beyond Neptune. The
+period:
+
+$$
+T = a^{3/2} = 17.8^{1.5} \approx 75\,\text{years}
+$$
+
+which is why its returns are recorded across civilisations. Vis-viva at
+perihelion:
+
+$$
+v^2 = 4\pi^2\left(\frac{2}{0.59} - \frac{1}{17.8}\right) \approx
+39.48 \times 3.33 \approx 131
+$$
+
+so $v \approx 11.5\,\text{AU/yr} \approx 54\,\text{km/s}$, nearly twice
+Earth's orbital speed. The comet spends most of its 75 years crawling
+through the outer dark and a few months sprinting through the inner
+system, exactly the equal-areas pattern: the same area per year, swept
+by a short fast arc near the Sun and a long slow arc far away.
+$\blacksquare$
+
+## Common Pitfalls
+
+- **Putting the Sun at the ellipse's centre.** The Sun is at a focus,
+  and the offset is what makes perihelion and aphelion differ.
+- **Using $T^2 = r^3$ without the constant.** The relation needs
+  consistent units and the correct central mass; the constant is the
+  measurement's content.
+- **Assuming constant orbital speed.** Equal areas forbids it: the
+  planet's speed varies by the ratio of its distances.
+- **Treating Kepler's laws as exact.** They are the two-body solution;
+  perturbations, and Mercury's $43''$ per century, mark where the
+  Newtonian picture runs out.
+
+## Cross-References
+
+- **[D1: Apple and Moon](/course/d1-apple-and-moon/)**: the force law
+  whose consequences these three laws are.
+- **[C5: Angular Momentum](/course/c5-angular-momentum-conservation/)**:
+  the zero-torque argument behind equal areas.
+- **[C3: Potential Energy Diagrams](/course/c3-potential-energy-diagrams/)**:
+  the effective well that shapes the radial motion.
+- **[D3: Orbits and Escape](/course/d3-orbits-and-escape/)**: the same
+  formulas used to plan transfers and escapes.
+
+---
+
+## D3 Orbits And Escape
+URL: https://physics.wyattau.com/course/d3-orbits-and-escape/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage D", "url": "https://physics.wyattau.com/course/"},
+    {"name": "D3: Orbits and Escape", "url": "https://physics.wyattau.com/course/d3-orbits-and-escape/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what two numbers fix an orbit? What
+is the difference between orbital speed and escape speed? Why does a
+rocket to orbit need stages? Failure to answer is the signal to read
+closely.
+
+**The Defect.** Circular orbits, elliptical orbits, and escape are
+taught as three topics with three sets of formulas, so the student
+carries a small library of unrelated cases. They are one topic: the
+energy of the trajectory, with angular momentum fixing its shape.
+Missing that, the engineering question, how much fuel does a mission
+cost, never connects to the physics, and delta-v stays a number in a
+table. The second defect is the rocket equation's absence: without it,
+"reach orbit" sounds like a matter of enough thrust, when it is a matter
+of mass ratios, which is why every orbital rocket is staged.
+
+**The One-Line Reveal.** Total orbital energy sorts every trajectory into
+four families, negative for ellipses, zero for the parabola, positive for
+hyperbolas; circular is the zero-eccentricity case; and every change
+between them costs a delta-v whose mass price the rocket equation sets.
+
+**History.** Konstantin Tsiolkovsky published the rocket equation in
+1903, in a Russian journal article that also proposed liquid propellants
+and multi-stage rockets; the work was ignored outside Russia for
+decades. Hermann Oberth's 1923 *Die Rakete zu den Planetenräumen* was
+dismissed by academics as fantasy, and Robert Goddard's 1919 monograph
+*A Method of Reaching Extreme Altitudes* drew mockery in the American
+press for suggesting a rocket could reach the Moon. Walter Hohmann
+published the two-burn transfer in 1925, in a book about reaching other
+planets, and patented the idea; the maneuver that carries his name is
+still the backbone of mission design. The physics had been available
+since Newton; what the twentieth century added was the engineering
+discipline of doing the arithmetic honestly, and the V-2, the first
+object to cross the Kármán line, was the proof that the arithmetic
+worked, put to a use nobody should celebrate.
+
+## 1. Energy Sorts the Orbits
+
+With $E = \tfrac{1}{2}mv^2 - GMm/r$ and angular momentum $L$, the
+trajectory's shape follows from the sign of $E$:
+
+| Energy | Eccentricity | Shape | Fate |
+|---|---|---|---|
+| $E < 0$ | $0 \le e < 1$ | ellipse | bound, returns |
+| $E = 0$ | $e = 1$ | parabola | just escapes, arrives at rest at infinity |
+| $E > 0$ | $e > 1$ | hyperbola | escapes with speed to spare |
+
+For the ellipse, $E = -GMm/(2a)$, so the semi-major axis measures the
+binding energy; a circular orbit at $r$ has $E = -GMm/(2r)$. Setting
+$E = 0$ gives the escape speed $v_\text{esc} = \sqrt{2GM/r}$, the
+speed that just reaches infinity at zero speed. Escape is not a
+threshold you must *maintain*: it is an energy you must *reach*, after
+which gravity decelerates you forever without ever stopping you.
+
+## 2. The Circular Case and Its Numbers
+
+Circular speed at radius $r$ is $v_c = \sqrt{GM/r}$. At Earth's surface
+that is $7.9\,\text{km/s}$, the number Newton's cannon found; at
+$400\,\text{km}$ altitude, $7.67\,\text{km/s}$ with a $92$-minute
+period; at geostationary radius $42{,}164\,\text{km}$, $3.07\,\text{km/s}$
+with a $24$-hour period. The pattern is the whole of mission design's
+first chapter: low orbits are fast and short, high orbits are slow and
+long, and the energy difference between them is what a launch vehicle
+must pay.
+
+## 3. The Hohmann Transfer
+
+To move between circular orbits of radii $r_1 < r_2$ with the least
+fuel, use an ellipse tangent to both: the transfer orbit has
+$a_t = (r_1 + r_2)/2$, and the burns happen at the tangency points,
+where the transfer's velocity is parallel to the circular velocity and
+the delta-v is a pure speed change. At the inner point, the transfer
+speed is $\sqrt{GM(2/r_1 - 1/a_t)}$, so
+
+$$
+\Delta v_1 = \sqrt{\frac{GM}{r_1}}\left(\sqrt{\frac{2r_2}{r_1 + r_2}} - 1\right)
+$$
+
+and at the outer point, arriving faster than the local circular speed,
+
+$$
+\Delta v_2 = \sqrt{\frac{GM}{r_2}}\left(1 - \sqrt{\frac{2r_1}{r_1 + r_2}}\right)
+$$
+
+The transfer takes half the ellipse's period, $\pi\sqrt{a_t^3/GM}$. More
+than two burns, or burns not at the tangent points, cost more: the
+Hohmann transfer is optimal for the two-impulse, coplanar, circular-to-
+circular problem, and its optimality is why every geostationary
+communications satellite flies it.
+
+## 4. The Rocket Equation and the Case for Staging
+
+A rocket's delta-v follows from momentum conservation (C1) applied to
+the exhausted mass:
+
+$$
+\Delta v = v_e \ln\frac{m_0}{m_1}
+$$
+
+with $v_e$ the exhaust speed and $m_0/m_1$ the mass ratio. The
+exponential is the tyrant: reaching low orbit costs about
+$9.4\,\text{km/s}$ including losses, so with $v_e = 3\,\text{km/s}$ the
+ratio is $e^{3.13} \approx 23$, meaning $96\%$ of the rocket must be
+propellant and structure before any payload rides. A single stage's
+ceiling is $v_e\ln(1/\varepsilon)$ with $\varepsilon$ the structural
+fraction, about $7.6\,\text{km/s}$ at $\varepsilon = 0.08$, below what
+orbit needs: staging exists because dropping empty structure resets the
+mass ratio partway up, and the arithmetic, not fashion, forces it.
+
+**Ponder (attempt the transfer).** Attempt to see why the cheapest route
+between two circular orbits is an ellipse tangent to both, and what goes
+wrong if you burn once, hard, at the inner orbit and then coast.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+A single burn at the inner orbit raises the far side of the orbit but
+leaves the near side where it was: the new orbit is an ellipse tangent
+at the burn point, with perigee at $r_1$ and apogee wherever the burn
+sent it. If the apogee exceeds $r_2$, you arrive at $r_2$ on a steep
+crossing with a large radial velocity, and matching the circular orbit
+there costs a big second burn at an angle, which is delta-v spent for
+nothing. The Hohmann ellipse is the one whose apogee equals $r_2$
+exactly, so the arrival velocity is purely tangential and the second
+burn is the smallest possible. Tangency at both ends is the geometric
+statement of "no wasted radial motion".
+
+</div>
+</details>
+
+**Ponder (attempt the exponential).** Attempt to compute the payload
+fraction for a single stage with $v_e = 3\,\text{km/s}$, structural
+fraction $8\%$, and a mission needing $9.4\,\text{km/s}$. Then attempt
+the same mission with two equal stages, and decide where the gain comes
+from.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Single stage: the mass ratio needed is $e^{3.13} \approx 23$, but the
+structural ceiling at $\varepsilon = 0.08$ is a ratio of $1/0.08 =
+12.5$, so the stage cannot even reach the speed with zero payload: the
+mission is impossible. Two stages of $4.7\,\text{km/s}$ each need a
+ratio of only $e^{1.57} \approx 4.8$, comfortably under the ceiling, and
+the first stage's empty tank is dropped before the second begins. The
+gain comes from discarding structure, which is dead mass that the
+exponential charges compound interest on; staging is compound interest
+avoided.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Classify by energy: a body at $r = 2R_E$ with $v = 5\,\text{km/s}$,
+   with $v = 7.9\,\text{km/s}$, and with $v = 12\,\text{km/s}$.
+2. Compute the escape speed from Earth's surface and from
+   geostationary radius, and state the ratio to the circular speeds
+   there.
+3. Compute the delta-v for a Hohmann transfer from a $400\,\text{km}$
+   orbit to geostationary, and the transfer time.
+4. Derive $\Delta v = v_e\ln(m_0/m_1)$ from momentum conservation for
+   a rocket in free space.
+5. Trap: "escape velocity is the speed you must keep to leave Earth,
+   so a rocket that slows down after the burn falls back." Decide the
+   error.
+6. A rocket with $v_e = 3.5\,\text{km/s}$ needs $9.0\,\text{km/s}$.
+   Compute the mass ratio, and the payload fraction if the structure
+   is $6\%$ of the stage.
+7. Decide why a geostationary satellite must be at $35{,}800\,\text{km}$
+   altitude rather than at any convenient height, and what fixes the
+   number.
+8. Synthesise with C3 and C2: draw the effective potential for
+   $L \ne 0$, mark the circular orbit's minimum, and decide what the
+   energy line does for a transfer ellipse and for a hyperbolic
+   flyby.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Circular speed at $2R_E$ is $\sqrt{GM/2R_E} \approx
+5.6\,\text{km/s}$ and escape is $7.9\,\text{km/s}$: so $5\,\text{km/s}$
+is a bound ellipse with perigee below and apogee above (it is moving
+slower than circular there, so it is near apogee); $7.9\,\text{km/s}$ is
+exactly escape, the parabola; $12\,\text{km/s}$ is a hyperbola.
+**2.** Surface: $11.2\,\text{km/s}$ against $7.9$, ratio $\sqrt{2}$;
+geostationary: $4.34\,\text{km/s}$ against $3.07$, the same $\sqrt{2}$,
+which is the general result $v_\text{esc} = \sqrt{2}v_c$.
+**3.** $\Delta v_1 \approx 2.40\,\text{km/s}$, $\Delta v_2 \approx
+1.46\,\text{km/s}$, total $3.86\,\text{km/s}$; transfer time
+$\pi\sqrt{a_t^3/GM} \approx 5.3\,\text{hours}$.
+**4.** In the rocket frame, expelling mass $dm$ at speed $v_e$ gives
+$m\,dv = -v_e\,dm$, so $dv = -v_e\,dm/m$ and integrating gives
+$\Delta v = v_e\ln(m_0/m_1)$.
+**5.** Escape is an energy condition, not a speed to maintain: once
+above escape energy, gravity decelerates the rocket forever but never
+to rest, so the speed falls toward a positive limit, the hyperbolic
+excess speed. The trap mistakes the speed at one moment for a
+requirement at all moments.
+**6.** $m_0/m_1 = e^{9/3.5} \approx 13.1$; with structure at $6\%$ of
+the stage, the ceiling ratio is $1/0.06 \approx 16.7$, so the mission
+is feasible but the payload is a small fraction of the final mass,
+and the arithmetic is why real vehicles use three stages for that
+budget.
+**7.** Geostationary requires a $24$-hour period and zero inclination,
+and Kepler's third law then fixes the radius: $r = (GMT^2/4\pi^2)^{1/3}
+\approx 42{,}164\,\text{km}$ from the centre, $35{,}786\,\text{km}$
+altitude. Any other height has a different period, so it would drift
+relative to the ground.
+**8.** $U_\text{eff}$ has a minimum at the circular radius; the
+transfer ellipse's energy line sits above the minimum and crosses the
+curve at $r_1$ and $r_2$, the two burns; a hyperbolic flyby's energy
+line sits above the well's rim on both sides, crossing only once, the
+periapsis, with the body arriving and leaving along the asymptotes.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: LEO to Geostationary
+
+**Problem.** A communications satellite sits in a $400\,\text{km}$
+circular parking orbit. Compute the two Hohmann burns to reach
+geostationary orbit ($r_2 = 42{,}164\,\text{km}$), the total delta-v,
+and the coast time.
+
+**Solution.** With $r_1 = 6771\,\text{km}$ and
+$a_t = (r_1 + r_2)/2 = 24{,}468\,\text{km}$, the transfer's speed at
+perigee is $\sqrt{GM(2/r_1 - 1/a_t)} \approx 10.07\,\text{km/s}$
+against the circular $7.67\,\text{km/s}$:
+
+$$
+\Delta v_1 \approx 7.67\left(\sqrt{\frac{2 \times 42164}{6771 + 42164}} - 1\right)
+\approx 7.67(1.315 - 1) \approx 2.40\,\text{km/s}
+$$
+
+At apogee the transfer arrives at $1.61\,\text{km/s}$ against the
+circular $3.07\,\text{km/s}$, so the second burn *adds* speed:
+
+$$
+\Delta v_2 \approx 3.07\left(1 - \sqrt{\frac{2 \times 6771}{6771 + 42164}}\right)
+\approx 3.07(1 - 0.527) \approx 1.46\,\text{km/s}
+$$
+
+Total $3.86\,\text{km/s}$, and the coast is half the transfer period,
+$\pi\sqrt{a_t^3/GM} \approx 5.3$ hours. The asymmetry is worth noticing:
+the first burn raises the orbit's energy, and the second burn is needed
+because the apogee's circular speed is *higher* than the transfer's
+arrival speed, not lower. At apogee the satellite is moving too slowly
+for a circular orbit there, so it must be sped up to stay. $\blacksquare$
+
+## Common Pitfalls
+
+- **Thinking escape speed must be maintained.** It is an energy
+  threshold; after it, the speed falls monotonically toward the
+  hyperbolic excess.
+- **Burning at the wrong point of the orbit.** Delta-v is cheapest at
+  perigee for raising apogee and at apogee for raising perigee; a burn
+  elsewhere spends velocity on radial motion that the target orbit does
+  not want.
+- **Ignoring the rocket equation's exponential.** Doubling delta-v
+  squares the mass ratio; this is why mission design treats a hundred
+  metres per second as expensive.
+- **Confusing geostationary with geosynchronous.** Geostationary needs
+  zero inclination and a circular orbit; a geosynchronous orbit with
+  inclination traces a figure eight in the sky.
+
+## Cross-References
+
+- **[D1: Apple and Moon](/course/d1-apple-and-moon/)**: the force law
+  and the cannon that set these thresholds.
+- **[D2: Kepler's Laws](/course/d2-keplers-laws/)**: the ellipse and
+  vis-viva this chapter steers.
+- **[C1: Momentum](/course/c1-momentum/)**: the conservation behind
+  the rocket equation.
+- **[D4: Tides and Three Bodies](/course/d4-tides-and-three-bodies/)**:
+  where the two-body picture starts to fail.
+
+---
+
+## D4 Tides And Three Bodies
+URL: https://physics.wyattau.com/course/d4-tides-and-three-bodies/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage D", "url": "https://physics.wyattau.com/course/"},
+    {"name": "D4: Tides", "url": "https://physics.wyattau.com/course/d4-tides-and-three-bodies/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: why are there two high tides a day?
+Why does the Moon keep the same face toward Earth? What happens to a
+comet that passes too close to a planet? Failure to answer is the signal
+to read closely.
+
+**The Defect.** Tides are explained as "the Moon pulls the water toward
+it," which predicts one bulge and leaves the second unexplained, cannot
+say why the Sun's tide is weaker than the Moon's despite a pull about
+$180$ times stronger, and cannot explain why the open ocean's tide is
+half a metre while the Bay of Fundy's is sixteen. The defect is using
+the *total* force where the physics needs the *difference*: the Moon
+pulls the near water more than Earth's centre and the far water less,
+and the stretch, not the pull, is the tide. Once the gradient is the
+subject, every tidal phenomenon, including the Moon's locked face and
+the Earth's lengthening day, is one arithmetic.
+
+**The One-Line Reveal.** Tides are the difference in gravitational
+acceleration across a body, which falls off as $1/r^3$ and stretches the
+body along the line to the perturber: two bulges, one near, one far,
+both made by the same differential pull.
+
+**History.** Newton explained the tides in the *Principia* (1687) as
+differential gravity, the first correct account. Galileo had argued the
+opposite two decades earlier, in his 1616 *Discourse on the Tides*: he
+derived tides from Earth's combined rotation and orbital motion and
+dismissed the Moon's action, treating the lunar correlation as
+coincidence. It was one of his few large errors, and it shows how
+seductive a mechanism can be when it explains some of the data. Laplace
+put tidal theory on its modern footing with the 1776 tidal equations;
+William Thomson (Lord Kelvin) built tide-predicting machines in the
+1870s that summed the harmonic constituents, mechanical computers that
+forecast ports for decades. The Moon's recession was measured directly
+by lunar laser ranging after Apollo, $3.8\,\text{cm}$ per year, and the
+day's lengthening, about $1.7\,\text{ms}$ per century, is read from
+ancient eclipse records and coral growth bands: the two numbers are the
+same angular momentum transaction, C5's conservation applied to the
+Earth-Moon system. Édouard Roche derived his limit in 1848, and the
+three-body problem's non-integrability was proved by Poincaré's 1890
+prize memoir, which founded chaos theory by failing to solve it.
+
+## 1. Differential Gravity: the $1/r^3$ Stretch
+
+Take Earth of radius $R$ at distance $d$ from the Moon. The
+acceleration at Earth's centre is $GM_m/d^2$; at the near surface it is
+$GM_m/(d-R)^2$; at the far surface, $GM_m/(d+R)^2$. Expand to first
+order in $R/d$:
+
+$$
+\Delta a_\text{near} \approx \frac{2GM_m R}{d^3}, \qquad
+\Delta a_\text{far} \approx -\frac{2GM_m R}{d^3}
+$$
+
+The near side is pulled *more* than the centre, the far side *less*, and
+in Earth's freely falling frame both differences point outward: two
+bulges. The $1/r^3$ is decisive. With $d_\text{Moon} = 3.84\times10^8\,
+\text{m}$ and $d_\text{Sun} = 1.50\times10^{11}\,\text{m}$, the Moon's
+tidal acceleration is
+
+$$
+\Delta a_\text{Moon} \approx \frac{2(4.9\times10^{12})(6.37\times10^6)}
+{(3.84\times10^8)^3} \approx 1.1\times10^{-6}\,\text{m/s}^2
+$$
+
+and the Sun's is $5.1\times10^{-7}\,\text{m/s}^2$: the Moon wins by
+$2.2$, though the Sun's total pull is far larger. Spring tides at new
+and full Moon add the two, neap tides at quarter subtract them, and the
+ratio $2.2$ is why the spring range is about three times the neap range.
+
+## 2. Tidal Locking and the Lengthening Day
+
+A tide raised on a rotating body is dragged ahead of the perturber by
+the body's spin, and the misalignment exerts a torque that spins the
+body down. The Moon, small and close, was locked long ago: its rotation
+period equals its orbital period, so one face always points at Earth.
+Earth, large and far, is still slowing: the day grows by about
+$1.7\,\text{ms}$ per century, and the angular momentum lost by Earth's
+spin goes into the Moon's orbit, which widens by $3.8\,\text{cm}$ per
+year. Eventually, in tens of billions of years, Earth's day would equal
+the lunar month and the Moon would hang over one longitude, but the Sun's
+evolution will intervene first. Tidal locking is also why the Pluto-
+Charon system is mutually locked, and why close-in exoplanets are found
+with synchronous rotation.
+
+## 3. The Roche Limit
+
+A small body held together by its own gravity is torn when the tidal
+stretch across it exceeds its self-gravity. Setting the two equal gives
+the **Roche limit**:
+
+$$
+d_\text{Roche} \approx 2.44\,R_P\left(\frac{\rho_P}{\rho_m}\right)^{1/3}
+$$
+
+inside which a fluid or loosely bound body disintegrates into a ring.
+Saturn's rings sit inside it, which is why they are rings and not a
+moon; comet Shoemaker-Levy 9 was pulled apart before its 1994 impact
+with Jupiter; and the same criterion decides how close a moon can orbit
+before it becomes debris.
+
+## 4. The Door to Three Bodies
+
+Two bodies have a closed solution, which is what D2's Kepler laws are.
+Three do not: Poincaré showed that the general three-body problem has no
+solution in closed form, because the motion is chaotic, sensitive to
+initial conditions, and the series that nearly work diverge. What
+survives is a catalogue of special cases: the five Lagrange points where
+a small body can co-rotate with two large ones (the James Webb telescope
+sits at the Sun-Earth L2), the resonances that lock Pluto to Neptune in
+a 3:2 period ratio, and the Hill-stability criterion that keeps moons in
+their planet's sphere of influence. The door is not closed, it is
+narrow: exact solutions exist on a measure-zero set of initial
+conditions, and everything else requires numerical integration.
+
+**Ponder (attempt the far bulge).** The Moon pulls the far-side water
+*toward* the Moon, which is toward Earth, so why does the far side bulge
+*away*? Attempt the explanation in Earth's freely falling frame, then
+attempt the same explanation in the inertial frame.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+In Earth's frame, which accelerates toward the Moon at $GM_m/d^2$, every
+point feels the Moon's pull minus that shared acceleration. The near
+point feels more, so it is pushed away from Earth's centre; the far
+point feels less, so the shared acceleration exceeds the local pull and
+it is left behind, also away from the centre. Both ends stretch. In the
+inertial frame there is no "left behind": the far water accelerates
+less than Earth's centre, so Earth's centre catches up
+toward the Moon faster than the far water does, and the gap between
+them grows: the bulge. The two frames describe one geometry, and the
+rotating-frame description needs no centrifugal force to be correct.
+
+</div>
+</details>
+
+**Ponder (attempt the lock).** Attempt to say why tidal friction always
+drives a body toward synchronous rotation rather than away from it, and
+what would happen to the Moon if it spun twice as fast as it orbits.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The tide raised by Earth on the Moon is dragged ahead of the Earth-Moon
+line by the Moon's excess spin, and Earth's pull on that leading bulge
+torques the Moon's spin down. The process runs one way because the
+misalignment's sign follows the sign of the spin excess: faster than
+synchronous, the bulge leads and the torque brakes; slower, the bulge
+lags and the torque speeds it up. Both paths end at synchronous
+rotation, the stable fixed point. A Moon spinning twice as fast would
+be braked within a few hundred million years, its tidal bulge flexing
+and heating it in the meantime, which is why some close-in moons are
+volcanically active (Io) and why the Moon's own face is frozen.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the Moon's tidal acceleration across Earth, and the Sun's,
+   and state the ratio.
+2. State why the tidal force scales as $1/r^3$ while gravity scales as
+   $1/r^2$, and what the extra factor of $r$ is.
+3. A comet of density $500\,\text{kg/m}^3$ approaches Jupiter
+   ($R = 7.15\times10^7\,\text{m}$, $\rho = 1326\,\text{kg/m}^3$).
+   Compute the Roche limit in Jupiter radii.
+4. Explain why the open ocean's tide is small while some bays amplify
+   it enormously, and name the resonance involved.
+5. Trap: "the far-side bulge is caused by centrifugal force pushing
+   the water outward." Decide what is right and what is misleading in
+   that statement.
+6. The Moon recedes $3.8\,\text{cm/yr}$ while Earth's day lengthens.
+   Decide which conservation law connects the two, and which body gains
+   angular momentum.
+7. Decide why the James Webb telescope orbits at Sun-Earth L2 rather
+   than at Earth, and what L2's stability property is.
+8. Synthesise with C5 and D2: state what tidal locking conserves, what
+   it does not, and why the Moon's locked face is a consequence of
+   angular momentum bookkeeping rather than a coincidence.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Moon $1.1\times10^{-6}\,\text{m/s}^2$, Sun
+$5.1\times10^{-7}\,\text{m/s}^2$, ratio $2.2$: the Moon's tide is
+stronger by the cube of the distance advantage, despite the Sun's much
+larger total pull. **2.** The tide is the *difference* of the $1/r^2$
+field across a distance $R$, and a difference is a derivative: $d/dr$
+of $1/r^2$ brings down a factor $1/r$, giving $1/r^3$. The extra factor
+is the body's own size compared with the distance, the small parameter
+of the expansion. **3.** $d = 2.44(7.15\times10^7)(1326/500)^{1/3}
+\approx 2.4\times10^8\,\text{m}$, about $3.4$ Jupiter radii: Shoemaker-
+Levy 9's disruption was this criterion at work. **4.** The open ocean's
+tide is a few decimetres because the water is free to flow and the
+equilibrium tide is small; a bay with a length near the tidal wave's
+quarter-wavelength resonates, and the Bay of Fundy's geometry amplifies
+the range to sixteen metres. The tide is a forced oscillation, and
+resonance does the rest. **5.** Right: in the rotating frame the outward
+pseudo-force exists and its gradient does stretch the water. Misleading:
+it is a bookkeeping force with no partner, the inertial explanation is
+differential gravity, and the phrase invites the error that tides are
+about the frame rather than the field's gradient. **6.** Angular
+momentum, conserved for the Earth-Moon system with the Sun's torque
+negligible on these timescales; Earth loses spin angular momentum and
+the Moon's orbit gains it, so the Moon recedes and the day lengthens.
+**7.** L2 keeps the telescope in the same direction as the Sun, so its
+sunshield blocks both, and it is far enough from Earth's thermal and
+radio noise; L2 is a saddle of the effective potential, unstable, so
+station-keeping burns are needed periodically. **8.** Locking conserves
+the system's total angular momentum and dissipates spin energy as heat;
+it does not conserve the spin, which is transferred to the orbit. The
+locked face is the fixed point of that transfer, so it is forced by
+bookkeeping, not chosen.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: Spring and Neap
+
+**Problem.** Compute the tidal acceleration at Earth's surface due to
+the Moon and the Sun, and predict the ratio of spring to neap tidal
+range if the ocean responded linearly.
+
+**Solution.** The differential accelerations are
+
+$$
+\Delta a_\text{Moon} = \frac{2GM_m R_E}{d_m^3} \approx
+\frac{2(4.9\times10^{12})(6.37\times10^6)}{(3.84\times10^8)^3}
+\approx 1.1\times10^{-6}\,\text{m/s}^2
+$$
+
+$$
+\Delta a_\text{Sun} = \frac{2GM_s R_E}{d_s^3} \approx
+\frac{2(1.33\times10^{20})(6.37\times10^6)}{(1.50\times10^{11})^3}
+\approx 5.1\times10^{-7}\,\text{m/s}^2
+$$
+
+At new and full Moon the bulges align and add:
+$1.6\times10^{-6}\,\text{m/s}^2$. At quarter Moon they are
+perpendicular, and the tidal *range* is the difference of the two
+components, roughly $0.6\times10^{-6}\,\text{m/s}^2$. The ratio is
+about $2.7$, so spring tides run roughly three times neap tides, which
+is what tide tables show. The Sun's contribution is not negligible, at
+$46\%$ of the Moon's, and the phrase "the Moon causes the tides" is the
+same kind of half-truth as "gravity makes things fall": true, and
+incomplete in a way that hides the arithmetic. $\blacksquare$
+
+## Common Pitfalls
+
+- **Explaining one bulge.** The far-side bulge is the far water falling
+  behind, not being pushed away by a force; without it, half the
+  world's tides are unexplained.
+- **Ranking tides by total pull.** The Sun pulls $180$ times harder and
+  raises a smaller tide; the gradient's $1/r^3$ decides.
+- **Treating the equilibrium tide as the actual tide.** Ocean basins
+  resonate and rotate (amphidromic systems), so real tides are a
+  forced-oscillation problem with geography as a parameter.
+- **Expecting the three-body problem to be solved.** Poincaré's result
+  is that the general case is chaotic; mission design uses numerical
+  integration and special-case orbits (Lagrange points, resonances),
+  not closed formulas.
+
+## Cross-References
+
+- **[D1: Apple and Moon](/course/d1-apple-and-moon/)**: the field whose
+  gradient is the tide.
+- **[D2: Kepler's Laws](/course/d2-keplers-laws/)**: the two-body
+  solution that the third body breaks.
+- **[C5: Angular Momentum](/course/c5-angular-momentum-conservation/)**:
+  the conservation behind tidal locking and the lengthening day.
+- **[E1: Oscillators](/course/e1-oscillators/)**: the resonance that
+  turns a decimetre tide into a sixteen-metre bore.
 
 ## Diagnostics
 

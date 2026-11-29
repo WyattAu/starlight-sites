@@ -76,7 +76,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-17 written so far: chapters ship stage by stage, each with full
+21 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -112,10 +112,10 @@ reference notes you can read today.
 
 **Stage D — Gravity and Orbits** (4 chapters, one law of gravitation: falling apples and Kepler's orbits unified)
 
-- The falling apple and the orbiting moon: one law — *queued*
-- Kepler's laws from Newton's — *queued*
-- Orbits: circles, ellipses, and escape — *queued*
-- Tides and the three-body problem's door — *queued*
+- The falling apple and the orbiting moon: one law — *written*
+- Kepler's laws from Newton's — *written*
+- Orbits: circles, ellipses, and escape — *written*
+- Tides and the three-body problem's door — *written*
 
 **Stage E — Oscillations, Waves, and Fluids** (8 chapters, oscillations, waves, and fluids: the SHM engine and its travelling forms)
 
