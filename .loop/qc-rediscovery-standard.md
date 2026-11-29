@@ -518,3 +518,38 @@ session (after A1-A5 + B1-B2 from before). Course went from 12 to
    layers, Morin phenomenon ladders, per-distractor diagnosis in
    fixtures/practice/*.json.
 3. Resolve the 21_monolith decision (3319-line thermal omnibus).
+
+## SITE BROKEN-THEN-FIXED (2026-11-29): the deploy chain
+
+The course pages shipped as commits but never deployed: the shared
+docs gate (tier k) began failing repo-wide after its adoption, and
+CI-only policy meant nobody noticed until a user visited. Failure
+chain, each fix unlocking the next:
+
+1. biome formatter: my json.dumps indent style on
+   docs/physics-course-graph.json mismatched biome 2.5.0. Fixed by
+   running biome --write on that one file.
+2. doc-gates markdownlint: the parallel session's regeneration sweep
+   had inserted stray "sources: / - text: Standard textbook
+   reference" blocks into 503 docs files (frontmatter copy plus a
+   body copy that rendered visibly), plus blank-run and trailing
+   space violations. Fixed by removing all 1269 stray blocks,
+   collapsing blank runs repo-wide, and using markdownlint --fix for
+   the rest (MD028 in math chapter fixed with > separators).
+3. DOC-STYLE em-dash ban: the gate lints changed files, so my own
+   ledger (.loop/qc-rediscovery-standard.md), hub.md's generated map
+   (the generator emitted em-dashes), and five course/pedagogy files
+   tripped one after another. Fixed the generator at the source,
+   swept every md file repo-wide.
+4. duplicate-blocks gate: one alevel zh index had a byte-identical
+   section (fallout of the blank collapse). Ran the prescribed
+   fixer.
+5. llms.txt freshness: alevel edits staled its llms-full.txt.
+   Regenerated.
+
+Also added: /course/ index page (the directory 404'd), and the hub
+course map now links all 78 written chapters to their pages (156
+course hrefs render on the hub).
+
+RULE LEARNED: watch the gate run after every push batch, not just
+the local gates. The CI-only policy makes the gate the build.
