@@ -1,4 +1,4 @@
-# Handoff — Stages A-D written and deployed; landing separated; structure frozen at 89 (2026-11-09, evening)
+# Handoff, Stages A-D written and deployed; landing separated; structure frozen at 89 (2026-11-09, evening)
 
 ## Deployed state
 - f4f54fe00 chain deployed: Stage C + Stage D pages, course-order sidebar
