@@ -76,7 +76,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-56 written so far: chapters ship stage by stage, each with full
+61 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -172,11 +172,11 @@ reference notes you can read today.
 
 **Stage K — Quantum Foundations** (5 chapters, quantisation, wave-particle duality, the uncertainty principle)
 
-- Blackbody radiation: the ultraviolet catastrophe — *queued*
-- The photoelectric effect: light as quanta — *queued*
-- Matter waves and the double slit — *queued*
-- The Schrodinger equation and probability amplitudes — *queued*
-- The uncertainty principle: not ignorance, structure — *queued*
+- Blackbody radiation: the ultraviolet catastrophe — *written*
+- The photoelectric effect: light as quanta — *written*
+- Matter waves and the double slit — *written*
+- The Schrodinger equation and probability amplitudes — *written*
+- The uncertainty principle: not ignorance, structure — *written*
 
 **Stage L — Atoms, Nuclei, and Particles** (4 chapters, spectra, nuclei, and the particle zoo: what the atom is made of)
 

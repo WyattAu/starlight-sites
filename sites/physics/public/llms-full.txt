@@ -40249,7 +40249,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-56 written so far: chapters ship stage by stage, each with full
+61 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -40345,11 +40345,11 @@ reference notes you can read today.
 
 **Stage K — Quantum Foundations** (5 chapters, quantisation, wave-particle duality, the uncertainty principle)
 
-- Blackbody radiation: the ultraviolet catastrophe — *queued*
-- The photoelectric effect: light as quanta — *queued*
-- Matter waves and the double slit — *queued*
-- The Schrodinger equation and probability amplitudes — *queued*
-- The uncertainty principle: not ignorance, structure — *queued*
+- Blackbody radiation: the ultraviolet catastrophe — *written*
+- The photoelectric effect: light as quanta — *written*
+- Matter waves and the double slit — *written*
+- The Schrodinger equation and probability amplitudes — *written*
+- The uncertainty principle: not ignorance, structure — *written*
 
 **Stage L — Atoms, Nuclei, and Particles** (4 chapters, spectra, nuclei, and the particle zoo: what the atom is made of)
 
@@ -58610,6 +58610,1340 @@ similar clothes, and the confusion between them is half of all
   reach versus the cone's limit.
 - **[Stage K: Quantum Foundations](/hub/)**: entanglement's
   correlations, which ride no worldline and carry no signal.
+
+---
+
+## K1 Blackbody Radiation
+URL: https://physics.wyattau.com/course/k1-blackbody-radiation/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage K", "url": "https://physics.wyattau.com/course/"},
+    {"name": "K1: Blackbody Radiation", "url": "https://physics.wyattau.com/course/k1-blackbody-radiation/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what colour does a hot iron glow?
+What is a blackbody? What went wrong with the classical theory at
+high frequencies? Failure to answer is the signal to read closely.
+
+**The Defect.** Quantum mechanics is introduced through wave-particle
+duality slogans before the experiment that forced it. The physics:
+classical physics made one firm, wrong prediction about hot objects'
+glow, the energy radiated at high frequencies diverging to infinity
+(the "ultraviolet catastrophe"), and Planck's fix, energy exchanged
+in packets $E = hf$, was so reluctant that he called it an act of
+desperation. The second defect: the story is told as Planck's lone
+genius, when Kirchhoff posed the problem in 1859, Wien nearly solved
+it, and Planck was trying to explain Wien's law, not to found a
+revolution.
+
+**The One-Line Reveal.** A hot body radiates a universal spectrum
+depending only on temperature; classical counting predicts infinite
+power at high frequency, and Planck's quantum $E = hf$ truncates it:
+the universe exchanges energy in packets, and the packet size is
+frequency's business.
+
+**History.** Gustav Kirchhoff defined the blackbody in 1859 (a
+perfect absorber emits a universal spectrum depending only on
+temperature) and challenged physics to compute it: a thirty-year
+project. Josef Stefan's 1879 law measured total power $\propto
+T^4$, Wilhelm Wien's 1896 formula fit the shape beautifully, and
+Lummer and Pringsheim's precision spectra (1900) showed Wien failing
+in the infrared. Lord Rayleigh's classical counting (1900, corrected
+by Jeans 1905) assigned each electromagnetic mode $\tfrac{1}{2}kT$
+of energy (F3's equipartition), giving spectral energy growing with
+frequency without bound: infinite total power, the ultraviolet
+catastrophe Ehrenfest later named. Max Planck, reluctant revolutionary
+and respectable professor, found in December 1900 that a formula
+fitting the data emerged from allowing energy exchange in packets
+$hf$, "an act of desperation," as he wrote to a colleague: he
+believed quantization was a property of the *walls*, not of light.
+Einstein's 1905 photoelectric paper (K2) made the quantum light's
+own property.
+
+## 1. The Spectrum, and the Classical Catastrophe
+
+A blackbody's spectrum rises from zero at low frequency, peaks at a
+frequency set by temperature, and falls again: the stove glows red,
+the filament white, the star blue. Classical physics counted modes
+(the cavity's standing waves, more per frequency band as frequency
+rose) and assigned each $kT$ of average energy, so the power per
+band grew as frequency squared without end:
+
+$$
+u(f) \propto \frac{8\pi f^2}{c^3}\,kT \quad\rightarrow\quad
+\infty
+$$
+
+total radiated power infinite, every object should have blasted its
+energy away in ultraviolet light instantly: a catastrophe of
+arithmetic, and the clearest failure classical physics ever
+produced. The universe disagreed.
+
+## 2. Planck's Quantum, and What It Costs
+
+Planck allowed energy to be exchanged only in packets:
+
+$$
+E = hf, \qquad h = 6.626\times10^{-34}\,\text{J}\,\text{s}
+$$
+
+so high-frequency modes (needing packets of many $hf$) are too
+expensive for thermal kicks and sit empty: the divergence truncates,
+and the spectrum peaks and falls, matching reality. Wien's
+displacement law falls out: the peak frequency scales with
+temperature ($f_\text{peak} \propto T$, or wavelength $\lambda_\text{peak}
+T = 2.9\,\text{mm}\,\text{K}$), which is why hot iron turns red
+then white as its peak sweeps visible. Stefan's total power also
+follows: $P/A = \sigma T^4$ with $\sigma = 5.67\times10^{-8}\,
+\text{W/(m}^2\text{K}^4)$. The cost was classical physics itself:
+energy became a countable quantity, and Planck spent years trying
+to undo his own hypothesis.
+
+**Ponder (attempt the counting).** Attempt the classical mode
+count yourself: standing waves in a box, more wavelengths fitting at
+higher frequency, energy $kT$ each by equipartition. Then attempt
+Planck's cut: at what frequency does $hf = kT$ at room temperature,
+and why does the catastrophe live above that line?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The mode count grows as $f^2$ (more waves fit in each octave of
+frequency), and equipartition gives each $kT$: the product diverges.
+Planck's cut: $hf = kT$ at $f = kT/h \approx (1.38\times10^{-23}
+\times 300)/6.626\times10^{-34} \approx 6\times10^{12}\,\text{Hz}$,
+mid-infrared, about $50\,\mu\text{m}$ wavelength. Below it, packets
+are cheap and classical counting works; above it, thermal energy
+cannot afford even one packet, modes freeze out, and the spectrum
+collapses: the peak sits near the crossover, which is Wien's law
+rederived. The catastrophe was real; the quantum was its cure, and
+the crossover frequency is the border between classical and quantum
+behaviour at any temperature.
+
+</div>
+</details>
+
+**Ponder (attempt the temperature read).** Attempt to read a star's
+temperature from its colour using Wien's law: the Sun peaks near
+$500\,\text{nm}$, Sirius at $240\,\text{nm}$. Compute both
+temperatures, and state what the cosmic microwave background's
+$1.06\,\text{mm}$ peak says about the universe.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Wien: $T = 2.9\,\text{mm}\,\text{K}/\lambda_\text{peak}$. Sun:
+$2.9\times10^{-3}/5\times10^{-7} \approx 5800\,\text{K}$, the
+$5{,}800\,\text{K}$ blackbody whose spectrum Stage I painted.
+Sirius: $12{,}000\,\text{K}$, a blue-white furnace. The CMB:
+$2.9\times10^{-3}/1.06\times10^{-3} \approx 2.7\,\text{K}$, the
+universe's own blackbody, a $2.7\,\text{K}$ glow filling all space:
+the temperature read from colour is astronomy's thermometer, and
+the coldest reading ever taken is the afterglow of Stage L's hot
+beginning.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the peak wavelength of a $300\,\text{K}$ body, and state
+   what band it lives in.
+2. Compute the total power radiated by $1\,\text{m}^2$ at
+   $1000\,\text{K}$ (blackbody), and at $2000\,\text{K}$: state the
+   factor the doubling bought.
+3. Compute the photon energy $hf$ for $f = 5\times10^{14}\,\text{Hz}$
+   (green light), in joules and electron-volts.
+4. State Kirchhoff's definition of a blackbody, and why a cavity
+   with a small hole approximates one.
+5. Trap: "Planck quantized light, founding quantum theory in one
+   stroke." Decide what Planck actually quantized, and who made the
+   quantum light's own.
+6. Compute the energy of the most energetic thermal photon in the
+   cosmic microwave background (peak at $1.06\,\text{mm}$), and its
+   temperature equivalent.
+7. State why the ultraviolet catastrophe is a counting problem, not
+   a force problem, and which law of F3 the fix violates.
+8. Synthesise with H5 and F6: state what the blackbody spectrum
+   owes to H5's wave picture, and why incandescent bulbs (peak
+   infrared) waste their watts.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\lambda = 2.9\,\text{mm}\,\text{K}/300\,\text{K} \approx
+9.7\,\mu\text{m}$, mid-infrared: you glow in the dark, which is
+why thermal cameras see you and why the greenhouse effect catches
+the Earth's own emission.
+**2.** $P = \sigma T^4$: $5.67\times10^{-8} \times 10^{12} \approx
+56.7\,\text{kW/m}^2$ at $1000\,\text{K}$, sixteen times more
+($T^4$) at $2000\,\text{K}$, about $907\,\text{kW/m}^2$: doubling
+temperature buys sixteen-fold power, the fourth power's tyranny
+that makes filament design a temperature compromise.
+**3.** $E = 6.626\times10^{-34} \times 5\times10^{14} = 3.3\times
+10^{-19}\,\text{J} \approx 2.1\,\text{eV}$: green light's quantum,
+the energy that kicks electrons in the photoelectric effect (K2).
+**4.** Absorbs everything incident, reflects nothing; a cavity's
+small hole is a light trap, since entering rays bounce until
+absorbed: the hole radiates the universal spectrum, which is why
+furnace peepholes and the cosmic background are the same object.
+**5.** Planck quantized the *exchange* between matter and radiation
+(and privately thought it was a wall property); Einstein's 1905
+photoelectric paper made the quantum belong to light itself: the
+founding was Planck's hypothesis plus Einstein's courage, and the
+distinction is why the Nobel committee cited the photoelectric
+effect.
+**6.** $E = hf = 6.626\times10^{-34} \times (3\times10^8/1.06\times
+10^{-3}) \approx 1.9\times10^{-22}\,\text{J} \approx 1.2\,\text{meV}$,
+thermal-energy scale (about $kT$ at $2.7\,\text{K}$): the universe's
+warmth, after cooling, is millielectronvolts.
+**7.** The divergence comes from *counting* modes (finitely many
+per band, each demanding $kT$), not from any force's failure; the
+fix violates F3's equipartition, denying each mode its $kT$ when
+$hf > kT$: the quantum is the exception clause classical statistics
+never had.
+**8.** The spectrum is the mode structure H5's cavity waves
+provide, dressed in Planck's occupancy law; incandescent bulbs at
+$2700\,\text{K}$ peak near $1.1\,\mu\text{m}$ (infrared), so most
+of their watts leave as heat light eyes cannot use: the quantum's
+counting is why lighting efficiency has a classical ceiling and
+why LEDs won.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Furnace Peephole
+
+**Problem.** A furnace cavity at $1500\,\text{K}$ has a peephole of
+area $2\,\text{cm}^2$. Compute the radiated power through the hole,
+the peak wavelength, and the photon energy there, and decide why the
+hole approximates a blackbody better than any surface paint.
+
+**Solution.** Total power:
+
+$$
+P = \sigma A T^4 = 5.67\times10^{-8} \times 2\times10^{-4} \times
+(1500)^4 \approx 57\,\text{W}
+$$
+
+Peak wavelength: $\lambda = 2.9\times10^{-3}/1500 \approx
+1.9\,\mu\text{m}$ (near-infrared, the glow just past red). The
+photon energy at the peak:
+
+$$
+E = hf = \frac{hc}{\lambda} = \frac{6.626\times10^{-34} \times
+3\times10^8}{1.9\times10^{-6}} \approx 1.0\times10^{-19}\,\text{J}
+\approx 0.65\,\text{eV}
+$$
+
+about $kT/4$ per photon, the thermal energy's own currency. The
+hole beats paint because a ray entering bounces inside until
+absorbed: absorptivity approaching one by geometry rather than
+material, which is why calibration laboratories use cavities and
+why the universe's background radiation, filtered through the same
+physics, is the most perfect blackbody spectrum ever measured.
+$\blacksquare$
+
+## Common Pitfalls
+
+- **Thinking the catastrophe predicted anything observable.** It
+  predicted infinite power: a mathematical contradiction, not a
+  marginal error, and its cure had to be total.
+- **Attributing quantization to light in 1900.** Planck quantized
+  matter-radiation exchange; K2's photoelectric effect is where the
+  quantum becomes light's own property.
+- **Confusing Wien's and Stefan's laws.** One locates the peak
+  (wavelength $\times$ temperature), the other totals the power
+  ($T^4$): temperature's signature and temperature's bill.
+- **Forgetting $h$'s smallness.** $6.6\times10^{-34}\,\text{J}\,
+  \text{s}$ means quantum grain is invisible at human energy scales,
+  which is why the classical world emerged for three centuries
+  before anyone noticed the grain.
+
+## Cross-References
+
+- **[F3: Kinetic Theory](/course/f3-kinetic-theory/)**: the
+  equipartition whose violation started the quantum.
+- **[H5: Light as an EM Wave](/course/h5-light-as-an-em-wave/)**: the
+  modes being counted.
+- **[K2: The Photoelectric Effect](/course/k2-photoelectric-effect/)**:
+  where the quantum becomes light's own.
+- **[Stage M: Statistical Mechanics](/hub/)**: the Bose-Einstein
+  counting that generalizes Planck's law.
+
+---
+
+## K2 Photoelectric Effect
+URL: https://physics.wyattau.com/course/k2-photoelectric-effect/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage K", "url": "https://physics.wyattau.com/course/"},
+    {"name": "K2: The Photoelectric Effect", "url": "https://physics.wyattau.com/course/k2-photoelectric-effect/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: does brighter light eject faster
+electrons? Is there a frequency below which nothing is ejected? How
+long does the ejection wait after the light arrives? Failure to
+answer is the signal to read closely.
+
+**The Defect.** The photoelectric effect is summarized as "light is
+particles," which overstates and understates at once. The physics:
+the experiment's three features (a threshold frequency, electron
+energy independent of intensity, ejection without measurable delay)
+contradict wave theory's specific predictions, and Einstein's
+quantum explanation, $hf = K_\text{max} + \phi$, nailed all three
+with one sentence. The effect does not prove light "is" particles;
+it proves energy exchange with matter is quantized, and the wave's
+interference behaviour survives untouched, which is why "wave-
+particle duality" means one object with two behaviours, not two
+objects taking turns.
+
+**The One-Line Reveal.** Light delivers energy in packets of $hf$:
+one packet ejects one electron, paying the surface's work function
+$\phi$ and leaving $K_\text{max} = hf - \phi$, so below the
+threshold frequency nothing happens regardless of brightness, and
+above it brightness buys quantity, never speed.
+
+**History.** Heinrich Hertz noticed the effect in 1887 while
+demonstrating radio waves: sparks jumped more readily between
+electrodes lit by ultraviolet, an unplanned discovery inside his
+planned one. Wilhelm Hallwachs (1888) showed the illuminated plate
+charges; Philipp Lenard's 1902 measurement found the ejecta's energy
+*independent of intensity* and set by frequency alone, with a sharp
+threshold: exactly what wave theory forbade, since a wave should
+accumulate energy with brightness and exposure time. Einstein's
+1905 paper made Planck's packets into light quanta and wrote the
+equation this chapter owns. Robert Millikan, who distrusted the
+theory, spent a decade (1905-1916) building a meticulous experiment
+to refute it: the measurements confirmed Einstein's equation
+exactly, delivered the best value of $h$, and turned Millikan into
+the photon's chief experimental witness (his Nobel citation, 1923,
+said so). Even Planck and Bohr resisted photons until Arthur
+Compton's 1923 X-ray scattering (photon-electron billiards) settled
+it; scepticism lasted eighteen years, and the sceptics were the
+best.
+
+## 1. The Equation and Its Three Predictions
+
+One electron absorbs one quantum:
+
+$$
+hf = K_\text{max} + \phi
+$$
+
+with $\phi$ the **work function**, the minimum energy to free an
+electron from the surface (sodium $2.3\,\text{eV}$, zinc
+$4.3\,\text{eV}$). Three predictions follow, each opposite to wave
+theory. **Threshold:** below $f_0 = \phi/h$, no ejection at any
+brightness. **Intensity buys count, not speed:** doubling brightness
+doubles ejected electrons, leaving $K_\text{max}$ alone.
+**No delay:** the first electron leaves within nanoseconds, even in
+feeble light, because the packet arrives whole; a wave would need
+minutes to concentrate enough energy on one atom. The stopping
+potential experiment reads $K_\text{max}$ as a voltage:
+$eV_s = hf - \phi$, so a plot of $V_s$ against frequency is a
+straight line whose slope is $h/e$, Millikan's measurement.
+
+**Ponder (attempt the classical failure).** Attempt the wave theory's
+predictions honestly: where does the energy come from for an electron
+that leaves instantly in dim light, why should intensity change the
+speed, and why should no threshold exist? Then attempt Lenard's data
+against each.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Wave theory: the electron accumulates energy from the field, so dim
+light needs minutes (no: ejection is immediate at any brightness);
+brighter fields should drive faster electrons (no: $K_\text{max}$
+never moved with intensity); any frequency should work given enough
+time (no: below threshold, eternity ejects nothing). All three
+predictions fail together, which is the signature of a wrong
+mechanism rather than a wrong parameter: the packets solve all
+three at once, one quantum, one electron, no accumulation stage
+existing to wait through.
+
+</div>
+</details>
+
+**Ponder (attempt the irony).** Attempt to reconstruct Millikan's
+case against Einstein: what did wave theory's successes (I2's
+interference, E3's dispersion) make him expect, and how did his
+disproof-by-measurement become the theory's best evidence?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Millikan knew light's wave credentials were unbeatable: fringes,
+dispersion, diffraction, all measured by better methods than any
+particle model offered, and Einstein's quanta looked like
+regression to Newton's corpuscles. His experiment measured the
+stopping potential across frequencies for sodium, lithium, and
+potassium; the lines were straight, parallel, with slopes equal to
+$h/e$ to within half a per cent, the prediction of a paper he had
+called reckless. He reported it and moved on: the data decided,
+and the moral is I2's Poisson spot again, the disproof attempt
+becoming the confirmation when the arithmetic refuses to flatter.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the threshold wavelength for sodium ($\phi = 2.3\,
+   \text{eV}$), and state which band it sits in.
+2. Light at $400\,\text{nm}$ hits sodium. Compute $K_\text{max}$ and
+   the stopping potential.
+3. The same light at double intensity: compute $K_\text{max}$, the
+   electron count rate, and which changed.
+4. State the three wave-theory predictions the effect contradicts,
+   and the packet mechanism behind each correction.
+5. Trap: "the photoelectric effect proves light is not a wave."
+   Decide the precise claim the effect makes.
+6. Compute the work function from a stopping-potential slope of
+   $4.1\times10^{-15}\,\text{V}\,\text{s}$ ( volts per hertz), and
+   the metal's identity if $\phi = 2.3\,\text{eV}$.
+7. Decide why photocells at supermarket doors use near-infrared and
+   alkali metals, from the threshold arithmetic.
+8. Synthesise with K1 and I2: state what Planck quantized versus
+   what Einstein quantized, and what interference behaviour survives
+   the packets untouched.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\lambda_0 = hc/\phi = 1240\,\text{eV}\,\text{nm}/2.3\,
+\text{eV} \approx 539\,\text{nm}$: green light, just on the visible
+edge, which is why alkali photocells respond to the whole visible
+band and why sodium street lamps glow where they do.
+**2.** Photon energy $1240/400 = 3.1\,\text{eV}$; $K_\text{max} =
+3.1 - 2.3 = 0.8\,\text{eV}$, stopping potential $0.8\,\text{V}$:
+measurable with a student electrometer, the experiment's classroom
+scale. **3.** $K_\text{max}$ unchanged at $0.8\,\text{eV}$; the
+ejection rate doubles: intensity is a photon *count*, and the
+energy per packet depends on frequency alone. **4.** Threshold
+(one packet must clear $\phi$, so $hf \ge \phi$), intensity-blind
+speed (the packet's energy is $hf$, independent of how many arrive),
+no delay (the packet arrives whole, no accumulation): three
+failures, one sentence. **5.** It shows light's *energy exchange
+with matter is quantized* in packets $hf$; interference (I2)
+simultaneously shows propagation is wave-like: one object, wave in
+flight, packet in exchange, and the effect is half of that
+sentence. **6.** Slope $= h/e = 4.1\times10^{-15}\,\text{V}\,
+\text{s}$ gives $h = 4.1\times10^{-15} \times 1.602\times10^{-19}
+\approx 6.6\times10^{-34}\,\text{J}\,\text{s}$, Planck's constant,
+and $\phi = 2.3\,\text{eV}$ marks sodium: Millikan's plot, with the
+intercept reading the metal and the slope reading the universe.
+**7.** Alkali metals have $\phi$ near $2$-$2.5\,\text{eV}$, so their
+thresholds sit at red-to-green wavelengths: near-infrared LEDs and
+visible light both clear the bar, while daylight's abundant photons
+keep them armed: threshold arithmetic as product engineering.
+**8.** Planck quantized the energy *exchange* (wall to field);
+Einstein quantized *light itself*, each packet travelling whole.
+What survives untouched: I2's interference and I3's diffraction,
+the wave behaviour of propagation, which is why the modern
+statement is one object with frequency-dependent packet exchange,
+not two objects on schedule.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Sodium Photocell
+
+**Problem.** A vacuum photocell has a sodium cathode ($\phi = 2.28\,
+\text{eV}$). Light of wavelength $400\,\text{nm}$ illuminates it,
+and the anode is swept negative until the photocurrent stops at
+$V_s$. Compute $K_\text{max}$, $V_s$, the threshold wavelength, and
+what the current does when the wavelength stretches to $600\,\text{nm}$.
+
+**Solution.** The photon energy:
+
+$$
+hf = \frac{1240\,\text{eV}\,\text{nm}}{400\,\text{nm}} = 3.10\,
+\text{eV}
+$$
+
+$$
+K_\text{max} = hf - \phi = 3.10 - 2.28 = 0.82\,\text{eV}, \qquad
+V_s = \frac{K_\text{max}}{e} = 0.82\,\text{V}
+$$
+
+The threshold: $\lambda_0 = 1240/2.28 \approx 544\,\text{nm}$,
+green. At $600\,\text{nm}$ (orange), each photon carries only
+$2.07\,\text{eV}$, less than sodium's work function, and the current
+is *exactly zero*: not dimmed, not reduced, gone. Brightness cannot
+argue with a threshold; only wavelength can, and that sentence,
+written by Lenard's data and explained by Einstein's packets, is
+the experiment the Nobel committee cited when it gave Einstein the
+1921 prize. $\blacksquare$
+
+## Common Pitfalls
+
+- **Doubling brightness to speed electrons.** Intensity is a count
+  of packets; speed is set by frequency. The two dials are
+  independent, and the experiment proves it.
+- **Summarizing as "light is particles."** The precise claim is
+  quantized energy exchange; interference runs simultaneously, and
+  K3's matter-wave story will complete the pairing.
+- **Forgetting the work function's material dependence.** $\phi$ is
+  the surface's property: the same light ejects from cesium and not
+  from platinum, and thresholds are materials science.
+- **Ignoring contact potentials in real cells.** The measured
+  stopping potential includes the cell's internal contact
+  difference; precision work corrects it, which is why Millikan's
+  decade was longer than the physics.
+
+## Cross-References
+
+- **[K1: Blackbody Radiation](/course/k1-blackbody-radiation/)**: the
+  quantization Planck started.
+- **[H5: Light as an EM Wave](/course/h5-light-as-an-em-wave/)**: the
+  wave whose packets these are.
+- **[G4: Potential](/course/g4-potential-and-energy/)**: the
+  electron-volt as the native unit of $\phi$.
+- **[K3: Matter Waves](/course/k3-matter-waves-and-the-double-slit/)**:
+  the reverse exchange: electrons behaving as waves.
+
+---
+
+## K3 Matter Waves And The Double Slit
+URL: https://physics.wyattau.com/course/k3-matter-waves-and-the-double-slit/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage K", "url": "https://physics.wyattau.com/course/"},
+    {"name": "K3: Matter Waves", "url": "https://physics.wyattau.com/course/k3-matter-waves-and-the-double-slit/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: does an electron have a
+wavelength? Why can an electron microscope resolve viruses? Does a
+baseball have a wavelength? Failure to answer is the signal to read
+closely.
+
+**The Defect.** Wave-particle duality is presented as light's oddity,
+with matter left solid. The physics is symmetrical: if light quanta
+carry momentum $p = h/\lambda$ (K2's packets), then by the same
+symmetry matter should carry waves of $\lambda = h/p$, and electrons
+should diffract through crystals the way X-rays do. The second
+defect is the single-particle result: interference is not a crowd
+effect; electrons land one at a time as dots, and the fringes build
+in the statistics, which is the experiment (I2's ponder realized)
+that forces probability amplitudes into physics (K4).
+
+**The One-Line Reveal.** Every particle of momentum $p$ has a wave
+of wavelength $\lambda = h/p$: electrons diffract off crystals at
+$1.2\,\text{Å}$ wavelengths, single electrons build fringes one dot
+per arrival, and a baseball's wavelength is smaller than any
+measurable thing by twenty-four orders of magnitude, which is
+classical mechanics' hiding place.
+
+**History.** Louis de Broglie, aristocrat turned doctoral student,
+proposed in 1923 that light's particle behaviour and matter's wave
+behaviour should be symmetries of each other: $\lambda = h/p$, an
+equation with no derivation, presented in a thesis his committee
+passed to Einstein, whose endorsement ("he has lifted a corner of
+the great veil") made the physics world look. Clinton Davisson and
+Lester Germer at Bell Labs were scattering electrons off nickel in
+1925 when a liquid-air bottle exploded and broke their vacuum tube,
+oxidizing the target; re-annealing the nickel accidentally grew it
+into large crystals, and the scattered beams immediately showed
+diffraction peaks at angles de Broglie's wavelength predicted
+(published 1927, Nobel 1937). G. P. Thomson, son of J. J. Thomson
+who had *discovered* the electron as a particle, showed electrons
+diffracting through thin films the same year: father and son won
+Nobels for opposite halves of one object. Jönsson's 1961 double
+slit and Tonomura's 1989 single-electron buildup (one dot per
+electron, fringes over hours) closed the loop, and neutron, atom,
+and molecule interferometry have pushed the same fringes to
+25,000-amu molecules.
+
+## 1. The de Broglie Wavelength
+
+$$
+\lambda = \frac{h}{p} = \frac{h}{mv} \quad \text{(nonrelativistic)}
+$$
+
+An electron accelerated through $100\,\text{V}$ carries
+$K = 100\,\text{eV}$, momentum $p = \sqrt{2mK}$, and
+
+$$
+\lambda = \frac{6.626\times10^{-34}}{\sqrt{2(9.11\times10^{-31})
+(1.60\times10^{-17})}} \approx 1.2\times10^{-10}\,\text{m}
+$$
+
+about an ångström, the spacing between atoms in a crystal: electrons
+at hundred-volt energies diffract off lattices exactly as X-rays do,
+which is Davisson-Germer's result and electron microscopy's
+founding trick. A $40\,\text{m/s}$ baseball: $\lambda \approx
+1.1\times10^{-34}\,\text{m}$, twenty-four orders below any aperture
+in the universe, so no interference is ever observable and classical
+mechanics owns the macroscopic world by scale, not by decree.
+
+## 2. The Double Slit, One Electron at a Time
+
+Send electrons through a double slit one at a time: each lands as a
+single dot, apparently random; over thousands of arrivals the
+fringes accumulate, bright where I2's amplitudes reinforce, dark
+where they cancel. No electron "knows" about the others; each one's
+amplitude goes through *both slits*, and the arrival probabilities
+are the fringe pattern. Detect which slit the electron passes and
+the fringes vanish (the path knowledge collapses the interference),
+a result measured, not assumed, and the clearest statement of what
+quantum mechanics is: a theory of amplitudes whose squares are
+probabilities, with no classical trajectory underneath.
+
+**Ponder (attempt the accident).** Attempt to see what the broken
+vacuum tube did to Davisson and Germer's experiment: what does
+annealing nickel at high temperature do to its crystal structure,
+and why did the diffraction peaks appear only after the target
+recrystallized?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Polycrystalline nickel is a mosaic of tiny crystals at random
+orientations: electron beams scatter in all directions and the
+pattern is a blur. Annealing at $900\,\text{K}$ merged the grains
+into large single crystals with one lattice orientation, and the
+beam suddenly saw an ordered plane of atoms with $0.91\,\text{Å}$
+spacing: the Bragg condition ($n\lambda = 2d\sin\theta$, Stage N's
+X-ray twin) selected discrete angles, and the peaks appeared. The
+breakage turned a surface-scattering study into the first proof of
+matter waves, which is the kind of accident A1's models chapter
+warns you cannot plan and I3's Poisson spot guarantees happens to
+careful people.
+
+</div>
+</details>
+
+**Ponder (attempt the baseball).** Attempt to compute the baseball's
+de Broglie wavelength and its implication: is the classical world
+*fundamentally* classical, or is quantum mechanics everywhere and
+merely unobservable at large scales?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+$\lambda = 6.6\times10^{-34}/(0.145 \times 40) \approx 1.1\times
+10^{-34}\,\text{m}$: twenty-four orders below the proton, and no
+aperture, detector, or interference path can be built that small.
+Quantum mechanics is everywhere and *observably* quantum only when
+$\lambda$ is commensurate with the apparatus: electrons at ångströms
+diffract, molecules at picometres interfere (C60 has done it),
+baseballs never. The classical world is the large-$p$ limit of the
+quantum world, the same statement J2's $\gamma \to 1$ made about
+relativity: both theories contain their predecessors as limiting
+cases, which is why three centuries of physics worked before
+anyone noticed the finer structure.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the de Broglie wavelength of an electron at $50\,\text{eV}$,
+   and compare with atomic spacings.
+2. Compute the wavelength of a proton at the same kinetic energy,
+   and state why the electron is the preferred probe.
+3. State the Bragg condition used in Davisson-Germer, and compute
+   the angle for $\lambda = 1.2\,\text{Å}$ off $d = 0.91\,\text{Å}$
+   planes (first order).
+4. Compute the baseball's wavelength at $40\,\text{m/s}$, and the
+   aperture size needed to diffract it measurably.
+5. Trap: "matter waves are waves of matter density, the electron
+   physically smears through both slits." Decide what actually
+   waves, and what the single-electron buildup shows.
+6. An electron microscope uses $100\,\text{keV}$ electrons. Compute
+   $\lambda$, and the resolution gain over visible light
+   ($550\,\text{nm}$).
+7. Decide why the which-slit detection kills the fringes, and what
+   information's role is in the pattern.
+8. Synthesise with K2 and E5: state the symmetry de Broglie asserted
+   (light's momentum versus matter's wavelength), and which E5
+   machinery the electron's interference runs on.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\lambda = 6.626\times10^{-34}/\sqrt{2 \times 9.11\times
+10^{-31} \times 8\times10^{-18}} \approx 1.7\,\text{Å}$, right at
+atomic spacings: hundred-volt electrons are atom-scale rulers,
+which is why low-energy electron diffraction probes surfaces.
+**2.** $p = \sqrt{2mK}$ scales as $\sqrt{m}$, so the proton's
+$\lambda$ is $\sqrt{1836}$ times shorter, about $0.04\,\text{Å}$:
+electrons give longer wavelengths per volt, better diffraction per
+accelerator dollar, and manageable detection.
+**3.** $n\lambda = 2d\sin\theta$: $\sin\theta = 1.2/(2 \times
+0.91) = 0.66$, $\theta \approx 41^\circ$: the measured peaks of
+1927, matching de Broglie's prediction within his thesis's own
+uncertainty.
+**4.** $1.1\times10^{-34}\,\text{m}$; a diffracting aperture would
+need $d \sim \lambda$, twenty-four orders below a proton's size,
+physically absurd: the classical world's hiding place is a scale
+statement, not a law change.
+**5.** What waves is the *probability amplitude*, a complex number
+whose square gives landing odds; the electron never smears, each
+arrival is one dot, and thousands of dots draw the amplitude's
+interference pattern: the smearing is statistical, which is why
+detection cannot be a matter-density snapshot.
+**6.** $\lambda = h/\sqrt{2mK} = 6.626\times10^{-34}/\sqrt{2 \times
+9.11\times10^{-31} \times 1.6\times10^{-14}} \approx 3.9\,\text{pm}$,
+against visible light's $550\,\text{nm}$: a hundred-thousand-fold
+shorter wavelength, which is why electron microscopes resolve
+viruses and atoms while light stops at cells.
+**7.** Path knowledge entangles the electron with the detector:
+once *which slit* exists in principle, the amplitudes no longer
+recombine, and the interference dies. Information, not physical
+touch, decides the pattern, which is K5's subject from the other
+side.
+**8.** Symmetry: light quanta carry momentum $p = h/\lambda$ (K2),
+so matter should carry waves $\lambda = h/p$, one relation read in
+two directions. The interference runs on E5's wave mathematics
+exactly, amplitudes adding with phases; only the interpretive
+content (probability) is new.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Electron Microscope's Edge
+
+**Problem.** A transmission electron microscope accelerates
+electrons through $100\,\text{kV}$ (relativistic corrections minor
+at this energy). Compute the wavelength, the theoretical resolution
+(I3's $\lambda/2$ rule for the best numerical aperture), and the
+practical resolution, and decide why biologists use it frozen.
+
+**Solution.** Relativistic momentum with $\gamma = 1 + K/mc^2 =
+1 + 100\,\text{keV}/511\,\text{keV} \approx 1.196$:
+
+$$
+p = \frac{1}{c}\sqrt{E^2 - (mc^2)^2}, \quad \lambda =
+\frac{h}{p} \approx 3.7\,\text{pm}
+$$
+
+The diffraction-limited resolution (best case, near-unity
+aperture): about $2\,\text{pm}$, and practical instruments reach
+$50$-$100\,\text{pm}$: atomic columns visible, viruses in detail,
+DNA's double helix resolvable in frozen samples. Biologists freeze
+specimens because the vacuum and the beam cook and ablate living
+chemistry: cryo-EM (Nobel 2017) images molecules held in glassy
+ice, de Broglie wavelengths probing where visible light's
+$550\,\text{nm}$ is a thousand times too coarse. The microscope's
+whole advantage is K3's one equation: shorter wavelength, finer
+sight. $\blacksquare$
+
+## Common Pitfalls
+
+- **Reading matter waves as matter sloshing.** The wave is the
+  probability amplitude; the electron lands whole, and the fringes
+  live in the statistics of many arrivals.
+- **Forgetting the momentum, not speed, sets $\lambda$.** Heavy
+  particles at the same energy have shorter wavelengths; compare
+  apples to apples via momentum.
+- **Expecting everyday objects to interfere.** The wavelength is
+  twenty-four orders below any possible aperture: classical
+  mechanics is the large-momentum limit, not a competing theory.
+- **Assuming detection is passive.** Which-path information changes
+  the outcome; the pattern's death by observation is measured
+  physics, not philosophy.
+
+## Cross-References
+
+- **[K2: The Photoelectric Effect](/course/k2-photoelectric-effect/)**:
+  the other half of the symmetry de Broglie asserted.
+- **[I2: Interference](/course/i2-interference-youngs-experiment/)**:
+  the fringes the electrons build one dot at a time.
+- **[I3: Diffraction](/course/i3-diffraction-and-resolution/)**: the
+  resolution law that gives electron microscopes their edge.
+- **[K4: The Schrödinger Equation](/course/k4-the-schrodinger-equation/)**:
+  the wave equation these amplitudes obey.
+
+---
+
+## K4 The Schrodinger Equation
+URL: https://physics.wyattau.com/course/k4-the-schrodinger-equation/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage K", "url": "https://physics.wyattau.com/course/"},
+    {"name": "K4: The Schrodinger Equation", "url": "https://physics.wyattau.com/course/k4-the-schrodinger-equation/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what does the wavefunction's
+square mean? Why is energy quantized? What does the Schrödinger
+equation look like? Failure to answer is the signal to read closely.
+
+**The Defect.** The Schrödinger equation is presented as a formula to
+apply, with its two real contents compressed. First: it is a wave
+equation for an *amplitude*, a complex number at every point whose
+squared magnitude (Born's rule) gives probability, and nothing in it
+is a classical wave of stuff. Second: quantization is not a postulate
+but a *consequence*: demanding the wave fit its boundary conditions
+selects discrete allowed energies, exactly as I4's boundary
+conditions selected standing waves. A particle in a box quantizes
+because its wave must have nodes at the walls; the atom quantizes
+because its wave must not blow up at infinity.
+
+**The One-Line Reveal.** Replace the electron's trajectory with an
+amplitude $\psi(x,t)$ evolving by $i\hbar\,\partial\psi/\partial t =
+\hat{H}\psi$, read $|\psi|^2$ as probability density, and every
+allowed energy is an eigenvalue of the boundary-fitting problem:
+quantization is standing-wave arithmetic, not a decree.
+
+**History.** At a Zurich colloquium in late 1925, after a talk on de
+Broglie's matter waves, Peter Debye remarked that one cannot have a
+wave without a wave equation, and Schroedinger should find it.
+Schrödinger took the Christmas holidays in the Alps (accompanied, by
+his own account, in a way that kept the quantum of biography discreet)
+and produced "Quantisierung als Eigenwertproblem," four papers in
+early 1926 containing the equation, the hydrogen solution, and the
+proof that his wave mechanics and Heisenberg's matrix mechanics
+(1925, the earlier and stranger formalism) were the same theory.
+Max Born supplied the meaning that summer: the wavefunction's square
+is probability, not matter density, a reading Schrödinger himself
+resisted and Einstein never accepted ("God does not play dice," and
+Schrödinger's 1935 cat was his protest). The equation has never been
+repealed: it is the most-verified equation in physics, and every
+molecule, chip, and laser this century runs on it.
+
+## 1. The Equation and the Amplitude
+
+$$
+i\hbar\,\frac{\partial \psi}{\partial t} = -\frac{\hbar^2}{2m}
+\frac{\partial^2 \psi}{\partial x^2} + U(x)\,\psi
+$$
+
+Schrödinger's equation is the amplitude's law of motion: kinetic
+term plus potential term, with $i$ making it a wave equation in
+phase. The amplitude $\psi$ is complex; nothing observable *is*
+$\psi$, and Born's rule reads
+
+$$
+P(x) = |\psi(x)|^2
+$$
+
+as the probability density of finding the particle at $x$,
+normalized so the total probability is one. The structure repeats
+C3's landscape with a new tenant: where $U(x)$ has a well, $\psi$
+fits standing patterns whose shapes (eigenfunctions) come with
+definite energies (eigenvalues), and the ground state always
+*oscillates*, never at rest, the quantum jitter that survives at
+zero temperature.
+
+## 2. The Particle in a Box: Quantization from Walls
+
+Confine a particle to a segment $0 < x < L$ with infinite walls:
+$\psi$ must vanish at both ends, so only standing waves fit:
+
+$$
+\psi_n = \sqrt{\frac{2}{L}}\sin\frac{n\pi x}{L}, \qquad
+E_n = \frac{n^2 h^2}{8mL^2}, \quad n = 1, 2, 3, \ldots
+$$
+
+The energies are discrete because the *boundaries* are, exactly as
+I4's pipe selected its harmonics: quantization is boundary-condition
+arithmetic. Shrink the box and the energies rise as $1/L^2$, which
+is confinement energy (F3's kinetic pressure made quantum), and no
+energy lies between the levels: the particle is found with $E_1$,
+$E_2$, and never in between, though the *amplitudes* can be any
+superposition.
+
+**Ponder (attempt the invention).** Attempt to see what Debye's
+remark demanded: given $\lambda = h/p$ and $E = hf$, what variables
+must a matter-wave equation relate, and what does the complex $i$
+buy that a real wave equation cannot?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The equation must relate energy and momentum (de Broglie's two
+relations) to space and time derivatives, with the Planck constant
+as exchange rate. The $i$ is the purchase: it makes the equation
+first-order in time while second-order in space, so specifying
+$\psi$ *now* determines all futures without needing $\partial
+\psi/\partial t$, and the phase oscillates rather than the
+amplitude: probability flow, not stuff flowing. Schrödinger
+originally wrote a real version (the Klein-Gordon equation's
+ancestor); the complex version is the one that matches the
+atom, and the $i$ is why quantum states are phases as much as
+sizes.
+
+</div>
+</details>
+
+**Ponder (attempt Born's rule).** Attempt to decide why $|\psi|^2$
+and not $\psi$: what happens to probabilities when two paths'
+amplitudes add, and why does the double-slit experiment's
+single-photon arithmetic (I2's ponder realized) force the square?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Amplitudes add, probabilities multiply: if $\psi$ were itself the
+probability, adding a path could only increase it, and dark fringes
+(impossible arrivals) could not exist. Squaring lets the
+*interference term* go negative, cancelling arrivals that each path
+alone would allow: $\psi_1 + \psi_2$ squared carries the cross term
+that makes dark bands. The single-photon experiment clinches it:
+one dot per photon with fringes in the accumulated statistics is
+exactly "amplitude wave, squared probability," Born's rule measured
+rather than asserted.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the ground-state energy of an electron confined to a
+   $1\,\text{Å}$ box, and compare with hydrogen's $13.6\,\text{eV}$.
+2. The same box, level $n = 3$: compute the energy, and the number
+   of nodes in $\psi_3$.
+3. State the two boundary conditions the box imposes, and why the
+   levels must be discrete.
+4. Write the time-independent Schrödinger equation for the box, and
+   verify $\psi_n$ satisfies it with $E_n$.
+5. Trap: "energy is quantized because physics forbids other
+   energies." Decide what quantization is, and what a
+   superposition of two levels represents.
+6. Compute the confinement energy of an electron squeezed to
+   $0.1\,\text{nm}$ versus $1\,\text{nm}$, and connect to F3's
+   kinetic pressure.
+7. State why the ground state cannot be a standing still: what
+   does $\psi_1$ look like, and what does its curvature cost?
+8. Synthesise with I4's standing waves and E5's eigenfunctions:
+   state what the box's $\psi_n$ and the string's modes share, and
+   what the Born rule adds that no classical mode ever carried.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $E_1 = h^2/8mL^2 = (6.626\times10^{-34})^2/(8 \times
+9.11\times10^{-31} \times 10^{-20}) \approx 6.0\times10^{-18}\,
+\text{J} \approx 38\,\text{eV}$, three times hydrogen's ground
+state: confinement to atom size costs atom-scale energies, the
+right order for free.
+**2.** $E_3 = 9E_1 \approx 340\,\text{eV}$; $\psi_3$ has two
+interior nodes (the sine completes one and a half periods): the
+node count is $n - 1$, the level's fingerprint.
+**3.** $\psi(0) = 0$ and $\psi(L) = 0$ (the wave cannot leak into
+infinite walls); discreteness follows because only wavelengths
+that fit an integer number of half-periods satisfy both.
+**4.** $-\hbar^2\psi''/2m = E\psi$ inside the box; substituting
+$\psi_n$ gives $-\hbar^2(-n\pi/L)^2\psi/2m = (n^2h^2/8mL^2)\psi$,
+checking out since $\hbar^2\pi^2/2mL^2 = h^2/8mL^2$.
+**5.** Quantization is a boundary-consequence: the *amplitudes* can
+be any superposition $\alpha\psi_1 + \beta\psi_2$, so intermediate
+states exist as states; what is forbidden is measuring an energy
+between the eigenvalues, which is a different sentence from
+"other energies don't exist."
+**6.** $E \propto 1/L^2$: tenfold squeeze costs a hundredfold
+energy, $3800\,\text{eV}$ versus $38\,\text{eV}$: squeezing an
+electron is expensive, the quantum origin of degeneracy pressure
+that holds up white dwarfs (Stage L).
+**7.** $\psi_1$ is a half-sine, curved everywhere, with curvature
+$\psi'' \neq 0$: kinetic energy is $\hbar^2\psi''^2/2m$ integrated,
+and zero curvature would need $\psi$ flat, incompatible with
+vanishing at both walls. The ground state oscillates because
+confinement plus smoothness *forces* curvature: the quantum jitter
+that no amount of cooling removes.
+**8.** Both are boundary-fitted standing waves with eigenvalues,
+the same mathematics I4's pipe and E5's string ran; the Born rule
+adds that the eigenfunction's square is a probability, a meaning
+no classical mode ever carried: the mathematics is old, the
+ontology is new.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Atom-Sized Box
+
+**Problem.** Model a hydrogen atom crudely as an electron confined
+to a sphere of radius $0.5\,\text{Å}$ (the Bohr radius). Estimate
+the confinement energy, compare with hydrogen's measured
+$13.6\,\text{eV}$ ionization energy, and decide what the comparison
+says about the atom's structure.
+
+**Solution.** Take $L \sim 1\,\text{Å}$ (a sphere's standing wave
+fits roughly in a box of its diameter's scale):
+
+$$
+E_1 \approx \frac{h^2}{8mL^2} \approx 38\,\text{eV}
+$$
+
+Hydrogen's binding energy is $13.6\,\text{eV}$, the same order: the
+crude box says an electron squeezed to atomic size *must* carry
+tens of electron-volts, and Coulomb attraction supplies exactly the
+well whose bottom sits near that energy. The atom is a standing
+wave in a Coulomb well, and the Bohr radius is where the well's
+depth and the confinement cost balance: an energy-eigenvalue
+argument K4's equation makes precise, and L1's chapter will do
+exactly that with the real potential. $\blacksquare$
+
+## Common Pitfalls
+
+- **Picturing $\psi$ as a material wave.** It is a complex amplitude
+  in configuration space; its square is probability, and nothing
+  observable is $\psi$ itself.
+- **Believing quantization is a fundamental decree.** It follows
+  from boundary conditions; free particles have continuous
+  energies, and bound ones quantize because their waves must fit.
+- **Forgetting the superposition rule.** Amplitudes can combine
+  levels freely; quantization restricts *measurement outcomes*, not
+  the states, and the distinction is the measurement postulate's
+  doorway.
+- **Ignoring the ground state's motion.** Zero-point energy is
+  structural, not thermal: no cooling reaches it, and chemistry's
+  stability depends on it.
+
+## Cross-References
+
+- **[K3: Matter Waves](/course/k3-matter-waves-and-the-double-slit/)**:
+  the amplitudes this equation evolves.
+- **[C3: Potential Energy Diagrams](/course/c3-potential-energy-diagrams/)**:
+  the wells whose bottoms host these standing states.
+- **[E5: The Wave Equation](/course/e5-the-wave-equation/)**: the
+  eigenvalue mathematics inherited.
+- **[L1: The Hydrogen Atom](/course/l1-the-hydrogen-atom/)**: the
+  real potential, and the spectrum that verified it.
+
+---
+
+## K5 The Uncertainty Principle
+URL: https://physics.wyattau.com/course/k5-the-uncertainty-principle/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage K", "url": "https://physics.wyattau.com/course/"},
+    {"name": "K5: The Uncertainty Principle", "url": "https://physics.wyattau.com/course/k5-the-uncertainty-principle/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: is the uncertainty principle about
+measurement disturbance? Can a particle tunnel through a wall? Why
+are atoms the size they are? Failure to answer is the signal to read
+closely.
+
+**The Defect.** The uncertainty principle is taught as measurement
+disturbance: "looking disturbs the thing," which reduces a structural
+law to instrumentation. The physics: the uncertainty is *Fourier
+reciprocity* (E5's confinement-versus-spread, with Planck's constant
+as the exchange rate), a property of wave amplitudes that exists
+before any instrument arrives. The second drop is tunnelling: the
+same amplitude mathematics lets particles leak through barriers no
+classical energy could clear, the mechanism of alpha decay, the
+scanning tunnelling microscope, and the Sun's fusion rate.
+
+**The One-Line Reveal.** Position and momentum are Fourier partners,
+so squeezing one spreads the other: $\Delta x\,\Delta p \ge
+\hbar/2$ is not ignorance but structure, and its consequences,
+zero-point jitter and barrier tunnelling, built the atom, the
+star, and the microscope that sees single atoms.
+
+**History.** Werner Heisenberg published the uncertainty relation in
+March 1927, at twenty-five, framed through his gamma-ray microscope
+thought experiment: measuring position with short-wavelength light
+kicks momentum you cannot track. Bohr's complementarity reframed it,
+and the Robertson formulation $\Delta x\,\Delta p \ge \hbar/2$
+(1929) made it exact. The Einstein-Bohr debates (1927 Solvay
+congress, the 1930 photon box) tested whether the uncertainty hid
+deeper determinism; Einstein, Podolsky, and Rosen's 1935 paper
+argued quantum mechanics must be incomplete, and John Bell's 1964
+theorem turned that argument into a measurable inequality: the
+experiments (Clauser 1972, Aspect 1982, and onward) found that
+nature *violates* Bell's inequality exactly as quantum mechanics
+predicts, earning the 2022 Nobel. Tunnelling entered quietly:
+Gamow, Gurney, and Condon explained alpha decay in 1928, and the
+scanning tunnelling microscope (Binnig and Rohrer, Nobel 1986)
+turned the leak into a picture of single atoms.
+
+## 1. Reciprocity, Not Measurement
+
+A wave squeezed into a region $\Delta x$ must be built from waves
+whose momenta spread over at least
+
+$$
+\Delta x\,\Delta p \ge \frac{\hbar}{2}
+$$
+
+because a superposition localized in position demands many momenta
+(E5's Fourier reciprocity, with $\hbar$ as the currency). The
+uncertainty is *in the amplitude*, present before and without
+measurement: confine an electron to an atom and its momentum spread
+is at least $\hbar/\Delta x$, whatever you do or fail to do. The
+same bookkeeping pairs energy and time, $\Delta E\,\Delta t \ge
+\hbar/2$, which lets short-lived states borrow energy (virtual
+particles, the natural linewidth of excited atoms). Two consequences
+carry civilization: **zero-point energy** (confinement costs
+kinetic energy, K4's ground-state jitter) and **tunnelling** (an
+amplitude leaking through a classically forbidden barrier gives a
+nonzero probability of arrival on the far side).
+
+## 2. Tunnelling: the Leak in the Wall
+
+A particle facing a barrier higher than its energy has an amplitude
+inside the barrier that decays exponentially instead of dying:
+$\psi \propto e^{-\kappa x}$ with $\kappa = \sqrt{2m(U - E)}/\hbar$.
+Beyond the barrier, some amplitude remains, so transmission has
+probability
+
+$$
+T \approx e^{-2\kappa d}
+$$
+
+sensitive to barrier height, width, and the particle's mass. Alpha
+decay is exactly this: an alpha particle rattles inside a nucleus
+against a Coulomb barrier it classically cannot cross, and leaks
+with a half-life set by the exponential, from microseconds to
+billions of years for nearly identical barriers: the Geiger-Nuttall
+law's steepness is the exponent's steepness. The Sun's fusion runs
+on it too: protons at the core's $15$ million kelvin lack the
+classical energy to touch, and tunnelling through the Coulomb
+barrier is what lets stars burn at all (Eddington's 1920 retort to
+the cold-core objection: "not till we learn to take a less
+parochial view of the importance of high temperatures").
+
+**Ponder (attempt the microscope).** Attempt Heisenberg's gamma-ray
+microscope: to see an electron's position sharply you need short
+wavelength, which delivers momentum you cannot track. Attempt the
+argument's limits, then attempt the modern framing: does the
+uncertainty survive if no one looks?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The microscope shows measurement *disturbance*: better position
+resolution costs momentum knowledge, because the photon's kick is
+untrackable. But the modern formulation is stronger: the electron's
+amplitude *already* carries a position-momentum spread, photon or
+no photon; confine it in a crystal and its momentum distribution
+broadens by Fourier's law with no observer present. The microscope
+is the historical doorway, the Fourier reciprocity is the room:
+the uncertainty is structure, and measurement merely confronts it.
+
+</div>
+</details>
+
+**Ponder (attempt the leak).** Attempt to compute the alpha
+particle's tunnelling probability through a $30\,\text{MeV}$,
+$30\,\text{fm}$ barrier at $5\,\text{MeV}$, and decide why
+half-lives span from microseconds to billions of years across
+nuclei whose barriers differ by a few per cent.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+$\kappa = \sqrt{2m(U-E)}/\hbar = \sqrt{2 \times 6.6\times10^{-27}
+\times 25\times1.6\times10^{-13}\,\text{J}}/1.055\times10^{-34}
+\approx \sqrt{5.3\times10^{-39}}/1.055\times10^{-34} \approx
+2.2\times10^{15}\,\text{m}^{-1}$. Over $d = 30\,\text{fm}$:
+$T \approx e^{-2\kappa d} = e^{-2(2.2\times10^{15})(3\times
+10^{-14})} = e^{-132} \approx 10^{-57}$ per attempt: absurdly
+small, but the alpha makes $10^{21}$ attempts per second at the
+wall, so the escape takes $10^{36}$ attempts, about $10^{15}$
+seconds: tens of millions of years, the observed order. The
+exponential's steepness is the answer to the half-life spread: a
+few per cent change in height or width multiplies $e^{-2\kappa d}$
+by many orders of magnitude, so decay constants vary from
+microseconds to $10^{10}$ years across neighbours.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the momentum uncertainty of an electron confined to
+   $0.5\,\text{Å}$, and its speed uncertainty.
+2. Compute the kinetic energy that uncertainty implies
+   ($\hbar^2/2m\Delta x^2$), and compare with hydrogen's
+   $13.6\,\text{eV}$.
+3. State what pairs with what in the two uncertainty relations, and
+   which constant prices the exchange.
+4. Derive why the uncertainty is Fourier reciprocity, connecting to
+   E5's aperture-spread trade.
+5. Trap: "the uncertainty principle means we can't measure precisely
+   because instruments are imperfect." Decide the error.
+6. Compute the STM current change when the tip-sample gap shrinks
+   by $1\,\text{Å}$ ($\kappa \approx 10\,\text{nm}^{-1}$).
+7. Decide why the Sun burns at $15$ million kelvin instead of the
+   billions the classical barrier demands, and which law supplies
+   the discount.
+8. Synthesise with J4 and K3: state what the uncertainty shares with
+   E5's Fourier pair, what Bell's experiments said about hidden
+   variables, and why entanglement carries no signal (J4's cone).
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\Delta p \approx \hbar/\Delta x = 1.055\times10^{-34}
+/5\times10^{-11} \approx 2.1\times10^{-24}\,\text{kg}\,\text{m/s}$;
+$\Delta v = \Delta p/m \approx 2.3\times10^6\,\text{m/s}$: confined
+to atomic size, an electron *must* carry million-metre-per-second
+uncertainty.
+**2.** $\hbar^2/(2m\Delta x^2) = (1.055\times10^{-34})^2/(2
+\times9.11\times10^{-31} \times 2.5\times10^{-21}) \approx
+2.4\times10^{-18}\,\text{J} \approx 15\,\text{eV}$, hydrogen's
+$13.6\,\text{eV}$ to within one electron-volt: the uncertainty
+principle *sets* the atom's size, with Coulomb attraction supplying
+the well.
+**3.** Position with momentum, energy with lifetime (and
+orientation components of angular momentum with each other); the
+price is $\hbar/2$, the quantum's own constant.
+**4.** A position-localized wave packet is a superposition of many
+momentum waves; squeezing the packet by factor $n$ widens the
+momentum distribution by $1/n$, and the product bottoms at
+$\hbar/2$: E5's aperture-spread trade, quantized.
+**5.** The uncertainty is in the *state itself*: the amplitude's
+position and momentum distributions are jointly bounded before and
+without any measurement, and perfect instruments only reveal what
+nature does not have.
+**6.** STM current varies as $e^{-2\kappa d}$: shrinking the gap
+$1\,\text{Å}$ multiplies current by $e^{2 \times 10^9 \times
+10^{-10}} = e^{2} \approx 7.4$: a factor of seven per ångström,
+which is why the microscope maps atomic topography and why its
+feedback loop earns the atomic picture.
+**7.** Classically, protons need billions of kelvin to climb the
+Coulomb barrier; quantum tunnelling through it happens at core
+temperatures of $15$ million kelvin, the discount supplied by the
+amplitude's exponential tail: stars shine because the barrier leaks.
+**8.** The uncertainty is Fourier reciprocity with $\hbar$ as
+currency, the same confinement-spread law E5 proved; Bell's
+experiments showed no local hidden variables can reproduce quantum
+correlations, ruling out the classical escape; and entanglement's
+correlations propagate no signal (J4's cone), which is why
+violating Bell is compatible with causality.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: Why Atoms Are 0.5 Angstroms Wide
+
+**Problem.** Use the uncertainty principle to estimate the size of a
+hydrogen atom: balance the confinement kinetic energy against
+Coulomb attraction $E_C = -ke^2/r$, and compute the radius that
+minimizes the total.
+
+**Solution.** Confinement to radius $r$ costs roughly
+
+$$
+K \approx \frac{\hbar^2}{2mr^2}
+$$
+
+and Coulomb attraction supplies
+
+$$
+U = -\frac{ke^2}{r}
+$$
+
+Total energy $E(r) = \hbar^2/2mr^2 - ke^2/r$. Minimize:
+
+$$
+\frac{dE}{dr} = -\frac{\hbar^2}{mr^3} + \frac{ke^2}{r^2} = 0
+\quad\Rightarrow\quad r = \frac{\hbar^2}{mke^2} \approx
+5.3\times10^{-11}\,\text{m}
+$$
+
+the Bohr radius, $0.53\,\text{Å}$, derived from the uncertainty
+principle plus Coulomb's law with no Bohr postulates at all. Atoms
+are the size where the electron's confinement bill balances the
+proton's attraction: smaller, and the uncertainty principle charges
+more kinetic energy than attraction recovers; larger, and
+attraction wins and the atom shrinks. The uncertainty principle is
+not a limit on knowledge here; it is the load-bearing wall of every
+molecule in the room, and L1's Schrödinger treatment will confirm
+the number to five significant figures. $\blacksquare$
+
+## Common Pitfalls
+
+- **Framing uncertainty as measurement error.** The spread lives in
+  the amplitude; instruments confront it, they do not create it.
+- **Ignoring which pairs are conjugate.** Position with momentum,
+  energy with time: unrelated observables (like position and
+  angular momentum's different components) have no such bound.
+- **Forgetting tunnelling's exponential selectivity.** Small changes
+  in barrier height or width produce enormous changes in rate,
+  which is why alpha decay's half-life table looks chaotic and is
+  arithmetic.
+- **Reading the uncertainty principle as philosophy.** It is
+  quantitative ($\hbar/2$), experimental (Bell violations), and
+  load-bearing (the atom's size, the Sun's fire, the STM's
+  picture): a working tool, not a mood.
+
+## Cross-References
+
+- **[K4: The Schrödinger Equation](/course/k4-the-schrodinger-equation/)**:
+  the amplitudes whose reciprocity this is.
+- **[E5: The Wave Equation](/course/e5-the-wave-equation/)**: the
+  Fourier pair the quantum version quantizes.
+- **[J4: Spacetime and Causality](/course/j4-spacetime-diagrams-and-causality/)**:
+  the cone Bell's correlations respect.
+- **[L3: Nuclei](/course/l3-nuclei-binding-decay-and-half-lives/)**:
+  the decay law tunnelling explains.
 
 ## Diagnostics
 

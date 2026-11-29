@@ -565,7 +565,7 @@
       "id": "K1",
       "stage": "K",
       "title": "Blackbody radiation: the ultraviolet catastrophe",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "H5",
         "F3"
@@ -575,7 +575,7 @@
       "id": "K2",
       "stage": "K",
       "title": "The photoelectric effect: light as quanta",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "K1",
         "H5"
@@ -585,7 +585,7 @@
       "id": "K3",
       "stage": "K",
       "title": "Matter waves and the double slit",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "K2",
         "I2"
@@ -595,7 +595,7 @@
       "id": "K4",
       "stage": "K",
       "title": "The Schrodinger equation and probability amplitudes",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "K3",
         "E5"
@@ -605,7 +605,7 @@
       "id": "K5",
       "stage": "K",
       "title": "The uncertainty principle: not ignorance, structure",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "K4"
       ]
