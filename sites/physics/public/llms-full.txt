@@ -40249,7 +40249,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-21 written so far: chapters ship stage by stage, each with full
+29 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -40292,14 +40292,14 @@ reference notes you can read today.
 
 **Stage E — Oscillations, Waves, and Fluids** (8 chapters, oscillations, waves, and fluids: the SHM engine and its travelling forms)
 
-- Oscillators: the harmonic model and its limits — *queued*
-- Damping and forcing: resonance — *queued*
-- Waves: the travelling disturbance — *queued*
-- Superposition, standing waves, and music — *queued*
-- The wave equation, derived — *queued*
-- Fluids at rest: pressure and buoyancy — *queued*
-- Fluids in motion: Bernoulli and flow — *queued*
-- The Doppler effect — *queued*
+- Oscillators: the harmonic model and its limits — *written*
+- Damping and forcing: resonance — *written*
+- Waves: the travelling disturbance — *written*
+- Superposition, standing waves, and music — *written*
+- The wave equation, derived — *written*
+- Fluids at rest: pressure and buoyancy — *written*
+- Fluids in motion: Bernoulli and flow — *written*
+- The Doppler effect — *written*
 
 **Stage F — Heat and Thermodynamics** (6 chapters, temperature, heat, entropy: the laws that forbid shortcuts)
 
@@ -49129,6 +49129,2275 @@ incomplete in a way that hides the arithmetic. $\blacksquare$
   the conservation behind tidal locking and the lengthening day.
 - **[E1: Oscillators](/course/e1-oscillators/)**: the resonance that
   turns a decimetre tide into a sixteen-metre bore.
+
+---
+
+## E1 Oscillators
+URL: https://physics.wyattau.com/course/e1-oscillators/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage E", "url": "https://physics.wyattau.com/course/"},
+    {"name": "E1: Oscillators", "url": "https://physics.wyattau.com/course/e1-oscillators/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what is the defining property of
+simple harmonic motion? Does a pendulum's period depend on its
+amplitude? On its mass? Failure to answer is the signal to read closely.
+
+**The Defect.** Simple harmonic motion is delivered as a formula,
+$x = A\cos(\omega t)$, plus a table of look-alike equations for the
+spring, the pendulum, and the LC circuit. Three defects follow. The
+derivation, that $F = -kx$ forces sinusoidal motion by substitution, is
+skipped, so the student cannot tell which systems obey the model and
+which merely resemble it. The pendulum's isochronism is stated as exact,
+when Galileo knew his measurement had an amplitude correction and
+Huygens built cycloidal cheeks precisely to remove it. And the model's
+deepest claim, that *every* potential near a minimum is approximately
+harmonic, is never made, so the chapter reads as one example among many
+instead of the near-universal first approximation it is.
+
+**The One-Line Reveal.** A restoring force proportional to displacement
+has sinusoidal motion with $\omega^2 = k/m$, and because every smooth
+potential has a parabolic bottom, every system displaced slightly from
+stable equilibrium is a simple harmonic oscillator with frequency set by
+the curvature $U''$.
+
+**History.** Galileo discovered the pendulum's isochronism around 1602,
+watching a suspended lamp swing in Pisa's cathedral, and proposed timing
+with it; his accounts claim the period is amplitude-independent, and his
+own tables show a small amplitude correction that he recorded without
+resolving. Christiaan Huygens solved the problem in 1656 by patenting
+the pendulum clock, and in the *Horologium Oscillatorium* (1673) proved
+that exact isochronism requires the bob to follow a cycloid, fitting his
+clocks with cycloidal cheeks that constrain the string. The spring law
+is Robert Hooke's, published in 1676 as the anagram "ut tensio, sic
+vis", as the force of a spring is proportional to its tension; Hooke
+and Newton were enemies, and the law that powers this chapter is the
+one Hooke kept. The mathematics of the solution is Euler's, from the
+1740s, using the exponential form of the trigonometric functions.
+
+## 1. From $F = -kx$ to Sine Waves
+
+A mass on a spring obeys $F = -kx$, so Newton's second law gives
+
+$$
+m\frac{d^2x}{dt^2} = -kx \quad\Longrightarrow\quad
+\frac{d^2x}{dt^2} + \omega^2 x = 0, \qquad \omega^2 = \frac{k}{m}
+$$
+
+Substituting $x = A\cos(\omega t + \varphi)$ satisfies the equation
+identically, because differentiating twice brings down $\omega^2$ and
+the cosine returns. No other function does: the sinusoid is forced by
+the equation, not chosen for convenience. The amplitude $A$ and phase
+$\varphi$ are set by the initial conditions; the frequency is not, it
+is set by the system's own $k$ and $m$. That is the model's signature:
+change how far you pull and the motion scales in size but not in time.
+
+## 2. The Energy Ledger
+
+The oscillator's energy is
+
+$$
+E = \tfrac{1}{2}kx^2 + \tfrac{1}{2}mv^2 = \tfrac{1}{2}kA^2
+$$
+
+constant, sloshing between potential (full at the turning points) and
+kinetic (full at the centre) twice per period. This is C3's parabolic
+well inhabited by a marble, and the energy formula is why amplitude
+enters as a square: doubling the swing stores four times the energy,
+while the period stays put.
+
+## 3. The Pendulum, and Its Small Print
+
+A pendulum's restoring force comes from gravity's tangential component,
+$-mg\sin\theta$, and $\sin\theta \approx \theta$ only for small angles:
+
+$$
+mL\frac{d^2\theta}{dt^2} = -mg\sin\theta \;\xrightarrow{\text{small } \theta}\;
+\frac{d^2\theta}{dt^2} + \frac{g}{L}\theta = 0
+$$
+
+so $T_0 = 2\pi\sqrt{L/g}$, independent of mass and, in this
+approximation, of amplitude. The exact period involves an elliptic
+integral,
+
+$$
+T = T_0\left(1 + \frac{\theta_0^2}{16} + \frac{11\theta_0^4}{3072} + \cdots\right)
+$$
+
+which grows with amplitude: a $30^\circ$ swing runs about $1.7\%$ slow.
+This is why Huygens' cycloidal cheeks mattered for a precision clock and
+why "the period does not depend on amplitude" is an approximation with
+a known error, not a law.
+
+## 4. Why the Model Is Nearly Universal
+
+Expand any smooth potential about a stable minimum: $U(x) = U_0 +
+\tfrac{1}{2}U''(x_0)\,\delta^2 + \cdots$, the linear term vanishing at
+an equilibrium. The leading term is a parabola with effective spring
+constant $k = U''(x_0)$, so small oscillations about *any* stable
+equilibrium are simple harmonic with $\omega = \sqrt{U''/m}$. C3's
+argon dimer vibrates harmonically for the same reason a tuning fork
+does: every well has a parabolic bottom. The model's limits are the
+size of the domain: large amplitudes sample the cubic and quartic terms,
+the frequency becomes amplitude-dependent (anharmonicity), and the
+motion is no longer sinusoidal.
+
+**Ponder (attempt the paradox).** A $1\,\text{kg}$ bob and a
+$5\,\text{kg}$ bob on identical $1\,\text{m}$ strings have the same
+period. Attempt to explain why mass cancels, and then predict what
+changes for the same pendulum on the Moon and what does not.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The restoring force is $mg\sin\theta$, proportional to $m$, and the
+inertia is $mL\ddot\theta$, also proportional to $m$: mass sits on both
+sides and cancels, leaving $T = 2\pi\sqrt{L/g}$. On the Moon,
+$g_\text{Moon} \approx 1.62\,\text{m/s}^2$, so the period grows to
+$2\pi\sqrt{1/1.62} \approx 4.9\,\text{s}$, about $2.5$ times Earth's:
+weaker gravity is a weaker spring. What does not change is the mass
+independence, which comes from the cancellation, not from gravity's
+strength. The same logic is why grandfather clocks keep time on the
+Moon with long pendulums, and why a pendulum clock carried to orbit
+stops entirely, with no gravity to restore.
+
+</div>
+</details>
+
+**Ponder (attempt the slow pendulum).** A pendulum released at $90^\circ$
+from vertical runs measurably slower than its small-amplitude period.
+Attempt to explain the slowdown from the shape of $U(\theta)$, using
+C3's curvature language, and decide whether the model's frequency can
+be saved by any single number.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+$U(\theta) = mgL(1 - \cos\theta)$ has curvature $mgL$ at the bottom and
+falls away at larger angles, since $\cos$ flattens: the well is
+steeper than a parabola near its bottom and shallower outward, so the
+bob spends more of its cycle in the slow outer region and the average
+speed effect lengthens the period. The expansion's first correction,
+$\theta_0^2/16$, is that flattening made quantitative. No single
+number saves the frequency, because the period now depends on
+amplitude: anharmonicity is the loss of the model's signature, that
+changing the swing changes only the size and not the time.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. A spring with $k = 50\,\text{N/m}$ carries $0.20\,\text{kg}$.
+   Compute $\omega$, the period, and the frequency.
+2. The same spring is pulled $0.10\,\text{m}$ and released. Compute the
+   maximum speed and the total energy.
+3. Derive $T_0 = 2\pi\sqrt{L/g}$ from the small-angle pendulum
+   equation, and state the two approximations used.
+4. Compute the period of a $1.0\,\text{m}$ pendulum at $5^\circ$ and at
+   $60^\circ$ amplitude, and state the percentage difference.
+5. Trap: "the pendulum's period is independent of amplitude because
+   Galileo proved it." Decide what is true, what the proof is worth,
+   and what Huygens did about the error.
+6. A $0.30\,\text{kg}$ block on $k = 120\,\text{N/m}$ passes the centre
+   at $1.5\,\text{m/s}$. Compute the amplitude and the energy.
+7. A torsional oscillator (balance wheel) with $I = 5\times
+   10^{-7}\,\text{kg}\,\text{m}^2$ and torsion constant $\kappa =
+   8\times10^{-6}\,\text{N}\,\text{m/rad}$ beats at what frequency?
+   State why a watch's balance wheel must be temperature-compensated.
+8. Synthesise with C3: state the curvature-to-frequency rule
+   $\omega = \sqrt{U''/m}$, apply it to the Lennard-Jones potential
+   ($U''(r_0) \approx 57\varepsilon/\sigma^2$), and explain why the
+   same rule makes *every* molecule vibrate when barely excited.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\omega = \sqrt{50/0.20} = 15.8\,\text{rad/s}$;
+$T = 2\pi/\omega \approx 0.40\,\text{s}$; $f \approx 2.5\,\text{Hz}$.
+**2.** $E = \tfrac{1}{2}kA^2 = \tfrac{1}{2}(50)(0.01) = 0.25\,\text{J}$;
+$v_\text{max} = A\omega = 0.10 \times 15.8 \approx 1.6\,\text{m/s}$.
+**3.** $\ddot\theta + (g/L)\theta = 0$ matches the harmonic equation
+with $\omega^2 = g/L$, so $T_0 = 2\pi\sqrt{L/g}$; approximations: the
+small-angle sine replacement and the massless, inextensible string.
+**4.** $T_0 = 2.01\,\text{s}$; at $5^\circ$ ($0.087\,\text{rad}$),
+correction $\approx 0.0005$, period $2.01\,\text{s}$; at $60^\circ$
+($1.047\,\text{rad}$), $1 + 1.047^2/16 \approx 1.068$, period
+$2.14\,\text{s}$: about $7\%$ slower, unmistakable to a clock.
+**5.** True within the small-angle approximation, which Galileo's
+tables exceeded: his claim outran his data, and the exact period grows
+with amplitude. Huygens built clocks whose bob follows a cycloid,
+where the isochronism is exact; the correction is the difference
+between a toy and an instrument. **6.** $E = \tfrac{1}{2}mv^2 =
+\tfrac{1}{2}(0.30)(2.25) = 0.34\,\text{J}$, so $A = \sqrt{2E/k}
+= \sqrt{0.00563} \approx 0.075\,\text{m}$. **7.** $\omega =
+\sqrt{\kappa/I} = \sqrt{16} = 4\,\text{rad/s} \approx 0.64\,\text{Hz}$;
+the torsion constant drifts with temperature, and a watch gaining or
+losing seconds per day is a drifting $k$, so alloys are chosen whose
+$\kappa$ cancels the thermal expansion. **8.** $\omega =
+\sqrt{U''/\mu}$ with $\mu$ the reduced mass; for argon it gave
+$\approx 5\times10^{12}\,\text{rad/s}$. Every smooth potential has a
+parabolic bottom, so any molecule displaced slightly from its bond
+length feels a restoring force proportional to the displacement and
+vibrates harmonically: the approximation on which all of vibrational
+spectroscopy is built.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: Measuring $g$ with a Pendulum
+
+**Problem.** A student times $50$ swings of a $1.000\,\text{m}$ pendulum
+released at $5^\circ$ and measures $100.3\,\text{s}$. Compute $g$, the
+amplitude correction, and the experiment's dominant uncertainty.
+
+**Solution.** The period is $T = 100.3/50 = 2.006\,\text{s}$. Ignoring
+amplitude:
+
+$$
+g = \frac{4\pi^2 L}{T^2} = \frac{39.478 \times 1.000}{4.024} =
+9.811\,\text{m/s}^2
+$$
+
+The amplitude correction at $5^\circ$ ($0.0873\,\text{rad}$) is
+$\theta_0^2/16 \approx 4.8\times10^{-4}$, about $0.05\%$, shifting $g$
+by $0.005$, far below the timing uncertainty. The dominant uncertainty
+is the timing itself: $0.1\,\text{s}$ over $100.3\,\text{s}$ is
+$0.1\%$, which propagates as $2 \times 0.1\% = 0.2\%$ into $g$, about
+$0.02\,\text{m/s}^2$. Timing many swings divides the human reaction
+error by the count, which is why the method beat single-swing timing
+for two centuries: the physics was known, the statistics were the
+instrument. $\blacksquare$
+
+## Common Pitfalls
+
+- **Assuming isochronism at all amplitudes.** The exact period grows
+  with amplitude, and the correction is measurable above roughly
+  $10^\circ$.
+- **Reading $T = 2\pi\sqrt{m/k}$ for a pendulum.** The pendulum's
+  period has no mass in it; the spring's does, and the difference is
+  whether gravity or the spring supplies the restoring force.
+- **Forgetting that $\omega$ is not $\omega_0$ when damping or driving
+  exists.** The natural frequency belongs to the undamped model;
+  E2's driven response peaks slightly below it.
+- **Applying the model outside its domain.** Large swings, stiff
+  bending, or strongly nonlinear potentials need the higher terms, and
+  the sinusoid stops being a solution.
+
+## Cross-References
+
+- **[C3: Potential Energy Diagrams](/course/c3-potential-energy-diagrams/)**:
+  the parabolic bottom that makes every well a spring.
+- **[E2: Damping and Forcing](/course/e2-damping-and-resonance/)**: what
+  friction and a periodic push do to this motion.
+- **[E3: Waves](/course/e3-waves/)**: the oscillator coupled to its
+  neighbours becomes a wave.
+- **[B5: Circular Motion](/course/b5-circular-motion/)**: the other
+  place $\omega$ appears, and why uniform circular motion projects onto
+  a sinusoid.
+
+---
+
+## E2 Damping And Resonance
+URL: https://physics.wyattau.com/course/e2-damping-and-resonance/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage E", "url": "https://physics.wyattau.com/course/"},
+    {"name": "E2: Resonance", "url": "https://physics.wyattau.com/course/e2-damping-and-resonance/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what happens when you push a swing
+at exactly its natural frequency? What limits the amplitude's growth?
+What does a high Q mean physically? Failure to answer is the signal to
+read closely.
+
+**The Defect.** Resonance is taught as a slogan, "push at the natural
+frequency and the amplitude blows up," with damping mentioned as a
+complication and the Q factor left out entirely. That leaves the
+student unable to say why real resonators have finite peaks, why the
+peak's width and height trade against each other, or why a bell rings
+for seconds while a car's suspension must not ring at all. The second
+defect is the copied explanation: Tacoma Narrows is cited as "resonance"
+in textbooks that should know better, and the citation teaches students
+to repeat causes they have not audited.
+
+**The One-Line Reveal.** Damping is not a correction to resonance, it is
+the thing that gives resonance its shape: the peak's height is $Q$ times
+the static response and its width is $\omega_0/Q$, so a resonator's
+ring-down time and its amplification are the same number, $Q$, worn in
+two costumes.
+
+**History.** The mathematics is eighteenth and nineteenth century, but
+the public story is engineering. The Broughton Suspension Bridge
+(Manchester, 1831) collapsed under marching soldiers, and the Angers
+cable bridge disaster (1850) killed over two hundred, which is why
+militaries ordered troops to break step on bridges. Tacoma Narrows
+fell on 7 November 1940, four months after opening, and the film of
+its torsional death became physics' most-watched clip; the "resonance"
+explanation in textbooks was corrected in the engineering literature:
+the bridge was destroyed by aeroelastic flutter, a self-feeding
+interaction between the wind and the deck's motion, not by a periodic
+push matching a natural frequency. London's Millennium Bridge opened
+on 10 June 2000 and closed after two days: pedestrians' lateral sway
+synchronised with the deck's lateral mode, a human-structure feedback
+called synchronous lateral excitation, fixed by dampers rather than by
+a new bridge. Both failures are in this chapter because both are
+resonance's neighbours, and the difference is the lesson.
+
+## 1. The Damped Oscillator
+
+Add a drag force $-c\,v$ to E1's spring:
+
+$$
+m\ddot{x} + c\dot{x} + kx = 0
+$$
+
+With $\gamma = c/m$, the underdamped solution is a sinusoid with an
+exponential envelope:
+
+$$
+x(t) = A\,e^{-\gamma t/2}\cos(\omega_d t + \varphi), \qquad
+\omega_d = \sqrt{\omega_0^2 - \gamma^2/4}
+$$
+
+Three regimes divide the behaviour: underdamped ($\gamma < 2\omega_0$)
+rings with decaying swings, critically damped ($\gamma = 2\omega_0$)
+returns fastest without overshooting, and overdamped ($\gamma >
+2\omega_0$) crawls back without ringing at all. Door closers are
+critically damped by design; bells are far underdamped. The quality
+factor packages the decay:
+
+$$
+Q = \frac{\omega_0}{\gamma}
+$$
+
+a high-Q oscillator rings for about $Q$ periods before its energy
+falls by $e^{-2\pi}$, and a low-Q one dies within a cycle or two.
+
+## 2. The Driven Oscillator and Its Peak
+
+Drive the damped spring with $F_0\cos(\omega t)$ and the steady-state
+amplitude is
+
+$$
+A(\omega) = \frac{F_0/m}{\sqrt{(\omega_0^2 - \omega^2)^2 + (\gamma\omega)^2}}
+$$
+
+The denominator is smallest near $\omega_0$, and the peak sits at
+
+$$
+\omega_r = \sqrt{\omega_0^2 - \frac{\gamma^2}{2}}
+$$
+
+slightly below the natural frequency, approaching it as damping
+vanishes. At the peak the amplitude is amplified roughly $Q$ times
+over the static response, and the peak's width between half-power
+points is $\Delta\omega \approx \gamma = \omega_0/Q$. So $Q$ sets both
+the height and the sharpness, and the two cannot be chosen
+independently: a radio's tuner is high-Q (sharp, selective), a car's
+suspension is low-Q (broad, forgiving). Phase matters too: below
+resonance the response follows the force, above it the response is
+inverted, and at resonance the velocity is exactly in phase with the
+force, which is why driving at resonance is so effective, the push
+always arrives at the right moment of the swing.
+
+**Ponder (attempt the bridge).** Attempt to explain Tacoma Narrows as
+resonance, then audit the explanation: what would the periodic push
+have to be, and what does the film show about the source of energy?
+Then attempt the flutter explanation and decide which one the
+evidence supports.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Resonance needs a periodic driving force at the natural frequency, and
+a steady wind supplies no such period. The film shows the deck
+twisting steadily, and the mechanism is flutter: the deck's torsion
+changes the wind's angle of attack, the changed aerodynamic force
+feeds more torsion, and the feedback loop extracts energy from the
+airflow monotonically. It is self-excitation, closer to a violin
+string driven by a bow (a steady source turned into oscillation by
+feedback) than to a swing pushed periodically. The evidence supports
+flutter: the wind was steady, the mode was torsional, and modern
+bridges are wind-tunnel tested for flutter speed, not for resonance
+with the wind. The textbook version survives because "resonance" is
+the phrase on hand, which is exactly how unaudited causes propagate.
+
+</div>
+</details>
+
+**Ponder (attempt the trade).** A bell and a car suspension are both
+mass-spring systems. Attempt to decide which should have high Q and
+which low, what each choice costs, and where the damping comes from in
+each device.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The bell wants high Q: it stores energy as sound and releases it
+slowly, and its damping is radiation into the air plus internal
+friction in the bronze. The suspension wants low Q: it must absorb a
+bump once and return to rest, so shock absorbers dissipate the energy
+in oil deliberately. The cost of high Q is selectivity and long
+ringing (a bell sounds long but would make a terrible isolator); the
+cost of low Q is weak amplification and broad response (a suspension
+cannot amplify anything, which is the point). Q is not a quality
+score, despite the name: it is a design parameter, and the right value
+depends on whether you are storing energy or destroying it.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. A system with $m = 0.5\,\text{kg}$, $k = 200\,\text{N/m}$, and
+   $c = 4\,\text{N}\,\text{s/m}$: compute $\omega_0$, $\gamma$, and $Q$.
+2. For the same system, compute the decay time for the amplitude to
+   fall to $1/e$, and the number of swings visible before the motion
+   is effectively gone.
+3. Compute the resonance frequency $\omega_r$ versus $\omega_0$, and
+   decide how much the peak moves for this damping level.
+4. Derive the half-power width $\Delta\omega \approx \gamma$ from the
+   response formula, and state what it measures physically.
+5. Trap: "at resonance the amplitude grows without limit." Decide the
+   three things that stop it in real systems.
+6. A radio tuner needs to separate stations $200\,\text{kHz}$ apart at
+   $100\,\text{MHz}$. Estimate the Q required, and decide why the
+   filter is electrical rather than mechanical.
+7. The Taipei 101 damper is a $660\,\text{t}$ pendulum tuned to the
+   building's $6.7\,\text{s}$ sway period. Compute the pendulum length,
+   and decide what the damper does with the building's energy.
+8. Synthesise with E1 and C3: the response peak sits at
+   $\sqrt{\omega_0^2 - \gamma^2/2}$. Decide what this means for the
+   resonance of two wells of different curvature at equal damping, and
+   which well rings longer.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\omega_0 = \sqrt{200/0.5} = 20\,\text{rad/s}$;
+$\gamma = c/m = 8\,\text{s}^{-1}$; $Q = 20/8 = 2.5$, a low-Q system.
+**2.** Envelope $e^{-\gamma t/2}$ gives $\tau = 2/\gamma =
+0.25\,\text{s}$; with period $0.31\,\text{s}$, about one visible swing
+before the motion dies: the car-suspension regime.
+**3.** $\omega_r = \sqrt{400 - 32} = 19.2\,\text{rad/s}$ against
+$\omega_0 = 20$: a $4\%$ shift, small because $Q$ is small but the
+damping is moderate; at $Q = 50$ the shift would be $0.01\%$.
+**4.** Set the denominator's damping term equal to the detuning term
+at half power: $(\gamma\omega)^2 \approx (\omega_0^2 - \omega^2)^2$
+gives $\Delta\omega \approx \gamma$. It measures how far you can push
+the drive before the response halves: the resonator's selectivity.
+**5.** Damping removes energy at a rate that balances the drive at a
+finite amplitude; nonlinearity detunes the oscillator as it grows
+(the frequency shifts away from the drive); and failure, the spring
+breaks or the bridge falls, ends the experiment. The unbounded
+amplitude is a property of the linear equation, not of any device.
+**6.** $Q \approx f/\Delta f = 10^8/2\times10^5 = 500$; electrical LC
+circuits reach $Q$ in the hundreds with ordinary components, while
+building-sized or
+mechanical resonators at $100\,\text{MHz}$ are impractical, which is
+why tuning is done in the electronics.
+**7.** $L = g(T/2\pi)^2 = 9.81(6.7/6.283)^2 \approx 11.2\,\text{m}$;
+the damper is tuned slightly detuned from the building's mode so that
+it absorbs vibrational energy and dissipates it internally, reducing
+the sway amplitude by tens of percent on windy days.
+**8.** The stiffer well has larger $\omega_0$, so at equal $\gamma$ it
+has higher $Q = \omega_0/\gamma$ and rings longer, with a taller,
+narrower peak: the curvature that C3 set and E1's frequency used now
+decides the resonator's lifetime.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Quarter-Car Suspension
+
+**Problem.** One corner of a car carries $m = 250\,\text{kg}$ on a
+spring of $k = 20{,}000\,\text{N/m}$. Compute the natural frequency, the
+damping coefficient for critical damping, and the response for a shock
+absorber providing $35\%$ of critical damping. Decide whether the
+suspension is underdamped and what that buys.
+
+**Solution.** The natural frequency is
+
+$$
+\omega_0 = \sqrt{\frac{k}{m}} = \sqrt{80} \approx 8.94\,\text{rad/s},
+\qquad f_0 \approx 1.42\,\text{Hz}
+$$
+
+Critical damping needs $c_\text{crit} = 2\sqrt{km} = 2\sqrt{5\times10^6}
+\approx 4472\,\text{N}\,\text{s/m}$. At $\zeta = 0.35$, the absorber
+provides $c \approx 1565\,\text{N}\,\text{s/m}$, giving
+$\gamma = c/m = 6.26\,\text{s}^{-1}$ and
+
+$$
+Q = \frac{\omega_0}{\gamma} \approx 1.4, \qquad
+\omega_r = \sqrt{\omega_0^2 - \gamma^2/2} \approx 7.9\,\text{rad/s}
+$$
+
+The system is underdamped but barely: about one visible overshoot per
+bump, peak amplification under $1.6\times$, and a broad response with
+no sharp resonance to catch a road's periodicities. Push damping toward
+critical and the ride stiffens with no overshoot; cut it toward $Q = 5$
+and the car bounces several times per bump. The $35\%$ choice is the
+engineering compromise between isolation (needs low force) and
+settlement (needs fast decay), computed from the same numbers this
+chapter's response formula carries. $\blacksquare$
+
+## Common Pitfalls
+
+- **Calling every oscillator failure "resonance."** Flutter, galloping,
+  and vortex shedding are self-excited instabilities with their own
+  mechanisms; resonance needs a periodic drive at a natural frequency.
+- **Confusing resonance frequency with natural frequency.** Damping
+  pulls the peak to $\sqrt{\omega_0^2 - \gamma^2/2}$, measurably below
+  $\omega_0$ at low Q.
+- **Reading Q as a quality score.** It is a decay-to-bandwidth ratio;
+  high Q is right for storing and selecting, low Q for absorbing and
+  isolating.
+- **Forgetting the phase flip.** The response leads below resonance and
+  inverts above it; driving slightly above resonance is the standard
+  trick for vibration isolation, because then the transmitted force
+  opposes the motion.
+
+## Cross-References
+
+- **[E1: Oscillators](/course/e1-oscillators/)**: the undamped motion
+  this chapter's $\gamma$ modifies.
+- **[E4: Superposition and Music](/course/e4-superposition-and-music/)**:
+  the standing-wave resonances of strings and pipes, each with its own
+  Q.
+- **[D4: Tides](/course/d4-tides-and-three-bodies/)**: the Bay of
+  Fundy as a resonant bay, and why its amplification beats the open
+  ocean's.
+- **[C5: Angular Momentum](/course/c5-angular-momentum-conservation/)**:
+  nutation dampers, the spacecraft version of a shock absorber.
+
+---
+
+## E3 Waves
+URL: https://physics.wyattau.com/course/e3-waves/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage E", "url": "https://physics.wyattau.com/course/"},
+    {"name": "E3: Waves", "url": "https://physics.wyattau.com/course/e3-waves/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what actually travels in a wave, the
+medium or something else? What two properties of a medium set the wave
+speed? Does a wave carry matter? Energy? Failure to answer is the signal
+to read closely.
+
+**The Defect.** Waves are introduced through the rope picture and the
+formula $y(x,t) = A\sin(kx - \omega t)$, and three defects hide under
+both. Students read the formula as the medium moving, when the rope's
+pieces oscillate about fixed positions and only the *pattern* travels.
+Wave speed is presented as a lookup, when it follows from one ratio,
+restoring force over inertia, that the student could compute for any
+medium. And the difference between wave speed and particle speed, the
+error that produces "the wave carries the water with it," is never
+stated, so surfers ride a mystery.
+
+**The One-Line Reveal.** A wave is a pattern that propagates through a
+medium at speed $v = \sqrt{\text{elasticity}/\text{inertia}}$, carrying
+energy and momentum but no matter, and every piece of the medium merely
+oscillates about its own home.
+
+**History.** Newton computed sound's speed in the *Principia* from the
+compressibility of air and got about $280\,\text{m/s}$ against a
+measured $331$: sixteen per cent slow, and the discrepancy stood for
+130 years. Pierre-Simon Laplace resolved it in 1816: sound's
+compressions happen thousands of times per second, too fast for heat to
+flow, so the compression is adiabatic and the air is *stiffer* by the
+ratio of specific heats $\gamma = 1.4$, which is exactly the missing
+sixteen per cent. The wave nature of light was Newton's corpuscles
+against Huygens' *Traité de la Lumière* (1690), a controversy that ran
+until Thomas Young's 1801 interference demonstration and Augustin-Jean
+Fresnel's wave mathematics settled it, a story that belongs to the
+light stage. Meanwhile the speed of a string wave, measured by
+Mersenne in the 1630s and explained by the same elasticity-over-inertia
+ratio, was already the standard for tuning instruments: Vincenzo
+Galilei, Galileo's father, had argued about string tension and pitch
+decades before Newton was born.
+
+## 1. Two Speeds, Two Roles
+
+A pulse on a rope travels at $v$; a marked point on the rope moves up
+and down with speed $\partial y/\partial t$ at its own fixed $x$.
+The wave speed is set by the medium and is the same for every pulse;
+the particle speed varies through the cycle and is largest where the
+displacement passes zero. Confusing them produces the classic claim
+that a wave "sweeps material along": place a cork on water and watch
+it bob in place while the ripple passes. The wave transports *energy*
+(proportional to amplitude squared) and *momentum*, and it returns the
+medium to rest behind it.
+
+## 2. Speed from the Medium: Elasticity over Inertia
+
+**String.** A string element of length $dx$ and mass $\mu\,dx$ is
+pulled back by the tension's curvature effect; Newton's second law on
+the element gives
+
+$$
+v = \sqrt{\frac{T}{\mu}}
+$$
+
+tension is the elasticity, mass per length the inertia. Tighter is
+faster, heavier is slower.
+
+**Sound.** A pressure disturbance in air propagates at
+
+$$
+v = \sqrt{\frac{\gamma p}{\rho}}
+$$
+
+where $\gamma p$ is the adiabatic bulk stiffness and $\rho$ the
+inertia. At $20^\circ\text{C}$ this is $343\,\text{m/s}$; Newton's
+isothermal version, missing the $\gamma$, gave $299\,\text{m/s}$
+under the same conditions: the famous sixteen per cent.
+
+**Deep water.** Gravity is the restoring force and the speed depends
+on wavelength,
+
+$$
+v = \sqrt{\frac{g\lambda}{2\pi}}
+$$
+
+Long waves travel faster than short ones, so water is *dispersive*: a
+storm's swell arrives sorted, long-period swells first, which is why
+surfers speak of a "groundswell" as a clean, sorted train and a
+"wind chop" as a mess of mixed speeds.
+
+## 3. Anatomy and Carrying
+
+With wavelength $\lambda$ and period $T$, every wave satisfies
+$v = f\lambda$, and the intensity carried is proportional to $A^2$,
+so quadrupling the loudness of a sound needs doubling its pressure
+amplitude, and decibels compress the enormous range into a log scale.
+The wave's momentum, small but real, is what pushes a solar sail and
+what a microphone's diaphragm actually feels.
+
+**Ponder (attempt Laplace's fix).** Newton assumed air compresses and
+rarefies at constant temperature. Attempt to see why that assumption
+fails for sound specifically: how fast is the compression, how far
+does heat travel in that time, and what does the air do instead?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+A $1\,\text{kHz}$ sound compresses each parcel in a quarter
+millisecond. Heat diffuses a distance of order
+$\sqrt{\alpha t}$ with thermal diffusivity $\alpha \approx
+2\times10^{-5}\,\text{m}^2/\text{s}$, giving about $2\,\mu\text{m}$
+in that time, far less than the millimetre scale of a sound
+wavelength: the heat has nowhere to go on time. The parcel therefore
+compresses without exchanging heat, it warms as it compresses and
+cools as it expands, and the warming raises the pressure more than
+isothermal compression would: the gas is stiffer by the factor
+$\gamma = C_p/C_v \approx 1.4$, which multiplies Newton's speed by
+$\sqrt{1.4} \approx 1.18$, exactly the missing sixteen per cent.
+
+</div>
+</details>
+
+**Ponder (attempt the surfer).** A surfer glides at the wave's speed
+for hundreds of metres. Attempt to reconcile this with "waves carry no
+matter": what is the water doing under the wave, what does the surfer
+actually ride, and why does a wave break at the beach?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Under a deep-water wave each parcel moves in a nearly closed circular
+orbit, forward at the crest and backward at the trough: the water
+*oscillates* while the pattern runs. A surfer is lifted and pushed
+forward by the orbital motion at the crest, then released, trading
+height for speed; the forward push is real but brief, and the
+surfer's sustained ride comes from staying on the wave's steep face,
+falling along it under gravity as the wave pattern moves under the
+board. The wave breaks when the depth becomes comparable to the
+wavelength: the bottom's drag slows the base of the wave while the
+crest continues at full speed, the wave steepens, and the crest
+topples. Riding a wave is riding a moving pattern of orbital motion,
+which is why the ride ends where the pattern dies.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the wave speed on a string with $T = 100\,\text{N}$ and
+   $\mu = 4\,\text{g/m}$, and the frequency of a $0.70\,\text{m}$
+   length's fundamental.
+2. A wave has $f = 500\,\text{Hz}$ in air. Compute its wavelength,
+   and compare with a $5\,\text{MHz}$ medical ultrasound wavelength.
+3. Derive $v = f\lambda$ from the wave's definition, and state why it
+   is not a derivation of the speed itself.
+4. A storm generates $15\,\text{s}$ swells. Compute the deep-water
+   wavelength and speed, and the arrival time for a coast
+   $2000\,\text{km}$ away.
+5. Trap: "sound travels faster in humid air because water molecules
+   are lighter." Decide what is right, what is incomplete, and what
+   the humidity really changes.
+6. A shout across a canyon returns in $1.2\,\text{s}$. Compute the
+   wall's distance, and decide why temperature matters more than
+   wind for the answer's accuracy.
+7. Decide why a cracked bell's pitch goes dull and muddy, in terms of
+   the modes this chapter's speed relation supports.
+8. Synthesise with E1 and E2: a wave is a chain of coupled
+   oscillators. Decide which properties of each oscillator set $v$,
+   and what a chain of low-Q oscillators does to a pulse travelling
+   through it.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $v = \sqrt{100/0.004} = \sqrt{25000} = 158\,\text{m/s}$;
+fundamental $f = v/(2L) = 158/1.40 \approx 113\,\text{Hz}$.
+**2.** $\lambda = v/f = 343/500 \approx 0.69\,\text{m}$; ultrasound in
+tissue ($\approx 1540\,\text{m/s}$): $\lambda \approx 1540/5\times10^6
+\approx 0.31\,\text{mm}$, small enough to resolve millimetre
+structures. **3.** One wavelength passes a point per period, so
+$v = \lambda/T = f\lambda$. It relates the wave's own quantities; the
+speed's value comes from the medium, and the relation holds whatever
+the medium. **4.** $\lambda = gT^2/2\pi = 9.81 \times 225/6.283
+\approx 351\,\text{m}$; $v = \lambda/T \approx 23.4\,\text{m/s}$
+$\approx 84\,\text{km/h}$; travel time $2\times10^6/23.4 \approx
+8.6\times10^4\,\text{s}$, about a day. Long swells outrun the storm,
+which is why surfers watch the horizon before the weather arrives.
+**5.** Right: humid air is *less dense* (water vapour displaces
+heavier N$_2$/O$_2$), which raises the speed. Incomplete: the
+stiffness changes little; the effect is mostly through $\rho$, a few
+metres per second at most, which is why the correction matters for
+precision acoustics and not for shouting. **6.** $d = vt/2 =
+343 \times 0.6 \approx 206\,\text{m}$; a $10^\circ\text{C}$ change
+alters $v$ by about $6\,\text{m/s}$ ($1.7\%$), while even a strong
+$10\,\text{m/s}$ crosswind changes the travel time by well under
+$0.1\%$: temperature dominates because $v \propto \sqrt{\text{absolute}
+\,T}$. **7.** A crack couples modes that should be independent, so
+energy leaks between modes and the sharp modal frequencies smear:
+the bell's partials broaden and beat against each other, which the
+ear hears as dullness. The pitch's machinery, this chapter's $v =
+\sqrt{T/\mu}$ per mode, is intact; the coupling destroys the Q.
+**8.** Each oscillator's stiffness gives the restoring force and its
+mass the inertia, so $v = \sqrt{\text{stiffness}/\text{mass}}$ per
+link; a low-Q chain damps the pulse as it passes, broadening it and
+bleeding its amplitude: the reason sound fades across a field and
+why the body's tissues attenuate ultrasound in centimetres.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Guitar's G String
+
+**Problem.** A classical guitar's third string is $65\,\text{cm}$
+long from nut to bridge, carries tension $80\,\text{N}$, and has mass
+$1.2\,\text{g}$ per metre. Compute the wave speed, the fundamental
+frequency, and decide what the player changes by tightening the tuning
+peg.
+
+**Solution.** The linear density is $\mu = 1.2\times10^{-3}\,
+\text{kg/m}$, so
+
+$$
+v = \sqrt{\frac{T}{\mu}} = \sqrt{\frac{80}{1.2\times10^{-3}}}
+\approx 258\,\text{m/s}
+$$
+
+The fundamental (E4's standing wave with one antinode) is
+
+$$
+f_1 = \frac{v}{2L} = \frac{258}{1.30} \approx 199\,\text{Hz}
+$$
+
+close to the G string's written $196\,\text{Hz}$. Tuning the peg
+changes $T$, and since $v \propto \sqrt{T}$, a $2\%$ rise in tension
+raises the pitch by $1\%$, about $17$ cents, a sixth of a semitone:
+tension is the coarse knob. Stopping the string against a fret is the
+fine knob, shortening $L$ at fixed $v$, and the fret spacing shrinks
+geometrically because pitch requires length, not length subtracted
+linearly: the instrument's geometry is $1/2^n$ all the way up the
+neck. $\blacksquare$
+
+## Common Pitfalls
+
+- **Thinking the medium travels with the wave.** The medium oscillates
+  about fixed positions; only the pattern propagates, which is why a
+  cork bobs and a surfer is not swept to sea with the water.
+- **Confusing wave speed with particle speed.** One is set by the
+  medium, the other by the phase of oscillation; a wave's crest can
+  move at $23\,\text{m/s}$ while its water moves at $1\,\text{m/s}$ in
+  circles.
+- **Assuming all waves are non-dispersive.** Sound and string waves
+  are nearly so; water waves are not, and dispersion is what sorts
+  ocean swell and spreads a pulse in a cable.
+- **Forgetting the amplitude's square.** Energy and intensity go as
+  $A^2$, so a loudness of "twice the amplitude" is four times the
+  energy, and the decibel scale exists because the linear numbers
+  span eight orders of magnitude.
+
+## Cross-References
+
+- **[E1: Oscillators](/course/e1-oscillators/)**: the single oscillator
+  whose coupled chain becomes the wave.
+- **[E4: Superposition and Music](/course/e4-superposition-and-music/)**:
+  what happens when two waves share a medium.
+- **[E5: The Wave Equation](/course/e5-the-wave-equation/)**: the
+  derivation behind this chapter's speeds.
+- **[E8: The Doppler Effect](/course/e8-the-doppler-effect/)**: what a
+  moving source or listener does to the observed frequency.
+
+---
+
+## E4 Superposition And Music
+URL: https://physics.wyattau.com/course/e4-superposition-and-music/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage E", "url": "https://physics.wyattau.com/course/"},
+    {"name": "E4: Superposition and Music", "url": "https://physics.wyattau.com/course/e4-superposition-and-music/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what happens when two waves occupy
+the same place at the same time? What is a standing wave, and where are
+its nodes? Why does a stopped organ pipe sound an octave lower than an
+open one of the same length? Failure to answer is the signal to read
+closely.
+
+**The Defect.** Interference is taught with formulas and standing waves
+with diagrams, and the principle under both is left implicit: waves add
+where they overlap because the wave equation is linear. Students then
+picture waves "colliding" and destroying each other, cannot say where
+destructive interference's energy went, and treat a standing wave as a
+pattern in place of an explanation. Music compounds the deficit: the
+scale's twelve equal semitones are taught as convention, when they are
+the unique compromise between integer frequency ratios that refuse to
+close into a circle, a fact Pythagoras' school found with a single
+string twenty-five centuries ago.
+
+**The One-Line Reveal.** Overlapping waves sum point by point; two
+travelling waves of equal frequency in opposite directions form a
+standing wave whose allowed wavelengths are the ones that fit the
+boundary, and the whole of musical instruments and scales is that
+statement plus a tuning compromise.
+
+**History.** Pythagoras' school, around the sixth century BC, built
+music theory on the monochord: halve the string for the octave (2:1),
+take two-thirds for the perfect fifth (3:2), and stack twelve fifths to
+find that the stack overshoots seven octaves by a small interval, the
+**Pythagorean comma** (about $23.5$ cents, a quarter of a semitone).
+The mismatch is mathematics, not craftsmanship: $(3/2)^{12} \approx
+129.7$ against $2^7 = 128$. Marin Mersenne's *Harmonie universelle*
+(1636) measured frequencies and string laws for the first time;
+Joseph Sauveur coined "acoustics" in 1701 and named the harmonics;
+and Hermann von Helmholtz's *On the Sensations of Tone* (1863)
+explained timbre as a recipe of harmonics, verifying it with
+resonators. The temperament dispute, how to spend the comma, ran for
+two centuries: well temperaments bent different fifths by different
+amounts (Bach's *Well-Tempered Clavier*, 1722, plays in every key on
+one instrument), and equal temperament, twelve identical semitones of
+$2^{1/12}$, became the industrial standard as fixed-pitch keyboards
+spread.
+
+## 1. Superposition and Interference
+
+When two waves overlap, the displacement is the *sum* of the separate
+displacements:
+
+$$
+y = y_1 + y_2
+$$
+
+and after crossing, each wave continues as though the other never
+existed. Where crests meet crests the sum is large (constructive);
+where crest meets trough the sum cancels (destructive). Two speakers
+driven in phase produce loud and silent bands separated by half a
+wavelength, and noise-cancelling headphones synthesize the trough for
+every crest the world sends. The trap is energy: destructive
+interference destroys *nothing*, the cancelled energy reappears where
+the pattern is constructive. Superposition redistributes; conservation
+still balances.
+
+## 2. Beats
+
+Two tones of $f_1$ and $f_2$ near each other add to a wave whose
+frequency is the average and whose amplitude pulses at the difference:
+
+$$
+\cos(2\pi f_1 t) + \cos(2\pi f_2 t) = 2\cos\left(\pi(f_1 - f_2)t\right)
+\cos\left(\pi(f_1 + f_2)t\right)
+$$
+
+Piano tuners listen for the beat's disappearance: unison reached when
+the pulse stops. The beat is also a measurement instrument, converting
+a small frequency difference into a countable slow pulse.
+
+## 3. Standing Waves: Two Travellers, Opposite Ways
+
+Reflect a travelling wave from a wall and the incident and reflected
+waves superpose into a pattern that no longer travels: fixed nodes
+where the two always cancel, antinodes where they always add. The
+boundary conditions select the wavelengths that fit, and for a string
+of length $L$ fixed at both ends,
+
+$$
+\lambda_n = \frac{2L}{n}, \qquad f_n = \frac{nv}{2L}, \quad n = 1, 2, 3, \ldots
+$$
+
+a ladder of harmonics, all integer multiples of the fundamental. An
+open pipe supports the same ladder with $v/(2L)$; a pipe closed at
+one end admits only odd harmonics, $f_n = nv/(4L)$ with $n$ odd, and
+its fundamental is an octave below the open pipe of the same length.
+Timbre is the recipe: a flute plays nearly pure fundamental plus weak
+harmonics, a clarinet emphasises odd harmonics, a bowed string carries
+a bright spread, and the ear identifies the instrument by the recipe,
+not the pitch.
+
+**Ponder (attempt the comma).** Attempt to build a twelve-note scale
+from pure fifths (3:2) and pure octaves (2:1), and discover the
+overshoot. Then attempt to decide what a keyboard builder must give
+up, and what Bach's well temperament spent the comma on.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Twelve stacked fifths give $(3/2)^{12} = 129.75$ times the starting
+frequency; seven octaves give $2^7 = 128$. The fifths overshoot by
+$1.36\%$, about $23.5$ cents: the circle of fifths does not close.
+Any fixed-fret or fixed-key instrument must spend the comma somewhere:
+shrink one fifth (the "wolf"), spread the error across all fifths
+(equal temperament, each fifth at $2^{19/12} \approx 1.4983$ instead
+of $1.5$, about $2$ cents flat), or tune each key beautifully and
+others badly (meantone and well temperaments). Bach's well temperament
+spent the comma unevenly so that every key plays in tune and each key
+keeps its own colour, which is the point of a collection of preludes
+and fugues in all twenty-four keys.
+
+</div>
+</details>
+
+**Ponder (attempt the recipe).** A flute and a clarinet play the same
+written note at the same loudness. Attempt to explain how the ear
+distinguishes them instantly, using the harmonic ladders of open and
+closed pipes, and predict what a pure sine tone would sound like.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Pitch comes from the fundamental; timbre comes from the ladder above
+it. The flute is nearly an open pipe: a strong fundamental with
+weaker even and odd harmonics. The clarinet behaves like a stopped
+pipe: odd harmonics dominate, and the missing evens give the hollow
+colour. The ear analyses the recipe, not the note. A pure sine tone,
+one frequency only, sounds like a whistle: featureless, hard to
+identify, faintly electronic. Every "instrumental" sound a listener
+recognises is harmonic content, which is why synthesis engines build
+instruments from the same ladders Helmholtz measured.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Two speakers in phase emit $686\,\text{Hz}$. Compute the spacing of
+   loud and silent bands along a line $2\,\text{m}$ away, and state
+   what happens to the cancelled energy.
+2. A piano tuner hears $2$ beats per second between a $440\,\text{Hz}$
+   fork and a string. State the string's two possible frequencies.
+3. Derive the standing-wave condition $L = n\lambda/2$ for a string
+   fixed at both ends, and compute the first four frequencies for
+   $L = 0.70\,\text{m}$, $v = 158\,\text{m/s}$.
+4. Compute the fundamental of a $1.32\,\text{m}$ stopped pipe, and
+   compare with the same-length open pipe.
+5. Trap: "in destructive interference the two waves annihilate and
+   their energy vanishes." Decide the error and where the energy is.
+6. A guitar string's second harmonic is $220\,\text{Hz}$. Compute the
+   fundamental, and state what the player changed to reach it.
+7. Compute the size of equal temperament's fifth in cents above the
+   pure fifth, and decide why orchestras accept it.
+8. Synthesise with E2: a flute note near $600\,\text{Hz}$ can be
+   blown into its second mode by mistake. Decide, with resonance
+   language, why the note jumps, and what the player's breath pressure
+   does to the ladder.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\lambda = 343/686 = 0.50\,\text{m}$, so loud and silent bands
+alternate every $0.25\,\text{m}$ (path difference half a wavelength
+flips the phase). The cancelled energy appears in the loud bands:
+superposition redistributes, conservation holds. **2.** $438$ or
+$442\,\text{Hz}$: the beat rate gives the magnitude of the detuning,
+not its sign, which is why tuners check which direction removes the
+beats. **3.** Fixed ends are nodes, so an integer number of
+half-wavelengths must fit: $L = n\lambda/2$. With $v = 158$: $f_1 =
+113$, $f_2 = 226$, $f_3 = 339$, $f_4 = 452\,\text{Hz}$, all multiples
+of the fundamental. **4.** Stopped: $f_1 = v/(4L) = 343/5.28 \approx
+65\,\text{Hz}$; open: $343/2.64 \approx 130\,\text{Hz}$, an octave
+above. **5.** Waves do not annihilate; they add pointwise, and where
+they cancel locally the energy is elsewhere in the pattern, at the
+constructive bands. The phrase "annihilate" borrows from particle
+physics and imports a violation of conservation that never happens.
+**6.** $f_1 = 110\,\text{Hz}$; the player shortened the string (fret)
+or raised the tension (tuning), either of which scales the whole
+ladder. **7.** Equal temperament's fifth is $700$ cents against the
+pure $702$: two cents flat, one third of the comma spread across
+every fifth. Orchestras accept it because the alternative, pure
+fifths, makes some keys unplayable; two cents is under the ear's
+discrimination for most listeners in context. **8.** The flute is a
+resonator: blowing harder feeds energy at frequencies near the next
+mode, and past the lip-note threshold the instrument locks to the
+second mode, an octave up, a mode jump. Breath pressure selects which
+ladder rung dominates, which is why flute technique is as much
+airflow as fingering.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Organ's Big Pipes
+
+**Problem.** A cathedral organ's lowest pipe plays C2, $65\,\text{Hz}$,
+open at both ends. Compute its length, the length of the stopped pipe
+that plays the same note, and the wavelength of its third harmonic in
+each case.
+
+**Solution.** For the open pipe, $f_1 = v/(2L)$ gives
+
+$$
+L = \frac{v}{2f_1} = \frac{343}{130} \approx 2.64\,\text{m}
+$$
+
+The stopped pipe plays the same note at half the length:
+
+$$
+L = \frac{v}{4f_1} = \frac{343}{260} \approx 1.32\,\text{m}
+$$
+
+which is why pedal towers bulge: the open $2.64\,\text{m}$ pipe is the
+elegant option, the stopped one fits the case. The open pipe's third
+harmonic is $195\,\text{Hz}$ with wavelength $v/f = 343/195 \approx
+1.76\,\text{m}$, exactly $2L/3$, the third rung of the ladder. The
+stopped pipe's third *sounding* partial is its fifth harmonic
+($n = 5$ in $nv/4L$), at $325\,\text{Hz}$: odd numbers only, and the
+missing even rungs are the clarinet's hollow colour played by a
+cathedral. $\blacksquare$
+
+## Common Pitfalls
+
+- **Thinking waves collide and destroy.** They cross unchanged; the
+  sum is momentary and local, and conservation keeps every joule.
+- **Drawing standing waves as waves that stopped moving.** Nothing
+  travels, but the constituent waves do: the pattern is a sum of two
+  travellers, and nodes are the places where they cancel forever.
+- **Applying the open-pipe formula to a stopped pipe.** The closed end
+  forces a node, admits only odd harmonics, and drops the fundamental
+  an octave: use $nv/4L$ with $n$ odd.
+- **Teaching the scale as pure convention.** Twelve equal semitones
+  solve a mathematical constraint, the non-closing circle of fifths,
+  and the solution's two-cent error is why some ears prefer historical
+  temperaments.
+
+## Cross-References
+
+- **[E3: Waves](/course/e3-waves/)**: the travelling waves that
+  superpose here.
+- **[E2: Damping and Resonance](/course/e2-damping-and-resonance/)**:
+  the Q that decides how long each mode rings.
+- **[E5: The Wave Equation](/course/e5-the-wave-equation/)**: the
+  linearity that licenses superposition, made explicit.
+- **[E8: The Doppler Effect](/course/e8-the-doppler-effect/)**: what
+  relative motion does to these frequencies.
+
+---
+
+## E5 The Wave Equation
+URL: https://physics.wyattau.com/course/e5-the-wave-equation/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage E", "url": "https://physics.wyattau.com/course/"},
+    {"name": "E5: The Wave Equation", "url": "https://physics.wyattau.com/course/e5-the-wave-equation/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what equation governs small waves on
+a string? Where does the wave speed enter, from the medium or from the
+motion? Why can two waves be added? Failure to answer is the signal to
+read closely.
+
+**The Defect.** The wave equation is presented as a formula,
+$v^2\,\partial^2 y/\partial x^2 = \partial^2 y/\partial t^2$, with the
+speed quoted from E3 and the equation treated as given. That skips the
+only derivation in Stage E that produces a speed rather than assuming
+one: Newton's second law on a curved string element, where the net
+transverse force comes from the string's *curvature* and the speed
+$\sqrt{T/\mu}$ falls out of the arithmetic. The second skip is
+linearity: superposition (E4) works because every term in the equation
+is proportional to $y$, and saying so turns a mystery into a property.
+The third is historical: the equation's general solution triggered a
+decades-long dispute over what a "solution" even is, and that dispute
+is why "function" has its modern meaning.
+
+**The One-Line Reveal.** A string element pulled by tension on both
+ends feels a net transverse force proportional to the string's
+curvature, so Newton's law reads $\partial^2 y/\partial t^2 = (T/\mu)
+\partial^2 y/\partial x^2$: the speed $\sqrt{T/\mu}$ is derived, not
+declared, and the equation's linearity makes every wave on every
+string addable.
+
+**History.** Jean le Rond d'Alembert published the wave equation in
+1747, in *Recherches sur la courbe que forme une corde tendue mise en
+vibration*, deriving it for the vibrating string and solving it in
+general form: $y = f(x + vt) + g(x - vt)$, any two shapes travelling
+opposite ways. Euler extended the solution to arbitrary profiles, and
+then the argument began. Daniel Bernoulli claimed the general solution
+was a sum of sinusoids, d'Alembert and Euler objected that a sum of
+smooth sinusoids cannot represent a string released from a bent,
+angular shape (a pluck has a corner), and the dispute over which
+functions are admissible ran for half a century and forced
+mathematicians to define what a function *is*. Lagrange sided against
+the trigonometric series; Joseph Fourier revived it in 1807 for heat
+flow, published the *Théorie analytique de la chaleur* in 1822, and
+was fought by Lagrange to the end; Dirichlet's 1829 convergence proof
+settled the mathematics. Physics had been right about the string all
+along: plucked strings demonstrably vibrate in corners, so the corner
+needed to be a solution, and the mathematics grew to fit the physics.
+
+## 1. The String Element, Under Tension
+
+Take a string of tension $T$ and linear density $\mu$, displaced by
+$y(x, t)$ with small slopes. An element of length $dx$ is pulled by
+$T$ along the string on both sides; the *net* transverse force is the
+difference of the two vertical components, which is $T$ times the
+slope difference:
+
+$$
+F_y = T\left[\frac{\partial y}{\partial x}(x + dx) -
+\frac{\partial y}{\partial x}(x)\right] = T\frac{\partial^2
+y}{\partial x^2}\,dx
+$$
+
+The element's mass is $\mu\,dx$, so Newton's second law gives
+
+$$
+\mu\,dx\,\frac{\partial^2 y}{\partial t^2} = T\frac{\partial^2
+y}{\partial x^2}\,dx
+$$
+
+$$
+\boxed{\frac{\partial^2 y}{\partial t^2} = \frac{T}{\mu}
+\frac{\partial^2 y}{\partial x^2}}
+$$
+
+the wave equation with $v^2 = T/\mu$. The speed came from the medium,
+and curvature is the restoring mechanism: a straight string element
+feels no net transverse force, a bent one does, which is why a
+plucked string's corner immediately splits into two corners running
+opposite ways.
+
+## 2. The General Solution and Why Waves Add
+
+D'Alembert's solution,
+
+$$
+y(x, t) = f(x - vt) + g(x + vt)
+$$
+
+can be checked by substitution: differentiating twice in each variable
+returns the equation identically, for *any* twice-differentiable
+$f$ and $g$. The interpretation is direct: $f(x - vt)$ is the profile
+$f$ shifted right by $vt$ each second, a rigid shape moving at $v$;
+$g(x + vt)$ is its mirror traveller. Linearity is the equation's
+deeper property: if $y_1$ and $y_2$ are solutions, so is $y_1 + y_2$,
+because the equation contains $y$ only through linear terms. That one
+sentence is the licence for E4's entire superposition catalogue, and
+it fails the moment the string's response becomes nonlinear (a
+stretching spring, a large-amplitude whip), which is why two large
+waves on a rope can genuinely interact where two small ones cannot.
+
+## 3. From General Solution to Standing Waves
+
+Impose boundary conditions, $y = 0$ at both ends of length $L$, and
+the continuous family of travelling solutions collapses to a discrete
+set: standing waves with $L = n\lambda/2$, the harmonics of E4. The
+procedure, separation of variables, turns the wave equation into an
+eigenvalue problem whose eigenfunctions are the sinusoids and whose
+eigenvalues are the allowed frequencies. Any allowed motion of the
+string is a sum of those modes with mode-dependent amplitudes, which
+is the spectrum viewpoint: a plucked string's angular corner is
+analysed into sinusoids, each ringing at its own frequency with its
+own Q from E2, and the ear hears the whole recipe at once.
+
+**Ponder (attempt the corner).** A string is plucked into a triangular
+kink, not a smooth curve. Attempt to explain why the kink is a valid
+initial shape for the wave equation's solution, and what happens to
+the corner the instant the string is released.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+At the corner the curvature $\partial^2 y/\partial x^2$ is undefined,
+but that is a technicality the physics resolves: the ideal corner is a
+limit of sharp bends, and each bend feels a transverse force. On
+release, the corner does not persist as a corner; it splits into two
+corners of half the height running in opposite directions along the
+string, reflecting from the ends and returning, the shape d'Alembert's
+$f(x - vt) + g(x + vt)$ describes with $f = g$ a triangle. The ear
+never hears a corner travel, because the ear hears the mode spectrum:
+the triangle's spectrum is rich in harmonics, and the corner is what
+the harmonics' sum looks like at $t = 0$.
+
+</div>
+</details>
+
+**Ponder (attempt the Fourier claim).** Attempt to see Lagrange's
+objection: how can a sum of smooth sinusoids represent a shape with a
+sharp corner, and what does the answer say about what "represent"
+means?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Each sinusoid is smooth everywhere, so any finite sum is smooth, and
+no finite sum can produce a corner: Lagrange's objection was sound
+against finite sums. The resolution is that the sum is infinite, and
+convergence is only pointwise: with enough terms, the sum matches the
+corner everywhere except an ever-shrinking neighbourhood of the kink,
+where the partial sums overshoot (the Gibbs phenomenon) and settle.
+"Represent" means convergence in the mean, not equality term by
+term. The physics did not care: the string's energy resides in the
+modes, and the mode decomposition was right before the mathematics
+caught up, which is why Fourier analysis now runs everything from
+MP3 to MRI.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Verify by substitution that $f(x - vt)$ solves the wave equation
+   for any twice-differentiable $f$, and state what this says about
+   wave shapes.
+2. A string has $T = 700\,\text{N}$ and $\mu = 6.2\,\text{g/m}$.
+   Compute $v$, and the fundamental for $L = 0.50\,\text{m}$.
+3. Derive the net transverse force $T\,dx\,\partial^2 y/\partial x^2$
+   on a string element, and state the two approximations used.
+4. A wave $y = A\sin(kx - \omega t)$: compute the wave equation's two
+   sides explicitly, and read off the dispersion relation.
+5. Trap: "the wave equation's solution is a sinusoid." Decide what is
+   true, what the sinusoid is, and what d'Alembert's contribution
+   was.
+6. Two waves $y_1 = A\sin(kx - \omega t)$ and $y_2 = A\sin(kx - \omega
+   t + \pi)$ overlap. Compute the sum, and state the energy's
+   whereabouts.
+7. Decide why the ideal string is non-dispersive and water is not,
+   from the form of each medium's equation.
+8. Synthesise with E1 and E2: the string's modes are coupled
+   oscillators. Decide what the mode frequencies depend on, what the
+   pluck sets, and why a low-Q string's note dies before a high-Q
+   one's.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\partial^2 f/\partial t^2 = v^2 f''$ and $\partial^2 f/
+\partial x^2 = f''$, so both sides match the equation. Any rigid
+profile travels unchanged: the ideal string is nondispersive and
+shape-preserving. **2.** $v = \sqrt{700/0.0062} \approx 336\,
+\text{m/s}$; $f_1 = v/2L = 336/1.0 \approx 336\,\text{Hz}$, about the
+fourth guitar fret's E. **3.** The slope difference across $dx$ is
+$\partial^2 y/\partial x^2\,dx$, multiplied by tension; the
+approximations are small slope (tension constant along the string)
+and small displacement (the string's length changes negligibly).
+**4.** $\partial^2 y/\partial t^2 = -\omega^2 y$ and $v^2\partial^2
+y/\partial x^2 = -v^2k^2 y$, so the equation requires $\omega^2 =
+v^2k^2$, the dispersion relation $\omega = vk$. **5.** True only as a
+building block: sinusoids are the eigenfunctions that satisfy the
+boundary conditions, and the general solution is their superposition.
+D'Alembert's contribution was the general travelling solution, which
+is what makes the sinusoid decomposition optional rather than
+mandatory. **6.** $y_1 + y_2 = 0$ everywhere: complete cancellation
+on a line. The energy is not destroyed; this exact cancellation needs
+the two waves to be exactly counter-phased, and in any real setup the
+cancelled field reappears in the surrounding constructive regions or
+is absorbed by the sources that cancelled it. **7.** The ideal
+string's equation has a single constant $v^2$, so every wavelength
+travels at the same speed. Water's gravity-wave equation carries a
+$k$-dependent speed ($v^2 = g/k$ for deep water), so different
+wavelengths separate: the dispersion lives in the equation's
+structure, not in a correction term. **8.** Mode frequencies $f_n =
+nv/2L$ depend on tension, density, and length; the pluck sets each
+mode's amplitude (a pluck near the $n$th-mode antinode feeds that
+mode most); and the ring-down time is $Q/\pi f$ per mode, so a low-Q
+mode dies first and the string's recipe shortens, which is why an
+old string's sound loses its brightness before its pitch.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Piano's Plain Steel String
+
+**Problem.** A piano's plain steel string is $1.0\,\text{mm}$ in
+diameter, $0.50\,\text{m}$ long, tensioned at $700\,\text{N}$. Compute
+its linear density, wave speed, and fundamental, then decide what the
+bass strings' copper winding is for.
+
+**Solution.** Steel's density is $7860\,\text{kg/m}^3$, so the linear
+density is
+
+$$
+\mu = \rho\,\pi r^2 = 7860 \times \pi(5.0\times10^{-4})^2 \approx
+6.2\times10^{-3}\,\text{kg/m}
+$$
+
+$$
+v = \sqrt{\frac{T}{\mu}} = \sqrt{\frac{700}{6.2\times10^{-3}}}
+\approx 337\,\text{m/s}, \qquad f_1 = \frac{v}{2L} \approx 337\,\text{Hz}
+$$
+
+Bass notes need $f_1$ down around $30\,\text{Hz}$, and with plain steel
+that needs $L \approx 5.6\,\text{m}$ at this tension: a piano-sized
+impossibility. The winding adds mass per length without adding
+stiffness, dropping $v = \sqrt{T/\mu}$ while keeping $T$ high enough
+for a workable string: a wound bass string at ten times the linear
+density runs at about $107\,\text{m/s}$ and reaches $30\,\text{Hz}$ in
+$1.8\,\text{m}$. The wave equation's ratio is the whole design:
+tension buys speed for treble clarity, mass buys length for bass
+reach. $\blacksquare$
+
+## Common Pitfalls
+
+- **Memorising the equation without the derivation.** The derivation
+  is where $v = \sqrt{T/\mu}$ comes from, and it is short: skip it and
+  the speed becomes a magic number.
+- **Assuming superposition is universal.** It is a property of linear
+  equations; nonlinear media (shock waves, solitons, strong fields)
+  violate it, and E4's catalogues are idealisations.
+- **Confusing the wave equation's $v$ with the particles' speed.** The
+  equation governs the pattern; the medium's pieces oscillate with
+  speeds of order $\omega A$, unrelated to $v$.
+- **Expecting corners to be excluded.** The ideal equation admits
+  non-smooth initial data in the pointwise-convergence sense, and the
+  physics of a real pluck was ahead of the mathematics for fifty
+  years.
+
+## Cross-References
+
+- **[E3: Waves](/course/e3-waves/)**: the speeds this chapter derives.
+- **[E4: Superposition and Music](/course/e4-superposition-and-music/)**:
+  the standing waves that are the equation's eigenfunctions.
+- **[E2: Damping and Resonance](/course/e2-damping-and-resonance/)**:
+  what losses do to each mode the equation produces.
+- **[Stage G: Light](/hub/)**: where the same equation appears with
+  electric and magnetic fields in place of $y$.
+
+---
+
+## E6 Fluids At Rest
+URL: https://physics.wyattau.com/course/e6-fluids-at-rest/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage E", "url": "https://physics.wyattau.com/course/"},
+    {"name": "E6: Fluids at Rest", "url": "https://physics.wyattau.com/course/e6-fluids-at-rest/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what holds a barometer's column up?
+Does the buoyant force depend on the object's weight or on something
+else? Does water pressure at a given depth depend on the container's
+shape? Failure to answer is the signal to read closely.
+
+**The Defect.** Fluid statics is taught as two formulas, $p = \rho gh$
+and Archimedes' $F = \rho_f g V$, recited without their derivations, so
+the student cannot say why the buoyant force should equal the weight of
+displaced fluid, cannot tell whether it applies to a floating hull or
+only to a submerged block, and inherits the folk physics: vacuum
+"sucking" water up straws, pressure depending on the container's shape,
+heavy things sinking because they are heavy. The second defect is
+historical: the barometer's column was explained by nature's abhorrence
+of vacuum for a decade after Torricelli measured it, and the explanation
+died only when Pascal's mountain experiment showed the column shrinking
+where the atmosphere thins.
+
+**The One-Line Reveal.** A static fluid pushes equally in all
+directions, and pressure grows with depth at $\rho g$ per metre, so the
+bottom of a submerged body feels more pressure than its top and the
+difference is a force equal to the weight of displaced fluid: Archimedes'
+principle is the hydrostatic law integrated.
+
+**History.** Archimedes derived buoyancy in *On Floating Bodies* around
+250 BC, and Vitruvius's later retelling supplied the bathtub story
+whose details historians distrust: the crown question needed a density
+comparison, which hydrostatic weighing provides, and melting the crown
+to measure its volume would have been pointless since volume is what
+hydrostatics measures without damage. Evangelista Torricelli inverted a
+mercury-filled tube in 1643 and found the column falls to $760\,\text{mm}$,
+leaving a void above it: the first sustained vacuum, the barometer, and
+a direct measurement of the atmosphere's weight. Blaise Pascal's
+brother-in-law Florin Périer carried a barometer up the Puy-de-Dôme in
+1648 and watched the column drop as the mountain rose, which killed the
+horror vacui explanation: the column's height tracks the atmosphere
+above it, not nature's preferences. Pascal's barrel burst in Rouen the
+same year, a barrel sealed at the top of a tall water column, and the
+hydrostatic paradox entered engineering: pressure depends on depth,
+not on the water's total weight.
+
+## 1. The Hydrostatic Law
+
+A static fluid element must have zero net force, and the only forces
+are pressure on its faces and gravity. Balance gives
+
+$$
+\frac{dp}{dy} = -\rho g, \qquad p(y) = p_0 + \rho g h
+$$
+
+with $h$ the depth below the surface. Pressure grows $\rho g$ per
+metre of depth, about $9.8\,\text{kPa}$ per metre in water and one
+atmosphere per $10\,\text{m}$: a diver at $30\,\text{m}$ carries four
+atmospheres. The law says nothing about the container's width or
+shape, which is the paradox: a thin $10\,\text{m}$ tube and a lake
+$10\,\text{m}$ deep have the same bottom pressure per unit area.
+The atmosphere is the same law with compressible $\rho$, giving an
+exponential fall with a scale height near $8.4\,\text{km}$: pressure
+halves roughly every $5.5\,\text{km}$ of climb.
+
+## 2. Buoyancy, Derived
+
+Submerge a body and integrate the hydrostatic pressure over its
+surface. Horizontal components cancel by symmetry; vertically, the
+pressure on the bottom exceeds the top by $\rho_f g \Delta y$, and
+the difference integrates to
+
+$$
+F_B = \rho_f\, g\, V_\text{displaced}
+$$
+
+upward: the weight of displaced fluid. The derivation says the force
+depends on the displaced *volume* and the fluid's density, and on
+nothing about the body, not its weight, not its material, not its
+hollow spaces beyond the volume they enclose. A steel ship floats
+because its hull encloses enough volume that the displaced water
+weighs more than the ship; a steel bolt sinks because it displaces
+little. Archimedes' principle is this chapter's law integrated, not a
+separate rule.
+
+## 3. The Barometer and What Pushes
+
+Torricelli's tube, closed at top, inverted into a mercury pool: the
+column falls until the pool's atmospheric pressure balances
+$\rho_\text{Hg}\,g\,h$, giving $h = p_\text{atm}/\rho_\text{Hg}g
+\approx 0.76\,\text{m}$, with a near-vacuum (Torricellian vacuum)
+above. Mercury is the practical fluid because water would need
+$10.3\,\text{m}$ of tube: same pressure, thirteen times the column.
+Pascal's mountain test inverted the causal story: at altitude the
+column falls because there is less atmosphere pushing on the pool,
+and the vacuum above the column never "pulled" anything.
+
+**Ponder (attempt the straw).** Attempt to explain drinking through a
+straw without saying "suction": what actually moves the liquid, what
+does the mouth do, and why does the trick fail above about
+$10\,\text{m}$ of straw?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The mouth expands, lowering the gas pressure at the straw's top;
+atmospheric pressure on the drink's surface then pushes liquid up the
+straw. "Suction" is pressure reduction, not pulling: nothing pulls.
+The column's ceiling is the atmosphere's whole weight: even a perfect
+vacuum at the top can support only $10.3\,\text{m}$ of water
+(Torricelli's number divided by mercury's density ratio), which is
+why trees cannot lift sap with suction alone above their capillary
+and osmotic heights and why no straw, however long, drinks from a
+deep well by mouth.
+
+</div>
+</details>
+
+**Ponder (attempt the crown).** Attempt Archimedes' problem with
+hydrostatics instead of a bathtub: given a $1\,\text{kg}$ crown
+displacing $52.5\,\text{cm}^3$ of water, compute its density, compare
+with gold ($19{,}300\,\text{kg/m}^3$) and silver
+($10{,}490\,\text{kg/m}^3$), and decide what was swapped.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+$\rho = m/V = 1/52.5\times10^{-6} \approx 19{,}050\,\text{kg/m}^3$,
+below gold's $19{,}300$: about $1.3\%$ light. Pure gold's volume
+would be $51.8\,\text{cm}^3$, so the crown carries an excess
+$0.7\,\text{cm}^3$. If mass $m$ of gold was replaced by silver of
+equal mass, the volume excess is
+$m(1/10{,}490 - 1/19{,}300) = m\,(4.35\times10^{-5}\,\text{m}^3/
+\text{kg})$, so $m = 0.7\times10^{-6}/4.35\times10^{-5} \approx
+0.016\,\text{kg}$: sixteen grams of gold swapped for silver. No
+melting, no damage, one measurement: the density comparison is the
+whole detective story, and it needs the buoyancy law rather than the
+bathtub.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the gauge pressure at $10\,\text{m}$ depth in seawater
+   ($\rho = 1025\,\text{kg/m}^3$), and the total pressure there.
+2. Derive the barometer height from $p_\text{atm} = \rho g h$ for
+   mercury and for water, and state why meteorology kept mercury for
+   300 years.
+3. A block floats with $70\%$ of its volume submerged. Compute its
+   density, and state the general flotation rule.
+4. Decide whether the buoyant force on a submerged steel sphere
+   changes if it is moved deeper, and why.
+5. Trap: "a vacuum cleaner works because the vacuum pulls the dust
+   in." Decide the error, and restate the mechanism in pressure
+   language.
+6. A hydraulic lift has a $2\,\text{cm}$ input piston and a
+   $20\,\text{cm}$ output piston. Compute the force multiplication,
+   and the distance trade-off.
+7. The Puy-de-Dôme experiment: the column dropped by about $8\,\text{cm}$
+   of mercury over $1000\,\text{m}$ of climb. Compute the pressure
+   change, and what fraction of atmospheric pressure it is.
+8. Synthesise with D1 and C2: the atmosphere is a fluid in gravity.
+   Decide why its density falls exponentially rather than linearly,
+   and what the scale height $8.4\,\text{km}$ is made of.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $p = \rho g h = 1025 \times 9.81 \times 10 \approx
+101\,\text{kPa}$ gauge, almost exactly one atmosphere, so total is
+about $2\,\text{atm}$. **2.** $h = p/\rho g$: mercury $101325/
+(13534 \times 9.81) \approx 0.76\,\text{m}$; water $101325/(998
+\times 9.81) \approx 10.3\,\text{m}$. Mercury's $76\,\text{cm}$ tube
+is portable; a water barometer needs a two-storey instrument.
+**3.** Flotation: displaced weight equals total weight, so
+$\rho_\text{body} = 0.70\,\rho_\text{water} = 700\,\text{kg/m}^3$;
+the general rule is $f_\text{sub} = \rho_\text{body}/\rho_\text{fluid}$.
+**4.** Unchanged: buoyancy depends on $\rho_f g V$ at any depth, and
+the pressure increases on top and bottom equally; only compressibility
+of the body (changing $V$) would alter it. **5.** The vacuum does
+nothing; the fan lowers pressure on the clean side, and atmospheric
+pressure pushes air (and dust) toward the lower pressure. Every
+"suction" device is a pressure-gradient device. **6.** Force ratio =
+area ratio $= (20/2)^2 = 100$: $100\,\text{N}$ in, $10\,\text{kN}$
+out; the input piston travels $100\,\text{cm}$ for every $1\,\text{cm}$
+of lift, since the displaced volumes match. **7.** $\Delta p =
+\rho_\text{Hg} g \Delta h = 13534 \times 9.81 \times 0.08 \approx
+10.6\,\text{kPa}$, about $10\%$ of one atmosphere, the atmosphere's
+thinning made visible at human scale. **8.** A fluid parcel in
+equilibrium has $dp/dy = -\rho g$ *and* the gas law $\rho = pM/RT$,
+so $dp/p = -M g\,dy/RT$: an exponential with scale height $RT/Mg
+\approx 8.4\,\text{km}$. The linear fall is what an *incompressible*
+ocean does; air's compressibility bends the profile into $p \propto
+e^{-y/H}$.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Ship That Should Sink
+
+**Problem.** A steel ship's hull displaces $80{,}000\,\text{m}^3$ of
+seawater ($\rho = 1025\,\text{kg/m}^3$) and carries $60{,}000\,\text{t}$
+of cargo. Compute the maximum cargo before the hull sits at its
+designed displacement, and decide what the hull's steel weighs if the
+displacement is fully used.
+
+**Solution.** Displaced water's mass:
+
+$$
+m_\text{displaced} = \rho V = 1025 \times 80{,}000 = 8.2\times10^7\,
+\text{kg} = 82{,}000\,\text{t}
+$$
+
+Flotation balances the displaced weight against everything aboard, so
+the hull, fuel, and structure together may weigh up to
+$82{,}000 - 60{,}000 = 22{,}000\,\text{t}$. The steel that "should
+sink" floats because it is shaped into a shell enclosing mostly air:
+the *average* density of ship plus enclosed volume is what the water
+compares, not the density of steel. Load beyond the balance and the
+waterline rises, the displaced volume can grow no more (it is already
+at the deck), and the ship settles: the difference between floating
+and sinking is a bookkeeping line, displacement tonnage, that the
+whole shipping industry quotes. $\blacksquare$
+
+## Common Pitfalls
+
+- **"Vacuum sucks."** Nothing pulls: every suction device, straw,
+  vacuum cleaner, or syringe is a pressure difference with the
+  atmosphere as the muscle.
+- **Making buoyancy depend on the body's weight.** The force is
+  $\rho_f g V$, set by displaced fluid alone; the body's weight only
+  decides *whether* it floats, via the comparison.
+- **Expecting shape to matter for hydrostatic pressure.** Depth is the
+  only variable in $p = \rho g h$, the paradox that burst Pascal's
+  barrel.
+- **Ignoring the atmosphere's compressibility.** The ocean's pressure
+  grows linearly; the air's falls exponentially, and treating the sky
+  like a liquid gives wrong altitude pressures.
+
+## Cross-References
+
+- **[E7: Fluids in Motion](/course/e7-fluids-in-motion/)**: what
+  Bernoulli adds when the fluid moves.
+- **[D1: Apple and Moon](/course/d1-apple-and-moon/)**: the gravity
+  that makes pressure grow with depth.
+- **[C2: Work and Energy](/course/c2-work-and-energy/)**: the energy
+  accounting behind hydraulic force multiplication.
+- **[Stage F: Heat](/hub/)**: where the gas law behind the atmosphere's
+  exponential profile is derived.
+
+---
+
+## E7 Fluids In Motion
+URL: https://physics.wyattau.com/course/e7-fluids-in-motion/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage E", "url": "https://physics.wyattau.com/course/"},
+    {"name": "E7: Fluids in Motion", "url": "https://physics.wyattau.com/course/e7-fluids-in-motion/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what happens to the speed of water
+in a pipe that narrows? Does fast-moving air always sit at low
+pressure? What is wrong with the explanation that a wing's top curve
+makes air travel farther in the same time? Failure to answer is the
+signal to read closely.
+
+**The Defect.** Bernoulli's principle is taught as a slogan, "fast
+means low pressure," detached from its derivation and its domain. The
+slogan is then stretched to explain everything from atomizers to
+airplane wings, including the equal-transit-time myth, the claim that
+air flowing over a wing's curved top must meet its underside partner
+at the trailing edge, which no measurement has ever supported. The
+deeper defects are two: continuity, the mass conservation that forces
+the speed change in a narrowing pipe, is skipped, so "fast" has no
+cause; and the principle's limits, steady, incompressible, inviscid,
+along a streamline, are never stated, so students apply it across
+shock waves and turbulence where it fails.
+
+**The One-Line Reveal.** Two conservation laws in sequence: mass
+conservation forces a narrowing flow to speed up, and energy
+conservation forces its pressure to drop, giving $p + \tfrac{1}{2}
+\rho v^2 + \rho g y = \text{const}$ along any streamline of a steady,
+inviscid, incompressible flow.
+
+**History.** Daniel Bernoulli published the principle in
+*Hydrodynamica* (1738), and the publication became the most bitter
+priority dispute in the family that produced eight mathematicians:
+his father Johann, then nearly eighty, published his own *Hydraulica*
+in 1743 backdated to 1732 to claim precedence over his son's work.
+Leonhard Euler, Daniel's friend and Johann's student, put the fluid
+equations into their modern form in 1755. Henri Pitot presented the
+tube that measures flow speed in 1732; Giovanni Battista Venturi's
+constricted-tube studies appeared in 1797. The modern correction is
+Ludwig Prandtl's 1904 boundary layer: real fluids stick to surfaces,
+and the thin viscous layer he identified is where drag is born and
+where separation stalls wings, an addition that keeps Bernoulli
+honest about what it ignores.
+
+## 1. Continuity: Mass Conservation Forces the Speed
+
+In a pipe of varying cross-section, fluid neither piles up nor voids.
+For incompressible flow, the volume entering per second equals the
+volume leaving:
+
+$$
+A_1 v_1 = A_2 v_2
+$$
+
+Halve the area and the speed doubles: the narrowing *causes* the
+acceleration, which is why putting a thumb over a hose raises the
+jet's speed. Compressible flow (gas dynamics) replaces the volume
+equality with a mass equality, $\rho A v = \text{const}$, and the
+picture changes: above the sound speed, area and speed stop being
+opposed, the fact supersonic nozzles exploit.
+
+## 2. Bernoulli, from Energy
+
+Follow a slug of fluid along a streamline and do the work-energy
+audit. Pressure behind the slug does positive work; pressure ahead
+does negative work; gravity trades potential energy; the slug's
+kinetic energy changes as the streamlines converge. The result:
+
+$$
+p + \tfrac{1}{2}\rho v^2 + \rho g y = \text{const}
+$$
+
+per unit volume, along a streamline, for steady inviscid incompressible
+flow. Every term is an energy density: pressure energy, kinetic
+energy, gravitational energy. The slogan "fast means low pressure" is
+this equation with the other terms held fixed, and it is valid only
+in that comparison: pressure in a fast jet can exceed the ambient if
+the jet is higher, deeper, or driven by a pump.
+
+## 3. The Working Applications
+
+**Torricelli's efflux.** A hole at depth $h$ in a tank drains at the
+speed of free fall from that height, $v = \sqrt{2gh}$, because the
+surface and the jet share atmospheric pressure and the energy ledger
+reduces to C2's fall.
+
+**The Venturi.** A constriction forces speed up by continuity and
+pressure down by Bernoulli: the carburettor, the flowmeter, the
+nebuliser, and the laboratory's pressure-tap vacuum all read the
+pressure drop across a throat.
+
+**The Pitot tube.** A tube facing the flow measures the stagnation
+pressure, where the stream decelerates to rest and converts
+$\tfrac{1}{2}\rho v^2$ into pressure; subtract the static pressure
+and you have the airspeed. Every aircraft carries this arithmetic on
+its nose.
+
+**Curveballs and the Magnus effect.** A spinning ball drags a boundary
+layer asymmetrically, deflecting the wake, and the reaction pushes
+the ball sideways: Newton's third law with a pressure asymmetry as
+the middleman, roughly a metre of horizontal break on a well-spun
+baseball.
+
+**Ponder (attempt the myth).** The school explanation: air over the
+curved top travels farther "in the same time," so it moves faster,
+so pressure is lower, so lift. Attempt the audit: why must the two
+air parcels meet at the trailing edge, do they, and what actually
+produces the pressure difference?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Nothing requires the parcels to reunite: wind-tunnel smoke and
+simulations show the top parcel arrives *early*, ahead of its
+underneath partner, not simultaneously. The correct account: the
+wing's shape and angle of attack turn the airflow downward, the air
+below is compressed and the air above is stretched, and the resulting
+pressure difference times the wing area is the lift, with Newton's
+third law collecting the equal downward momentum flux in the wake.
+Bernoulli connects the measured speeds to the measured pressures, but
+it is the flow turning, not a synchronised race, that sets them. The
+myth survives because it is tidy: cause, effect, and a moral about
+curves, all wrong in the middle link.
+
+</div>
+</details>
+
+**Ponder (attempt the curtain).** A hot shower pushes the curtain
+inward, and "the falling water draws air with it by Bernoulli" is the
+common story. Attempt the audit: which mechanisms compete, which one
+moves a *cold* shower's curtain, and what experiment would decide?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Three candidates compete: Bernoulli entrainment (the falling water
+drags air down and out, lowering pressure inside), the chimney effect
+(warm air inside rises and spills over the top, drawing cool air in
+at the bottom), and spray momentum (droplets fling air sideways into
+a vortex). A cold shower still moves the curtain, and the inward flow
+at ankle height persists with the top sealed, which favours the
+chimney-vortex combination over pure entrainment; the deciding
+experiment fills the room with smoke and watches the flow direction.
+The lesson is E2's lesson again: a plausible mechanism plus a real
+effect is not an established cause, and the audit is what separates
+them.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Water flows at $2\,\text{m/s}$ in a $5\,\text{cm}$ pipe that
+   narrows to $2.5\,\text{cm}$. Compute the new speed.
+2. For the same constriction, compute the pressure drop across it.
+3. Derive Torricelli's law from Bernoulli, and compute the efflux
+   speed for a hole $1\,\text{m}$ below the surface.
+4. State the four conditions Bernoulli's derivation assumes, and name
+   one flow where each fails.
+5. Trap: "a jet of fast air has low pressure, so it cannot push a
+   ping-pong ball into it." Decide what the trap ignores about driven
+   jets.
+6. A Pitot tube reads stagnation-to-static difference $500\,\text{Pa}$
+   in air ($\rho = 1.2\,\text{kg/m}^3$). Compute the airspeed.
+7. Decide why a chimney draws better when it is taller, in Bernoulli
+   language, and why the answer involves the air's density
+   difference rather than speed.
+8. Synthesise with E6 and C2: state what is conserved along a
+   streamline, what continuity adds, and why the narrowing pipe's
+   pressure drop is energy conservation wearing E6's statics as a
+   baseline.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Area ratio $4$ (diameter halved), so $v_2 = 4 \times 2 =
+8\,\text{m/s}$. **2.** $\Delta p = \tfrac{1}{2}\rho(v_2^2 - v_1^2) =
+500(64 - 4) = 30\,\text{kPa}$, three tenths of an atmosphere across a
+centimetres-scale throat: the working pressure of atomizers and
+vacuum taps. **3.** Surface and jet both at atmospheric pressure and
+surface speed negligible, so $\rho g h = \tfrac{1}{2}\rho v^2$ and
+$v = \sqrt{2gh} \approx 4.4\,\text{m/s}$ at $1\,\text{m}$: the free-fall
+result, because gravity paid the kinetic energy. **4.** Steady (fails
+in gusts and water hammer), incompressible (fails at Mach $0.3$ and
+up), inviscid (fails in the boundary layer and in pipes of any real
+length), along a streamline (fails across a curved or swirling
+flow). **5.** A driven jet's pressure is set by its *source* relative
+to ambient, not by "fast equals low": the jet's stagnation pressure
+on the ball's face exceeds ambient, which is why the ball sits in the
+jet and why it rides the edge, where the entrained air's lower
+pressure and the jet's centerline push balance. Fast and low applies
+along a streamline, not between a jet and the room. **6.** $v =
+\sqrt{2\Delta p/\rho} = \sqrt{2 \times 500/1.2} \approx 29\,
+\text{m/s} \approx 104\,\text{km/h}$, a light aircraft's approach
+speed, which is why the arithmetic is on the instrument panel.
+**7.** A taller column of warm flue gas has more buoyant pressure
+difference against the cool outside air (E6's $\rho g h$ with two
+densities), so the draft scales with height; the speed follows from
+the pressure difference, not the other way. **8.** Energy per volume
+is constant along a streamline; continuity forces where the kinetic
+share must rise; and the pressure drop that pays for it is C2's
+work-energy theorem with pressure work substituted for force times
+distance.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Venturi Tap
+
+**Problem.** A laboratory water aspirator narrows a $12\,\text{mm}$
+pipe carrying $1.5\,\text{m/s}$ to a $4\,\text{mm}$ throat. Compute the
+throat speed, the throat pressure relative to the supply line's
+$200\,\text{kPa}$ absolute, and decide whether the device can draw a
+vacuum against a vessel at $70\,\text{kPa}$.
+
+**Solution.** The area ratio is $(12/4)^2 = 9$, so the throat speed is
+$13.5\,\text{m/s}$. Bernoulli across the constriction:
+
+$$
+p_\text{throat} = p_1 + \tfrac{1}{2}\rho(v_1^2 - v_2^2) = 200{,}000
++ 500(2.25 - 182.25) \approx 200{,}000 - 90{,}000 = 110{,}000\,\text{Pa}
+$$
+
+$110\,\text{kPa}$ at the throat is above the vessel's $70\,\text{kPa}$,
+so *this* aspirator cannot draw the vessel down: flow would run
+backward. The calculation is the design tool: reaching $70\,\text{kPa}$
+needs a bigger supply pressure or a narrower throat, and the same
+arithmetic says why water aspirators top out near the vapour pressure
+of water, where the flow cavitates and the Bernoulli assumptions fail
+outright. $\blacksquare$
+
+## Common Pitfalls
+
+- **Applying "fast means low pressure" between unrelated points.** The
+  equation holds along a streamline with a constant; comparing a jet
+  to the room needs care about what the constant is.
+- **Teaching lift by equal transit time.** The parcels do not reunite;
+  lift comes from flow turning and the resulting pressure difference,
+  with Bernoulli relating speeds to pressures, not causing them.
+- **Forgetting viscosity entirely.** Prandtl's boundary layer is where
+  drag and separation live; Bernoulli's inviscid flow would have no
+  drag at all, the paradox that motivated the boundary layer's
+  discovery.
+- **Using Bernoulli across shocks, pumps, or turbulence.** Each adds
+  or removes mechanical energy; the constant resets, and the equation
+  must be reapplied with the new source accounted.
+
+## Cross-References
+
+- **[E6: Fluids at Rest](/course/e6-fluids-at-rest/)**: the static
+  pressure this equation reduces to when $v = 0$.
+- **[C2: Work and Energy](/course/c2-work-and-energy/)**: the ledger
+  Bernoulli is, written per unit volume.
+- **[E8: The Doppler Effect](/course/e8-the-doppler-effect/)**: what
+  relative motion does to waves carried by such flows.
+- **[Stage F: Heat](/hub/)**: where compressibility, entropy, and the
+  gas dynamics beyond Mach $0.3$ belong.
+
+---
+
+## E8 The Doppler Effect
+URL: https://physics.wyattau.com/course/e8-the-doppler-effect/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage E", "url": "https://physics.wyattau.com/course/"},
+    {"name": "E8: The Doppler Effect", "url": "https://physics.wyattau.com/course/e8-the-doppler-effect/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: why does an ambulance's siren drop
+in pitch as it passes? Does a moving observer hear the same shift as a
+moving source at the same speed? What does a galaxy's redshift mean?
+Failure to answer is the signal to read closely.
+
+**The Defect.** The Doppler effect is taught as two formulas with a
+sign convention to memorise, $f' = f(v \pm v_o)/v$ and $f' =
+fv/(v \mp v_s)$, and the signs are exactly the part students cannot
+reconstruct. The physical asymmetry between the two cases is skipped: a
+moving source physically changes the wavelength in the medium, cramming
+crests ahead of it and stretching them behind, while a moving observer
+changes only the rate at which crests are intercepted. Missing that,
+the effect reads as a trick of relative velocity, which it is not: the
+two formulas agree only to first order in the speeds, and for light,
+where no medium exists, the whole rule changes and relativity takes
+over. The second defect is passive: the effect is taught as sound's
+curiosity, when the same arithmetic is the ruler that measured the
+expanding universe.
+
+**The One-Line Reveal.** Observed frequency is emitted frequency
+corrected by whatever changes the crest-counting rate: a source
+moving toward you shortens the wavelength it leaves behind in your
+direction, an observer moving toward the source shortens the
+wavelength they swim through, and for light no medium exists, so the
+shift is time dilation plus the changing distance.
+
+**History.** Christian Doppler presented the effect in 1842, in
+*Über das farbige Licht der Doppelsterne*, arguing that a binary
+star's colour should shift with its motion toward or away from us;
+the proposal was received as speculation about whether stars could
+even be "seen moving." The acoustic version was tested in 1845 by
+Christophorus Buys Ballot, who put trumpeters on an open railway
+carriage near Utrecht and had observers with trained ears report the
+pitch as the train passed: the shift measured, the formulas checked,
+the effect promoted from paper to platform. Hippolyte Fizeau extended
+the law to light in 1848 (the reason French literature says
+"Doppler-Fizeau"), and in the twentieth century the redshift became
+cosmology's central datum: Vesto Slipher's 1912 galaxy shifts, Edwin
+Hubble's 1929 velocity-distance relation, and the cosmic microwave
+background's dipole, Earth's motion measured as a $0.1\%$ sky
+asymmetry.
+
+## 1. The Moving Source: Wavelength, Changed
+
+A source emitting frequency $f$ and moving at $v_s$ toward an
+observer emits one crest every $T = 1/f$, but it advances $v_s T$
+between crests, so crests ahead are crowded into
+
+$$
+\lambda' = \frac{v - v_s}{f}
+$$
+
+and the observer, stationary in the medium, receives
+
+$$
+f' = \frac{v}{\lambda'} = f\,\frac{v}{v - v_s}
+$$
+
+toward the source, and $v/(v + v_s)$ away from it. Approaching raises
+the pitch, receding lowers it, and the change is continuous through
+the pass: the crossing is where the wavelength in your direction
+flips from shortened to stretched, and the siren's drop is the
+instant of that flip.
+
+## 2. The Moving Observer: Crests, Counted Faster
+
+A source at rest leaves wavelength $\lambda = v/f$ untouched. An
+observer running toward it at $v_o$ sweeps crests at $v + v_o$ per
+second:
+
+$$
+f' = \frac{v + v_o}{\lambda} = f\,\frac{v + v_o}{v}
+$$
+
+and $f(v - v_o)/v$ running away. To first order in the speeds the two
+cases agree, which is why the ambulance works in both descriptions;
+they differ at second order, $f' \approx f(1 + u/v + u^2/v^2 + \cdots)$
+for the source versus $f' \approx f(1 + u/v)$ for the observer, and
+the difference is measurable: sound's shift is asymmetric because the
+medium defines a preferred frame, and the wind can restore symmetry
+by carrying the crests.
+
+## 3. Light: No Medium, Relativity's Rule
+
+Light's Doppler shift cannot be described as motion through a medium,
+because no rest frame for light exists. The relativistic result for a
+source receding at speed $u$:
+
+$$
+1 + z = \sqrt{\frac{1 + u/c}{1 - u/c}}
+$$
+
+combining the changing distance with time dilation: a moving clock
+runs slow, so the moving source emits at a slower rate as measured in
+the observer's frame, deepening the recession shift. Galaxies'
+redshifts are this shift measured in spectra, and Hubble's 1929
+finding that redshift grows with distance is the expansion of space
+stated as an observation. The cosmic microwave background's dipole
+shift, hotter by a part in a thousand in the direction of Earth's
+motion, is the same formula applied to the universe's oldest light.
+
+**Ponder (attempt the asymmetry).** A $600\,\text{Hz}$ source moves at
+$34.3\,\text{m/s}$ (a tenth of sound's speed) toward a listener, and
+then the listener moves at $34.3\,\text{m/s}$ toward the source.
+Attempt both shifts, compare, and explain why they differ and which
+one the wind can undo.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Moving source: $f' = 600 \times 343/(343 - 34.3) \approx
+666.7\,\text{Hz}$. Moving observer: $f' = 600(343 + 34.3)/343 \approx
+660\,\text{Hz}$. The source's motion changed the wavelength physically:
+crests are bunched in the medium, so any observer ahead reads the
+bunched value; the observer's motion changed only their own crest
+rate, leaving the medium's wavelength at $343/600$ metres. A wind
+blowing from source to listener at $34.3\,\text{m/s}$ carries the
+crests, cancelling the observer's motion exactly (both at rest in the
+air) while barely touching the source's bunching: the asymmetry is
+the medium's fingerprint, and it is why acoustics has a preferred
+frame and light does not.
+
+</div>
+</details>
+
+**Ponder (attempt the redshift's meaning).** A galaxy's spectral lines
+arrive at $z = 0.1$, ten per cent long. Attempt to interpret this
+twice: once as the galaxy speeding away through space, once as space
+itself stretching the wavelength in transit, and decide what
+distinguishes the readings.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Through-space motion gives the same first-order shift as stretching
+space, so the local measurement alone cannot separate them; the
+distinguishing test is the distance-redshift relation and the
+microwave background: in an expanding universe every photon stretches
+by the factor by which the universe grew while it travelled, and the
+redshift-distance relation that Hubble measured matches that
+interpretation across billions of years. The cosmological redshift is
+closer to "the light stretched in transit" than "the galaxy ran
+away," though at nearby distances the two descriptions are the same
+arithmetic in different costumes.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. A $1200\,\text{Hz}$ siren moves at $30\,\text{m/s}$. Compute the
+   frequency heard approaching and receding, and the pitch jump at
+   the pass.
+2. Derive the moving-source formula from wavefront spacing, and state
+   why the source's speed cannot exceed the wave speed without the
+   formula failing.
+3. An observer at $20\,\text{m/s}$ approaches a stationary
+   $500\,\text{Hz}$ horn. Compute the heard frequency, and compare
+   with the same relative motion but source-driven.
+4. Compute the relativistic redshift for $u = 0.1c$, and compare with
+   the sound-like first-order guess.
+5. Trap: "the siren's frequency changes when the ambulance passes."
+   Decide what changes and what does not, at the source.
+6. Radar at $10.5\,\text{GHz}$ reflects from a car approaching at
+   $30\,\text{m/s}$. Compute the beat between transmitted and
+   received waves, and decide why the gun needs gigahertz carriers.
+7. A galaxy's $z = 1$: its lines arrive at double their emitted
+   wavelength. Compute the recession speed under the simple
+   interpretation, and state what the relativistic formula gives.
+8. Synthesise with E4: a stationary siren and its receding echo beat
+   against each other. Compute the beat rate for a wall receding at
+   $5\,\text{m/s}$ from a $400\,\text{Hz}$ source, and identify the
+   setup as an interference measurement of speed.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Approaching: $1200 \times 343/313 \approx 1315\,\text{Hz}$;
+receding: $1200 \times 343/373 \approx 1103\,\text{Hz}$; the jump is
+about $212\,\text{Hz}$, a major third's worth, heard as the siren's
+characteristic drop. **2.** Crests ahead bunch into
+$\lambda' = (v - v_s)/f$, so $f' = fv/(v - v_s)$; as $v_s \to v$ the
+denominator vanishes because the source keeps pace with its own
+wavefronts: no finite frequency, the sonic shock. **3.** Observer:
+$500(343+20)/343 \approx 529\,\text{Hz}$; source at $20\,\text{m/s}$:
+$500 \times 343/323 \approx 531\,\text{Hz}$. Same to first order,
+differing by the second-order term. **4.** $1 + z =
+\sqrt{1.1/0.9} = \sqrt{1.222} \approx 1.1056$, so $z \approx
+10.6\%$; the naive $u/c = 10\%$ is close, with the extra half per
+cent from time dilation, which is why precision cosmology needs the
+relativistic formula at even modest speeds. **5.** The source emits
+$1200\,\text{Hz}$ throughout; what changes is the wavelength in the
+listener's direction, flipping from bunched to stretched at the
+pass. "The siren changes" is a bookkeeping error at the source and a
+real effect in the medium. **6.** Doppler beat $\Delta f \approx
+2fv/c = 2 \times 10.5\times10^9 \times 30/(3\times10^8) \approx
+2100\,\text{Hz}$, an audible tone whose count gives the speed
+directly; the carrier must be fast so that $2fv/c$ lands in a range
+electronics can count and out of the clutter's low frequencies.
+**7.** $z = 1$ under the naive reading gives $u = c$, which the
+relativistic formula forbids; the correct formula inverts to
+$u/c = (z^2 + 2z)/(z^2 + 2z + 2) = 3/6 = 0.5$: half light speed,
+recycling length, not the emitter's velocity alone. **8.** The echo
+of a wall receding at $u$ is Doppler-shifted twice:
+$f_\text{echo} = f(v - u)/(v + u)$; at $u = 5$: $400 \times
+338/348 \approx 388.5\,\text{Hz}$, so source and echo beat at about
+$11.5\,\text{Hz}$. Radar, ultrasound, and laser velocimetry are all
+this setup, interference turning a velocity into a countable beat.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Passing Train
+
+**Problem.** A train's horn sounds $370\,\text{Hz}$ (the standard
+European locomotive tone) while the train approaches at
+$100\,\text{km/h}$ and passes a stationary listener. Compute the
+approach and recede frequencies, and the moment the listener hears
+"true pitch."
+
+**Solution.** $100\,\text{km/h} = 27.8\,\text{m/s}$. Approaching:
+
+$$
+f' = 370 \times \frac{343}{343 - 27.8} = 370 \times 1.088
+\approx 403\,\text{Hz}
+$$
+
+Receding:
+
+$$
+f' = 370 \times \frac{343}{343 + 27.8} = 370 \times 0.925
+\approx 342\,\text{Hz}
+$$
+
+a swing of $61\,\text{Hz}$, over a fifth of the tone's value, heard as
+the horn's slide. The emitted $370\,\text{Hz}$ is heard at the
+instant of closest approach, when the source's velocity is
+perpendicular to the listener's line of sight: the radial component,
+which is all the Doppler shift ever sees, is zero there. Police
+radar, medical ultrasound, and every radial-velocity measurement in
+astronomy inherit the same geometry: the shift measures the motion
+*along the line of sight*, and nothing else. $\blacksquare$
+
+## Common Pitfalls
+
+- **Sign errors from memorised formulas.** Reconstruct from the
+  physics: a source moving toward you bunches crests (shorter
+  wavelength, higher pitch); a source receding stretches them; an
+  observer approaching counts faster.
+- **Attributing the shift to the source.** The source emits a fixed
+  frequency; the shift lives in the wavelength between crests and in
+  the observer's counting rate.
+- **Assuming source and observer shifts are identical.** They agree
+  only to first order; the difference is the medium's preferred
+  frame, and for light the whole structure changes to relativity's
+  formula.
+- **Reading redshift as "the star is red."** Redshift is the
+  stretching of spectral lines, measured against known lines, and it
+  says nothing about the star's surface temperature, which shows up
+  in the continuum's shape.
+
+## Cross-References
+
+- **[E3: Waves](/course/e3-waves/)**: the crests whose spacing the
+  effect changes.
+- **[E4: Superposition and Music](/course/e4-superposition-and-music/)**:
+  the beats that turn a shift into a countable tone.
+- **[Stage G: Light](/hub/)**: the spectra whose lines the cosmic
+  redshift stretches.
+- **[Stage J: Special Relativity](/hub/)**: the time dilation that
+  deepens light's shift beyond sound's.
 
 ## Diagnostics
 

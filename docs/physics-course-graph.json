@@ -256,7 +256,7 @@
       "id": "E1",
       "stage": "E",
       "title": "Oscillators: the harmonic model and its limits",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "C3",
         "B2"
@@ -266,7 +266,7 @@
       "id": "E2",
       "stage": "E",
       "title": "Damping and forcing: resonance",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "E1"
       ]
@@ -275,7 +275,7 @@
       "id": "E3",
       "stage": "E",
       "title": "Waves: the travelling disturbance",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "E1"
       ]
@@ -284,7 +284,7 @@
       "id": "E4",
       "stage": "E",
       "title": "Superposition, standing waves, and music",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "E3"
       ]
@@ -293,7 +293,7 @@
       "id": "E5",
       "stage": "E",
       "title": "The wave equation, derived",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "E3"
       ]
@@ -302,19 +302,19 @@
       "id": "E6",
       "stage": "E",
       "title": "Fluids at rest: pressure and buoyancy",
-      "status": "queued"
+      "status": "written"
     },
     {
       "id": "E7",
       "stage": "E",
       "title": "Fluids in motion: Bernoulli and flow",
-      "status": "queued"
+      "status": "written"
     },
     {
       "id": "E8",
       "stage": "E",
       "title": "The Doppler effect",
-      "status": "queued"
+      "status": "written"
     },
     {
       "id": "F1",
