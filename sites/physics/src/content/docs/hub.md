@@ -76,7 +76,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-40 written so far: chapters ship stage by stage, each with full
+47 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -147,13 +147,13 @@ reference notes you can read today.
 
 **Stage H — Magnetism and Maxwell's Synthesis** (7 chapters, currents, induction, and Maxwell's four equations: light itself derived)
 
-- Current and the magnetic interaction — *queued*
-- Ampere's law and magnetic fields — *queued*
-- Faraday's induction: changing fields make fields — *queued*
-- Maxwell's displacement current: the synthesis — *queued*
-- Light as an electromagnetic wave — *queued*
-- DC circuits: Kirchhoff's laws — *queued*
-- AC circuits and resonance — *queued*
+- Current and the magnetic interaction — *written*
+- Ampere's law and magnetic fields — *written*
+- Faraday's induction: changing fields make fields — *written*
+- Maxwell's displacement current: the synthesis — *written*
+- Light as an electromagnetic wave — *written*
+- DC circuits: Kirchhoff's laws — *written*
+- AC circuits and resonance — *written*
 
 **Stage I — Optics** (5 chapters, interference and diffraction: the wave theory's victory over rays)
 

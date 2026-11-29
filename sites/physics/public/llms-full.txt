@@ -40249,7 +40249,7 @@ The staged course is a guided path from measurement to the research
 frontier, designed to be read in order after
 **[Before You Begin](/before-you-begin/)**. It is planned as
 78 chapters across 15 dependency stages, with
-40 written so far: chapters ship stage by stage, each with full
+47 written so far: chapters ship stage by stage, each with full
 derivations, guided-discovery ponders, anchored history, and QC ladders
 under the same pedagogy standard as the
 [mathematics course](https://mathematics.wyattau.com/hub/). Until a stage
@@ -40320,13 +40320,13 @@ reference notes you can read today.
 
 **Stage H — Magnetism and Maxwell's Synthesis** (7 chapters, currents, induction, and Maxwell's four equations: light itself derived)
 
-- Current and the magnetic interaction — *queued*
-- Ampere's law and magnetic fields — *queued*
-- Faraday's induction: changing fields make fields — *queued*
-- Maxwell's displacement current: the synthesis — *queued*
-- Light as an electromagnetic wave — *queued*
-- DC circuits: Kirchhoff's laws — *queued*
-- AC circuits and resonance — *queued*
+- Current and the magnetic interaction — *written*
+- Ampere's law and magnetic fields — *written*
+- Faraday's induction: changing fields make fields — *written*
+- Maxwell's displacement current: the synthesis — *written*
+- Light as an electromagnetic wave — *written*
+- DC circuits: Kirchhoff's laws — *written*
+- AC circuits and resonance — *written*
 
 **Stage I — Optics** (5 chapters, interference and diffraction: the wave theory's victory over rays)
 
@@ -54399,6 +54399,1896 @@ the failure point. $\blacksquare$
   bookkeeping this component implements.
 - **[Stage H: Magnetism and Maxwell](/hub/)**: the displacement
   current and the wave that carries this energy density away.
+
+---
+
+## H1 Current And Magnetism
+URL: https://physics.wyattau.com/course/h1-current-and-magnetism/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage H", "url": "https://physics.wyattau.com/course/"},
+    {"name": "H1: Current and Magnetism", "url": "https://physics.wyattau.com/course/h1-current-and-magnetism/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what does a current do to a
+nearby compass needle? How fast do electrons actually drift in a
+wire? Can the magnetic force do work on a moving charge? Failure to
+answer is the signal to read closely.
+
+**The Defect.** Current is taught as "electrons flowing," which packs
+two defects into one phrase. Electrons drift at about a millimetre
+per second, while lights turn on at light speed: the *signal* and the
+*carriers* move at different speeds, and confusing them makes
+electricity look impossible. And magnetism is introduced as a
+separate subject with its own poles, when the discovery that founded
+it is an *electric* fact: current makes magnetism. The compass needle
+had sat next to current-carrying wires in dozens of laboratories
+before anyone looked down.
+
+**The One-Line Reveal.** A current is slow drift of charge with fast
+propagation of the field; it wraps a magnetic field in circles around
+itself, and that field pushes on other moving charges sideways, never
+along their motion.
+
+**History.** Hans Christian Ørsted noticed the deflection in April
+1820, during a private lecture demonstration, with the compass
+lying on the bench beside a current-carrying wire: the needle swung,
+he investigated systematically, and published in July in a Latin
+pamphlet that electrified Europe's physics community. The discovery
+had waited twenty years after Volta's battery, because everyone
+sought electric effects *along* the wire while the magnetic effect
+circles *perpendicular* to it: the one direction nobody's compass
+had pointed. André-Marie Ampère, hearing of it in September 1820,
+within a week had found that parallel currents attract and
+antiparallel ones repel, and produced the mathematics (1827's
+*Mémoire sur la théorie mathématique des phénomènes
+électrodynamiques*) that made "electrodynamics" a science. François
+Arago magnetized iron nails in the same year: the electromagnet's
+birth.
+
+## 1. Current, Drift, and Signal Speed
+
+Current is charge flow rate:
+
+$$
+I = \frac{dq}{dt} = nqA v_d
+$$
+
+with $n$ the mobile charge density, $A$ the wire's cross-section, and
+$v_d$ the drift velocity. For copper ($n \approx 8.5\times10^{28}\,
+\text{m}^{-3}$) carrying $10\,\text{A}$ in a $1\,\text{mm}^2$ wire:
+
+$$
+v_d = \frac{I}{nqA} \approx \frac{10}{8.5\times10^{28} \times
+1.602\times10^{-19} \times 10^{-6}} \approx 0.7\,\text{mm/s}
+$$
+
+slower than a snail. The bulb still lights instantly because the
+electric field propagates through the wire's metal at near light
+speed, setting *every* electron in the circuit drifting at once, like
+water already filling a pipe: turn the valve and pressure arrives
+everywhere immediately while the water crawls. Electrons' random
+thermal speeds (about $10^6\,\text{m/s}$, F3's distribution) dwarf
+the drift; current is a tiny bias added to chaos.
+
+## 2. The Magnetic Force: Sideways, Always
+
+A charge moving with velocity $\mathbf{v}$ in a magnetic field
+$\mathbf{B}$ feels
+
+$$
+\mathbf{F} = q\,\mathbf{v} \times \mathbf{B}
+$$
+
+perpendicular to both velocity and field, with magnitude $qvB\sin
+\theta$. Three consequences follow. A stationary charge feels
+nothing; motion along the field feels nothing; and because the force
+is always perpendicular to the velocity, **magnetic forces do no
+work**: they steer, they never speed up. Charged particles in
+uniform fields run in circles (cyclotron motion) or helixes, the
+principle of every particle accelerator's bending magnets and every
+old television's beam steering. Between two parallel currents the
+sideways force appears as
+
+$$
+\frac{F}{L} = \frac{\mu_0 I_1 I_2}{2\pi d}
+$$
+
+attractive for parallel, repulsive for antiparallel, and this exact
+formula defined the ampere for decades: the current that makes one
+newton per metre in wires a metre apart, $2\times10^{-7}\,\text{N/m}
+= \mu_0/2\pi$.
+
+**Ponder (attempt the accident).** Attempt to explain why the
+electric-magnetic connection hid for twenty years after Volta's
+battery: where did every investigator's compass point, and why did
+Ørsted's geometry catch what theirs missed?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Investigators placed compasses *alongside* wires expecting a
+magnetic pull toward or away from the current, mimicking a bar
+magnet's two-pole geometry: along that line, the circular field's
+force is perpendicular to the needle's pivot or averages to
+nothing. Ørsted's needle lay *under* a wire crossing it at right
+angles, the one orientation where the circumferential field pushes
+the needle sideways, and it visibly swung. The field's circular
+symmetry, with no pole facing you, defeated every two-pole
+expectation. The lesson is A1's: an experiment can sit on your bench
+for twenty years and the discovery waits on the geometry of your
+attention, not on the apparatus.
+
+</div>
+</details>
+
+**Ponder (attempt the drift).** Attempt to reconcile a
+millimetre-per-second drift with an instant bulb: what travels when
+the switch closes, and what do the electrons do? Then attempt the
+same question for AC household wiring, where the drift reverses
+$50$ or $60$ times a second.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Closing the switch propagates the electric field through the
+conductor at a speed set by the medium (about $0.6$ to $0.9c$ in
+wire), and electrons everywhere in the loop begin drifting
+simultaneously: the pipe is full, and pressure, not water, arrives
+first. In AC wiring the electrons never travel anywhere: the drift
+oscillates over less than a micrometre, reversing twice per cycle,
+and the *energy* is carried by the electromagnetic field around the
+wires, not by passengers crawling through the copper. The bulb
+burns steadily because energy flows continuously even though its
+carriers merely wiggle.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the drift velocity for $5\,\text{A}$ in a $2\,\text{mm}^2$
+   copper wire, and the electron's thermal speed for comparison.
+2. State the three conditions that make the magnetic force zero, and
+   the angle that maximises it.
+3. Compute the force per metre between two parallel $10\,\text{A}$
+   wires $5\,\text{mm}$ apart, and state the direction rule.
+4. Derive why magnetic forces do no work, from $dW = \mathbf{F}\cdot
+   d\mathbf{s}$ and the cross product's geometry.
+5. Trap: "electricity travels at light speed because electrons move
+   that fast in wires." Decide the two speeds being confused.
+6. An electron moves perpendicular to a $0.5\,\text{T}$ field at
+   $2\times10^6\,\text{m/s}$. Compute the force and the circle's
+   radius.
+7. Decide why motors need coils with hundreds of turns rather than
+   single straight wires, from the force formula's size.
+8. Synthesise with G2 and C5: state what the magnetic force shares
+   with Coulomb's (and what it lacks), and why a charged particle's
+   circular motion conserves kinetic energy the way the skater's
+   spin did.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $v_d = 5/(8.5\times10^{28} \times 1.602\times10^{-19} \times
+2\times10^{-6}) \approx 1.8\times10^{-4}\,\text{m/s}$, a fifth of a
+millimetre per second, against thermal speeds near $10^6\,\text{m/s}$:
+the drift is a rounding error on chaos. **2.** Zero when the charge
+is still ($v = 0$), when it moves along the field ($\theta = 0$), or
+when the field itself is zero; maximum at $\theta = 90^\circ$.
+**3.** $F/L = 2\times10^{-7} \times 100/0.005 = 4\times10^{-3}\,
+\text{N/m}$, attractive for parallel currents: a whisper, which is
+why motors multiply with hundreds of turns and iron cores.
+**4.** The force is perpendicular to $\mathbf{v}$, and $d\mathbf{s} =
+\mathbf{v}\,dt$ lies along the velocity, so $\mathbf{F}\cdot
+d\mathbf{s} = 0$ identically: no work, only steering, and kinetic
+energy is conserved. **5.** The signal (field propagation, about
+$0.6c$-$0.9c$) versus the carriers (drift, millimetres per second):
+the bulb responds to the signal, and the electrons supply a slow,
+already-flowing medium. **6.** $F = qvB = 1.602\times10^{-19}
+\times 2\times10^6 \times 0.5 \approx 1.6\times10^{-13}\,\text{N}$;
+radius $r = m_ev/(qB) = 9.11\times10^{-31} \times 2\times10^6/
+(1.602\times10^{-19} \times 0.5) \approx 2.3\times10^{-5}\,\text{m}$,
+a coin-sized orbit. **7.** Force per metre is $2\times10^{-7}
+I^2/d$, millinewtons at best; $N$ turns multiplies the force by
+$N$, and an iron core multiplies the field by thousands: engineering
+ladders built on a weak law. **8.** Both are pairwise forces
+obeying the third law (Ampère's wire-wire force is equal and
+opposite), but the magnetic force lacks any pull along the motion:
+it conserves kinetic energy, as C5's skater conserved $L$, steering
+without spending.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Grinding Orbit
+
+**Problem.** An electron enters a $2.0\,\text{mT}$ field
+perpendicular to its motion at $1.0\times10^7\,\text{m/s}$. Compute
+the orbit's radius, the time per revolution, and decide whether the
+field changes the electron's energy.
+
+**Solution.** The perpendicular magnetic force is the centripetal
+force (B5 again, now with magnetism as the supplier):
+
+$$
+r = \frac{m_ev}{qB} = \frac{9.11\times10^{-31} \times 10^7}
+{1.602\times10^{-19} \times 2.0\times10^{-3}} \approx 2.8\,\text{cm}
+$$
+
+The period is circumference over speed:
+
+$$
+T = \frac{2\pi r}{v} = \frac{2\pi \times 0.028}{10^7} \approx
+1.8\times10^{-8}\,\text{s}
+$$
+
+about $56$ million revolutions per second, the "cyclotron
+frequency," which depends on $B$ and the charge-to-mass ratio alone
+and not on speed: the property that let cyclotrons accelerate
+particles with a fixed-frequency field. The electron's energy is
+unchanged throughout, because the force does no work: the field is
+a perfectly friction-free steering wheel, bending the path
+$2.8\,\text{cm}$ at a time without spending a joule, which is why
+storage rings hold particles for hours at constant energy.
+$\blacksquare$
+
+## Common Pitfalls
+
+- **Confusing drift with signal speed.** Electrons crawl; fields
+  propagate near light speed; the bulb lights on the signal, and no
+  electron crosses the room in your lifetime.
+- **Expecting the magnetic force to push along the motion.** It is
+  always perpendicular: it steers and deflects, never drives, and
+  any "magnet accelerates the particle" claim is work the magnetic
+  force cannot do.
+- **Drawing the field as pointing toward or away from a wire.** The
+  field of a straight current is circular, with the wire at its
+  centre: the geometry Ørsted's bench hid.
+- **Forgetting the vector in $\mathbf{v} \times \mathbf{B}$.** Only
+  the perpendicular component of velocity counts, at $\sin\theta$;
+  motion along the field is free.
+
+## Cross-References
+
+- **[G2: Coulomb's Law](/course/g2-coulombs-law/)**: the electric
+  half of the force on a moving charge.
+- **[C5: Angular Momentum](/course/c5-angular-momentum-conservation/)**:
+  the spin-like conservation in cyclotron orbits.
+- **[F3: Kinetic Theory](/course/f3-kinetic-theory/)**: the thermal
+  chaos the drift bias rides on.
+- **[H2: Ampère's Law](/course/h2-amperes-law/)**: the circular field,
+  counted.
+
+---
+
+## H2 Amperes Law
+URL: https://physics.wyattau.com/course/h2-amperes-law/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage H", "url": "https://physics.wyattau.com/course/"},
+    {"name": "H2: Ampere's Law", "url": "https://physics.wyattau.com/course/h2-amperes-law/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what does the magnetic field
+around a straight wire look like? Do magnetic field lines ever end?
+What does iron do to a solenoid's field? Failure to answer is the
+signal to read closely.
+
+**The Defect.** Magnetic fields are taught with rule-of-thumb hand
+gestures ("right-hand rule") and no counting law, so the student
+cannot compute a field, cannot say why the solenoid concentrates it,
+and inherits the wrong topology: magnetic "poles" suggest field lines
+that begin and end, when every line in nature closes on itself. The
+second defect is the missing odd-one-out: of Maxwell's four laws,
+only the magnetic one has no source term in its divergence, because
+no magnetic charge has ever been found, a fifty-decade experimental
+failure that is itself one of physics' most precise results.
+
+**The One-Line Reveal.** The line integral of $\mathbf{B}$ around any
+closed loop equals $\mu_0$ times the current pierced by the loop,
+$\oint \mathbf{B}\cdot d\mathbf{l} = \mu_0 I_\text{encl}$: currents
+create circulating fields, field lines close, and no monopole exists
+to end them.
+
+**History.** Jean-Baptiste Biot and Félix Savart measured the field's
+dependence on distance within weeks of Ørsted's 1820 announcement,
+and their law gives the field of any wire shape by integration.
+Ampère's own contribution, the line integral now bearing his name,
+arrived through his 1825-1827 electrodynamics papers, built on
+curl-free mathematics before the curl existed. The electromagnet
+escalated fast: William Sturgeon's 1825 horseshoe lifted a few
+kilograms; Joseph Henry's Yale-era designs, insulated with silk from
+his wife's petticoats by legend, lifted over a tonne by 1831 and
+powered the first telegraph demonstrations. The monopole question
+stays open by failure: every search, from magnetized cosmic dust to
+superconducting loops monitoring Paul Dirac's 1931 quantum argument
+(that a single monopole would explain charge quantization), has
+returned zero candidates, and the divergence-free condition remains
+the best-tested "never" in the equation set, a nine-decade streak of
+finding nothing.
+
+## 1. The Law and Its Canonical Fields
+
+$$
+\oint \mathbf{B}\cdot d\mathbf{l} = \mu_0 I_\text{encl}, \qquad
+\mu_0 = 4\pi\times10^{-7}\,\text{T}\,\text{m/A}
+$$
+
+Gauss's law's magnetic sibling, with a line integral in place of a
+surface one. Symmetry again decides what it can solve:
+
+**Straight wire.** A circle of radius $r$ centred on the wire sees
+constant $B$ tangential to the circle: $B(2\pi r) = \mu_0 I$, so
+
+$$
+B = \frac{\mu_0 I}{2\pi r}
+$$
+
+the circular field Ørsted's needle found, falling as $1/r$.
+
+**Solenoid.** A rectangle threading the solenoid with one side
+inside: only that side contributes, and the enclosed current is
+$nLI$ for turn density $n$:
+
+$$
+B = \mu_0 n I
+$$
+
+uniform inside, independent of position, zero outside an ideal
+solenoid: the standard field of laboratories and MRI scanners.
+
+**Toroid.** Entirely enclosed field, nothing outside, the geometry
+of transformer cores and tokamaks.
+
+## 2. Closed Lines, No Monopoles, and the Iron Multiplier
+
+Magnetic field lines never end: cutting a magnet in half produces
+two magnets, not isolated poles, all the way down to the single
+electron, whose magnetic moment is a quantum loop, not a tiny bar.
+The formal statement, $\nabla\cdot\mathbf{B} = 0$, is the only
+source-free law in the Maxwell set, and it means there is no
+magnetic charge for field lines to start or stop on. Iron multiplies
+fields because its electrons' spins act as built-in current loops:
+aligned domains add their fields to the coil's, a factor of
+thousands, which is why a $5\,\text{A}$ solenoid with an iron core
+matches what an air-core coil needs thousands of amperes to reach.
+The domain alignment is Stage N's subject; the engineering is this
+chapter's.
+
+**Ponder (attempt the odd one out).** Maxwell's four laws: electric
+fields begin and end on charge; magnetic fields begin and end on
+nothing; changing electric fields make magnetic ones; changing
+magnetic fields make electric ones. Attempt to see what a monopole
+would do to each law, and why Dirac thought finding one would
+explain why charge comes in units of $e$.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+A monopole would give $\nabla\cdot\mathbf{B}$ a source term, magnetic
+field lines ending on "north charge," and would add a magnetic
+current to Faraday's induction law, making the equation set
+beautifully symmetric between electricity and magnetism. Dirac's
+1931 argument: quantum mechanics requires the product of any
+electric charge and any magnetic charge to be quantized in units of
+a fixed constant, so the mere existence of one monopole anywhere in
+the universe would force all electric charge into integer multiples,
+explaining G1's mysterious granularity. The searches (1970s-80s
+superconducting loops, cosmic-ray detectors, moon dust assays) found
+nothing, and the symmetry remains the theory's one unfinished rhyme.
+
+</div>
+</details>
+
+**Ponder (attempt the multiplier).** A $5\,\text{A}$ coil on air
+makes $6\,\text{mT}$; the same coil on an iron core makes several
+tesla. Attempt to explain the thousandfold jump without new physics,
+using only current loops, and decide what happens to the domains
+when the external field is removed.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Iron's unpaired electrons are current loops (spin magnetic moments);
+in unmagnetized iron they live in domains, each internally aligned,
+randomly oriented overall. The coil's modest field turns domains
+toward alignment, and each aligned loop adds its field: the coil
+merely organizes an army that was already there, a thousandfold
+amplification with no new physics. Remove the external field and
+soft iron's domains randomize (the electromagnet switches off,
+which makes it useful), while hard iron's domains stay stuck
+(permanent magnets), the difference being crystal anisotropy, Stage
+N's door.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute $B$ at $5\,\text{cm}$ from a wire carrying $20\,\text{A}$,
+   and compare with Earth's $50\,\mu\text{T}$.
+2. Derive the solenoid field from Ampère's law, and compute $B$ for
+   $n = 1000\,\text{m}^{-1}$ at $5\,\text{A}$.
+3. An MRI solenoid needs $1.5\,\text{T}$ with $n = 20{,}000\,\text{m}^{-1}$.
+   Compute the current, and decide why the wire is superconducting.
+4. State what the Biot-Savart law provides that Ampère's law does
+   not, and when each is the right tool.
+5. Trap: "magnetic field lines start at the north pole and end at
+   the south pole." Decide the error and the correct topology.
+6. A toroid has $500$ turns, mean radius $10\,\text{cm}$, current
+   $2\,\text{A}$. Compute the interior field and the exterior field.
+7. Decide why cutting a bar magnet in half never isolates a pole,
+   from the electron-loop picture, and what the smallest "magnet"
+   is.
+8. Synthesise with G3 and H1: state what Ampère's law and Gauss's
+   law share as counting tools, and what the circular-field geometry
+   of H1 explains about Ørsted's needle.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $B = 4\pi\times10^{-7} \times 20/(2\pi \times 0.05) =
+2\times10^{-7} \times 20/0.05 = 8\times10^{-5}\,\text{T} = 80\,
+\mu\text{T}$, about $1.6$ times Earth's field: a desk lamp's wire
+out-magnets the planet, which is why the demonstration works and why
+compasses on ships needed correction. **2.** Rectangle: only the
+interior side contributes, $BL = \mu_0 nLI$, giving $B = \mu_0 nI =
+4\pi\times10^{-7} \times 1000 \times 5 \approx 6.3\,\text{mT}$.
+**3.** $I = B/(\mu_0 n) = 1.5/(4\pi\times10^{-7} \times 2\times10^4)
+\approx 60\,\text{A}$; normal wire would cook itself at those
+amperes in a coil that stays cold, so the coil is superconducting:
+zero resistance, the current runs for years without a joule lost.
+**4.** Biot-Savart integrates the contribution of every wire
+element, solving arbitrary shapes; Ampère's law counts pierced
+current through a symmetry-chosen loop. Use Ampère for symmetric
+cases (wires, solenoids, toroids) and Biot-Savart when the geometry
+defeats symmetry. **5.** Lines never start or end: they close
+through the magnet's interior, and a "north pole" is where lines
+emerge, not where they begin. Cut a magnet and each half has both
+poles with closed loops inside. **6.** Interior: $B = \mu_0 NI/(2\pi
+r) = 4\pi\times10^{-7} \times 500 \times 2/(2\pi \times 0.1) =
+2\times10^{-3}\,\text{T} = 2\,\text{mT}$; exterior: zero, every loop
+pierces $N$ currents one way and none the other, the self-shielding
+geometry. **7.** Each electron's spin is a closed current loop, the
+atom a bundle of loops, the domain a stack of them: no arrangement
+of loops has an unclosed line, so no piece of magnet, however small,
+has a lone pole. The smallest magnet is the electron's spin, and
+Stage L will meet its quantum rules. **8.** Both laws equate an
+integral over a chosen surface or loop to the source enclosed, both
+need symmetry to yield explicit fields, and both re-derive point
+laws (Coulomb, Biot-Savart) in three lines; the circular geometry
+is why Ørsted's needle swung sideways under the wire rather than
+being pulled toward it, the geometry every predecessor missed.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The MRI's Cold Coil
+
+**Problem.** A $1.5\,\text{T}$ MRI magnet is an air-core solenoid with
+turn density $n = 20{,}000\,\text{m}^{-1}$ over a $1\,\text{m}$
+bore. Compute the current, the field's uniformity requirement's
+meaning, and the energy density inside, and decide what fails if the
+superconductor quenches.
+
+**Solution.** From $B = \mu_0 n I$:
+
+$$
+I = \frac{B}{\mu_0 n} = \frac{1.5}{4\pi\times10^{-7} \times 2\times10^4}
+\approx 60\,\text{A}
+$$
+
+The energy density is
+
+$$
+u = \frac{B^2}{2\mu_0} = \frac{(1.5)^2}{2 \times 4\pi\times10^{-7}}
+\approx 9.0\times10^5\,\text{J/m}^3
+$$
+
+and a one-metre bore holds several megajoules, the energy of a few
+kilograms of TNT, sitting in the field with no circuit visibly
+carrying it. If the superconductor quenches (loses superconductivity
+locally, most often from a local heat pulse or a mechanical shift), the current decays through resistive
+wire in seconds and megajoules dump as heat into cryogenic helium,
+which flashes to gas and vents: the MRI room's oxygen monitor and
+quench pipe exist because of the energy density formula, and the
+patients' safety cases are this chapter's arithmetic wearing a hard
+hat. $\blacksquare$
+
+## Common Pitfalls
+
+- **Applying Ampère's law without symmetry.** Like Gauss's, it always
+  holds and rarely solves; a bent wire needs Biot-Savart, not a
+  wish.
+- **Drawing open field lines between poles.** Every line closes,
+  through the magnet's interior or the surrounding space; pole
+  drawings are the two-pole habit that hid Ørsted's discovery.
+- **Forgetting $\mu_0$'s exactness.** $\mu_0 = 4\pi\times10^{-7}$ by
+  definition for most of the SI's life, the ampere's definition
+  wearing a constant; the 2019 redefinition changed its meaning, not
+  the formulas.
+- **Treating iron's amplification as mysterious.** It is domain
+  alignment of existing electron loops, and the same loops limit the
+  amplification (saturation) when all domains have turned.
+
+## Cross-References
+
+- **[H1: Current and Magnetism](/course/h1-current-and-magnetism/)**:
+  the force these fields exert.
+- **[G3: Gauss's Law](/course/g3-gausss-law/)**: the counting method
+  with a surface integral.
+- **[H3: Faraday's Induction](/course/h3-faradays-induction/)**: what
+  happens when this field changes.
+- **[Stage N: Condensed Matter](/hub/)**: the domains that iron
+  contributes.
+
+---
+
+## H3 Faradays Induction
+URL: https://physics.wyattau.com/course/h3-faradays-induction/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage H", "url": "https://physics.wyattau.com/course/"},
+    {"name": "H3: Faraday's Induction", "url": "https://physics.wyattau.com/course/h3-faradays-induction/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: does a coil in a steady magnetic
+field produce current? What does the minus sign in Faraday's law
+mean physically? Why does the world run on alternating current?
+Failure to answer is the signal to read closely.
+
+**The Defect.** Induction is taught as "changing flux makes emf," and
+the sentence hides two puzzles. The first is the transient: Faraday's
+original experiment kicked the galvanometer only when he *connected*
+or *disconnected* the battery, and a steady current in the primary
+coil did nothing, a result that confused him for weeks and that
+students meet without the confusion that makes it instructive. The
+second is the minus sign, presented as convention. It is not: Lenz's
+sign is energy conservation's enforcement, the statement that
+induction always opposes its own cause, and without it the universe
+would have free energy.
+
+**The One-Line Reveal.** The emf around a loop is the rate of change
+of the magnetic flux through it, $\mathcal{E} = -d\Phi_B/dt$, and the
+minus sign says the induced current always opposes the change that
+made it: nature's bookkeeping refuses to be cheated, and every
+generator, transformer, and induction stove is this law wearing
+copper.
+
+**History.** Michael Faraday, Director of the Royal Institution, had
+written in his notebook years earlier: "Convert magnetism into
+electricity." On 29 August 1831 he wound two coils on a soft iron
+ring, connected the primary to a battery, and watched the secondary's
+galvanometer kick once and fall silent. He had expected a steady
+current; the ring delivered only a pulse at switch-on and another at
+switch-off, and the weeks of follow-up (moving coils, moving
+magnets, the copper disc generator spinning in a field) established
+the rule: only *change* counts. Joseph Henry in Princeton had seen
+the same effect by 1830 but published late, and the priority argument
+ran quietly for years. Heinrich Lenz formulated the direction rule in
+1834, and its meaning as energy conservation became clear once the
+dynamo industry (Hippolyte Pixii's 1832 generator onward) tried to
+power the world: induction delivering more than it costs would be a
+perpetual-motion machine, and the minus sign is the law that says no.
+
+## 1. Flux and Its Rate
+
+The magnetic flux through a loop is
+
+$$
+\Phi_B = BA\cos\theta
+$$
+
+field strength times area times alignment. Faraday's law makes the
+induced emf the flux's rate of change:
+
+$$
+\mathcal{E} = -N\frac{d\Phi_B}{dt}
+$$
+
+with $N$ the number of turns. Change $\Phi_B$ by moving a magnet,
+moving the loop, rotating the loop, or changing $B$ itself: the law
+does not care what causes the change, only that it happens. A
+perfectly steady field does nothing, which is the transient's
+lesson: the field is not the source, its *change* is.
+
+## 2. Lenz's Minus Sign, and the Generator
+
+The induced current's direction opposes the flux change: approach a
+north pole and the coil's face becomes a north pole to repel it;
+withdraw and the face flips to south to hold on. The minus sign is
+conservation's signature. If induction aided the change, a small
+nudge would grow without limit: the coil would amplify its own
+disturbance forever, and the world would be a free-energy machine.
+Instead, every watt extracted from a generator appears as extra
+torque the crank must supply, and the throttle on a power station's
+steam valve is literally where the electricity comes from.
+
+Rotate a loop at angular speed $\omega$ in field $B$, and its flux
+is $BA\cos(\omega t)$, giving
+
+$$
+\mathcal{E} = BA\omega\sin(\omega t)
+$$
+
+a sinusoidal emf with peak $BA\omega$: the generator, and the reason
+the world's electricity is alternating. Alternation is not a taste;
+it is what rotation produces, and transformers (H3's second gift)
+work only on changing currents, which made AC the only candidate for
+long-distance transmission once voltage transformation entered the
+budget.
+
+**Ponder (attempt the kick).** Faraday's ring kicked only at
+switch-on and switch-off. Attempt to explain what the secondary coil
+"felt" during the steady interval, and why the kick's direction
+flipped between the two events.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+During the steady interval the flux through the secondary was
+constant, so $d\Phi/dt = 0$ and no emf existed: the coil felt a
+field but no *news* about the field. At switch-on the flux grew from
+zero, and the induced current ran to oppose the growth; at
+switch-off it collapsed, and the current reversed to oppose the
+loss, trying to sustain what was leaving. The two kicks are the same
+law run in opposite directions, and Faraday's weeks of confusion
+were the discovery that the field alone is inert: only its history
+of change is electrically audible.
+
+</div>
+</details>
+
+**Ponder (attempt the minus).** Attempt to construct a world where
+the induced current *aids* the flux change: start a magnet moving
+toward a coil, follow the loop of cause and effect, and identify
+where the free energy appears and which conservation law dies.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Aiding means the induced current's field points with the change, so
+the flux grows faster, which induces more current, which grows the
+flux faster still: an exponential runaway from a one-joule push. The
+coil becomes a perpetual-motion engine, extracting unlimited energy
+from nothing, violating C2's work-energy ledger and F4's first law
+at once. Lenz's sign closes the loop: the induced current opposes
+the approach, so the pusher feels drag and must pay for every joule
+the coil delivers. The minus sign is not a convention; it is the
+place in the equation where energy conservation lives in a
+magnetic context.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. A loop of area $0.02\,\text{m}^2$ sits perpendicular to a field
+   that grows from $0.1\,\text{T}$ to $0.5\,\text{T}$ in $0.4\,\text{s}$.
+   Compute the emf, and the current for a $2\,\Omega$ loop.
+2. Compute the peak emf of a square loop ($10\,\text{cm}$ side,
+   $50$ turns) spinning at $3000\,\text{rpm}$ in a $0.30\,\text{T}$
+   field, and its rms value.
+3. State the four ways to change $\Phi_B$, and which one the world's
+   generators use.
+4. Derive the motional emf of a rod of length $L$ sliding at $v$
+   perpendicular to $B$, and state where the work comes from.
+5. Trap: "a transformer works on any current, because any current
+   makes a magnetic field." Decide the error and why the world's
+   grid chose AC.
+6. A transformer steps $230\,\text{V}$ down to $12\,\text{V}$ with a
+   $100$-turn primary. Compute the secondary turns, and the primary
+   current for a $24\,\text{W}$ load (ideal transformer).
+7. Decide why a magnet falling through a copper pipe slows to a
+   crawl, and what happens to the lost potential energy.
+8. Synthesise with H2 and F4: state which of Ampère's and Faraday's
+   laws pair as causes, and how the minus sign enforces the first
+   law's ledger inside an inductor.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\mathcal{E} = A\,\Delta B/\Delta t = 0.02 \times 0.4/0.4 =
+0.02\,\text{V}$; current $0.02/2 = 10\,\text{mA}$. **2.** Peak
+$\mathcal{E}_0 = N\,BA\omega = 50 \times 0.30 \times 0.01 \times
+(3000 \times 2\pi/60) = 50 \times 0.30 \times 0.01 \times 314
+\approx 47.1\,\text{V}$; rms $= 47.1/\sqrt{2} \approx 33\,\text{V}$,
+a wall-socket-scale number from a hand-sized coil. **3.** Change
+$B$ (electromagnets), change $A$ (sliding rods), change $\theta$
+(rotating loops), or move the loop through a nonuniform field
+(motional emf); generators use the rotation route, converting
+torque into sinusoidal emf. **4.** Charges in the moving rod feel
+$q\mathbf{v}\times\mathbf{B}$ along the rod, giving
+$\mathcal{E} = BLv$; the *mechanical* drag of the induced current's
+opposition supplies the energy, and whoever pulls the rod pays.
+**5.** A steady current makes a steady field, which induces
+nothing: transformers need *changing* flux, hence AC. The grid chose
+AC because only AC transforms voltages up for transmission and down
+for use, and transmission losses fall as voltage squares.
+**6.** $N_s = N_p V_s/V_p = 100 \times 12/230 \approx 5.2$ turns;
+primary current $I_p = P/V_p = 24/230 \approx 0.10\,\text{A}$
+against the secondary's $2\,\text{A}$: the transformer trades
+current for voltage, conserving power ideally.
+**7.** The falling magnet changes flux in the pipe, inducing eddy
+currents whose fields oppose the motion (Lenz), so the magnet
+terminal-velocities down the pipe; the lost potential energy becomes
+heat in the copper's resistance, which is why magnetic braking is
+smooth, contactless, and always lossy. **8.** Ampère's law: currents
+make fields; Faraday's: changing fields make currents, the reverse
+pair that closes the loop. In an inductor, pushing current against
+the induced emf stores energy at $\tfrac{1}{2}LI^2$, and opening the
+circuit releases it as a spark: the first law's ledger with the
+minus sign as its auditor.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Bicycle Dynamo
+
+**Problem.** A bicycle dynamo spins a magnet past a coil delivering
+$6\,\text{V}$ rms at $20\,\text{Hz}$ to a lamp drawing $3\,\text{W}$.
+Compute the peak voltage, the current, and the extra pedalling power
+the rider supplies, and decide where the drag comes from.
+
+**Solution.** The peak emf is
+
+$$
+\mathcal{E}_0 = \sqrt{2} \times 6.0 \approx 8.5\,\text{V}
+$$
+
+The lamp's current is $I = P/V = 3/6 = 0.5\,\text{A}$ rms. The rider
+must supply $3\,\text{W}$ (plus the dynamo's losses, which in
+cheap hub dynamos roughly double the bill): the lamp's light is paid in leg torque, because the
+induced current's field opposes the magnet's rotation, Lenz's minus
+sign made mechanical. Switch off the lamp and the drag vanishes, a
+fact every cyclist knows and every dynamo proves: the electrical
+load, not the magnet, creates the resistance, and Faraday's law with
+Lenz's sign is the contract that connects the leg's work to the
+lamp's watts. $\blacksquare$
+
+## Common Pitfalls
+
+- **Expecting steady fields to induce.** The law's operand is
+  $d\Phi/dt$, not $\Phi$: a coil parked in a field generates nothing,
+  however strong.
+- **Reading the minus sign as bookkeeping.** It is Lenz's law, the
+  physical direction of the induced current, and the reason
+  generators have drag and transformers obey conservation.
+- **Forgetting the $N$ turns.** Emf scales with the loop count;
+  a thousand-turn coil multiplies a tiny per-turn emf into a usable
+  voltage, which is why real generators are bundles of loops.
+- **Assuming induction is lossless.** Eddy currents in any nearby
+  conductor heat it; transformer cores are laminated specifically to
+  break the eddy paths, and the laminations are Faraday's law
+  applied against itself.
+
+## Cross-References
+
+- **[H2: Ampere's Law](/course/h2-amperes-law/)**: the fields whose
+  change this law converts.
+- **[F4: The First Law](/course/f4-the-first-law/)**: the ledger the
+  minus sign enforces.
+- **[E2: Damping and Resonance](/course/e2-damping-and-resonance/)**:
+  inductance as the third circuit element, ready for H7.
+- **[H4: Maxwell's Synthesis](/course/h4-maxwells-synthesis/)**: the
+  law as Maxwell inherited it, and what he added.
+
+---
+
+## H4 Maxwells Synthesis
+URL: https://physics.wyattau.com/course/h4-maxwells-synthesis/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage H", "url": "https://physics.wyattau.com/course/"},
+    {"name": "H4: Maxwell's Synthesis", "url": "https://physics.wyattau.com/course/h4-maxwells-synthesis/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what did Maxwell add to Ampère's
+law, and why was something missing? What speed falls out of the
+completed equations? What did Hertz measure in 1887? Failure to answer
+is the signal to read closely.
+
+**The Defect.** Maxwell's synthesis is taught as a list of four
+equations to admire, with the displacement current presented as a
+mysterious extra term. The term exists because Ampère's law, as
+Faraday's generation left it, is *inconsistent*: applied to two
+different surfaces around a charging capacitor's wire, it gives two
+different answers, which no physical law may do. The second defect is
+the number: the completed equations contain the speed of light as a
+consequence of two measured table constants, and the inference
+Maxwell drew from it, that light *is* an electromagnetic wave, is the
+greatest prediction in the history of physics until general
+relativity.
+
+**The One-Line Reveal.** Ampère's law fails for a capacitor mid-
+charge: the fix is to let a *changing electric field* act as a
+current, $\mathbf{J}_d = \varepsilon_0\,\partial\mathbf{E}/\partial
+t$, and with that one term the equations close, the fields support
+each other in flight, and their speed computes to $c = 1/\sqrt{
+\varepsilon_0\mu_0} = 299{,}792{,}458\,\text{m/s}$, light's speed
+exactly.
+
+**History.** James Clerk Maxwell, Professor at Cambridge, published
+"On Physical Lines of Force" in 1861-62, introducing the
+displacement current inside a mechanical model of space-filling
+vortices; the model died, the term lived. His 1865 paper, "A
+Dynamical Theory of the Electromagnetic Field," dropped the
+mechanics, stated the equations, computed the wave speed from
+$\varepsilon_0$ and $\mu_0$, and compared it with Weber and
+Kohlrausch's measured ratio of electromagnetic to electrostatic
+units: agreement to within a per cent. Maxwell wrote that the
+agreement seemed "to show that light and magnetism are affections of
+the same substance," a sentence that made optics a branch of
+electricity. Hermann von Helmholtz assigned the experimental test to
+his student Heinrich Hertz, who in 1887 built a spark-gap
+transmitter and loop receiver, measured standing waves of
+thirty-centimetre wavelength, and reflected, refracted, and
+polarized them like light: Maxwell's waves were real, and the radio
+spectrum was open for engineering.
+
+## 1. The Inconsistency, and the Fix
+
+Charge a capacitor with a wire. Apply Ampère's law on a flat surface
+piercing the wire: the integral equals $\mu_0 I$. Apply it on a
+balloon surface that passes *between* the plates: no charge crosses
+there, so the integral is zero. One law, two answers, chosen by how
+you draw the surface: impossible. Maxwell's repair: between the
+plates the electric field is changing, and the quantity $\varepsilon_0
+\,d\Phi_E/dt$ equals $I$ exactly (differentiate $Q = CV = \varepsilon_0
+AE$). Call it the **displacement current** and add it:
+
+$$
+\oint \mathbf{B}\cdot d\mathbf{l} = \mu_0 I_\text{encl} +
+\mu_0\varepsilon_0\frac{d\Phi_E}{dt}
+$$
+
+Every surface now agrees: the wire carries conduction current, the
+gap carries displacement current, and the loop is closed. The term
+is not moving charge; it is a changing electric field acting with the
+authority of a current, the invention that makes the equations
+self-sustaining.
+
+## 2. The Four Equations, and the Speed
+
+In vacuum, integral form:
+
+$$
+\oint \mathbf{E}\cdot d\mathbf{A} = \frac{Q}{\varepsilon_0}
+\qquad \oint \mathbf{B}\cdot d\mathbf{A} = 0
+$$
+
+$$
+\oint \mathbf{E}\cdot d\mathbf{l} = -\frac{d\Phi_B}{dt}
+\qquad \oint \mathbf{B}\cdot d\mathbf{l} = \mu_0 I +
+\mu_0\varepsilon_0\frac{d\Phi_E}{dt}
+$$
+
+Each law says a complete sentence: charge sources electric flux; no
+magnetic charge exists; changing magnetic fields curl electric ones;
+currents and changing electric fields curl magnetic ones. In empty
+space away from currents, the last two couple the fields: a changing
+$\mathbf{E}$ makes $\mathbf{B}$, whose change remakes
+$\mathbf{E}$, a self-regenerating pair that must travel. Solving the
+coupled equations gives a wave with speed
+
+$$
+c = \frac{1}{\sqrt{\varepsilon_0\mu_0}} =
+\frac{1}{\sqrt{8.854\times10^{-12} \times 4\pi\times10^{-7}}}
+\approx 2.998\times10^8\,\text{m/s}
+$$
+
+Light's speed, from two laboratory constants nobody had connected to
+optics. Maxwell's inference stands: light is an electromagnetic
+wave, the electric and magnetic fields carrying each other through
+empty space with no medium at all.
+
+**Ponder (attempt the repair).** Attempt the two-surface calculation
+yourself: compute Ampère's line integral through a surface cutting
+the wire and through a surface threading the capacitor gap, and
+verify that the displacement term reconciles them.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Surface one (cutting the wire): $\oint \mathbf{B}\cdot d\mathbf{l} =
+\mu_0 I$, the conduction current. Surface two (threading the gap):
+enclosed current zero, so the old law gave zero; with the fix,
+$\mu_0\varepsilon_0\,d\Phi_E/dt = \mu_0\varepsilon_0 A\,dE/dt$.
+Since $E = V/d = Q/(\varepsilon_0 A)$, we get
+$\varepsilon_0 A\,dE/dt = dQ/dt = I$: the displacement term
+*equals* the wire's current exactly, and both surfaces now read
+$\mu_0 I$. The inconsistency was never in the law's physics but in
+its incompleteness: the gap carried a current nobody had named.
+
+</div>
+</details>
+
+**Ponder (attempt the inference).** Attempt to state why the
+appearance of $c$ inside electromagnetism, before any wave was
+detected, licensed Maxwell's leap that light *is* the wave: what
+could that number have been if the theory were wrong, and what did
+Hertz's 1887 result settle?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The speed came from two constants measured on tabletops (capacitor
+forces, current balances), with no optical input: if
+electromagnetism had nothing to do with light, $1/\sqrt{\varepsilon_0
+\mu_0}$ would have been a random number, and landing within one per
+cent of the best-measured speed in physics was a coincidence too
+large to believe. Maxwell inferred the identity; Hertz settled it by
+generating waves at *radio* wavelengths and showing they reflected,
+refracted, interfered, and polarized exactly as light does: same
+equations, same speed, different wavelength. The inference is the
+method's exemplar: compute an implication nobody can ignore, then
+demand the experiment.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute $1/\sqrt{\varepsilon_0\mu_0}$ and compare with the exact
+   $c = 299{,}792{,}458\,\text{m/s}$.
+2. A $100\,\text{pF}$ capacitor charges at $dV/dt = 2\times10^5\,
+   \text{V/s}$. Compute the conduction current in the wire and the
+   displacement current in the gap, and state their relation.
+3. State what each of the four equations says in one plain sentence.
+4. Trap: "the displacement current is electrons moving across the
+   gap." Decide what it actually is, and what moves (nothing).
+5. Compute the wavelength of Hertz's $30\,\text{cm}$ waves and their
+   frequency, and name the band.
+6. State why the wave needs no medium, and what that claim did to
+   the aether hypothesis.
+7. An electromagnetic wave's electric amplitude is $60\,\text{V/m}$.
+   Compute the magnetic amplitude, and state the two fields' phase
+   relation.
+8. Synthesise with H3 and C2: state how the induction law and the
+   displacement term together form the wave's self-renewal, and
+   where the wave's energy sits (E3's answer, generalized).
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $1/\sqrt{8.854\times10^{-12} \times 1.2566\times10^{-6}} =
+1/\sqrt{1.1127\times10^{-17}} \approx 2.998\times10^8\,\text{m/s}$,
+matching the defined exact value to the digits the inputs carry:
+the number that made optics electrical. **2.** $I = C\,dV/dt = 100
+\times10^{-12} \times 2\times10^5 = 2\times10^{-5}\,\text{A} = 20
+\,\mu\text{A}$ in the wire; the gap's displacement current is the
+same $20\,\mu\text{A}$, since $\varepsilon_0 A\,dE/dt = C\,dV/dt$:
+the "current" flows through the insulator as changing field, closing
+the circuit. **3.** Charge sources electric flux; magnetic charge
+does not exist (lines close); changing magnetic fields make electric
+fields; currents and changing electric fields make magnetic fields.
+**4.** It is a changing electric field acting with a current's
+authority, $\varepsilon_0\,d\mathbf{E}/dt$; nothing crosses the gap,
+and no electron needs to, which is why the capacitor "carries"
+current while blocking charge. **5.** $\lambda = 0.30\,\text{m}$
+gives $f = c/\lambda \approx 10^9\,\text{Hz}$: the VHF/UHF radio
+region, Hertz's lab-scale cousin of every broadcast since.
+**6.** The fields generate each other, so propagation needs
+nothing but itself; the aether, a medium for light to wave in,
+lost its job and survived only as the century's most expensive
+non-detection (Stage J). **7.** $B = E/c = 60/(3\times10^8) =
+2\times10^{-7}\,\text{T}$, tiny but inseparable; the fields peak
+together, perpendicular to each other and to travel, an exact
+phase match. **8.** Faraday's law turns a changing $\mathbf{B}$ into
+$\mathbf{E}$; the displacement term turns a changing $\mathbf{E}$
+into $\mathbf{B}$: each field's change manufactures the other, a
+two-stroke engine running on its own exhaust. The energy density is
+$\tfrac{1}{2}\varepsilon_0 E^2 + B^2/2\mu_0$, G5's stored energy
+now travelling at $c$: the wave is the capacitor's field, moving.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: Reading the Speed Off the Table
+
+**Problem.** Using only $\varepsilon_0 = 8.854\times10^{-12}\,
+\text{F/m}$ and $\mu_0 = 4\pi\times10^{-7}\,\text{T}\,\text{m/A}$,
+compute the electromagnetic wave speed, convert it to the light
+year's convenience, and decide what the agreement with Fizeau's
+$3.15\times10^8\,\text{m/s}$ (1862 measurement) meant historically.
+
+**Solution.**
+
+$$
+c = \frac{1}{\sqrt{\varepsilon_0\mu_0}} =
+\frac{1}{\sqrt{8.854\times10^{-12} \times 1.2566\times10^{-6}}}
+\approx 2.998\times10^8\,\text{m/s}
+$$
+
+One light second is therefore $3.0\times10^8$ metres, one light
+minute $1.8\times10^{10}\,\text{m}$, and the Sun sits $8.3$ light
+minutes away, all quotable from two capacitor-and-wire constants.
+Fizeau's measured light speed agreed with the computed electromagnetic
+speed to within a per cent at a time when the two branches of physics
+had never shared a datum: the tables matched, the inference was
+drawn, and twenty-two years later Hertz's spark confirmed it in a
+laboratory. No prediction in this course, and few in physics, spans
+so cleanly from arithmetic to revolution. $\blacksquare$
+
+## Common Pitfalls
+
+- **Calling the displacement current a current of particles.** It is
+  $\varepsilon_0\,\partial\mathbf{E}/\partial t$, a changing field
+  with current's authority; nothing crosses the gap, which is the
+  whole point of capacitors.
+- **Memorising the four equations without the sentences.** Each one
+  makes a claim about sources, absence, or mutual generation, and
+  the wave exists only because the last two form a loop.
+- **Expecting the wave speed to depend on amplitude or frequency.**
+  In vacuum, $c$ is universal: all electromagnetic waves, from
+  Hertz's $30\,\text{cm}$ to gamma rays, share one speed, and only
+  wavelength and frequency trade.
+- **Forgetting the fields' phase and orientation.** $\mathbf{E}$ and
+  $\mathbf{B}$ are perpendicular to each other and to the travel
+  direction, peaking together, with $B = E/c$: a transverse wave
+  with no longitudinal component.
+
+## Cross-References
+
+- **[H3: Faraday's Induction](/course/h3-faradays-induction/)**: one
+  half of the wave's self-renewal.
+- **[G5: Capacitors](/course/g5-capacitors-and-dielectrics/)**: the
+  field energy the wave carries.
+- **[E5: The Wave Equation](/course/e5-the-wave-equation/)**: the
+  mathematics the coupled fields obey.
+- **[H5: Light as an EM Wave](/course/h5-light-as-an-em-wave/)**: the
+  prediction worked into optics.
+
+---
+
+## H5 Light As An Em Wave
+URL: https://physics.wyattau.com/course/h5-light-as-an-em-wave/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage H", "url": "https://physics.wyattau.com/course/"},
+    {"name": "H5: Light as an EM Wave", "url": "https://physics.wyattau.com/course/h5-light-as-an-em-wave/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what oscillates in a light wave?
+Are all electromagnetic waves the same speed? What does polarizing
+sunglasses block? Failure to answer is the signal to read closely.
+
+**The Defect.** Light is taught as rays in optics and as a wave in
+physics, and the connection to Maxwell's fields stays invisible: the
+student cannot say what oscillates, why the wave is transverse, or
+why radio and gamma rays are the same phenomenon at different
+wavelengths. The deeper defect is the spectrum's history: the
+infrared, ultraviolet, X-rays, and radio were each discovered by
+different methods in different centuries, and the discovery that
+they are *one substance* at different frequencies is Maxwell's, made
+from two constants and confirmed twenty-two years later.
+
+**The One-Line Reveal.** Light is a transverse electromagnetic wave:
+$\mathbf{E}$ and $\mathbf{B}$ perpendicular to each other and to the
+travel direction, oscillating in phase at speed $c$, carrying energy
+$\tfrac{1}{2}\varepsilon_0 E^2 + B^2/2\mu_0$ per cubic metre, and the
+entire spectrum, radio to gamma, is the same wave with wavelength
+traded for frequency.
+
+**History.** The spectrum was assembled piecewise before anyone knew
+it was one object. William Herschel, in 1800, moved a thermometer
+past the red end of a prism's spectrum and found warmth where no
+light was: infrared. Johann Wilhelm Ritter, in 1801, found silver
+chloride darkening past the violet: ultraviolet. James Clerk
+Maxwell's 1865 theory said any frequency should propagate, and
+Heinrich Hertz's 1887 sparks produced microwaves-scale waves in the
+laboratory. Wilhelm Röntgen's December 1895 discovery of X-rays
+(fluorescing a screen across the room from a Crookes tube) produced
+the first medical image, his wife Anna Bertha's hand with its
+wedding ring, and she said she had "seen her death"; he took the
+first Nobel Prize in Physics in 1901. Paul Villard added gamma rays
+in 1900, and Guglielmo Marconi's 1901 transatlantic spark closed the
+radio half of the spectrum. The unity was Maxwell's; the pieces were
+everyone's.
+
+## 1. The Wave and Its Energy
+
+The wave's anatomy, from H4: $\mathbf{E}$ and $\mathbf{B}$
+perpendicular to each other and to the propagation direction, in
+phase, with $B = E/c$. The energy density is
+
+$$
+u = \tfrac{1}{2}\varepsilon_0 E^2 + \frac{B^2}{2\mu_0}
+= \varepsilon_0 E^2
+$$
+
+(the two halves are equal), and it streams forward at $c$: the
+intensity, in $\text{W/m}^2$, is $I = \tfrac{1}{2}c\varepsilon_0
+E_0^2$ for amplitude $E_0$. Sunlight at Earth's orbit carries
+$I = 1361\,\text{W/m}^2$, which corresponds to electric amplitudes
+near $1000\,\text{V/m}$: the quiet hum of the field is comparable to
+household wiring's voltage scale, oscillating $5\times10^{14}$ times
+per second.
+
+## 2. The Spectrum: One Substance, Eighteen Decades of Scale
+
+| Band | Wavelength | Discovery | Typical source |
+|---|---|---|---|
+| Radio | $> 1\,\text{m}$ | Hertz 1887, Marconi 1901 | antennas |
+| Microwave | $1\,\text{mm}$-$1\,\text{m}$ | 1930s radar | magnetrons |
+| Infrared | $700\,\text{nm}$-$1\,\text{mm}$ | Herschel 1800 | warm bodies |
+| Visible | $400$-$700\,\text{nm}$ | all of history | $5{,}800\,\text{K}$ surfaces |
+| Ultraviolet | $10$-$400\,\text{nm}$ | Ritter 1801 | the Sun |
+| X-ray | $0.01$-$10\,\text{nm}$ | Röntgen 1895 | fast electrons on metal |
+| Gamma | $< 0.01\,\text{nm}$ | Villard 1900 | nuclei |
+
+Every band travels at $c$ in vacuum; what changes with wavelength is
+*how matter answers*. Microwaves rotate polar molecules (the oven);
+infrared jiggles bonds (the heat lamp); visible drives electron
+transitions (colour); UV strips electrons (sunburn); X-rays and
+gammas penetrate electron shells and read nuclei (the radiograph).
+The interactions differ; the vacuum travel does not.
+
+**Ponder (attempt the polarization).** Sound waves are longitudinal
+compressions and cannot be polarized; light can be. Attempt the
+argument from transversality: what does a polarizing filter select,
+why does a second filter at $90^\circ$ kill the beam completely, and
+what does two filters at $45^\circ$ let through?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+A polarizing filter passes the field component parallel to its axis:
+it selects one transverse direction out of the wave's possible
+orientations. Two filters at $90^\circ$ pass orthogonal components,
+so the second receives nothing: darkness, total, which longitudinal
+sound could never exhibit and which proves light's transversality.
+Two filters at $45^\circ$: the first passes half the intensity, the
+second passes half of that, and the counterintuitive fact is that
+*inserting* a middle filter revives light between two crossed ones,
+because the middle filter rotates the polarization into a direction
+the final filter can pass. Malus's law, $I = I_0\cos^2\theta$, is
+the arithmetic of all three cases.
+
+</div>
+</details>
+
+**Ponder (attempt the unity).** Attempt to explain how the same
+travelling field can cook dinner, read bones, and paint sunsets:
+what changes with wavelength in the *interaction*, and what stays
+fixed in the *travelling*?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Fixed: speed, transversality, the energy-density formulas, the
+reflection and refraction rules. Changed: the resonances matter
+responds with. At microwave wavelengths, water molecules rotate; at
+infrared, molecular bonds stretch; at visible, electron energy
+levels tick (and the sky's blue is scattering with a wavelength
+dependence, Stage I's subject); at X-ray, the wave ignores electron
+clouds and scatters off the atom's electron shells and lattice,
+which is how bones cast shadows and crystals read their own
+structure. One wave, many doors: the door chosen depends on which
+of matter's timescales the wave's frequency matches.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the frequency of green light ($\lambda = 550\,\text{nm}$),
+   and the period in femtoseconds.
+2. Compute the electric and magnetic amplitudes of sunlight with
+   $I = 1361\,\text{W/m}^2$.
+3. State the phase relation of $\mathbf{E}$ and $\mathbf{B}$ in a
+   plane wave, and the two perpendicularity rules.
+4. Compute the intensity of a wave with $E_0 = 100\,\text{V/m}$, and
+   compare with a phone's Wi-Fi exposure.
+5. Trap: "X-rays are more dangerous than radio because they are
+   stronger waves." Decide the two errors in the sentence.
+6. Compute the wavelength range of visible light in frequency, and
+   state why vision sits where the Sun's output peaks.
+7. A polarizer passes $50\%$ of unpolarized light. Compute the
+   transmission through a second at $60^\circ$, using Malus's law.
+8. Synthesise with H4 and E3: state what the wave's speed owes to
+   $\varepsilon_0$ and $\mu_0$, and what a radio wave and a green
+   photon share that a sound wave and a water wave do not.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $f = c/\lambda = 3\times10^8/5.5\times10^{-7} \approx
+5.5\times10^{14}\,\text{Hz}$; period $\approx 1.8\,\text{fs}$: a
+full oscillation between the ticks of molecular vibrations.
+**2.** $E_0 = \sqrt{2I/(c\varepsilon_0)} = \sqrt{2722/(2.66\times
+10^{-3})} \approx 1012\,\text{V/m}$; $B_0 = E_0/c \approx 3.4\,
+\mu\text{T}$, comparable to Earth's field but oscillating half a
+million million times per second. **3.** In phase: they peak
+together; each perpendicular to the other and both perpendicular to
+the travel direction: a fully transverse wave. **4.** $I = \tfrac{1}{2}c\varepsilon_0 E_0^2 = \tfrac{1}{2}(3\times
+10^8)(8.85\times10^{-12})(10^4) \approx 13\,\text{W/m}^2$, against
+Wi-Fi's typical milliwatt-scale exposures: a bulb, not a beam.
+**5.** Error one: "stronger" is not a property of the band; X-rays
+carry similar per-photon energies *per photon* far above radio's,
+which is what makes them ionizing. Error two: danger comes from
+*interaction with tissue*, and a radio wave deposits its energy as
+warmth while an X-ray photon can strip an electron from DNA: the
+band's mechanism, not its amplitude, is the hazard.
+**6.** $400$-$700\,\text{nm}$ corresponds to
+$4.3$-$7.5\times10^{14}\,\text{Hz}$; vision sits near the solar
+spectrum's peak because eyes that tuned there saw most: evolutionary
+economics on a physical optimum. **7.** First polarizer: $50\%$
+(unpolarized). Second: $I = I_0\cos^2 60^\circ = I_0/4$ of the
+polarized beam, so $12.5\%$ overall: quarter-scale, per Malus.
+**8.** The speed is set by the vacuum's two constants alone, $c =
+1/\sqrt{\varepsilon_0\mu_0}$, so all electromagnetic waves share it;
+what radio and green light share and sound and water do not is
+*being the same field structure at different frequencies*, with no
+medium required and vacuum travel built into the equations.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Sunlight Audit
+
+**Problem.** Sunlight arrives at Earth's orbit with intensity
+$1361\,\text{W/m}^2$. Compute the average electric amplitude, the
+magnetic amplitude, the energy in one cubic metre of the beam, and
+the force on a $100\,\text{m}^2$ solar sail that absorbs it all.
+
+**Solution.** The electric amplitude:
+
+$$
+E_0 = \sqrt{\frac{2I}{c\varepsilon_0}} = \sqrt{\frac{2 \times 1361}
+{(3.00\times10^8)(8.854\times10^{-12})}} \approx 1.0\times10^3\,
+\text{V/m}
+$$
+
+with $B_0 = E_0/c \approx 3.4\,\mu\text{T}$. The energy in a cubic
+metre is $u = I/c \approx 1361/(3\times10^8) \approx 4.5\,\mu\text{J}$,
+thin as a beam but relentless. Radiation pressure on a perfect
+absorber is $P = I/c \approx 4.5\,\mu\text{Pa}$, so the sail feels
+
+$$
+F = PA = 4.5\times10^{-6} \times 100 \approx 4.5\times10^{-4}\,
+\text{N}
+$$
+
+half a millinewton, a paperclip's weight pushed by sunlight. On a
+spacecraft where gravity is absent and weeks are long, that
+millinewton accumulates: solar sails fly on Maxwell's energy
+density, the same arithmetic as the camera flash's $9\,\text{J}$,
+streaming at $c$. $\blacksquare$
+
+## Common Pitfalls
+
+- **Imagining light as a physical wiggle of a medium.** Nothing
+  material oscillates; the fields themselves are the disturbance,
+  and vacuum propagation is built into the equations.
+- **Confusing frequency with danger or strength.** Per-photon energy
+  scales with frequency (Stage K's $E = hf$), but wave intensity is
+  a separate dial; a radio transmitter out-delivers a dim UV lamp in
+  watts while being the safer spectrum neighbour.
+- **Forgetting the transversality.** Polarization experiments,
+  Malus's law, and antenna orientation all depend on it, and
+  longitudinal intuition (sound) misleads at every turn.
+- **Reading the spectrum bands as different substances.** They differ
+  in wavelength and in how matter answers; the vacuum bookkeeping is
+  identical, which is the unity Maxwell saw from two constants.
+
+## Cross-References
+
+- **[H4: Maxwell's Synthesis](/course/h4-maxwells-synthesis/)**: the
+  prediction this chapter spreads across the spectrum.
+- **[E3: Waves](/course/e3-waves/)**: the anatomy the light wave
+  shares with every disturbance.
+- **[Stage I: Optics](/hub/)**: reflection, refraction, lenses, and
+  the ray limit.
+- **[Stage K: Quantum Foundations](/hub/)**: the photon energy $hf$
+  that frequency secretly encodes.
+
+---
+
+## H6 Dc Circuits
+URL: https://physics.wyattau.com/course/h6-dc-circuits/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage H", "url": "https://physics.wyattau.com/course/"},
+    {"name": "H6: DC Circuits", "url": "https://physics.wyattau.com/course/h6-dc-circuits/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: does current get used up crossing
+a resistor? What do Kirchhoff's two rules each conserve? Why does a
+battery's voltage drop under load? Failure to answer is the signal
+to read closely.
+
+**The Defect.** Circuits are taught as formulas for series and
+parallel, with the laws behind them compressed into gestures. The
+deep defect is that circuit analysis *is* conservation, twice over:
+Kirchhoff's junction rule is C1's charge conservation applied to a
+node, and his loop rule is F4's energy ledger applied to a closed
+path. Without that, students memorise rules that look arbitrary, and
+the classic misreading survives unchallenged: current being "used up"
+by resistors, when what is consumed is energy, never charge.
+
+**The One-Line Reveal.** Charge conservation at every junction and
+energy conservation around every loop generate every DC circuit
+answer: $I = V/R$ is the wires' linear response law, and the two
+Kirchhoff rules are the old conservation theorems wearing copper.
+
+**History.** Georg Simon Ohm published *Die galvanische Kette,
+mathematisch bearbeitet* in 1827, deriving the law from a
+Fourier-style analogy between heat flow and current flow. The
+reception was brutal: the German establishment called the work a web
+of naked speculation, Ohm resigned his Cologne post in poverty, and
+the law that now opens every electronics textbook spent a decade in
+the cold until the Royal Society's 1841 Copley Medal vindicated it.
+Gustav Kirchhoff formulated the network rules in 1845, at twenty-one,
+while a student under Gauss and Weber in Göttingen, extending Ohm's
+single loop to any web of wires; the same Kirchhoff later founded
+spectral analysis with Bunsen, the subject of Stage L's atomic
+footnote. James Joule's 1841 heating law, $P = I^2R$, closed the
+electrical energy ledger and fed F4's equivalence measurements.
+
+## 1. Ohm's Law, Resistance, and Power
+
+For metallic conductors at fixed temperature, current responds
+linearly to voltage:
+
+$$
+V = IR
+$$
+
+with resistance $R$ in ohms, a property of the sample. The material
+version uses resistivity $\rho$:
+
+$$
+R = \rho\frac{L}{A}
+$$
+
+longer wires resist more, fatter ones less; copper's $\rho = 1.7
+\times10^{-8}\,\Omega\,\text{m}$ makes a metre of $1\,\text{mm}^2$
+wire about $17\,\text{m}\Omega$, invisible to a lamp and decisive to
+a starter motor. Dissipated power has three equal forms:
+
+$$
+P = IV = I^2R = \frac{V^2}{R}
+$$
+
+and the $I^2R$ form is the transmission engineer's enemy: halve the
+current for the same power and the wire losses drop by four, the
+arithmetic that forced high-voltage grids and decided the AC
+transmission wars.
+
+## 2. Kirchhoff's Two Rules
+
+**Junction rule:** the sum of currents entering a node equals the sum
+leaving:
+
+$$
+\sum I_\text{in} = \sum I_\text{out}
+$$
+
+C1's charge conservation: charge cannot pool at a junction, because
+repulsion forbids it.
+
+**Loop rule:** the sum of potential differences around any closed
+loop is zero:
+
+$$
+\sum \Delta V = 0
+$$
+
+F4's energy conservation: a charge returning to its start has
+gained and lost exactly equal energy, with batteries raising the
+potential and resistors lowering it. Between them the two rules
+generate equations for every unknown in any network, and the
+series-parallel formulas are their easiest corollaries (same current
+adds resistances; same voltage adds conductances, so parallel
+resistors divide as $1/R_\text{eq} = \sum 1/R_i$).
+
+**Ponder (attempt Ohm's scandal).** Attempt to reconstruct why the
+1827 establishment mocked a linear law that works: what was missing
+from Ohm's derivation, what did the analogy to Fourier's heat flow
+provide and fail to provide, and what made the law respectable?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Ohm's derivation borrowed Fourier's heat-flow mathematics, positing
+current as a fluid driven down a "tension" gradient: the analogy
+gave the form but no mechanism, and the establishment read a linear
+law with no microscopic account as naked empiricism dressed as
+theory. What vindicated it: Pouillet's and others' measurements
+across many metals confirmed the proportionality, the electron
+theory (F3's drift) eventually supplied the mechanism, and the
+Copley Medal's 1841 award forced the German academy's climb-down.
+The scandal's lesson is C3-to-F3's arc in miniature: a fitting
+relation earns its law status when its mechanism is found, and
+sneering at empiricism is a poor predictor of which laws survive.
+
+</div>
+</details>
+
+**Ponder (attempt the two conservations).** Attempt to prove that
+Kirchhoff's junction and loop rules are C1 and F4 restated: write
+the charge crossing a junction in one second, and the energy of a
+charge making one full circuit, and identify which conservation
+each is.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Junction: charge in per second equals charge out per second, so
+currents balance; if they did not, charge would accumulate at the
+node, repelling itself until the flow re-balanced: C1's
+conservation with electrostatics as the enforcer. Loop: a charge
+round-trip nets zero energy change, so battery gains equal resistor
+losses: F4's first law with potential as the bookkeeping. Circuit
+analysis is therefore not new physics: it is the course's two
+conservation laws applied to a geometry, which is why the rules
+never fail and why circuit-solving is bookkeeping rather than
+discovery.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the resistance of a $2.0\,\text{m}$ copper wire of
+   $0.5\,\text{mm}^2$ cross-section, and the voltage drop at $10\,
+   \text{A}$.
+2. A $1500\,\text{W}$ heater runs on $120\,\text{V}$. Compute its
+   current and resistance, and the power at $90\,\text{V}$ (sagging
+   grid).
+3. Three resistors $2\,\Omega$, $3\,\Omega$, $6\,\Omega$: compute the
+   equivalent resistance in series and in parallel, and state which
+   arrangement is smaller than the smallest element.
+4. State Kirchhoff's two rules and the conservation each restates.
+5. Trap: "current is used up as it passes through resistors, so the
+   current after a resistor is smaller." Decide the error.
+6. A $12\,\text{V}$ battery with $0.5\,\Omega$ internal resistance
+   drives $4\,\Omega$ and $6\,\Omega$ in parallel. Compute the
+   external resistance, the current, and the terminal voltage.
+7. Decide why transmission grids raise voltage for long lines, from
+   the three power formulas.
+8. Synthesise with F4 and C1: a battery lifts charge through its
+   emf, the resistors burn it. State where the potential rises and
+   falls in a loop, and which law governs each leg.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $R = 1.7\times10^{-8} \times 2.0/5\times10^{-7} = 0.068\,
+\Omega$; drop $V = IR = 0.68\,\text{V}$: real, and why long extension
+cords matter to power tools. **2.** $I = 1500/120 = 12.5\,\text{A}$,
+$R = V/I = 9.6\,\Omega$; at $90\,\text{V}$ (resistance unchanged):
+$P = 90^2/9.6 \approx 844\,\text{W}$, the $25\%$ voltage sag
+costing $44\%$ of the heat, the $V^2$ bite. **3.** Series
+$11\,\Omega$; parallel $1/R = 1/2 + 1/3 + 1/6 = 1$, so $1\,\Omega$:
+parallel drops *below* the smallest element, the shortcut the
+current can't resist. **4.** Junction rule: charge conservation
+(C1). Loop rule: energy conservation (F4), with batteries raising
+and resistors lowering potential. **5.** Charge never pools or
+vanishes in a wire: the current is identical before and after a
+resistor, and what the resistor consumes is *energy*, dropping the
+potential while passing the flow. The "used-up current" is caloric's
+ghost in copper's clothing. **6.** Parallel pair: $24/10 = 2.4\,
+\Omega$; total circuit $2.9\,\Omega$; current $I = 12/2.9 \approx
+4.1\,\text{A}$; terminal voltage $V = 12 - 4.1 \times 0.5 \approx
+9.9\,\text{V}$: the battery eats a fifth of its own voltage feeding
+its internal resistance, which is why a car's headlights dim on the
+starter. **7.** Same delivered power $P = IV$ at higher $V$ means
+lower $I$, and line losses are $I^2R$ per metre: raising voltage
+tenfold cuts losses a hundredfold, the single formula that decided
+the transmission wars and painted every pylon across the map.
+**8.** Potential rises through the battery's emf (chemical energy
+converted, F4's ledger), falls through each resistor ($I^2R$ into
+heat), and nets exactly zero around the loop (Kirchhoff's loop
+rule): the loop is a complete energy audit with a destination for
+every joule.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Dimming Headlights
+
+**Problem.** A car's $12\,\text{V}$ battery has $0.05\,\Omega$
+internal resistance. The headlights draw $20\,\text{A}$ normally.
+When the starter motor engages, it draws an additional
+$200\,\text{A}$. Compute the terminal voltage under starter load and
+the headlight power before and during cranking.
+
+**Solution.** Normally: terminal voltage $V = 12 - 20 \times 0.05 =
+11\,\text{V}$, headlight power $P = 11 \times 20 = 220\,\text{W}$.
+With the starter (treating both loads on the same battery):
+
+$$
+I_\text{total} = 220\,\text{A}, \quad V = 12 - 220 \times 0.05 = 1\,\text{V}
+$$
+
+The starter's own resistance limits the real current somewhat, but
+the battery's terminal voltage collapses toward a few volts: the
+headlights dip not because the battery "runs out" but because its
+internal resistance consumes most of the emf feeding the starter.
+The dip arithmetic is Kirchhoff's loop rule on a real source, and
+the $0.05\,\Omega$ that makes it visible is why jumper cables are
+thick and why the mechanic's first test is voltage under load.
+$\blacksquare$
+
+## Common Pitfalls
+
+- **"Current gets used up."** Charge is conserved at every node; the
+  current through a series circuit is identical everywhere, and
+  energy, not charge, is what resistors consume.
+- **Mixing the series and parallel formulas.** Series adds
+  resistances (same current); parallel adds reciprocals (same
+  voltage). The parallel result is always below the smallest member.
+- **Ignoring internal resistance.** Real batteries are emf plus a
+  series resistor; terminal voltage falls with load, and two
+  "identical" batteries can differ entirely under load.
+- **Applying Ohm's law to everything.** It holds for metallic
+  conductors at fixed temperature; diodes, filaments (whose
+  resistance climbs with heat), and electrolytes need their own
+  curves.
+
+## Cross-References
+
+- **[C1: Momentum](/course/c1-momentum/)**: the charge conservation
+  behind the junction rule.
+- **[F4: The First Law](/course/f4-the-first-law/)**: the energy
+  ledger behind the loop rule.
+- **[H7: AC Circuits](/course/h7-ac-circuits-and-resonance/)**: what
+  changes when the current changes direction.
+- **[H3: Faraday's Induction](/course/h3-faradays-induction/)**: the
+  emf's induction cousin, and the transformer that made AC win.
+
+---
+
+## H7 Ac Circuits And Resonance
+URL: https://physics.wyattau.com/course/h7-ac-circuits-and-resonance/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"name": "Home", "url": "https://physics.wyattau.com"},
+    {"name": "The Course", "url": "https://physics.wyattau.com/course"},
+    {"name": "Stage H", "url": "https://physics.wyattau.com/course/"},
+    {"name": "H7: AC Circuits", "url": "https://physics.wyattau.com/course/h7-ac-circuits-and-resonance/"}
+  ]
+}
+</script>
+
+**Recall prompts.** Before reading: what does "120 volts AC" mean,
+when the peak is higher? What do capacitors and inductors do to AC
+that resistors do not? What happens when drive frequency matches a
+circuit's natural frequency? Failure to answer is the signal to read
+closely.
+
+**The Defect.** AC circuits are taught as impedance formulas, and
+three things vanish. The rms value, the number every wall socket
+quotes, is a *power equivalence*, not an average, and the distinction
+matters when the peak is $1.4$ times the quoted value. Inductors and
+capacitors do not dissipate: they *store and return* energy, which is
+why they introduce phase shifts and why their opposition ("reactance")
+costs no joules. And resonance is E2's peak rebuilt from circuit
+parts: the same Q, the same sharpness trade, now with a frequency
+$1/\sqrt{LC}$ that the radio industry tuned the whole twentieth
+century around.
+
+**The One-Line Reveal.** AC's rms value makes it power-equivalent to
+DC, resistors burn with $I^2R$ while inductors and capacitors merely
+phase-shift, and the series RLC circuit's impedance collapses at
+$\omega_0 = 1/\sqrt{LC}$: resonance, with E2's peak height-width
+trade priced in ohms.
+
+**History.** The "war of the currents" ran through the 1880s-90s:
+Thomas Edison's DC empire against George Westinghouse and Nikola
+Tesla's polyphase AC. Edison staged public electrocutions of animals
+and backed the first electric chair (1890) to brand AC as deadly;
+Westinghouse lit the 1893 Chicago World's Fair with Tesla's
+polyphase system and powered Niagara Falls in 1896, and the war
+ended on arithmetic, not safety: H6's $I^2R$ line losses fall with
+transmission voltage, transformers (H3's induction in a core)
+transform it only if the current alternates, and DC offered no
+cheap transformer. The safety campaigns left a permanent popular
+muddle, which this chapter's traps repair. Resonance became radio:
+every receiver from Hertz's loop to the superheterodyne tunes with
+an RLC circuit, and the $1/\sqrt{LC}$ dial was twentieth-century
+engineering's most-turned knob.
+
+## 1. RMS: the Power Equivalence
+
+The wall socket's $120\,\text{V}$ (rms) means $V(t) = V_0\sin(\omega t)$
+with peak
+
+$$
+V_0 = \sqrt{2}\,V_\text{rms} \approx 170\,\text{V}
+$$
+
+The rms is defined so that AC and DC of the same number deliver the
+same average power to a resistor:
+
+$$
+P_\text{avg} = I_\text{rms}^2 R = V_\text{rms}^2/R
+$$
+
+The $\sqrt{2}$ factors float through every AC calculation, and the
+insulation on your wiring must survive the $170\,\text{V}$ peak, not
+the quoted rms.
+
+## 2. Reactance, Impedance, and the Resonant Peak
+
+Inductors and capacitors oppose AC with *reactance*, measured in
+ohms but burning nothing:
+
+$$
+X_L = \omega L \ \ (\text{voltage leads current}), \qquad
+X_C = \frac{1}{\omega C} \ \ (\text{current leads voltage})
+$$
+
+A series RLC circuit's total opposition is the impedance
+
+$$
+Z = \sqrt{R^2 + (X_L - X_C)^2}
+$$
+
+with current $I = V_\text{rms}/Z$. As frequency sweeps, $X_L$ grows
+and $X_C$ shrinks; they cancel exactly at
+
+$$
+\omega_0 = \frac{1}{\sqrt{LC}}, \qquad f_0 = \frac{1}{2\pi\sqrt{LC}}
+$$
+
+where $Z = R$ and the current peaks, E2's resonance with circuit
+coordinates. The phase difference $\tan\varphi = (X_L - X_C)/R$
+explains the power factor: at resonance the circuit looks purely
+resistive, and the utility's meters bill only the in-phase power.
+
+**Ponder (attempt the war).** Attempt to decide the War of Currents
+on physics alone: what could DC not do that AC could, what role did
+H3's transformer play, and what did Edison's safety campaign get
+right that the record should keep?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+DC of Edison's era could not have its voltage transformed cheaply:
+long lines had to run at lamp voltage, and $I^2R$ losses ate the
+grid. AC steps up for transmission and down for use, so power moved
+at $100{,}000\,\text{V}$ and arrived at $110$: the transformer, built
+on Faraday's induction, was the war's decisive weapon. Edison was
+right that higher voltage is more dangerous per contact, and the
+campaign's underlying physics (H6's energy delivered, not volts
+alone) was sound; what lost the war was that no DC transformer
+existed. Today HVDC transmission revives his current for exactly
+the lines where AC's reactance hurts: physics won twice, at
+different distances.
+
+</div>
+</details>
+
+**Ponder (attempt the tank).** At resonance, current peaks. Attempt
+to audit where the energy is during a cycle: what do $L$ and $C$ do
+with the joules they borrow, and why does the source only pay the
+resistor?
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+Energy sloshes between the capacitor's field ($\tfrac{1}{2}CV^2$,
+G5's storage) and the inductor's field ($\tfrac{1}{2}LI^2$), trading
+twice per cycle at rate $\omega_0$: a tank circuit ringing like E2's
+high-Q bell. The source only supplies what the resistor dissipates,
+plus whatever primed the tank; at exact resonance the current is in
+phase with the drive, the power factor is one, and the peak's height
+is $Q = \omega_0 L/R$ times the off-resonance response. The same
+energy bookkeeping as E2's wheel and bell, with copper and vacuum
+for the spring and flywheel.
+
+</div>
+</details>
+
+:::note[Quick check]
+
+1. Compute the peak voltage of a $230\,\text{V}$ rms supply, and the
+   rms current for a $2\,\text{kW}$ kettle.
+2. Compute $X_L$ for $L = 50\,\text{mH}$ at $60\,\text{Hz}$, and
+   $X_C$ for $C = 10\,\mu\text{F}$ at the same frequency.
+3. A series RLC has $R = 20\,\Omega$, $L = 0.10\,\text{H}$, $C =
+   10\,\mu\text{F}$. Compute $f_0$, and the current at resonance for
+   $V = 20\,\text{V}$ rms.
+4. State what inductors and capacitors do with the energy they
+   borrow, and why neither appears on your electricity bill.
+5. Trap: "AC won the war of currents because AC is safer." Decide
+   the physics that actually decided it.
+6. Compute the Q of the circuit in item 3, and its bandwidth in
+   hertz.
+7. A circuit draws $10\,\text{A}$ rms at $230\,\text{V}$ rms with
+   power factor $0.6$ lagging. Compute the real power, and what a
+   capacitor bank does to the factor.
+8. Synthesise with E2 and H3: state what the RLC peak shares with
+   E2's resonance (height-width trade), and what the transformer
+   and the tuned circuit each do with Faraday's law.
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Peak $V_0 = \sqrt{2} \times 230 \approx 325\,\text{V}$,
+which the insulation sees twice per cycle; kettle current $I =
+2000/230 \approx 8.7\,\text{A}$ rms. **2.** $X_L = 2\pi \times 60
+\times 0.05 \approx 18.8\,\Omega$; $X_C = 1/(2\pi \times 60 \times
+10^{-5}) \approx 265\,\Omega$: at house frequencies, capacitors
+pass, inductors resist. **3.** $f_0 = 1/(2\pi\sqrt{10^{-2} \times
+10^{-5}}) = 1/(2\pi\times10^{-3.5}) \approx 159\,\text{Hz}$; at
+resonance $I = V/R = 1\,\text{A}$. **4.** They store it in fields
+($\tfrac{1}{2}LI^2$, $\tfrac{1}{2}CV^2$) and hand it back each half
+cycle: net dissipation zero, so the meter reads only the resistor's
+share, with the phase shift as the tell. **5.** AC won on
+transformation economics: $I^2R$ losses demand high transmission
+voltage, and only AC had a cheap transformer. AC at lamp voltage is
+at least as hazardous as DC at the same voltage; the safety
+campaign was marketing around a real but secondary fact.
+**6.** $Q = \omega_0 L/R = (2\pi \times 159)(0.10)/20 \approx 5.0$;
+bandwidth $f_0/Q \approx 32\,\text{Hz}$: a broad, forgiving peak,
+the suspension-like design point. **7.** Real power $P =
+VI\cos\varphi = 230 \times 10 \times 0.6 = 1380\,\text{W}$, though
+the wires carry $2300\,\text{VA}$: capacitor banks cancel the
+inductive lag, raising the factor toward one and freeing wire
+capacity without adding a watt of load. **8.** The peak's height and
+width trade through one number, Q, exactly as E2's did; the
+transformer uses Faraday's law on an iron core to move voltage, and
+the tuned circuit uses the same law's coupling to select a
+frequency: one law, two industries.
+
+</div>
+</details>
+
+:::
+
+## Worked Example: The Radio's Tuned Front End
+
+**Problem.** A receiver's input circuit has $L = 200\,\mu\text{H}$
+and a variable capacitor swept from $50\,\text{pF}$ to $500\,\text{pF}$,
+with coil resistance $R = 5\,\Omega$. Compute the tuning range, the
+Q at mid-band, and the bandwidth there, and decide what sets how
+many stations the dial can separate.
+
+**Solution.** The tuning range spans
+
+$$
+f_\text{low} = \frac{1}{2\pi\sqrt{2\times10^{-4} \times 5\times
+10^{-10}}} \approx 503\,\text{kHz}, \qquad f_\text{high} =
+\frac{1}{2\pi\sqrt{2\times10^{-4} \times 5\times10^{-11}}} \approx
+1.59\,\text{MHz}
+$$
+
+covering the AM broadcast band. At mid-band ($f \approx 890\,\text{kHz}$):
+
+$$
+Q = \frac{2\pi f L}{R} = \frac{2\pi \times 8.9\times10^5 \times
+2\times10^{-4}}{5} \approx 224
+$$
+
+so the bandwidth is $f/Q \approx 4\,\text{kHz}$, about one AM
+channel's audio width: adjacent stations at $10\,\text{kHz}$ spacing
+sit far outside the peak and are rejected. Station separation is
+therefore set by the coil's resistance, the one loss in the tank:
+lower $R$ means higher Q, narrower windows, and more stations on the
+dial, which is why receiver designers spent a century fighting
+copper. $\blacksquare$
+
+## Common Pitfalls
+
+- **Reading rms as average.** The average of a sine is zero; the rms
+is the power-equivalent, and the peak is $\sqrt{2}$ above it.
+- **Calling reactance resistance.** Reactance stores and returns
+energy with a phase shift; only resistance dissipates, and the
+utility's power factor records the difference.
+- **Believing AC's war was won on safety.** It was won on
+transformation economics, with safety arguments as the campaign's
+advertising; the record should credit the transformer.
+- **Ignoring resonance's selectivity.** A high-Q tank amplifies only
+its band; tuned circuits are filters first and amplifiers second,
+which is why every receiver starts with one.
+
+## Cross-References
+
+- **[E2: Damping and Resonance](/course/e2-damping-and-resonance/)**:
+  the peak, the Q, and the width in mechanical costume.
+- **[H6: DC Circuits](/course/h6-dc-circuits/)**: the conservation
+  rules that survive alternation unchanged.
+- **[H3: Faraday's Induction](/course/h3-faradays-induction/)**: the
+  transformer's law, and AC's reason to exist.
+- **[Stage I: Optics](/hub/)**: the same wave, now at frequencies
+  the eye answers.
 
 ## Diagnostics
 

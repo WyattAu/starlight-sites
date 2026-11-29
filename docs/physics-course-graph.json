@@ -425,7 +425,7 @@
       "id": "H1",
       "stage": "H",
       "title": "Current and the magnetic interaction",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "G2"
       ]
@@ -434,7 +434,7 @@
       "id": "H2",
       "stage": "H",
       "title": "Ampere's law and magnetic fields",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "H1"
       ]
@@ -443,7 +443,7 @@
       "id": "H3",
       "stage": "H",
       "title": "Faraday's induction: changing fields make fields",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "H2",
         "G3"
@@ -453,7 +453,7 @@
       "id": "H4",
       "stage": "H",
       "title": "Maxwell's displacement current: the synthesis",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "H3",
         "G5"
@@ -463,7 +463,7 @@
       "id": "H5",
       "stage": "H",
       "title": "Light as an electromagnetic wave",
-      "status": "queued",
+      "status": "written",
       "depends_on": [
         "H4",
         "E5"
@@ -473,13 +473,13 @@
       "id": "H6",
       "stage": "H",
       "title": "DC circuits: Kirchhoff's laws",
-      "status": "queued"
+      "status": "written"
     },
     {
       "id": "H7",
       "stage": "H",
       "title": "AC circuits and resonance",
-      "status": "queued"
+      "status": "written"
     },
     {
       "id": "I1",
