@@ -471,3 +471,50 @@ written of 78 (4f3f678c0).
 Course now: 74 of 78 (95%). Thirteen stages done (A-N).
 FINAL SPRINT: Stage O - General relativity, Cosmology, QFT, Open
 problems (4 chapters) completes the course.
+
+## COURSE COMPLETE (2026-12-01): 78 of 78 CHAPTERS
+
+Stage O shipped: O1 general relativity (d287424f1), O2 cosmology
+(f2c621909), O3 QFT (0fcc908b6), O4 open problems (8a3851723).
+Graph flipped 78/78, hub map stamped complete (6471b7ee7).
+
+## FULL COURSE LEDGER
+
+Stage A: A1-A5 (measurement/modelling)      -- 5
+Stage B: B1-B7 (motion/force)               -- 7
+Stage C: C1-C5 (momentum/energy)            -- 5
+Stage D: D1-D4 (gravity/orbits)             -- 4
+Stage E: E1-E8 (oscillations/waves/fluids)  -- 8
+Stage F: F1-F6 (heat/thermodynamics)        -- 6
+Stage G: G1-G5 (electrostatics)             -- 5
+Stage H: H1-H7 (magnetism/Maxwell)          -- 7
+Stage I: I1-I5 (optics)                     -- 5
+Stage J: J1-J4 (special relativity)         -- 4
+Stage K: K1-K5 (quantum foundations)        -- 5
+Stage L: L1-L4 (atoms/nuclei/particles)     -- 4
+Stage M: M1-M5 (statistical mechanics)      -- 5
+Stage N: N1-N4 (condensed matter)           -- 4
+Stage O: O1-O4 (GR/cosmology/QFT/frontier)  -- 4
+                                       TOTAL: 78 chapters
+
+Every chapter born to the full standard: The Defect, One-Line
+Reveal, anchored history (named person + date + controversy),
+derivations, two ponders with spoilers, eight-item 4c QC ladder
+with (E)/(M)/(H) tags, worked example, pitfalls, cross-references.
+All gates green per chapter commit; hub map auto-stamped 78/78.
+
+## SPRINT SUMMARY (this session)
+
+Built B3-B7, C1-C5, D1-D4, E1-E8, F1-F6, G1-G5, H1-H7, I1-I5,
+J1-J4, K1-K5, L1-L4, M1-M5, N1-N4, O1-O4 = 66 chapters this
+session (after A1-A5 + B1-B2 from before). Course went from 12 to
+78 written across ~70 commits.
+
+## NEXT (from earlier ledger, still open)
+
+1. Legacy ladder retrofit: 59 QC ladders ranked by audit score
+   (physics topics 1-3 + 26 math core-course ladders) -> born-4c.
+2. Problem-set rewrites: solutions must derive not assert; hint
+   layers, Morin phenomenon ladders, per-distractor diagnosis in
+   fixtures/practice/*.json.
+3. Resolve the 21_monolith decision (3319-line thermal omnibus).
