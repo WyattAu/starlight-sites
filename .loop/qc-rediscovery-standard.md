@@ -352,3 +352,13 @@ are the setup chapters C opens on). Then D (Gravity and Orbits, 4
 chapters) and onward per graph. Stage pages can also get stage
 index/landing pages later if wanted (low priority; sidebar
 autogenerates).
+
+## STAGE C SHIPPED (2026-11-29)
+
+All 5 chapters pushed: C1 momentum (2ef4c8fe3), C2 work/energy
+(4e9e71d07), C3 potential diagrams (9ab114eef), C4 collisions
+(27ef204dc), C5 gyroscopes/stability (c02a631c1). Graph flipped,
+hub map reads 17 written of 78 (3d397c94b).
+
+Course now: A (5) + B (7) + C (5) = 17 written.
+NEXT: Stage D - Gravity and Orbits (4 chapters).
