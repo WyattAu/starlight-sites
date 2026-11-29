@@ -384,3 +384,14 @@ All 8 chapters pushed: E1 oscillators (ca614e075), E2 resonance
 Course now: A(5)+B(7)+C(5)+D(4)+E(8) = 29 written, 37% of the
 course. Four stages done in this sprint (C, D, E + B before).
 NEXT: Stage F per graph (check titles), then G-O.
+
+## STAGE F SHIPPED (2026-11-30)
+
+All 6 chapters pushed: F1 temp/heat/zeroth law (3df4ea479), F2
+ideal gas (27b687a6e), F3 kinetic theory (c096f8443), F4 first law
+(917a56020), F5 second law/entropy (c5549131e), F6 heat engines
+(522ac340e). Graph flipped, hub reads 35 written of 78 (6c1bb7554).
+
+Course now: A(5)+B(7)+C(5)+D(4)+E(8)+F(6) = 35 written, 45%.
+Sprint total this session: B3-B7, C1-C5, D1-D4, E1-E8, F1-F6 =
+28 chapters. NEXT: Stage G - Electrostatics (5 chapters).
