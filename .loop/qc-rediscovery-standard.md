@@ -650,3 +650,28 @@ NEXT (single-block files first, multi-block later):
 4. stage-b-counting.md and the other multi-block math files: each
    needs per-section retrofits (5 blocks and up); budget one session
    per file.
+
+## LATEX MISRENDER FIXED (2026-12-01): Stage A/B backslash corruption
+
+User reported LaTeX misrendering on course/a1-models-not-truths.
+Root cause: every Stage A and Stage B chapter (a1-a5, b1-b7, the
+pre-checkpoint batch) had ALL LaTeX commands written with doubled
+backslashes (\\circ, \\theta, \\text, \\frac...): 943 doubled
+occurrences across 12 files. KaTeX half-parsed them (\\, became a
+line break; \\circ threw parse errors), which is what the user saw.
+
+Fix: replaced every doubled backslash with a single one across the 12
+files (zero matrix environments exist in those chapters, so no legit
+row-separator \\ existed). Cleared two handwave hedges the un-doubling
+exposed in a1. Verified: 0 katex-error occurrences on all 12 live
+pages (a1-b7).
+
+Scope note: the reference tracks' \\ occurrences are legitimate
+matrix row separators inside pmatrix environments and were left
+untouched. New retrofits (C onward) were already clean.
+
+AUDIT SCRIPT GAP THIS EXPOSED: the mechanical audit checks math
+delimiters and prose damage but not rendered-math validity. A
+katex-error scan of the built site (or a grep for \\ followed by a
+non-space character in course pages) would have caught this class at
+authoring time. Queued as a gate-tools candidate.
