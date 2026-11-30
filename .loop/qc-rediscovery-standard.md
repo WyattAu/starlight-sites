@@ -721,3 +721,35 @@ NEXT: h5-quotient-topology, stage-l-algebra, 2b-completeness,
 stage-b-counting (multi-block, 5 sections), then the physics
 reference tracks. The math core-course multi-block files need one
 session each.
+
+## RETROFIT BATCH 6 (2026-12-01)
+
+Three more ladders to full v1.2 compliance (17 of 146):
+- h5-quotient-topology.md (s15 -> clean): inheritance trap (the
+  "expected open set" whose preimage fails to be open), descent
+  criterion with endpoint proof, glued-interval = R/Z homeomorphism
+  via the universal property twice.
+- stage-l-algebra-and-symmetry.md (s15 -> clean): subgroup-test trap
+  (product-closure without inverses, the positive-integers
+  counterexample), homomorphism preservation proofs, the Z/3 into D3
+  injection with Lagrange's divisibility check.
+- 2b-completeness-and-metrisation.md first ladder (s16 -> clean):
+  pointwise-versus-uniform trap (the conflation that makes people
+  think C[0,1] has holes), the nested-rational-intervals
+  counterexample, and the Stage G synthesis proving C[0,1] complete.
+
+Math core course status: 1c-eigenthings, h5-quotient-topology,
+stage-l-algebra, 2b-completeness (first ladder) done. Remaining:
+stage-b-counting (5 blocks), 2b's 3 other blocks, stage-d, stage-m,
+stage-g, stage-i, j6-j7, 1d, 2a, 3b, 3d, f9, h4 -- the math core
+course's remaining ~12 ladders, worst-first per audit.
+
+Also fixed in batch 6: the audit's TRAP regex made wrap-tolerant
+(the\s+error style), which raised trap-present from 22 to 35 ladders
+without touching pages.
+
+NEXT SESSION: 2b's remaining 3 blocks (per-section retrofits), then
+stage-b-counting (5 blocks), then the remaining physics reference
+ladders worst-first (13_fdt s12, 19_irreversible s12,
+7_classical-limit s12 trap=y, 4_hamiltonian s11, 1d s10, 2a s10,
+3b s10, 3d s10, f9 s10, h4 s10).
