@@ -60,11 +60,16 @@ for root in SITES:
             body = t[:idx] + t[close:]
             body_sh = shingles(body)
             qs = re.findall(r"^\d+\. (.+)$", block, flags=re.MULTILINE)
-            ans_block = re.search(r'<div class="wn-spoiler-body">\n\n(.*?)\n\n</div>', block, flags=re.DOTALL)
+            # v1.2 ladders may carry multiple spoiler bodies (nudge layer
+            # before the answers layer): collect across all of them, and
+            # take the item-marked bodies as the answers.
+            bodies = re.findall(r'<div class="wn-spoiler-body">\n\n(.*?)\n\n</div>', block, flags=re.DOTALL)
             answers = []
-            if ans_block:
-                parts = re.split(r"\*\*\d+\.\*\*", ans_block.group(1))
-                answers = [seg.strip() for seg in parts[1:] if seg.strip()]
+            for b in bodies:
+                parts = re.split(r"\*\*\d+\.\*\*", b)
+                segs = [s.strip() for s in parts[1:] if s.strip()]
+                if segs:
+                    answers.extend(segs)
             recall = sum(1 for q in qs if RECALL.match(q))
             trap = any(TRAP.search(a) for a in answers)
             echo = sum(1 for a in answers if shingles(a) & body_sh)
