@@ -624,3 +624,29 @@ NEXT: 2_statistical-mechanics.md (s17, tags=y but no trap/hint),
 12_ising (s17), 15_quantum-statistics-in-detail (s16),
 16_the-debye-model (s16), stage-b-counting (s17), then the long tail
 of the 145.
+
+## RETROFIT BATCH 4 (2026-12-01)
+
+Two more ladders to full v1.2 compliance (8 of 146):
+- 2-thermal-physics/15_quantum-statistics-in-detail.md (s16 -> clean):
+  sign-change comparison opener (0.48 vs 9.5 occupancy), chemical
+  potential shift, BEC ceiling trap (excited share misread as excited
+  death), Pauli pressure at 38 GPa, and the Chandrasekhar M-R scaling
+  as payoff.
+- 2-thermal-physics/16_the-debye-model-of-solids.md (s16 -> clean):
+  model-domain trap (the flawed assumption versus the wrong
+  conclusion), dimension derivation (d-dimensional C ~ T^d), the
+  gamma-theta_D intercept-slope synthesis, copper theta_D computed.
+
+Audit v1.2 numbers after batch 4: fully compliant 8 of 146; trap
+present and hint/tag counts rising through the thermal track (the
+track's short list is now mostly v1.2).
+
+NEXT (single-block files first, multi-block later):
+1. 11_landau-theory-of-phase-transitions.md (s14, single block)
+2. 2-thermal-physics/3_the-grand-canonical-ensemble.md (s15, single)
+3. 2-thermal-physics/20_thermodynamics-of-information-processing.md
+   (s15, single)
+4. stage-b-counting.md and the other multi-block math files: each
+   needs per-section retrofits (5 blocks and up); budget one session
+   per file.
