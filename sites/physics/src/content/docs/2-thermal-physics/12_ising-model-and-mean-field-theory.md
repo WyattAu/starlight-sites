@@ -258,22 +258,38 @@ The 1D Ising model has no phase transition at any finite temperature. The transf
 **Mistake 3: Assuming critical exponents depend on microscopic details**
 Critical exponents are universal: they depend only on the dimensionality of the system and the symmetry of the order parameter, not on the coupling constant $J$ or lattice structure. This universality means that the 2D Ising model on a square lattice and on a triangular lattice have the same critical exponents despite different microscopic Hamiltonians.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. Write the Ising Hamiltonian and explain each symbol's role.
-2. How does the transfer matrix evaluate the 1D partition function, and what is the model's key 1D verdict?
-3. State the Weiss mean-field decoupling of $\sigma_i \sigma_j$.
-4. Write the self-consistency equation for $m$ with and without a field.
-5. Where does the mean-field critical temperature $T_c^{\text{MF}}$ sit, and how does the small-$m$ expansion locate it?
-6. Compare the mean-field and exact critical temperatures for the square lattice.
-7. List the mean-field critical exponents and the exact 2D Ising values.
-8. What is the upper critical dimension, and what does universality claim?
+1. (E) Write the Ising Hamiltonian and explain each symbol's role: what $J > 0$ versus $J < 0$ chooses, and what $h$ drives.
+2. (M) Use the transfer matrix to evaluate the periodic 1D chain's partition function, and derive the model's verdict that no phase transition exists at any $T > 0$.
+3. (M) Derive Weiss's decoupling $\sigma_i \sigma_j \to \sigma_i \langle \sigma_j \rangle + \langle \sigma_i \rangle \sigma_j - \langle \sigma_i \rangle \langle \sigma_j \rangle$ by adding and subtracting $\langle \sigma_i \rangle \langle \sigma_j \rangle$, and state the physical picture it trades exactness for.
+4. (M) From the decoupled Hamiltonian, derive the self-consistency equation $m = \tanh[\beta (zJm + h)]$ at $h = 0$, and explain why $m = 0$ is always a solution.
+5. (H) Trap: "Mean-field gives $T_c^{\text{MF}} = zJ/k_B$ while the exact 2D answer is $2/\ln(1+\sqrt{2})\,J/k_B$, so mean-field is a crude overestimate to be discarded." Diagnose the two things this reading gets wrong.
+6. (M) Verify that the small-$m$ expansion $m \approx \beta zJm - (\beta zJ)^3 m^3/3$ locates $T_c^{\text{MF}}$: show the nonzero solution appears only when $\beta zJ > 1$.
+7. (H) Compute the mean-field exponents from the expansions near $T_c^{\text{MF}}$, set them against the exact 2D Ising values, and decide which exponent's failure is the largest and why.
+8. (H) State the universality claim precisely, and use it to decide what two different ferromagnets can and cannot change about each other's critical exponents.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: ask in which spatial dimensions the critical fluctuations are
+weak enough for mean-field to be exact, and what happens to the
+fluctuations as $d \to 4$ from below.
+
+Slot 8: the claim has two coordinates, dimensionality and symmetry;
+microscopic details are precisely the coordinates it does not list.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $\mathcal{H} = -J \sum_{\langle i,j \rangle} \sigma_i \sigma_j - h \sum_i \sigma_i$ with $\sigma_i \in \{-1, +1\}$; $J > 0$ couples nearest neighbours ferromagnetically and $h$ is the external field. **2.** $Z = \mathrm{Tr}\, \mathbf{T}^N = \lambda_+^N + \lambda_-^N$ with $\mathbf{T}$ the 2 by 2 bond matrix; in the thermodynamic limit $Z = \lambda_+^N$. Verdict: no phase transition at any $T > 0$; $m \to 0$ as $h \to 0$. **3.** $\sigma_i \sigma_j \approx \sigma_i \langle \sigma_j \rangle + \langle \sigma_i \rangle \sigma_j - \langle \sigma_i \rangle \langle \sigma_j \rangle$: each spin interacts with the average, not with individual neighbours. **4.** With field: $m = \tanh[\beta (zJm + h)]$. At $h = 0$: $m = \tanh(\beta zJm)$. **5.** $T_c^{\text{MF}} = zJ/k_B$: expanding $m = \tanh(\beta zJm)$ for small $m$ gives $m \approx \beta zJm - (\beta zJ)^3 m^3/3$, and a nonzero solution appears only when $\beta zJ > 1$. **6.** Mean field: $k_B T_c = zJ = 4J$ for $z = 4$; exact (Onsager): $k_B T_c/J = 2/\ln(1+\sqrt{2}) \approx 2.269$. The overestimate factor is $4/2.269 \approx 1.76$. **7.** Mean field: $\beta = 1/2$, $\gamma = 1$, $\alpha = 0$ (jump), $\nu = 1/2$. Exact 2D: $\beta = 1/8$, $\gamma = 7/4$, $\alpha = 0$ (logarithm), $\nu = 1$. **8.** Mean field is exact for $d > 4$ and wrong below: above $d = 4$, critical fluctuations are too weak to shift the exponents. Universality: the exponents depend only on dimensionality and symmetry, not on microscopic details.
+**1.** $\mathcal{H} = -J \sum_{\langle i,j \rangle} \sigma_i \sigma_j - h \sum_i \sigma_i$ with $\sigma_i \in \{-1, +1\}$: the $J$ term rewards aligned neighbours ($J > 0$ ferromagnetic, $J < 0$ antiferromagnetic) and $h$ is the external field biasing spins one way. **2.** $Z = \mathrm{Tr}\, \mathbf{T}^N = \lambda_+^N + \lambda_-^N$ with $\mathbf{T}$ the 2 by 2 bond matrix; in the thermodynamic limit $Z = \lambda_+^N$. The verdict: solving $m = \tanh(\beta h)$ at $h \to 0^+$ gives $m = 0$ for every finite $T$, so the 1D chain never orders: thermal fluctuations destroy long-range order in one dimension at any nonzero temperature. **3.** Add and subtract the product: $\sigma_i\sigma_j = \sigma_i\langle\sigma_j\rangle + \langle\sigma_i\rangle\sigma_j - \langle\sigma_i\rangle\langle\sigma_j\rangle + (\sigma_i - \langle\sigma_i\rangle)(\sigma_j - \langle\sigma_j\rangle)$. The decoupling drops the last (fluctuation) term: each spin now interacts with the field created by the *average*, not with individual neighbours. The trade: fluctuations vanish, correlations die, and the exponents become classical. **4.** Under the decoupling every spin feels $h_\text{eff} = h + zJm$, so $m = \tanh[\beta(zJm + h)]$; at $h = 0$, $m = 0$ solves it because $\tanh(0) = 0$: the paramagnetic solution exists at every temperature, and the question is only whether an ordered solution also exists. **5.** Wrong twice. First, mean-field is *exact* above the upper critical dimension $d_c = 4$: the discarded fluctuations are weak when each spin has many neighbours, so the "overestimate" is a theorem in high dimensions, not an approximation to apologise for. Second, the quantitative failure concentrates in the exponents ($\beta = 1/2$ against $1/8$; $\gamma = 1$ against $7/4$): what mean-field gets wrong is the *size* of fluctuations near $T_c$, and that is where the real physics of low dimensions lives. The right reading: keep mean-field as the $d > 4$ truth and the fluctuation corrections as the low-dimensional story. **6.** For $\beta zJm < 1$ the linear term dominates and only $m = 0$ solves $m = \tanh(\beta zJm)$; for $\beta zJm > 1$ the linear coefficient exceeds unity and a nonzero fixed point appears continuously, so $T_c^{\text{MF}} = zJ/k_B$ is exactly where the expansion's coefficient passes through one: the transition is the loss of stability of the paramagnetic solution. **7.** From $m \propto (T_c - T)^{1/2}$: $\beta^{\text{MF}} = 1/2$; from the susceptibility's divergence $\gamma^{\text{MF}} = 1$; from the specific heat's jump $\alpha^{\text{MF}} = 0$; from the correlation length $\nu^{\text{MF}} = 1/2$. Onsager's exact values: $\beta = 1/8$, $\gamma = 7/4$, $\nu = 1$. The largest failure is $\beta$: the order parameter's approach to zero is four times slower than mean-field claims, because critical fluctuations (droplets of flipped spins at every scale, M5's opalescence) eat most of the ordered moment. **8.** Universality: the critical exponents depend only on the dimension of space and the symmetry of the order parameter, not on lattice structure, coupling constants, or microscopic chemistry. So iron and a nearest-neighbour Ising lattice on different geometries share exponents (same symmetry class), while changing the symmetry class (Ising to XY to Heisenberg) moves them. What two ferromagnets cannot change about each other: their shared exponents; what they can: their $T_c$, their $\gamma$-amplitudes, and everything away from the critical point.
 
 </div>
 </details>
