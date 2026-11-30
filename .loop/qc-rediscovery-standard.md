@@ -553,3 +553,52 @@ course hrefs render on the hub).
 
 RULE LEARNED: watch the gate run after every push batch, not just
 the local gates. The CI-only policy makes the gate the build.
+
+## QUESTION SPEC v1.2.0 + CORPUS TABLE (2026-11-30)
+
+New deliverable: docs/standards/questions/problem-books.md, a
+comparison of 100 famous problem books (math 40, physics 30,
+statistics 30) on difficulty marking, hint architecture, answer
+style, trap culture, and ladder structure, with a synthesis of what
+the corpus agrees on.
+
+Spec upgraded to v1.2.0 from the corpus synthesis:
+- rule 8 widened: hook taxonomy gains the estimate and independent
+  computation (Krotov, Nahin, Concrete Mathematics)
+- rule 9 new: graduated hints, three stages (nudge, route, solution);
+  QC ladders owe a nudge on trap + hardest slots
+- rule 10 new: difficulty marking (E)/(M)/(H) with a defined rubric,
+  now mandatory in QC ladders
+- rule 11 new: provenance line for adapted problems
+- rule 12 new: the closing remark on problem-set solutions
+- anti-pattern 9: the hintless cliff
+- patterns.md gains P1-P4; review-checklist gains items 15-18 and the
+  corpus check; README updated
+
+Audit script upgraded to v1.2: full-answer capture (the old
+first-line regex undercounted bare answers 294 -> 23 and overcounted
+echo), multi-spoiler parse (nudge layer before answers), mandatory
+tags/hints as compliance gates, provenance heuristic.
+
+## v1.2 BASELINE AND RETROFIT PROGRESS
+
+v1.2 baseline: 0 of 146 ladders fully compliant (tags + hint + trap
+gates). Recall overuse 46 ladders; trap present 22; hint layer 1.
+
+Retrofitted so far:
+- 1c-eigenthings.md (math core, worst: recall=15): five recall-only
+  quick checks replaced with one born-4c 8-item v1.2 ladder (tags,
+  nudge layer, provenance lines, verification hooks) plus tagged
+  problem set with nudge on Problem 7. FULLY COMPLIANT (1 of 146).
+- 3_lagrangian-mechanics.md (worst echo=8: the block was duplicated
+  wholesale): duplicate removed, born-4c 8-item v1.2 ladder with
+  fresh transforming answers, Atwood/hoop/normal-mode instances,
+  gauge-freedom and energy-function items. FULLY COMPLIANT (2 of
+  146).
+
+NEXT (worst-first per audit):
+1. 2-thermal-physics/1_the-laws-of-thermodynamics.md (s24)
+2. 2-thermal-physics/10_phase-transitions.md (s22)
+3. 2-thermal-physics/4_fermi-gas-at-finite-temperature.md (s18)
+4. stage-b-counting.md (s17), 2_statistical-mechanics.md (s17),
+   12_ising (s17), then the rest of the 145.
