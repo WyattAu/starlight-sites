@@ -18588,115 +18588,118 @@ indeed $\chi_T(0) = (-1)^n \det T$.
 (1B, multilinearity of the determinant in rows), and $\det T \neq 0$ is
 exactly invertibility (1B, Corollary 4.9). $\blacksquare$
 
-**Quick check.**
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. Define an eigenvalue of $T$.
-2. Why is $E_\lambda$ a subspace?
-3. State the directness property of eigenspaces for distinct eigenvalues.
-4. Which operator kills all but one eigenspace in Proposition 1.1's proof?
-5. Must a real $2 \times 2$ rotation have a real eigenvalue?
+1. (E) Compute the characteristic polynomial of $A = \begin{pmatrix} 3 & 0 \\ 0 & 3 \end{pmatrix}$, list its eigenvalues with multiplicities, and exhibit a basis of eigenvectors.
+2. (E) Show that $E_{\lambda_1} \cap E_{\lambda_2} = \{0\}$ whenever $\lambda_1 \neq \lambda_2$, by comparing the two eigenvalue equations on a common vector.
+3. (M) Prove that similar matrices have the same characteristic polynomial, and conclude that $ST$ and $TS$ share eigenvalues whenever $S$ is invertible.
+4. (M) For the quarter-turn $R = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ over $\mathbb{R}$: compute $\chi_R$, decide whether the diagonalisability criterion 4.3 applies, and find $R$'s eigenvalues over $\mathbb{C}$.
+5. (H) Prove or disprove: every matrix with a repeated eigenvalue is non-diagonalisable. (After the classical diag-versus-shear contrast.)
+6. (M) Let $T$ be triangular with diagonal entries $(\lambda, \lambda, \mu)$, $\lambda \neq \mu$. Show $1 \leq \dim E_\lambda \leq 2$, and construct examples realising both extremes.
+7. (H) For $A = \begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}$: compute $\chi_A$, verify $\chi_A(A) = 0$ by direct multiplication, and use the identity to write $A^{-1}$ as a polynomial in $A$.
+8. (H) Prove Cayley-Hamilton for every $2 \times 2$ matrix $A = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$ by direct entrywise computation of $\chi_A(A)$.
 
-*Answers:* **1.** A scalar $\lambda$ with $T v = \lambda v$ for some $v
-\neq 0$. **2.** It is the kernel of the linear map $T - \lambda
-\operatorname{id}$. **3.** The sum of eigenspaces for pairwise distinct
-eigenvalues is direct. **4.** $\prod_{j \neq i} (T - \lambda_j
-\operatorname{id})$. **5.** No: the rotation by a right angle has no real
-eigenvalue (over $\mathbb{C}$ it has $\pm i$).
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
 
-**Quick check.**
+Slot 5: a repeated root limits nothing by itself; look for a witness
+among the matrices that are already diagonal.
 
-1. Define $\chi_T$ and state why it is basis-independent.
-2. State the eigenvalue test in terms of $\chi_T$.
-3. Which declared input guarantees roots over $\mathbb{C}$?
-4. What is the degree and leading coefficient of $\chi_T$?
-5. What is $\chi_T(t)$ when $T$ is the identity on an $n$-dimensional space?
+Slot 8: write $\chi_A(t) = t^2 - (a+d)t + (ad - bc)$; compute $A^2$,
+subtract $(a+d)A$, add $(ad - bc)I$, and clear the four entries one at
+a time.
 
-*Answers:* **1.** $\chi_T(t) = \det(tI - B)$; another basis conjugates $B$
-by $S$ and determinants cancel $\det S$ (Proposition 2.1). **2.** $\lambda$
-is an eigenvalue iff $\chi_T(\lambda) = 0$ (Proposition 2.2). **3.** The
-fundamental theorem of algebra (Corollary 2.3). **4.** Degree $n$, monic.
-**5.** $(t - 1)^n$.
+</div>
+</details>
 
-**Quick check.**
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
 
-1. State the triangularisation theorem and name the declared input.
-2. Which Level 1B structure does the induction step use?
-3. What are the eigenvalues of a triangular matrix?
-4. Why do the lifted quotient vectors give a basis of $V$?
-5. What is $\chi_T(t)$ in a triangularising basis?
+**1.** $\chi_A(t) = \det(tI - A) = (t-3)^2$: eigenvalue $3$ with algebraic multiplicity $2$, and the standard basis $e_1, e_2$ is already a basis of eigenvectors. Verification: the matrix is diagonal, so the diagonalisability criterion holds by inspection.
 
-*Answers:* **1.** Over $\mathbb{C}$ every endomorphism is upper
-triangular in some basis; the fundamental theorem of algebra.
-**2.** The quotient $V/L$ and its universal property (1B, Theorem 3.2).
-**3.** The diagonal entries (Corollary 3.2). **4.** $u$ plus lifts of a
-basis of $V/L$: $n$ vectors spanning $V$ (rank–nullity). **5.** $\prod_i (t - d_i)$.
+**2.** Key idea: one comparison kills the intersection. If $v \in E_{\lambda_1} \cap E_{\lambda_2}$, then $\lambda_1 v = Tv = \lambda_2 v$, so $(\lambda_1 - \lambda_2)v = 0$, and $\lambda_1 \neq \lambda_2$ forces $v = 0$. Proposition 1.1's directness is this argument iterated.
 
-**Quick check.**
+**3.** Key idea: conjugation cancels out of the determinant (Proposition 2.1's route). $\chi_{S^{-1}TS}(t) = \det(tI - S^{-1}TS) = \det\big(S^{-1}(tI - TS)S\big) = \det(tI - TS) = \chi_{TS}(t)$ for invertible $S$; equal polynomials have equal roots, so $ST$ and $TS$ share eigenvalues. (Classical exercise; general square $S$ needs the density argument of Problem 3 below.)
 
-1. Define the two multiplicities of an eigenvalue.
-2. Which one dominates?
-3. State the diagonalisability criterion.
-4. Why is the sum of eigenspaces direct?
-5. Give a non-diagonalisable $2 \times 2$ matrix.
+**4.** $\chi_R(t) = t^2 + 1$: no real roots, so criterion 4.3(i) fails over $\mathbb{R}$ and $R$ has no real eigenbasis. Over $\mathbb{C}$, $\chi_R$ splits with roots $\pm i$. Verification: $R(1, i)^T = (-i, 1)^T = -i\,(1, i)^T$, so $(1, i)$ is an eigenvector for $-i$.
 
-*Answers:* **1.** Algebraic: multiplicity as a root of $\chi_T$;
-geometric: $\dim E_\lambda$. **2.** The algebraic (Theorem 4.2).
-**3.** $\chi_T$ splits and algebraic equals geometric for every eigenvalue
-(Theorem 4.3). **4.** Proposition 1.1. **5.** The shear $\begin{pmatrix} 1
-& 1 \\ 0 & 1 \end{pmatrix}$: $\chi = (t-1)^2$ but $E_1$ is
-one-dimensional.
+**5.** Disprove: $\begin{pmatrix} 2 & 0 \\ 0 & 2 \end{pmatrix}$ has the repeated eigenvalue $2$ and is already diagonal. The tempting move reads Theorem 4.3 backwards: a repeated algebraic multiplicity only *permits* geometric failure (the shear realises it), it never *forces* one. The contrast diag-versus-shear at equal $\chi$ is the entire content of criterion (ii).
 
-**Quick check.**
+**6.** $T - \lambda\operatorname{id}$ is triangular with diagonal $(0, 0, \mu - \lambda)$, two of which vanish, so Lemma 4.1 gives $\operatorname{rank} \geq 1$ and $\dim E_\lambda \leq 2$; $E_\lambda \neq 0$ gives $\dim \geq 1$. Both extremes occur: the diagonal block $\operatorname{diag}(\lambda, \lambda, \mu)$ realises $2$, and the block $\begin{pmatrix} \lambda & 1 \\ 0 & \lambda \end{pmatrix}$ beside $\mu$ realises $1$. Criterion 4.3(ii) is exactly this case split.
 
-1. State Cayley–Hamilton.
-2. What does $T$ invertible say about $\chi_T(0)$?
-3. Where does the induction step evaluate $\chi_{\bar{T}}$?
-4. What is $\chi_T(0)$ in terms of $\det T$?
-5. Every complex endomorphism satisfies a monic polynomial of what degree?
+**7.** $\chi_A(t) = t^2 - 5t + 6$. Substituting: $A^2 = \begin{pmatrix} 4 & 5 \\ 0 & 9 \end{pmatrix}$, $5A = \begin{pmatrix} 10 & 5 \\ 0 & 15 \end{pmatrix}$, and $A^2 - 5A + 6I$ is the zero matrix entry by entry. The identity rearranges to $A^2 = 5A - 6I$; multiplying by $A^{-1}$ gives $A - 5I + 6A^{-1} = 0$, so $A^{-1} = (5I - A)/6$. Verification: $AA^{-1} = I$ by multiplication, and $\det A = 6$ confirms $6A^{-1} = \operatorname{adj}(A)$.
 
-*Answers:* **1.** $\chi_T(T) = 0$ (Theorem 5.1). **2.** $\chi_T(0) \neq
-0$ (Corollary 5.2). **3.** On the quotient endomorphism $\bar{T}$ of $V/L$,
-where the induction hypothesis applies. **4.** $\chi_T(0) = (-1)^n \det T$.
-**5.** Degree $n$: its own characteristic polynomial.
+**8.** $\chi_A(t) = t^2 - (a+d)t + (ad - bc)$, and $A^2 = \begin{pmatrix} a^2 + bc & b(a+d) \\ c(a+d) & d^2 + bc \end{pmatrix}$. Entrywise: $(1,1)$ of $\chi_A(A)$ is $a^2 + bc - a(a+d) + ad - bc = 0$; $(1,2)$ is $b(a+d) - b(a+d) = 0$; $(2,1)$ is $c(a+d) - c(a+d) = 0$; $(2,2)$ is $d^2 + bc - d(a+d) + ad - bc = 0$. Zero matrix: Cayley-Hamilton holds in dimension two, and the computation displays the mechanism, the off-diagonal entries cancelling by symmetry while each diagonal entry closes to $a^2 + bc - a^2 - ad + ad - bc = 0$. Every higher dimension repeats this bookkeeping with section 5's quotient trick standing in for the algebra.
+
+</div>
+</details>
 
 :::
+
 ## 6. Problems
 
-**Problems.** The quick checks above tested recall. These chain several
-results and require full written arguments; hints are included where the jump
-is large.
+**Problems.** The ladder above tested the chapter's core moves; these
+chain several results and require full written arguments. Route sketches
+stand in for the route stage of the hint ladder, and Problem 7 carries a
+nudge (rule 9).
 
-1. Compute $\chi_T$ for the shear $T = \begin{pmatrix} 1 & 1 \\ 0 & 1
-   \end{pmatrix}$ and prove $T$ is not diagonalisable. ($\chi = (t-1)^2$;
-   $E_1 = \ker(T - I) = \operatorname{span}(e_1)$ has dimension $1 < 2 =
-   $ algebraic multiplicity; Theorem 4.3 fails.)
-2. Prove that if $\chi_T$ has $n$ distinct roots then $T$ is
-   diagonalisable. (Distinct roots means every algebraic multiplicity is $1$,
+1. (E) Compute $\chi_T$ for the shear $T = \begin{pmatrix} 1 & 1 \\ 0 & 1
+   \end{pmatrix}$ and prove $T$ is not diagonalisable. (Route: $\chi =
+   (t-1)^2$; $E_1 = \ker(T - I) = \operatorname{span}(e_1)$ has dimension $1 < 2 =
+   $ algebraic multiplicity, so Theorem 4.3 fails.)
+2. (M) Prove that if $\chi_T$ has $n$ distinct roots then $T$ is
+   diagonalisable. (Route: distinct roots means every algebraic multiplicity is $1$,
    and $\dim E_\lambda \geq 1$ for each root, so Theorem 4.2 forces
    equality.)
-3. Prove that $ST$ and $TS$ have the same characteristic polynomial, for any
-   square matrices $S, T$. ($\det(tI - ST) = \det\big(S(tI - TS)S^{-1}
+3. (M) Prove that $ST$ and $TS$ have the same characteristic polynomial, for any
+   square matrices $S, T$. (Provenance: a classical exercise, after
+   Lang's linear algebra. Route: $\det(tI - ST) = \det\big(S(tI - TS)S^{-1}
    \big) = \det(tI - TS)$, using multiplicativity and $S S^{-1} = I$ when
    $S$ is invertible; handle general $S$ by a density or continuity argument,
    or restrict to invertible $S$ as the classical statement assumes.)
-4. Prove that an idempotent endomorphism ($T^2 = T$) is diagonalisable with
-   eigenvalues contained in $\{0, 1\}$. (Every $v$ splits as $T v +
+4. (M) Prove that an idempotent endomorphism ($T^2 = T$) is diagonalisable with
+   eigenvalues contained in $\{0, 1\}$. (Route: every $v$ splits as $T v +
    (v - T v)$ with the first part in $E_1$ and the second in $E_0 = \ker
    T$; the splitting is direct because a vector in both is killed and fixed
    at once.)
-5. Prove that a triangular matrix is invertible if and only if every diagonal
-   entry is nonzero. (Determinant as the diagonal product, 1B Problem 7, plus
+5. (E) Prove that a triangular matrix is invertible if and only if every diagonal
+   entry is nonzero. (Route: determinant as the diagonal product, 1B Problem 7, plus
    Corollary 4.9.)
-6. Prove Proposition 1.1 again by induction on $k$, using only the
+6. (M) Prove Proposition 1.1 again by induction on $k$, using only the
    definition of independence and the operators $T - \lambda_j
-   \operatorname{id}$. (Apply $(T - \lambda_k \operatorname{id})$ first;
+   \operatorname{id}$. (Route: apply $(T - \lambda_k \operatorname{id})$ first;
    the result is a shorter vanishing combination of eigenvectors for the
    remaining distinct eigenvalues.)
-7. Prove that if $T$ is triangularisable with distinct diagonal entries then
-   every eigenspace is one-dimensional. (Two independent eigenvectors for
-   $\lambda$ would give geometric multiplicity $2$ against algebraic
-   multiplicity $1$, contradicting Theorem 4.2.)
+7. (H) Prove that if $T$ is triangularisable with distinct diagonal entries then
+   every eigenspace is one-dimensional.
+
+<details class="wn-spoiler">
+<summary>Nudge (Problem 7)</summary>
+<div class="wn-spoiler-body">
+
+Two independent eigenvectors for the same $\lambda$ would give geometric
+multiplicity $2$; count the diagonal entries equal to $\lambda$ and
+compare through Theorem 4.2.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Route and answer (Problem 7)</summary>
+<div class="wn-spoiler-body">
+
+Two independent eigenvectors for $\lambda$ would give geometric
+multiplicity $2$ against algebraic multiplicity $1$, contradicting
+Theorem 4.2. Remark: the same argument shows every triangular matrix
+with all-distinct diagonal entries is diagonalisable, the strictest
+form of the criterion's sufficient half.
+
+</div>
+</details>
 
 ### The One-Line Reveal (for this page)
 
