@@ -197,22 +197,100 @@ where $+$ is for fermions (Fermi-Dirac) and $-$ is for bosons (Bose-Einstein). T
 - **The fugacity $z = e^{\beta\mu}$ parameterises particle number:** The grand partition function is a power series in $z$, where each coefficient encodes the thermodynamics of the $N$-particle sector.
 - **Ideal gas statistics emerge:** The grand canonical treatment of the ideal gas reproduces the canonical results ($\langle E \rangle = \frac{3}{2}Nk_BT$, $PV = Nk_BT$) without the need to compute $N$-particle partition functions.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. What does the grand canonical ensemble fix, and what does it let fluctuate?
-2. Write the grand partition function.
-3. State the grand potential's relation to pressure for an ideal gas.
-4. What does the number fluctuation measure, and what does it equal?
-5. Name one physical problem the grand ensemble handles naturally.
-6. How do Fermi-Dirac and Bose-Einstein statistics emerge in the grand formalism?
-7. What is the chemical potential's role in the distribution?
-8. State the adsorption application's reading.
+1. (E) Write the grand partition function for a subsystem whose only accessible states are $E = 0$ (vacant) and $E = \varepsilon$, $N = 1$ (occupied), at temperature $T$ and chemical potential $\mu$. Compute the probability the site is occupied when $\beta\mu - \beta\varepsilon = 0$.
+2. (E) Derive the mean occupation number $\bar{N} = z\,\partial\Xi/\partial z$ for that same site, and confirm it reproduces the occupancy you just computed.
+3. (M) Show that the relative number fluctuation obeys $\frac{\langle(\Delta N)^2\rangle}{\langle N\rangle^2} = \frac{k_B T \kappa_T}{V}$, and evaluate it for one mole of ideal gas at $1\,\text{atm}$.
+4. (M) Prove the grand potential's relation $\Xi = -kT\ln\Xi = PV$ for the ideal gas by substituting $\ln\Xi = zV/\lambda^3$, and derive $P = kT z/\lambda^3$.
+5. (H) Trap: "The grand ensemble lets $N$ fluctuate, so energy conservation is violated: particles enter and leave carrying their energy, and the first law cannot hold." Diagnose the error, and state which conservation law the ensemble *does* enforce and through which parameter.
+6. (M) Show that the Fermi-Dirac and Bose-Einstein occupation numbers emerge as the mean occupancy of a single-particle state in the grand ensemble with the $\pm 1$ from the two statistics' multiplicity counting.
+7. (M) An adsorption surface has $N_s$ sites, each binding at most one molecule with binding energy $-\varepsilon_0$. Derive the Langmuir isotherm $\theta = \frac{KP}{1 + KP}$ from the grand ensemble's site occupancy.
+8. (H) A quantum gas's fugacity $z = e^{\beta\mu}$ approaches its classical limit $z \ll 1$ exactly when the gas is non-degenerate. Show that $z \ll 1$ is equivalent to $n\lambda^3 \ll 1$, and compute $n\lambda^3$ for helium gas at $300\,\text{K}$, $1\,\text{atm}$.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: track one particle entering: it carries energy in *with* it, and
+the reservoir's ledger absorbs the bookkeeping. What quantity is
+conserved *across* the exchange, and which Lagrange multiplier enforces
+it?
+
+Slot 8: write $n = z/\lambda^3$ from the ideal-gas grand potential, then
+read the degeneracy parameter off the product.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Temperature and chemical potential (via a reservoir); particle number fluctuates. **2.** Xi := sum_N sum_states e^{-beta (E - mu N)}. **3.** Grand potential Omega = -P V: for an ideal gas, P = kT lambda^{-3} z with z the fugacity. **4.** The compressibility: variance of N over N squared equals kT times the isothermal compressibility. **5.** Adsorption: a surface exchanging particles with a gas, counted by the grand ensemble's occupation numbers. **6.** They are the grand ensemble's mean occupation numbers for fermion and boson single-particle states. **7.** States fill until their single-particle energy reaches mu: occupancy is set by E - mu against kT. **8.** The surface's adsorbed fraction is counted by the same distribution the gas obeys: the grand ensemble gives the isotherm.
+**1.** $\Xi = 1 + ze^{-\beta\varepsilon}$ with the fugacity $z =
+e^{\beta\mu}$. Occupied probability $P = \frac{ze^{-\beta\varepsilon}}
+{1 + ze^{-\beta\varepsilon}}$; at $\beta\mu - \beta\varepsilon = 0$ the
+numerator is $1$, so $P = 1/2$: a coin flip, which is the claim's whole
+content (the site is half-bound when the binding energy equals the
+chemical potential).
+
+**2.** $\bar{N} = z\,\partial\Xi/\partial z = \frac{ze^{-\beta\varepsilon}}
+{1 + ze^{-\beta\varepsilon}}$: the same $0.5$ at $\beta(\mu - \varepsilon)
+= 0$. Verification: it is the Fermi-Dirac-like occupancy with the sign
+convention of a bound state, and it saturates at $1$ as $z \to \infty$,
+never exceeding one site's capacity.
+
+**3.** From $\langle(\Delta N)^2\rangle = kT\,\partial\langle N\rangle/
+\partial\mu = \langle N\rangle^2 k_B T\kappa_T/V$: for one mole at
+$1\,\text{atm}$, $\kappa_T \approx 1/V_m P$ with $V_m = 24.5\,\text{L}$,
+so $\frac{\langle(\Delta N)^2\rangle}{\langle N\rangle^2} = \frac{k_B
+T}{P V_m} = \frac{1}{N_A} \approx 1.7\times10^{-24}$: relative
+fluctuations of one part in $10^{12}$ per particle, invisible in
+bulk but decisive for single-molecule experiments.
+
+**4.** $\ln\Xi = \sum_{N=0}^\infty \frac{(zV/\lambda^3)^N}{N!} =
+zV/\lambda^3$ (the ideal-gas states are independent), so $\Xi =
+-kT\ln\Xi = -kT zV/\lambda^3 = -PV$, giving $P = kT z/\lambda^3$: the
+grand potential is the equation of state, and the fugacity is the
+pressure written in de Broglie units.
+
+**5.** The mistake is treating exchange as a violation: particle
+exchange *is* energy-conserving. Each
+particle entering carries its energy $E$ plus its $\mu N$ bookkeeping,
+and the reservoir absorbs the difference; the ensemble's constrained
+maximum fixes $\langle E \rangle - \mu\langle N\rangle$, which is the
+first law's ledger with $-\mu N$ as the chemical work term. The law
+actually enforced is energy conservation with the chemical potential as
+the exchange price (L4's $\mu$ from the same ledger); what fluctuates
+is the population, not the accounts.
+
+**6.** One single-particle state $E$ in the grand ensemble has
+$\Xi_\text{state} = 1 \pm ze^{-\beta E}$ (the sign depending on whether
+the statistics allow at most one occupant, for fermions, or any number,
+for bosons). Mean occupancy: $\bar{N} = \frac{1}{e^{\beta(E-\mu)}
+\mp 1}$: minus for fermions (exclusion), plus for bosons (clumping).
+The whole quantum statistics of M4 drops out of the ensemble's
+multiplicity signs.
+
+**7.** A site is vacant ($E = 0$, $N = 0$) or bound ($E = -\varepsilon_0$,
+$N = 1$), and the gas reservoir fixes $\mu$; the bound fraction $\theta
+= \frac{ze^{\beta\varepsilon_0}}{1 + ze^{\beta\varepsilon_0}}$. With the
+gas's fugacity $z = P/P_0(T)$ absorbed into one constant: $\theta =
+\frac{KP}{1 + KP}$, the Langmuir isotherm, where $K$ carries the
+binding energy. Its limits are the physics: $\theta \to 1$ as $P \to
+\infty$ (sites saturate) and $\theta \to 0$ as $P \to 0$ (sites empty),
+with no intermediate plateau unless there are two site species.
+
+**8.** From $P = kTz/\lambda^3$ and $P = nkT$: $z = n\lambda^3$, so the
+fugacity *is* the degeneracy parameter $n\lambda^3$. For helium at
+$300\,\text{K}$, $1\,\text{atm}$: $\lambda = h/\sqrt{2\pi mkT} \approx
+7.3\times10^{-11}\,\text{m}$, so $n\lambda^3 = 2.5\times10^{25} \times
+(7.3\times10^{-11})^3 \approx 9.7\times10^{-6} \ll 1$: helium at room
+conditions is deeply non-degenerate, classical counting is exact, and
+quantum degeneracy waits for either cold (higher $\lambda$) or dense
+(larger $n$).
 
 </div>
 </details>

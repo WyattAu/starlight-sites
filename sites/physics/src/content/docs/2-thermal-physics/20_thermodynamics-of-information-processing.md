@@ -186,22 +186,91 @@ This enormous gap demonstrates that current computing is limited not by thermody
 
 Landauer's principle reveals that information is physical: erasing a bit must dissipate at least kT ln 2 of heat because erasure reduces the entropy of the information-bearing system, and the second law demands compensation in the environment. Maxwell's demon fails because acquiring and erasing information about particles costs energy that exactly cancels the apparent entropy decrease. The vast gap between the Landauer limit and current CMOS technology shows that modern computing is limited by engineering, not by fundamental physics. Reversible computing aims to close this gap by never erasing information during computation.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. State the Landauer limit in energy and in electronvolts at room temperature, and the order-of-magnitude gap to a modern CMOS switch.
-2. What does closing the CMOS-to-Landauer gap require?
-3. What did Bennett's 1982 argument show about where computation pays?
-4. Name the canonical reversible logic gates and the tape-restoring trick.
-5. Write Shannon's entropy and the quasi-static erasure equality.
-6. Why does erasure cost while writing does not?
-7. Where does Maxwell's demon's cycle actually fail?
-8. Give the ATP energy scale, and the flip-flop example's cost in $k_B T$ per operation.
+1. (M) Compute the Landauer limit $k_B T\ln 2$ at room temperature in electronvolts, and set it against era-2000 CMOS ($\sim 10^4\,k_B T$ per switch) and modern nodes ($10^2$ to $10^3\,k_B T$): state the gap in orders of magnitude.
+2. (H) Diagnose what closing the CMOS-to-Landauer gap requires, and decide why incremental voltage tuning cannot reach it.
+3. (M) Show, following Bennett's 1982 argument, that a computation can be logically reversible at every step, and locate exactly where dissipation occurs in the cycle.
+4. (E) Name the canonical reversible logic gates and describe the tape-restoring trick that makes arbitrary computation reversible.
+5. (M) Write Shannon's entropy and derive the quasi-static erasure equality $Q \ge k_B T\ln 2$ from $\Delta S_{\text{system}} + \Delta S_{\text{bath}} = 0$.
+6. (M) Explain why erasure costs $k_B T\ln 2$ while writing is thermodynamically free, using the many-to-one versus one-to-many phase-space counting.
+7. (H) Trap: locate where Maxwell's demon's cycle actually fails, and show that the harvested work cancels against the demon's own bookkeeping.
+8. (M) Compute the ATP hydrolysis energy in $k_B T$ units, and the flip-flop example's dissipation per operation in the same units; state each against the Landauer limit.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: the limit is about *logical irreversibility*, not energy
+efficiency; ask whether a voltage change can make a map one-to-one.
+
+Slot 7: the demon must remember which molecules it let through; ask
+where that memory goes when the cycle repeats.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $k_B T \ln 2 \approx 0.018\ \mathrm{eV}$ at 300 K; era-2000 CMOS sat at $\sim 10^4 k_B T$ per switch and modern nodes at $10^2$ to $10^3 k_B T$, a gap of five to six orders of magnitude. **2.** Fundamentally different computing paradigms: reversible or adiabatic logic operating near equilibrium, not incremental voltage tuning. **3.** That a computer can be logically reversible at every step if it never erases: dissipation occurs only at initialisation and optional output, not during the computation itself. **4.** Fredkin and Toffoli gates; any computation can be made reversible by saving all intermediates and running the computation in reverse to restore the input tape. **5.** $H = -\sum_i p_i \log_2 p_i$; for a quasi-static bit erasure $\Delta S_{\text{system}} + \Delta S_{\text{bath}} = 0$, giving $Q \ge k_B T \ln 2$. **6.** Erasure is a many-to-one map: phase-space volume shrinks by 2, entropy drops $k_B \ln 2$, and the bath must absorb it. Writing is one-to-many and thermodynamically free. **7.** At the memory reset: measurement and sorting can be reversible in principle, but erasing the one-bit record costs $k_B T \ln 2$, cancelling the harvested work (Szilard-Bennett accounting). **8.** ATP hydrolysis delivers $\Delta G \approx 20 k_B T$; the worked flip-flop dissipates $E = 10\,\mu\mathrm{W}/3\,\mathrm{GHz} \approx 3.33 \times 10^{-15}\ \mathrm{J} \approx 8 \times 10^5 k_B T$ per operation, about $10^6$ times the Landauer limit.
+**1.** (M) $k_B T\ln 2 \approx 0.018\,\text{eV}$ at $300\,\text{K}$.
+Era-2000 CMOS: $10^4 k_B T \approx 0.26\,\text{eV}$ per switch, five to
+six orders above the limit; modern nodes at $10^2$ to $10^3\,k_B T$
+remain two to four orders above. The gap does not close by scaling
+lithography: it closes by changing the switching paradigm.
+
+**2.** (H) The limit is about *logical irreversibility*: a CMOS switch
+erases a bit (many input states, one output state), and that erasure
+is what dissipates. Reaching $k_B T\ln 2$ requires making the map
+reversible (adiabatic or ballistic logic), because no amount of
+voltage tuning changes the map's many-to-one structure. Incremental
+tuning buys constants, not the category change.
+
+**3.** (M) Bennett: if the computation never erases, each logical step
+is a bijection and can in principle be run quasi-statically, so
+dissipation occurs only at initialisation (clearing the input tape)
+and optionally at output readout, not during the computation itself.
+The demonstration: implement every irreversible gate as a reversible
+one with garbage outputs, then uncompute.
+
+**4.** (E) The Fredkin and Toffoli gates (both universal for reversible
+computation), plus Bennett's tape-restoring trick: save all
+intermediates, run the computation in reverse to restore the input
+tape, and discard only the (unchanged) input.
+
+**5.** (M) $H = -\sum_i p_i\log_2 p_i$; one erased bit has $H = 1$ bit
+before and $0$ after, so $\Delta S_\text{system} = -k_B\ln 2$. With
+$\Delta S_\text{sys} + \Delta S_\text{bath} = 0$ for a quasi-static
+erasure: $Q_\text{bath} = k_B T\ln 2$, the minimum heat that must be
+dumped. Faster erasure adds viscosity-style dissipation on top.
+
+**6.** (M) Erasure is a many-to-one map: phase-space volume per bit
+shrinks by $2$, entropy drops $k_B\ln 2$, and the bath must absorb it.
+Writing is one-to-many (one input state, many possible output
+records), phase space grows, and the expansion can be paid for by the
+bath's existing heat. Counting the states makes the asymmetry exact.
+
+**7.** (H) The demon's tempting trick fails at the memory reset:
+measurement and sorting can be reversible in principle, but the
+one-bit record of each molecule must be erased before the cycle
+repeats, and erasing costs $k_B T\ln 2$ per bit (Landauer). The
+bookkeeping: harvested work per sorted molecule $\leq k_BT\ln 2$ equals
+the erasure bill per bit, so the cycle's net work is at best zero
+(Szilard-Bennett accounting). The demon is a refrigerator whose
+compressor is its memory.
+
+**8.** (M) ATP hydrolysis: $\Delta G \approx 20\,k_B T$ per molecule
+(about $50\,\text{kJ/mol}$ at $300\,\text{K}$): twenty times the
+Landauer limit, and the cell's chosen currency because the surplus
+drives the machinery. The flip-flop: $E = 10\,\mu\text{W}/3\,\text{GHz}
+\approx 3.3\times10^{-15}\,\text{J} \approx 8\times10^5\,k_B T$ per
+operation, six orders above the limit. The comparison's moral:
+biology spends $20\,k_B T$ per step and superconducting logic dreams
+of $1\,k_B T$, while silicon spends $800{,}000$; and even the best
+case cannot beat Landauer because erasure is not negotiable.
 
 </div>
 </details>
