@@ -222,22 +222,97 @@ Quantum statistics is the story of two fundamentally different types of matter. 
 
 </div>
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. Write the quantum occupation number formula and identify the fermion and boson cases.
-2. State what Pauli exclusion does to occupation, and what bosons are allowed instead.
-3. Give the Fermi energy of a 3D gas in terms of density, and define the Fermi temperature.
-4. State the Sommerfeld expansion's energy and specific heat at $T \ll T_F$.
-5. Why did the linear specific heat resolve the metals puzzle?
-6. Give the BEC critical temperature for a 3D Bose gas.
-7. State the condensate fraction below $T_c$.
-8. Estimate the Fermi energy of copper ($n \approx 8.49 \times 10^{28}\ \mathrm{m^{-3}}$) in joules and electronvolts.
+1. (E) Compute the mean occupancy of a single-particle state whose energy sits $0.1\,kT$ above the chemical potential: once for fermions, once for bosons. Compare the two numbers and state what one sign change bought.
+2. (E) For copper ($n = 8.5\times10^{28}\,\text{m}^{-3}$), compute the Fermi energy in electron-volts and the Fermi velocity. Verify the Fermi velocity against a rough number: $E_F = \tfrac{1}{2}m_ev_F^2$.
+3. (M) Show that the chemical potential must *fall* with temperature: require the Fermi-Dirac integral to keep the particle number fixed as the distribution smears, and compute the shift for copper at room temperature.
+4. (M) Derive the Bose-Einstein condensation temperature $T_c = \frac{3.3\,\hbar^2 n^{2/3}}{m k_B}$ by asking when the excited states saturate, and compute $T_c$ for rubidium-87 at $n = 1\times10^{20}\,\text{m}^{-3}$.
+5. (H) Trap: "Below $T_c$ the ground-state occupancy becomes infinite, so the excited states are empty." Diagnose the error, compute the excited fraction at $T = T_c/2$, and state what the ground state actually absorbs.
+6. (M) Compute the zero-temperature pressure of copper's degenerate electron gas, $P = \tfrac{2}{5}n E_F$, in gigapascals, and decide why the metal does not explode.
+7. (M) Verify the non-degenerate crossover: evaluate both distribution functions at $E - \mu = 5\,kT$ and state the physical regime where the coincidence is exact.
+8. (H) Derive the mass-radius scaling $R \propto M^{-1/3}$ for a nonrelativistic white dwarf by balancing electron degeneracy pressure against gravity, and decide whether adding mass shrinks or swells the star. (After Chandrasekhar's argument.)
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: the occupancy formula $N_0/N = 1 - (T/T_c)^{3/2}$ speaks about
+the *ground state's share*; ask what the excited states hold at
+$T_c/2$, and whether that number is zero.
+
+Slot 8: write degeneracy pressure as $P \propto n^{5/3}$ (from $E_F
+\propto n^{2/3}$), gravity as $P_\text{grav} \propto M^2/R^4$, and set
+$n \propto M/R^3$.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $\langle n_i \rangle = 1/(e^{\beta(\epsilon_i - \mu)} \pm 1)$: plus for fermions, minus for bosons. **2.** Fermions: $\langle n_i \rangle \leq 1$ per state, the exclusion cap. Bosons: unrestricted occupation, up to macroscopic condensation into one state. **3.** $\epsilon_F = \frac{\hbar^2}{2m}(3\pi^2 n)^{2/3}$ at $T = 0$, and $T_F = \epsilon_F / k_B$: the temperature scale set by degeneracy. **4.** $E = \tfrac{3}{5} N \epsilon_F [1 + \tfrac{5\pi^2}{12}(T/T_F)^2 + \cdots]$ and $C_V = N k_B \tfrac{\pi^2}{2} (T/T_F)$: linear in $T$, tiny compared with $N k_B$. **5.** Classical Drude theory predicted electrons should supply a full $\tfrac{3}{2} N k_B$; measurements showed almost nothing. The Fermi result gives only $\sim (T/T_F)$ of that, since electrons deep below $\epsilon_F$ have no empty states to absorb energy into. **6.** $T_c = \frac{2\pi\hbar^2}{m k_B}\left(\frac{n}{\zeta(3/2)}\right)^{2/3}$ with $\zeta(3/2) \approx 2.612$: condensation when the de Broglie wave packets overlap. **7.** $N_0/N = 1 - (T/T_c)^{3/2}$: the excited states saturate, and everything beyond their capacity sits in the ground state. **8.** $\epsilon_F = \frac{\hbar^2}{2m_e}(3\pi^2 n)^{2/3} \approx 1.13 \times 10^{-18}\ \mathrm{J} \approx 7\ \mathrm{eV}$, so $T_F \sim 8 \times 10^4\ \mathrm{K}$: copper's electrons are deeply degenerate at room temperature.
+**1.** Fermions: $\bar{N} = 1/(e^{0.1} + 1) \approx 0.48$; bosons:
+$\bar{N} = 1/(e^{0.1} - 1) \approx 9.5$. The one sign change buys a
+twentyfold occupancy gap: bosons pile into a near-threshold state,
+fermions half-cap it, and the difference is the entire statistics
+story of M4.
+
+**2.** $E_F = \frac{\hbar^2}{2m_e}(3\pi^2 n)^{2/3} \approx 1.13\times
+10^{-18}\,\text{J} \approx 7.0\,\text{eV}$; $v_F = \sqrt{2E_F/m_e}
+\approx 1.6\times10^6\,\text{m/s}$. Verification: $v_F$ is under one
+per cent of light speed, so the nonrelativistic formula is
+self-consistent.
+
+**3.** As $T$ rises, states just *below* $E_F$ deplete and states just
+above fill; the integral's net would grow unless $\mu$ drops to
+compensate: $\mu \approx E_F\big[1 - \frac{\pi^2}{12}(T/T_F)^2\big]$.
+For copper: $\frac{\pi^2}{12}(300/81000)^2 \approx 8.5\times10^{-10}$,
+so $\mu - E_F \approx -7\times10^{-9}\,\text{eV}$, a nanoelectronvolt:
+the fall is real and utterly invisible.
+
+**4.** At $\mu \to 0$ the excited capacity saturates:
+$N_\text{ex} = \frac{V}{\lambda^3}\zeta(3/2)$ with the thermal
+wavelength $\lambda = h/\sqrt{2\pi m k_B T}$, so $N_\text{ex} \propto
+T^{3/2}$. Setting $N_\text{ex} = N$ gives
+$T_c = \frac{3.3\,\hbar^2 n^{2/3}}{m k_B}$; for rubidium-87
+($m = 1.44\times10^{-25}\,\text{kg}$) at $10^{20}\,\text{m}^{-3}$:
+$T_c \approx 4\times10^{-7}\,\text{K}$, a few hundred nanokelvin, the
+regime the 1995 experiments reached with evaporation cooling.
+
+**5.** The error: reading the ground-state *share* as the excited
+states' *emptiness*. Below $T_c$ the excited states hold their full
+thermal capacity, $N_\text{ex}/N = (T/T_c)^{3/2}$ (so at $T_c/2$ they
+hold $\approx 35\%$ of the atoms); the condensate absorbs only the
+atoms *beyond* that ceiling. The wrong path misreads a share of one
+population as the death of another.
+
+**6.** $P = \tfrac{2}{5}nE_F = \tfrac{2}{5}(8.5\times10^{28})(1.13
+\times10^{-18}) \approx 3.8\times10^{10}\,\text{Pa} = 38\,\text{GPa}$:
+hundreds of thousands of atmospheres of pure Pauli pressure at zero
+temperature. The metal does not explode because the Coulomb attraction
+to the ion lattice balances it exactly in equilibrium: the electrons'
+degeneracy and their binding to the ions are two sides of one
+self-consistent bookkeeping.
+
+**7.** At $E - \mu = 5kT$: fermions give $1/(e^{5} + 1) \approx
+0.0067$; bosons give $1/(e^{5} - 1) \approx 0.0068$. Indistinguishable
+to three decimal places, because the exponential dwarfs the $\pm 1$.
+The exact coincidence holds when the occupancy per state is much less
+than one, which is why the solar core's protons and electrons (and the
+atmosphere's nitrogen) all obey Maxwell-Boltzmann despite being
+fermions and composites.
+
+**8.** Degeneracy pressure: $E_F \propto n^{2/3} \propto (M/R^3)^{2/3}$,
+so $P \propto nE_F \propto M^{5/3}/R^5$. Gravity:
+$P_\text{grav} \sim GM^2/R^4$. Balance: $R \propto M^{-1/3}$ — adding
+mass *shrinks* the star, the white dwarf's inverted law, and the
+reason the sequence ends: at the Chandrasekhar mass the electrons go
+relativistic, $P$ grows slower than gravity demands, and collapse
+continues to the neutron stage. (After Chandrasekhar's argument,
+Nobel 1983.)
 
 </div>
 </details>
