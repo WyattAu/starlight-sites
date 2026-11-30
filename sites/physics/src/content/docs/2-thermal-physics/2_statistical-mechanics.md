@@ -298,22 +298,96 @@ Statistical mechanics bridges the microscopic world of individual atoms to the m
 }
 </script>
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. Define microstate versus macrostate.
-2. State the Boltzmann distribution for a subsystem in contact with a heat bath.
-3. Define the partition function and the entropy in terms of it.
-4. State the equipartition theorem, and its per-quadratic-degree energy.
-5. Give the Maxwell-Boltzmann speed distribution's most probable speed.
-6. State the Fermi-Dirac distribution at zero temperature.
-7. State the Bose-Einstein distribution's form.
-8. Name the mathematician-physicists behind the ensembles.
+1. (E) A subsystem with two states ($E = 0$ and $E = \varepsilon$) sits in a bath at temperature $T$ with $\beta\varepsilon = 1$. Compute the partition function, the excited-state probability, and the mean energy.
+2. (E) A diatomic molecule at room temperature has three translational and two rotational quadratic degrees of freedom, with its vibrational mode spacing near $0.3\,\text{eV}$. Compute $C_V$ and explain why vibration contributes nothing.
+3. (M) Derive the most probable speed $v_\text{mp}$ from the Maxwell-Boltzmann speed distribution, and compute it for nitrogen at $300\,\text{K}$; compare with the sound speed $350\,\text{m/s}$.
+4. (M) From the monatomic ideal gas partition function, derive the mean energy and recover the ideal gas law, naming the derivative that produces the pressure.
+5. (H) Trap: "As $T \to 0$, every factor $e^{-E/kT}$ in the Fermi-Dirac distribution diverges or vanishes, so the gas's occupation probabilities vanish and the gas disappears." Diagnose the limit that was taken wrong, and state the true $T \to 0$ distribution.
+6. (M) For a boson mode at energy $E$ just above the chemical potential, compute the mean occupancy when $E - \mu = 0.01\,kT$, and state what such occupancies build toward at fixed temperature.
+7. (M) Show that the Fermi-Dirac and Bose-Einstein distributions agree whenever $E - \mu \gg kT$, and state why the regime is called non-degenerate.
+8. (H) A paramagnet's spins form a two-level system with splitting $\varepsilon$. Derive its heat capacity from the partition function, locate the Schottky peak, and compute the peak temperature for $\varepsilon/k_B = 10\,\text{K}$.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: a distribution must stay normalised while you take the limit;
+the chemical potential is the parameter that enforces it.
+
+Slot 8: differentiate $\ln Z$ twice with respect to $\beta$; the peak
+sits where $\beta\varepsilon \approx 2.4$.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** A microstate is one exact configuration; a macrostate is the set sharing macroscopic values: entropy counts the microstates per macrostate. **2.** P(state) proportional to e^{-E / kT}: the Boltzmann factor. **3.** Z := sum e^{-E / kT}; S = k (ln Z + beta E) at the mean energy. **4.** Each quadratic degree of freedom carries kT / 2 of mean energy. **5.** The Maxwell-Boltzmann peak lands at v_mp = sqrt(2 kT / m). **6.** Step function: all states below the Fermi energy filled, all above empty. **7.** N(E) proportional to 1 / (e^{E / kT} - 1) times the density of states. **8.** Josiah Willard Gibbs systematised the ensembles in 1902; Einstein independently recovered the fluctuation theory in 1902-1903.
+**1.** $Z = 1 + e^{-1} \approx 1.368$; excited probability $e^{-1}/1.368
+\approx 0.269$; mean energy $\langle E\rangle = 0.269\,\varepsilon$.
+Verification: the limits are clean, $Z \to 1$ and $\langle E\rangle \to 0$
+as $T \to 0$, and $Z \to 2$, $\langle E\rangle \to \varepsilon/2$ as $T \to
+\infty$, the flat two-level entropy limit.
+
+**2.** $C_V = \tfrac{5}{2}R \approx 20.8\,\text{J/(mol K)}$: three
+translational plus two rotational quadratic degrees each carry
+$\tfrac{1}{2}RT$ per mole. The vibrational mode is frozen because its
+spacing ($0.1$-$0.5\,\text{eV}$) dwarfs $kT$ ($0.026\,\text{eV}$): the
+Boltzmann factor for one quantum is $e^{-10}$ or smaller, so the mode's
+partition contribution is its ground-state term only. This is K1's
+cutoff in a chemistry costume.
+
+**3.** Maximise $f(v) = v^2 e^{-mv^2/2kT}$: setting $2/v - mv/kT = 0$
+gives $v_\text{mp} = \sqrt{2kT/m}$. For nitrogen ($m = 4.65\times10^{-26}
+\,\text{kg}$): $v_\text{mp} = \sqrt{2 \times 1.38\times10^{-23} \times
+300/4.65\times10^{-26}} \approx 422\,\text{m/s}$, outpacing sound's
+$350\,\text{m/s}$ because the wave is a pattern in the swarm, and its
+speed is set by stiffness over inertia, not by the swarm's favourite
+speed.
+
+**4.** $Z_N = \frac{1}{N!}\left(\frac{V}{\lambda^3}\right)^N$ with the
+thermal wavelength $\lambda = h/\sqrt{2\pi mkT}$: then $\ln Z = N\ln V +
+\text{const}$, so $P = kT\,\partial \ln Z/\partial V = NkT/V$ (the ideal
+gas law from counting), and $U = kT^2\,\partial\ln Z/\partial T =
+\tfrac{3}{2}NkT$ (M3's generator recovering F3's kinetic identity).
+
+**5.** The wrong path takes the naive limit of one exponential while
+ignoring the normalisation: $\mu$ moves with $T$ precisely so that the
+total occupation stays $N$. The true limit: $P(E) \to 1$ for $E < E_F$
+and $P(E) \to 0$ for $E > E_F$, the step function of the filled Fermi
+sea (M4's degenerate gas). Nothing vanishes; the *shape* of the
+distribution changes from sigmoid to step, which is why J2's degenerate
+electron gas carries heat capacity only in its surface layer.
+
+**6.** $\bar{N} = 1/(e^{0.01} - 1) \approx 99.5$: a hundred quanta sit in
+that one mode at a hundredth-kelvin separation of levels. As $E - \mu
+\to 0$ the occupancy diverges, and at fixed particle number the chemical
+potential pins itself to the mode's edge: macroscopic occupation of a
+single state, which is Bose-Einstein condensation (the 1995 rubidium
+condensate had millions of atoms in one wavefunction).
+
+**7.** In the non-degenerate limit $e^{(E-\mu)/kT} \gg 1$, both
+distributions reduce to $e^{-\beta(E-\mu)}$: the $+1$ and $-1$ are
+negligible against the exponential. The regime's name tracks the
+occupancy per state: when $\bar{N} \ll 1$ per state, no two particles
+compete for the same state, quantum statistics' signature vanishes,
+and Maxwell-Boltzmann counting is exact.
+
+**8.** $Z = 1 + e^{-\beta\varepsilon}$ (ground state at zero, excited at
+$\varepsilon$): $\langle E\rangle =
+\varepsilon/(e^{\beta\varepsilon} + 1)$, and
+$C = Nk_B(\beta\varepsilon)^2\frac{e^{\beta\varepsilon}}{(1 +
+e^{\beta\varepsilon})^2}$. The Schottky peak sits at
+$\beta\varepsilon \approx 2.4$ (E2's threshold in K3's units), so for
+$\varepsilon/k_B = 10\,\text{K}$ the peak is at $T \approx 4.2\,\text{K}$
+with $C_\text{max} \approx 0.44\,Nk_B$: the anomaly's position measures
+the splitting, which is how paramagnetic salt thermometers read
+millikelvin temperatures.
 
 </div>
 </details>
