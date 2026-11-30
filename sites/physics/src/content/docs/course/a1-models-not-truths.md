@@ -168,24 +168,42 @@ model, different territory.
 
 :::note[Quick check]
 
-1. State the modelling loop's five steps in order, and say which step
+1. (E) State the modelling loop's five steps in order, and say which step
    carries the honesty of the whole enterprise.
-2. Give the four operational virtues of a good model.
-3. A model predicts a length as $4.0 \pm 0.1\,\text{cm}$ and measurement
+2. (E) Give the four operational virtues of a good model.
+3. (M) A model predicts a length as $4.0 \pm 0.1\,\text{cm}$ and measurement
    gives $4.5\,\text{cm}$. Decide whether the model is challenged, and
    what would have to happen repeatedly for the model to fail.
-4. Why does the frictionless plane, an object that does not exist, count
-   as progress rather than evasion?
-5. State the spherical-cow criterion: when is a spherical model of a
-   cow acceptable?
-6. At Earth's orbital speed, the relativistic correction to Newton is
+4. (M) Justify why the frictionless plane, an object that does not exist,
+   counts as progress rather than evasion: name the cause it isolates and
+   the measurement that tests the upgraded model.
+5. (M) Decide, for two cases (heat-loss per cow; cow-jumping-over-fence),
+   whether the spherical-cow model is acceptable, and state the criterion
+   your decisions used.
+6. (H) At Earth's orbital speed, the relativistic correction to Newton is
    about one part in $10^8$. Decide whether this fact makes Newton's
    mechanics true, false, or neither, and justify the adjective.
-7. Laplace's demon claims perfect prediction from perfect knowledge of
-   every position and velocity. Name the two twentieth-century theories
-   that each broke a pillar of the claim.
-8. Give the sentence that replaces "theory X was disproved" in careful
-   physics writing, and explain why the replacement is more informative.
+7. (M) Identify the two twentieth-century theories that each broke a
+   pillar of Laplace's demon's claim, and state which pillar each broke.
+8. (H) Rewrite the sentence "theory X was disproved" as the more
+   informative version careful physics uses, and justify the replacement
+   on three counts.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 6 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 6: the adjectives that apply are neither "true" nor "false"; ask
+what a passing measurement actually grants a model.
+
+Slot 8: the replacement should say where the theory works, where it
+fails, and which theory takes over.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -207,7 +225,7 @@ against real planes with the friction model added on top: isolation is
 how causes are studied, in physics as in chemistry. **5.** When every
 length scale in the question is large compared with the cow's deviations
 from sphericity: heat-loss per cow, yes; cow-jumping-over-fence, no.
-**6.** Neither. The one-part-in-$10^8$ agreement makes Newton's mechanics
+**6.** Neither; the tempting moves are the two wrong adjectives. The one-part-in-$10^8$ agreement makes Newton's mechanics
 a *tested, delimited model*, the low-speed limit of relativity: the
 adjectives that apply are tested and delimited, and the domain, not
 truth, is what physics tracks. **7.** Quantum mechanics broke

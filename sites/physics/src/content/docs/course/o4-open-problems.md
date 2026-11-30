@@ -155,23 +155,48 @@ consistency rather than on data.
 
 :::note[Quick check]
 
-1. State the cosmic energy budget's three shares, and which shares
+1. (M) Compute the cosmic energy budget's three shares from the
+   published fractions ($68\%$, $27\%$, $5\%$), and decide which shares
    have identified constituents.
-2. List four independent dark-matter observations, and state why
+2. (E) List four independent dark-matter observations, and state why
    ordinary matter is excluded.
-3. Compute the enclosed mass a flat rotation curve demands at
-   $50\,\text{kpc}$, and the halo's growth pattern.
-4. Name the dark-matter candidates and their detection strategies,
-   and state the WIMP searches' forty-year score.
-5. Trap: "dark matter must be ordinary matter that is dark, like
-   rogue planets." Decide which measurements exclude that.
-6. State the vacuum energy problem's size, and what the $120$
-   orders of magnitude mean for quantum field theory's prestige.
-7. Decide why the Planck scale is experimentally unreachable, and
-   what energy a Planck-scale collider would need.
-8. Synthesise with K4 and J4: state what the measurement problem
+3. (M) Compute the enclosed mass a flat rotation curve demands at
+   $50\,\text{kpc}$, and state how the halo's growth pattern
+   continues past the visible disc. (The worked example computed
+   $5\,\text{kpc}$; scale the arithmetic.)
+4. (M) Identify the dark-matter candidates and their detection
+   strategies, and state the WIMP searches' forty-year score.
+5. (H) Trap: "dark matter must be ordinary matter that is dark, like
+   rogue planets." Decide which measurements exclude that, and name
+   the wrong path the fallback takes through the ledger.
+6. (H) State the vacuum energy problem's size in orders of magnitude,
+   and derive what that means for quantum field theory's prestige:
+   which measurement does the $120$-order overprediction defame, and
+   which parameter does the field refuse to fit?
+7. (H) Decide why the Planck scale is experimentally unreachable, and
+   compute the collider circumference a Planck-energy machine would
+   need if built with LHC magnetic-field technology.
+8. (H) Synthesise with K4 and J4: state what the measurement problem
    asks, what Bell's experiments ruled out, and which J4 principle
    entanglement's non-signalling preserves.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: two independent measurements fix the baryon budget before the
+fallback is even proposed; name them, and watch the fallback's mass
+vanish from both.
+
+Slot 7: the Planck energy is $10^{19}\,\text{GeV}$; the LHC reaches
+$10^4\,\text{GeV}$ at a $27\,\text{km}$ ring, and circumference
+scales linearly with energy at fixed dipole field.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -198,8 +223,8 @@ primordial black holes (microlensing surveys), modified gravity
 (rotation curves fit, Bullet Cluster and CMB fail). The WIMP
 score: nothing, which is why axions and primordial black holes
 absorbed the field's attention.
-**5.** Nucleosynthesis fixes the baryonic density at $5\%$ of the
-budget, and the CMB's peaks independently agree: rogue planets,
+**5.** The trap is the ordinary-matter fallback, and it fails twice:
+nucleosynthesis fixes the baryonic density at $5\%$ of the budget, and the CMB's peaks independently agree: rogue planets,
 dead stars, and dim gas are all baryonic and all already counted.
 Dark matter interacts too weakly to be any known particle, which
 is what "dark" means in the technical sense.
