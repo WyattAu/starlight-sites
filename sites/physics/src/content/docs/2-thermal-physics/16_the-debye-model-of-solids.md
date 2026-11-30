@@ -228,22 +228,102 @@ The Debye frequency $\omega_D$ is an artificial cutoff imposed to match the tota
 **Mistake 3: Forgetting to account for longitudinal and transverse modes separately**
 The average sound speed $v_s$ used in the Debye model must account for both longitudinal and transverse phonon branches. The correct formula is $3/v_s^3 = 1/v_L^3 + 2/v_T^3$, reflecting one longitudinal and two transverse modes per wavevector. Using only the longitudinal speed overestimates $\theta_D$ and gives incorrect specific heat values.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. Write the Einstein specific heat and state its correct limit and its low-temperature failure.
-2. State the Debye density of states and the condition that fixes the cutoff $\omega_D$.
-3. Write the Debye specific heat integral in terms of $\theta_D$.
-4. Give the low-temperature Debye law.
-5. Give the high-temperature limit both models share.
-6. In the aluminum worked example, the computed $\theta_D \approx 748$ K against an experimental 428 K: what causes the gap?
-7. State the mean sound speed prescription for one longitudinal and two transverse modes.
-8. Explain physically why Debye captures $T^3$ where Einstein misses it, and what $\theta_D$ correlates with across materials.
+1. (E) Compute the Debye cutoff for copper ($v_s \approx 3.8\,\text{km/s}$, $n = 8.5\times10^{28}\,\text{m}^{-3}$): the angular frequency $\omega_D = v_s(6\pi^2 n)^{1/3}$ and the temperature $\theta_D = \hbar\omega_D/k_B$.
+2. (E) Compute the low-temperature heat capacity of one mole of an insulating crystal with $\theta_D = 300\,\text{K}$ at $T = 4\,\text{K}$, and compare with the classical Dulong-Petit value $3R$.
+3. (M) Derive the $T^3$ exponent from the Debye integral: at $T \ll \theta_D$ the upper limit runs to infinity, the integral converges to $4\pi^4/15$, and $C_V = \frac{12\pi^4}{5}Nk_B(T/\theta_D)^3$. Show each step.
+4. (M) Einstein's model suppresses low-temperature heat capacity exponentially, Debye's as a power law. Compute the Einstein suppression factor at $T = \theta_E/10$ and decide which model the insulating crystals' measured $C \propto T^3$ vindicates.
+5. (H) Trap: "The Debye model assumes one constant sound velocity for modes whose wavelength is two lattice spacings, so the model is wrong for real crystals and the measured $\theta_D$ is meaningless." Diagnose what is true, what is the wrong conclusion, and why the low-temperature limit is exact anyway.
+6. (M) Compute the mean sound speed from one longitudinal and two transverse branches with $v_L = 5.0\,\text{km/s}$ and $v_T = 3.0\,\text{km/s}$, using $3/v_s^3 = 1/v_L^3 + 2/v_T^3$.
+7. (M) Derive the exponent from the phase-space dimension: show a $d$-dimensional crystal's low-temperature heat capacity scales as $T^d$, and state what a two-dimensional crystal's phonon contribution would be.
+8. (H) Synthesis: a metal's low-temperature heat capacity is $C = \gamma T + A T^3$. Design the measurement that separates the electron and phonon contributions, and compute $\theta_D$ from $A = 0.60\,\text{mJ/(mol K}^4)$.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: at $T \ll \theta_D$ only long-wavelength acoustic modes are
+thermally excited, and long wavelengths are exactly where the sound
+velocity is measured. Ask which part of the model the measurement
+actually tests.
+
+Slot 8: plot $C/T$ against $T^2$; the electronic term becomes the
+intercept and the phonon term the slope.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $C_V = 3Nk_B (\theta_E/T)^2 e^{\theta_E/T} / (e^{\theta_E/T} - 1)^2$: it recovers Dulong-Petit at high $T$ and falls to zero as $T \to 0$ (already a quantum success), but exponentially rather than as a power law. **2.** $g(\omega) = 3V\omega^2 / 2\pi^2 v_s^3$ for $0 \le \omega \le \omega_D$, with $\int_0^{\omega_D} g\, d\omega = 3N$, giving $\omega_D = v_s (6\pi^2 N/V)^{1/3}$. **3.** $C_V = 9Nk_B (T/\theta_D)^3 \int_0^{\theta_D/T} \frac{x^4 e^x}{(e^x - 1)^2} dx$ with $\theta_D = \hbar\omega_D/k_B$. **4.** $C_V = \frac{12\pi^4}{5} N k_B (T/\theta_D)^3 \propto T^3$: the universal low-temperature law of insulating crystals. **5.** Dulong-Petit: $C_V \to 3Nk_B$ once every mode is thermally excited ($T \gg \theta_D$). **6.** The single-speed approximation: real crystals have one longitudinal and two transverse branches with different dispersions, so the true density of states deviates from the ideal $\omega^2$ form. **7.** $3/v_s^3 = 1/v_L^3 + 2/v_T^3$: the inverse-cube average over one longitudinal and two transverse branches. **8.** Einstein's gapped spectrum freezes out exponentially; Debye's continuum reaching $\omega = 0$ leaves thermally reachable acoustic modes whose phase space grows as $T^3$. $\theta_D$ correlates with stiffness and melting point: stiff bonds and light atoms (diamond) push it up, soft materials (lead) pull it down.
+**1.** $\omega_D = v_s(6\pi^2 n)^{1/3} = 3800 \times (5.03\times10^{30}
+)^{1/3} \approx 3800 \times 1.72\times10^{10} \approx 6.5\times10^{13}\,
+\text{rad/s}$, so $\theta_D = \hbar\omega_D/k_B \approx 5.0\times10^2\,
+\text{K}$. Verification: copper's measured $\theta_D \approx 343\,
+\text{K}$, same order; the residual gap is the single-speed
+approximation the worked example dissects.
+
+**2.** $C_V = \frac{12\pi^4}{5}Nk_B(T/\theta_D)^3 = 1948 \times (4/300)^3
+\approx 4.6\times10^{-3}\,\text{J/(mol K)}$, about $5000$ times smaller
+than Dulong-Petit's $25\,\text{J/(mol K)}$: at $4\,\text{K}$ the
+crystal is a quantum object, and the $T^3$ law is why cryogenic
+calorimetry maps phonon spectra.
+
+**3.** The steps: at $T \ll \theta_D$ extend the upper limit of
+$\int_0^{\theta_D/T} \frac{x^4 e^x}{(e^x-1)^2}dx$ to infinity (the
+integrand dies exponentially past a few $x$), evaluate the standard
+integral $\int_0^\infty \frac{x^4e^x}{(e^x-1)^2}dx = \frac{4\pi^4}{15}$,
+and collect constants: $C_V = \frac{12\pi^4}{5}Nk_B(T/\theta_D)^3$. The
+$T^3$ is the acoustic phase space: modes within energy $kT$ of zero
+occupy a sphere in momentum space whose volume grows as $T^3$.
+
+**4.** Einstein at $T = \theta_E/10$: every oscillator's contribution
+carries the factor $(\theta_E/T)^2 e^{\theta_E/T}/(e^{\theta_E/T}-1)^2
+\approx (10)^2 e^{-10} \approx 4.5\times10^{-2}$ per mode scaled by the
+$\theta_E/T^2$ prefactor, but the dominant behaviour is the exponential
+$e^{-10} \approx 4.5\times10^{-5}$ suppression: Einstein's crystals go
+to zero too fast. Debye's continuum gives $T^3$, and the insulators'
+measured $T^3$ (every pure crystal, from KCl to sapphire) vindicates
+Debye's gapless acoustic spectrum: real crystals have modes of
+arbitrarily small energy.
+
+**5.** True: the constant-velocity assumption is the flawed part, and it fails at the zone edge
+(real dispersions bend, optical branches exist, and the copper worked
+example's $748$-against-$428\,\text{K}$ gap shows it). Wrong conclusion:
+the measured $\theta_D$ is meaningless. At low temperature only
+long-wavelength acoustic modes are excited, and there the sound
+velocity is exact; the fitted $\theta_D$ is therefore a *low-temperature
+acoustic* parameter, well-defined and material-physical. The model's
+domain (K1's lesson, A1's rule) covers the measurement it is used for.
+
+**6.** $1/v_s^3 = 1/125 + 2/27 = 0.008 + 0.0741 = 0.0821\,
+(\text{km/s})^{-3}$, so $v_s^3 = 12.2$ and $v_s \approx 2.3\,\text{km/s}$:
+the two transverse branches outvote the one longitudinal, dragging the
+mean below the arithmetic mix, which is why the inverse-cube average and
+not the arithmetic one enters $\theta_D$.
+
+**7.** At low $T$, modes within $kT$ of zero occupy momentum-space
+volume $\propto T^d$ (a $d$-ball), and each carries energy $\propto kT$:
+so $U \propto T^{d+1}$ and $C \propto T^d$. Three dimensions give the
+famous $T^3$; a two-dimensional crystal would give $T^2$; the exponent
+counts dimensions, which is why graphite (quasi-2D layers) showed
+anomalous exponents historically and why the measurement of the
+exponent measures the dimensionality.
+
+**8.** The design: measure $C$ at several low temperatures and plot
+$C/T$ against $T^2$. Then $C/T = \gamma + AT^2$: the intercept reads
+the electron mass $\gamma$, the slope reads the phonon coefficient $A
+= \frac{12\pi^4}{5}R/\theta_D^3$. For $A = 0.60\,\text{mJ/(mol K}^4)$:
+$\theta_D^3 = \frac{1948 \times 8.314}{6.0\times10^{-4}} \approx
+2.7\times10^7$, so $\theta_D \approx 300\,\text{K}$. The separation is
+why every modern calorimeter reports $\gamma$ and $\theta_D$ as a pair:
+electrons and phonons contribute on different powers of the same axis.
+(Provenance: the standard $\gamma$-$\theta_D$ plot of low-temperature
+solid-state physics.)
 
 </div>
 </details>
