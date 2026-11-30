@@ -204,22 +204,104 @@ The specific heat jump at $T_c$: $\Delta C = T_c a_0^2/(2b) = 400 \times 0.25/(4
 
 Landau theory is a mathematical framework for understanding how systems choose between ordered and disordered states. The order parameter tracks the degree of ordering, like magnetization in a magnet. Above the critical temperature, thermal fluctuations destroy order. Below it, the free energy landscape develops two minima, and the system must choose one, breaking symmetry. The theory is powerful because it makes few assumptions about microscopic details, capturing universal features of continuous phase transitions through simple polynomial expansions.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. Write Landau's free energy for a ferromagnet and identify the order parameter.
-2. State the zero-field solutions of the theory above and below $T_c$.
-3. What is the temperature dependence of the spontaneous magnetisation, and which exponent does it give?
-4. Compute the susceptibility above $T_c$ and its divergence.
-5. What does Landau theory predict for the specific heat at $T_c$?
-6. Which symmetry is broken at the transition, and what does 'spontaneously' mean here?
-7. Why does Landau theory fail near $T_c$, and which framework repairs it?
-8. Give an everyday example of spontaneous symmetry breaking in a ferromagnet.
+1. (E) A ferromagnet's free energy per mole is $F = F_0 + 500 (T - T_c) M^2 + 10^4 M^4$ with $T_c = 1000\,\text{K}$. At $T = 990\,\text{K}$: compute the two stable magnetisations and the depth of each minimum below $F_0$.
+2. (E) Derive the susceptibility above $T_c$, $\chi = 1/(2a(T - T_c))$, for the same constants, and evaluate it at $T = T_c + 20\,\text{K}$.
+3. (M) Show that the singular part of the specific heat below $T_c$ is $C_\text{sing} = \frac{a^2}{2b}(T_c - T)$: a finite jump at $T_c$ with no divergence, and explain why real systems (the lambda transition) disagree.
+4. (M) In a small field $H$ above $T_c$, derive $M = H/(2a(T - T_c))$ and decide which laboratory measurement reads $\chi$ directly.
+5. (H) Trap: "Landau theory fails near $T_c$ because the coefficients $a$ and $b$ are temperature-dependent; refitting them with a smooth parametrisation repairs the theory." Diagnose the misdiagnosis, and name the repair that actually works.
+6. (M) Show that the zero-field Landau free energy is invariant under $M \to -M$, explain what dynamically breaks the symmetry below $T_c$, and state precisely what "spontaneous" adds beyond "the Hamiltonian treats both minima alike".
+7. (M) Identify the order parameter for (i) the helium-4 superfluid transition, (ii) a ferroelectric transition, (iii) the liquid-gas transition, and decide whether Landau predicts different exponents for the three.
+8. (H) Compute Landau's predicted $\beta$ and $\gamma$ for nickel, and set them against the measured $\beta = 0.36$, $\gamma = 1.35$. Decide whether the discrepancy is a small correction or a qualitative failure, and name the framework that repairs it.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: the coefficients being smooth functions of temperature is not
+the failure, because the failure appears *with* smooth coefficients
+already fitted; ask what quantity's fluctuations grow without bound as
+$T \to T_c$.
+
+Slot 8: compare each exponent's relative error, not its absolute value;
+then ask which theory resums the fluctuations mean-field drops.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $F = F_0 + a(T - T_c) M^2 + b M^4$ (plus $-HM$ with a field): the order parameter is the magnetisation $M$, the macroscopic quantity that is zero in the disordered phase and nonzero below $T_c$. **2.** Above $T_c$ ($a > 0$) the unique minimum is $M = 0$. Below $T_c$ ($a < 0$) $M = 0$ turns into a maximum and two minima appear at $M = \pm \sqrt{a_0 (T_c - T)/b}$. **3.** $M \propto (T_c - T)^{1/2}$: the mean-field exponent $\beta = 1/2$. **4.** Minimising with field gives $2 a (T - T_c) M - H = 0$, so $\chi = 1/(2 a (T - T_c))$: divergence with mean-field exponent $\gamma = 1$. **5.** A finite jump at $T_c$ (a second-order transition in the Ehrenfest sense), because $M^2 \propto T_c - T$ enters the free energy linearly: Landau theory predicts no divergence, while real systems (the lambda transition) diverge. **6.** The flip symmetry $M \to -M$ of the free energy: below $T_c$ the system must settle into one of the two minima, and which one it picks is decided by infinitesimal causes, not by the Hamiltonian, which treats both alike. **7.** It neglects fluctuations, which grow without bound as $T \to T_c$ and invalidate the analytic expansion: the renormalisation group resums them and yields the true exponents. **8.** A bar of iron cooled below its Curie point with no external field magnetises itself: the choice of north pole is spontaneous, an accident of thermal noise frozen in.
+**1.** Minimise: $\partial F/\partial M = 1000(T - T_c)M + 4\times10^4 M^3
+= 0$, so below $T_c$ the minima sit at $M = \pm\sqrt{\frac{500 (T_c -
+T)}{2\times10^4}} = \pm\sqrt{0.25} = \pm 0.5$. Depth below $F_0$:
+$\Delta F = 500(-10)(0.25) + 10^4(0.0625) = -1250 + 625 =
+-625\,\text{J/mol}$. Verification: $M = 0$ is a maximum below $T_c$
+(second derivative $-1000$), consistent with the minima being lower.
+
+**2.** With field: $2a(T - T_c)M = H$, so $M = H/(2a(T - T_c))$ and
+$\chi = \partial M/\partial H = 1/(2a(T-T_c)) = 1/(2 \times 500 \times
+20) = 5\times10^{-5}$. Verification: double the temperature above
+$T_c$ and the susceptibility halves; push $T \to T_c$ and it diverges,
+the mean-field exponent $\gamma = 1$.
+
+**3.** Below $T_c$, $F_\text{sing} = -\frac{a^2 (T_c - T)^2}{2b}$, and
+$C_\text{sing} = -\partial F_\text{sing}/\partial T =
+\frac{a^2}{b}(T_c - T)$: at $T_c$ this reaches $0$ but its slope
+differs from above, producing a finite jump of $\frac{a^2}{b}$.
+Disagreement with real systems: the lambda transition's $C$ *diverges*
+logarithmically (or with exponent $\alpha = -0.013$ in the modern
+sense), because fluctuations, not the mean value of $M$, dominate the
+energy budget near $T_c$.
+
+**4.** Linearising: $2a(T - T_c)M = H$ gives $M = \chi H$ with $\chi =
+1/(2a(T - T_c))$: the response is linear and diverges as $T \to T_c^+$.
+The direct measurement is the susceptibility itself: apply a small
+known $H$, measure $M$ (or the flux it induces), and the ratio is $\chi$
+at that temperature; this is the standard critical-scattering and
+magneto-optical protocol.
+
+**5.** The tempting move is the smooth refit, and it is the wrong path:
+$a(T) = a_0(T - T_c)$ is already such a refit, and Landau still fails, so coefficient temperature-dependence
+was never the disease. The actual failure: the *variance* of the order
+parameter, $\langle(\Delta M)^2\rangle$, diverges as $T \to T_c$
+(through the diverging susceptibility), so the $M^4$ expansion around
+a mean value loses its footing: fluctuations of the mean's own size are
+present at every scale. The repair that works is resumming those
+fluctuations across scales, the renormalisation group; refitting
+coefficients only re-buries the same divergences.
+
+**6.** $F(M) = F(-M)$ identically (only even powers of $M$ enter), so
+the Hamiltonian treats the two minima alike. Below $T_c$ the system
+must *settle into one*, and which one is decided by thermal noise or an
+infinitesimal stray field: causes absent from the Hamiltonian.
+"Spontaneous" names exactly that: symmetry broken in the *state* while
+intact in the *laws*, which is why the two degenerate minima are a
+genuine prediction, not an artefact.
+
+**7.** (i) Superfluid: the order parameter is the macroscopic wave
+amplitude $\Psi$ (a complex scalar, U(1) symmetry). (ii)
+Ferroelectric: the polarisation $P$ (a vector, dipolar symmetry). (iii)
+Liquid-gas: the density difference $\rho - \rho_c$ (scalar, no
+symmetry breaking, the distinction is liquid-likeness). Landau predicts
+the *same* mean-field exponents ($\beta = 1/2$, $\gamma = 1$) for all
+three, because its structure sees only "one scalar order parameter and
+an analytic expansion": the shared exponents are the universality
+claim in its mean-field form, corrected by M4's statistics and the
+renormalisation group.
+
+**8.** Landau: $\beta = 1/2$ and $\gamma = 1$. Measured for nickel:
+$\beta = 0.36$ and $\gamma = 1.35$. The relative errors are $28\%$ and
+$35\%$: not small corrections but a qualitative failure of the
+expansion, exactly in the regime ($T \to T_c$) where the theory is
+supposed to work hardest. The repair is the renormalisation group,
+which resums the critical fluctuations and yields the measured
+exponents: the verdict is Landau's structure with renormalised
+coefficients, the hybrid that Wilson's framework formalised.
 
 </div>
 </details>
