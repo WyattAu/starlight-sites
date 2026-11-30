@@ -6640,22 +6640,110 @@ $\blacksquare$
 - **White dwarf cooling:** Degenerate electron gas thermodynamics determines the heat capacity and cooling rate of white dwarfs, with $T_F \sim 10^8$ K.
 - **Heavy fermion systems:** Materials with strongly renormalised effective masses show an enhanced Sommerfeld coefficient $\gamma = C_V/T$, signalling strong correlations.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. State the Sommerfeld expansion's purpose.
-2. Give copper's Fermi energy order and compare with room-temperature kT.
-3. What fraction of the electron gas is thermally active at room temperature?
-4. Write the electronic heat capacity's leading low-T form.
-5. Why does the Pauli principle freeze most of the electron gas?
-6. State the chemical potential's temperature dependence at low T.
-7. Name the physicist whose 1927 expansion resolved the metals' heat-capacity puzzle.
-8. What is the Fermi temperature for copper, roughly?
+1. (E) Compute the Fermi energy and Fermi temperature for copper ($n = 8.5\times10^{28}\,\text{m}^{-3}$, one conduction electron per atom), and state how far room temperature ($300\,\text{K}$) sits below $T_F$.
+2. (E) Using the Sommerfeld picture, estimate the fraction of copper's conduction electrons that are thermally active at room temperature, and state what "active" means physically.
+3. (M) Derive the electronic heat capacity $C_V = \frac{\pi^2}{2} N k_B \frac{T}{T_F}$ from the active-shell picture: $N \frac{kT}{E_F}$ electrons within $kT$ of the surface, each carrying thermal energy of order $kT$.
+4. (M) Compute the chemical potential shift $\mu(T) - E_F \approx -\frac{\pi^2}{12}\frac{(kT)^2}{E_F}$ for copper at $300\,\text{K}$, in electron-volts, and state its sign.
+5. (H) Trap: "Only electrons within $kT$ of the Fermi surface can carry current, so a metal's conductivity should fall to zero as $T \to 0$." Diagnose the two conflations, and state what actually happens to copper's conductivity at low temperature.
+6. (M) Show that adding a term proportional to $(kT)^2 f''(E_F)$ is the universal structure of every Sommerfeld correction, and state why the expansion is an expansion in $T/T_F$.
+7. (M) Estimate the total thermal energy stored in copper's mobile electron tail at room temperature, per mole, using $C_V^e = \gamma T$ with the measured $\gamma = 0.70\,\text{mJ/(mol K}^2)$, and compare with the lattice's $3R \approx 25\,\text{J/(mol K)}$.
+8. (H) Sommerfeld's 1927 resolution of the metals heat-capacity puzzle: show the classical Drude prediction for the electronic heat capacity, compute the Pauli-corrected value for copper at room temperature, and state why the experiment vindicated the Fermi sea.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: conduction needs two things, carriers *and* places for them to
+scatter into; ask what happens to the scattering rate as the thermal
+vibration of the lattice freezes.
+
+Slot 8: Drude predicts $\tfrac{3}{2}R$ from his sea of classical
+electrons; the Pauli sea keeps only the fraction $T/T_F$ of that number
+thermally awake.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Correcting the electron gas's heat capacity: expansions in kT / E_F give temperature corrections to Fermi-surface quantities. **2.** About 7 eV against 0.026 eV: three hundred times larger. **3.** The fraction kT / E_F near the Fermi surface: about one part in three hundred. **4.** C_V is approximately gamma T with gamma proportional to n / E_F: linear in temperature. **5.** Filled states below block thermal kicks; only the shell within kT of the surface has empty targets. **6.** mu rises slightly with T, by corrections of order (kT)^2 / E_F: nearly constant at room temperature. **7.** Arnold Sommerfeld, 1927. **8.** E_F / k_B is about 80,000 K for copper: room temperature is deep freeze.
+**1.** $E_F = \frac{\hbar^2}{2m_e}(3\pi^2 n)^{2/3} \approx
+\frac{(1.055\times10^{-34})^2}{2(9.11\times10^{-31})}(3\pi \times
+8.5\times10^{28})^{2/3} \approx 7.0\,\text{eV}$, so $T_F = E_F/k_B
+\approx 8.1\times10^4\,\text{K}$. Room temperature sits at $T/T_F
+\approx 0.004$: copper's electron sea lives at $81{,}000\,\text{K}$ of
+degeneracy temperature, and every laboratory is a deep freeze.
+
+**2.** Active fraction $kT/E_F = 0.026/7.0 \approx 0.4\%$: only
+electrons within $kT$ of the Fermi surface have empty states within
+reach of a thermal kick, the rest are locked below by filled states.
+"Active" means: able to absorb a thermal quantum, which is the only
+way to contribute to heat capacity.
+
+**3.** The shell holds $N(kT/E_F)$ electrons, each carrying thermal
+energy of order $k_B T$ above the sea; differentiating against $T$
+gives $C_V \sim N k_B (kT/E_F) = \frac{\pi^2}{2}N k_B \frac{T}{T_F}$
+(with the $\pi^2/2$ from the Sommerfeld integral's curvature
+correction). The linear law is the derivation's signature: classical
+physics predicted a constant $\tfrac{3}{2}Nk_B$, which is why metals'
+heat capacities hid their electrons for a century.
+
+**4.** $\mu - E_F \approx -\frac{\pi^2}{12}\frac{(kT)^2}{E_F} =
+-\frac{\pi^2}{12}\frac{(0.026)^2}{7} \approx -7.6\times10^{-5}\,
+\text{eV} \approx -0.08\,\text{meV}$, negative and minuscule: the
+chemical potential *falls* with temperature because the sea's states
+are denser above $E_F$ than below, and the shift is a millionth of the
+Fermi energy, invisible next to the band structure.
+
+**5.** Two conflations. First, carriers are never the problem: the
+density $n$ of conduction electrons is fixed by the lattice, not by
+temperature; the $kT$ shell controls heat capacity, not the carrier
+count. Second, conductivity needs mobility too: as $T \to 0$, lattice
+vibration scattering dies faster than the shell shrinks, so copper's
+resistivity falls by orders of magnitude and then floors at a residual
+value set by impurities. The trap conflates thermal population (which
+shrinks) with transport (which improves); what the sentence should say
+is that the *electronic heat capacity* vanishes linearly, which is a
+different measurement entirely.
+
+**6.** The Sommerfeld expansion integrates any smooth $f(E)$ against
+the occupancy tail: $\int f \rho\,dE = \int_0^{E_F} f\rho\,dE +
+\frac{\pi^2}{6}(kT)^2(\rho f)'_{E_F} + O(T^4)$, and for the energy
+density the correction is $\frac{\pi^2}{6}(kT)^2 \rho(E_F)$: the first
+correction is universally quadratic in $T$ with the density of states'
+slope deciding the coefficient. It is an expansion in $T/T_F$ because
+$(kT)^2\rho'/\rho \sim (T/T_F)^2$: every metal sits deep in its own
+small parameter.
+
+**7.** Per mole: $C_V^e = \gamma T = 0.70\times10^{-3} \times 300
+\approx 0.21\,\text{J/(mol K)}$ against the lattice's
+$3R \approx 25\,\text{J/(mol K)}$: the electron tail is about one per
+cent of the room-temperature budget. Integrated to $300\,\text{K}$, the
+tail has stored $U^e = \gamma T^2/2 \approx 31\,\text{J/mol}$ against
+the lattice's thousands. The ratio inverts below a few kelvin, where
+the lattice's $T^3$ phonon law dies faster than the electron's linear
+$T$: at $1\,\text{K}$ the electrons *are* the heat capacity, which is
+why cryogenic calorimetry measured $\gamma$ first.
+
+**8.** Drude 1900: $N$ classical electrons per mole each contribute
+$\tfrac{3}{2}k_B$, predicting $C_V^e = \tfrac{3}{2}R \approx
+12.5\,\text{J/(mol K)}$ on top of the lattice's $3R$: metals should
+carry a fifty per cent heat-capacity premium, and they do not. Sommerfeld
+1927: the Pauli sea leaves only $\frac{T}{T_F}$ of the sea awake, so
+$C_V^e = \frac{\pi^2}{2}R\frac{T}{T_F}$, which for copper's $T_F
+\approx 8.1\times10^4\,\text{K}$ at $300\,\text{K}$ is $\frac{\pi^2}{2}
+\times \frac{300}{81000} R \approx 0.018R \approx 0.23\,\text{J/(mol
+K)}$: the prediction dropped by a factor of fifty and landed on the
+measurement ($\gamma T \approx 0.2\,\text{J/(mol K)}$). The vindication
+of the Fermi sea is a ratio: $T/T_F$, and the experiment that measured
+it quietly certified that metals are quantum objects.
+(Provenance: Sommerfeld's 1927 paper; Drude's 1900 model; the measured
+copper $\gamma$.)
 
 </div>
 </details>
@@ -7620,22 +7708,38 @@ The 1D Ising model has no phase transition at any finite temperature. The transf
 **Mistake 3: Assuming critical exponents depend on microscopic details**
 Critical exponents are universal: they depend only on the dimensionality of the system and the symmetry of the order parameter, not on the coupling constant $J$ or lattice structure. This universality means that the 2D Ising model on a square lattice and on a triangular lattice have the same critical exponents despite different microscopic Hamiltonians.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. Write the Ising Hamiltonian and explain each symbol's role.
-2. How does the transfer matrix evaluate the 1D partition function, and what is the model's key 1D verdict?
-3. State the Weiss mean-field decoupling of $\sigma_i \sigma_j$.
-4. Write the self-consistency equation for $m$ with and without a field.
-5. Where does the mean-field critical temperature $T_c^{\text{MF}}$ sit, and how does the small-$m$ expansion locate it?
-6. Compare the mean-field and exact critical temperatures for the square lattice.
-7. List the mean-field critical exponents and the exact 2D Ising values.
-8. What is the upper critical dimension, and what does universality claim?
+1. (E) Write the Ising Hamiltonian and explain each symbol's role: what $J > 0$ versus $J < 0$ chooses, and what $h$ drives.
+2. (M) Use the transfer matrix to evaluate the periodic 1D chain's partition function, and derive the model's verdict that no phase transition exists at any $T > 0$.
+3. (M) Derive Weiss's decoupling $\sigma_i \sigma_j \to \sigma_i \langle \sigma_j \rangle + \langle \sigma_i \rangle \sigma_j - \langle \sigma_i \rangle \langle \sigma_j \rangle$ by adding and subtracting $\langle \sigma_i \rangle \langle \sigma_j \rangle$, and state the physical picture it trades exactness for.
+4. (M) From the decoupled Hamiltonian, derive the self-consistency equation $m = \tanh[\beta (zJm + h)]$ at $h = 0$, and explain why $m = 0$ is always a solution.
+5. (H) Trap: "Mean-field gives $T_c^{\text{MF}} = zJ/k_B$ while the exact 2D answer is $2/\ln(1+\sqrt{2})\,J/k_B$, so mean-field is a crude overestimate to be discarded." Diagnose the two things this reading gets wrong.
+6. (M) Verify that the small-$m$ expansion $m \approx \beta zJm - (\beta zJ)^3 m^3/3$ locates $T_c^{\text{MF}}$: show the nonzero solution appears only when $\beta zJ > 1$.
+7. (H) Compute the mean-field exponents from the expansions near $T_c^{\text{MF}}$, set them against the exact 2D Ising values, and decide which exponent's failure is the largest and why.
+8. (H) State the universality claim precisely, and use it to decide what two different ferromagnets can and cannot change about each other's critical exponents.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: ask in which spatial dimensions the critical fluctuations are
+weak enough for mean-field to be exact, and what happens to the
+fluctuations as $d \to 4$ from below.
+
+Slot 8: the claim has two coordinates, dimensionality and symmetry;
+microscopic details are precisely the coordinates it does not list.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $\mathcal{H} = -J \sum_{\langle i,j \rangle} \sigma_i \sigma_j - h \sum_i \sigma_i$ with $\sigma_i \in \{-1, +1\}$; $J > 0$ couples nearest neighbours ferromagnetically and $h$ is the external field. **2.** $Z = \mathrm{Tr}\, \mathbf{T}^N = \lambda_+^N + \lambda_-^N$ with $\mathbf{T}$ the 2 by 2 bond matrix; in the thermodynamic limit $Z = \lambda_+^N$. Verdict: no phase transition at any $T > 0$; $m \to 0$ as $h \to 0$. **3.** $\sigma_i \sigma_j \approx \sigma_i \langle \sigma_j \rangle + \langle \sigma_i \rangle \sigma_j - \langle \sigma_i \rangle \langle \sigma_j \rangle$: each spin interacts with the average, not with individual neighbours. **4.** With field: $m = \tanh[\beta (zJm + h)]$. At $h = 0$: $m = \tanh(\beta zJm)$. **5.** $T_c^{\text{MF}} = zJ/k_B$: expanding $m = \tanh(\beta zJm)$ for small $m$ gives $m \approx \beta zJm - (\beta zJ)^3 m^3/3$, and a nonzero solution appears only when $\beta zJ > 1$. **6.** Mean field: $k_B T_c = zJ = 4J$ for $z = 4$; exact (Onsager): $k_B T_c/J = 2/\ln(1+\sqrt{2}) \approx 2.269$. The overestimate factor is $4/2.269 \approx 1.76$. **7.** Mean field: $\beta = 1/2$, $\gamma = 1$, $\alpha = 0$ (jump), $\nu = 1/2$. Exact 2D: $\beta = 1/8$, $\gamma = 7/4$, $\alpha = 0$ (logarithm), $\nu = 1$. **8.** Mean field is exact for $d > 4$ and wrong below: above $d = 4$, critical fluctuations are too weak to shift the exponents. Universality: the exponents depend only on dimensionality and symmetry, not on microscopic details.
+**1.** $\mathcal{H} = -J \sum_{\langle i,j \rangle} \sigma_i \sigma_j - h \sum_i \sigma_i$ with $\sigma_i \in \{-1, +1\}$: the $J$ term rewards aligned neighbours ($J > 0$ ferromagnetic, $J < 0$ antiferromagnetic) and $h$ is the external field biasing spins one way. **2.** $Z = \mathrm{Tr}\, \mathbf{T}^N = \lambda_+^N + \lambda_-^N$ with $\mathbf{T}$ the 2 by 2 bond matrix; in the thermodynamic limit $Z = \lambda_+^N$. The verdict: solving $m = \tanh(\beta h)$ at $h \to 0^+$ gives $m = 0$ for every finite $T$, so the 1D chain never orders: thermal fluctuations destroy long-range order in one dimension at any nonzero temperature. **3.** Add and subtract the product: $\sigma_i\sigma_j = \sigma_i\langle\sigma_j\rangle + \langle\sigma_i\rangle\sigma_j - \langle\sigma_i\rangle\langle\sigma_j\rangle + (\sigma_i - \langle\sigma_i\rangle)(\sigma_j - \langle\sigma_j\rangle)$. The decoupling drops the last (fluctuation) term: each spin now interacts with the field created by the *average*, not with individual neighbours. The trade: fluctuations vanish, correlations die, and the exponents become classical. **4.** Under the decoupling every spin feels $h_\text{eff} = h + zJm$, so $m = \tanh[\beta(zJm + h)]$; at $h = 0$, $m = 0$ solves it because $\tanh(0) = 0$: the paramagnetic solution exists at every temperature, and the question is only whether an ordered solution also exists. **5.** Wrong twice. First, mean-field is *exact* above the upper critical dimension $d_c = 4$: the discarded fluctuations are weak when each spin has many neighbours, so the "overestimate" is a theorem in high dimensions, not an approximation to apologise for. Second, the quantitative failure concentrates in the exponents ($\beta = 1/2$ against $1/8$; $\gamma = 1$ against $7/4$): what mean-field gets wrong is the *size* of fluctuations near $T_c$, and that is where the real physics of low dimensions lives. The right reading: keep mean-field as the $d > 4$ truth and the fluctuation corrections as the low-dimensional story. **6.** For $\beta zJm < 1$ the linear term dominates and only $m = 0$ solves $m = \tanh(\beta zJm)$; for $\beta zJm > 1$ the linear coefficient exceeds unity and a nonzero fixed point appears continuously, so $T_c^{\text{MF}} = zJ/k_B$ is exactly where the expansion's coefficient passes through one: the transition is the loss of stability of the paramagnetic solution. **7.** From $m \propto (T_c - T)^{1/2}$: $\beta^{\text{MF}} = 1/2$; from the susceptibility's divergence $\gamma^{\text{MF}} = 1$; from the specific heat's jump $\alpha^{\text{MF}} = 0$; from the correlation length $\nu^{\text{MF}} = 1/2$. Onsager's exact values: $\beta = 1/8$, $\gamma = 7/4$, $\nu = 1$. The largest failure is $\beta$: the order parameter's approach to zero is four times slower than mean-field claims, because critical fluctuations (droplets of flipped spins at every scale, M5's opalescence) eat most of the ordered moment. **8.** Universality: the critical exponents depend only on the dimension of space and the symmetry of the order parameter, not on lattice structure, coupling constants, or microscopic chemistry. So iron and a nearest-neighbour Ising lattice on different geometries share exponents (same symmetry class), while changing the symmetry class (Ising to XY to Heisenberg) moves them. What two ferromagnets cannot change about each other: their shared exponents; what they can: their $T_c$, their $\gamma$-amplitudes, and everything away from the critical point.
 
 </div>
 </details>
@@ -8422,22 +8526,95 @@ At $T = 374.15$ K (1 K above boiling), $P \approx 1.013 \times 10^5 + 1.35 \time
 
 Phase transitions are sudden rearrangements of matter's structure. First-order transitions like boiling involve latent heat because energy goes into breaking bonds rather than raising temperature. The Clausius-Clapeyron equation links the boiling point's pressure sensitivity to the volume change during vaporization. At the critical point, the distinction between liquid and gas vanishes because thermal fluctuations overcome both attractions and repulsions. Critical exponents describe how physical quantities diverge near this point, and their universality reflects that wildly different systems share the same mathematical structure near criticality.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. State the Ehrenfest classification's distinction between first-order and second-order transitions.
-2. Which thermodynamic derivatives are discontinuous in a first-order transition, and what do they correspond to physically?
-3. Give the van der Waals critical constants $V_c$, $T_c$, $P_c$ in terms of the constants $a$ and $b$, and the universal ratio they produce.
-4. Why do power laws appear at the critical point?
-5. What is the universality lesson of critical phenomena?
-6. How do the isotherms change below the critical temperature in the liquid-gas system?
-7. What is critical opalescence, and what does it reveal?
-8. Which quantity diverges with the exponent $\gamma$?
+1. (E) Water boils at $100^\circ\text{C}$ with latent heat $L = 2256\,\text{kJ/kg}$ and steam specific volume $1.673\,\text{m}^3/\text{kg}$. Compute the slope $dP/dT$ of the coexistence curve there from the Clausius-Clapeyron relation.
+2. (E) Compute the entropy jump of vaporising $1\,\text{kg}$ of water at $100^\circ\text{C}$, and state why it must be positive.
+3. (M) Derive the van der Waals critical constants $v_c = 3b$, $T_c = 8a/(27Rb)$, $P_c = a/(27b^2)$ from the simultaneous conditions $\partial P/\partial v = \partial^2 P/\partial v^2 = 0$ on the critical isotherm, and verify the universal ratio $P_c v_c/(R T_c) = 3/8$.
+4. (M) Classify a transition whose first derivatives of $G$ are continuous but whose $\partial^2 G/\partial T^2$ diverges, name the observed example, and decide whether a latent heat exists there.
+5. (H) Trap: "Since $Z_c = P_c v_c/(R T_c) = 3/8$ for every van der Waals gas, all fluids have the same critical pressure and temperature." Dissect the error, and state what the universal number actually asserts.
+6. (M) Landau theory writes the free energy as $F = F_0 + \alpha (T - T_c)\eta^2 + B\eta^4$ with $B > 0$. Show the equilibrium order parameter is $\eta = \sqrt{\alpha(T_c - T)/B}$ below $T_c$, and state the exponent $\beta$ it predicts.
+7. (M) Explain critical opalescence through the divergence of the compressibility $\kappa_T \propto (T_c - T)^{-\gamma}$ and the correlation length, and decide why the effect is visible in light scattering.
+8. (H) Apply the Clausius-Clapeyron relation to water's melting curve ($L = 334\,\text{kJ/kg}$, $\Delta v = v_\text{water} - v_\text{ice} = -9.05\times10^{-5}\,\text{m}^3/\text{kg}$ at $0^\circ\text{C}$): compute $dT/dP$, and use it to audit the claim that pressure melting explains ice skating.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: a universal *ratio* constrains proportions, not values; ask what
+sets $P_c$ and $T_c$ individually in the van der Waals constants.
+
+Slot 8: solve the Clausius-Clapeyron relation for $dT/dP$, watch the sign
+of $\Delta v$, and then push the number through an adult's skate-blade
+contact area against the skater's weight.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** First order: a first derivative of the free energy (entropy, volume) is discontinuous, with latent heat and coexistence. Second order: first derivatives are continuous but a second derivative (heat capacity, compressibility, susceptibility) jumps or diverges. **2.** The entropy $S = -\partial F/\partial T$ and the volume $V = \partial F/\partial P$: their jumps give the latent heat $T \Delta S$ and the discontinuous density change of melting or boiling. **3.** $V_c = 3b$, $T_c = 8a/(27 R b)$, $P_c = a/(27 b^2)$, giving $P_c V_c / (R T_c) = 3/8$ for every gas described by van der Waals: the first hint of the law of corresponding states. **4.** At the critical point no characteristic length or energy scale survives: the system is scale-free, and only power laws are self-similar under rescaling. The divergence of the correlation length removes every microscopic scale from the problem. **5.** The critical exponents depend only on symmetries and dimension, not on microscopic details: fluids and magnets with nothing shared microscopically share exponents. **6.** Below $T_c$ the isotherms develop a flat coexistence portion: liquid and gas coexist at one pressure, connected by the van der Waals loop, whose unphysical sections are replaced by the Maxwell construction. **7.** Near $T_c$ the fluid scatters light strongly: the correlation length grows to optical wavelengths, so fluctuations exist on all scales and the fluid turns milky. It is the visual signature of diverging correlations. **8.** The compressibility (the magnetic susceptibility in the magnet analogy) diverges as $|T - T_c|^{-\gamma}$: the system's response to a small field blows up.
+**1.** $dP/dT = L/(T\Delta v) = 2256{,}000/(373.15 \times (1.673 -
+0.001)) \approx 3620\,\text{Pa/K} \approx 3.6\,\text{kPa/K}$. Verification:
+the measured slope near $100^\circ\text{C}$ is $3.6\,\text{kPa/K}$, and
+the number explains why pressure cookers gain about
+$10^\circ\text{C}$ per atmosphere of overpressure.
+
+**2.** $\Delta S = L/T = 2256{,}000/373.15 \approx 6.0\,\text{kJ/(kg K)}$,
+positive because steam's multiplicity (the positions and states of a
+disordered gas) vastly exceeds liquid water's: latent heat is the
+multiplicity jump priced in joules.
+
+**3.** On $P = RT/(v - b) - a/v^2$: $\partial P/\partial v = -RT/(v-b)^2 +
+2a/v^3 = 0$ and $\partial^2 P/\partial v^2 = 2RT/(v-b)^3 - 6a/v^4 = 0$
+together give (dividing the equations) $v = 2(v - b)$, so $v_c = 3b$; back-
+substitution yields $T_c = 8a/(27Rb)$ and $P_c = a/(27b^2)$. The
+compressibility factor $Z_c = P_c v_c/(RT_c) = (a/27b^2)(3b)/(R \cdot
+8a/27Rb) = 3/8$, identical for every fluid the equation describes: the
+corresponding-states seed.
+
+**4.** Continuous first derivatives with divergent second derivatives is
+the Ehrenfest second-order class in its lambda extreme: the helium-4
+superfluid transition, whose heat capacity diverges in the shape of the
+letter. No latent heat exists, because $\Delta S = 0$ when the first
+derivatives of $G$ are continuous.
+
+**5.** The trap conflates a universal *ratio* with universal *values*:
+$Z_c = 3/8$ says the three critical constants stand in the same
+proportion for every van der Waals fluid, while $P_c = a/(27b^2)$ and
+$T_c = 8a/27Rb$ are set by the fluid's own $a$ and $b$. Water's $T_c$ is
+$647\,\text{K}$, helium's $5.2\,\text{K}$: different by two orders of
+magnitude, same ratio. The universal number asserts a scaling law, not a
+shared thermometer reading.
+
+**6.** Minimise $F$: $\partial F/\partial \eta = 2\alpha(T - T_c)\eta +
+4B\eta^3 = 0$, so $\eta = 0$ above $T_c$ and $\eta^2 = \alpha(T_c -
+T)/B$ below (the quadratic solution being unstable there). Therefore
+$\eta \propto (T_c - T)^{1/2}$: mean-field predicts $\beta = 1/2$,
+while the measured Ising-class value is $\beta \approx 0.325$. The gap
+is the fluctuation correction mean-field cannot see, and its repair
+(Wilson's renormalisation group) earned the 1982 Nobel.
+
+**7.** As $T \to T_c$ the correlation length diverges and the
+compressibility $\kappa_T$ rises as a power law, so density fluctuations
+grow to optical wavelengths and every wavelength scatters: the fluid
+clouds white, from the blue-scattering limit through the long waves.
+The visibility is the divergence made photographic; away from $T_c$ the
+fluctuations shrink below the wavelength and the fluid clears.
+
+**8.** Solved for temperature: $dT/dP = T\Delta v/L = 273 \times
+(-9.05\times10^{-5})/334{,}000 \approx -7.4\times10^{-8}\,\text{K/Pa}
+\approx -0.0075\,\text{K/atm}$. One atmosphere lowers the melting point
+by less than a hundredth of a kelvin: a skater's weight on a blade
+cannot melt the ice it crosses, and the pressure-melting folklore fails
+quantitatively (frictional heating and the quasi-liquid surface layer do
+the real work). The sign is the physics worth keeping: water's melting
+curve leans backwards because ice contracts on melting, which is also
+why ice floats. (After the standard Clapeyron analysis of the skating
+folklore.)
 
 </div>
 </details>
@@ -9384,22 +9561,97 @@ Quantum statistics is the story of two fundamentally different types of matter. 
 
 </div>
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. Write the quantum occupation number formula and identify the fermion and boson cases.
-2. State what Pauli exclusion does to occupation, and what bosons are allowed instead.
-3. Give the Fermi energy of a 3D gas in terms of density, and define the Fermi temperature.
-4. State the Sommerfeld expansion's energy and specific heat at $T \ll T_F$.
-5. Why did the linear specific heat resolve the metals puzzle?
-6. Give the BEC critical temperature for a 3D Bose gas.
-7. State the condensate fraction below $T_c$.
-8. Estimate the Fermi energy of copper ($n \approx 8.49 \times 10^{28}\ \mathrm{m^{-3}}$) in joules and electronvolts.
+1. (E) Compute the mean occupancy of a single-particle state whose energy sits $0.1\,kT$ above the chemical potential: once for fermions, once for bosons. Compare the two numbers and state what one sign change bought.
+2. (E) For copper ($n = 8.5\times10^{28}\,\text{m}^{-3}$), compute the Fermi energy in electron-volts and the Fermi velocity. Verify the Fermi velocity against a rough number: $E_F = \tfrac{1}{2}m_ev_F^2$.
+3. (M) Show that the chemical potential must *fall* with temperature: require the Fermi-Dirac integral to keep the particle number fixed as the distribution smears, and compute the shift for copper at room temperature.
+4. (M) Derive the Bose-Einstein condensation temperature $T_c = \frac{3.3\,\hbar^2 n^{2/3}}{m k_B}$ by asking when the excited states saturate, and compute $T_c$ for rubidium-87 at $n = 1\times10^{20}\,\text{m}^{-3}$.
+5. (H) Trap: "Below $T_c$ the ground-state occupancy becomes infinite, so the excited states are empty." Diagnose the error, compute the excited fraction at $T = T_c/2$, and state what the ground state actually absorbs.
+6. (M) Compute the zero-temperature pressure of copper's degenerate electron gas, $P = \tfrac{2}{5}n E_F$, in gigapascals, and decide why the metal does not explode.
+7. (M) Verify the non-degenerate crossover: evaluate both distribution functions at $E - \mu = 5\,kT$ and state the physical regime where the coincidence is exact.
+8. (H) Derive the mass-radius scaling $R \propto M^{-1/3}$ for a nonrelativistic white dwarf by balancing electron degeneracy pressure against gravity, and decide whether adding mass shrinks or swells the star. (After Chandrasekhar's argument.)
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: the occupancy formula $N_0/N = 1 - (T/T_c)^{3/2}$ speaks about
+the *ground state's share*; ask what the excited states hold at
+$T_c/2$, and whether that number is zero.
+
+Slot 8: write degeneracy pressure as $P \propto n^{5/3}$ (from $E_F
+\propto n^{2/3}$), gravity as $P_\text{grav} \propto M^2/R^4$, and set
+$n \propto M/R^3$.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $\langle n_i \rangle = 1/(e^{\beta(\epsilon_i - \mu)} \pm 1)$: plus for fermions, minus for bosons. **2.** Fermions: $\langle n_i \rangle \leq 1$ per state, the exclusion cap. Bosons: unrestricted occupation, up to macroscopic condensation into one state. **3.** $\epsilon_F = \frac{\hbar^2}{2m}(3\pi^2 n)^{2/3}$ at $T = 0$, and $T_F = \epsilon_F / k_B$: the temperature scale set by degeneracy. **4.** $E = \tfrac{3}{5} N \epsilon_F [1 + \tfrac{5\pi^2}{12}(T/T_F)^2 + \cdots]$ and $C_V = N k_B \tfrac{\pi^2}{2} (T/T_F)$: linear in $T$, tiny compared with $N k_B$. **5.** Classical Drude theory predicted electrons should supply a full $\tfrac{3}{2} N k_B$; measurements showed almost nothing. The Fermi result gives only $\sim (T/T_F)$ of that, since electrons deep below $\epsilon_F$ have no empty states to absorb energy into. **6.** $T_c = \frac{2\pi\hbar^2}{m k_B}\left(\frac{n}{\zeta(3/2)}\right)^{2/3}$ with $\zeta(3/2) \approx 2.612$: condensation when the de Broglie wave packets overlap. **7.** $N_0/N = 1 - (T/T_c)^{3/2}$: the excited states saturate, and everything beyond their capacity sits in the ground state. **8.** $\epsilon_F = \frac{\hbar^2}{2m_e}(3\pi^2 n)^{2/3} \approx 1.13 \times 10^{-18}\ \mathrm{J} \approx 7\ \mathrm{eV}$, so $T_F \sim 8 \times 10^4\ \mathrm{K}$: copper's electrons are deeply degenerate at room temperature.
+**1.** Fermions: $\bar{N} = 1/(e^{0.1} + 1) \approx 0.48$; bosons:
+$\bar{N} = 1/(e^{0.1} - 1) \approx 9.5$. The one sign change buys a
+twentyfold occupancy gap: bosons pile into a near-threshold state,
+fermions half-cap it, and the difference is the entire statistics
+story of M4.
+
+**2.** $E_F = \frac{\hbar^2}{2m_e}(3\pi^2 n)^{2/3} \approx 1.13\times
+10^{-18}\,\text{J} \approx 7.0\,\text{eV}$; $v_F = \sqrt{2E_F/m_e}
+\approx 1.6\times10^6\,\text{m/s}$. Verification: $v_F$ is under one
+per cent of light speed, so the nonrelativistic formula is
+self-consistent.
+
+**3.** As $T$ rises, states just *below* $E_F$ deplete and states just
+above fill; the integral's net would grow unless $\mu$ drops to
+compensate: $\mu \approx E_F\big[1 - \frac{\pi^2}{12}(T/T_F)^2\big]$.
+For copper: $\frac{\pi^2}{12}(300/81000)^2 \approx 8.5\times10^{-10}$,
+so $\mu - E_F \approx -7\times10^{-9}\,\text{eV}$, a nanoelectronvolt:
+the fall is real and utterly invisible.
+
+**4.** At $\mu \to 0$ the excited capacity saturates:
+$N_\text{ex} = \frac{V}{\lambda^3}\zeta(3/2)$ with the thermal
+wavelength $\lambda = h/\sqrt{2\pi m k_B T}$, so $N_\text{ex} \propto
+T^{3/2}$. Setting $N_\text{ex} = N$ gives
+$T_c = \frac{3.3\,\hbar^2 n^{2/3}}{m k_B}$; for rubidium-87
+($m = 1.44\times10^{-25}\,\text{kg}$) at $10^{20}\,\text{m}^{-3}$:
+$T_c \approx 4\times10^{-7}\,\text{K}$, a few hundred nanokelvin, the
+regime the 1995 experiments reached with evaporation cooling.
+
+**5.** The error: reading the ground-state *share* as the excited
+states' *emptiness*. Below $T_c$ the excited states hold their full
+thermal capacity, $N_\text{ex}/N = (T/T_c)^{3/2}$ (so at $T_c/2$ they
+hold $\approx 35\%$ of the atoms); the condensate absorbs only the
+atoms *beyond* that ceiling. The wrong path misreads a share of one
+population as the death of another.
+
+**6.** $P = \tfrac{2}{5}nE_F = \tfrac{2}{5}(8.5\times10^{28})(1.13
+\times10^{-18}) \approx 3.8\times10^{10}\,\text{Pa} = 38\,\text{GPa}$:
+hundreds of thousands of atmospheres of pure Pauli pressure at zero
+temperature. The metal does not explode because the Coulomb attraction
+to the ion lattice balances it exactly in equilibrium: the electrons'
+degeneracy and their binding to the ions are two sides of one
+self-consistent bookkeeping.
+
+**7.** At $E - \mu = 5kT$: fermions give $1/(e^{5} + 1) \approx
+0.0067$; bosons give $1/(e^{5} - 1) \approx 0.0068$. Indistinguishable
+to three decimal places, because the exponential dwarfs the $\pm 1$.
+The exact coincidence holds when the occupancy per state is much less
+than one, which is why the solar core's protons and electrons (and the
+atmosphere's nitrogen) all obey Maxwell-Boltzmann despite being
+fermions and composites.
+
+**8.** Degeneracy pressure: $E_F \propto n^{2/3} \propto (M/R^3)^{2/3}$,
+so $P \propto nE_F \propto M^{5/3}/R^5$. Gravity:
+$P_\text{grav} \sim GM^2/R^4$. Balance: $R \propto M^{-1/3}$: adding
+mass *shrinks* the star, the white dwarf's inverted law, and the
+reason the sequence ends: at the Chandrasekhar mass the electrons go
+relativistic, $P$ grows slower than gravity demands, and collapse
+continues to the neutron stage. (After Chandrasekhar's argument,
+Nobel 1983.)
 
 </div>
 </details>
@@ -9719,22 +9971,96 @@ Statistical mechanics bridges the microscopic world of individual atoms to the m
 }
 </script>
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. Define microstate versus macrostate.
-2. State the Boltzmann distribution for a subsystem in contact with a heat bath.
-3. Define the partition function and the entropy in terms of it.
-4. State the equipartition theorem, and its per-quadratic-degree energy.
-5. Give the Maxwell-Boltzmann speed distribution's most probable speed.
-6. State the Fermi-Dirac distribution at zero temperature.
-7. State the Bose-Einstein distribution's form.
-8. Name the mathematician-physicists behind the ensembles.
+1. (E) A subsystem with two states ($E = 0$ and $E = \varepsilon$) sits in a bath at temperature $T$ with $\beta\varepsilon = 1$. Compute the partition function, the excited-state probability, and the mean energy.
+2. (E) A diatomic molecule at room temperature has three translational and two rotational quadratic degrees of freedom, with its vibrational mode spacing near $0.3\,\text{eV}$. Compute $C_V$ and explain why vibration contributes nothing.
+3. (M) Derive the most probable speed $v_\text{mp}$ from the Maxwell-Boltzmann speed distribution, and compute it for nitrogen at $300\,\text{K}$; compare with the sound speed $350\,\text{m/s}$.
+4. (M) From the monatomic ideal gas partition function, derive the mean energy and recover the ideal gas law, naming the derivative that produces the pressure.
+5. (H) Trap: "As $T \to 0$, every factor $e^{-E/kT}$ in the Fermi-Dirac distribution diverges or vanishes, so the gas's occupation probabilities vanish and the gas disappears." Diagnose the limit that was taken wrong, and state the true $T \to 0$ distribution.
+6. (M) For a boson mode at energy $E$ just above the chemical potential, compute the mean occupancy when $E - \mu = 0.01\,kT$, and state what such occupancies build toward at fixed temperature.
+7. (M) Show that the Fermi-Dirac and Bose-Einstein distributions agree whenever $E - \mu \gg kT$, and state why the regime is called non-degenerate.
+8. (H) A paramagnet's spins form a two-level system with splitting $\varepsilon$. Derive its heat capacity from the partition function, locate the Schottky peak, and compute the peak temperature for $\varepsilon/k_B = 10\,\text{K}$.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: a distribution must stay normalised while you take the limit;
+the chemical potential is the parameter that enforces it.
+
+Slot 8: differentiate $\ln Z$ twice with respect to $\beta$; the peak
+sits where $\beta\varepsilon \approx 2.4$.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** A microstate is one exact configuration; a macrostate is the set sharing macroscopic values: entropy counts the microstates per macrostate. **2.** P(state) proportional to e^{-E / kT}: the Boltzmann factor. **3.** Z := sum e^{-E / kT}; S = k (ln Z + beta E) at the mean energy. **4.** Each quadratic degree of freedom carries kT / 2 of mean energy. **5.** The Maxwell-Boltzmann peak lands at v_mp = sqrt(2 kT / m). **6.** Step function: all states below the Fermi energy filled, all above empty. **7.** N(E) proportional to 1 / (e^{E / kT} - 1) times the density of states. **8.** Josiah Willard Gibbs systematised the ensembles in 1902; Einstein independently recovered the fluctuation theory in 1902-1903.
+**1.** $Z = 1 + e^{-1} \approx 1.368$; excited probability $e^{-1}/1.368
+\approx 0.269$; mean energy $\langle E\rangle = 0.269\,\varepsilon$.
+Verification: the limits are clean, $Z \to 1$ and $\langle E\rangle \to 0$
+as $T \to 0$, and $Z \to 2$, $\langle E\rangle \to \varepsilon/2$ as $T \to
+\infty$, the flat two-level entropy limit.
+
+**2.** $C_V = \tfrac{5}{2}R \approx 20.8\,\text{J/(mol K)}$: three
+translational plus two rotational quadratic degrees each carry
+$\tfrac{1}{2}RT$ per mole. The vibrational mode is frozen because its
+spacing ($0.1$-$0.5\,\text{eV}$) dwarfs $kT$ ($0.026\,\text{eV}$): the
+Boltzmann factor for one quantum is $e^{-10}$ or smaller, so the mode's
+partition contribution is its ground-state term only. This is K1's
+cutoff in a chemistry costume.
+
+**3.** Maximise $f(v) = v^2 e^{-mv^2/2kT}$: setting $2/v - mv/kT = 0$
+gives $v_\text{mp} = \sqrt{2kT/m}$. For nitrogen ($m = 4.65\times10^{-26}
+\,\text{kg}$): $v_\text{mp} = \sqrt{2 \times 1.38\times10^{-23} \times
+300/4.65\times10^{-26}} \approx 422\,\text{m/s}$, outpacing sound's
+$350\,\text{m/s}$ because the wave is a pattern in the swarm, and its
+speed is set by stiffness over inertia, not by the swarm's favourite
+speed.
+
+**4.** $Z_N = \frac{1}{N!}\left(\frac{V}{\lambda^3}\right)^N$ with the
+thermal wavelength $\lambda = h/\sqrt{2\pi mkT}$: then $\ln Z = N\ln V +
+\text{const}$, so $P = kT\,\partial \ln Z/\partial V = NkT/V$ (the ideal
+gas law from counting), and $U = kT^2\,\partial\ln Z/\partial T =
+\tfrac{3}{2}NkT$ (M3's generator recovering F3's kinetic identity).
+
+**5.** The wrong path takes the naive limit of one exponential while
+ignoring the normalisation: $\mu$ moves with $T$ precisely so that the
+total occupation stays $N$. The true limit: $P(E) \to 1$ for $E < E_F$
+and $P(E) \to 0$ for $E > E_F$, the step function of the filled Fermi
+sea (M4's degenerate gas). Nothing vanishes; the *shape* of the
+distribution changes from sigmoid to step, which is why J2's degenerate
+electron gas carries heat capacity only in its surface layer.
+
+**6.** $\bar{N} = 1/(e^{0.01} - 1) \approx 99.5$: a hundred quanta sit in
+that one mode at a hundredth-kelvin separation of levels. As $E - \mu
+\to 0$ the occupancy diverges, and at fixed particle number the chemical
+potential pins itself to the mode's edge: macroscopic occupation of a
+single state, which is Bose-Einstein condensation (the 1995 rubidium
+condensate had millions of atoms in one wavefunction).
+
+**7.** In the non-degenerate limit $e^{(E-\mu)/kT} \gg 1$, both
+distributions reduce to $e^{-\beta(E-\mu)}$: the $+1$ and $-1$ are
+negligible against the exponential. The regime's name tracks the
+occupancy per state: when $\bar{N} \ll 1$ per state, no two particles
+compete for the same state, quantum statistics' signature vanishes,
+and Maxwell-Boltzmann counting is exact.
+
+**8.** $Z = 1 + e^{-\beta\varepsilon}$ (ground state at zero, excited at
+$\varepsilon$): $\langle E\rangle =
+\varepsilon/(e^{\beta\varepsilon} + 1)$, and
+$C = Nk_B(\beta\varepsilon)^2\frac{e^{\beta\varepsilon}}{(1 +
+e^{\beta\varepsilon})^2}$. The Schottky peak sits at
+$\beta\varepsilon \approx 2.4$ (E2's threshold in K3's units), so for
+$\varepsilon/k_B = 10\,\text{K}$ the peak is at $T \approx 4.2\,\text{K}$
+with $C_\text{max} \approx 0.44\,Nk_B$: the anomaly's position measures
+the splitting, which is how paramagnetic salt thermometers read
+millikelvin temperatures.
 
 </div>
 </details>
@@ -9984,22 +10310,102 @@ The Debye frequency $\omega_D$ is an artificial cutoff imposed to match the tota
 **Mistake 3: Forgetting to account for longitudinal and transverse modes separately**
 The average sound speed $v_s$ used in the Debye model must account for both longitudinal and transverse phonon branches. The correct formula is $3/v_s^3 = 1/v_L^3 + 2/v_T^3$, reflecting one longitudinal and two transverse modes per wavevector. Using only the longitudinal speed overestimates $\theta_D$ and gives incorrect specific heat values.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. Write the Einstein specific heat and state its correct limit and its low-temperature failure.
-2. State the Debye density of states and the condition that fixes the cutoff $\omega_D$.
-3. Write the Debye specific heat integral in terms of $\theta_D$.
-4. Give the low-temperature Debye law.
-5. Give the high-temperature limit both models share.
-6. In the aluminum worked example, the computed $\theta_D \approx 748$ K against an experimental 428 K: what causes the gap?
-7. State the mean sound speed prescription for one longitudinal and two transverse modes.
-8. Explain physically why Debye captures $T^3$ where Einstein misses it, and what $\theta_D$ correlates with across materials.
+1. (E) Compute the Debye cutoff for copper ($v_s \approx 3.8\,\text{km/s}$, $n = 8.5\times10^{28}\,\text{m}^{-3}$): the angular frequency $\omega_D = v_s(6\pi^2 n)^{1/3}$ and the temperature $\theta_D = \hbar\omega_D/k_B$.
+2. (E) Compute the low-temperature heat capacity of one mole of an insulating crystal with $\theta_D = 300\,\text{K}$ at $T = 4\,\text{K}$, and compare with the classical Dulong-Petit value $3R$.
+3. (M) Derive the $T^3$ exponent from the Debye integral: at $T \ll \theta_D$ the upper limit runs to infinity, the integral converges to $4\pi^4/15$, and $C_V = \frac{12\pi^4}{5}Nk_B(T/\theta_D)^3$. Show each step.
+4. (M) Einstein's model suppresses low-temperature heat capacity exponentially, Debye's as a power law. Compute the Einstein suppression factor at $T = \theta_E/10$ and decide which model the insulating crystals' measured $C \propto T^3$ vindicates.
+5. (H) Trap: "The Debye model assumes one constant sound velocity for modes whose wavelength is two lattice spacings, so the model is wrong for real crystals and the measured $\theta_D$ is meaningless." Diagnose what is true, what is the wrong conclusion, and why the low-temperature limit is exact anyway.
+6. (M) Compute the mean sound speed from one longitudinal and two transverse branches with $v_L = 5.0\,\text{km/s}$ and $v_T = 3.0\,\text{km/s}$, using $3/v_s^3 = 1/v_L^3 + 2/v_T^3$.
+7. (M) Derive the exponent from the phase-space dimension: show a $d$-dimensional crystal's low-temperature heat capacity scales as $T^d$, and state what a two-dimensional crystal's phonon contribution would be.
+8. (H) Synthesis: a metal's low-temperature heat capacity is $C = \gamma T + A T^3$. Design the measurement that separates the electron and phonon contributions, and compute $\theta_D$ from $A = 0.60\,\text{mJ/(mol K}^4)$.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: at $T \ll \theta_D$ only long-wavelength acoustic modes are
+thermally excited, and long wavelengths are exactly where the sound
+velocity is measured. Ask which part of the model the measurement
+actually tests.
+
+Slot 8: plot $C/T$ against $T^2$; the electronic term becomes the
+intercept and the phonon term the slope.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $C_V = 3Nk_B (\theta_E/T)^2 e^{\theta_E/T} / (e^{\theta_E/T} - 1)^2$: it recovers Dulong-Petit at high $T$ and falls to zero as $T \to 0$ (already a quantum success), but exponentially rather than as a power law. **2.** $g(\omega) = 3V\omega^2 / 2\pi^2 v_s^3$ for $0 \le \omega \le \omega_D$, with $\int_0^{\omega_D} g\, d\omega = 3N$, giving $\omega_D = v_s (6\pi^2 N/V)^{1/3}$. **3.** $C_V = 9Nk_B (T/\theta_D)^3 \int_0^{\theta_D/T} \frac{x^4 e^x}{(e^x - 1)^2} dx$ with $\theta_D = \hbar\omega_D/k_B$. **4.** $C_V = \frac{12\pi^4}{5} N k_B (T/\theta_D)^3 \propto T^3$: the universal low-temperature law of insulating crystals. **5.** Dulong-Petit: $C_V \to 3Nk_B$ once every mode is thermally excited ($T \gg \theta_D$). **6.** The single-speed approximation: real crystals have one longitudinal and two transverse branches with different dispersions, so the true density of states deviates from the ideal $\omega^2$ form. **7.** $3/v_s^3 = 1/v_L^3 + 2/v_T^3$: the inverse-cube average over one longitudinal and two transverse branches. **8.** Einstein's gapped spectrum freezes out exponentially; Debye's continuum reaching $\omega = 0$ leaves thermally reachable acoustic modes whose phase space grows as $T^3$. $\theta_D$ correlates with stiffness and melting point: stiff bonds and light atoms (diamond) push it up, soft materials (lead) pull it down.
+**1.** $\omega_D = v_s(6\pi^2 n)^{1/3} = 3800 \times (5.03\times10^{30}
+)^{1/3} \approx 3800 \times 1.72\times10^{10} \approx 6.5\times10^{13}\,
+\text{rad/s}$, so $\theta_D = \hbar\omega_D/k_B \approx 5.0\times10^2\,
+\text{K}$. Verification: copper's measured $\theta_D \approx 343\,
+\text{K}$, same order; the residual gap is the single-speed
+approximation the worked example dissects.
+
+**2.** $C_V = \frac{12\pi^4}{5}Nk_B(T/\theta_D)^3 = 1948 \times (4/300)^3
+\approx 4.6\times10^{-3}\,\text{J/(mol K)}$, about $5000$ times smaller
+than Dulong-Petit's $25\,\text{J/(mol K)}$: at $4\,\text{K}$ the
+crystal is a quantum object, and the $T^3$ law is why cryogenic
+calorimetry maps phonon spectra.
+
+**3.** The steps: at $T \ll \theta_D$ extend the upper limit of
+$\int_0^{\theta_D/T} \frac{x^4 e^x}{(e^x-1)^2}dx$ to infinity (the
+integrand dies exponentially past a few $x$), evaluate the standard
+integral $\int_0^\infty \frac{x^4e^x}{(e^x-1)^2}dx = \frac{4\pi^4}{15}$,
+and collect constants: $C_V = \frac{12\pi^4}{5}Nk_B(T/\theta_D)^3$. The
+$T^3$ is the acoustic phase space: modes within energy $kT$ of zero
+occupy a sphere in momentum space whose volume grows as $T^3$.
+
+**4.** Einstein at $T = \theta_E/10$: every oscillator's contribution
+carries the factor $(\theta_E/T)^2 e^{\theta_E/T}/(e^{\theta_E/T}-1)^2
+\approx (10)^2 e^{-10} \approx 4.5\times10^{-2}$ per mode scaled by the
+$\theta_E/T^2$ prefactor, but the dominant behaviour is the exponential
+$e^{-10} \approx 4.5\times10^{-5}$ suppression: Einstein's crystals go
+to zero too fast. Debye's continuum gives $T^3$, and the insulators'
+measured $T^3$ (every pure crystal, from KCl to sapphire) vindicates
+Debye's gapless acoustic spectrum: real crystals have modes of
+arbitrarily small energy.
+
+**5.** True: the constant-velocity assumption is the flawed part, and it fails at the zone edge
+(real dispersions bend, optical branches exist, and the copper worked
+example's $748$-against-$428\,\text{K}$ gap shows it). Wrong conclusion:
+the measured $\theta_D$ is meaningless. At low temperature only
+long-wavelength acoustic modes are excited, and there the sound
+velocity is exact; the fitted $\theta_D$ is therefore a *low-temperature
+acoustic* parameter, well-defined and material-physical. The model's
+domain (K1's lesson, A1's rule) covers the measurement it is used for.
+
+**6.** $1/v_s^3 = 1/125 + 2/27 = 0.008 + 0.0741 = 0.0821\,
+(\text{km/s})^{-3}$, so $v_s^3 = 12.2$ and $v_s \approx 2.3\,\text{km/s}$:
+the two transverse branches outvote the one longitudinal, dragging the
+mean below the arithmetic mix, which is why the inverse-cube average and
+not the arithmetic one enters $\theta_D$.
+
+**7.** At low $T$, modes within $kT$ of zero occupy momentum-space
+volume $\propto T^d$ (a $d$-ball), and each carries energy $\propto kT$:
+so $U \propto T^{d+1}$ and $C \propto T^d$. Three dimensions give the
+famous $T^3$; a two-dimensional crystal would give $T^2$; the exponent
+counts dimensions, which is why graphite (quasi-2D layers) showed
+anomalous exponents historically and why the measurement of the
+exponent measures the dimensionality.
+
+**8.** The design: measure $C$ at several low temperatures and plot
+$C/T$ against $T^2$. Then $C/T = \gamma + AT^2$: the intercept reads
+the electron mass $\gamma$, the slope reads the phonon coefficient $A
+= \frac{12\pi^4}{5}R/\theta_D^3$. For $A = 0.60\,\text{mJ/(mol K}^4)$:
+$\theta_D^3 = \frac{1948 \times 8.314}{6.0\times10^{-4}} \approx
+2.7\times10^7$, so $\theta_D \approx 300\,\text{K}$. The separation is
+why every modern calorimeter reports $\gamma$ and $\theta_D$ as a pair:
+electrons and phonons contribute on different powers of the same axis.
+(Provenance: the standard $\gamma$-$\theta_D$ plot of low-temperature
+solid-state physics.)
 
 </div>
 </details>
@@ -10744,22 +11150,97 @@ The second law is the deepest and most subtle. It says that heat flows spontaneo
 }
 </script>
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. State the zeroth law, and what it makes measurable.
-2. Write the first law for dU, naming the sign conventions.
-3. State the second law in the entropy form for an isolated system.
-4. State the third law, and one consequence for heat capacities.
-5. Write the Helmholtz free energy and its differential.
-6. Derive one Maxwell relation from F = U - TS.
-7. Name the scientist who founded the subject before heat was known to be energy.
-8. State Carnot's efficiency bound for an engine between hot and cold reservoirs.
+1. (E) A gas absorbs $500\,\text{J}$ of heat and does $200\,\text{J}$ of work expanding. Compute $\Delta U$. Then the same gas is compressed adiabatically by $200\,\text{J}$ of work. Compute $\Delta U$ again, naming the sign convention each time.
+2. (E) A $2\,\text{kg}$ aluminium block ($c = 900\,\text{J/(kg K)}$) at $400\,\text{K}$ touches a $1\,\text{kg}$ copper block ($c = 385\,\text{J/(kg K)}$) at $300\,\text{K}$ in an ideal calorimeter. Compute the final temperature, and state why a thermometer equilibrated with the pair is guaranteed to read it.
+3. (M) A Carnot engine absorbs $500\,\text{J}$ per cycle from a $600\,\text{K}$ reservoir and rejects to $300\,\text{K}$. Compute the efficiency, the work, and the rejected heat, and verify that the engine's entropy ledger balances to zero.
+4. (M) Heat capacities vanish at low temperature (Debye: $C_V = aT^3$ near $0\,\text{K}$). Use the third law's integral $S(T_0) = \int_0^{T_0} C_V\,dT/T$ to explain why absolute zero is unattainable, and compute how much entropy must be removed cooling a $1\,\text{mg}$ sample with $a = 1\,\text{mJ/K}^4$ from $1\,\text{K}$ toward $0.1\,\text{K}$.
+5. (H) Trap: an ideal gas expands isothermally into vacuum (free expansion, doubling its volume). A student argues: "$\Delta T = 0$ and $\Delta U = 0$, so no heat flowed and $\Delta S = 0$." Find the error, and compute the true entropy change for one mole.
+6. (M) Derive the Maxwell relation $\left(\partial S/\partial V\right)_T = \left(\partial P/\partial T\right)_V$ from $F = U - TS$, then evaluate the left side for one mole of ideal gas and confirm it against $nR\ln(V_2/V_1)$ for a doubling.
+7. (M) Which thermodynamic potential is natural for $(S, V)$ variables and which for $(T, V)$? Compute $\Delta F$ for one mole of ideal gas doubling its volume isothermally at $300\,\text{K}$, and interpret its sign as extractable work.
+8. (H) An inventor claims an engine between $600\,\text{K}$ and $300\,\text{K}$ produces $300\,\text{J}$ of work per $500\,\text{J}$ absorbed. Audit the claim with the entropy ledger, compute the entropy that would have to be destroyed, and conclude via Carnot.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: entropy is a state function, so its change between two states is
+computed along a *reversible* path connecting them; the free expansion's
+actual path is not that path.
+
+Slot 8: write the entropy ledger per cycle, rejected over source plus
+absorbed over sink, and watch its sign.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Two systems in thermal equilibrium with a third are in equilibrium with each other: temperature exists. **2.** dU = T dS - P dV: heat added minus work done. **3.** dS >= 0 for an isolated system: entropy never decreases. **4.** S approaches a constant as T approaches zero; heat capacities vanish there. **5.** F := U - TS; dF = -S dT - P dV. **6.** Commuting mixed partials of F give (partial S / partial V)_T = (partial P / partial T)_V. **7.** Sadi Carnot, 1824: the Reflexions founded thermodynamics before heat was known to be energy. **8.** eta = 1 - T_c / T_h: no engine between those reservoirs does better.
+**1.** Absorbing $500\,\text{J}$ and doing $200\,\text{J}$: $\Delta U = Q - W
+= 500 - 200 = +300\,\text{J}$. Adiabatic compression: $Q = 0$ and work done
+*on* the gas means $W = -200\,\text{J}$ in the convention where $W$ is work
+done by the gas, so $\Delta U = +200\,\text{J}$; either way the internal
+energy rises, and the sign convention is the whole bookkeeping.
+
+**2.** Energy balance: $T_f = \frac{1800 \times 400 + 385 \times
+300}{1800 + 385} \approx \frac{835{,}500}{2185} \approx
+382\,\text{K}$,
+pulled toward the aluminium by its larger heat capacity. A third
+thermometer reading $T_f$ is licensed by the zeroth law: equilibrium is
+transitive, so anything equilibrated with the pair reads the same
+temperature.
+
+**3.** $\eta_\text{Carnot} = 1 - T_c/T_h = 1 - 300/600 = 0.5$, so $W =
+250\,\text{J}$ and $Q_c = 250\,\text{J}$. Ledger: $250/300 - 500/600 =
+0.833 - 0.833 = 0$ exactly, the reversible engine's defining balance
+(the engine that exactly meets Carnot neither creates nor destroys
+entropy).
+
+**4.** $S(T_0) = \int_0^{T_0} aT^2\,dT = aT_0^3/3$, finite and
+temperature-independent at $T_0 \to 0$: the third law's constant floor.
+Removing the entropy from $1\,\text{K}$ to $0.1\,\text{K}$ costs
+$\Delta S = a(T_1^3 - T_2^3)/3 \approx 3.3\times10^{-4}\,\text{J/K}$ for
+the sample; each halving of temperature removes $7/24\,aT^3$, so the
+entropy supply shrinks faster than the demand: reaching $0\,\text{K}$
+would require an infinite sequence of such stages (the unattainability
+reading of Nernst's theorem).
+
+**5.** The error: $\Delta S$ is computed along a *reversible* path
+between the states, not along the actual free expansion, which is
+irreversible and involves no heat exchange at all. Along a reversible
+isothermal path at $T$: $\Delta S = nR\ln(V_2/V_1) = R\ln 2 \approx
+5.8\,\text{J/(mol K)} > 0$, even though $\delta Q_\text{actual} = 0$. The
+trap is the reversible-path requirement of $\Delta S = \int \delta
+Q_\text{rev}/T$: free expansion's entropy rise is M1's multiplicity
+jump made visible, not a heat flow.
+
+**6.** With $F = U - TS$: $dF = -S\,dT - P\,dV$, so commuting mixed
+partials give $\left(\partial S/\partial V\right)_T = \left(\partial
+P/\partial T\right)_V$. For an ideal gas $P = nRT/V$:
+$\left(\partial P/\partial T\right)_V = nR/V$, so $\Delta S = \int_{V_1}^{V_2}
+nR\,dV/V = nR\ln 2$, matching slot 5's free-expansion answer through the
+potential rather than the path.
+
+**7.** Natural pairings: $U$ for $(S, V)$ (its differential is $T\,dS -
+P\,dV$) and $F$ for $(T, V)$ (differential $-S\,dT - P\,dV$).
+$\Delta F = \Delta U - T\Delta S - S\Delta T = -T\Delta S$ isothermally:
+$-nRT\ln 2 \approx -8.314 \times 300 \times 0.693 \approx -1.7\,\text{kJ}$
+per mole. Negative $\Delta F$ means up to $1.7\,\text{kJ}$ of work is
+extractable: the free energy is the work budget, and its sign is the
+spontaneity test.
+
+**8.** Claimed: $W = 300\,\text{J}$, so $Q_c = 200\,\text{J}$ rejected.
+Ledger per cycle: $\Delta S = 200/300 - 500/600 = 0.667 - 0.833 =
+-0.167\,\text{J/K} < 0$: the claim requires destroying $0.167\,\text{J/K}$
+of entropy every cycle, which no device can do (Kelvin's statement of the
+second law). The Carnot ceiling is $\eta = 1 - 300/600 = 0.5$, capping
+work at $250\,\text{J}$; the inventor is $50\,\text{J}$ past the law.
+The audit is two divisions, and it kills the patent.
 
 </div>
 </details>

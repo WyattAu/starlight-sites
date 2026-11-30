@@ -307,7 +307,7 @@ fermions and composites.
 
 **8.** Degeneracy pressure: $E_F \propto n^{2/3} \propto (M/R^3)^{2/3}$,
 so $P \propto nE_F \propto M^{5/3}/R^5$. Gravity:
-$P_\text{grav} \sim GM^2/R^4$. Balance: $R \propto M^{-1/3}$ — adding
+$P_\text{grav} \sim GM^2/R^4$. Balance: $R \propto M^{-1/3}$: adding
 mass *shrinks* the star, the white dwarf's inverted law, and the
 reason the sequence ends: at the Chandrasekhar mass the electrons go
 relativistic, $P$ grows slower than gravity demands, and collapse
