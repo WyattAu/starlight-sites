@@ -6,18 +6,22 @@ blocks, and practice-test items.
 
 ## Files
 
-- [standard.md](standard.md) - the normative rules (v1.1.0). Read
+- [standard.md](standard.md) - the normative rules (v1.2.0). Read
   before authoring any ladder or problem set.
 - [patterns.md](patterns.md) - the pattern library distilled from the
   great problem sets (Kaczor-Nowak, Polya-Szego, Irodov, Krotov,
   Morin, Brilliant, and others). Read for design moves.
+- [problem-books.md](problem-books.md) - the 100-book corpus
+  comparison (mathematics, physics, statistics) the v1.2.0 upgrade
+  was derived from, with a synthesis of what the corpus agrees on.
 - [review-checklist.md](review-checklist.md) - the pass/fail pass for
   any ladder, before commit.
 
 ## How to recall
 
-- Authoring a ladder or problem set: read standard.md, then mine
-  patterns.md for the section's material.
+- Authoring a ladder or problem set: read standard.md, mine
+  patterns.md and the corpus table for the section's material, and
+  apply the v1.2 additions from the review checklist.
 - Reviewing one: run review-checklist.md item by item.
 - Changing the standard: edit standard.md, bump the version
   (rules change = major, new pattern = minor, wording = patch), log

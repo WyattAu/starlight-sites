@@ -1,7 +1,8 @@
 # Ladder review checklist
 
 Run this before committing any ladder or problem set. Items are
-pass/fail; a fail on 1-5 or 9 fails the whole ladder.
+pass/fail; a fail on 1-5, 9, or any v1.2 item (15-18) fails the whole
+ladder.
 
 ## Per item
 
@@ -28,6 +29,23 @@ pass/fail; a fail on 1-5 or 9 fails the whole ladder.
 10. Verification hook in at least one answer (limit, equality case,
     exact known value, dimension check)?
 
+## v1.2 additions
+
+15. Difficulty tags (E)/(M)/(H) on every item, rubric respected (E =
+    one technique under five minutes; M = two techniques or one
+    unfamiliar; H = inversion or three-plus)? Slope real: an (H)
+    present on problem sets, final item (M) or (H)?
+16. Nudge layer present in a spoiler before the answer on the trap
+    slot and the hardest slot (rule 9)? A (H) item with no nudge is
+    the hintless cliff: fail.
+17. Verification hook from the v1.2 taxonomy: estimate, dimension
+    check, limiting case, equality case, known exact value, or
+    independent computation? Numeric answers carry an estimate before
+    the algebra?
+18. Provenance line where the problem is adapted from a source
+    (rule 11)? Closing remark naming the method's reach, on problem
+    sets (rule 12)?
+
 ## Per page
 
 11. Aside and spoiler structure intact (`lint-asides` green)?
@@ -45,3 +63,12 @@ only the ladder, could a strong student reconstruct the section's
 argument from these items? If yes, the ladder is doing the
 standard's job. If no, the ladder is a quiz wearing a ladder's
 clothes.
+
+## The corpus check
+
+Run problem-books.md's synthesis against the page: does the page's
+set read like a family book (Kalda, Morin, Kaczor-Nowak) or a bank
+(Demidovich, Ross)? A course page owes the family form; a reference
+track's problem set may bank. If the page reads as neither, as a quiz
+wearing either's clothes, the ladder fails the one-question audit
+below.

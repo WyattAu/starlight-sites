@@ -4,6 +4,11 @@ Each entry names a source, the mechanism that makes it work, and how
 this repo applies it. Status: adopted / adopted-for-problem-sets /
 queued.
 
+The full benchmark corpus is problem-books.md (one hundred problem
+sets compared on difficulty marking, hint architecture, answer style,
+trap culture, and ladder structure). Patterns P1-P4 below come from
+the corpus synthesis rather than single books.
+
 1. **Technique ladder culminating in a theorem.**
    Source: Kaczor and Nowak, *Problems in Mathematical Analysis*.
    Mechanism: items within a section compose; each teaches a move the
@@ -109,3 +114,36 @@ queued.
   plus component work; queued with the practice-test fixtures.
 - **IMO Shortlist difficulty taxonomy**: precise but
   competition-specific; the (E)/(M)/(H) tags cover the need.
+
+## Corpus patterns (1.2.0)
+
+P1. **Problem families over banks.**
+    Source: the corpus synthesis (problem-books.md); exemplars Kalda's
+    booklets, Engel, Concrete Mathematics's spirals.
+    Mechanism: one scenario or tool escalated across a graded run
+    beats an independent bank at constant difficulty; the family books
+    dominate every best-problem-set conversation.
+    Ours: rule 6's ladder plus the problem-set phenomenon ladder.
+    Adopted.
+
+P2. **Difficulty and time ratings, numeric and honest.**
+    Source: Concrete Mathematics's heat rating plus time estimate;
+    Knuth's 00-50; Morin's stars; Japan Physics Olympiad tiers.
+    Mechanism: difficulty is a rubric, not a vibe, and time cost is
+    stated where known, so readers can budget an attempt.
+    Ours: rule 10's (E)/(M)/(H) rubric, mandatory. Adopted.
+
+P3. **The closing remark.**
+    Source: 200 Puzzling Physics Problems's remarks; Tao's commentary;
+    Mathematical Miniatures.
+    Mechanism: the solution ends by naming where the method
+    generalises, converting one solved problem into a family.
+    Ours: rule 12, mandatory on problem-set solutions, optional in
+    QC ladders. Adopted for problem sets.
+
+P4. **Provenance.**
+    Source: olympiad volumes and the exam-source series, which
+    attribute every problem to its competition and year.
+    Mechanism: provenance is honesty, difficulty calibration, and a
+    pointer to the source's sibling problems.
+    Ours: rule 11, one line. Adopted.
