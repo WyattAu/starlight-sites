@@ -223,22 +223,95 @@ At $T = 374.15$ K (1 K above boiling), $P \approx 1.013 \times 10^5 + 1.35 \time
 
 Phase transitions are sudden rearrangements of matter's structure. First-order transitions like boiling involve latent heat because energy goes into breaking bonds rather than raising temperature. The Clausius-Clapeyron equation links the boiling point's pressure sensitivity to the volume change during vaporization. At the critical point, the distinction between liquid and gas vanishes because thermal fluctuations overcome both attractions and repulsions. Critical exponents describe how physical quantities diverge near this point, and their universality reflects that wildly different systems share the same mathematical structure near criticality.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. State the Ehrenfest classification's distinction between first-order and second-order transitions.
-2. Which thermodynamic derivatives are discontinuous in a first-order transition, and what do they correspond to physically?
-3. Give the van der Waals critical constants $V_c$, $T_c$, $P_c$ in terms of the constants $a$ and $b$, and the universal ratio they produce.
-4. Why do power laws appear at the critical point?
-5. What is the universality lesson of critical phenomena?
-6. How do the isotherms change below the critical temperature in the liquid-gas system?
-7. What is critical opalescence, and what does it reveal?
-8. Which quantity diverges with the exponent $\gamma$?
+1. (E) Water boils at $100^\circ\text{C}$ with latent heat $L = 2256\,\text{kJ/kg}$ and steam specific volume $1.673\,\text{m}^3/\text{kg}$. Compute the slope $dP/dT$ of the coexistence curve there from the Clausius-Clapeyron relation.
+2. (E) Compute the entropy jump of vaporising $1\,\text{kg}$ of water at $100^\circ\text{C}$, and state why it must be positive.
+3. (M) Derive the van der Waals critical constants $v_c = 3b$, $T_c = 8a/(27Rb)$, $P_c = a/(27b^2)$ from the simultaneous conditions $\partial P/\partial v = \partial^2 P/\partial v^2 = 0$ on the critical isotherm, and verify the universal ratio $P_c v_c/(R T_c) = 3/8$.
+4. (M) Classify a transition whose first derivatives of $G$ are continuous but whose $\partial^2 G/\partial T^2$ diverges, name the observed example, and decide whether a latent heat exists there.
+5. (H) Trap: "Since $Z_c = P_c v_c/(R T_c) = 3/8$ for every van der Waals gas, all fluids have the same critical pressure and temperature." Dissect the error, and state what the universal number actually asserts.
+6. (M) Landau theory writes the free energy as $F = F_0 + \alpha (T - T_c)\eta^2 + B\eta^4$ with $B > 0$. Show the equilibrium order parameter is $\eta = \sqrt{\alpha(T_c - T)/B}$ below $T_c$, and state the exponent $\beta$ it predicts.
+7. (M) Explain critical opalescence through the divergence of the compressibility $\kappa_T \propto (T_c - T)^{-\gamma}$ and the correlation length, and decide why the effect is visible in light scattering.
+8. (H) Apply the Clausius-Clapeyron relation to water's melting curve ($L = 334\,\text{kJ/kg}$, $\Delta v = v_\text{water} - v_\text{ice} = -9.05\times10^{-5}\,\text{m}^3/\text{kg}$ at $0^\circ\text{C}$): compute $dT/dP$, and use it to audit the claim that pressure melting explains ice skating.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: a universal *ratio* constrains proportions, not values; ask what
+sets $P_c$ and $T_c$ individually in the van der Waals constants.
+
+Slot 8: solve the Clausius-Clapeyron relation for $dT/dP$, watch the sign
+of $\Delta v$, and then push the number through an adult's skate-blade
+contact area against the skater's weight.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** First order: a first derivative of the free energy (entropy, volume) is discontinuous, with latent heat and coexistence. Second order: first derivatives are continuous but a second derivative (heat capacity, compressibility, susceptibility) jumps or diverges. **2.** The entropy $S = -\partial F/\partial T$ and the volume $V = \partial F/\partial P$: their jumps give the latent heat $T \Delta S$ and the discontinuous density change of melting or boiling. **3.** $V_c = 3b$, $T_c = 8a/(27 R b)$, $P_c = a/(27 b^2)$, giving $P_c V_c / (R T_c) = 3/8$ for every gas described by van der Waals: the first hint of the law of corresponding states. **4.** At the critical point no characteristic length or energy scale survives: the system is scale-free, and only power laws are self-similar under rescaling. The divergence of the correlation length removes every microscopic scale from the problem. **5.** The critical exponents depend only on symmetries and dimension, not on microscopic details: fluids and magnets with nothing shared microscopically share exponents. **6.** Below $T_c$ the isotherms develop a flat coexistence portion: liquid and gas coexist at one pressure, connected by the van der Waals loop, whose unphysical sections are replaced by the Maxwell construction. **7.** Near $T_c$ the fluid scatters light strongly: the correlation length grows to optical wavelengths, so fluctuations exist on all scales and the fluid turns milky. It is the visual signature of diverging correlations. **8.** The compressibility (the magnetic susceptibility in the magnet analogy) diverges as $|T - T_c|^{-\gamma}$: the system's response to a small field blows up.
+**1.** $dP/dT = L/(T\Delta v) = 2256{,}000/(373.15 \times (1.673 -
+0.001)) \approx 3620\,\text{Pa/K} \approx 3.6\,\text{kPa/K}$. Verification:
+the measured slope near $100^\circ\text{C}$ is $3.6\,\text{kPa/K}$, and
+the number explains why pressure cookers gain about
+$10^\circ\text{C}$ per atmosphere of overpressure.
+
+**2.** $\Delta S = L/T = 2256{,}000/373.15 \approx 6.0\,\text{kJ/(kg K)}$,
+positive because steam's multiplicity (the positions and states of a
+disordered gas) vastly exceeds liquid water's: latent heat is the
+multiplicity jump priced in joules.
+
+**3.** On $P = RT/(v - b) - a/v^2$: $\partial P/\partial v = -RT/(v-b)^2 +
+2a/v^3 = 0$ and $\partial^2 P/\partial v^2 = 2RT/(v-b)^3 - 6a/v^4 = 0$
+together give (dividing the equations) $v = 2(v - b)$, so $v_c = 3b$; back-
+substitution yields $T_c = 8a/(27Rb)$ and $P_c = a/(27b^2)$. The
+compressibility factor $Z_c = P_c v_c/(RT_c) = (a/27b^2)(3b)/(R \cdot
+8a/27Rb) = 3/8$, identical for every fluid the equation describes: the
+corresponding-states seed.
+
+**4.** Continuous first derivatives with divergent second derivatives is
+the Ehrenfest second-order class in its lambda extreme: the helium-4
+superfluid transition, whose heat capacity diverges in the shape of the
+letter. No latent heat exists, because $\Delta S = 0$ when the first
+derivatives of $G$ are continuous.
+
+**5.** The trap conflates a universal *ratio* with universal *values*:
+$Z_c = 3/8$ says the three critical constants stand in the same
+proportion for every van der Waals fluid, while $P_c = a/(27b^2)$ and
+$T_c = 8a/27Rb$ are set by the fluid's own $a$ and $b$. Water's $T_c$ is
+$647\,\text{K}$, helium's $5.2\,\text{K}$: different by two orders of
+magnitude, same ratio. The universal number asserts a scaling law, not a
+shared thermometer reading.
+
+**6.** Minimise $F$: $\partial F/\partial \eta = 2\alpha(T - T_c)\eta +
+4B\eta^3 = 0$, so $\eta = 0$ above $T_c$ and $\eta^2 = \alpha(T_c -
+T)/B$ below (the quadratic solution being unstable there). Therefore
+$\eta \propto (T_c - T)^{1/2}$: mean-field predicts $\beta = 1/2$,
+while the measured Ising-class value is $\beta \approx 0.325$. The gap
+is the fluctuation correction mean-field cannot see, and its repair
+(Wilson's renormalisation group) earned the 1982 Nobel.
+
+**7.** As $T \to T_c$ the correlation length diverges and the
+compressibility $\kappa_T$ rises as a power law, so density fluctuations
+grow to optical wavelengths and every wavelength scatters: the fluid
+clouds white, from the blue-scattering limit through the long waves.
+The visibility is the divergence made photographic; away from $T_c$ the
+fluctuations shrink below the wavelength and the fluid clears.
+
+**8.** Solved for temperature: $dT/dP = T\Delta v/L = 273 \times
+(-9.05\times10^{-5})/334{,}000 \approx -7.4\times10^{-8}\,\text{K/Pa}
+\approx -0.0075\,\text{K/atm}$. One atmosphere lowers the melting point
+by less than a hundredth of a kelvin: a skater's weight on a blade
+cannot melt the ice it crosses, and the pressure-melting folklore fails
+quantitatively (frictional heating and the quasi-liquid surface layer do
+the real work). The sign is the physics worth keeping: water's melting
+curve leans backwards because ice contracts on melting, which is also
+why ice floats. (After the standard Clapeyron analysis of the skating
+folklore.)
 
 </div>
 </details>
