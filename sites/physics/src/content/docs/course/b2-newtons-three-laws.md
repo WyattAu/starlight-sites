@@ -147,9 +147,9 @@ inventory is done per body, which is B3's discipline.
    is dropped.
 2. Decide whether the car's frame, a lift descending at constant
    velocity, and Earth's surface are inertial, with one test each.
-3. A $2\\,\\text{kg}$ body accelerates at $3\\,\\text{m/s}^2$ under a
+3. A $2\,\text{kg}$ body accelerates at $3\,\text{m/s}^2$ under a
    single unknown force. Compute the force, then the acceleration of
-   the same force on $6\\,\\text{kg}$.
+   the same force on $6\,\text{kg}$.
 4. Identify the third-law partner of each: (a) Earth pulls the Moon;
    (b) a floor pushes up on your feet; (c) a bat hits a ball.
 5. Trap: "when you push a wall, the wall pushes back equally, so the
@@ -176,7 +176,7 @@ acceleration decouple, no dynamics). Third: forces pair across bodies
 with no force. Lift at constant velocity: inertial, everything behaves
 as at rest. Earth's surface: nearly inertial; Earth's rotation
 introduces small corrections, negligible at school scale. **3.**
-$F = 2 \times 3 = 6\,\\text{N}$; then $a = 6/6 = 1\\,\\text{m/s}^2$:
+$F = 2 \times 3 = 6\,\text{N}$; then $a = 6/6 = 1\,\text{m/s}^2$:
 the same force, one third the response. **4.** (a) the Moon pulls
 Earth; (b) your feet push down on the floor; (c) the ball pushes the
 bat. Each partner acts on the *other* body. **5.** Two errors: the
@@ -190,9 +190,9 @@ force*, not zero gravity. **7.** Nothing: constant velocity needs zero
 net force, not any force. This kills the Aristotelian doctrine that
 motion requires a continuous mover, the impetus picture the first law
 was built to bury. **8.** For each body $F_i = d p_i/dt$; sum over
-bodies: $\\sum F_i = d\\mathbf{P}_\\text{total}/dt$; internal forces
+bodies: $\sum F_i = d\mathbf{P}_\text{total}/dt$; internal forces
 cancel in third-law pairs, leaving only external forces, so isolated
-systems keep $\\mathbf{P}$ constant: conservation was hiding inside the
+systems keep $\mathbf{P}$ constant: conservation was hiding inside the
 third law all along.
 
 </div>
@@ -202,20 +202,20 @@ third law all along.
 
 ## Worked Example: The Lift Scale
 
-**Problem.** A $70\\,\\text{kg}$ passenger stands on a scale in a lift.
-The lift accelerates upward at $1.5\\,\\text{m/s}^2$, cruises, then
-decelerates to stop at $1.5\\,\\text{m/s}^2$. Compute all three scale
+**Problem.** A $70\,\text{kg}$ passenger stands on a scale in a lift.
+The lift accelerates upward at $1.5\,\text{m/s}^2$, cruises, then
+decelerates to stop at $1.5\,\text{m/s}^2$. Compute all three scale
 readings.
 
 **Solution.** Inventory on the passenger: normal force $N$ up, weight
 $mg$ down. Upward phase: $N - mg = ma$ gives
-$N = 70(9.81 + 1.5) \\approx 792\\,\\text{N}$, about $81\\,\\text{kg}$
-on the dial: heavier. Cruising ($a = 0$): $N = mg \\approx 687\\,
-\\text{N}$, the true weight. Deceleration (accelerating downward while
-moving up): $N = m(g - a) \\approx 582\\,\\text{N}$, about
-$59\\,\\text{kg}$: lighter. The scale reads the normal force, which is
+$N = 70(9.81 + 1.5) \approx 792\,\text{N}$, about $81\,\text{kg}$
+on the dial: heavier. Cruising ($a = 0$): $N = mg \approx 687\,
+\text{N}$, the true weight. Deceleration (accelerating downward while
+moving up): $N = m(g - a) \approx 582\,\text{N}$, about
+$59\,\text{kg}$: lighter. The scale reads the normal force, which is
 the third-law partner of your push on it, not your weight; that is why
-lifts are the cheapest laboratory for the second law. $\\blacksquare$
+lifts are the cheapest laboratory for the second law. $\blacksquare$
 
 ## Common Pitfalls
 

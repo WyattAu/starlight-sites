@@ -121,7 +121,7 @@ every force partnered across bodies and none cancelled within one.
 </div>
 </details>
 
-**Ponder (attempt the axes).** On the $30^\\circ$ incline, attempt the
+**Ponder (attempt the axes).** On the $30^\circ$ incline, attempt the
 same problem twice: once with horizontal-vertical axes, once with
 slope axes. Count how many force components each choice needs, and
 decide what the axis-choice rule should be.
@@ -132,10 +132,10 @@ decide what the axis-choice rule should be.
 
 Horizontal-vertical: the normal force needs resolving, the weight is
 clean, and *both* axes carry motion and unknowns, two coupled
-equations. Slope axes: weight resolves into $mg\\sin\\theta$ (along)
-and $mg\\cos\\theta$ (perpendicular), the normal is already on-axis,
+equations. Slope axes: weight resolves into $mg\sin\theta$ (along)
+and $mg\cos\theta$ (perpendicular), the normal is already on-axis,
 and the perpendicular equation is solved by inspection
-($N = mg\\cos\\theta$) before any algebra. The rule: point one axis
+($N = mg\cos\theta$) before any algebra. The rule: point one axis
 along the acceleration. The physics is identical; the bookkeeping is
 not, and A5 certified exactly this freedom.
 
@@ -150,11 +150,11 @@ not, and A5 certified exactly this freedom.
    inventory, naming each force's pair partner.
 3. Trap: "the normal force and gravity are third-law partners, since
    they are equal and opposite." Decide the two separate errors.
-4. For the Atwood machine with $m_1 = 3\\,\\text{kg}$ and
-   $m_2 = 2\\,\\text{kg}$, compute the acceleration and the tension.
+4. For the Atwood machine with $m_1 = 3\,\text{kg}$ and
+   $m_2 = 2\,\text{kg}$, compute the acceleration and the tension.
 5. Why does the tension survive unchanged along a massless rope over a
    frictionless pulley, and what would a massive rope change?
-6. On a $30^\\circ$ frictionless incline, compute the acceleration and
+6. On a $30^\circ$ frictionless incline, compute the acceleration and
    the normal force per kilogram, and decide which axis choice shortens
    the work.
 7. A student's free-body diagram of a car turning a corner includes an
@@ -179,15 +179,15 @@ the incline). Three forces, three partners, three other bodies.
 the pair must act on different bodies. Error two: weight is
 gravitational and normal is contact; a gravitational-contact pair would
 be the same *kind* of force on the two bodies, and these are not even
-the same kind. **4.** $a = (m_1 - m_2)g/(m_1 + m_2) = (1/5)g \\approx
-1.96\\,\\text{m/s}^2$; $T = 2m_1 m_2 g/(m_1 + m_2) = 2.4g \\approx
-23.5\\,\\text{N}$, less than either hanging weight: the system's
+the same kind. **4.** $a = (m_1 - m_2)g/(m_1 + m_2) = (1/5)g \approx
+1.96\,\text{m/s}^2$; $T = 2m_1 m_2 g/(m_1 + m_2) = 2.4g \approx
+23.5\,\text{N}$, less than either hanging weight: the system's
 acceleration is what keeps the tension honest. **5.** A massless rope
 transmits force without costing any: net force on zero mass must be
 zero, so tension is the same at every point. A real rope's weight and
 inertia make tension vary along it, which is why heavy crane cables
-have thick low ends. **6.** $a = g\\sin 30^\\circ \\approx
-4.9\\,\\text{m/s}^2$; $N = g\\cos 30^\\circ \\approx 8.5\\,\\text{N
+have thick low ends. **6.** $a = g\sin 30^\circ \approx
+4.9\,\text{m/s}^2$; $N = g\cos 30^\circ \approx 8.5\,\text{N
 per kg}$. Slope-aligned axes: the perpendicular equation solves by
 inspection and the motion equation needs one resolved component only.
 **7.** No touching, no distance law, no partner: the outward push is
@@ -205,23 +205,23 @@ pairs the forces is the same law that polices the inventory.
 
 ## Worked Example: The Incline Gains Friction
 
-**Problem.** The $30^\\circ$ incline now has $\\mu_k = 0.30$ with the
+**Problem.** The $30^\circ$ incline now has $\mu_k = 0.30$ with the
 block sliding down. Compute the acceleration, and decide what
 coefficient would hold the block at constant speed.
 
 **Solution.** Inventory: weight, normal, friction *up* the slope
 (kinetic, opposing downward sliding). Along the slope:
-$mg\\sin\\theta - \\mu_k N = ma$ with $N = mg\\cos\\theta$, so
+$mg\sin\theta - \mu_k N = ma$ with $N = mg\cos\theta$, so
 
 $$
-a = g(\\sin\\theta - \\mu_k\\cos\\theta) = 9.81(0.500 - 0.30 \\times
-0.866) \\approx 9.81 \\times 0.240 \\approx 2.35\\,\\text{m/s}^2
+a = g(\sin\theta - \mu_k\cos\theta) = 9.81(0.500 - 0.30 \times
+0.866) \approx 9.81 \times 0.240 \approx 2.35\,\text{m/s}^2
 $$
 
 down the slope. Constant speed needs $a = 0$, that is
-$\\tan\\theta = \\mu_k$, so $\\mu_k = \\tan 30^\\circ \\approx 0.58$:
+$\tan\theta = \mu_k$, so $\mu_k = \tan 30^\circ \approx 0.58$:
 the sliding angle, which is how coefficients are actually measured.
-$\\blacksquare$
+$\blacksquare$
 
 ## Common Pitfalls
 
@@ -240,9 +240,9 @@ $\\blacksquare$
 
 - **[B2: Newton's Three Laws](/course/b2-newtons-three-laws/)**: the
   laws the inventory serves, and the pairing that polices it.
-- **[B1: Kinematics](/course/b1-kinematics/)**: the $\\mathbf{a}$ the
+- **[B1: Kinematics](/course/b1-kinematics/)**: the $\mathbf{a}$ the
   inventory feeds.
 - **[B4: Friction](/course/b4-friction/)**: the next chapter gives
-  $f = \\mu N$ its mechanism.
+  $f = \mu N$ its mechanism.
 - **[A5: Vectors](/course/a5-vectors-and-coordinate-freedom/)**: the
   coordinate freedom the axis choice spends.

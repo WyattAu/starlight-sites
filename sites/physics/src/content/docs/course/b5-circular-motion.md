@@ -66,14 +66,14 @@ from.
 
 Take a body moving at constant speed $v$ on a circle of radius $r$.
 Its velocity arrow has constant length $v$ but rotates through an
-angle $\\Delta\\theta = v\\Delta t/r$ each interval. Place the old and
-new velocity arrows tail to tail: the change $\\Delta\\mathbf{v}$
+angle $\Delta\theta = v\Delta t/r$ each interval. Place the old and
+new velocity arrows tail to tail: the change $\Delta\mathbf{v}$
 closes the triangle, points *inward along the radius* (for small
-$\\Delta\\theta$), and has magnitude $|\\Delta\\mathbf{v}| = v\\,
-\\Delta\\theta$. Divide by $\\Delta t$:
+$\Delta\theta$), and has magnitude $|\Delta\mathbf{v}| = v\,
+\Delta\theta$. Divide by $\Delta t$:
 
 $$
-a = \\frac{|\\Delta \\mathbf{v}|}{\\Delta t} = v\\,\\frac{\\Delta\\theta}{\\Delta t} = \\frac{v^2}{r}
+a = \frac{|\Delta \mathbf{v}|}{\Delta t} = v\,\frac{\Delta\theta}{\Delta t} = \frac{v^2}{r}
 $$
 
 directed toward the centre: **centripetal**, centre-seeking, a
@@ -104,19 +104,19 @@ beat their plumbing; the Coriolis toilet is a myth.
 **Ponder (attempt the derivation).** Attempt Huygens's geometric
 argument yourself: draw the velocity arrows at two nearby points of the
 circle, tail to tail, and construct the change. Where does
-$\\Delta \\mathbf{v}$ point, why does its magnitude grow as
-$v\\,\\Delta\\theta$, and what limit finishes the derivation?
+$\Delta \mathbf{v}$ point, why does its magnitude grow as
+$v\,\Delta\theta$, and what limit finishes the derivation?
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
 Tail to tail, the two equal-length arrows form an isosceles triangle
-whose apex angle is $\\Delta\\theta$; the closing side points from the
+whose apex angle is $\Delta\theta$; the closing side points from the
 old tip to the new, along the bisector, which is the inward radius.
-For small $\\Delta\\theta$ the closing side's length approaches the arc
-the tips sweep: $v\\,\\Delta\\theta$. Then $a = v\\,\\Delta\\theta /
-\\Delta t = v\\omega = v^2/r$, inward. The limit is the finisher: the
+For small $\Delta\theta$ the closing side's length approaches the arc
+the tips sweep: $v\,\Delta\theta$. Then $a = v\,\Delta\theta /
+\Delta t = v\omega = v^2/r$, inward. The limit is the finisher: the
 isosceles becomes the tangent-plus-radius picture in the instant.
 Every circular-motion problem is this one argument wearing different
 clothes.
@@ -147,12 +147,12 @@ questions.
 
 :::note[Quick check]
 
-1. Compute the centripetal acceleration of a car at $20\\,\\text{m/s}$
-   on a curve of radius $50\\,\\text{m}$, in units of $g$.
+1. Compute the centripetal acceleration of a car at $20\,\text{m/s}$
+   on a curve of radius $50\,\text{m}$, in units of $g$.
 2. Derive the circular-orbit acceleration in period form,
-   $a = 4\\pi^2 r/T^2$, and evaluate it for a geostationary satellite
-   ($r = 4.2 \\times 10^7\\,\\text{m}$, $T = 86{,}164\\,\\text{s}$).
-3. Derive the ideal banked-curve relation $\\tan\\theta = v^2/(gr)$
+   $a = 4\pi^2 r/T^2$, and evaluate it for a geostationary satellite
+   ($r = 4.2 \times 10^7\,\text{m}$, $T = 86{,}164\,\text{s}$).
+3. Derive the ideal banked-curve relation $\tan\theta = v^2/(gr)$
    from the two components of the normal force on a frictionless bank.
 4. A roller-coaster cart passes the top of a loop of radius $r$ at
    speed $v$. Write the track's normal force there, and derive the
@@ -174,19 +174,19 @@ questions.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $a = v^2/r = 400/50 = 8\\,\\text{m/s}^2 \\approx 0.8g$: nearly
+**1.** $a = v^2/r = 400/50 = 8\,\text{m/s}^2 \approx 0.8g$: nearly
 your weight's worth of inward push, supplied by tyre friction, which
-is why hard corners press hard. **2.** $a = 4\\pi^2 r/T^2 \\approx
-4 \\times 9.87 \\times 4.2 \\times 10^7 / (7.4 \\times 10^9)^2\\,
-\\text{(seconds)} \\approx 0.224\\,\\text{m/s}^2$: Earth's gravity at
+is why hard corners press hard. **2.** $a = 4\pi^2 r/T^2 \approx
+4 \times 9.87 \times 4.2 \times 10^7 / (7.4 \times 10^9)^2\,
+\text{(seconds)} \approx 0.224\,\text{m/s}^2$: Earth's gravity at
 that altitude, exactly the pull the orbit needs. The check: the orbit
 exists because the demand matches the supply. **3.** No friction: the
-normal force supplies both the vertical balance $N\\cos\\theta = mg$
-and the inward demand $N\\sin\\theta = mv^2/r$; dividing kills $N$ and
-leaves $\\tan\\theta = v^2/(gr)$. The bank is a curve with friction's
+normal force supplies both the vertical balance $N\cos\theta = mg$
+and the inward demand $N\sin\theta = mv^2/r$; dividing kills $N$ and
+leaves $\tan\theta = v^2/(gr)$. The bank is a curve with friction's
 job built into geometry. **4.** At the top both gravity and the track
 push down: $N + mg = mv^2/r$, so $N = mv^2/r - mg$. Contact fails when
-$N = 0$: $v_\\text{min} = \\sqrt{gr}$, below which the cart leaves
+$N = 0$: $v_\text{min} = \sqrt{gr}$, below which the cart leaves
 the track as a projectile. **5.** Real: your body's inertia pressing
 you outward against the wall, and the wall's inward push, a genuine
 pair on genuinely different bodies. Bookkeeping: the outward force
@@ -198,7 +198,7 @@ eastward; air moving over it is deflected sideways in Earth's frame
 winding northern storms counterclockwise. Bathtubs: centimetres of
 basin and seconds of drain overwhelm a deflection that needs hours
 and kilometres, so the spiral is plumbing, not planets. **7.** No:
-gravity at $400\\,\\text{km}$ altitude is still about $0.89g$, and
+gravity at $400\,\text{km}$ altitude is still about $0.89g$, and
 $a = v^2/r$ matches it, that *is* the orbit's condition. The
 astronaut is in free fall, falling around Earth at exactly gravity's
 rate, and weightlessness is the absence of normal force, the scale
@@ -216,25 +216,25 @@ demoted from force to geometry.
 
 ## Worked Example: The Conical Pendulum
 
-**Problem.** A bob on a $1.0\\,\\text{m}$ string swings in a horizontal
-circle with the string at $\\theta = 30^\\circ$ from vertical. Find the
+**Problem.** A bob on a $1.0\,\text{m}$ string swings in a horizontal
+circle with the string at $\theta = 30^\circ$ from vertical. Find the
 period.
 
 **Solution.** Inventory on the bob: tension along the string, weight
-down. The vertical components balance ($T\\cos\\theta = mg$); the
-horizontal component is the inward demand ($T\\sin\\theta = m v^2/r$
-with $r = L\\sin\\theta$). Dividing:
-$\\tan\\theta = v^2/(gr)$, so
-$\\omega^2 = g\\tan\\theta/r = 9.81 \\times 0.577/0.5 \\approx
-11.3$, giving $\\omega \\approx 3.4\\,\\text{rad/s}$ and
+down. The vertical components balance ($T\cos\theta = mg$); the
+horizontal component is the inward demand ($T\sin\theta = m v^2/r$
+with $r = L\sin\theta$). Dividing:
+$\tan\theta = v^2/(gr)$, so
+$\omega^2 = g\tan\theta/r = 9.81 \times 0.577/0.5 \approx
+11.3$, giving $\omega \approx 3.4\,\text{rad/s}$ and
 
 $$
-T_\\text{period} = 2\\pi/\\omega \\approx 1.9\\,\\text{s}
+T_\text{period} = 2\pi/\omega \approx 1.9\,\text{s}
 $$
 
 The mass never entered: a heavier bob swings identically, the same
 mass-independence dimensional analysis predicted in A2.
-$\\blacksquare$
+$\blacksquare$
 
 ## Common Pitfalls
 

@@ -76,7 +76,7 @@ A Fermi estimate has three moves:
 
 Why the third move works: if each factor carries an independent error
 of a factor of ten, the product of four factors has expected error of
-about $10^{\\sqrt{4} \\times \\text{(spread)}}$, substantially better
+about $10^{\sqrt{4} \times \text{(spread)}}$, substantially better
 than the naive product of the individual worst cases, because
 over-estimates and under-estimates partially cancel, and in percentage
 terms the small factors' errors barely register. A1's map-territory
@@ -85,11 +85,11 @@ and discards everything else, and for most decisions the scale is the
 decision.
 
 The canonical worked problem, in compressed form: piano tuners in
-Chicago. Population $\\sim 3 \\times 10^6$; households $\\sim 10^6$;
-fraction owning pianos $\\sim 1/10$, so $10^5$ pianos; tuning per year
-$\\sim 1$ each, so $10^5$ tunings per year; a tuner handles
-$\\sim 4\\,\\text{tunings/day} \\times 250\\,\\text{days} \\approx 10^3$
-per year. Result: $\\sim 100$ tuners. The Chicago directory, when
+Chicago. Population $\sim 3 \times 10^6$; households $\sim 10^6$;
+fraction owning pianos $\sim 1/10$, so $10^5$ pianos; tuning per year
+$\sim 1$ each, so $10^5$ tunings per year; a tuner handles
+$\sim 4\,\text{tunings/day} \times 250\,\text{days} \approx 10^3$
+per year. Result: $\sim 100$ tuners. The Chicago directory, when
 Fermi's students checked, listed a few dozen to a hundred: the estimate
 survived contact with the telephone book.
 
@@ -107,9 +107,9 @@ uses:
 - **Feasibility**: is the project's energy budget megajoules or
   terajoules? The difference decides funding, not decimal places.
 - **Back-of-envelope physics**: Fermi's paper scraps at Trinity, or the
-  estimate that a human body of $70\\,\\text{kg}$ contains roughly
-  $7 \\times 10^{27}$ atoms ($70\\,\\text{kg}/(12\\,\\text{amu}
-  \\times 1.66 \\times 10^{-27}\\,\\text{kg}) \\approx 3.5 \\times
+  estimate that a human body of $70\,\text{kg}$ contains roughly
+  $7 \times 10^{27}$ atoms ($70\,\text{kg}/(12\,\text{amu}
+  \times 1.66 \times 10^{-27}\,\text{kg}) \approx 3.5 \times
   10^{27}$ carbons and companions), a number every biologist can use
   and no one can measure directly.
 
@@ -122,11 +122,11 @@ ten. Then decide what your answer's honest uncertainty is.
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-Breathing rate $\\sim 15/\\text{minute}$ at rest; minutes per day
-$\\sim 1.4 \\times 10^3$; days per year $\\sim 365$; lifespan
-$\\sim 80$ years. Product: $15 \\times 1.4 \\times 10^3 \\times 365
-\\times 80 \\approx 6 \\times 10^8$: about a billion breaths, honestly
-"a few $\\times 10^8$" since sleep breathing is slower and exercise
+Breathing rate $\sim 15/\text{minute}$ at rest; minutes per day
+$\sim 1.4 \times 10^3$; days per year $\sim 365$; lifespan
+$\sim 80$ years. Product: $15 \times 1.4 \times 10^3 \times 365
+\times 80 \approx 6 \times 10^8$: about a billion breaths, honestly
+"a few $\times 10^8$" since sleep breathing is slower and exercise
 faster. The answer's honest form is one significant figure: the
 question decides nothing that needs the second digit, and claiming one
 would be the false precision of Chapter A3.
@@ -135,8 +135,8 @@ would be the false precision of Chapter A3.
 </details>
 
 **Ponder (attempt the audit).** Your Fermi answer for a factory's
-energy use is $10^8\\,\\text{kWh/year}$ and the plant's own figure is
-$3 \\times 10^7\\,\\text{kWh/year}$. Attempt the audit: is this
+energy use is $10^8\,\text{kWh/year}$ and the plant's own figure is
+$3 \times 10^7\,\text{kWh/year}$. Attempt the audit: is this
 agreement or failure, and which single factor was most likely
 over-guessed?
 
@@ -163,7 +163,7 @@ it next time. Estimates improve by audited factors, not by luck.
    product within a factor of a few of the truth?
 3. Estimate the number of piano tuners in your own city from its
    population, writing every factor and its bound.
-4. Estimate the number of atoms in a $70\\,\\text{kg}$ human, and state
+4. Estimate the number of atoms in a $70\,\text{kg}$ human, and state
    which single remembered datum the estimate leans on hardest.
 5. Trap: "a Fermi estimate is a guess, so it is worthless next to a
    measurement." Decide what the estimate provides that a single
@@ -189,14 +189,14 @@ figure, because the second digit is noise on guesses this coarse.
 **2.** In percentage terms the factors' errors partially cancel:
 over-guesses and under-guesses average out, and the expected total
 error grows with the square root of the number of factors, not with
-their number. **3.** Worked chain: population $\\to$ households
-$\\to$ fraction with pianos $\\to$ tunings per piano per year $\\to$
-tunings per tuner per day $\\to$ working days. Any city lands between
+their number. **3.** Worked chain: population $\to$ households
+$\to$ fraction with pianos $\to$ tunings per piano per year $\to$
+tunings per tuner per day $\to$ working days. Any city lands between
 ten and a few hundred: the decomposition, not the city, sets the
-answer's scale. **4.** About $3 \\times 10^{27}$ to $7 \\times
-10^{27}$ atoms, via $70\\,\\text{kg} \\div$ a typical atomic mass of a
-few $\\times 10^{-26}\\,\\text{kg}$. The load-bearing datum is the
-amu: $1.66 \\times 10^{-27}\\,\\text{kg}$, the one number worth
+answer's scale. **4.** About $3 \times 10^{27}$ to $7 \times
+10^{27}$ atoms, via $70\,\text{kg} \div$ a typical atomic mass of a
+few $\times 10^{-26}\,\text{kg}$. The load-bearing datum is the
+amu: $1.66 \times 10^{-27}\,\text{kg}$, the one number worth
 memorising for estimates. **5.** The estimate provides the *scale* of
 the total, which no measurement of one factor supplies: it audits the
 whole chain and catches broken inputs. It beats a bad measurement when
@@ -228,30 +228,30 @@ the laboratory opens.
 
 **Problem.** Estimate how much solar power crosses each square metre
 at Earth's orbit, from two memorised facts: the Sun's surface
-temperature $T \\approx 5800\\,\\text{K}$ and Earth-Sun distance
-$R = 1.5 \\times 10^{11}\\,\\text{m}$. (You may use the Stefan-Boltzmann
-constant $\\sigma \\approx 5.7 \\times 10^{-8}$ and the Sun's radius
-$\\sim 7 \\times 10^8\\,\\text{m}$.)
+temperature $T \approx 5800\,\text{K}$ and Earth-Sun distance
+$R = 1.5 \times 10^{11}\,\text{m}$. (You may use the Stefan-Boltzmann
+constant $\sigma \approx 5.7 \times 10^{-8}$ and the Sun's radius
+$\sim 7 \times 10^8\,\text{m}$.)
 
 **Solution.** The Sun's surface radiates
-$P/\\text{area} = \\sigma T^4 \\approx 5.7 \\times 10^{-8} \\times
-(5800)^4 \\approx 6.4 \\times 10^7\\,\\text{W/m}^2$. At distance $R$
-this spreads over a sphere of area $4\\pi R^2$, while it is emitted
-from $4\\pi r_\\text{sun}^2$: the dilution factor is
-$(r_\\text{sun}/R)^2 = (7 \\times 10^8/1.5 \\times 10^{11})^2
-\\approx 2.2 \\times 10^{-5}$. Hence the solar constant
-$\\approx 6.4 \\times 10^7 \\times 2.2 \\times 10^{-5} \\approx
-1.4 \\times 10^3\\,\\text{W/m}^2$. The accepted value is $1361$:
+$P/\text{area} = \sigma T^4 \approx 5.7 \times 10^{-8} \times
+(5800)^4 \approx 6.4 \times 10^7\,\text{W/m}^2$. At distance $R$
+this spreads over a sphere of area $4\pi R^2$, while it is emitted
+from $4\pi r_\text{sun}^2$: the dilution factor is
+$(r_\text{sun}/R)^2 = (7 \times 10^8/1.5 \times 10^{11})^2
+\approx 2.2 \times 10^{-5}$. Hence the solar constant
+$\approx 6.4 \times 10^7 \times 2.2 \times 10^{-5} \approx
+1.4 \times 10^3\,\text{W/m}^2$. The accepted value is $1361$:
 the estimate lands within a few percent, from two memorised lengths
-and one constant. $\\blacksquare$
+and one constant. $\blacksquare$
 
 ## Common Pitfalls
 
 - **Estimating in one leap.** "Chicago tuners: maybe a thousand" skips
   the decomposition, and a single guess carries a single unexamined
   factor-of-ten error with nothing to cancel it.
-- **Keeping two digits in the answer.** $6.2 \\times 10^8$ breaths
-  claims knowledge the method never had; $6 \\times 10^8$, or honestly
+- **Keeping two digits in the answer.** $6.2 \times 10^8$ breaths
+  claims knowledge the method never had; $6 \times 10^8$, or honestly
   "a few hundred million," is the same claim with its true resolution.
 - **Never auditing the factors.** An estimate that disagrees with a
   later measurement by a factor of three is a lesson about one factor,

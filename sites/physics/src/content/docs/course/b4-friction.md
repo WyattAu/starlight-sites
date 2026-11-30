@@ -145,11 +145,11 @@ about.
 
 1. State both friction laws with their inequality/equality structure,
    and say why one is an inequality.
-2. A crate needs $200\\,\\text{N}$ to start sliding and $160\\,
-   \\text{N}$ to keep sliding, with $N = 500\\,\\text{N}$. Compute both
+2. A crate needs $200\,\text{N}$ to start sliding and $160\,
+   \text{N}$ to keep sliding, with $N = 500\,\text{N}$. Compute both
    coefficients.
-3. Derive the sliding angle: the incline angle $\\theta_s$ at which a
-   block breaks loose, and show $\\tan\\theta_s = \\mu_s$.
+3. Derive the sliding angle: the incline angle $\theta_s$ at which a
+   block breaks loose, and show $\tan\theta_s = \mu_s$.
 4. Decide whether friction always opposes motion, and give the two
    standard counterexamples where friction drives the motion.
 5. Trap: "since $\mu_s > \mu_k$, an object once moving is easier to
@@ -158,7 +158,7 @@ about.
 6. Why do the coefficients belong to the *pair* of surfaces? Give one
    pairing change that transforms the coefficient.
 7. Compute the maximum speed for a car on an unbanked curve of radius
-   $r = 50\\,\\text{m}$ with $\\mu_s = 0.7$, from $\\mu_s m g = m
+   $r = 50\,\text{m}$ with $\mu_s = 0.7$, from $\mu_s m g = m
    v^2/r$.
 8. Synthesise with A1: state the friction "laws" as a model with a
    domain, naming two regime changes the table ignores.
@@ -167,14 +167,14 @@ about.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Static: $f_s \\le \\mu_s N$, an inequality because the force
-adjusts to the need up to the ceiling. Kinetic: $f_k = \\mu_k N$, an
+**1.** Static: $f_s \le \mu_s N$, an inequality because the force
+adjusts to the need up to the ceiling. Kinetic: $f_k = \mu_k N$, an
 equality because sliding fixes the resistance. **2.**
-$\\mu_s = 200/500 = 0.40$ and $\\mu_k = 160/500 = 0.32$: static above
+$\mu_s = 200/500 = 0.40$ and $\mu_k = 160/500 = 0.32$: static above
 kinetic, the ordering the junction picture requires. **3.** At the
-break-loose point $mg\\sin\\theta_s = \\mu_s mg\\cos\\theta_s$, the
-mass cancels, and $\\tan\\theta_s = \\mu_s$: pour sand on a surface
-until it slides and you have measured $\\mu_s$ with a protractor.
+break-loose point $mg\sin\theta_s = \mu_s mg\cos\theta_s$, the
+mass cancels, and $\tan\theta_s = \mu_s$: pour sand on a surface
+until it slides and you have measured $\mu_s$ with a protractor.
 **4.** Friction opposes *relative sliding* of the surfaces. Walking:
 static friction pushes you forward while your foot pushes back. Car
 tyres: the driven tyre's contact patch pushes the car forward against
@@ -183,11 +183,11 @@ at the *breakaway boundary*, not gradually with speed; over ordinary
 speed ranges $\mu_k$ is roughly constant, and the two statements live
 on different sides of the junction-bonding boundary. **6.** Junction
 chemistry and roughness are properties of the couple: steel on ice
-($\\mu \\approx 0.03$) versus steel on steel (dry, $\\mu \\approx
+($\mu \approx 0.03$) versus steel on steel (dry, $\mu \approx
 0.7$, and galling to a welded seizure) is the same metal meeting a
-different partner. **7.** $v = \\sqrt{\\mu_s g r} =
-\\sqrt{0.7 \\times 9.81 \\times 50} \\approx 18.5\\,\\text{m/s}
-\\approx 67\\,\\text{km/h}$: static friction, at its ceiling, is the
+different partner. **7.** $v = \sqrt{\mu_s g r} =
+\sqrt{0.7 \times 9.81 \times 50} \approx 18.5\,\text{m/s}
+\approx 67\,\text{km/h}$: static friction, at its ceiling, is the
 entire cornering force. **8.** The model's domain: dry surfaces,
 unbonded, moderate load and speed, no lubricant film. Regime changes
 it ignores: lubrication (a fluid film replaces junction shearing,
@@ -202,24 +202,24 @@ $\mu$ drops a hundredfold) and ultrahigh vacuum clean-metal contact
 ## Worked Example: The Unbanked Curve
 
 **Problem.** A car of any mass takes a flat curve of radius
-$r = 50\\,\\text{m}$ on dry asphalt ($\\mu_s = 0.7$). Compute the
+$r = 50\,\text{m}$ on dry asphalt ($\mu_s = 0.7$). Compute the
 maximum speed without sliding, and the same on wet asphalt
-($\\mu_s = 0.4$).
+($\mu_s = 0.4$).
 
 **Solution.** The cornering force is static friction at its ceiling:
-$\\mu_s m g = m v^2/r$. The mass cancels:
+$\mu_s m g = m v^2/r$. The mass cancels:
 
 $$
-v = \\sqrt{\\mu_s g r} = \\sqrt{0.7 \\times 9.81 \\times 50} \\approx
-18.5\\,\\text{m/s} \\approx 67\\,\\text{km/h}
+v = \sqrt{\mu_s g r} = \sqrt{0.7 \times 9.81 \times 50} \approx
+18.5\,\text{m/s} \approx 67\,\text{km/h}
 $$
 
-Wet: $v = \\sqrt{0.4 \\times 9.81 \\times 50} \\approx 14\\,\\text{m/s}
-\\approx 50\\,\\text{km/h}$. The rain multiplies the square root of the
-coefficient ratio, $\\sqrt{0.4/0.7} \\approx 0.76$: a $24\\%$ speed
-reduction for a $43\\%$ grip loss, because the square root softens
+Wet: $v = \sqrt{0.4 \times 9.81 \times 50} \approx 14\,\text{m/s}
+\approx 50\,\text{km/h}$. The rain multiplies the square root of the
+coefficient ratio, $\sqrt{0.4/0.7} \approx 0.76$: a $24\%$ speed
+reduction for a $43\%$ grip loss, because the square root softens
 everything. The mass cancellation is the model's quiet gift: loaded or
-empty, the same curve has the same limit. $\\blacksquare$
+empty, the same curve has the same limit. $\blacksquare$
 
 ## Common Pitfalls
 
@@ -228,12 +228,12 @@ empty, the same curve has the same limit. $\\blacksquare$
   walking foot are propelled by it.
 - **Applying kinetic friction before the break-loose decision.** Ask
   first whether the body slides: if not, static friction is whatever
-  the force balance demands, up to $\\mu_s N$.
+  the force balance demands, up to $\mu_s N$.
 - **Trusting the coefficient across conditions.** Wet, icy, dusty, hot,
   or rolling contact changes the pair; the table's number is for the
   table's conditions.
 - **Using the normal force carelessly.** $N$ is the surface's push,
-  not always $mg$: on an incline it is $mg\\cos\\theta$, and in an
+  not always $mg$: on an incline it is $mg\cos\theta$, and in an
   accelerating lift it is neither.
 
 ## Cross-References
@@ -241,7 +241,7 @@ empty, the same curve has the same limit. $\\blacksquare$
 - **[B3: Force Inventories](/course/b3-force-inventories/)**: the
   diagram that decides where friction acts and which way it points.
 - **[B2: Newton's Three Laws](/course/b2-newtons-three-laws/)**: the
-  second law that turns $f = \\mu N$ into motion.
+  second law that turns $f = \mu N$ into motion.
 - **[B5: Circular Motion](/course/b5-circular-motion/)**: the curve this
   chapter's worked example only grazes.
 - **[The Course Map](/hub/)**: Stage B's place in the dependency order.

@@ -65,8 +65,8 @@ Physics proceeds by a loop, run over and over at every scale of the
 discipline:
 
 1. **Observe** a phenomenon and pose it as a question with numbers in it.
-2. **Model**: invent a precise description, usually mathematical, whose
-   parts are defined sharply enough to be wrong.
+2. **Model**: invent a precise description, most often mathematical,
+   whose parts are defined sharply enough to be wrong.
 3. **Predict**: work out what the model says for a situation not yet
    measured.
 4. **Test**: measure, within stated uncertainty, and compare.
@@ -112,10 +112,10 @@ mechanics by special relativity (1905) and general relativity (1915).
 Naive history says Einstein proved Newton wrong. The actual relation is
 a *domain handover*: for relative speeds $v$ far below $c$,
 relativistic mechanics reduces to Newton's, with corrections of order
-$(v/c)^2$. At $v = 30\,000\,\\text{m/s}$, Earth's orbital speed, the
+$(v/c)^2$. At $v = 30\,000\,\text{m/s}$, Earth's orbital speed, the
 correction factor is one part in $10^8$: Newton's model does not fail,
-it simply stops being the exact story at speeds where $(v/c)^2$ stops
-being negligible.
+it stops being the exact story at speeds where $(v/c)^2$ stops being
+negligible, and special relativity takes over the ledger.
 
 This is the pattern for every model succession in physics: the old model
 survives as the limit of the new one inside a stated domain. It is why
@@ -171,8 +171,8 @@ model, different territory.
 1. State the modelling loop's five steps in order, and say which step
    carries the honesty of the whole enterprise.
 2. Give the four operational virtues of a good model.
-3. A model predicts a length as $4.0 \pm 0.1\,\\text{cm}$ and measurement
-   gives $4.5\\,\\text{cm}$. Decide whether the model is challenged, and
+3. A model predicts a length as $4.0 \pm 0.1\,\text{cm}$ and measurement
+   gives $4.5\,\text{cm}$. Decide whether the model is challenged, and
    what would have to happen repeatedly for the model to fail.
 4. Why does the frictionless plane, an object that does not exist, count
    as progress rather than evasion?
@@ -197,7 +197,7 @@ model can fail, and a thing that cannot fail cannot teach. **2.**
 Predictive, falsifiable, domain-stated, corrigible: it predicts new
 numbers, it can be broken by some measurement, it states where it has
 survived, and it can be extended by adding effects. **3.** A single
-$0.5\\,\\text{cm}$ gap against a stated $\\pm 0.1\\,\\text{cm}$ bar
+$0.5\,\text{cm}$ gap against a stated $\pm 0.1\,\text{cm}$ bar
 challenges but does not fail the model: repeated gaps of that size,
 outside the stated uncertainty, across independent measurements, is what
 failure looks like. One trial is noise until it becomes a pattern.
@@ -226,24 +226,24 @@ throws away.
 
 ## Worked Example: The Pendulum's Model Ladder
 
-**Problem.** A pendulum of length $L = 1.000\\,\\text{m}$ swings at small
+**Problem.** A pendulum of length $L = 1.000\,\text{m}$ swings at small
 amplitude. Its period by the ideal model is
-$T = 2\pi\\sqrt{L/g} = 2.006\\,\\text{s}$ with $g = 9.81\\,\\text{m/s}^2$.
-The measured period at $5^\\circ$ amplitude is $2.0065\\,\\text{s}$, and at
-$45^\\circ$ it is $2.153\\,\\text{s}$. Decide whether the ideal model fails,
+$T = 2\pi\sqrt{L/g} = 2.006\,\text{s}$ with $g = 9.81\,\text{m/s}^2$.
+The measured period at $5^\circ$ amplitude is $2.0065\,\text{s}$, and at
+$45^\circ$ it is $2.153\,\text{s}$. Decide whether the ideal model fails,
 and what the model ladder's next rung is.
 
-**Solution.** At $5^\\circ$ the measured deviation is
-$0.0005\\,\\text{s}$ in $2.006\\,\\text{s}$, about one part in four
+**Solution.** At $5^\circ$ the measured deviation is
+$0.0005\,\text{s}$ in $2.006\,\text{s}$, about one part in four
 thousand: the ideal model holds inside its small-angle domain, and the
 residual is the *next* effect (finite amplitude). The large-amplitude
 correction is
-$T = T_0\\left[1 + \\tfrac{1}{16}\\theta_0^2 + \\cdots\\right]$ with
-$\\theta_0$ in radians: $\\theta_0 = 45^\\circ = 0.785\\,\\text{rad}$
-predicts $T = T_0(1 + 0.0385) = 2.083\\,\\text{s}$, close to the measured
-$2.153\\,\\text{s}$, with the remaining $3\\%$ carried by the next terms
+$T = T_0\left[1 + \tfrac{1}{16}\theta_0^2 + \cdots\right]$ with
+$\theta_0$ in radians: $\theta_0 = 45^\circ = 0.785\,\text{rad}$
+predicts $T = T_0(1 + 0.0385) = 2.083\,\text{s}$, close to the measured
+$2.153\,\text{s}$, with the remaining $3\%$ carried by the next terms
 and by air drag. The ladder holds: each rung names its domain, and the
-residuals point to the next rung. $\\blacksquare$
+residuals point to the next rung. $\blacksquare$
 
 ## Common Pitfalls
 

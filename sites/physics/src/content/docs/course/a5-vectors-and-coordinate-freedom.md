@@ -212,23 +212,23 @@ the axes that make the bookkeeping lightest.
 
 ## Worked Example: Work Along a Slope, Two Ways
 
-**Problem.** A crate is dragged $5\,\\text{m}$ up a $30^\\circ$ slope
-by a force $F = 200\\,\\text{N}$ applied along the slope. Compute the
+**Problem.** A crate is dragged $5\,\text{m}$ up a $30^\circ$ slope
+by a force $F = 200\,\text{N}$ applied along the slope. Compute the
 work done, once by projection and once by components, and confirm the
 coordinate-freedom claim.
 
 **Solution.** Geometrically:
-$W = \\mathbf{F} \\cdot \\mathbf{d} = Fd\\cos\\theta$ with
-$\\theta = 0$ (force parallel to displacement along the slope):
-$W = 200 \\times 5 \\times 1 = 1000\\,\\text{J}$. In components with
-$x$ along the slope: $\\mathbf{F} = (200, 0)$,
-$\\mathbf{d} = (5, 0)$, dot product $200 \\times 5 = 1000\\,\\text{J}$.
-With $x$ horizontal instead: $\\mathbf{F} = (200\\cos 30^\\circ,
-200\\sin 30^\\circ)$, $\\mathbf{d} = (5\\cos 30^\\circ, 5\\sin
-30^\\circ)$, dot product $= 1000(\\cos^2 30^\\circ + \\sin^2 30^\\circ)
-= 1000\\,\\text{J}$. Three coordinate choices, one answer: the work is
+$W = \mathbf{F} \cdot \mathbf{d} = Fd\cos\theta$ with
+$\theta = 0$ (force parallel to displacement along the slope):
+$W = 200 \times 5 \times 1 = 1000\,\text{J}$. In components with
+$x$ along the slope: $\mathbf{F} = (200, 0)$,
+$\mathbf{d} = (5, 0)$, dot product $200 \times 5 = 1000\,\text{J}$.
+With $x$ horizontal instead: $\mathbf{F} = (200\cos 30^\circ,
+200\sin 30^\circ)$, $\mathbf{d} = (5\cos 30^\circ, 5\sin
+30^\circ)$, dot product $= 1000(\cos^2 30^\circ + \sin^2 30^\circ)
+= 1000\,\text{J}$. Three coordinate choices, one answer: the work is
 a geometric fact, and the algebra's agreement across frames is the
-invariance test passing in real time. $\\blacksquare$
+invariance test passing in real time. $\blacksquare$
 
 ## Common Pitfalls
 

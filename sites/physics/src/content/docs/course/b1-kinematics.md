@@ -79,7 +79,7 @@ directly.
 
 One distinction the language forces: **speed** is the magnitude
 $|\mathbf{v}|$, **velocity** the arrow. A car lapping a roundabout at a
-steady $30\,\\text{km/h}$ has constant speed and constant velocity
+steady $30\,\text{km/h}$ has constant speed and constant velocity
 magnitude but *changing velocity*, since its direction turns. Chapter B5
 turns that observation into an acceleration formula; here it only
 needs to be visible: direction changes are changes, and changes have
@@ -130,14 +130,14 @@ dualities are unit-analysis predictions confirmed by the calculus.
 1. Define instantaneous velocity as a limit, and explain why
    "distance over time" is only an average.
 2. A position-time graph is a straight line with slope
-   $5\,\\text{m/s}$. Describe the motion fully in words.
+   $5\,\text{m/s}$. Describe the motion fully in words.
 3. Compute, for $x(t) = 6t - t^2$ (metres, seconds): the velocity and
    acceleration functions, the instant the particle turns around, and
    the position where it turns.
 4. Distinguish speed from velocity with one example where speed is
    constant and velocity is not.
 5. A braking car's velocity-time graph runs straight from
-   $20\\,\\text{m/s}$ to zero in $5\\,\\text{s}$. Compute the
+   $20\,\text{m/s}$ to zero in $5\,\text{s}$. Compute the
    acceleration and the braking distance, stating which graph reading
    gives which.
 6. Trap: "acceleration means speeding up." Decide what acceleration
@@ -146,32 +146,32 @@ dualities are unit-analysis predictions confirmed by the calculus.
    share position, velocity, and acceleration functions, and what
    Galileo's inclined planes established about the *shape* of fall.
 8. Derive the braking-distance rule: doubling the speed quadruples the
-   stopping distance, from $d = v^2/(2\\mu g)$.
+   stopping distance, from $d = v^2/(2\mu g)$.
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $v = \\lim_{\\Delta t \\to 0} \\Delta x/\\Delta t$; distance
+**1.** $v = \lim_{\Delta t \to 0} \Delta x/\Delta t$; distance
 over time is the *average* over the interval, which blurs every stop
-and sprint inside it. **2.** Uniform motion at $5\\,\\text{m/s}$ in the
+and sprint inside it. **2.** Uniform motion at $5\,\text{m/s}$ in the
 positive direction: position grows by five metres per second, no
 acceleration, velocity constant, acceleration zero. **3.**
-$v(t) = 6 - 2t$ and $a(t) = -2\\,\\text{m/s}^2$; the turn is at
-$v = 0$, so $t = 3\\,\\text{s}$, at $x(3) = 9\\,\\text{m}$. **4.** The
-roundabout car: constant $30\\,\\text{km/h}$ speed, velocity arrow
+$v(t) = 6 - 2t$ and $a(t) = -2\,\text{m/s}^2$; the turn is at
+$v = 0$, so $t = 3\,\text{s}$, at $x(3) = 9\,\text{m}$. **4.** The
+roundabout car: constant $30\,\text{km/h}$ speed, velocity arrow
 continuously turning. **5.** Slope gives acceleration:
-$a = (0 - 20)/5 = -4\\,\\text{m/s}^2$. Area gives distance:
-$\\tfrac{1}{2} \\times 20 \\times 5 = 50\\,\\text{m}$. **6.**
+$a = (0 - 20)/5 = -4\,\text{m/s}^2$. Area gives distance:
+$\tfrac{1}{2} \times 20 \times 5 = 50\,\text{m}$. **6.**
 Acceleration measures the *rate of change of the velocity vector*:
 direction changes count. The roundabout car accelerates centripetally
 at constant speed, and braking is acceleration too (negative, along the
 motion). **7.** In vacuum they share all three functions: same
 $x(t)$, same $v(t)$, same downward $a = g$. Galileo's planes
 established that fall distance grows as $t^2$, uniform acceleration,
-independent of mass. **8.** From $v^2 = v_0^2 - 2\\mu g d$ with
-$v = 0$: $d = v_0^2/(2\\mu g)$, quadratic in $v_0$. Doubling the
-speed quadruples $d$: the reason a $20\\%$ speed cut beats a $20\\%$
+independent of mass. **8.** From $v^2 = v_0^2 - 2\mu g d$ with
+$v = 0$: $d = v_0^2/(2\mu g)$, quadratic in $v_0$. Doubling the
+speed quadruples $d$: the reason a $20\%$ speed cut beats a $20\%$
 brake upgrade, and why urban speed limits do more than they advertise.
 
 </div>
@@ -181,19 +181,19 @@ brake upgrade, and why urban speed limits do more than they advertise.
 
 ## Worked Example: Reaction Time and the Quadruple Rule
 
-**Problem.** A driver reacts for $0.8\\,\\text{s}$ before braking,
-decelerating at $\\mu g = 7\\,\\text{m/s}^2$. Compare total stopping
-distance at $13\\,\\text{m/s}$ (urban) versus $26\\,\\text{m/s}$
+**Problem.** A driver reacts for $0.8\,\text{s}$ before braking,
+decelerating at $\mu g = 7\,\text{m/s}^2$. Compare total stopping
+distance at $13\,\text{m/s}$ (urban) versus $26\,\text{m/s}$
 (rural).
 
 **Solution.** Reaction phase, constant speed:
-$d_r = v \\times 0.8$, giving $10.4\\,\\text{m}$ and $20.8\\,\\text{m}$.
-Braking phase: $d_b = v^2/(2 \\times 7)$, giving $12.1\\,\\text{m}$ and
-$48.3\\,\\text{m}$. Totals: $22.5\\,\\text{m}$ urban versus
-$69.1\\,\\text{m}$ rural: tripled speed, tripled-plus braking distance,
+$d_r = v \times 0.8$, giving $10.4\,\text{m}$ and $20.8\,\text{m}$.
+Braking phase: $d_b = v^2/(2 \times 7)$, giving $12.1\,\text{m}$ and
+$48.3\,\text{m}$. Totals: $22.5\,\text{m}$ urban versus
+$69.1\,\text{m}$ rural: tripled speed, tripled-plus braking distance,
 because the quadratic part tripled while the linear reaction part only
 doubled. Every term's scaling, linear or quadratic, is kinematics
-speaking. $\\blacksquare$
+speaking. $\blacksquare$
 
 ## Common Pitfalls
 
@@ -203,7 +203,7 @@ speaking. $\\blacksquare$
   duality is the whole skill: always ask which graph you hold before
   asking what it says.
 - **Calling deceleration "no acceleration."** A car braking at
-  $-4\\,\\text{m/s}^2$ is accelerating at $4\\,\\text{m/s}^2$ in the
+  $-4\,\text{m/s}^2$ is accelerating at $4\,\text{m/s}^2$ in the
   minus direction; zero acceleration is the only absence.
 - **Treating the constant-acceleration formulas as the subject.** They
   are consequences of $v = dx/dt$ under one special condition; when

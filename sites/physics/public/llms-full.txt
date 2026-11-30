@@ -44143,8 +44143,8 @@ Physics proceeds by a loop, run over and over at every scale of the
 discipline:
 
 1. **Observe** a phenomenon and pose it as a question with numbers in it.
-2. **Model**: invent a precise description, usually mathematical, whose
-   parts are defined sharply enough to be wrong.
+2. **Model**: invent a precise description, most often mathematical,
+   whose parts are defined sharply enough to be wrong.
 3. **Predict**: work out what the model says for a situation not yet
    measured.
 4. **Test**: measure, within stated uncertainty, and compare.
@@ -44190,10 +44190,10 @@ mechanics by special relativity (1905) and general relativity (1915).
 Naive history says Einstein proved Newton wrong. The actual relation is
 a *domain handover*: for relative speeds $v$ far below $c$,
 relativistic mechanics reduces to Newton's, with corrections of order
-$(v/c)^2$. At $v = 30\,000\,\\text{m/s}$, Earth's orbital speed, the
+$(v/c)^2$. At $v = 30\,000\,\text{m/s}$, Earth's orbital speed, the
 correction factor is one part in $10^8$: Newton's model does not fail,
-it simply stops being the exact story at speeds where $(v/c)^2$ stops
-being negligible.
+it stops being the exact story at speeds where $(v/c)^2$ stops being
+negligible, and special relativity takes over the ledger.
 
 This is the pattern for every model succession in physics: the old model
 survives as the limit of the new one inside a stated domain. It is why
@@ -44249,8 +44249,8 @@ model, different territory.
 1. State the modelling loop's five steps in order, and say which step
    carries the honesty of the whole enterprise.
 2. Give the four operational virtues of a good model.
-3. A model predicts a length as $4.0 \pm 0.1\,\\text{cm}$ and measurement
-   gives $4.5\\,\\text{cm}$. Decide whether the model is challenged, and
+3. A model predicts a length as $4.0 \pm 0.1\,\text{cm}$ and measurement
+   gives $4.5\,\text{cm}$. Decide whether the model is challenged, and
    what would have to happen repeatedly for the model to fail.
 4. Why does the frictionless plane, an object that does not exist, count
    as progress rather than evasion?
@@ -44275,7 +44275,7 @@ model can fail, and a thing that cannot fail cannot teach. **2.**
 Predictive, falsifiable, domain-stated, corrigible: it predicts new
 numbers, it can be broken by some measurement, it states where it has
 survived, and it can be extended by adding effects. **3.** A single
-$0.5\\,\\text{cm}$ gap against a stated $\\pm 0.1\\,\\text{cm}$ bar
+$0.5\,\text{cm}$ gap against a stated $\pm 0.1\,\text{cm}$ bar
 challenges but does not fail the model: repeated gaps of that size,
 outside the stated uncertainty, across independent measurements, is what
 failure looks like. One trial is noise until it becomes a pattern.
@@ -44304,24 +44304,24 @@ throws away.
 
 ## Worked Example: The Pendulum's Model Ladder
 
-**Problem.** A pendulum of length $L = 1.000\\,\\text{m}$ swings at small
+**Problem.** A pendulum of length $L = 1.000\,\text{m}$ swings at small
 amplitude. Its period by the ideal model is
-$T = 2\pi\\sqrt{L/g} = 2.006\\,\\text{s}$ with $g = 9.81\\,\\text{m/s}^2$.
-The measured period at $5^\\circ$ amplitude is $2.0065\\,\\text{s}$, and at
-$45^\\circ$ it is $2.153\\,\\text{s}$. Decide whether the ideal model fails,
+$T = 2\pi\sqrt{L/g} = 2.006\,\text{s}$ with $g = 9.81\,\text{m/s}^2$.
+The measured period at $5^\circ$ amplitude is $2.0065\,\text{s}$, and at
+$45^\circ$ it is $2.153\,\text{s}$. Decide whether the ideal model fails,
 and what the model ladder's next rung is.
 
-**Solution.** At $5^\\circ$ the measured deviation is
-$0.0005\\,\\text{s}$ in $2.006\\,\\text{s}$, about one part in four
+**Solution.** At $5^\circ$ the measured deviation is
+$0.0005\,\text{s}$ in $2.006\,\text{s}$, about one part in four
 thousand: the ideal model holds inside its small-angle domain, and the
 residual is the *next* effect (finite amplitude). The large-amplitude
 correction is
-$T = T_0\\left[1 + \\tfrac{1}{16}\\theta_0^2 + \\cdots\\right]$ with
-$\\theta_0$ in radians: $\\theta_0 = 45^\\circ = 0.785\\,\\text{rad}$
-predicts $T = T_0(1 + 0.0385) = 2.083\\,\\text{s}$, close to the measured
-$2.153\\,\\text{s}$, with the remaining $3\\%$ carried by the next terms
+$T = T_0\left[1 + \tfrac{1}{16}\theta_0^2 + \cdots\right]$ with
+$\theta_0$ in radians: $\theta_0 = 45^\circ = 0.785\,\text{rad}$
+predicts $T = T_0(1 + 0.0385) = 2.083\,\text{s}$, close to the measured
+$2.153\,\text{s}$, with the remaining $3\%$ carried by the next terms
 and by air drag. The ladder holds: each rung names its domain, and the
-residuals point to the next rung. $\\blacksquare$
+residuals point to the next rung. $\blacksquare$
 
 ## Common Pitfalls
 
@@ -44371,7 +44371,7 @@ URL: https://physics.wyattau.com/course/a2-units-and-dimensions/
 
 **Recall prompts.** Before reading: What does it mean for an equation to
 be dimensionally homogeneous? Can dimensional analysis determine the
-value $2\\pi$ in $T = 2\\pi\\sqrt{L/g}$? What physical quantity has
+value $2\pi$ in $T = 2\pi\sqrt{L/g}$? What physical quantity has
 dimensions $[M][L]^2[T]^{-2}$? Failure to answer is the signal to read
 closely.
 
@@ -44386,7 +44386,7 @@ that balances dimensionally may still be wrong; an equation that does not
 balance is wrong before any measurement is taken.
 
 **The One-Line Reveal.** You can discover the *form* of a physical law
-from the dimensions of its inputs alone: the pendulum's $\\sqrt{L/g}$
+from the dimensions of its inputs alone: the pendulum's $\sqrt{L/g}$
 shape, mass deleted, comes from bookkeeping before physics, with only the
 dimensionless constant left for experiment.
 
@@ -44407,22 +44407,22 @@ assumed newton-seconds.
 ## 1. Base Dimensions and the Homogeneity Checksum
 
 Mechanics needs three base dimensions: mass $[M]$, length $[L]$, and time
-$[T]$ (thermodynamics adds temperature $[\\Theta]$, and so on). Every
+$[T]$ (thermodynamics adds temperature $[\Theta]$, and so on). Every
 derived quantity is a product of powers:
 
 $$
-\\text{velocity} = [L][T]^{-1}, \\qquad \\text{force} = [M][L][T]^{-2}, \\qquad \\text{energy} = [M][L]^2[T]^{-2}
+\text{velocity} = [L][T]^{-1}, \qquad \text{force} = [M][L][T]^{-2}, \qquad \text{energy} = [M][L]^2[T]^{-2}
 $$
 
 The checksum rule is **homogeneity**: every term added to every other
 term in a valid equation must carry the same dimensions. You cannot add
 metres to seconds, and by the same rule you cannot add
-$\\tfrac{1}{2}mv^2$ to $mv$. This is a compiler: it runs before any
+$\tfrac{1}{2}mv^2$ to $mv$. This is a compiler: it runs before any
 calculation, and it catches the errors that survive arithmetic.
 
 The rule has teeth. In 1999 the Mars Climate Orbiter's navigation
-software received thruster impulses in the units $\\text{lbf}\\cdot\\text{s}$
-and used them as $\\text{N}\\cdot\\text{s}$, a factor of
+software received thruster impulses in the units $\text{lbf}\cdot\text{s}$
+and used them as $\text{N}\cdot\text{s}$, a factor of
 $4.45$ mismatch, because pound-force and newton are both forces but not
 the same force. The trajectory model integrated coherently and silently
 with the wrong inputs: the equations were arithmetically sound and
@@ -44435,30 +44435,30 @@ The pendulum makes the method concrete. Suppose the period $T$ depends
 only on the mass $m$, the length $L$, and gravity $g$:
 
 $$
-T = C\\, m^a L^b g^c
+T = C\, m^a L^b g^c
 $$
 
 with $C$ a dimensionless constant. Balance dimensions:
 
 $$
-[T] = [M]^a [L]^{b} \\left(\\frac{[L]}{[T]^2}\\right)^c = [M]^a [L]^{b+c} [T]^{-2c}
+[T] = [M]^a [L]^{b} \left(\frac{[L]}{[T]^2}\right)^c = [M]^a [L]^{b+c} [T]^{-2c}
 $$
 
 Matching powers on both sides: $a = 0$, $b + c = 0$, $-2c = 1$. Hence
-$c = -\\tfrac{1}{2}$, $b = \\tfrac{1}{2}$, and
+$c = -\tfrac{1}{2}$, $b = \tfrac{1}{2}$, and
 
 $$
-T = C\\,\\sqrt{\\frac{L}{g}}
+T = C\,\sqrt{\frac{L}{g}}
 $$
 
 The mass has vanished by pure bookkeeping: heavy pendulums and light
 pendulums agree, a fact dimensional analysis predicted before any string
 was cut. The constant $C$, dimensionless, is invisible to the method;
-experiment and analysis supply $C = 2\\pi$ for small amplitudes. What
+experiment and analysis supply $C = 2\pi$ for small amplitudes. What
 the method *cannot* do is as instructive as what it can: it cannot tell
 you whether $L$ belongs in the law at all (a pendulum in a viscous
 fluid brings new quantities), and it cannot produce dimensionless
-numbers like $2\\pi$.
+numbers like $2\pi$.
 
 Buckingham's pi theorem is the general statement: if a problem involves
 $n$ quantities and $k$ independent base dimensions, the physics is
@@ -44466,7 +44466,7 @@ captured by $n - k$ dimensionless groups. The pendulum has $n = 3$
 quantities in $k = 3$ dimensions: zero groups, so the answer is fixed up
 to one constant. The spring has mass $m$ and stiffness $k$ with
 $[k] = [M][T]^{-2}$: two quantities, two dimensions, again one group,
-and the form $\\omega = C\\sqrt{k/m}$ is forced. More quantities than
+and the form $\omega = C\sqrt{k/m}$ is forced. More quantities than
 dimensions leaves dimensionless groups (the Reynolds number, chapter A4's
 playing field), and those groups, not the quantities, govern the
 physics.
@@ -44476,9 +44476,9 @@ physics.
 A dimensionless number is a statement in nature's own units, and
 universes that disagree about lengths and times must agree about them.
 Some are derived ratios: the Reynolds number
-$\\text{Re} = \\rho v L/\\mu$ decides laminar versus turbulent flow.
+$\text{Re} = \rho v L/\mu$ decides laminar versus turbulent flow.
 Some are fundamental: the fine-structure constant
-$\\alpha = e^2/(4\\pi\\varepsilon_0 \\hbar c) \\approx 1/137$, built
+$\alpha = e^2/(4\pi\varepsilon_0 \hbar c) \approx 1/137$, built
 from charge, quantum mechanics, and relativity, sets the entire strength
 of atomic binding. Physicists regard a dimensionless constant near one
 (many are) as unexplained structure: explaining $1/137$ is a Nobel-sized
@@ -44495,11 +44495,11 @@ absent* from the fall time, and what does it silently miss?
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-Only $h$ and $g$ can enter, so $t = C\\sqrt{h/g}$ by the pendulum's
+Only $h$ and $g$ can enter, so $t = C\sqrt{h/g}$ by the pendulum's
 counting. The method proves the mass $m$ is absent: feathers and
 cannonballs fall alike when air is absent, a law obtained for free. It
 silently misses two things: the dimensionless constant $C$
-($\\sqrt{2}$, from kinematics), and the assumption that nothing else
+($\sqrt{2}$, from kinematics), and the assumption that nothing else
 belongs in the list, no air density, no initial velocity: the method
 organises what it is given, and choosing the input list is physics.
 
@@ -44507,7 +44507,7 @@ organises what it is given, and choosing the input list is physics.
 </details>
 
 **Ponder (attempt the checksum).** Three candidate kinetic energies are
-proposed: $\\tfrac{1}{2}mv^2$, $mv^2$, $\\tfrac{1}{2}mv^3$. Attempt the
+proposed: $\tfrac{1}{2}mv^2$, $mv^2$, $\tfrac{1}{2}mv^3$. Attempt the
 dimensional verdict on each, and then decide what dimensional analysis
 can never do, even for the survivors.
 
@@ -44515,11 +44515,11 @@ can never do, even for the survivors.
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-$\\tfrac{1}{2}mv^3$ has dimensions $[M][L]^3[T]^{-3}$, not energy's
-$[M][L]^2[T]^{-2}$: dead on arrival. $\\tfrac{1}{2}mv^2$ and $mv^2$
+$\tfrac{1}{2}mv^3$ has dimensions $[M][L]^3[T]^{-3}$, not energy's
+$[M][L]^2[T]^{-2}$: dead on arrival. $\tfrac{1}{2}mv^2$ and $mv^2$
 both balance: dimensional analysis cannot choose between them, because
 they differ by a dimensionless factor. Only work against a spring or a
-measured braking distance selects $\\tfrac{1}{2}mv^2$: dimensions check
+measured braking distance selects $\tfrac{1}{2}mv^2$: dimensions check
 the grammar, experiment fixes the content.
 
 </div>
@@ -44530,16 +44530,16 @@ the grammar, experiment fixes the content.
 1. Express the newton, the joule, the watt, and the pascal in base
    dimensions $[M]$, $[L]$, $[T]$.
 2. Check each for homogeneity and flag the failures:
-   $v = at$; $s = ut + \\tfrac{1}{2}at^2$; $F = 6\\pi\\eta r v$ for
-   Stokes drag with $[\\eta] = [M][L]^{-1}[T]^{-1}$.
+   $v = at$; $s = ut + \tfrac{1}{2}at^2$; $F = 6\pi\eta r v$ for
+   Stokes drag with $[\eta] = [M][L]^{-1}[T]^{-1}$.
 3. Derive the form of the wave speed $v$ on a string in terms of tension
-   $T$ (dimensions $[M][L][T]^{-2}$) and mass per length $\\mu$.
+   $T$ (dimensions $[M][L][T]^{-2}$) and mass per length $\mu$.
 4. What did the Mars Climate Orbiter's two teams disagree about, and why
    did the trajectory equations fail to complain?
 5. Trap: "dimensional analysis proves the pendulum formula
-   $T = 2\\pi\\sqrt{L/g}$." Decide exactly what the method proves and
+   $T = 2\pi\sqrt{L/g}$." Decide exactly what the method proves and
    what it cannot reach.
-6. Apply the pi theorem: the oscillation period $\\omega$ of a mass on a
+6. Apply the pi theorem: the oscillation period $\omega$ of a mass on a
    spring involves $m$ and $k$ with $[k] = [M][T]^{-2}$. Count
    quantities, dimensions, and dimensionless groups, and state the forced
    form.
@@ -44554,25 +44554,25 @@ the grammar, experiment fixes the content.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $\\text{N} = [M][L][T]^{-2}$; $\\text{J} = [M][L]^2[T]^{-2}$;
-$\\text{W} = [M][L]^2[T]^{-3}$; $\\text{Pa} = [M][L]^{-1}[T]^{-2}$.
+**1.** $\text{N} = [M][L][T]^{-2}$; $\text{J} = [M][L]^2[T]^{-2}$;
+$\text{W} = [M][L]^2[T]^{-3}$; $\text{Pa} = [M][L]^{-1}[T]^{-2}$.
 **2.** $v = at$ balances ($[L][T]^{-1} = [L][T]^{-2}[T]$);
-$s = ut + \\tfrac{1}{2}at^2$ balances (both terms $[L]$);
-$F = 6\\pi\\eta rv$ balances ($[M][L]^{-1}[T]^{-1} \\cdot [L] \\cdot [L][T]^{-1} = [M][L][T]^{-2}$):
+$s = ut + \tfrac{1}{2}at^2$ balances (both terms $[L]$);
+$F = 6\pi\eta rv$ balances ($[M][L]^{-1}[T]^{-1} \cdot [L] \cdot [L][T]^{-1} = [M][L][T]^{-2}$):
 all three pass, the checksum approves the grammar. **3.**
-$v = C\\sqrt{T/\\mu}$: $[T/\\mu] = [L]^2[T]^{-2}$, so the square root
+$v = C\sqrt{T/\mu}$: $[T/\mu] = [L]^2[T]^{-2}$, so the square root
 carries $[L][T]^{-1}$; experiment and analysis fix $C = 1$ for an ideal
 string. **4.** Pound-force-seconds versus newton-seconds: the numbers
 were exchanged between teams that each used a consistent system
 internally, so every equation integrated cleanly with mislabelled input.
 The failure was at the interface, which is why carrying units on every
 number, not just in the final answer, is the discipline. **5.** The
-method proves the form $T = C\\sqrt{L/g}$ and the absence of mass; it
-cannot reach the constant $C = 2\\pi$, cannot tell you that amplitude
+method proves the form $T = C\sqrt{L/g}$ and the absence of mass; it
+cannot reach the constant $C = 2\pi$, cannot tell you that amplitude
 dependence exists (the small-angle domain of A1), and cannot guarantee
-the input list $\\{m, L, g\\}$ was complete. **6.** Two quantities
+the input list $\{m, L, g\}$ was complete. **6.** Two quantities
 $(m, k)$, two dimensions $(M, T)$: one group, zero in fact, so the form
-is forced up to a constant: $\\omega = C\\sqrt{k/m}$, and $C = 2\\pi/T$
+is forced up to a constant: $\omega = C\sqrt{k/m}$, and $C = 2\pi/T$
 by experiment. **7.** A dimensionless number is written in nature's own
 units, so its value is not an artefact of our conventions: $1/137$ is a
 raw fact about the universe that no change of units can touch, and
@@ -44593,33 +44593,33 @@ is a range with stated uncertainty, not a point.
 ## Worked Example: Deriving the Free-Wave Speed on Deep Water
 
 **Problem.** Deep-water waves have speed $v$ depending on wavelength
-$\\lambda$ and gravitational acceleration $g$ only (surface tension and
+$\lambda$ and gravitational acceleration $g$ only (surface tension and
 depth neglected). Find the form of $v$, and compute it for
-$\\lambda = 100\\,\\text{m}$.
+$\lambda = 100\,\text{m}$.
 
-**Solution.** Inputs: $\\lambda$ ($[L]$) and $g$ ($[L][T]^{-2}$). Form:
-$v = C\\,\\lambda^a g^b$ gives $[L][T]^{-1} = [L]^{a+b}[T]^{-2b}$, so
-$b = \\tfrac{1}{2}$ and $a + b = 1$, hence $a = \\tfrac{1}{2}$:
+**Solution.** Inputs: $\lambda$ ($[L]$) and $g$ ($[L][T]^{-2}$). Form:
+$v = C\,\lambda^a g^b$ gives $[L][T]^{-1} = [L]^{a+b}[T]^{-2b}$, so
+$b = \tfrac{1}{2}$ and $a + b = 1$, hence $a = \tfrac{1}{2}$:
 
 $$
-v = C\\sqrt{\\lambda g}
+v = C\sqrt{\lambda g}
 $$
 
-Experiment and analysis fix $C = 1/\\sqrt{2\\pi} \\approx 0.40$, so for
-$\\lambda = 100\\,\\text{m}$: $v \\approx 0.40\\sqrt{9.81 \\times 100}
-\\approx 12.5\\,\\text{m/s}$. The derivation found the square-root
+Experiment and analysis fix $C = 1/\sqrt{2\pi} \approx 0.40$, so for
+$\lambda = 100\,\text{m}$: $v \approx 0.40\sqrt{9.81 \times 100}
+\approx 12.5\,\text{m/s}$. The derivation found the square-root
 shape and the mass-independence without a boat; the constant was the
-only sailor needed. $\\blacksquare$
+only sailor needed. $\blacksquare$
 
 ## Common Pitfalls
 
 - **Treating units as decoration.** Units carried on every number are a
   live checksum; units converted once at the end are an autopsy.
-- **Adding unlike quantities.** $3\\,\\text{m} + 2\\,\\text{s}$ is a
+- **Adding unlike quantities.** $3\,\text{m} + 2\,\text{s}$ is a
   type error, not a sum. The calculator will print an answer; the
   physics will not.
 - **Trusting dimensional analysis for dimensionless constants.** The
-  method stops where $2\\pi$ and $1/137$ begin: those are physics, not
+  method stops where $2\pi$ and $1/137$ begin: those are physics, not
   bookkeeping.
 - **Assuming the input list is complete.** The method organises what it
   is given; forgetting viscosity, surface tension, or amplitude changes
@@ -44662,7 +44662,7 @@ quadrature" apply to? Failure to answer is the signal to read closely.
 **The Defect.** Textbook problems feed you numbers like $g = 9.8$ and
 ask for answers like $2.1$, exact to the last digit. Real measurement
 never does this. Every measured quantity is a *range*: the lab reports
-$g = 9.81 \pm 0.02\,\\text{m/s}^2$, and that error bar is not an
+$g = 9.81 \pm 0.02\,\text{m/s}^2$, and that error bar is not an
 apology appended to the number, it is half the information. A
 measurement without an uncertainty cannot confirm or refute anything:
 A1's modelling loop requires stated uncertainty at the test step, and
@@ -44695,12 +44695,12 @@ the ruler's edge judged to a hair's width each trial, the stopwatch
 fired late by a different reflex each time. Random error has a sign that
 varies trial to trial, so **repetition shrinks it**: average $N$
 independent readings and the scatter of the average falls as
-$1/\\sqrt{N}$. Ten repetitions halve the scatter; one hundred cut it to
+$1/\sqrt{N}$. Ten repetitions halve the scatter; one hundred cut it to
 a tenth. The diminishing returns are why labs measure in tens, not
 millions.
 
 **Systematic error** shifts every reading the same way: the ruler was
-calibrated at $20\,\\text{°C}$ and used at $30\,\\text{°C}$; the
+calibrated at $20\,\text{°C}$ and used at $30\,\text{°C}$; the
 stopwatch fires systematically late because its human starts on the
 click and stops on the crossing. Repetition does nothing to it: a
 thousand biased readings average to the same bias. Systematic error is
@@ -44717,37 +44717,37 @@ truth. A1's distinction, and now it has numbers attached.
 
 ## 2. Stating and Propagating Uncertainty
 
-An uncertainty $\\delta x$ is stated so that roughly two thirds of
-repeated measurements land within $x \\pm \\delta x$ (one standard
+An uncertainty $\delta x$ is stated so that roughly two thirds of
+repeated measurements land within $x \pm \delta x$ (one standard
 deviation). Significant figures are the same idea in notation: writing
-$g = 9.81\\,\\text{m/s}^2$ claims knowledge at the
-$0.01\\,\\text{m/s}^2$ level, and writing $9.810$ claims more than any
+$g = 9.81\,\text{m/s}^2$ claims knowledge at the
+$0.01\,\text{m/s}^2$ level, and writing $9.810$ claims more than any
 school laboratory possesses. The digits you keep are a scientific claim.
 
 When quantities flow through a formula, their uncertainties flow too,
 and the rules keep the width honest:
 
 - **Sums and differences add uncertainties directly:**
-  $(a \\pm \\delta a) + (b \\pm \\delta b) = (a+b) \\pm (\\delta a + \\delta b)$.
+  $(a \pm \delta a) + (b \pm \delta b) = (a+b) \pm (\delta a + \delta b)$.
 - **Products, quotients, and powers add *relative* uncertainties in
   quadrature:**
-  $\\frac{\\delta f}{|f|} = \\sqrt{\\left(\\frac{\\delta a}{a}\\right)^2 + \\left(\\frac{\\delta b}{b}\\right)^2}$,
-  and for $f = a^n$ the relative uncertainty is $|n|\\,\\delta a/|a|$.
+  $\frac{\delta f}{|f|} = \sqrt{\left(\frac{\delta a}{a}\right)^2 + \left(\frac{\delta b}{b}\right)^2}$,
+  and for $f = a^n$ the relative uncertainty is $|n|\,\delta a/|a|$.
 - The quadrature (square, add, square-root) rule is the honest
   generalisation of "worst case" for *independent* errors: it says
   that independent random errors partially cancel rather than all
   lining up against you.
 
 Worked once, concretely: $f = a^2$ with
-$a = 2.00 \\pm 0.03$. The relative uncertainty is
-$2 \\times 0.03/2.00 = 3\\%$, so $f = 4.00 \\pm 0.12$. The power rule
+$a = 2.00 \pm 0.03$. The relative uncertainty is
+$2 \times 0.03/2.00 = 3\%$, so $f = 4.00 \pm 0.12$. The power rule
 doubled the relative width, because the error in $a$ enters twice, once
 in each factor. Powers amplify; that is why Chapter A1's model ladder
 warns about small denominators.
 
 **Ponder (attempt the trap of averaging).** A student measures $g$ ten
 times and reports the average with uncertainty
-$\\text{scatter}/\\sqrt{10}$, a beautifully tight bar. Attempt the
+$\text{scatter}/\sqrt{10}$, a beautifully tight bar. Attempt the
 attack: what has this procedure ignored, and what experiment would
 expose the oversight?
 
@@ -44755,7 +44755,7 @@ expose the oversight?
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-The $1/\\sqrt{N}$ shrink applies to *random* error only. Any systematic
+The $1/\sqrt{N}$ shrink applies to *random* error only. Any systematic
 offset, a stopwatch fired late, a length measured to the wrong end of
 the bob, survives averaging untouched: the tight bar is precise and
 wrong. The exposing experiment: measure $g$ a second way, for instance
@@ -44767,8 +44767,8 @@ systematic error's confession, which is why calibration is not optional.
 </details>
 
 **Ponder (attempt the division rule).** You measure a speed as
-$v = d/t$ with $d = 10.0 \\pm 0.1\\,\\text{m}$ and
-$t = 2.0 \\pm 0.1\\,\\text{s}$. Attempt the propagated uncertainty
+$v = d/t$ with $d = 10.0 \pm 0.1\,\text{m}$ and
+$t = 2.0 \pm 0.1\,\text{s}$. Attempt the propagated uncertainty
 yourself before reading, and decide whether the distance or the timing
 dominates the answer's width.
 
@@ -44776,11 +44776,11 @@ dominates the answer's width.
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-Relative uncertainties: $\\delta d/d = 1\\%$ and $\\delta t/t = 5\\%$.
+Relative uncertainties: $\delta d/d = 1\%$ and $\delta t/t = 5\%$.
 Quadrature gives
-$\\delta v/v = \\sqrt{(0.01)^2 + (0.05)^2} \\approx 5.1\\%$, so
-$v = 5.0 \\pm 0.25\\,\\text{m/s}$, call it $5.0 \\pm 0.3$. The timing
-dominates: its $5\\%$ dwarfs the distance's $1\\%$, and under quadrature
+$\delta v/v = \sqrt{(0.01)^2 + (0.05)^2} \approx 5.1\%$, so
+$v = 5.0 \pm 0.25\,\text{m/s}$, call it $5.0 \pm 0.3$. The timing
+dominates: its $5\%$ dwarfs the distance's $1\%$, and under quadrature
 the smaller term is a rounding correction. The practical lesson is the
 design rule: spend your effort on the quantity with the largest relative
 uncertainty, because that is where the width lives.
@@ -44792,20 +44792,20 @@ uncertainty, because that is where the width lives.
 
 1. State the difference between random and systematic error, and the
    remedy for each.
-2. A reading of $L = 21.6\\,\\text{cm}$ is recorded to the millimetre.
+2. A reading of $L = 21.6\,\text{cm}$ is recorded to the millimetre.
    State the honest uncertainty and explain what the last digit claims.
-3. Compute $f = a \\cdot b$ with $a = 3.0 \\pm 0.1$ and
-   $b = 4.00 \\pm 0.04$: give $f$ with its propagated width.
+3. Compute $f = a \cdot b$ with $a = 3.0 \pm 0.1$ and
+   $b = 4.00 \pm 0.04$: give $f$ with its propagated width.
 4. Why does repeating a measurement 100 times reduce the random scatter
    of the average by only a factor of ten, and what does repetition do
    to a systematic offset?
-5. Trap: "the laboratory's value of $g$ is $9.81\\,\\text{m/s}^2$
+5. Trap: "the laboratory's value of $g$ is $9.81\,\text{m/s}^2$
    exactly, since it is printed in the textbook." Decide what the
    printed value actually is, and what uncertainty hides in the print.
-6. A measured $g = 9.70 \\pm 0.03$ from a pendulum disagrees with the
-   accepted $9.81 \\pm 0.01$. Decide what kind of error this is evidence
+6. A measured $g = 9.70 \pm 0.03$ from a pendulum disagrees with the
+   accepted $9.81 \pm 0.01$. Decide what kind of error this is evidence
    of, and name the two suspects in a pendulum measurement.
-7. Apply the power rule: $V = a^3$ with $a = 1.00 \\pm 0.01$. Give $V$
+7. Apply the power rule: $V = a^3$ with $a = 1.00 \pm 0.01$. Give $V$
    and its width, and state which rule you used and why the factor of
    three appears.
 8. Synthesise with A1: the modelling loop's test step compares prediction
@@ -44817,27 +44817,27 @@ uncertainty, because that is where the width lives.
 <div class="wn-spoiler-body">
 
 **1.** Random error scatters with varying sign and shrinks as
-$1/\\sqrt{N}$ under repetition; systematic error shifts every reading
+$1/\sqrt{N}$ under repetition; systematic error shifts every reading
 identically and is immune to repetition, hunted by calibration and
-independent methods. **2.** $L = 21.6 \\pm 0.05\\,\\text{cm}$: reading
+independent methods. **2.** $L = 21.6 \pm 0.05\,\text{cm}$: reading
 to the millimetre means the endpoints of the object were each judged to
 about half a division, and the final digit claims millimetre knowledge,
 nothing finer. **3.** $f = 12.0$ with relative uncertainty
-$\\sqrt{(0.033)^2 + (0.01)^2} \\approx 3.5\\%$: $f = 12.0 \\pm 0.4$.
+$\sqrt{(0.033)^2 + (0.01)^2} \approx 3.5\%$: $f = 12.0 \pm 0.4$.
 **4.** Independent random errors partially cancel in the average, and
-$1/\\sqrt{100} = 1/10$: the square-root wall of diminishing returns.
+$1/\sqrt{100} = 1/10$: the square-root wall of diminishing returns.
 Systematic offsets survive every repetition unchanged, which is why the
 hundredth measurement is no more honest than the first. **5.** The
 printed value is a best estimate with a width, here
-$\\pm 0.01\\,\\text{m/s}^2$ at best, and it varies with latitude and
+$\pm 0.01\,\text{m/s}^2$ at best, and it varies with latitude and
 altitude ($9.78$ at the equator, $9.83$ at the poles): the print hides
 the bar, and the bar is real. **6.** The bars do not overlap by more
 than three widths: evidence of systematic error. The two suspects in a
 pendulum: the amplitude correction (large angles lengthen the period,
 which depresses the derived $g$) and the length measurement (measuring
-to the bob's face rather than its centre). **7.** $V = 1.00 \\pm
-0.03\\,\\text{m}^3$ via the power rule: $\\delta V/V = 3 \\times 0.01/1.00
-= 3\\%$. The factor of three appears because $a$ enters the formula
+to the bob's face rather than its centre). **7.** $V = 1.00 \pm
+0.03\,\text{m}^3$ via the power rule: $\delta V/V = 3 \times 0.01/1.00
+= 3\%$. The factor of three appears because $a$ enters the formula
 three times, each occurrence contributing its own relative error.
 **8.** A prediction without an error bar cannot fail, so it cannot test
 anything: it is a claim, not a comparison. Every honest comparison needs
@@ -44852,20 +44852,20 @@ match.
 
 ## Worked Example: Deriving $g$ from a Pendulum, With Its Width
 
-**Problem.** A pendulum of length $L = 1.000 \\pm 0.002\\,\\text{m}$
-has measured period $T = 2.01 \\pm 0.02\\,\\text{s}$. From
-$g = 4\\pi^2 L/T^2$, compute $g$ with its propagated uncertainty, and
+**Problem.** A pendulum of length $L = 1.000 \pm 0.002\,\text{m}$
+has measured period $T = 2.01 \pm 0.02\,\text{s}$. From
+$g = 4\pi^2 L/T^2$, compute $g$ with its propagated uncertainty, and
 identify which measurement to improve first.
 
 **Solution.** Central value:
-$g = 4\\pi^2 \\times 1.000/(2.01)^2 = 9.76\\,\\text{m/s}^2$. Relative
-uncertainties: $\\delta L/L = 0.2\\%$;
-$\\delta T/T = 1.0\\%$ enters twice, giving $2\\%$. Quadrature:
-$\\delta g/g = \\sqrt{(0.2)^2 + (2.0)^2}\\,\\% \\approx 2\\%$, so
-$g = 9.8 \\pm 0.2\\,\\text{m/s}^2$. The timing dominates utterly: the
+$g = 4\pi^2 \times 1.000/(2.01)^2 = 9.76\,\text{m/s}^2$. Relative
+uncertainties: $\delta L/L = 0.2\%$;
+$\delta T/T = 1.0\%$ enters twice, giving $2\%$. Quadrature:
+$\delta g/g = \sqrt{(0.2)^2 + (2.0)^2}\,\% \approx 2\%$, so
+$g = 9.8 \pm 0.2\,\text{m/s}^2$. The timing dominates utterly: the
 length is already five times better than it needs to be. Halving the
 period uncertainty halves the answer's width; improving the length
-further improves nothing. $\\blacksquare$
+further improves nothing. $\blacksquare$
 
 ## Common Pitfalls
 
@@ -44963,7 +44963,7 @@ A Fermi estimate has three moves:
 
 Why the third move works: if each factor carries an independent error
 of a factor of ten, the product of four factors has expected error of
-about $10^{\\sqrt{4} \\times \\text{(spread)}}$, substantially better
+about $10^{\sqrt{4} \times \text{(spread)}}$, substantially better
 than the naive product of the individual worst cases, because
 over-estimates and under-estimates partially cancel, and in percentage
 terms the small factors' errors barely register. A1's map-territory
@@ -44972,11 +44972,11 @@ and discards everything else, and for most decisions the scale is the
 decision.
 
 The canonical worked problem, in compressed form: piano tuners in
-Chicago. Population $\\sim 3 \\times 10^6$; households $\\sim 10^6$;
-fraction owning pianos $\\sim 1/10$, so $10^5$ pianos; tuning per year
-$\\sim 1$ each, so $10^5$ tunings per year; a tuner handles
-$\\sim 4\\,\\text{tunings/day} \\times 250\\,\\text{days} \\approx 10^3$
-per year. Result: $\\sim 100$ tuners. The Chicago directory, when
+Chicago. Population $\sim 3 \times 10^6$; households $\sim 10^6$;
+fraction owning pianos $\sim 1/10$, so $10^5$ pianos; tuning per year
+$\sim 1$ each, so $10^5$ tunings per year; a tuner handles
+$\sim 4\,\text{tunings/day} \times 250\,\text{days} \approx 10^3$
+per year. Result: $\sim 100$ tuners. The Chicago directory, when
 Fermi's students checked, listed a few dozen to a hundred: the estimate
 survived contact with the telephone book.
 
@@ -44994,9 +44994,9 @@ uses:
 - **Feasibility**: is the project's energy budget megajoules or
   terajoules? The difference decides funding, not decimal places.
 - **Back-of-envelope physics**: Fermi's paper scraps at Trinity, or the
-  estimate that a human body of $70\\,\\text{kg}$ contains roughly
-  $7 \\times 10^{27}$ atoms ($70\\,\\text{kg}/(12\\,\\text{amu}
-  \\times 1.66 \\times 10^{-27}\\,\\text{kg}) \\approx 3.5 \\times
+  estimate that a human body of $70\,\text{kg}$ contains roughly
+  $7 \times 10^{27}$ atoms ($70\,\text{kg}/(12\,\text{amu}
+  \times 1.66 \times 10^{-27}\,\text{kg}) \approx 3.5 \times
   10^{27}$ carbons and companions), a number every biologist can use
   and no one can measure directly.
 
@@ -45009,11 +45009,11 @@ ten. Then decide what your answer's honest uncertainty is.
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-Breathing rate $\\sim 15/\\text{minute}$ at rest; minutes per day
-$\\sim 1.4 \\times 10^3$; days per year $\\sim 365$; lifespan
-$\\sim 80$ years. Product: $15 \\times 1.4 \\times 10^3 \\times 365
-\\times 80 \\approx 6 \\times 10^8$: about a billion breaths, honestly
-"a few $\\times 10^8$" since sleep breathing is slower and exercise
+Breathing rate $\sim 15/\text{minute}$ at rest; minutes per day
+$\sim 1.4 \times 10^3$; days per year $\sim 365$; lifespan
+$\sim 80$ years. Product: $15 \times 1.4 \times 10^3 \times 365
+\times 80 \approx 6 \times 10^8$: about a billion breaths, honestly
+"a few $\times 10^8$" since sleep breathing is slower and exercise
 faster. The answer's honest form is one significant figure: the
 question decides nothing that needs the second digit, and claiming one
 would be the false precision of Chapter A3.
@@ -45022,8 +45022,8 @@ would be the false precision of Chapter A3.
 </details>
 
 **Ponder (attempt the audit).** Your Fermi answer for a factory's
-energy use is $10^8\\,\\text{kWh/year}$ and the plant's own figure is
-$3 \\times 10^7\\,\\text{kWh/year}$. Attempt the audit: is this
+energy use is $10^8\,\text{kWh/year}$ and the plant's own figure is
+$3 \times 10^7\,\text{kWh/year}$. Attempt the audit: is this
 agreement or failure, and which single factor was most likely
 over-guessed?
 
@@ -45050,7 +45050,7 @@ it next time. Estimates improve by audited factors, not by luck.
    product within a factor of a few of the truth?
 3. Estimate the number of piano tuners in your own city from its
    population, writing every factor and its bound.
-4. Estimate the number of atoms in a $70\\,\\text{kg}$ human, and state
+4. Estimate the number of atoms in a $70\,\text{kg}$ human, and state
    which single remembered datum the estimate leans on hardest.
 5. Trap: "a Fermi estimate is a guess, so it is worthless next to a
    measurement." Decide what the estimate provides that a single
@@ -45076,14 +45076,14 @@ figure, because the second digit is noise on guesses this coarse.
 **2.** In percentage terms the factors' errors partially cancel:
 over-guesses and under-guesses average out, and the expected total
 error grows with the square root of the number of factors, not with
-their number. **3.** Worked chain: population $\\to$ households
-$\\to$ fraction with pianos $\\to$ tunings per piano per year $\\to$
-tunings per tuner per day $\\to$ working days. Any city lands between
+their number. **3.** Worked chain: population $\to$ households
+$\to$ fraction with pianos $\to$ tunings per piano per year $\to$
+tunings per tuner per day $\to$ working days. Any city lands between
 ten and a few hundred: the decomposition, not the city, sets the
-answer's scale. **4.** About $3 \\times 10^{27}$ to $7 \\times
-10^{27}$ atoms, via $70\\,\\text{kg} \\div$ a typical atomic mass of a
-few $\\times 10^{-26}\\,\\text{kg}$. The load-bearing datum is the
-amu: $1.66 \\times 10^{-27}\\,\\text{kg}$, the one number worth
+answer's scale. **4.** About $3 \times 10^{27}$ to $7 \times
+10^{27}$ atoms, via $70\,\text{kg} \div$ a typical atomic mass of a
+few $\times 10^{-26}\,\text{kg}$. The load-bearing datum is the
+amu: $1.66 \times 10^{-27}\,\text{kg}$, the one number worth
 memorising for estimates. **5.** The estimate provides the *scale* of
 the total, which no measurement of one factor supplies: it audits the
 whole chain and catches broken inputs. It beats a bad measurement when
@@ -45115,30 +45115,30 @@ the laboratory opens.
 
 **Problem.** Estimate how much solar power crosses each square metre
 at Earth's orbit, from two memorised facts: the Sun's surface
-temperature $T \\approx 5800\\,\\text{K}$ and Earth-Sun distance
-$R = 1.5 \\times 10^{11}\\,\\text{m}$. (You may use the Stefan-Boltzmann
-constant $\\sigma \\approx 5.7 \\times 10^{-8}$ and the Sun's radius
-$\\sim 7 \\times 10^8\\,\\text{m}$.)
+temperature $T \approx 5800\,\text{K}$ and Earth-Sun distance
+$R = 1.5 \times 10^{11}\,\text{m}$. (You may use the Stefan-Boltzmann
+constant $\sigma \approx 5.7 \times 10^{-8}$ and the Sun's radius
+$\sim 7 \times 10^8\,\text{m}$.)
 
 **Solution.** The Sun's surface radiates
-$P/\\text{area} = \\sigma T^4 \\approx 5.7 \\times 10^{-8} \\times
-(5800)^4 \\approx 6.4 \\times 10^7\\,\\text{W/m}^2$. At distance $R$
-this spreads over a sphere of area $4\\pi R^2$, while it is emitted
-from $4\\pi r_\\text{sun}^2$: the dilution factor is
-$(r_\\text{sun}/R)^2 = (7 \\times 10^8/1.5 \\times 10^{11})^2
-\\approx 2.2 \\times 10^{-5}$. Hence the solar constant
-$\\approx 6.4 \\times 10^7 \\times 2.2 \\times 10^{-5} \\approx
-1.4 \\times 10^3\\,\\text{W/m}^2$. The accepted value is $1361$:
+$P/\text{area} = \sigma T^4 \approx 5.7 \times 10^{-8} \times
+(5800)^4 \approx 6.4 \times 10^7\,\text{W/m}^2$. At distance $R$
+this spreads over a sphere of area $4\pi R^2$, while it is emitted
+from $4\pi r_\text{sun}^2$: the dilution factor is
+$(r_\text{sun}/R)^2 = (7 \times 10^8/1.5 \times 10^{11})^2
+\approx 2.2 \times 10^{-5}$. Hence the solar constant
+$\approx 6.4 \times 10^7 \times 2.2 \times 10^{-5} \approx
+1.4 \times 10^3\,\text{W/m}^2$. The accepted value is $1361$:
 the estimate lands within a few percent, from two memorised lengths
-and one constant. $\\blacksquare$
+and one constant. $\blacksquare$
 
 ## Common Pitfalls
 
 - **Estimating in one leap.** "Chicago tuners: maybe a thousand" skips
   the decomposition, and a single guess carries a single unexamined
   factor-of-ten error with nothing to cancel it.
-- **Keeping two digits in the answer.** $6.2 \\times 10^8$ breaths
-  claims knowledge the method never had; $6 \\times 10^8$, or honestly
+- **Keeping two digits in the answer.** $6.2 \times 10^8$ breaths
+  claims knowledge the method never had; $6 \times 10^8$, or honestly
   "a few hundred million," is the same claim with its true resolution.
 - **Never auditing the factors.** An estimate that disagrees with a
   later measurement by a factor of three is a lesson about one factor,
@@ -45364,23 +45364,23 @@ the axes that make the bookkeeping lightest.
 
 ## Worked Example: Work Along a Slope, Two Ways
 
-**Problem.** A crate is dragged $5\,\\text{m}$ up a $30^\\circ$ slope
-by a force $F = 200\\,\\text{N}$ applied along the slope. Compute the
+**Problem.** A crate is dragged $5\,\text{m}$ up a $30^\circ$ slope
+by a force $F = 200\,\text{N}$ applied along the slope. Compute the
 work done, once by projection and once by components, and confirm the
 coordinate-freedom claim.
 
 **Solution.** Geometrically:
-$W = \\mathbf{F} \\cdot \\mathbf{d} = Fd\\cos\\theta$ with
-$\\theta = 0$ (force parallel to displacement along the slope):
-$W = 200 \\times 5 \\times 1 = 1000\\,\\text{J}$. In components with
-$x$ along the slope: $\\mathbf{F} = (200, 0)$,
-$\\mathbf{d} = (5, 0)$, dot product $200 \\times 5 = 1000\\,\\text{J}$.
-With $x$ horizontal instead: $\\mathbf{F} = (200\\cos 30^\\circ,
-200\\sin 30^\\circ)$, $\\mathbf{d} = (5\\cos 30^\\circ, 5\\sin
-30^\\circ)$, dot product $= 1000(\\cos^2 30^\\circ + \\sin^2 30^\\circ)
-= 1000\\,\\text{J}$. Three coordinate choices, one answer: the work is
+$W = \mathbf{F} \cdot \mathbf{d} = Fd\cos\theta$ with
+$\theta = 0$ (force parallel to displacement along the slope):
+$W = 200 \times 5 \times 1 = 1000\,\text{J}$. In components with
+$x$ along the slope: $\mathbf{F} = (200, 0)$,
+$\mathbf{d} = (5, 0)$, dot product $200 \times 5 = 1000\,\text{J}$.
+With $x$ horizontal instead: $\mathbf{F} = (200\cos 30^\circ,
+200\sin 30^\circ)$, $\mathbf{d} = (5\cos 30^\circ, 5\sin
+30^\circ)$, dot product $= 1000(\cos^2 30^\circ + \sin^2 30^\circ)
+= 1000\,\text{J}$. Three coordinate choices, one answer: the work is
 a geometric fact, and the algebra's agreement across frames is the
-invariance test passing in real time. $\\blacksquare$
+invariance test passing in real time. $\blacksquare$
 
 ## Common Pitfalls
 
@@ -45483,7 +45483,7 @@ directly.
 
 One distinction the language forces: **speed** is the magnitude
 $|\mathbf{v}|$, **velocity** the arrow. A car lapping a roundabout at a
-steady $30\,\\text{km/h}$ has constant speed and constant velocity
+steady $30\,\text{km/h}$ has constant speed and constant velocity
 magnitude but *changing velocity*, since its direction turns. Chapter B5
 turns that observation into an acceleration formula; here it only
 needs to be visible: direction changes are changes, and changes have
@@ -45534,14 +45534,14 @@ dualities are unit-analysis predictions confirmed by the calculus.
 1. Define instantaneous velocity as a limit, and explain why
    "distance over time" is only an average.
 2. A position-time graph is a straight line with slope
-   $5\,\\text{m/s}$. Describe the motion fully in words.
+   $5\,\text{m/s}$. Describe the motion fully in words.
 3. Compute, for $x(t) = 6t - t^2$ (metres, seconds): the velocity and
    acceleration functions, the instant the particle turns around, and
    the position where it turns.
 4. Distinguish speed from velocity with one example where speed is
    constant and velocity is not.
 5. A braking car's velocity-time graph runs straight from
-   $20\\,\\text{m/s}$ to zero in $5\\,\\text{s}$. Compute the
+   $20\,\text{m/s}$ to zero in $5\,\text{s}$. Compute the
    acceleration and the braking distance, stating which graph reading
    gives which.
 6. Trap: "acceleration means speeding up." Decide what acceleration
@@ -45550,32 +45550,32 @@ dualities are unit-analysis predictions confirmed by the calculus.
    share position, velocity, and acceleration functions, and what
    Galileo's inclined planes established about the *shape* of fall.
 8. Derive the braking-distance rule: doubling the speed quadruples the
-   stopping distance, from $d = v^2/(2\\mu g)$.
+   stopping distance, from $d = v^2/(2\mu g)$.
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $v = \\lim_{\\Delta t \\to 0} \\Delta x/\\Delta t$; distance
+**1.** $v = \lim_{\Delta t \to 0} \Delta x/\Delta t$; distance
 over time is the *average* over the interval, which blurs every stop
-and sprint inside it. **2.** Uniform motion at $5\\,\\text{m/s}$ in the
+and sprint inside it. **2.** Uniform motion at $5\,\text{m/s}$ in the
 positive direction: position grows by five metres per second, no
 acceleration, velocity constant, acceleration zero. **3.**
-$v(t) = 6 - 2t$ and $a(t) = -2\\,\\text{m/s}^2$; the turn is at
-$v = 0$, so $t = 3\\,\\text{s}$, at $x(3) = 9\\,\\text{m}$. **4.** The
-roundabout car: constant $30\\,\\text{km/h}$ speed, velocity arrow
+$v(t) = 6 - 2t$ and $a(t) = -2\,\text{m/s}^2$; the turn is at
+$v = 0$, so $t = 3\,\text{s}$, at $x(3) = 9\,\text{m}$. **4.** The
+roundabout car: constant $30\,\text{km/h}$ speed, velocity arrow
 continuously turning. **5.** Slope gives acceleration:
-$a = (0 - 20)/5 = -4\\,\\text{m/s}^2$. Area gives distance:
-$\\tfrac{1}{2} \\times 20 \\times 5 = 50\\,\\text{m}$. **6.**
+$a = (0 - 20)/5 = -4\,\text{m/s}^2$. Area gives distance:
+$\tfrac{1}{2} \times 20 \times 5 = 50\,\text{m}$. **6.**
 Acceleration measures the *rate of change of the velocity vector*:
 direction changes count. The roundabout car accelerates centripetally
 at constant speed, and braking is acceleration too (negative, along the
 motion). **7.** In vacuum they share all three functions: same
 $x(t)$, same $v(t)$, same downward $a = g$. Galileo's planes
 established that fall distance grows as $t^2$, uniform acceleration,
-independent of mass. **8.** From $v^2 = v_0^2 - 2\\mu g d$ with
-$v = 0$: $d = v_0^2/(2\\mu g)$, quadratic in $v_0$. Doubling the
-speed quadruples $d$: the reason a $20\\%$ speed cut beats a $20\\%$
+independent of mass. **8.** From $v^2 = v_0^2 - 2\mu g d$ with
+$v = 0$: $d = v_0^2/(2\mu g)$, quadratic in $v_0$. Doubling the
+speed quadruples $d$: the reason a $20\%$ speed cut beats a $20\%$
 brake upgrade, and why urban speed limits do more than they advertise.
 
 </div>
@@ -45585,19 +45585,19 @@ brake upgrade, and why urban speed limits do more than they advertise.
 
 ## Worked Example: Reaction Time and the Quadruple Rule
 
-**Problem.** A driver reacts for $0.8\\,\\text{s}$ before braking,
-decelerating at $\\mu g = 7\\,\\text{m/s}^2$. Compare total stopping
-distance at $13\\,\\text{m/s}$ (urban) versus $26\\,\\text{m/s}$
+**Problem.** A driver reacts for $0.8\,\text{s}$ before braking,
+decelerating at $\mu g = 7\,\text{m/s}^2$. Compare total stopping
+distance at $13\,\text{m/s}$ (urban) versus $26\,\text{m/s}$
 (rural).
 
 **Solution.** Reaction phase, constant speed:
-$d_r = v \\times 0.8$, giving $10.4\\,\\text{m}$ and $20.8\\,\\text{m}$.
-Braking phase: $d_b = v^2/(2 \\times 7)$, giving $12.1\\,\\text{m}$ and
-$48.3\\,\\text{m}$. Totals: $22.5\\,\\text{m}$ urban versus
-$69.1\\,\\text{m}$ rural: tripled speed, tripled-plus braking distance,
+$d_r = v \times 0.8$, giving $10.4\,\text{m}$ and $20.8\,\text{m}$.
+Braking phase: $d_b = v^2/(2 \times 7)$, giving $12.1\,\text{m}$ and
+$48.3\,\text{m}$. Totals: $22.5\,\text{m}$ urban versus
+$69.1\,\text{m}$ rural: tripled speed, tripled-plus braking distance,
 because the quadratic part tripled while the linear reaction part only
 doubled. Every term's scaling, linear or quadratic, is kinematics
-speaking. $\\blacksquare$
+speaking. $\blacksquare$
 
 ## Common Pitfalls
 
@@ -45607,7 +45607,7 @@ speaking. $\\blacksquare$
   duality is the whole skill: always ask which graph you hold before
   asking what it says.
 - **Calling deceleration "no acceleration."** A car braking at
-  $-4\\,\\text{m/s}^2$ is accelerating at $4\\,\\text{m/s}^2$ in the
+  $-4\,\text{m/s}^2$ is accelerating at $4\,\text{m/s}^2$ in the
   minus direction; zero acceleration is the only absence.
 - **Treating the constant-acceleration formulas as the subject.** They
   are consequences of $v = dx/dt$ under one special condition; when
@@ -45765,9 +45765,9 @@ inventory is done per body, which is B3's discipline.
    is dropped.
 2. Decide whether the car's frame, a lift descending at constant
    velocity, and Earth's surface are inertial, with one test each.
-3. A $2\\,\\text{kg}$ body accelerates at $3\\,\\text{m/s}^2$ under a
+3. A $2\,\text{kg}$ body accelerates at $3\,\text{m/s}^2$ under a
    single unknown force. Compute the force, then the acceleration of
-   the same force on $6\\,\\text{kg}$.
+   the same force on $6\,\text{kg}$.
 4. Identify the third-law partner of each: (a) Earth pulls the Moon;
    (b) a floor pushes up on your feet; (c) a bat hits a ball.
 5. Trap: "when you push a wall, the wall pushes back equally, so the
@@ -45794,7 +45794,7 @@ acceleration decouple, no dynamics). Third: forces pair across bodies
 with no force. Lift at constant velocity: inertial, everything behaves
 as at rest. Earth's surface: nearly inertial; Earth's rotation
 introduces small corrections, negligible at school scale. **3.**
-$F = 2 \times 3 = 6\,\\text{N}$; then $a = 6/6 = 1\\,\\text{m/s}^2$:
+$F = 2 \times 3 = 6\,\text{N}$; then $a = 6/6 = 1\,\text{m/s}^2$:
 the same force, one third the response. **4.** (a) the Moon pulls
 Earth; (b) your feet push down on the floor; (c) the ball pushes the
 bat. Each partner acts on the *other* body. **5.** Two errors: the
@@ -45808,9 +45808,9 @@ force*, not zero gravity. **7.** Nothing: constant velocity needs zero
 net force, not any force. This kills the Aristotelian doctrine that
 motion requires a continuous mover, the impetus picture the first law
 was built to bury. **8.** For each body $F_i = d p_i/dt$; sum over
-bodies: $\\sum F_i = d\\mathbf{P}_\\text{total}/dt$; internal forces
+bodies: $\sum F_i = d\mathbf{P}_\text{total}/dt$; internal forces
 cancel in third-law pairs, leaving only external forces, so isolated
-systems keep $\\mathbf{P}$ constant: conservation was hiding inside the
+systems keep $\mathbf{P}$ constant: conservation was hiding inside the
 third law all along.
 
 </div>
@@ -45820,20 +45820,20 @@ third law all along.
 
 ## Worked Example: The Lift Scale
 
-**Problem.** A $70\\,\\text{kg}$ passenger stands on a scale in a lift.
-The lift accelerates upward at $1.5\\,\\text{m/s}^2$, cruises, then
-decelerates to stop at $1.5\\,\\text{m/s}^2$. Compute all three scale
+**Problem.** A $70\,\text{kg}$ passenger stands on a scale in a lift.
+The lift accelerates upward at $1.5\,\text{m/s}^2$, cruises, then
+decelerates to stop at $1.5\,\text{m/s}^2$. Compute all three scale
 readings.
 
 **Solution.** Inventory on the passenger: normal force $N$ up, weight
 $mg$ down. Upward phase: $N - mg = ma$ gives
-$N = 70(9.81 + 1.5) \\approx 792\\,\\text{N}$, about $81\\,\\text{kg}$
-on the dial: heavier. Cruising ($a = 0$): $N = mg \\approx 687\\,
-\\text{N}$, the true weight. Deceleration (accelerating downward while
-moving up): $N = m(g - a) \\approx 582\\,\\text{N}$, about
-$59\\,\\text{kg}$: lighter. The scale reads the normal force, which is
+$N = 70(9.81 + 1.5) \approx 792\,\text{N}$, about $81\,\text{kg}$
+on the dial: heavier. Cruising ($a = 0$): $N = mg \approx 687\,
+\text{N}$, the true weight. Deceleration (accelerating downward while
+moving up): $N = m(g - a) \approx 582\,\text{N}$, about
+$59\,\text{kg}$: lighter. The scale reads the normal force, which is
 the third-law partner of your push on it, not your weight; that is why
-lifts are the cheapest laboratory for the second law. $\\blacksquare$
+lifts are the cheapest laboratory for the second law. $\blacksquare$
 
 ## Common Pitfalls
 
@@ -45977,7 +45977,7 @@ every force partnered across bodies and none cancelled within one.
 </div>
 </details>
 
-**Ponder (attempt the axes).** On the $30^\\circ$ incline, attempt the
+**Ponder (attempt the axes).** On the $30^\circ$ incline, attempt the
 same problem twice: once with horizontal-vertical axes, once with
 slope axes. Count how many force components each choice needs, and
 decide what the axis-choice rule should be.
@@ -45988,10 +45988,10 @@ decide what the axis-choice rule should be.
 
 Horizontal-vertical: the normal force needs resolving, the weight is
 clean, and *both* axes carry motion and unknowns, two coupled
-equations. Slope axes: weight resolves into $mg\\sin\\theta$ (along)
-and $mg\\cos\\theta$ (perpendicular), the normal is already on-axis,
+equations. Slope axes: weight resolves into $mg\sin\theta$ (along)
+and $mg\cos\theta$ (perpendicular), the normal is already on-axis,
 and the perpendicular equation is solved by inspection
-($N = mg\\cos\\theta$) before any algebra. The rule: point one axis
+($N = mg\cos\theta$) before any algebra. The rule: point one axis
 along the acceleration. The physics is identical; the bookkeeping is
 not, and A5 certified exactly this freedom.
 
@@ -46006,11 +46006,11 @@ not, and A5 certified exactly this freedom.
    inventory, naming each force's pair partner.
 3. Trap: "the normal force and gravity are third-law partners, since
    they are equal and opposite." Decide the two separate errors.
-4. For the Atwood machine with $m_1 = 3\\,\\text{kg}$ and
-   $m_2 = 2\\,\\text{kg}$, compute the acceleration and the tension.
+4. For the Atwood machine with $m_1 = 3\,\text{kg}$ and
+   $m_2 = 2\,\text{kg}$, compute the acceleration and the tension.
 5. Why does the tension survive unchanged along a massless rope over a
    frictionless pulley, and what would a massive rope change?
-6. On a $30^\\circ$ frictionless incline, compute the acceleration and
+6. On a $30^\circ$ frictionless incline, compute the acceleration and
    the normal force per kilogram, and decide which axis choice shortens
    the work.
 7. A student's free-body diagram of a car turning a corner includes an
@@ -46035,15 +46035,15 @@ the incline). Three forces, three partners, three other bodies.
 the pair must act on different bodies. Error two: weight is
 gravitational and normal is contact; a gravitational-contact pair would
 be the same *kind* of force on the two bodies, and these are not even
-the same kind. **4.** $a = (m_1 - m_2)g/(m_1 + m_2) = (1/5)g \\approx
-1.96\\,\\text{m/s}^2$; $T = 2m_1 m_2 g/(m_1 + m_2) = 2.4g \\approx
-23.5\\,\\text{N}$, less than either hanging weight: the system's
+the same kind. **4.** $a = (m_1 - m_2)g/(m_1 + m_2) = (1/5)g \approx
+1.96\,\text{m/s}^2$; $T = 2m_1 m_2 g/(m_1 + m_2) = 2.4g \approx
+23.5\,\text{N}$, less than either hanging weight: the system's
 acceleration is what keeps the tension honest. **5.** A massless rope
 transmits force without costing any: net force on zero mass must be
 zero, so tension is the same at every point. A real rope's weight and
 inertia make tension vary along it, which is why heavy crane cables
-have thick low ends. **6.** $a = g\\sin 30^\\circ \\approx
-4.9\\,\\text{m/s}^2$; $N = g\\cos 30^\\circ \\approx 8.5\\,\\text{N
+have thick low ends. **6.** $a = g\sin 30^\circ \approx
+4.9\,\text{m/s}^2$; $N = g\cos 30^\circ \approx 8.5\,\text{N
 per kg}$. Slope-aligned axes: the perpendicular equation solves by
 inspection and the motion equation needs one resolved component only.
 **7.** No touching, no distance law, no partner: the outward push is
@@ -46061,23 +46061,23 @@ pairs the forces is the same law that polices the inventory.
 
 ## Worked Example: The Incline Gains Friction
 
-**Problem.** The $30^\\circ$ incline now has $\\mu_k = 0.30$ with the
+**Problem.** The $30^\circ$ incline now has $\mu_k = 0.30$ with the
 block sliding down. Compute the acceleration, and decide what
 coefficient would hold the block at constant speed.
 
 **Solution.** Inventory: weight, normal, friction *up* the slope
 (kinetic, opposing downward sliding). Along the slope:
-$mg\\sin\\theta - \\mu_k N = ma$ with $N = mg\\cos\\theta$, so
+$mg\sin\theta - \mu_k N = ma$ with $N = mg\cos\theta$, so
 
 $$
-a = g(\\sin\\theta - \\mu_k\\cos\\theta) = 9.81(0.500 - 0.30 \\times
-0.866) \\approx 9.81 \\times 0.240 \\approx 2.35\\,\\text{m/s}^2
+a = g(\sin\theta - \mu_k\cos\theta) = 9.81(0.500 - 0.30 \times
+0.866) \approx 9.81 \times 0.240 \approx 2.35\,\text{m/s}^2
 $$
 
 down the slope. Constant speed needs $a = 0$, that is
-$\\tan\\theta = \\mu_k$, so $\\mu_k = \\tan 30^\\circ \\approx 0.58$:
+$\tan\theta = \mu_k$, so $\mu_k = \tan 30^\circ \approx 0.58$:
 the sliding angle, which is how coefficients are actually measured.
-$\\blacksquare$
+$\blacksquare$
 
 ## Common Pitfalls
 
@@ -46096,10 +46096,10 @@ $\\blacksquare$
 
 - **[B2: Newton's Three Laws](/course/b2-newtons-three-laws/)**: the
   laws the inventory serves, and the pairing that polices it.
-- **[B1: Kinematics](/course/b1-kinematics/)**: the $\\mathbf{a}$ the
+- **[B1: Kinematics](/course/b1-kinematics/)**: the $\mathbf{a}$ the
   inventory feeds.
 - **[B4: Friction](/course/b4-friction/)**: the next chapter gives
-  $f = \\mu N$ its mechanism.
+  $f = \mu N$ its mechanism.
 - **[A5: Vectors](/course/a5-vectors-and-coordinate-freedom/)**: the
   coordinate freedom the axis choice spends.
 
@@ -46243,11 +46243,11 @@ about.
 
 1. State both friction laws with their inequality/equality structure,
    and say why one is an inequality.
-2. A crate needs $200\\,\\text{N}$ to start sliding and $160\\,
-   \\text{N}$ to keep sliding, with $N = 500\\,\\text{N}$. Compute both
+2. A crate needs $200\,\text{N}$ to start sliding and $160\,
+   \text{N}$ to keep sliding, with $N = 500\,\text{N}$. Compute both
    coefficients.
-3. Derive the sliding angle: the incline angle $\\theta_s$ at which a
-   block breaks loose, and show $\\tan\\theta_s = \\mu_s$.
+3. Derive the sliding angle: the incline angle $\theta_s$ at which a
+   block breaks loose, and show $\tan\theta_s = \mu_s$.
 4. Decide whether friction always opposes motion, and give the two
    standard counterexamples where friction drives the motion.
 5. Trap: "since $\mu_s > \mu_k$, an object once moving is easier to
@@ -46256,7 +46256,7 @@ about.
 6. Why do the coefficients belong to the *pair* of surfaces? Give one
    pairing change that transforms the coefficient.
 7. Compute the maximum speed for a car on an unbanked curve of radius
-   $r = 50\\,\\text{m}$ with $\\mu_s = 0.7$, from $\\mu_s m g = m
+   $r = 50\,\text{m}$ with $\mu_s = 0.7$, from $\mu_s m g = m
    v^2/r$.
 8. Synthesise with A1: state the friction "laws" as a model with a
    domain, naming two regime changes the table ignores.
@@ -46265,14 +46265,14 @@ about.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Static: $f_s \\le \\mu_s N$, an inequality because the force
-adjusts to the need up to the ceiling. Kinetic: $f_k = \\mu_k N$, an
+**1.** Static: $f_s \le \mu_s N$, an inequality because the force
+adjusts to the need up to the ceiling. Kinetic: $f_k = \mu_k N$, an
 equality because sliding fixes the resistance. **2.**
-$\\mu_s = 200/500 = 0.40$ and $\\mu_k = 160/500 = 0.32$: static above
+$\mu_s = 200/500 = 0.40$ and $\mu_k = 160/500 = 0.32$: static above
 kinetic, the ordering the junction picture requires. **3.** At the
-break-loose point $mg\\sin\\theta_s = \\mu_s mg\\cos\\theta_s$, the
-mass cancels, and $\\tan\\theta_s = \\mu_s$: pour sand on a surface
-until it slides and you have measured $\\mu_s$ with a protractor.
+break-loose point $mg\sin\theta_s = \mu_s mg\cos\theta_s$, the
+mass cancels, and $\tan\theta_s = \mu_s$: pour sand on a surface
+until it slides and you have measured $\mu_s$ with a protractor.
 **4.** Friction opposes *relative sliding* of the surfaces. Walking:
 static friction pushes you forward while your foot pushes back. Car
 tyres: the driven tyre's contact patch pushes the car forward against
@@ -46281,11 +46281,11 @@ at the *breakaway boundary*, not gradually with speed; over ordinary
 speed ranges $\mu_k$ is roughly constant, and the two statements live
 on different sides of the junction-bonding boundary. **6.** Junction
 chemistry and roughness are properties of the couple: steel on ice
-($\\mu \\approx 0.03$) versus steel on steel (dry, $\\mu \\approx
+($\mu \approx 0.03$) versus steel on steel (dry, $\mu \approx
 0.7$, and galling to a welded seizure) is the same metal meeting a
-different partner. **7.** $v = \\sqrt{\\mu_s g r} =
-\\sqrt{0.7 \\times 9.81 \\times 50} \\approx 18.5\\,\\text{m/s}
-\\approx 67\\,\\text{km/h}$: static friction, at its ceiling, is the
+different partner. **7.** $v = \sqrt{\mu_s g r} =
+\sqrt{0.7 \times 9.81 \times 50} \approx 18.5\,\text{m/s}
+\approx 67\,\text{km/h}$: static friction, at its ceiling, is the
 entire cornering force. **8.** The model's domain: dry surfaces,
 unbonded, moderate load and speed, no lubricant film. Regime changes
 it ignores: lubrication (a fluid film replaces junction shearing,
@@ -46300,24 +46300,24 @@ $\mu$ drops a hundredfold) and ultrahigh vacuum clean-metal contact
 ## Worked Example: The Unbanked Curve
 
 **Problem.** A car of any mass takes a flat curve of radius
-$r = 50\\,\\text{m}$ on dry asphalt ($\\mu_s = 0.7$). Compute the
+$r = 50\,\text{m}$ on dry asphalt ($\mu_s = 0.7$). Compute the
 maximum speed without sliding, and the same on wet asphalt
-($\\mu_s = 0.4$).
+($\mu_s = 0.4$).
 
 **Solution.** The cornering force is static friction at its ceiling:
-$\\mu_s m g = m v^2/r$. The mass cancels:
+$\mu_s m g = m v^2/r$. The mass cancels:
 
 $$
-v = \\sqrt{\\mu_s g r} = \\sqrt{0.7 \\times 9.81 \\times 50} \\approx
-18.5\\,\\text{m/s} \\approx 67\\,\\text{km/h}
+v = \sqrt{\mu_s g r} = \sqrt{0.7 \times 9.81 \times 50} \approx
+18.5\,\text{m/s} \approx 67\,\text{km/h}
 $$
 
-Wet: $v = \\sqrt{0.4 \\times 9.81 \\times 50} \\approx 14\\,\\text{m/s}
-\\approx 50\\,\\text{km/h}$. The rain multiplies the square root of the
-coefficient ratio, $\\sqrt{0.4/0.7} \\approx 0.76$: a $24\\%$ speed
-reduction for a $43\\%$ grip loss, because the square root softens
+Wet: $v = \sqrt{0.4 \times 9.81 \times 50} \approx 14\,\text{m/s}
+\approx 50\,\text{km/h}$. The rain multiplies the square root of the
+coefficient ratio, $\sqrt{0.4/0.7} \approx 0.76$: a $24\%$ speed
+reduction for a $43\%$ grip loss, because the square root softens
 everything. The mass cancellation is the model's quiet gift: loaded or
-empty, the same curve has the same limit. $\\blacksquare$
+empty, the same curve has the same limit. $\blacksquare$
 
 ## Common Pitfalls
 
@@ -46326,12 +46326,12 @@ empty, the same curve has the same limit. $\\blacksquare$
   walking foot are propelled by it.
 - **Applying kinetic friction before the break-loose decision.** Ask
   first whether the body slides: if not, static friction is whatever
-  the force balance demands, up to $\\mu_s N$.
+  the force balance demands, up to $\mu_s N$.
 - **Trusting the coefficient across conditions.** Wet, icy, dusty, hot,
   or rolling contact changes the pair; the table's number is for the
   table's conditions.
 - **Using the normal force carelessly.** $N$ is the surface's push,
-  not always $mg$: on an incline it is $mg\\cos\\theta$, and in an
+  not always $mg$: on an incline it is $mg\cos\theta$, and in an
   accelerating lift it is neither.
 
 ## Cross-References
@@ -46339,7 +46339,7 @@ empty, the same curve has the same limit. $\\blacksquare$
 - **[B3: Force Inventories](/course/b3-force-inventories/)**: the
   diagram that decides where friction acts and which way it points.
 - **[B2: Newton's Three Laws](/course/b2-newtons-three-laws/)**: the
-  second law that turns $f = \\mu N$ into motion.
+  second law that turns $f = \mu N$ into motion.
 - **[B5: Circular Motion](/course/b5-circular-motion/)**: the curve this
   chapter's worked example only grazes.
 - **[The Course Map](/hub/)**: Stage B's place in the dependency order.
@@ -46405,14 +46405,14 @@ from.
 
 Take a body moving at constant speed $v$ on a circle of radius $r$.
 Its velocity arrow has constant length $v$ but rotates through an
-angle $\\Delta\\theta = v\\Delta t/r$ each interval. Place the old and
-new velocity arrows tail to tail: the change $\\Delta\\mathbf{v}$
+angle $\Delta\theta = v\Delta t/r$ each interval. Place the old and
+new velocity arrows tail to tail: the change $\Delta\mathbf{v}$
 closes the triangle, points *inward along the radius* (for small
-$\\Delta\\theta$), and has magnitude $|\\Delta\\mathbf{v}| = v\\,
-\\Delta\\theta$. Divide by $\\Delta t$:
+$\Delta\theta$), and has magnitude $|\Delta\mathbf{v}| = v\,
+\Delta\theta$. Divide by $\Delta t$:
 
 $$
-a = \\frac{|\\Delta \\mathbf{v}|}{\\Delta t} = v\\,\\frac{\\Delta\\theta}{\\Delta t} = \\frac{v^2}{r}
+a = \frac{|\Delta \mathbf{v}|}{\Delta t} = v\,\frac{\Delta\theta}{\Delta t} = \frac{v^2}{r}
 $$
 
 directed toward the centre: **centripetal**, centre-seeking, a
@@ -46443,19 +46443,19 @@ beat their plumbing; the Coriolis toilet is a myth.
 **Ponder (attempt the derivation).** Attempt Huygens's geometric
 argument yourself: draw the velocity arrows at two nearby points of the
 circle, tail to tail, and construct the change. Where does
-$\\Delta \\mathbf{v}$ point, why does its magnitude grow as
-$v\\,\\Delta\\theta$, and what limit finishes the derivation?
+$\Delta \mathbf{v}$ point, why does its magnitude grow as
+$v\,\Delta\theta$, and what limit finishes the derivation?
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
 Tail to tail, the two equal-length arrows form an isosceles triangle
-whose apex angle is $\\Delta\\theta$; the closing side points from the
+whose apex angle is $\Delta\theta$; the closing side points from the
 old tip to the new, along the bisector, which is the inward radius.
-For small $\\Delta\\theta$ the closing side's length approaches the arc
-the tips sweep: $v\\,\\Delta\\theta$. Then $a = v\\,\\Delta\\theta /
-\\Delta t = v\\omega = v^2/r$, inward. The limit is the finisher: the
+For small $\Delta\theta$ the closing side's length approaches the arc
+the tips sweep: $v\,\Delta\theta$. Then $a = v\,\Delta\theta /
+\Delta t = v\omega = v^2/r$, inward. The limit is the finisher: the
 isosceles becomes the tangent-plus-radius picture in the instant.
 Every circular-motion problem is this one argument wearing different
 clothes.
@@ -46486,12 +46486,12 @@ questions.
 
 :::note[Quick check]
 
-1. Compute the centripetal acceleration of a car at $20\\,\\text{m/s}$
-   on a curve of radius $50\\,\\text{m}$, in units of $g$.
+1. Compute the centripetal acceleration of a car at $20\,\text{m/s}$
+   on a curve of radius $50\,\text{m}$, in units of $g$.
 2. Derive the circular-orbit acceleration in period form,
-   $a = 4\\pi^2 r/T^2$, and evaluate it for a geostationary satellite
-   ($r = 4.2 \\times 10^7\\,\\text{m}$, $T = 86{,}164\\,\\text{s}$).
-3. Derive the ideal banked-curve relation $\\tan\\theta = v^2/(gr)$
+   $a = 4\pi^2 r/T^2$, and evaluate it for a geostationary satellite
+   ($r = 4.2 \times 10^7\,\text{m}$, $T = 86{,}164\,\text{s}$).
+3. Derive the ideal banked-curve relation $\tan\theta = v^2/(gr)$
    from the two components of the normal force on a frictionless bank.
 4. A roller-coaster cart passes the top of a loop of radius $r$ at
    speed $v$. Write the track's normal force there, and derive the
@@ -46513,19 +46513,19 @@ questions.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $a = v^2/r = 400/50 = 8\\,\\text{m/s}^2 \\approx 0.8g$: nearly
+**1.** $a = v^2/r = 400/50 = 8\,\text{m/s}^2 \approx 0.8g$: nearly
 your weight's worth of inward push, supplied by tyre friction, which
-is why hard corners press hard. **2.** $a = 4\\pi^2 r/T^2 \\approx
-4 \\times 9.87 \\times 4.2 \\times 10^7 / (7.4 \\times 10^9)^2\\,
-\\text{(seconds)} \\approx 0.224\\,\\text{m/s}^2$: Earth's gravity at
+is why hard corners press hard. **2.** $a = 4\pi^2 r/T^2 \approx
+4 \times 9.87 \times 4.2 \times 10^7 / (7.4 \times 10^9)^2\,
+\text{(seconds)} \approx 0.224\,\text{m/s}^2$: Earth's gravity at
 that altitude, exactly the pull the orbit needs. The check: the orbit
 exists because the demand matches the supply. **3.** No friction: the
-normal force supplies both the vertical balance $N\\cos\\theta = mg$
-and the inward demand $N\\sin\\theta = mv^2/r$; dividing kills $N$ and
-leaves $\\tan\\theta = v^2/(gr)$. The bank is a curve with friction's
+normal force supplies both the vertical balance $N\cos\theta = mg$
+and the inward demand $N\sin\theta = mv^2/r$; dividing kills $N$ and
+leaves $\tan\theta = v^2/(gr)$. The bank is a curve with friction's
 job built into geometry. **4.** At the top both gravity and the track
 push down: $N + mg = mv^2/r$, so $N = mv^2/r - mg$. Contact fails when
-$N = 0$: $v_\\text{min} = \\sqrt{gr}$, below which the cart leaves
+$N = 0$: $v_\text{min} = \sqrt{gr}$, below which the cart leaves
 the track as a projectile. **5.** Real: your body's inertia pressing
 you outward against the wall, and the wall's inward push, a genuine
 pair on genuinely different bodies. Bookkeeping: the outward force
@@ -46537,7 +46537,7 @@ eastward; air moving over it is deflected sideways in Earth's frame
 winding northern storms counterclockwise. Bathtubs: centimetres of
 basin and seconds of drain overwhelm a deflection that needs hours
 and kilometres, so the spiral is plumbing, not planets. **7.** No:
-gravity at $400\\,\\text{km}$ altitude is still about $0.89g$, and
+gravity at $400\,\text{km}$ altitude is still about $0.89g$, and
 $a = v^2/r$ matches it, that *is* the orbit's condition. The
 astronaut is in free fall, falling around Earth at exactly gravity's
 rate, and weightlessness is the absence of normal force, the scale
@@ -46555,25 +46555,25 @@ demoted from force to geometry.
 
 ## Worked Example: The Conical Pendulum
 
-**Problem.** A bob on a $1.0\\,\\text{m}$ string swings in a horizontal
-circle with the string at $\\theta = 30^\\circ$ from vertical. Find the
+**Problem.** A bob on a $1.0\,\text{m}$ string swings in a horizontal
+circle with the string at $\theta = 30^\circ$ from vertical. Find the
 period.
 
 **Solution.** Inventory on the bob: tension along the string, weight
-down. The vertical components balance ($T\\cos\\theta = mg$); the
-horizontal component is the inward demand ($T\\sin\\theta = m v^2/r$
-with $r = L\\sin\\theta$). Dividing:
-$\\tan\\theta = v^2/(gr)$, so
-$\\omega^2 = g\\tan\\theta/r = 9.81 \\times 0.577/0.5 \\approx
-11.3$, giving $\\omega \\approx 3.4\\,\\text{rad/s}$ and
+down. The vertical components balance ($T\cos\theta = mg$); the
+horizontal component is the inward demand ($T\sin\theta = m v^2/r$
+with $r = L\sin\theta$). Dividing:
+$\tan\theta = v^2/(gr)$, so
+$\omega^2 = g\tan\theta/r = 9.81 \times 0.577/0.5 \approx
+11.3$, giving $\omega \approx 3.4\,\text{rad/s}$ and
 
 $$
-T_\\text{period} = 2\\pi/\\omega \\approx 1.9\\,\\text{s}
+T_\text{period} = 2\pi/\omega \approx 1.9\,\text{s}
 $$
 
 The mass never entered: a heavier bob swings identically, the same
 mass-independence dimensional analysis predicted in A2.
-$\\blacksquare$
+$\blacksquare$
 
 ## Common Pitfalls
 
@@ -46627,7 +46627,7 @@ their arms in? What does Kepler's second law claim? Failure to answer
 is the signal to read closely.
 
 **The Defect.** Rotation is taught as a second subject: new symbols
-($\\theta$, $\\omega$, $\\alpha$), new formulas, a new table to
+($\theta$, $\omega$, $\alpha$), new formulas, a new table to
 memorise, as though spinning bodies obey different physics from sliding
 ones. They do not. Every rotational quantity is a linear quantity
 evaluated around an axis: angle in place of distance, angular velocity
@@ -46637,8 +46637,8 @@ rotational equations *are* the linear equations, and the chapter's real
 new object, angular momentum, is the conserved quantity that explains
 both the skater and Kepler's planets without any new force law.
 
-**The One-Line Reveal.** Substitute $\\theta$ for $x$, $\\omega$ for
-$v$, $\\alpha$ for $a$, and $I$ for $m$, and every linear equation you
+**The One-Line Reveal.** Substitute $\theta$ for $x$, $\omega$ for
+$v$, $\alpha$ for $a$, and $I$ for $m$, and every linear equation you
 have learned rewrites itself for rotation: the physics is one calculus
 worn twice.
 
@@ -46656,21 +46656,21 @@ reaction wheel since.
 ## 1. Rotational Kinematics: The Same Calculus, Worn Twice
 
 A rigid body turning about a fixed axis needs one coordinate: the
-angle $\\theta(t)$. Define $\\omega = d\\theta/dt$ (radians per
-second) and $\\alpha = d\\omega/dt$, and the whole linear machinery
+angle $\theta(t)$. Define $\omega = d\theta/dt$ (radians per
+second) and $\alpha = d\omega/dt$, and the whole linear machinery
 rewrites:
 
 $$
-\\omega = \\omega_0 + \\alpha t, \\qquad \\theta = \\omega_0 t +
-\\tfrac{1}{2}\\alpha t^2, \\qquad \\omega^2 = \\omega_0^2 + 2\\alpha\\theta
+\omega = \omega_0 + \alpha t, \qquad \theta = \omega_0 t +
+\tfrac{1}{2}\alpha t^2, \qquad \omega^2 = \omega_0^2 + 2\alpha\theta
 $$
 
 the constant-acceleration equations with substitutions made. Each
 point of the body also carries ordinary linear quantities tied to the
-rotation: a point at radius $r$ moves with speed $v = \\omega r$ and
-tangential acceleration $a_t = \\alpha r$, plus the centripetal
-acceleration $\\omega^2 r$ of chapter B5. The radians matter: the
-relation $v = \\omega r$ is exact only because radian measure counts
+rotation: a point at radius $r$ moves with speed $v = \omega r$ and
+tangential acceleration $a_t = \alpha r$, plus the centripetal
+acceleration $\omega^2 r$ of chapter B5. The radians matter: the
+relation $v = \omega r$ is exact only because radian measure counts
 arc per radius directly, which is why physics computes angles in
 radians and converts to revolutions only for display.
 
@@ -46679,14 +46679,14 @@ radians and converts to revolutions only for display.
 For a point mass circling on a lever arm, angular momentum is
 
 $$
-L = m\\, r_\\perp\\, v
+L = m\, r_\perp\, v
 $$
 
-with $r_\\perp$ the perpendicular distance from the axis to the line
+with $r_\perp$ the perpendicular distance from the axis to the line
 of motion. The conservation statement: **if no net torque acts,
 $L$ cannot change**. It explains, in one sentence each, the skater
 (pulling arms in shrinks the body's effective radius and moment of
-inertia, so $\\omega$ must rise to keep $L = I\\omega$ fixed), the
+inertia, so $\omega$ must rise to keep $L = I\omega$ fixed), the
 cartwheel's stability (a spinning body resists reorientation because
 changing $L$ needs torque), and Kepler's second law: gravity points
 along the line to the Sun, supplying no torque about it, so each
@@ -46694,7 +46694,7 @@ planet sweeps area at a constant rate, moving faster when close and
 slower when far, exactly as Kepler measured in 1609.
 
 **Ponder (attempt the energy audit).** A skater spins with arms out at
-$0.5\\,\\text{rev/s}$ and pulls them in, cutting the moment of inertia
+$0.5\,\text{rev/s}$ and pulls them in, cutting the moment of inertia
 to a quarter. Attempt the conservation bookkeeping: what is the new
 spin rate, and where did the extra rotational energy come from? Nothing
 in the conservation law supplies energy.
@@ -46703,7 +46703,7 @@ in the conservation law supplies energy.
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-$L = I\\omega$ fixed: $I \\to I/4$ forces $\\omega \\to 4\\omega$, so
+$L = I\omega$ fixed: $I \to I/4$ forces $\omega \to 4\omega$, so
 the spin quadruples. But $K = L^2/(2I)$: with $L$ fixed and $I$ down
 to a quarter, the kinetic energy *quadruples*. The energy came from
 the skater's muscles, which did real work hauling mass inward against
@@ -46726,8 +46726,8 @@ $dt$, and what does its constancy assert?
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-The little triangle swept has base $v\\,dt$ and height $r$ (the
-perpendicular distance to the Sun): area $= \\tfrac{1}{2} r v\\,dt$,
+The little triangle swept has base $v\,dt$ and height $r$ (the
+perpendicular distance to the Sun): area $= \tfrac{1}{2} r v\,dt$,
 so the sweep rate is $r v/2$, which is exactly $L/(2m)$: angular
 momentum wearing Kepler's clothes. Its constancy asserts zero torque
 about the Sun, which gravity at that distance cannot supply: central
@@ -46740,16 +46740,16 @@ by Newton's gravity eighty years later.
 
 :::note[Quick check]
 
-1. Convert $120\\,\\text{rpm}$ to radians per second, and state why
-   radians are the native unit of $\\omega$.
-2. A wheel brakes from $30\\,\\text{rad/s}$ to rest with constant
-   $\\alpha = -6\\,\\text{rad/s}^2$. Compute the stopping time and the
+1. Convert $120\,\text{rpm}$ to radians per second, and state why
+   radians are the native unit of $\omega$.
+2. A wheel brakes from $30\,\text{rad/s}$ to rest with constant
+   $\alpha = -6\,\text{rad/s}^2$. Compute the stopping time and the
    angle swept.
-3. A record spins at $33\\,\\text{rpm}$ with radius $0.15\\,\\text{m}$.
-   Compute the speed of a point on its rim, via $v = \\omega r$.
-4. A skater at $I = 4.6\\,\\text{kg}\\,\\text{m}^2$ spins at
-   $0.5\\,\\text{rev/s}$ and pulls in to
-   $I = 1.0\\,\\text{kg}\\,\\text{m}^2$. Compute the new spin rate and
+3. A record spins at $33\,\text{rpm}$ with radius $0.15\,\text{m}$.
+   Compute the speed of a point on its rim, via $v = \omega r$.
+4. A skater at $I = 4.6\,\text{kg}\,\text{m}^2$ spins at
+   $0.5\,\text{rev/s}$ and pulls in to
+   $I = 1.0\,\text{kg}\,\text{m}^2$. Compute the new spin rate and
    the ratio of kinetic energies.
 5. Trap: "angular momentum is conserved, so a spinning body's angular
    velocity never changes." Decide the hidden assumption the trap
@@ -46759,8 +46759,8 @@ by Newton's gravity eighty years later.
 7. State the torque definition this chapter's conservation law points
    toward: what must be zero for $L$ to stay fixed, and what quantity
    changes $L$ at what rate?
-8. Synthesise with A5: angular momentum is $\\mathbf{r} \\times
-   \\mathbf{p}$, a cross product. Decide why the lever arm's
+8. Synthesise with A5: angular momentum is $\mathbf{r} \times
+   \mathbf{p}$, a cross product. Decide why the lever arm's
    perpendicular component is the one that counts, and what a push
    along the line to the axis cannot do.
 
@@ -46768,27 +46768,27 @@ by Newton's gravity eighty years later.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $120 \\times 2\\pi/60 \\approx 12.6\\,\\text{rad/s}$. Radians
-are native because $\\theta$ in radians makes $v = \\omega r$ exact:
+**1.** $120 \times 2\pi/60 \approx 12.6\,\text{rad/s}$. Radians
+are native because $\theta$ in radians makes $v = \omega r$ exact:
 the arc is radius times angle, by definition of radian. **2.**
-$t = 30/6 = 5\\,\\text{s}$; $\\theta = \\tfrac{1}{2} \\times 6 \\times
-25 = 75\\,\\text{rad}$, about twelve revolutions. **3.** $\\omega =
-33 \\times 2\\pi/60 \\approx 3.46\\,\\text{rad/s}$; $v = \\omega r
-\\approx 0.52\\,\\text{m/s}$. **4.** $L$ fixed gives $\\omega_2 =
-\\omega_1 (I_1/I_2) = 0.5 \\times 4.6 = 2.3\\,\\text{rev/s}$; kinetic
+$t = 30/6 = 5\,\text{s}$; $\theta = \tfrac{1}{2} \times 6 \times
+25 = 75\,\text{rad}$, about twelve revolutions. **3.** $\omega =
+33 \times 2\pi/60 \approx 3.46\,\text{rad/s}$; $v = \omega r
+\approx 0.52\,\text{m/s}$. **4.** $L$ fixed gives $\omega_2 =
+\omega_1 (I_1/I_2) = 0.5 \times 4.6 = 2.3\,\text{rev/s}$; kinetic
 energy scales as $I_1/I_2 = 4.6$ times: the muscles' invoice, per the
 ponder. **5.** The hidden assumption is $I$ constant: conservation
-fixes $L = I\\omega$, and if the body redistributes mass relative to
-the axis, $\\omega$ must change in inverse proportion. **6.** Angular
+fixes $L = I\omega$, and if the body redistributes mass relative to
+the axis, $\omega$ must change in inverse proportion. **6.** Angular
 momentum about the Sun is conserved: gravity is central, supplying no
 torque, so the sweep rate $L/2m$ cannot vary. What gravity cannot
 supply: a push perpendicular to the Sun-planet line, the only thing
-that would torque the orbit. **7.** Torque $\\tau = r_\\perp F$, the
-lever-arm-weighted force; $\\tau = dL/dt$, so zero net torque holds
+that would torque the orbit. **7.** Torque $\tau = r_\perp F$, the
+lever-arm-weighted force; $\tau = dL/dt$, so zero net torque holds
 $L$ fixed, and torque changes angular momentum at its own rate, the
 rotational twin of $F = dp/dt$. **8.** The cross product weights the
 momentum by the perpendicular lever arm: motion along the line to the
-axis has $r_\\perp = 0$ and contributes no angular momentum. A push
+axis has $r_\perp = 0$ and contributes no angular momentum. A push
 along that line, a central push, can change the orbit's size and
 speed but never its angular momentum: the audit that powers Kepler's
 law.
@@ -46800,33 +46800,33 @@ law.
 
 ## Worked Example: The Classroom Chair Spin
 
-**Problem.** A student on a frictionless stool holds two $2\\,
-\\text{kg}$ dumbbells at $0.8\\,\\text{m}$ from the axis, spinning at
-$1\\,\\text{rev/s}$. Approximating the dumbbells as point masses
-(spinning student alone: $I_\\text{body} = 3\\,\\text{kg}\\,
-\\text{m}^2$), compute the total $I$, the spin rate after extending
-nothing but pulling the dumbbells in to $0.2\\,\\text{m}$, and the
+**Problem.** A student on a frictionless stool holds two $2\,
+\text{kg}$ dumbbells at $0.8\,\text{m}$ from the axis, spinning at
+$1\,\text{rev/s}$. Approximating the dumbbells as point masses
+(spinning student alone: $I_\text{body} = 3\,\text{kg}\,
+\text{m}^2$), compute the total $I$, the spin rate after extending
+nothing but pulling the dumbbells in to $0.2\,\text{m}$, and the
 work done.
 
-**Solution.** Before: $I = 3 + 2 \\times 2 \\times 0.8^2 = 3 +
-2.56 = 5.56\\,\\text{kg}\\,\\text{m}^2$; $L = I\\omega = 5.56 \\times
-2\\pi \\approx 34.9\\,\\text{kg}\\,\\text{m}^2/\\text{s}$. After:
-$I' = 3 + 2 \\times 2 \\times 0.2^2 = 3.16$, so $\\omega' = L/I'
-\\approx 11.0\\,\\text{rad/s} \\approx 1.76\\,\\text{rev/s}$. Kinetic
-energy before $\\tfrac{1}{2}I\\omega^2 \\approx 108\\,\\text{J}$,
-after $\\approx 191\\,\\text{J}$: the $83\\,\\text{J}$ difference is
+**Solution.** Before: $I = 3 + 2 \times 2 \times 0.8^2 = 3 +
+2.56 = 5.56\,\text{kg}\,\text{m}^2$; $L = I\omega = 5.56 \times
+2\pi \approx 34.9\,\text{kg}\,\text{m}^2/\text{s}$. After:
+$I' = 3 + 2 \times 2 \times 0.2^2 = 3.16$, so $\omega' = L/I'
+\approx 11.0\,\text{rad/s} \approx 1.76\,\text{rev/s}$. Kinetic
+energy before $\tfrac{1}{2}I\omega^2 \approx 108\,\text{J}$,
+after $\approx 191\,\text{J}$: the $83\,\text{J}$ difference is
 the student's arms doing work against the centrifugal pull, the same
-invoice the ponder audited. $\\blacksquare$
+invoice the ponder audited. $\blacksquare$
 
 ## Common Pitfalls
 
-- **Degrees instead of radians.** The identities $v = \\omega r$ and
-  $a_t = \\alpha r$ are exact in radians only; degree-mode calculators
+- **Degrees instead of radians.** The identities $v = \omega r$ and
+  $a_t = \alpha r$ are exact in radians only; degree-mode calculators
   silently corrupt every rotational formula.
-- **Confusing angular momentum with angular velocity.** $L = I\\omega$:
+- **Confusing angular momentum with angular velocity.** $L = I\omega$:
   conservation protects the product, and a changing $I$ makes
-  $\\omega$ the adjusting variable, not the conserved one.
-- **Forgetting the perpendicular lever arm.** $L = m r_\\perp v$: a
+  $\omega$ the adjusting variable, not the conserved one.
+- **Forgetting the perpendicular lever arm.** $L = m r_\perp v$: a
   body moving straight toward the axis has speed but no angular
   momentum about it, the case that powers Kepler's law.
 - **Expecting conservation to supply energy.** $L$ conservation
@@ -46872,14 +46872,14 @@ point? Failure to answer is the signal to read closely.
 belief is that a body's response to a push is decided by how *much*
 matter it holds. Rotation breaks this: a hoop and a solid disc of
 identical mass and radius respond to the same torque with different
-accelerations, because the moment of inertia, $I = \\sum m r^2$, is a
+accelerations, because the moment of inertia, $I = \sum m r^2$, is a
 biography of where every piece of mass sits relative to the axis, not
 a count of how much there is. Mass at the rim resists rotation more
 than mass at the centre, with no new force law involved, and once
 bodies *roll*, the link between spin and travel constrains the race so
 thoroughly that the finish order is fixed by shape alone.
 
-**The One-Line Reveal.** $I = \\sum m r^2$ weights every piece of mass
+**The One-Line Reveal.** $I = \sum m r^2$ weights every piece of mass
 by the square of its distance from the axis: move mass outward and you
 buy rotational sluggishness quadratically, and the rolling race is the
 experiment that reads the shopping list aloud.
@@ -46892,7 +46892,7 @@ are the parallel-axis idea before the notation. The rolling
 complication bit the founding experiment itself: Galileo's inclined-
 plane timing (1638) used rolling balls, whose rotation quietly absorbs
 a share of the energy, so his measured acceleration was systematically
-below free fall's $g\\sin\\theta$; the correction awaited the moment
+below free fall's $g\sin\theta$; the correction awaited the moment
 of inertia's formalisation by Euler and Steiner (the parallel-axis
 theorem, published by Jacob Steiner in 1826). The race itself, hoop
 against disc against sphere, became the classic demonstration: same
@@ -46901,47 +46901,47 @@ ramp, same mass, same radius, same finish order every time.
 ## 1. The Moment of Inertia: A Biography of the Mass
 
 $$
-I = \\sum_i m_i r_i^2
+I = \sum_i m_i r_i^2
 $$
 
 weights each piece of mass by the square of its distance from the
 axis. The standard shapes, about their symmetry axes: hoop
-$mr^2$ (all mass at the rim, maximal), solid disc $\\tfrac{1}{2}mr^2$,
-solid sphere $\\tfrac{2}{5}mr^2$ (mass concentrated inward). The
+$mr^2$ (all mass at the rim, maximal), solid disc $\tfrac{1}{2}mr^2$,
+solid sphere $\tfrac{2}{5}mr^2$ (mass concentrated inward). The
 **parallel-axis theorem** moves the axis:
 
 $$
-I = I_\\text{cm} + Md^2
+I = I_\text{cm} + Md^2
 $$
 
 rotation about a displaced axis costs the centre-of-mass value plus the
 whole mass at the displacement's square. A doorknob's placement is the
-theorem made domestic: force at the far edge maximises $r_\\perp$, and
-torque $\\tau = r_\\perp F$ does the turning, which is also why long
+theorem made domestic: force at the far edge maximises $r_\perp$, and
+torque $\tau = r_\perp F$ does the turning, which is also why long
 spanners loosen stubborn bolts without more muscle.
 
 ## 2. Rolling: Translation and Rotation, Locked
 
 A rolling body is doing both jobs at once, and the contact constraint
-locks them: rolling without slipping means $v = \\omega R$ at every
+locks them: rolling without slipping means $v = \omega R$ at every
 instant. The energy splits:
 
 $$
-K = \\tfrac{1}{2}Mv^2 + \\tfrac{1}{2}I\\omega^2 = \\tfrac{1}{2}Mv^2\\left(1 + \\frac{I}{MR^2}\\right)
+K = \tfrac{1}{2}Mv^2 + \tfrac{1}{2}I\omega^2 = \tfrac{1}{2}Mv^2\left(1 + \frac{I}{MR^2}\right)
 $$
 
-with the rotational share fixed by shape alone: hoop $\\tfrac{1}{2}$,
-disc $\\tfrac{1}{3}$, sphere $\\tfrac{2}{7}$ of the total. Rolling
+with the rotational share fixed by shape alone: hoop $\tfrac{1}{2}$,
+disc $\tfrac{1}{3}$, sphere $\tfrac{2}{7}$ of the total. Rolling
 down an incline, gravity's drop must buy both shares, and the
 acceleration comes out
 
 $$
-a = \\frac{g\\sin\\theta}{1 + I/(MR^2)}
+a = \frac{g\sin\theta}{1 + I/(MR^2)}
 $$
 
 so the sphere (smallest rotational share) wins, the disc trails it,
-and the hoop loses every race: $5/7$, $\\tfrac{2}{3}$, $\\tfrac{1}{2}$
-of $g\\sin\\theta$ respectively. Mass and radius cancel entirely:
+and the hoop loses every race: $5/7$, $\tfrac{2}{3}$, $\tfrac{1}{2}$
+of $g\sin\theta$ respectively. Mass and radius cancel entirely:
 only the *distribution* races.
 
 **Ponder (attempt the race).** Before computing anything, attempt to
@@ -46973,9 +46973,9 @@ why a rolling wheel is so hard to stop.
 
 Rolling without slipping makes the contact point momentarily at rest
 against the ground: zero speed, zero work by static friction
-($W = \\mathbf{F} \\cdot \\mathbf{d}$ and the contact point's
+($W = \mathbf{F} \cdot \mathbf{d}$ and the contact point's
 displacement is momentarily nil). Friction supplies the torque that
-keeps $\\omega$ matched to $v$, but it steals no energy, which is why
+keeps $\omega$ matched to $v$, but it steals no energy, which is why
 rolling beats sliding a thousandfold and why ball bearings changed
 civilisation: slide, and friction bills you; roll, and the contact
 point stands still.
@@ -46985,59 +46985,59 @@ point stands still.
 
 :::note[Quick check]
 
-1. Compute $I$ for two $3\\,\\text{kg}$ masses on a rod, $0.5\\,
-   \\text{m}$ each side of the axis, and compare with the same masses
-   at $0.25\\,\\text{m}$: state the scaling the comparison exhibits.
-2. Use the parallel-axis theorem: a disc ($I_\\text{cm} =
-   \\tfrac{1}{2}MR^2$, $M = 4\\,\\text{kg}$, $R = 0.2\\,\\text{m}$)
+1. Compute $I$ for two $3\,\text{kg}$ masses on a rod, $0.5\,
+   \text{m}$ each side of the axis, and compare with the same masses
+   at $0.25\,\text{m}$: state the scaling the comparison exhibits.
+2. Use the parallel-axis theorem: a disc ($I_\text{cm} =
+   \tfrac{1}{2}MR^2$, $M = 4\,\text{kg}$, $R = 0.2\,\text{m}$)
    pivoted about a point on its rim. Compute $I$.
 3. Order the accelerations of a hoop, solid disc, and solid sphere
    rolling down the same incline, and give each as a fraction of
-   $g\\sin\\theta$.
-4. State the rolling constraint and use it to eliminate $\\omega$ from
-   $K = \\tfrac{1}{2}Mv^2 + \\tfrac{1}{2}I\\omega^2$ for a sphere
-   ($I = \\tfrac{2}{5}MR^2$), giving $K$ in terms of $v$ alone.
+   $g\sin\theta$.
+4. State the rolling constraint and use it to eliminate $\omega$ from
+   $K = \tfrac{1}{2}Mv^2 + \tfrac{1}{2}I\omega^2$ for a sphere
+   ($I = \tfrac{2}{5}MR^2$), giving $K$ in terms of $v$ alone.
 5. Trap: "a hoop and a disc of equal mass and radius reach the bottom
    together, since gravity pulls equally." Decide what the trap
    drops.
-6. Torque application: the same $50\\,\\text{N}$ push applied at the
+6. Torque application: the same $50\,\text{N}$ push applied at the
    rim versus at half-radius of a wheel. Decide the torque ratio, and
    connect to the doorknob.
 7. Decide why static friction at a rolling contact point does no work,
    and what it does instead.
 8. Synthesise with A2: a flywheel stores energy in its spin, and the
-   rim carries most of it. Decide, by $I = \\sum mr^2$ and $K = L^2
+   rim carries most of it. Decide, by $I = \sum mr^2$ and $K = L^2
    /2I$, why rim-heavy flywheels are the storage champions.
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $I = 2 \\times 3 \\times 0.5^2 = 1.5\\,\\text{kg}\\,
-\\text{m}^2$ versus $0.375\\,\\text{kg}\\,\\text{m}^2$: halving the
+**1.** $I = 2 \times 3 \times 0.5^2 = 1.5\,\text{kg}\,
+\text{m}^2$ versus $0.375\,\text{kg}\,\text{m}^2$: halving the
 distance quarters the inertia, the $r^2$ scaling in one comparison.
-**2.** $I = \\tfrac{1}{2} \\times 4 \\times 0.04 + 4 \\times 0.04 =
-0.08 + 0.16 = 0.24\\,\\text{kg}\\,\\text{m}^2$: centre-of-mass value
+**2.** $I = \tfrac{1}{2} \times 4 \times 0.04 + 4 \times 0.04 =
+0.08 + 0.16 = 0.24\,\text{kg}\,\text{m}^2$: centre-of-mass value
 plus whole mass at the displacement squared. **3.** Sphere
-$\\tfrac{5}{7}g\\sin\\theta \\approx 0.71$, disc
-$\\tfrac{2}{3}g\\sin\\theta \\approx 0.67$, hoop
-$\\tfrac{1}{2}g\\sin\\theta = 0.5$: sphere, disc, hoop, every race,
-every ramp. **4.** $v = \\omega R$ gives $\\omega = v/R$, so
-$K = \\tfrac{1}{2}Mv^2 + \\tfrac{1}{2}\\tfrac{2}{5}MR^2 (v^2/R^2)
-= \\tfrac{1}{2}Mv^2(1 + \\tfrac{2}{5}) = \\tfrac{7}{10}Mv^2$: the
+$\tfrac{5}{7}g\sin\theta \approx 0.71$, disc
+$\tfrac{2}{3}g\sin\theta \approx 0.67$, hoop
+$\tfrac{1}{2}g\sin\theta = 0.5$: sphere, disc, hoop, every race,
+every ramp. **4.** $v = \omega R$ gives $\omega = v/R$, so
+$K = \tfrac{1}{2}Mv^2 + \tfrac{1}{2}\tfrac{2}{5}MR^2 (v^2/R^2)
+= \tfrac{1}{2}Mv^2(1 + \tfrac{2}{5}) = \tfrac{7}{10}Mv^2$: the
 rotational share, $2/7$, is shape's invoice on speed. **5.** The trap
 drops the distribution: gravity pulls equally but rolling splits the
 energy between travel and spin, and the split is set by
 $I/(MR^2)$, which the hoop's rim-heavy biography makes $1$ against the
 disc's $1/2$. Equal gravity, unequal tax, different arrivals.
-**6.** Rim: $\\tau = R \\times 50$; half-radius: half that. Torque
+**6.** Rim: $\tau = R \times 50$; half-radius: half that. Torque
 scales with the perpendicular lever arm, so the doorknob sits far
 from the hinge for the same reason long spanners work. **7.** The
 contact point is momentarily at rest, so static friction's
 displacement there is zero and its work is zero: what it does instead
-is supply the torque that keeps $\\omega = v/R$ honest, free of
+is supply the torque that keeps $\omega = v/R$ honest, free of
 charge. **8.** Energy at fixed spin rate scales with $I$, and rim
-mass maximises $\\sum mr^2$ for a given mass: a rim-heavy flywheel
+mass maximises $\sum mr^2$ for a given mass: a rim-heavy flywheel
 holds the most joules per kilogram, which is why storage flywheels
 are rings on light spokes, not solid discs.
 
@@ -47049,31 +47049,31 @@ are rings on light spokes, not solid discs.
 ## Worked Example: The Race Timed
 
 **Problem.** A solid sphere and a hoop roll without slipping down a
-$30^\\circ$ incline for $1.0\\,\\text{m}$ from rest. Compute each
+$30^\circ$ incline for $1.0\,\text{m}$ from rest. Compute each
 finish time and the margin.
 
-**Solution.** Sphere: $a = \\tfrac{5}{7}g\\sin\\theta = \\tfrac{5}{7}
-\\times 4.905 \\approx 3.50\\,\\text{m/s}^2$, so
-$t = \\sqrt{2d/a} = \\sqrt{2/3.50} \\approx 0.76\\,\\text{s}$.
-Hoop: $a = \\tfrac{1}{2}g\\sin\\theta \\approx 2.45\\,\\text{m/s}^2$,
-$t = \\sqrt{2/2.45} \\approx 0.90\\,\\text{s}$. Margin:
-$0.14\\,\\text{s}$ over one metre, and the margin grows with ramp
+**Solution.** Sphere: $a = \tfrac{5}{7}g\sin\theta = \tfrac{5}{7}
+\times 4.905 \approx 3.50\,\text{m/s}^2$, so
+$t = \sqrt{2d/a} = \sqrt{2/3.50} \approx 0.76\,\text{s}$.
+Hoop: $a = \tfrac{1}{2}g\sin\theta \approx 2.45\,\text{m/s}^2$,
+$t = \sqrt{2/2.45} \approx 0.90\,\text{s}$. Margin:
+$0.14\,\text{s}$ over one metre, and the margin grows with ramp
 length because the accelerations differ constantly. The sphere wins
 by its biography: $2/5$ against $1$, the mass placed where the axis
-can least slow it. $\\blacksquare$
+can least slow it. $\blacksquare$
 
 ## Common Pitfalls
 
 - **Treating $I$ as a material property.** Mass and material set it
   partly; the geometry of placement sets it mostly: the rim-heavy hoop
-  and the inward-heavy sphere differ by $2.5\\times$ at equal mass and
+  and the inward-heavy sphere differ by $2.5\times$ at equal mass and
   radius.
 - **Adding a friction force to a freely rolling body's drive.** On a
   friction-free ramp the rolling still happens: gravity's torque about
   the contact point spins the body, and static friction's work stays
   zero.
-- **Using $\\tau = rF$ without the perpendicular arm.** The lever arm
-  is $r_\\perp = r\\sin\\theta$ to the force's line: pushing along the
+- **Using $\tau = rF$ without the perpendicular arm.** The lever arm
+  is $r_\perp = r\sin\theta$ to the force's line: pushing along the
   spoke turns nothing.
 - **Assuming rolling friction is kinetic friction.** Rolling's contact
   point is momentarily at rest: the resistance is deformation and
@@ -47083,12 +47083,12 @@ can least slow it. $\\blacksquare$
 ## Cross-References
 
 - **[B6: Rotational Kinematics](/course/b6-rotational-kinematics/)**:
-  the $\\theta$-$\\omega$-$\\alpha$ language this chapter loads with
+  the $\theta$-$\omega$-$\alpha$ language this chapter loads with
   real inertia.
 - **[B4: Friction](/course/b4-friction/)**: the contact mechanism, and
   why rolling's friction is a different beast.
 - **[B2: Newton's Three Laws](/course/b2-newtons-three-laws/)**: the
-  second law, rewritten as $\\tau = I\\alpha$.
+  second law, rewritten as $\tau = I\alpha$.
 - **[The Course Map](/hub/)**: Stage B's completion point, and Stage C
   next.
 
