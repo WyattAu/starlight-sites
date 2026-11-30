@@ -675,3 +675,28 @@ delimiters and prose damage but not rendered-math validity. A
 katex-error scan of the built site (or a grep for \\ followed by a
 non-space character in course pages) would have caught this class at
 authoring time. Queued as a gate-tools candidate.
+
+## RETROFIT BATCH 5 (2026-12-01)
+
+Two more to full v1.2 compliance (11 of 146):
+- 2-thermal-physics/3_the-grand-canonical-ensemble.md (s15 -> clean):
+  the occupancy coin-flip opener (bound site at beta(mu - eps) = 0),
+  the conservation-violation trap (the mistake is treating exchange as
+  a violation; mu N is the chemical work ledger), the Langmuir isotherm
+  derived from site occupancy, and the helium degeneracy parameter
+  n lambda^3 = 1e-5 computed.
+- 2-thermal-physics/20_thermodynamics-of-information-processing.md
+  (s15 -> clean): stems transformed to deliverable verbs, tags added,
+  nudge layer on the demon trap and the hardest compute, demon answer
+  carries the Szilard-Bennett cancellation in trap vocabulary.
+
+The thermal track's single-block ladder list is now fully v1.2: all
+remaining single-block retrofits are done. Remaining non-compliant
+ladders are the multi-block math core-course files (per-section
+retrofits, one file per session) and the long tail of the physics
+reference tracks.
+
+NEXT: math 17-core-course multi-block files (stage-b-counting,
+2b-completeness, h5-quotient, stage-l), each budgeted a full session;
+then the physics reference tracks' ladders (1-classical-mechanics
+remaining, 2-thermal remaining multi-block, 5-quantum, 7-cosmology).
