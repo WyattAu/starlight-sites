@@ -218,22 +218,97 @@ The second law is the deepest and most subtle. It says that heat flows spontaneo
 }
 </script>
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. State the zeroth law, and what it makes measurable.
-2. Write the first law for dU, naming the sign conventions.
-3. State the second law in the entropy form for an isolated system.
-4. State the third law, and one consequence for heat capacities.
-5. Write the Helmholtz free energy and its differential.
-6. Derive one Maxwell relation from F = U - TS.
-7. Name the scientist who founded the subject before heat was known to be energy.
-8. State Carnot's efficiency bound for an engine between hot and cold reservoirs.
+1. (E) A gas absorbs $500\,\text{J}$ of heat and does $200\,\text{J}$ of work expanding. Compute $\Delta U$. Then the same gas is compressed adiabatically by $200\,\text{J}$ of work. Compute $\Delta U$ again, naming the sign convention each time.
+2. (E) A $2\,\text{kg}$ aluminium block ($c = 900\,\text{J/(kg K)}$) at $400\,\text{K}$ touches a $1\,\text{kg}$ copper block ($c = 385\,\text{J/(kg K)}$) at $300\,\text{K}$ in an ideal calorimeter. Compute the final temperature, and state why a thermometer equilibrated with the pair is guaranteed to read it.
+3. (M) A Carnot engine absorbs $500\,\text{J}$ per cycle from a $600\,\text{K}$ reservoir and rejects to $300\,\text{K}$. Compute the efficiency, the work, and the rejected heat, and verify that the engine's entropy ledger balances to zero.
+4. (M) Heat capacities vanish at low temperature (Debye: $C_V = aT^3$ near $0\,\text{K}$). Use the third law's integral $S(T_0) = \int_0^{T_0} C_V\,dT/T$ to explain why absolute zero is unattainable, and compute how much entropy must be removed cooling a $1\,\text{mg}$ sample with $a = 1\,\text{mJ/K}^4$ from $1\,\text{K}$ toward $0.1\,\text{K}$.
+5. (H) Trap: an ideal gas expands isothermally into vacuum (free expansion, doubling its volume). A student argues: "$\Delta T = 0$ and $\Delta U = 0$, so no heat flowed and $\Delta S = 0$." Find the error, and compute the true entropy change for one mole.
+6. (M) Derive the Maxwell relation $\left(\partial S/\partial V\right)_T = \left(\partial P/\partial T\right)_V$ from $F = U - TS$, then evaluate the left side for one mole of ideal gas and confirm it against $nR\ln(V_2/V_1)$ for a doubling.
+7. (M) Which thermodynamic potential is natural for $(S, V)$ variables and which for $(T, V)$? Compute $\Delta F$ for one mole of ideal gas doubling its volume isothermally at $300\,\text{K}$, and interpret its sign as extractable work.
+8. (H) An inventor claims an engine between $600\,\text{K}$ and $300\,\text{K}$ produces $300\,\text{J}$ of work per $500\,\text{J}$ absorbed. Audit the claim with the entropy ledger, compute the entropy that would have to be destroyed, and conclude via Carnot.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: entropy is a state function, so its change between two states is
+computed along a *reversible* path connecting them; the free expansion's
+actual path is not that path.
+
+Slot 8: write the entropy ledger per cycle, rejected over source plus
+absorbed over sink, and watch its sign.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Two systems in thermal equilibrium with a third are in equilibrium with each other: temperature exists. **2.** dU = T dS - P dV: heat added minus work done. **3.** dS >= 0 for an isolated system: entropy never decreases. **4.** S approaches a constant as T approaches zero; heat capacities vanish there. **5.** F := U - TS; dF = -S dT - P dV. **6.** Commuting mixed partials of F give (partial S / partial V)_T = (partial P / partial T)_V. **7.** Sadi Carnot, 1824: the Reflexions founded thermodynamics before heat was known to be energy. **8.** eta = 1 - T_c / T_h: no engine between those reservoirs does better.
+**1.** Absorbing $500\,\text{J}$ and doing $200\,\text{J}$: $\Delta U = Q - W
+= 500 - 200 = +300\,\text{J}$. Adiabatic compression: $Q = 0$ and work done
+*on* the gas means $W = -200\,\text{J}$ in the convention where $W$ is work
+done by the gas, so $\Delta U = +200\,\text{J}$; either way the internal
+energy rises, and the sign convention is the whole bookkeeping.
+
+**2.** Energy balance: $T_f = \frac{1800 \times 400 + 385 \times
+300}{1800 + 385} \approx \frac{835{,}500}{2185} \approx
+382\,\text{K}$,
+pulled toward the aluminium by its larger heat capacity. A third
+thermometer reading $T_f$ is licensed by the zeroth law: equilibrium is
+transitive, so anything equilibrated with the pair reads the same
+temperature.
+
+**3.** $\eta_\text{Carnot} = 1 - T_c/T_h = 1 - 300/600 = 0.5$, so $W =
+250\,\text{J}$ and $Q_c = 250\,\text{J}$. Ledger: $250/300 - 500/600 =
+0.833 - 0.833 = 0$ exactly, the reversible engine's defining balance
+(the engine that exactly meets Carnot neither creates nor destroys
+entropy).
+
+**4.** $S(T_0) = \int_0^{T_0} aT^2\,dT = aT_0^3/3$, finite and
+temperature-independent at $T_0 \to 0$: the third law's constant floor.
+Removing the entropy from $1\,\text{K}$ to $0.1\,\text{K}$ costs
+$\Delta S = a(T_1^3 - T_2^3)/3 \approx 3.3\times10^{-4}\,\text{J/K}$ for
+the sample; each halving of temperature removes $7/24\,aT^3$, so the
+entropy supply shrinks faster than the demand: reaching $0\,\text{K}$
+would require an infinite sequence of such stages (the unattainability
+reading of Nernst's theorem).
+
+**5.** The error: $\Delta S$ is computed along a *reversible* path
+between the states, not along the actual free expansion, which is
+irreversible and involves no heat exchange at all. Along a reversible
+isothermal path at $T$: $\Delta S = nR\ln(V_2/V_1) = R\ln 2 \approx
+5.8\,\text{J/(mol K)} > 0$, even though $\delta Q_\text{actual} = 0$. The
+trap is the reversible-path requirement of $\Delta S = \int \delta
+Q_\text{rev}/T$: free expansion's entropy rise is M1's multiplicity
+jump made visible, not a heat flow.
+
+**6.** With $F = U - TS$: $dF = -S\,dT - P\,dV$, so commuting mixed
+partials give $\left(\partial S/\partial V\right)_T = \left(\partial
+P/\partial T\right)_V$. For an ideal gas $P = nRT/V$:
+$\left(\partial P/\partial T\right)_V = nR/V$, so $\Delta S = \int_{V_1}^{V_2}
+nR\,dV/V = nR\ln 2$, matching slot 5's free-expansion answer through the
+potential rather than the path.
+
+**7.** Natural pairings: $U$ for $(S, V)$ (its differential is $T\,dS -
+P\,dV$) and $F$ for $(T, V)$ (differential $-S\,dT - P\,dV$).
+$\Delta F = \Delta U - T\Delta S - S\Delta T = -T\Delta S$ isothermally:
+$-nRT\ln 2 \approx -8.314 \times 300 \times 0.693 \approx -1.7\,\text{kJ}$
+per mole. Negative $\Delta F$ means up to $1.7\,\text{kJ}$ of work is
+extractable: the free energy is the work budget, and its sign is the
+spontaneity test.
+
+**8.** Claimed: $W = 300\,\text{J}$, so $Q_c = 200\,\text{J}$ rejected.
+Ledger per cycle: $\Delta S = 200/300 - 500/600 = 0.667 - 0.833 =
+-0.167\,\text{J/K} < 0$: the claim requires destroying $0.167\,\text{J/K}$
+of entropy every cycle, which no device can do (Kelvin's statement of the
+second law). The Carnot ceiling is $\eta = 1 - 300/600 = 0.5$, capping
+work at $250\,\text{J}$; the inventor is $50\,\text{J}$ past the law.
+The audit is two divisions, and it kills the patent.
 
 </div>
 </details>
