@@ -116,44 +116,108 @@ the normal condition of a space whose points were chosen carelessly.
 Completeness says: your space already contains the objects your
 Cauchy sequences describe.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. State the three metric axioms.
-2. State the Cauchy contract for a metric space, and say what the
-   metric replaced.
-3. Why does a Cauchy sequence in $\mathbb{R}^n$ converge coordinate
-   by coordinate?
-4. Where does closedness enter the proof that a closed subset of a
-   complete space is complete?
-5. Recite the sup-norm Cauchy contract for $\mathcal{C}[0, 1]$ in one
-   sentence, and name the Stage G theorem that closes the proof.
-6. Prove that $d(x, y) = |x - y|$ on $\mathbb{R}$ satisfies the
-   triangle inequality.
-7. A sequence converges. Prove it is Cauchy, and explain why the
-   converse needs completeness.
-8. Give the distance on $\mathbb{R}^n$ and verify symmetry.
+1. (E) Verify that $d(x, y) = |x - y|$ on $\mathbb{R}$ satisfies all three metric axioms, showing the triangle inequality step explicitly.
+2. (E) Give the sup-distance on $\mathbb{R}^n$ and verify symmetry, naming the axiom that any norm-derived metric satisfies automatically.
+3. (M) Prove that a convergent sequence is Cauchy in any metric space, and explain why the converse needs completeness.
+4. (M) Prove that a closed subset of a complete space is complete, locating exactly where closedness enters the argument.
+5. (H) Trap: "The sup-norm Cauchy contract on $\mathcal{C}[0, 1]$ says the functions converge pointwise, so the limit is the pointwise limit." Diagnose the conflation, and name the Stage G theorem that closes the completeness proof.
+6. (M) Prove that a Cauchy sequence is bounded, in any metric space.
+7. (M) Construct the empty rational intersection explicitly: nested rational intervals around $\sqrt{2}$ with diameters tending to zero, and show their intersection is empty in $\mathbb{Q}$.
+8. (H) Synthesis: derive the sup-norm Cauchy contract for $\mathcal{C}[0, 1]$, and show Stage G's theorem completes the proof that $\mathcal{C}[0, 1]$ is complete.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: sup-norm convergence is uniform convergence; a pointwise limit
+is a different object. Ask which one the sup-norm measures, and what
+Stage G says the uniform limit of continuous functions inherits.
+
+Slot 8: the sup-Cauchy condition says the functions eventually agree
+to $\varepsilon$ at *every* point at once; that agreement defines a
+candidate limit function, and Stage G's theorem certifies it stays in
+$\mathcal{C}[0, 1]$.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Nonnegativity with $d = 0$ iff equal; symmetry; the triangle
-inequality. **2.** For every $\varepsilon > 0$ there is $N$ with
-$d(x_k, x_j) < \varepsilon$ for $k, j \geq N$; the metric replaced
-the absolute value's measuring job. **3.** $|a_k^{(i)} - a_j^{(i)}|
-\leq d(a_k, a_j)$: each coordinate sequence is Cauchy in
-$\mathbb{R}$, hence converges; the vector of limits is the limit.
-**4.** Completeness of the ambient space hands over a limit point;
-closedness is what guarantees the limit actually lies in the subset.
-**5.** For every $\varepsilon$ there is $N$ with $\sup_t |f_k(t) -
-f_j(t)| < \varepsilon$ for $k, j \geq N$; Stage G's theorem that
-uniform limits of continuous functions are continuous closes it.
-**6.** $d(x, z) = |x - z| \leq |x - y| + |y - z| = d(x, y) + d(y, z)$ by the ordinary triangle inequality for absolute value. **7.** Given $\varepsilon$, convergence gives $N$ with $|a_k - L| < \varepsilon/2$ for $k \geq N$; then $|a_k - a_j| \leq |a_k - L| + |L - a_j| < \varepsilon$. The converse is exactly the completeness axiom: Cauchy need not converge in a holed space like $\mathbb{Q}$. **8.** $d(x, y) := \sqrt{\sum_i (x_i - y_i)^2}$; swapping $x$ and $y$ squares the same differences, so $d(x, y) = d(y, x)$.
+**1.** Symmetry: $|x - y| = |-(y - x)| = |y - x|$. Positivity: $|x -
+y| \geq 0$ with equality iff $x = y$. Triangle:
+$|x - z| = |(x - y) + (y - z)| \leq |x - y| + |y - z|$ by the real
+triangle inequality. All three from one inequality chain.
+
+**2.** $d(\mathbf{x}, \mathbf{y}) = \max_i |x_i - y_i|$ (the sup-norm
+distance). Symmetry is automatic for any norm-derived metric: norms
+satisfy $\|v\| = \|-v\|$ by definition, so $d(\mathbf{x}, \mathbf{y})
+= \|\mathbf{x} - \mathbf{y}\| = \|\mathbf{y} - \mathbf{x}\|$. The
+automatic axiom is symmetry.
+
+**3.** Convergent to $L$: given $\varepsilon$, pick $N$ with $d(x_n, L)
+< \varepsilon/2$ for $n > N$; then for $m, n > N$, $d(x_m, x_n) \leq
+d(x_m, L) + d(L, x_n) < \varepsilon$: Cauchy. The converse needs a
+limit to exist: a Cauchy sequence in $\mathbb{Q}$ like the nested
+intervals around $\sqrt{2}$ (slot 7) has no $\mathbb{Q}$-limit, so
+Cauchy-ness is exactly the statement that completeness is an extra
+axiom.
+
+**4.** The Cauchy sequence in the closed subset $F$ is also Cauchy in
+the complete ambient space $X$, so it converges to some $x \in X$;
+the limit's sequence lies in $F$, so $x$ is a limit point of $F$, and
+closedness pulls $x$ into $F$. Closedness enters at exactly the last
+step: without it, the limit escapes to the ambient complement (the
+rational intervals around $\sqrt{2}$ converge to an irrational point
+outside $\mathbb{Q}$).
+
+**5.** The conflation: sup-norm Cauchy means *uniform* convergence
+(all points agree to $\varepsilon$ simultaneously), not pointwise
+convergence, which fixes $N$ per point and is a weaker statement. The
+limit of a sup-Cauchy sequence of continuous functions is its uniform
+limit, and Stage G's theorem (the uniform limit of continuous
+functions is continuous) certifies the limit stays in
+$\mathcal{C}[0, 1]$: completeness. The error is reading a uniform
+statement as a pointwise one, the exact conflation that makes people
+think $\mathcal{C}[0, 1]$ has holes.
+
+**6.** Given $\varepsilon = 1$: there is $N$ with $d(x_m, x_n) < 1$
+for all $m, n > N$. The tail is bounded (within $1$ of $x_{N+1}$),
+and the finitely many earlier terms have a maximum distance from
+$x_{N+1}$: the whole sequence sits in a ball of radius that maximum
+plus $1$. Two steps: tails are Cauchy-bounded, finite sets are
+bounded.
+
+**7.** Let $I_k$ be rational intervals with $\sqrt{2}$ interior and
+diameters $2^{-k}$, endpoints rational by density. The sequence of
+left endpoints is Cauchy in $\mathbb{Q}$ (differences at most
+$2^{-k} \to 0$), and its intersection across all $k$ is empty in
+$\mathbb{Q}$: any rational $q$ in every interval would equal
+$\sqrt{2}$, contradicting $\sqrt{2}$'s irrationality (1B). The
+intervals shrink to a point the rationals do not contain: completeness
+is the axiom that forbids this hole.
+
+**8.** Sup-Cauchy: for all $\varepsilon$, there is $N$ with
+$\sup_t |f_m(t) - f_n(t)| < \varepsilon$ for $m, n > N$. The
+candidate: $f(t) = \lim_n f_n(t)$, which exists because at each fixed
+$t$ the values are Cauchy in $\mathbb{R}$, complete. Uniform
+convergence: the sup bound passes to the limit, so $f_n \to f$
+uniformly. Stage G's theorem: the uniform limit of continuous
+functions is continuous, so $f \in \mathcal{C}[0, 1]$. The proof that
+$\mathcal{C}[0, 1]$ is complete is three moves (pointwise Cauchy,
+uniform passage, Stage G), and the last move is the theorem that made
+the space worth studying. $\blacksquare$
 
 </div>
 </details>
 
 :::
+
 
 ## 2. Nested Intervals: Completeness Doing Visible Work
 
