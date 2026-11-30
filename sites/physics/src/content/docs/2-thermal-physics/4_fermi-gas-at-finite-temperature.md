@@ -169,22 +169,110 @@ $\blacksquare$
 - **White dwarf cooling:** Degenerate electron gas thermodynamics determines the heat capacity and cooling rate of white dwarfs, with $T_F \sim 10^8$ K.
 - **Heavy fermion systems:** Materials with strongly renormalised effective masses show an enhanced Sommerfeld coefficient $\gamma = C_V/T$, signalling strong correlations.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. State the Sommerfeld expansion's purpose.
-2. Give copper's Fermi energy order and compare with room-temperature kT.
-3. What fraction of the electron gas is thermally active at room temperature?
-4. Write the electronic heat capacity's leading low-T form.
-5. Why does the Pauli principle freeze most of the electron gas?
-6. State the chemical potential's temperature dependence at low T.
-7. Name the physicist whose 1927 expansion resolved the metals' heat-capacity puzzle.
-8. What is the Fermi temperature for copper, roughly?
+1. (E) Compute the Fermi energy and Fermi temperature for copper ($n = 8.5\times10^{28}\,\text{m}^{-3}$, one conduction electron per atom), and state how far room temperature ($300\,\text{K}$) sits below $T_F$.
+2. (E) Using the Sommerfeld picture, estimate the fraction of copper's conduction electrons that are thermally active at room temperature, and state what "active" means physically.
+3. (M) Derive the electronic heat capacity $C_V = \frac{\pi^2}{2} N k_B \frac{T}{T_F}$ from the active-shell picture: $N \frac{kT}{E_F}$ electrons within $kT$ of the surface, each carrying thermal energy of order $kT$.
+4. (M) Compute the chemical potential shift $\mu(T) - E_F \approx -\frac{\pi^2}{12}\frac{(kT)^2}{E_F}$ for copper at $300\,\text{K}$, in electron-volts, and state its sign.
+5. (H) Trap: "Only electrons within $kT$ of the Fermi surface can carry current, so a metal's conductivity should fall to zero as $T \to 0$." Diagnose the two conflations, and state what actually happens to copper's conductivity at low temperature.
+6. (M) Show that adding a term proportional to $(kT)^2 f''(E_F)$ is the universal structure of every Sommerfeld correction, and state why the expansion is an expansion in $T/T_F$.
+7. (M) Estimate the total thermal energy stored in copper's mobile electron tail at room temperature, per mole, using $C_V^e = \gamma T$ with the measured $\gamma = 0.70\,\text{mJ/(mol K}^2)$, and compare with the lattice's $3R \approx 25\,\text{J/(mol K)}$.
+8. (H) Sommerfeld's 1927 resolution of the metals heat-capacity puzzle: show the classical Drude prediction for the electronic heat capacity, compute the Pauli-corrected value for copper at room temperature, and state why the experiment vindicated the Fermi sea.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: conduction needs two things, carriers *and* places for them to
+scatter into; ask what happens to the scattering rate as the thermal
+vibration of the lattice freezes.
+
+Slot 8: Drude predicts $\tfrac{3}{2}R$ from his sea of classical
+electrons; the Pauli sea keeps only the fraction $T/T_F$ of that number
+thermally awake.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Correcting the electron gas's heat capacity: expansions in kT / E_F give temperature corrections to Fermi-surface quantities. **2.** About 7 eV against 0.026 eV: three hundred times larger. **3.** The fraction kT / E_F near the Fermi surface: about one part in three hundred. **4.** C_V is approximately gamma T with gamma proportional to n / E_F: linear in temperature. **5.** Filled states below block thermal kicks; only the shell within kT of the surface has empty targets. **6.** mu rises slightly with T, by corrections of order (kT)^2 / E_F: nearly constant at room temperature. **7.** Arnold Sommerfeld, 1927. **8.** E_F / k_B is about 80,000 K for copper: room temperature is deep freeze.
+**1.** $E_F = \frac{\hbar^2}{2m_e}(3\pi^2 n)^{2/3} \approx
+\frac{(1.055\times10^{-34})^2}{2(9.11\times10^{-31})}(3\pi \times
+8.5\times10^{28})^{2/3} \approx 7.0\,\text{eV}$, so $T_F = E_F/k_B
+\approx 8.1\times10^4\,\text{K}$. Room temperature sits at $T/T_F
+\approx 0.004$: copper's electron sea lives at $81{,}000\,\text{K}$ of
+degeneracy temperature, and every laboratory is a deep freeze.
+
+**2.** Active fraction $kT/E_F = 0.026/7.0 \approx 0.4\%$: only
+electrons within $kT$ of the Fermi surface have empty states within
+reach of a thermal kick, the rest are locked below by filled states.
+"Active" means: able to absorb a thermal quantum, which is the only
+way to contribute to heat capacity.
+
+**3.** The shell holds $N(kT/E_F)$ electrons, each carrying thermal
+energy of order $k_B T$ above the sea; differentiating against $T$
+gives $C_V \sim N k_B (kT/E_F) = \frac{\pi^2}{2}N k_B \frac{T}{T_F}$
+(with the $\pi^2/2$ from the Sommerfeld integral's curvature
+correction). The linear law is the derivation's signature: classical
+physics predicted a constant $\tfrac{3}{2}Nk_B$, which is why metals'
+heat capacities hid their electrons for a century.
+
+**4.** $\mu - E_F \approx -\frac{\pi^2}{12}\frac{(kT)^2}{E_F} =
+-\frac{\pi^2}{12}\frac{(0.026)^2}{7} \approx -7.6\times10^{-5}\,
+\text{eV} \approx -0.08\,\text{meV}$, negative and minuscule: the
+chemical potential *falls* with temperature because the sea's states
+are denser above $E_F$ than below, and the shift is a millionth of the
+Fermi energy, invisible next to the band structure.
+
+**5.** Two conflations. First, carriers are never the problem: the
+density $n$ of conduction electrons is fixed by the lattice, not by
+temperature; the $kT$ shell controls heat capacity, not the carrier
+count. Second, conductivity needs mobility too: as $T \to 0$, lattice
+vibration scattering dies faster than the shell shrinks, so copper's
+resistivity falls by orders of magnitude and then floors at a residual
+value set by impurities. The trap conflates thermal population (which
+shrinks) with transport (which improves); what the sentence should say
+is that the *electronic heat capacity* vanishes linearly, which is a
+different measurement entirely.
+
+**6.** The Sommerfeld expansion integrates any smooth $f(E)$ against
+the occupancy tail: $\int f \rho\,dE = \int_0^{E_F} f\rho\,dE +
+\frac{\pi^2}{6}(kT)^2(\rho f)'_{E_F} + O(T^4)$, and for the energy
+density the correction is $\frac{\pi^2}{6}(kT)^2 \rho(E_F)$: the first
+correction is universally quadratic in $T$ with the density of states'
+slope deciding the coefficient. It is an expansion in $T/T_F$ because
+$(kT)^2\rho'/\rho \sim (T/T_F)^2$: every metal sits deep in its own
+small parameter.
+
+**7.** Per mole: $C_V^e = \gamma T = 0.70\times10^{-3} \times 300
+\approx 0.21\,\text{J/(mol K)}$ against the lattice's
+$3R \approx 25\,\text{J/(mol K)}$: the electron tail is about one per
+cent of the room-temperature budget. Integrated to $300\,\text{K}$, the
+tail has stored $U^e = \gamma T^2/2 \approx 31\,\text{J/mol}$ against
+the lattice's thousands. The ratio inverts below a few kelvin, where
+the lattice's $T^3$ phonon law dies faster than the electron's linear
+$T$: at $1\,\text{K}$ the electrons *are* the heat capacity, which is
+why cryogenic calorimetry measured $\gamma$ first.
+
+**8.** Drude 1900: $N$ classical electrons per mole each contribute
+$\tfrac{3}{2}k_B$, predicting $C_V^e = \tfrac{3}{2}R \approx
+12.5\,\text{J/(mol K)}$ on top of the lattice's $3R$: metals should
+carry a fifty per cent heat-capacity premium, and they do not. Sommerfeld
+1927: the Pauli sea leaves only $\frac{T}{T_F}$ of the sea awake, so
+$C_V^e = \frac{\pi^2}{2}R\frac{T}{T_F}$, which for copper's $T_F
+\approx 8.1\times10^4\,\text{K}$ at $300\,\text{K}$ is $\frac{\pi^2}{2}
+\times \frac{300}{81000} R \approx 0.018R \approx 0.23\,\text{J/(mol
+K)}$: the prediction dropped by a factor of fifty and landed on the
+measurement ($\gamma T \approx 0.2\,\text{J/(mol K)}$). The vindication
+of the Fermi sea is a ratio: $T/T_F$, and the experiment that measured
+it quietly certified that metals are quantum objects.
+(Provenance: Sommerfeld's 1927 paper; Drude's 1900 model; the measured
+copper $\gamma$.)
 
 </div>
 </details>
