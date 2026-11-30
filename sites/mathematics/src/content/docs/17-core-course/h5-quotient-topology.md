@@ -77,33 +77,88 @@ torus $\mathbb{R}^2 / \mathbb{Z}^2$; glue nothing for the identity
 quotient. Each quotient set is easy; each *topology* is where care
 begins.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. Express the glued interval's point set as a quotient of
-   equivalence classes.
-2. Which singletons survive unglued?
-3. State the relation defining the torus from $\mathbb{R}^2$.
-4. Why is the quotient *set* the easy half of the construction?
-5. Give one gluing that produces the cylinder rather than the torus.
-6. How many points does the glued interval have in total?
-7. Give the relation whose quotient produces the circle from
-   $\mathbb{R}$.
-8. State what the glued interval has in common with
-   $\mathbb{R}/\mathbb{Z}$.
+1. (E) Describe every equivalence class of $[0, 1]/(0 \sim 1)$, and give the total count by category: how many singletons survive, and what does the glued class contain?
+2. (E) Exhibit a quotient of $\mathbb{R}$ whose result is the circle, and verify the gluing rule on the concrete pair $0.5 \sim 1.5$.
+3. (M) Construct the cylinder from the square by gluing exactly one pair of opposite edges: state the identification, and decide which edges stay free.
+4. (M) Prove that the quotient map $q$ is injective on the open interval $(0, 1)$ whenever no interior points are glued.
+5. (H) Trap: "the quotient *set* is the easy half, so the topology is just the open sets you would expect to inherit." Diagnose the error by constructing a subset of the glued interval whose inherited-looking openness fails.
+6. (M) Derive the descent criterion: which maps $f: [0, 1] \to Y$ descend to maps of the glued interval? Prove that $f$ descends if and only if $f(0) = f(1)$, and generalise to respecting the equivalence relation.
+7. (M) Read the torus's universal property: state the periodicity condition a continuous map $\mathbb{R}^2 \to Y$ must satisfy to descend to the torus, and give one non-trivial example.
+8. (H) Prove that the glued interval is homeomorphic to $\mathbb{R}/\mathbb{Z}$: construct the candidate homeomorphism between the quotient classes, and verify continuity in both directions using the universal property twice.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: a subset $U$ of the glued interval is open exactly when
+$q^{-1}(U)$ is open in $[0, 1]$; find a set containing the glued point
+$\{0, 1\}$ whose preimage contains a neighbourhood of $0$ but not of
+$1$.
+
+Slot 8: build the map on classes, then prove continuity of the
+induced map by factoring through the quotient's universal property in
+each direction.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $[0, 1] / (0 \sim 1)$: classes are $\{t\}$ for $0 < t < 1$
-and $\{0, 1\}$ once. **2.** Every singleton except $\{0\}$ and
-$\{1\}$. **3.** $(x, y) \sim (x + m, y + n)$ for integers $m, n$:
-the classes of $\mathbb{Z}^2$ acting on the plane. **4.** The set
-is Stage A's quotient construction; the new question is entirely
-topological: which subsets are open. **5.** Glue only one pair of a
-square's opposite sides: the square with its horizontal edges
-identified is a cylinder.
-**6.** Continuum many: one per $t \in (0, 1)$, plus the single class $\{0, 1\}$. **7.** $x \sim y$ when $x - y \in \mathbb{Z}$: integer translates name the same point. **8.** They are homeomorphic: sending the class of $t \in [0, 1]$ to the class of $t$ in $\mathbb{R}/\mathbb{Z}$ identifies both with the circle as a quotient of the line.
+**1.** Classes: $\{t\}$ for each $0 < t < 1$ (uncountably many
+singletons) and the single glued class $\{0, 1\}$. Verification: the
+relation $0 \sim 1$ glues exactly the endpoints, so every interior
+point is its own class.
+
+**2.** $x \sim y$ when $x - y \in \mathbb{Z}$: integer translates name
+the same point. Check: $1.5 - 0.5 = 1 \in \mathbb{Z}$, so $0.5$ and
+$1.5$ are the same circle point (they differ by one full turn).
+
+**3.** Glue the square's vertical edges: $(0, y) \sim (1, y)$ for all
+$y \in [0, 1]$, leaving the horizontal edges free. The result is the
+cylinder; gluing *both* pairs would instead give the torus.
+
+**4.** Suppose $q(x) = q(x')$ with $x, x' \in (0, 1)$. The only
+non-singleton class is $\{0, 1\}$, both endpoints, so $x = x'$: $q$
+is injective on the interior. Verification: the glued point is the
+unique double point, everything else is its own class.
+
+**5.** The wrong path: transferring $[0, 1]$'s open sets directly.
+The quotient topology is the *finest* making $q$ continuous: $U$ is
+open iff $q^{-1}(U)$ is open. Construct the failure: let $U$ contain
+the glued class $\{0, 1\}$ but its preimage $q^{-1}(U)$ include a
+neighbourhood of $0$ and not of $1$; then $q^{-1}(U)$ is not open, so
+$U$ is not open in the quotient, however natural the set looks. The
+"expected" inheritance is exactly what the definition refuses.
+
+**6.** $f$ descends iff it is constant on each equivalence class; the
+only non-singleton class is $\{0, 1\}$, so the criterion is $f(0) =
+f(1)$. Proof: if $f(0) = f(1)$, define $\bar{f}([x]) = f(x)$, well
+defined because equal classes have equal $f$-values; conversely a
+descended map forces the endpoint equality. General form: $f$ descends
+iff it respects the relation, $x \sim y \Rightarrow f(x) = f(y)$, for
+any quotient.
+
+**7.** The map descends iff $f(x + m, y + n) = f(x, y)$ for all
+integers $m, n$: period $1$ in each variable. Example: $f(x, y) =
+e^{2\pi i x}$ descends to the circle factor (period one in $x$,
+constant in $y$), the torus's coordinate function.
+
+**8.** Define $\phi([t]_{[0,1]}) = [t]_{\mathbb{R}/\mathbb{Z}}$. Well
+defined: if $t \sim t'$ in $[0,1]$ (so $\{t, t'\} = \{0, 1\}$), then
+$t - t' = \pm 1 \in \mathbb{Z}$, so the classes in
+$\mathbb{R}/\mathbb{Z}$ agree. Bijective: both sides are the circle's
+points. Continuity both ways: the quotient maps $q_{[0,1]}$ and
+$q_{\mathbb{R}}$ compose through $\phi$ and its candidate inverse, and
+each composition descends through the universal property, so $\phi$
+and $\phi^{-1}$ are continuous: a homeomorphism. The glued interval
+*is* $\mathbb{R}/\mathbb{Z}$, which is the chapter's whole lesson
+about what gluing builds.
 
 </div>
 </details>
