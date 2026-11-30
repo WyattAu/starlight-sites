@@ -551,44 +551,96 @@ practice never trains.
 5. (Energy.) For the rotating hoop, compute $h$, show it is conserved, and show
    explicitly that $h \neq T + V$.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. State the Euler-Lagrange equation for L(q, q-dot, t).
-2. Apply it to L = (1/2) m q-dot^2 - V(q) and name the recovered law.
-3. What is the action, and what does Hamilton's principle assert about it?
-4. Attempt L = T + V instead of L = T - V: what breaks?
-5. For the simple pendulum, derive the equation of motion from the Lagrangian.
-6. What is a cyclic coordinate, and what is conserved when one exists?
-7. For the double pendulum, how many degrees of freedom and how would you count them?
-8. Name the two formulations this section connects, and what each contributes.
+1. (E) Write the Lagrangian of an Atwood machine (masses $m_1 > m_2$, coordinate $x$ = displacement of $m_1$ downward) and derive the acceleration from the Euler-Lagrange equation.
+2. (E) Apply the Euler-Lagrange equation to $L = \tfrac{1}{2}m\dot{x}^2 - \tfrac{1}{2}kx^2$ and name the motion.
+3. (M) For a spherical pendulum, show that the azimuth $\varphi$ is cyclic, identify the conserved momentum, and give its physical reading.
+4. (M) For the bead on a rotating hoop with $\omega^2 R > g$, find both equilibria for the polar angle $\theta$ and decide which is stable.
+5. (H) A student writes $L = T + V$ "because energies are positive". Diagnose exactly what breaks, and connect the failure to the conserved quantity $h = T + V$.
+6. (M) Show that adding a total derivative $\frac{d}{dt}F(q, t)$ to a Lagrangian leaves every Euler-Lagrange equation unchanged.
+7. (M) Define the energy function $h = \sum_k \dot{q}_k \frac{\partial L}{\partial \dot{q}_k} - L$ and show $\frac{dh}{dt} = -\frac{\partial L}{\partial t}$, recovering conservation when $L$ has no explicit time dependence.
+8. (H) For a double pendulum with equal masses $m$ and equal lengths $l$, derive the small-angle normal-mode frequencies and verify their sum.
 
 <details class="wn-spoiler">
-<summary>Answers</summary>
+<summary>Nudges (slots 5 and 8)</summary>
 <div class="wn-spoiler-body">
 
-**1.** d/dt (partial L / partial q-dot) - partial L / partial q = 0. **2.** d/dt (m q-dot) - (-V'(q)) = 0, i.e. m q-ddot = -V'(q): Newton's second law with force from the potential. **3.** The action is the time integral of the Lagrangian; Hamilton's principle: the physical path makes the action stationary against all neighbouring paths with the same endpoints. **4.** The force term flips: particles accelerate up potential gradients instead of down them, contradicting experiment. The minus sign is physics, not convention. **5.** L = (1/2) m l^2 theta-dot^2 + m g l cos(theta); the Euler-Lagrange equation gives theta-ddot + (g/l) sin(theta) = 0. **6.** A cyclic coordinate is one absent from L (present only through its velocity); its conjugate momentum is conserved. **7.** Two: the two angles. Each mass carries two position coordinates minus the two rod constraints: 4 - 2 = 2. **8.** d'Alembert contributed the virtual-work principle the derivation starts from; Hamilton the stationary-action principle the equations also follow from: two doors into the same room.
+Slot 5: apply the Euler-Lagrange equation to the student's $L$ and watch
+which term flips sign; then ask what $h$ would be in that wrong world.
+
+Slot 8: build the two matrices of the small-angle system (mass matrix and
+stiffness matrix), then solve $\det(K - \omega^2 M) = 0$; the answer is a
+quadratic in $\omega^2$.
 
 </div>
 </details>
 
-:::
-
-:::note[Quick check]
-
-1. State the Euler-Lagrange equation for L(q, q-dot, t).
-2. Apply it to L = (1/2) m q-dot^2 - V(q) and name the recovered law.
-3. What is the action, and what does Hamilton's principle assert about it?
-4. Attempt L = T + V instead of L = T - V: what breaks?
-5. For the simple pendulum, derive the equation of motion from the Lagrangian.
-6. What is a cyclic coordinate, and what is conserved when one exists?
-7. For the double pendulum, how many degrees of freedom and how would you count them?
-8. Name the two formulations this section connects, and what each contributes.
-
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** d/dt (partial L / partial q-dot) - partial L / partial q = 0. **2.** d/dt (m q-dot) - (-V'(q)) = 0, i.e. m q-ddot = -V'(q): Newton's second law with force from the potential. **3.** The action is the time integral of the Lagrangian; Hamilton's principle: the physical path makes the action stationary against all neighbouring paths with the same endpoints. **4.** The force term flips: particles accelerate up potential gradients instead of down them, contradicting experiment. The minus sign is physics, not convention. **5.** L = (1/2) m l^2 theta-dot^2 + m g l cos(theta); the Euler-Lagrange equation gives theta-ddot + (g/l) sin(theta) = 0. **6.** A cyclic coordinate is one absent from L (present only through its velocity); its conjugate momentum is conserved. **7.** Two: the two angles. Each mass carries two position coordinates minus the two rod constraints: 4 - 2 = 2. **8.** d'Alembert contributed the virtual-work principle the derivation starts from; Hamilton the stationary-action principle the equations also follow from: two doors into the same room.
+**1.** (E) $L = \tfrac{1}{2}(m_1 + m_2)\dot{x}^2 + (m_1 - m_2)gx$. The
+Euler-Lagrange equation gives $(m_1 + m_2)\ddot{x} = (m_1 - m_2)g$, so $a =
+\frac{m_1 - m_2}{m_1 + m_2}g$. Estimate first: the answer must vanish at
+$m_1 = m_2$ and approach $g$ as $m_2 \to 0$, and it does both.
+
+**2.** (E) $\frac{d}{dt}(m\dot{x}) - (-kx) = 0$ gives $m\ddot{x} = -kx$:
+simple harmonic motion with $\omega = \sqrt{k/m}$. The sign flip from the
+potential's derivative is what makes the motion an oscillation rather than
+a runaway.
+
+**3.** (M) $\varphi$ is absent from $L$ (only $\dot{\varphi}$ enters through
+the vertical-axis kinetic term), so $p_\varphi = \partial L/\partial
+\dot{\varphi} = m l^2 \sin^2\theta \, \dot{\varphi}$ is conserved: the
+angular momentum about the vertical axis, the one axis gravity cannot
+torque.
+
+**4.** (M) The equation of motion is $\ddot{\theta} = \sin\theta\,
+(\omega^2\cos\theta - g/R)$. Equilibria: $\theta = 0$ (bottom) and, when
+$\omega^2 R > g$, $\cos\theta_0 = g/(\omega^2 R)$, the pair at $\pm\theta_0$
+on the hoop's shoulders. The bottom flips from stable to unstable exactly
+when the shoulder pair appears: a pitchfork bifurcation, the same
+mechanism that holds a rider on a rotating cylinder.
+
+**5.** (H) The wrong path: the student read $L$ as *the total energy*,
+summing the two positive quantities. With $L = T + V$ the Euler-Lagrange
+equation gives $m\ddot{x} = +kx$ instead of $-kx$: the particle accelerates
+up the potential gradient, away from every equilibrium. The minus sign
+encodes that dynamics trade kinetic against *stored* energy, and the
+conserved $h = T + V$ is a different object from the Lagrangian: the
+quantity that flows between the two stores, not their sum in the action.
+
+**6.** (M) Compute: $\frac{\partial L'}{\partial \dot{q}} =
+\frac{\partial L}{\partial \dot{q}} + \frac{\partial^2 F}{\partial q
+\partial t}$ and $\frac{\partial L'}{\partial q} = \frac{\partial
+L}{\partial q} + \frac{d}{dt}\frac{\partial F}{\partial q}$ (equality of
+mixed partials). The extra terms cancel inside the Euler-Lagrange operator:
+$\frac{d}{dt}\frac{\partial F}{\partial q} - \frac{\partial^2 F}{\partial
+q \partial t} = 0$. The equations of motion are gauge-invariant; provenance
+after Landau and Lifshitz, Mechanics, section 2.
+
+**7.** (M) $\frac{dh}{dt} = \sum_k \ddot{q}_k \frac{\partial
+L}{\partial \dot{q}_k} + \sum_k \dot{q}_k \frac{d}{dt}\frac{\partial
+L}{\partial \dot{q}_k} - \sum_k \dot{q}_k \frac{\partial L}{\partial
+q_k} - \frac{\partial L}{\partial t}$. The middle sums cancel through the
+Euler-Lagrange equations, leaving $\frac{dh}{dt} = -\frac{\partial
+L}{\partial t}$: if time is absent from $L$, $h$ is conserved. For natural
+Lagrangians ($V$ velocity-independent) $h = T + V$; for rheonomic
+constraints (the rotating hoop) it is conserved but not the total energy,
+the caution section 3.7 flags.
+
+**8.** (H) The small-angle kinetic and potential matrices give the
+eigenvalue problem $\det\big(K - \omega^2 M\big) = 0$ with $M = ml^2
+\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ and $K = mgl
+\begin{pmatrix} 2 & 0 \\ 0 & 1 \end{pmatrix}$. The determinant is a
+quadratic in $\omega^2$ with roots $\omega^2_\pm = \frac{g}{l}(2 \pm
+\sqrt{2})$. Verification: the two frequencies are distinct and positive,
+their sum $2(2g/l)$ matches the trace relation
+$\omega^2_+ + \omega^2_- = g/l \cdot \mathrm{tr}(M^{-1}K) = 4g/l$, and the
+low mode is the in-phase swing where the middle rod barely rotates.
 
 </div>
 </details>
