@@ -206,22 +206,95 @@ who achieved BEC at temperatures of a few hundred nanokelvin. $\blacksquare$
 
 Bose-Einstein condensation is the ultimate quantum overcrowding. When bosonic atoms are cooled below a critical temperature, their thermal de Broglie wavelengths overlap, and a macroscopic fraction collapses into the single lowest-energy quantum state. Unlike a classical gas, where particles are distinguishable and distribute across energies, bosons are indistinguishable and happily occupy the same state. The condensate fraction grows as temperature drops, like snow accumulating on the ground. BEC is a purely statistical phenomenon requiring no interparticle interactions, making it a textbook example of phase transition driven solely by quantum mechanics.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. What happens below the Bose-Einstein critical temperature?
-2. Write the critical temperature's scaling with density.
-3. State the condensed fraction at temperature T below T_c.
-4. What happens to the condensate fraction at zero temperature?
-5. Name the 1995 experiment and its atom.
-6. Why do photons not undergo Bose-Einstein condensation at ordinary conditions?
-7. What is the Bose gas's chemical potential below T_c?
-8. Name the prediction's year and the predictor who extended Bose's statistics.
+1. (E) Compute the condensate fraction at $T = T_c/2$ from the ideal-gas law $N_0/N = 1 - (T/T_c)^{3/2}$, and state what the other third is doing.
+2. (E) A rubidium cloud's condensate forms at $400\,\text{nK}$ at density $n$. Compute the new $T_c$ if the cloud is compressed to $8$ times the density, and state the scaling used.
+3. (M) Show that the excited states' capacity saturates below $T_c$: derive $N_\text{ex} \propto T^{3/2}$ from the chemical potential's pinning to the ground state, and explain where every additional atom goes.
+4. (M) State the chemical potential below $T_c$ in the ideal model, and decide how atom-atom interactions spoil the ideal answer.
+5. (H) Trap: "Photons cannot Bose-condense because they have no mass." Decide whether the conclusion is right, diagnose why the stated reason is wrong, and name the system where photon condensation was demonstrated.
+6. (M) Compute the condensate fraction at $T = T_c/10$, and decide what limits pushing the temperature further.
+7. (M) State the ideal model's condensate fraction at $T = 0$, and decide how atom-atom interactions change it.
+8. (H) The prediction took seventy years to realise (1925 to 1995). Identify the two experimental walls, and name the cooling machine that solved both.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: Bose statistics photons certainly obey; ask instead whether a
+photon's *number* is conserved when the walls absorb and re-emit, and
+what that does to $\mu$.
+
+Slot 8: the two walls are density and temperature: the cloud needs
+$n$ large enough that $T_c$ exceeds the nanokelvin floor, and it must
+not solidify on the way down.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** The ground state acquires a macroscopic occupation: the condensate forms. **2.** T_c scales as the density to the two-thirds, times Planck and mass constants. **3.** 1 - (T / T_c)^{3/2}: a power-law depletion as T rises. **4.** The fraction reaches one: all particles in the ground state. **5.** Eric Cornell and Carl Wieman's rubidium-87 condensate, with Wolfgang Ketterle's sodium work the same year: the 2001 Nobel Prize. **6.** Photon number is not conserved: the chemical potential sticks at zero, and sunlight's thermal distribution has no critical temperature. **7.** Stuck at the ground-state energy: adding particles all enter the condensate without changing mu. **8.** Bose's 1924 counting and Einstein's 1925 extension: the condensation is Einstein's prediction.
+**1.** $N_0/N = 1 - (1/2)^{3/2} = 1 - 0.354 \approx 0.65$: two thirds
+condensed, one third in the excited cloud. The excited fraction
+scales as $(T/T_c)^{3/2}$, so halving temperature removes about
+two-thirds of the thermal population, not half.
+
+**2.** $T_c \propto n^{2/3}$, so eightfold density multiplies $T_c$ by
+$8^{2/3} = 4$: the new transition is $1.6\,\mu\text{K}$. Compression
+is the standard knob (the optical trap's potential is turned up),
+which is why condensates are made at high density and then cooled.
+
+**3.** At $\mu \to 0$ the excited states' capacity saturates:
+$N_\text{ex} = \frac{V}{\lambda^3}\zeta(3/2) \propto T^{3/2}$, capped
+because the exponential's $-1$ forbids packing more into the thermal
+band. Below $T_c$, every atom beyond that ceiling drops into the
+ground state: the condensate is the overflow, and its fraction
+$1 - (T/T_c)^{3/2}$ is the overflow's share.
+
+**4.** $\mu = 0$ exactly (pinned to the ground-state energy) in the
+ideal thermodynamic-limit gas. Interactions shift it slightly negative
+(mean-field repulsion raises the ground state's energy, so $\mu$
+sits at a small positive value inside the condensate), which is why
+real condensates' fractions sit a few per cent below the ideal
+prediction and why Gross-Pitaevskii theory exists.
+
+**5.** The conclusion is right at ordinary conditions, the reason is
+wrong. Photons obey Bose statistics perfectly; what blocks condensation
+is that their *number is not conserved*: walls absorb and re-emit
+photons, so $\mu \to 0$ and no macroscopic ground-state pile-up can
+build. The demonstration (2010, dye-filled optical cavity) conserved
+the photon number by making the cavity losses slow compared with the
+thermalisation, and tuned the effective mass via the dye's
+refractive index: photon condensation exists where number is
+engineered to be conserved.
+
+**6.** $N_0/N = 1 - (0.1)^{3/2} \approx 0.97$: ninety-seven per cent
+condensed. The limit is not temperature but time: at $T_c/10$ the
+remaining thermal cloud evaporates slowly, and further cooling trades
+atoms (three-body recombination losses grow with density) for
+fraction, a losing trade below about $0.2\,T_c$.
+
+**7.** The ideal model predicts $N_0/N \to 1$ exactly at $T = 0$.
+Interactions deplete it: the atoms' mutual repulsion ejects a few per
+cent of the condensate into the quantum-depleted cloud even at zero
+temperature (Hugenholtz-Pines shifts, quantum depletion), so real
+condensates plateau near $99\%$, and the depletion is measured, not
+assumed.
+
+**8.** Wall one: density. $T_c \propto n^{2/3}$ demands $n \sim
+10^{20}\,\text{m}^{-3}$ at nanokelvin $T_c$, and dilute atomic vapours
+at that density recombine into solids unless held in vacuum. Wall two:
+cooling. Reaching below $T_c$ needs evaporative cooling inside a
+magnetic trap, a machine that selectively boils off the hottest atoms
+while the trap holds the rest. The magneto-optical trap plus
+evaporative cooling solved both, and Cornell, Wieman, and Ketterle
+shared the 2001 Nobel for the condensate itself. (Provenance:
+Einstein's 1925 prediction; the 1995 rubidium and sodium
+realisations.)
 
 </div>
 </details>
