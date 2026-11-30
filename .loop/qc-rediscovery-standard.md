@@ -700,3 +700,24 @@ NEXT: math 17-core-course multi-block files (stage-b-counting,
 2b-completeness, h5-quotient, stage-l), each budgeted a full session;
 then the physics reference tracks' ladders (1-classical-mechanics
 remaining, 2-thermal remaining multi-block, 5-quantum, 7-cosmology).
+
+## RETROFIT BATCH 5b (2026-12-01)
+
+- 2-thermal-physics/18_quantum-statistical-mechanics-advanced-topics.md
+  to full v1.2 (15 of 146): Bell-pair reduced-matrix trap (tracing out
+  the partner mixes the subsystem), max-entropy derivation of the
+  canonical operator, purity conservation proof, photon mu = 0 from
+  the divergent N-sum, copper's gamma as the measured tail.
+- Audit improvement shipped with it: the TRAP regex is now
+  whitespace-tolerant (the\s+error style), which immediately revealed
+  13 more ladders whose trap vocabulary the line-fragile pattern had
+  been missing: trap-present count rose 22 -> 35 ladders without
+  touching a page. The audit's own lens was part of the measurement.
+
+Scorecard: 15 of 146 compliant; trap-present 35 ladders; hint layer 2;
+tags 22.
+
+NEXT: h5-quotient-topology, stage-l-algebra, 2b-completeness,
+stage-b-counting (multi-block, 5 sections), then the physics
+reference tracks. The math core-course multi-block files need one
+session each.
