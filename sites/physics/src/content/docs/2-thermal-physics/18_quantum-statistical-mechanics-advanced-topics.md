@@ -306,22 +306,98 @@ $C/A = (2\pi^2 k_B^4)/(15\hbar^3 c^2)\,T^3 \propto T^3$ (Debye $T^3$ in 2D).
 
 </details>
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. Define the density matrix for a statistical mixture and the rule it gives for expectation values.
-2. State the purity test and the entropy built on the density matrix.
-3. Write the canonical ensemble's density operator.
-4. State the von Neumann equation and what closed-system evolution preserves.
-5. Write the grand partition function's sign pattern and state the classical limit.
-6. What happens to the chemical potential below $T_c$ in the ideal Bose gas, and how does $N$ split?
-7. Which quantity of the degenerate Fermi gas is linear in temperature, and how does it scale?
-8. Why is the chemical potential of a photon gas exactly zero?
+1. (E) Compute the purity $\mathrm{Tr}(\rho^2)$ of a maximally mixed qubit $\rho = I/2$, and of any pure state. State the two bounds the purity runs between.
+2. (E) Compute the von Neumann entropy $S = -k_B\,\mathrm{Tr}(\rho\ln\rho)$ of that maximally mixed qubit, and compare with the classical one-bit entropy from M1's counting.
+3. (M) Derive the canonical density operator $\rho = e^{-\beta H}/Z$ by maximising the von Neumann entropy subject to a fixed mean energy, using a Lagrange multiplier for the constraint.
+4. (M) Show that the von Neumann equation $\dot\rho = -\frac{i}{\hbar}[H,\rho]$ preserves purity: $\frac{d}{dt}\mathrm{Tr}(\rho^2) = 0$ for any closed system.
+5. (H) Trap: "A subsystem of a pure entangled state must itself be pure, since the whole has a wavefunction." Diagnose the error, compute the reduced density matrix of one spin of a Bell pair, and state what tracing out the partner did.
+6. (M) Show that the grand canonical ensemble produces both quantum statistics, with the $\mp 1$ in the denominator decided by whether the multiplicity counting allows one occupant per state or many.
+7. (M) Compute the linear-in-$T$ coefficient of copper's degenerate electron gas heat capacity ($E_F = 7\,\text{eV}$), and compare with the lattice's $3R$ at room temperature.
+8. (H) Derive that the photon gas's chemical potential is exactly zero from the grand partition function's structure, and decide what breaks if photons were massive.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: write the Bell state, trace out one spin, and inspect the
+resulting $2\times2$ matrix: is it rank one?
+
+Slot 8: the grand partition function sums over *all* particle numbers
+from zero to infinity; ask what that sum does when $\mu > 0$ and
+photons are free.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $\hat\rho = \sum_i p_i |\psi_i\rangle\langle\psi_i|$ with $\mathrm{Tr}\,\hat\rho = 1$, hermiticity, and $\langle \hat A \rangle = \mathrm{Tr}(\hat\rho \hat A)$: the most general quantum state description, pure or mixed. **2.** $\mathrm{Tr}(\hat\rho^2) = 1$ if and only if the state is pure; von Neumann entropy $S = -k_B \mathrm{Tr}(\hat\rho \ln \hat\rho)$ is zero for pure states and positive for thermal ones. **3.** $\hat\rho = \frac{1}{Z} e^{-\beta \hat H}$ with $Z = \mathrm{Tr}[e^{-\beta \hat H}]$. **4.** $i\hbar\, \partial \hat\rho/\partial t = [\hat H, \hat\rho]$, the quantum analogue of Liouville's equation; unitary evolution preserves the eigenvalues of $\hat\rho$, so the von Neumann entropy of a closed system stays constant. **5.** $\ln \mathcal{Z} = \pm \sum_{\mathbf{k}} \ln(1 \mp e^{-\beta(\epsilon_{\mathbf{k}} - \mu)})$, plus for fermions, minus for bosons; when $\beta(\epsilon-\mu) \gg 1$ both branches reduce to the Maxwell-Boltzmann weight $e^{-\beta(\epsilon-\mu)}$. **6.** It is pinned at the ground-state energy $\mu = \epsilon_0$; the particle number splits as $N = N_0 + N_{\text{ex}}$, with the excited fraction saturating and the surplus condensing into the ground state. **7.** The specific heat: $C_V \propto T/T_F$, from the Sommerfeld expansion; only the thermal shell of electrons within $k_B T$ of the Fermi surface responds. **8.** Photon number is not conserved: photons are created and destroyed freely by the walls, so the distribution $1/(e^{\beta\hbar\omega} - 1)$ carries $\mu = 0$, with temperature alone fixing the occupancy (Planck's law).
+**1.** $\mathrm{Tr}(\rho^2) = \mathrm{Tr}[(I/2)^2] = 1/2$: maximally
+mixed. Any pure state ($\rho^2 = \rho$) gives $1$. The bounds: purity
+runs between $1/d$ (full mixture in dimension $d$) and $1$ (pure), and
+every physical state sits between.
+
+**2.** $S = -k_B\,\mathrm{Tr}(\rho\ln\rho) = k_B\ln 2$: the same value
+M1's one-bit counting gave, now derived from the density matrix. The
+match is the bridge between M1's combinatorial entropy and the
+quantum-mechanical definition, and it is exact because the maximally
+mixed qubit has exactly two equally likely microstates.
+
+**3.** Maximise $S = -k_B\,\mathrm{Tr}(\rho\ln\rho)$ subject to
+$\mathrm{Tr}(\rho H) = \langle E\rangle$ and $\mathrm{Tr}(\rho) = 1$:
+the variation gives $\ln\rho + 1 + \beta H + \gamma = 0$, so $\rho =
+e^{-\beta H}/Z$ with $Z$ the normalisation. The canonical ensemble is
+not a choice but the maximum-entropy state consistent with a mean
+energy, which is why it reproduces every thermodynamic potential M3's
+machine produced.
+
+**4.** $\frac{d}{dt}\mathrm{Tr}(\rho^2) =
+\frac{2i}{\hbar}\mathrm{Tr}(\rho[\rho, H]) = \frac{2i}{\hbar}\mathrm{Tr}
+(\rho^2 H - \rho H \rho)$, and cyclically permuting the last term makes
+both traces identical: the difference is zero. Closed-unitary evolution
+is isospectral, so eigenvalues of $\rho$ (hence purity) are constants
+of the motion: the reason M4's statistics stay exact in a closed
+system.
+
+**5.** The Bell state $|\Phi^+\rangle = (|00\rangle + |11\rangle)/
+\sqrt{2}$ is pure as a whole, but spin A's reduced density matrix is
+$\rho_A = \mathrm{Tr}_B(|\Phi^+\rangle\langle\Phi^+|) = I/2$: maximally
+mixed, not pure. Tracing out the partner *mixes* the subsystem: the
+error is assuming "the whole has a wavefunction" implies "each part
+does". This is K5's measurement problem wearing entanglement's
+clothes, and it is why subsystems of pure states carry their own
+entropy.
+
+**6.** A single-particle state's grand partition function is
+$\Xi_\text{state} = 1 \pm ze^{-\beta E}$: minus for fermions (occupancy
+$0$ or $1$, two terms) and plus for bosons ($0$ to $\infty$, a
+geometric series). Mean occupancy:
+$\bar{N} = \frac{ze^{-\beta E}}{1 \pm ze^{-\beta E}} =
+\frac{1}{e^{\beta(E-\mu)} \pm 1}$: the $\mp 1$ in the denominator is
+the multiplicity counting, L2's exclusion versus M4's clumping.
+
+**7.** $C_V^e = \frac{\pi^2}{2}N k_B \frac{T}{T_F}$ per M4, so per mole
+$C_V^e = \frac{\pi^2}{2}R\frac{T}{T_F}$: for copper
+($T_F = 8.1\times10^4\,\text{K}$) at $300\,\text{K}$:
+$\frac{\pi^2}{2} \times \frac{300}{81000} R \approx 0.018R \approx
+0.22\,\text{J/(mol K)}$, the measured $\gamma T$ with $\gamma =
+0.70\,\text{mJ/(mol K}^2)$: against the lattice's $25$, the electrons
+are one per cent of room-temperature heat capacity and all of it at
+$1\,\text{K}$.
+
+**8.** The grand partition function sums over photon numbers $N = 0$
+to $\infty$; with $\mu > 0$ the $N$-sum diverges (each extra photon
+contributes $e^{\beta\mu} > 1$), so consistency demands $\mu \le 0$,
+and radiation equilibrium with any absorbing wall pins $\mu = 0$
+exactly: photon number is not conserved, so no chemical potential
+exists. Make photons massive and number-conserving (the S1 delusion),
+and $\mu$ becomes finite: the masslessness is the zero, which is why
+blackbody radiation is the purest $\mu = 0$ system in physics.
 
 </div>
 </details>

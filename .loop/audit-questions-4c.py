@@ -29,8 +29,8 @@ from pathlib import Path
 SITES = [Path("sites/mathematics/src/content/docs"), Path("sites/physics/src/content/docs")]
 RECALL = re.compile(r"^(?:State|Name|Give|List|Write)\b|^What (?:is|are)\b|^Which\b")
 TRAP = re.compile(
-    r"\b(?:trap|wrong path|flawed|tempting|fallacy|instead of|does not commute"
-    r"|the error|mistake|paradox|naive|order of limits)\b"
+    r"\b(?:trap|wrong\s+path|flawed|tempting|fallacy|instead\s+of|does\s+not\s+commute"
+    r"|the\s+error|mistake|paradox|naive|order\s+of\s+limits)\b"
 )
 PROV = re.compile(r"\b(?:after [A-Z][a-z]+|adapted from|Putnam \d{4}|Krotov-style|qual\b)")
 
