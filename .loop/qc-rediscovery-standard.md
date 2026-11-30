@@ -602,3 +602,25 @@ NEXT (worst-first per audit):
 3. 2-thermal-physics/4_fermi-gas-at-finite-temperature.md (s18)
 4. stage-b-counting.md (s17), 2_statistical-mechanics.md (s17),
    12_ising (s17), then the rest of the 145.
+
+## RETROFIT BATCH 3 (2026-11-30)
+
+Two more ladders to full v1.2 compliance (5 of 146):
+- 2-thermal-physics/1_the-laws-of-thermodynamics.md (s24 -> clean):
+  entropy-ledger trap on free expansion (the reversible-path
+  requirement), unattainability computation, Maxwell relation route,
+  F-as-work-budget, and the 50-J-past-Carnot patent audit as payoff.
+  Markdownlint false positive on wrapped LaTeX "+" fixed by rewrapping.
+- 2-thermal-physics/4_fermi-gas-at-finite-temperature.md (s18 ->
+  clean): conductivity-vanishes trap (carriers vs mobility
+  conflation), active-shell heat capacity derivation, chemical
+  potential shift, Sommerfeld 1927 payoff landing on the measured
+  gamma.
+
+Audit v1.2 numbers after batch 3: fully compliant 5 of 146; recall
+overuse 45; trap present 22; hint layer 1; tags 15.
+
+NEXT: 2_statistical-mechanics.md (s17, tags=y but no trap/hint),
+12_ising (s17), 15_quantum-statistics-in-detail (s16),
+16_the-debye-model (s16), stage-b-counting (s17), then the long tail
+of the 145.
