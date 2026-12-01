@@ -797,3 +797,34 @@ still scores it... recheck), 2_generalised-coordinates done,
 stage-d-the-continuum (s12), stage-m (s12), 13_fdt done, 19 done,
 7_classical done, 4_hamiltonian (s11), stage-g (s11), stage-i (s11),
 1d/2a/3b/3d/f9/h4 (s10 tail).
+
+## RETROFIT BATCH 8 (2026-12-01)
+
+stage-b-counting.md fully retrofitted: all 5 blocks now born-4c v1.2.
+- block 1 (Peano): horse-argument trap with the empty-overlap mistake
+  named, strong-induction derivation, finitely-many-next-moves
+  synthesis, nudges on slots 3 and 8.
+- block 2 (addition): commutativity-theorem identification, recursion
+  debt trap, Stage A tool identification, nudges on slots 3 and 8.
+- block 3 (multiplication): antisymmetry trap (cancellation is the
+  load-bearing step), exponent sum derivation, nudges.
+- block 4 (division): strict-inequality trap (d < b load-bearing),
+  proof-shape identification, nudges.
+- block 5 (counting): pigeonhole/binomial/permutation computations
+  tagged, Pascal recurrence tool-chaining identified, nudges.
+
+Scorecard: 22 of 146 compliant. Fleet-wide audit numbers moved
+throughout: recall overuse 45 -> 21 ladders; trap present 22 -> 41;
+hint layer 0 -> 25; tags 5 -> 38 (the v1.2 batch retrofits plus the
+wrap-tolerant regex lifted every number).
+
+REMAINING (next sessions):
+1. Math core course: 2b done; stage-d, stage-m, stage-g, stage-i,
+   1d, 2a, 3b, 3d, f9, h4, j6-j7 done -- remaining single-block
+   ladders ~6 files.
+2. Physics reference tracks: 1-classical-mechanics remaining
+   (2_generalised done; 4_hamiltonian s11; 13_fdt done; 19 done),
+   5-quantum, 7-cosmology tracks' ladders.
+3. Practice fixtures: per-distractor diagnosis.
+4. Gate-tools: KaTeX-error scan candidate (from the Stage A/B
+   backslash incident).
