@@ -99,19 +99,38 @@ about Riemann, not about the function.
 
 :::note[Quick check]
 
-1. State the sigma-algebra axioms, and where countable additivity
-   of a measure gets used on them.
-2. Why is the power set of $X$ a sigma-algebra, and why is it not
-   the interesting one on $\mathbb{R}$?
-3. What is the Borel sigma-algebra, and from which starting family?
-4. Compute the measure of $\mathbb{Q} \cap [0, 1]$ and of the
-   irrationals in $[0, 1]$, once Lebesgue measure exists.
-5. Why does the Dirichlet function integrate to zero?
-6. Prove that the intersection of two sigma-algebras on $X$ is
+1. (E) State the sigma-algebra axioms, and decide where countable
+   additivity of a measure gets used on them.
+2. (M) Prove that the power set of $X$ is a sigma-algebra, and decide
+   why it is not the interesting one on $\mathbb{R}$.
+3. (M) Construct the Borel sigma-algebra from its starting family,
+   and decide whether every subset of $\mathbb{R}$ is Borel.
+4. (H) Trap: "Lebesgue measure of $\mathbb{Q} \cap [0, 1]$ must be
+   positive, because the rationals are dense." Compute both measures
+   once Lebesgue measure exists, and name the property that decides
+   the answer.
+5. (H) Decide why the Dirichlet function integrates to zero against
+   the Lebesgue integral while failing the Riemann integral, and
+   identify the property of the discontinuity set each theory
+   demands.
+6. (M) Prove that the intersection of two sigma-algebras on $X$ is
    a sigma-algebra.
-7. Give a measure on the power set of $\{a, b, c\}$ and compute
-   its total mass.
-8. Prove that countable additivity implies finite additivity.
+7. (E) Construct a measure on the power set of $\{a, b, c\}$ and
+   compute its total mass.
+8. (M) Prove that countable additivity implies finite additivity.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: measure the rationals by covering each rational point with an
+interval of length $arepsilon/2^{k}$; add the cover's total length.
+
+Slot 5: the Riemann theory asks about continuity points; the Lebesgue
+theory asks about the measure of the discontinuity set.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -127,7 +146,9 @@ sigma-algebra containing the opens: intersections and complements
 of opens included, built as the closure under the sigma-operations.
 **4.** Zero and one: countably many singletons sum to zero, and
 the complement of a measure-zero set inside $[0, 1]$ carries the
-full measure one. **5.** It is the indicator of a measure-zero
+full measure one. The tempting reading (density forces positive
+measure) is the mistake: density is a topological fact, and measure
+does not care about it. **5.** It is the indicator of a measure-zero
 set; the integral weighs level sets by their measure.
 **6.** $X$ is in both; a complement in the intersection lies in each, hence in the intersection; countable unions likewise: each sigma-algebra contains the union, so their intersection does. **7.** $\mu(A) := |A|$ (counting measure): total mass $3$. **8.** Pad a finite disjoint family with copies of $\emptyset$ (measure zero) to make it countable; the countable sum of zeros plus the real terms equals the finite sum.
 
