@@ -153,17 +153,61 @@ x_i}\big|_a$: it acts by $\frac{\partial}{\partial x_i}\big|_a [f] =
 space of derivations.
 
 **Quick check.**
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. When are two functions the same germ at a?
-2. State the Leibniz rule for a derivation at a.
-3. Why does a derivation kill constant germs?
-4. State Hadamard's lemma.
-5. Which two declared analysis inputs enter Hadamard's proof?
+1. (E) Decide when two functions are the same germ at $a$.
+2. (M) Verify the Leibniz rule for a derivation at $a$ on the product $fg$, and decide what property of the evaluation makes it hold.
+3. (H) Trap: "a derivation kills constant germs because constants are boring." Diagnose the one-line algebraic reason, and decide what a derivation killing constants cannot do.
+4. (M) Prove Hadamard's lemma for one variable, and identify the smooth coefficient $g_i$ the proof constructs.
+5. (H) Identify the two declared analysis inputs that enter Hadamard's proof, and decide which one is the fundamental theorem of calculus.
 
-*Answers:* **1.** They agree on some neighbourhood of a. **2.** D of the product is D(f) g(a) plus f(a) D(g). **3.** D(1) = D(1 times 1) = 2 D(1), so D(1) = 0 (Lemma 1.1). **4.** f(x) = f(a) + sum (x_i - a_i) g_i(x) with g_i smooth, g_i(a) the i-th partial at a (Lemma 1.2). **5.** The fundamental theorem of calculus; differentiation under the integral sign.
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: apply the derivation to the constant $1$ written as $1
+\cdot 1$; the Leibniz rule does the rest.
+
+Slot 5: one input integrates the difference quotient; the other
+moves the derivative under the integral sign.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** They agree on some neighbourhood of $a$: germs identify
+functions that coincide locally, so equality of germs is weaker than
+global equality. **2.** $D(fg) = D(f)\,g(a) + f(a)\,D(g)$: the
+product rule holds for any derivation because the Leibniz algebra's
+defining identity is inherited. **3.** The tempting phrase 'constants are boring' hides the algebraic reason: applying
+the derivation to $1 = 1 \cdot 1$ gives $D(1) = D(1) + D(1)$, so
+$D(1) = 0$, and constants are multiples of $1$, so all are killed.
+What a derivation killing constants *cannot do*: detect scale — every
+derivation annihilates exactly the functions' constant parts, which
+is why derivations on a polynomial algebra correspond to partial
+derivatives and nothing else.
+
+**4.** $f(x) = f(a) + (x - a)\,g(x)$ with $g(x) = \frac{f(x) -
+f(a)}{x - a}$ extended smoothly by $f'(a)$ at $a$: the smooth
+coefficient is $g_i = $ the $i$-th partial derivative at $a$, the
+extension being smooth because $f$ is smooth. **5.** The fundamental
+theorem of calculus (constructing $g_i$ from the accumulated
+integral of $f'$) and differentiation under the integral sign
+(moving $d/dx_i$ inside the integral that defines $g_i$). Both
+declared inputs are Stage A-I analysis, not new machinery: the
+tangent space's whole definition rests on the same two theorems
+every calculus course quotes.
+
+</div>
+</details>
 
 :::
+
 **Ponder (invent the derivation reading).** On the line, a tangent vector $v$ acts on a function $f$ by producing $f'(p) \cdot v$. Attempt to invent, for a manifold, an operator on smooth functions capturing "the derivative of $f$ in the direction of $v$" using only what charts provide, and check the product rule it must satisfy.
 
 <details class="wn-spoiler">
