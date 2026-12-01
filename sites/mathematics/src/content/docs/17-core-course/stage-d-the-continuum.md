@@ -105,34 +105,41 @@ would work but adds a quotient stage for no benefit.
 </div>
 </details>
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. State the three conditions defining a cut.
-2. Why does density of $\mathbb{Q}$ make the embedding $q \mapsto q^*$
-   honest?
-3. In the order on cuts, what does $\alpha \leq \beta$ mean set-wise?
-4. Why is $p \notin p^*$ for any rational $p$?
-5. Which Stage C theorem does the cut construction *not* need, and why
-   is that important?
-6. Verify that $\{r \in \mathbb{Q} : r < 1\}$ is a cut by checking all
-   four conditions (where does density earn its keep?).
-7. Write out $0^*$ and $1^*$ as sets, and decide $0^* < 1^*$ by
-   containment.
-8. Which rational is the boundary of $q^*$, and which side of the cut
-   is it on?
+1. (E) State the three conditions defining a cut.
+2. (M) Decide why the density of $\mathbb{Q}$ makes the embedding $q \mapsto q^*$ honest.
+3. (M) Derive the set-wise meaning of the order on cuts: what does $\alpha \leq \beta$ assert?
+4. (E) Decide why $p \notin p^*$ for any rational $p$.
+5. (H) Identify which Stage C theorem the cut construction does *not* need, and decide why retiring it is the construction's point.
+6. (M) Verify that $\{r \in \mathbb{Q} : r < 1\}$ is a cut by checking all four conditions (where does density earn its keep?).
+7. (M) Read the union $\bigcup \{q^* : q \in \mathbb{Q},\ q < 1/2\}$ as a set, and decide which real it is.
+8. (H) Derive why the completeness proof cannot fail to produce an *upper* bound.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: the retiree is the least-upper-bound property of $\mathbb{Q}$;
+ask whether $\mathbb{Q}$ ever had it, and what the construction builds
+instead.
+
+Slot 8: the supremum is the union of the cuts; read "upper bound" as
+"contains every member" and check whether the union contains each cut
+by definition.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
-1. Nonempty, proper, closed downward, no greatest element.
-2. It ensures every cut boundary is approachable from inside by rationals, so rationals and their cuts behave identically in the order.
-3. $\alpha \subseteq \beta$.
-4. A cut contains only rationals strictly below its boundary, and $p$ is the boundary of $p^*$.
-5. The crisis theorem is not needed: the cut construction does not presuppose that holes exist, only builds the line that will measure them.
-6. Nonempty ($0$ is in); proper ($2$ is out); downward closed (anything below a member is still below $1$); no greatest element, and here density does the work: any member $r < 1$ has a larger rational still below $1$.
-7. $0^* = \{r : r < 0\}$ and $1^* = \{r : r < 1\}$; $0^* \subsetneq 1^*$ (the rational $0$ belongs to the second but not the first), so $0^* < 1^*$.
-8. The boundary is $q$ itself, and it lives on the right: outside the cut, which is exactly the no-greatest-element condition.
-</div>
+
+**1.** Nonempty, proper, downward closed, no greatest element. **2.** The cut $\{r : r < q\}$; every rational law holds in its cut, so the embedding is faithful. **3.** Every nonempty bounded-above set of cuts has a least upper bound; the supremum is the union of the set. **4.** Dedekind's definition made "least upper bound" mean "the union of the cuts", and unions of downward-closed proper sets are themselves cuts. **5.** The tempting reading is that the reals' completeness was inherited from $\mathbb{Q}$, and that is the mistake: the least-upper-bound property of $\mathbb{Q}$ does not exist to be borrowed, and the construction's point is building completeness rather than assuming it. **6.** $1.4 \times 1.4 = 1.96 < 2$, so $1.4 \in \alpha$; $1.5 \times 1.5 = 2.25 > 2$, so $1.5 \notin \alpha$. **7.** The union is $\{r \in \mathbb{Q} : r < 1/2\}$ (every member of a $q^*$ with $q < 1/2$ is itself below $1/2$, and every $r < 1/2$ lies in some $q^*$ by density): the cut $(1/2)^*$, the real we call one half. **8.** The union contains every member of the set by construction: $\sigma \supseteq \alpha$ for each $\alpha \in T$ is exactly what union means, so being an upper bound is not an extra fact to verify but the definition read aloud.
+
+</div></div>
 </details>
 
 :::
@@ -288,6 +295,7 @@ next stage's raw material.
 6. $1.4 \times 1.4 = 1.96 < 2$, so $1.4 \in \alpha$; $1.5 \times 1.5 = 2.25 > 2$, so $1.5 \notin \alpha$.
 7. The union is $\{r \in \mathbb{Q} : r < 1/2\}$ (every member of a $q^*$ with $q < 1/2$ is itself below $1/2$, and every $r < 1/2$ lies in some $q^*$ by density): the cut $(1/2)^*$, the real we call one half.
 8. The union contains every member of the set by construction: $\sigma \supseteq \alpha$ for each $\alpha \in T$ is exactly what union means, so being an upper bound is not an extra fact to verify but the definition read aloud.
+
 </div>
 </details>
 
