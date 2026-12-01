@@ -133,17 +133,70 @@ unions of open balls (Definition above, justified by Propositions 1.1 and
   intersection is a finite union of finite complements, finite. $\blacksquare$
 
 **Quick check.**
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. What makes a set open in a metric space?
-2. Are arbitrary unions of opens open? Finite intersections?
-3. Give an infinite family of opens with a non-open intersection.
-4. What is the cofinite topology?
-5. What is a base, and what does second countable mean?
+1. (E) Decide what makes a set open in a metric space.
+2. (E) Prove that arbitrary unions of opens are open and finite
+   intersections are open.
+3. (M) Compute the infinite intersection of $(-1/n, 1/n)$ and decide
+   whether it is open.
+4. (M) Construct the cofinite topology's open sets, and decide
+   whether it is Hausdorff.
+5. (H) Trap: "a base is any collection of opens that covers the
+   space." Diagnose the missing requirement, and state what second
+   countable adds.
+6. (H) Synthesise: a topology's open sets are closed under arbitrary
+   unions and finite intersections but not countable ones. Decide
+   which counterexample separates all three classes, and name the
+   structure the failure enables.
 
-*Answers:* **1.** Every point has a ball around it contained in the set. **2.** Yes; yes. Infinite intersections can fail. **3.** $\bigcap_n (-1/n, 1/n) = \{0\}$, not open. **4.** Opens are the empty set and complements of finite sets. **5.** A base is opens whose unions give every open set; second countable means a countable base.
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: a base must cover the space *and* every pair of its members
+must contain a base element in the intersection of the two; test the
+claimed collection against both.
+
+Slot 6: countable intersections of nested intervals shrinking to a
+point are the separating example; ask what structure survives when
+only finite intersections are required.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Every point of the set has a ball around it contained in the
+set: openness is a local property, the definition all of 2A's
+continuity runs on. **2.** Unions: a point in the union lies in one
+member, whose openness gives a ball inside the union. Finite
+intersections: intersect finitely many balls and take the minimum
+radius. The countable case is where it can fail. **3.**
+$\bigcap_n (-1/n, 1/n) = \{0\}$, not open (no ball around $0$ fits
+inside a point): the standard witness that infinite intersections
+need not be open. **4.** Opens are the empty set and complements of
+finite sets; two distinct points cannot be separated by disjoint
+cofinite opens, so the cofinite topology is $T_1$ but not Hausdorff.
+**5.** The tempting collection covers the space but misses the intersection requirement: every pair of base elements has, for
+every point in their intersection, a base element inside the
+intersection and around the point. Second countable adds that the
+base itself is countable, the property that separates metric spaces
+from general topologies. **6.** Nested intervals
+$(-1/n, 1/n)$ shrinking to $\{0\}$ separate countable-intersection
+failure from finite-intersection safety, and the failure is what
+makes nets and filters necessary for general topology: the structure
+the failure enables is the theory of convergence beyond sequences.
+
+</div>
+</details>
 
 :::
+
 ## 2. Continuity and Homeomorphism
 
 **Definition.** For a function $f: X \to Y$ and a subset $B \subseteq Y$, the
