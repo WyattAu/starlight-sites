@@ -846,3 +846,29 @@ should normalise the body delimiters as a final step.
 NEXT: stage-m-the-functional-summit.md (s12, same retrofit shape),
 stage-g, stage-i, 4_hamiltonian, then the s10 tail (1d, 2a, 3b, 3d,
 f9, h4) and the physics tracks.
+
+## RETROFIT BATCH 9 (2026-12-01)
+
+stage-m-the-functional-summit.md to full v1.2 (24 of 146): the
+derivative-operator trap (defined on C^1[0,1] with a stronger norm,
+not banned), the closed-graph contrapositive translated into an
+exhibitable sequence, tags, nudges on slots 6 and 8.
+
+SESSION TOTALS (proceed-all continuation):
+- Batch 5b-9: grand-canonical, information-processing, Landau,
+  laws-of-thermo, phase-transitions, classical-limit,
+  generalised-coordinates, Fermi-gas, stat-mech, Debye, Ising,
+  2b (page-wide), h5, stage-l, j6-j7, stage-d, stage-m, a1, o4 =
+  24 ladders retrofitted to full v1.2 compliance (from 0).
+
+REMAINING (next sessions): the s9-s11 uniform tail (2_generalised
+done; 1-classical-mechanics: 1_newtonian-review, 7_small-oscillations,
+8_rigid-body (trap=y), 4_hamiltonian; math core: stage-e, stage-g,
+stage-i, stage-k, 1d, 2a, 3b, 3d, f9, h4, 2b remaining blocks 3-4
+done? recheck; course chapters k4, l2, l4, n3 in the s10 tail) --
+about 25 files, each a light-touch v1.2 pass (tags, nudge on trap +
+hardest, stem transforms, trap vocabulary in one answer).
+
+TOOLING CANDIDATES QUEUED: KaTeX-error scan of built pages;
+backslash-integrity scan (double-backslash corruption class);
+markdownlint --fix pre-commit hook for the content tree.
