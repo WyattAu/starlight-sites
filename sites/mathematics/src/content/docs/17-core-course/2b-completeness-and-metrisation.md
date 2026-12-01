@@ -218,7 +218,6 @@ the space worth studying. $\blacksquare$
 
 :::
 
-
 ## 2. Nested Intervals: Completeness Doing Visible Work
 
 **Ponder (attempt the intersection).** In $\mathbb{R}$, take closed
@@ -256,39 +255,82 @@ is closed and contains the tail from $k$ on, so $x^* \in F_k$ for
 every $k$. Uniqueness: two common points would be joined by a
 distance at most every diameter, hence $0$. $\blacksquare$
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. Why does $x_j \in F_j \subseteq F_k$ make the sequence Cauchy?
-2. Where does completeness enter, and where does closedness?
-3. Construct the empty rational intersection explicitly: nested
-   rational intervals around $\sqrt{2}$ with diameters tending to
-   zero.
-4. What does the theorem become in a complete space of functions
-   with the sup-norm?
-5. Which Stage D construction is this theorem's ancestor?
-6. Prove that a Cauchy sequence is bounded, in any metric space.
-7. Construct two disjoint closed sets in $\mathbb{R}$ with distance
-   zero between them, and reconcile with Cantor's theorem.
-8. State the diameter of a set, and compute it for $[0, 1] \times
-   \{3\}$ in $\mathbb{R}^2$.
+1. (M) Prove that the sequence $x_j \in F_j$ (with $j, k \geq K$ putting both points in $F_K$) is Cauchy, using the diameters' vanishing.
+2. (M) Locate exactly where completeness enters the nested-sets theorem and where closedness does: name the step each one licenses.
+3. (M) Construct the empty rational intersection explicitly: nested rational intervals around $\sqrt{2}$ with diameters tending to zero.
+4. (H) Explain what the nested-sets theorem becomes for a complete space of functions with the sup-norm, and why the conclusion upgrades from "the limit exists in the big space" to "the convergence is uniform".
+5. (M) Identify the theorem's ancestor in Stage D, and decide what makes this construction a theorem there rather than a definition.
+6. (M) Prove that a Cauchy sequence is bounded, in any metric space.
+7. (H) Trap: two disjoint closed sets in $\mathbb{R}$ can sit at distance zero (the integers, and the shifted reciprocals $n + 1/n$). Reconcile with Cantor's nested-interval theorem, and name the property the sets lack.
+8. (E) Define the diameter of a set, and compute it for $[0, 1] \times \{3\}$ in $\mathbb{R}^2$.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: "diameters tend to zero" for a sup-norm means all points of
+all sets beyond $K$ agree to $\varepsilon$ at every input
+simultaneously, which is the definition of uniform convergence.
+
+Slot 7: Cantor's theorem needs *nested* sets whose diameters vanish,
+not merely disjoint sets that approach; ask which configuration the
+theorem speaks to.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** For $j, k \geq K$ both points sit in $F_K$, whose diameter is
-a bound on their distance; diameters tend to $0$, so the Cauchy
-contract holds. **2.** Completeness produces the limit $x^*$;
-closedness of each $F_k$ keeps the limit inside that $F_k$.
+**1.** For $j, k \geq K$ both points sit in $F_K$, whose diameter is a
+bound on their distance; diameters tend to $0$, so the Cauchy contract
+holds. Verification: the bound tightens with $K$, which is the only
+input the argument uses.
+
+**2.** Completeness produces the limit $x^*$; closedness of each
+$F_k$ keeps the limit inside that $F_k$. The two axioms divide the
+labour: completeness *makes* the limit, closedness *localises* it.
+
 **3.** Take $F_k := [\lfloor 10^k \sqrt{2} \rfloor / 10^k,
-\lceil 10^k \sqrt{2} \rceil / 10^k]$ intersected with
-$\mathbb{Q}$: nested rational intervals, diameters $10^{-k}$,
-common point only $\sqrt{2}$, which is not rational. **4.** Nested
-closed sets of functions with sup-diameters tending to zero share
-exactly one function; convergence is uniform. **5.** Stage D's
-nested-interval construction of the reals from rationals; here the
-construction is a *theorem* because completeness is assumed.
-**6.** The contract with $\varepsilon = 1$ bounds every tail pair; the finite head is bounded by the maximum of finitely many pairwise distances. **7.** $A := \{1, 2, 3, \ldots\}$ and $B := \{n + 1/n : n \geq 2\}$: both closed (discrete), no shared points, yet $d(n, n + 1/n) = 1/n \to 0$. No conflict: Cantor needs *nested* sets whose diameters vanish, not nearby disjoint ones. **8.** $\mathrm{diam}(S) := \sup_{x, y \in S} d(x, y)$; for $[0, 1] \times \{3\}$ it is $1$ (the second coordinate never varies).
+\lceil 10^k \sqrt{2} \rceil / 10^k]$ intersected with $\mathbb{Q}$:
+nested rational intervals, diameters $10^{-k}$, common point only
+$\sqrt{2}$, which is not rational. The intersection in $\mathbb{Q}$ is
+empty while the intervals are nonempty, nested, and closed in
+$\mathbb{Q}$: completeness is exactly the axiom $\mathbb{Q}$ lacks.
+
+**4.** Nested closed sets of functions with sup-diameters tending to
+zero share exactly one function, and the shared diameter bound *is*
+uniform convergence: beyond $K$, all functions agree to $\varepsilon$
+at every input at once. The upgrade is real: the same theorem in the
+sup-norm hands you uniform convergence for free, which pointwise
+nested sets never do.
+
+**5.** Stage D's nested-interval construction of the reals from the
+rationals; here the construction is a *theorem* because completeness
+is assumed rather than built: the logical direction reverses with the
+axiom.
+
+**6.** The contract with $\varepsilon = 1$ bounds every tail pair; the
+finite head is bounded by the maximum of finitely many pairwise
+distances. Two steps: tails are Cauchy-bounded, finite sets are
+bounded.
+
+**7.** Both sets are closed (discrete, no limit points inside
+themselves), disjoint, yet $d(n, n + 1/n) = 1/n \to 0$: distance zero
+between *non-nested* disjoint closed sets. No conflict: Cantor's
+theorem requires nested sets whose diameters *vanish*, and these sets
+do not nest. The property they lack is nesting, the same property
+whose absence made slot 3's rational intersection possible.
+
+**8.** $\mathrm{diam}(S) := \sup_{x, y \in S} d(x, y)$; for
+$[0, 1] \times \{3\}$ it is $1$ (the second coordinate never varies).
+Verification: the diameter realises the largest coordinate spread, and
+the frozen coordinate contributes zero.
 
 </div>
 </details>
@@ -430,34 +472,79 @@ with a one-line metric-space proof, and the payoff: on metrisable
 ground, every completeness tool of this stage is legal, and the
 function spaces of Stage M all live there.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. Define metrisable.
-2. Give the metric proof that metrisable implies Hausdorff.
-3. Give the countable neighbourhood basis of a point in a metric
-   space.
-4. State Urysohn's theorem with all three hypotheses.
-5. Why does metrisability matter for everything this stage proved?
-6. Show the lower-limit topology's failure of second countability
-   needs a diagonal argument, and state the contradiction in one
-   line.
-7. Is every metric space Hausdorff? Prove or give the one-line
-   reason.
-8. State what metrisability licenses for this chapter's theorems.
+1. (E) Define metrisable, and give the one-line proof that metrisable implies Hausdorff.
+2. (M) Exhibit the countable neighbourhood basis of a point in a metric space.
+3. (M) State Urysohn's metrisation theorem with all three hypotheses, and decide which of them the lower-limit topology violates.
+4. (H) Trap: "the lower-limit topology is regular and first countable, so it must be metrisable." Diagnose the missing hypothesis, and state the one-line contradiction the diagonal argument produces.
+5. (M) Explain what metrisability licenses for this chapter's theorems.
+6. (E) Decide whether every metric space is Hausdorff, with the one-line reason.
+7. (M) Show that the lower-limit topology's failure of second countability needs a diagonal argument, and state the contradiction in one line.
+8. (H) Synthesise: which of this chapter's theorems transfer to a space proved metrisable, and what does the licence cost.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: separable plus metric forces second countable; ask whether
+the lower-limit line is separable and second countable at once.
+
+Slot 8: the licence transfers completeness, Cantor intersection, and
+Baire; ask what all three cost in a non-metric topology built by
+hand.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Some metric's open balls generate exactly the given topology.
-**2.** Distinct $x \neq y$ have $d(x, y) = r > 0$; the balls of
-radius $r/2$ around each are disjoint and open. **3.** The balls
-$B(x, 1/k)$, $k = 1, 2, 3, \ldots$: every neighbourhood of $x$
-contains one of them. **4.** Hausdorff + regular + second countable
-implies metrisable. **5.** Completeness, Cantor intersection, and
-Baire were proved for metric spaces; metrisability is the licence
-that transfers them to a space built topologically.
-**6.** A countable base list $B_1, B_2, \ldots$ is beaten by the point $x :=$ the diagonal choice $\min_k (x_k + \epsilon_k)$-style construction: $[x, x + \delta)$ contains no listed member with $x \notin B_k$ chosen inside $[x_k, x)$. **7.** Yes: distinct $x \neq y$ have $r := d(x, y) > 0$, and the balls of radius $r/2$ are disjoint opens. **8.** Once a topology is metrisable, completeness, Cantor intersection, and Baire (all proved for metrics) apply to it directly.
+**1.** A topology is metrisable when some metric's open balls generate
+exactly it. Hausdorff proof: distinct $x \neq y$ have $d(x, y) = r >
+0$; the balls of radius $r/2$ around each are disjoint and open, the
+Hausdorff separation.
+
+**2.** The balls $B(x, 1/k)$, $k = 1, 2, 3, \ldots$: every
+neighbourhood of $x$ contains one of them, and countability is the
+point (this basis is what second countability demands).
+
+**3.** Hausdorff + regular + second countable implies metrisable. The
+lower-limit topology is regular and first countable but *not* second
+countable (slot 7's diagonal argument): hypothesis three fails.
+
+**4.** The missing hypothesis is second countability, and the
+one-line contradiction: if the Sorgenfrey line were metrisable, its
+separability would force a countable base, but the diagonal argument
+produces uncountably many disjoint half-open intervals, each needing
+a distinct base element. The trap's premise (regular + first
+countable) is true and still insufficient.
+
+**5.** Completeness, Cantor intersection, and Baire were proved for
+metric spaces; metrisability is the licence that transfers them to a
+space built topologically. Without the licence, 2B Sections 1 to 3
+apply to nothing built in 2A.
+
+**6.** Yes: distinct $x \neq y$ have $r := d(x, y) > 0$, and the
+balls of radius $r/2$ are disjoint opens. The one-line reason is the
+triangle inequality's strict version.
+
+**7.** A countable base list $B_1, B_2, \ldots$ is beaten by the
+point $x := $ the diagonal choice over the half-open intervals: each
+$[x_k, x_k + \delta_k)$ fails to contain $B_k$, and the intersection
+construction produces $[x, x+\delta)$ containing no listed member.
+The contradiction: a base that lists every open set cannot exist,
+which is second countability's failure.
+
+**8.** Once a topology is metrisable, completeness, Cantor
+intersection, and Baire (all proved for metrics) apply to it
+directly, which is the licence 2B Sections 1 to 3 spent. The cost:
+the licence is a theorem requiring the topology to come from a
+metric, and spaces built by hand (the Sorgenfrey line) pay by
+staying outside.
 
 </div>
 </details>
