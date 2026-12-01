@@ -90,18 +90,6 @@ apply verbatim, since the chain rule underlies them and extends to the
 boundary (both the representation and its extension restrict to the same
 map on the half-space part).
 
-**Quick check.**
-:::note[Quick check]
-
-1. What is the half-space and where is its boundary?
-2. What does smooth on a subset of the half-space mean?
-3. Which compatibility clause keeps the boundary well defined?
-4. What manifold is the boundary?
-5. Which deep theorem would make the boundary clause automatic?
-
-*Answers:* **1.** The set of points with nonnegative last coordinate; the hyperplane where it is zero. **2.** Extendable to a smooth map on an open subset of the full space. **3.** Transitions carry the boundary hyperplane into itself. **4.** An (n minus 1)-dimensional manifold with the restricted charts. **5.** Invariance of domain (algebraic topology; outside this course).
-
-:::
 ## 2. Orientation
 
 **Definition.** An **orientation** of an $n$-dimensional vector space $V$ is
@@ -178,17 +166,63 @@ oriented with respect to one outward vector iff with respect to the other.
 $\blacksquare$
 
 **Quick check.**
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. What is an orientation of a vector space?
-2. What makes an atlas oriented?
-3. Define the outward vectors at a boundary point.
-4. State the outward-first boundary orientation.
-5. Why is it independent of the chosen outward vector?
+1. (E) Define the orientation of a vector space, and decide how many orientations a 1-dimensional space has.
+2. (M) Prove that an atlas with all-positive Jacobian transitions gives a consistent orientation, and decide what breaks when one transition has negative determinant.
+3. (H) Trap: "the boundary's outward vector is the one pointing away from the manifold's interior, so it is canonical." Diagnose the circularity, and state the outward-first convention's actual definition.
+4. (M) Verify the outward-first boundary orientation's independence from the chosen outward vector, using the triangular change-of-basis matrix.
+5. (M) Compute the boundary orientation of the half-line $[0, \infty)$ at the point $0$, and decide whether the empty set's orientation is a convention.
 
-*Answers:* **1.** One of the two classes of bases under positive-determinant equivalence. **2.** Every transition has positive Jacobian determinant. **3.** Those mapping to negative last coordinate in one (hence any, Lemma 2.1) chart. **4.** The outward vector followed by the boundary basis is positively oriented in the ambient tangent space. **5.** The change-of-basis between two outward vectors is triangular with positive determinant (Lemma 2.2).
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: "away from the interior" presumes you already know which side
+is the interior; ask what chart-independent fact defines it.
+
+Slot 5: the half-line's boundary is $\{0\}$, a single point; the
+outward direction in $\mathbb{R}$ is negative, and the convention
+combines it with the boundary basis.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** An orientation of $V$ is a choice of one of the two connected
+components of its set of ordered bases, under positive-determinant
+equivalence. A $1$-dimensional space has exactly two orientations:
+"positive direction" or "negative direction", no further structure.
+**2.** Positive Jacobian determinant on every transition means the
+orientation transports consistently across overlapping charts; one
+negative determinant flips the orientation on one chart against the
+next, making the global orientation inconsistent.
+**3.** The circularity: "away from the interior" presumes you already
+know which side is the interior, which is the fact being defined.
+The outward-first convention's actual definition: the outward vector
+followed by the boundary basis is positively oriented in the ambient
+tangent space. The convention is constructive, not circular.
+**4.** Any two outward vectors are triangularly related with positive
+determinant (Lemma 2.2), so the boundary orientation is independent
+of which outward vector was chosen. The independence is what makes
+the boundary orientation a property of the boundary itself rather
+than of the construction.
+**5.** The half-line's boundary is $\{0\}$: the outward direction in
+$\mathbb{R}$ is negative, and the convention combines it with the
+boundary basis (one-dimensional by construction). The empty set's
+orientation is a convention: no basis exists, so no orientation is
+chosen, but the convention assigns one formally for functoriality.
+
+</div>
+</details>
 
 :::
+
 **Ponder (attempt the coordinate change).** Attempt to integrate the 2-form $dx \wedge dy$ over a region and then over the same region read through the map $(x, y) \mapsto (2x, 3y)$. What must happen to the form for the integral to be invariant, and what object computes the correction?
 
 <details class="wn-spoiler">

@@ -763,20 +763,34 @@ D'Alembert's principle requires that constraint forces do no virtual work. This 
 
 :::note[Quick check]
 
-1. State d'Alembert's principle, and name the displacement class it quantifies over.
-2. Classify: the bead on a wire, a gas molecule in a box, a pendulum of fixed length, a block on a table with friction. Which constraint is not ideal?
-3. A particle confined to a sphere of radius R: how many generalised coordinates, and what are the natural ones?
-4. Why do constraint forces never appear in the Lagrangian equations of the next section?
-5. What is the difference between holonomic and non-holonomic constraints, and which is harder?
-6. Give the degrees of freedom of two beads connected by a rigid rod of fixed length, free in 3D.
-7. Why does freezing time matter in the definition of virtual displacement?
-8. State the count: N particles, k independent holonomic constraints.
+1. (M) State d'Alembert's principle, and name the displacement class it quantifies over.
+2. (M) Classify: the bead on a wire, a gas molecule in a box, a pendulum of fixed length, a block on a table with friction. Decide which constraint is not ideal, and diagnose the mistake a friction-is-ideal classification would make downstream.
+3. (E) Construct the generalised coordinates for a particle confined to a sphere of radius R: how many, and what are the natural ones?
+4. (M) Explain why constraint forces never appear in the Lagrangian equations of the next section, from d'Alembert's principle.
+5. (M) Contrast holonomic and non-holonomic constraints, and decide which is harder by exhibiting the standard example that cannot be integrated away.
+6. (E) Count the degrees of freedom of two beads connected by a rigid rod of fixed length, free in 3D.
+7. (M) Decide why freezing time matters in the definition of virtual displacement, and exhibit the moving-constraint trap.
+8. (M) Derive the degrees-of-freedom count for N particles with k independent holonomic constraints.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: an ideal constraint does no work under virtual displacements;
+test each candidate by asking whether its force can act along an
+allowed displacement.
+
+Slot 5: try to integrate a rolling-without-slipping relation into a
+statement about coordinates alone, and watch the attempt fail.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** The virtual work of the applied forces vanishes for every virtual displacement compatible with the constraints; the quantifier is over virtual (constraint-compatible, time-frozen) displacements. **2.** Bead: holonomic ideal; box walls: ideal holonomic; pendulum: ideal holonomic; table friction: NOT ideal (it does work and depends on the normal force). **3.** Two: latitude and longitude on the sphere. **4.** Because d'Alembert's principle eliminated them: the principle is precisely the statement that ideal constraint forces do no virtual work, so the equations contain only applied forces. **5.** Holonomic constraints are equations among coordinates (finitely many generalised coordinates suffice); non-holonomic ones involve velocities or inequalities and generally cannot be integrated away: they are harder. **6.** Two free beads carry 6 coordinates; the fixed length is 5 constraints (the pair's relative position is fixed in direction and magnitude minus one): the pair has 5 degrees of freedom. **7.** Freezing time prevents moving constraints from doing work through their own motion: a moving wire CAN pump energy into the system during a real displacement. **8.** 3N minus k: the number of independent generalised coordinates equals the degrees of freedom.
+**1.** The virtual work of the applied forces vanishes for every virtual displacement compatible with the constraints; the quantifier is over virtual (constraint-compatible, time-frozen) displacements. **2.** Bead: holonomic ideal; box walls: ideal holonomic; pendulum: ideal holonomic; table friction: NOT ideal, the wrong one (its force does work along real displacements and depends on the normal force). Downstream mistake avoided: treating friction as ideal would let the Lagrangian equations silently drop the force that stops the block. **3.** Two: latitude and longitude on the sphere. **4.** Because d'Alembert's principle eliminated them: the principle is precisely the statement that ideal constraint forces do no virtual work, so the equations contain only applied forces. **5.** Holonomic constraints are equations among coordinates (finitely many generalised coordinates suffice); non-holonomic ones involve velocities or inequalities and generally cannot be integrated away: they are harder. **6.** Two free beads carry 6 coordinates; the fixed length is 5 constraints (the pair's relative position is fixed in direction and magnitude minus one): the pair has 5 degrees of freedom. **7.** Freezing time prevents moving constraints from doing work through their own motion: a moving wire CAN pump energy into the system during a real displacement. **8.** 3N minus k: the number of independent generalised coordinates equals the degrees of freedom.
 
 </div>
 </details>
@@ -1271,14 +1285,28 @@ the Hamiltonian formulation requires special treatment (Dirac brackets or Constr
 
 :::note[Quick check]
 
-1. Define conjugate momentum, and state Hamilton's equations.
-2. Compute the Hamiltonian for L = (1/2) m v^2 - V(x), and state what it equals when V is time-independent.
-3. State the Legendre transform and what makes it invertible.
-4. State Liouville's theorem, and name the phase-space picture it supports.
-5. Why does dH/dt = 0 when the Lagrangian has no explicit time dependence?
-6. Derive Hamilton's equations for the harmonic oscillator, and name the phase-space curves.
-7. What does the Poisson bracket of two quantities compute?
-8. Contrast the Lagrangian and Hamiltonian pictures: which variables does each use?
+1. (E) Define conjugate momentum, and derive Hamilton's equations from the Legendre-transformed Hamiltonian.
+2. (M) Compute the Hamiltonian for $L = \tfrac{1}{2}mv^2 - V(x)$, and decide what it equals when $V$ is time-independent.
+3. (M) Derive the Legendre transform's invertibility condition, and decide what fails for a quadratic kinetic term with a singular mass matrix.
+4. (M) Prove Liouville's theorem's consequence for phase-space volume, and sketch the picture it supports.
+5. (M) Derive $dH/dt = 0$ when the Lagrangian has no explicit time dependence, and decide whether the converse holds.
+6. (M) Derive Hamilton's equations for the harmonic oscillator, and name the phase-space curves.
+7. (H) Compute the Poisson bracket $\{F, G\}$ of two quantities, and derive what it computes: the rate of change of $F$ under $G$'s generated flow.
+8. (H) Contrast the Lagrangian and Hamiltonian pictures: derive which variables each uses, and decide which formulation makes conserved quantities visible.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: the Legendre transform is invertible when the map velocity to
+momentum is strictly convex; ask which kinetic energies fail.
+
+Slot 7: the Poisson bracket of two observables computes the rate of
+change of one along the other's generated flow; dynamics is the
+special case $G = H$.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -5953,22 +5981,95 @@ who achieved BEC at temperatures of a few hundred nanokelvin. $\blacksquare$
 
 Bose-Einstein condensation is the ultimate quantum overcrowding. When bosonic atoms are cooled below a critical temperature, their thermal de Broglie wavelengths overlap, and a macroscopic fraction collapses into the single lowest-energy quantum state. Unlike a classical gas, where particles are distinguishable and distribute across energies, bosons are indistinguishable and happily occupy the same state. The condensate fraction grows as temperature drops, like snow accumulating on the ground. BEC is a purely statistical phenomenon requiring no interparticle interactions, making it a textbook example of phase transition driven solely by quantum mechanics.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. What happens below the Bose-Einstein critical temperature?
-2. Write the critical temperature's scaling with density.
-3. State the condensed fraction at temperature T below T_c.
-4. What happens to the condensate fraction at zero temperature?
-5. Name the 1995 experiment and its atom.
-6. Why do photons not undergo Bose-Einstein condensation at ordinary conditions?
-7. What is the Bose gas's chemical potential below T_c?
-8. Name the prediction's year and the predictor who extended Bose's statistics.
+1. (E) Compute the condensate fraction at $T = T_c/2$ from the ideal-gas law $N_0/N = 1 - (T/T_c)^{3/2}$, and state what the other third is doing.
+2. (E) A rubidium cloud's condensate forms at $400\,\text{nK}$ at density $n$. Compute the new $T_c$ if the cloud is compressed to $8$ times the density, and state the scaling used.
+3. (M) Show that the excited states' capacity saturates below $T_c$: derive $N_\text{ex} \propto T^{3/2}$ from the chemical potential's pinning to the ground state, and explain where every additional atom goes.
+4. (M) State the chemical potential below $T_c$ in the ideal model, and decide how atom-atom interactions spoil the ideal answer.
+5. (H) Trap: "Photons cannot Bose-condense because they have no mass." Decide whether the conclusion is right, diagnose why the stated reason is wrong, and name the system where photon condensation was demonstrated.
+6. (M) Compute the condensate fraction at $T = T_c/10$, and decide what limits pushing the temperature further.
+7. (M) State the ideal model's condensate fraction at $T = 0$, and decide how atom-atom interactions change it.
+8. (H) The prediction took seventy years to realise (1925 to 1995). Identify the two experimental walls, and name the cooling machine that solved both.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: Bose statistics photons certainly obey; ask instead whether a
+photon's *number* is conserved when the walls absorb and re-emit, and
+what that does to $\mu$.
+
+Slot 8: the two walls are density and temperature: the cloud needs
+$n$ large enough that $T_c$ exceeds the nanokelvin floor, and it must
+not solidify on the way down.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** The ground state acquires a macroscopic occupation: the condensate forms. **2.** T_c scales as the density to the two-thirds, times Planck and mass constants. **3.** 1 - (T / T_c)^{3/2}: a power-law depletion as T rises. **4.** The fraction reaches one: all particles in the ground state. **5.** Eric Cornell and Carl Wieman's rubidium-87 condensate, with Wolfgang Ketterle's sodium work the same year: the 2001 Nobel Prize. **6.** Photon number is not conserved: the chemical potential sticks at zero, and sunlight's thermal distribution has no critical temperature. **7.** Stuck at the ground-state energy: adding particles all enter the condensate without changing mu. **8.** Bose's 1924 counting and Einstein's 1925 extension: the condensation is Einstein's prediction.
+**1.** $N_0/N = 1 - (1/2)^{3/2} = 1 - 0.354 \approx 0.65$: two thirds
+condensed, one third in the excited cloud. The excited fraction
+scales as $(T/T_c)^{3/2}$, so halving temperature removes about
+two-thirds of the thermal population, not half.
+
+**2.** $T_c \propto n^{2/3}$, so eightfold density multiplies $T_c$ by
+$8^{2/3} = 4$: the new transition is $1.6\,\mu\text{K}$. Compression
+is the standard knob (the optical trap's potential is turned up),
+which is why condensates are made at high density and then cooled.
+
+**3.** At $\mu \to 0$ the excited states' capacity saturates:
+$N_\text{ex} = \frac{V}{\lambda^3}\zeta(3/2) \propto T^{3/2}$, capped
+because the exponential's $-1$ forbids packing more into the thermal
+band. Below $T_c$, every atom beyond that ceiling drops into the
+ground state: the condensate is the overflow, and its fraction
+$1 - (T/T_c)^{3/2}$ is the overflow's share.
+
+**4.** $\mu = 0$ exactly (pinned to the ground-state energy) in the
+ideal thermodynamic-limit gas. Interactions shift it slightly negative
+(mean-field repulsion raises the ground state's energy, so $\mu$
+sits at a small positive value inside the condensate), which is why
+real condensates' fractions sit a few per cent below the ideal
+prediction and why Gross-Pitaevskii theory exists.
+
+**5.** The conclusion is right at ordinary conditions, the reason is
+wrong. Photons obey Bose statistics perfectly; what blocks condensation
+is that their *number is not conserved*: walls absorb and re-emit
+photons, so $\mu \to 0$ and no macroscopic ground-state pile-up can
+build. The demonstration (2010, dye-filled optical cavity) conserved
+the photon number by making the cavity losses slow compared with the
+thermalisation, and tuned the effective mass via the dye's
+refractive index: photon condensation exists where number is
+engineered to be conserved.
+
+**6.** $N_0/N = 1 - (0.1)^{3/2} \approx 0.97$: ninety-seven per cent
+condensed. The limit is not temperature but time: at $T_c/10$ the
+remaining thermal cloud evaporates slowly, and further cooling trades
+atoms (three-body recombination losses grow with density) for
+fraction, a losing trade below about $0.2\,T_c$.
+
+**7.** The ideal model predicts $N_0/N \to 1$ exactly at $T = 0$.
+Interactions deplete it: the atoms' mutual repulsion ejects a few per
+cent of the condensate into the quantum-depleted cloud even at zero
+temperature (Hugenholtz-Pines shifts, quantum depletion), so real
+condensates plateau near $99\%$, and the depletion is measured, not
+assumed.
+
+**8.** Wall one: density. $T_c \propto n^{2/3}$ demands $n \sim
+10^{20}\,\text{m}^{-3}$ at nanokelvin $T_c$, and dilute atomic vapours
+at that density recombine into solids unless held in vacuum. Wall two:
+cooling. Reaching below $T_c$ needs evaporative cooling inside a
+magnetic trap, a machine that selectively boils off the hottest atoms
+while the trap holds the rest. The magneto-optical trap plus
+evaporative cooling solved both, and Cornell, Wieman, and Ketterle
+shared the 2001 Nobel for the condensate itself. (Provenance:
+Einstein's 1925 prediction; the 1995 rubidium and sodium
+realisations.)
 
 </div>
 </details>
@@ -6251,14 +6352,29 @@ The Maxwell-Boltzmann distribution is what quantum statistics looks like when pa
 
 :::note[Quick check]
 
-1. When do the Fermi-Dirac and Bose-Einstein distributions reduce to Maxwell-Boltzmann, and in terms of what criterion?
-2. State the Maxwell-Boltzmann speed distribution's shape and its most probable speed.
-3. Write the classical $N$-particle partition function and explain the role of the factor $1/N!$.
-4. State the equipartition theorem's assignment per quadratic degree of freedom, and give the mean energy of a 3D point particle.
-5. How does the Maxwell-Boltzmann distribution follow from maximum entropy?
-6. Derive the shape of the barometric formula from hydrostatic balance.
-7. What is the effusion flux through a small hole, and how does it scale with pressure and temperature?
-8. State the mean free path and the origin of its numerical factor.
+1. (M) Decide when the Fermi-Dirac and Bose-Einstein distributions reduce to Maxwell-Boltzmann, and state the criterion in terms of the degeneracy parameter.
+2. (E) Sketch the Maxwell-Boltzmann speed distribution's shape and compute its most probable speed for nitrogen at $300\,\text{K}$.
+3. (M) Write the classical $N$-particle partition function and explain what goes wrong without the factor $1/N!$ (the Gibbs paradox).
+4. (E) Compute the mean energy of a 3D point particle from equipartition's per-quadratic-degree assignment.
+5. (H) Show that the Maxwell-Boltzmann distribution maximises the Shannon entropy subject to fixed mean energy and particle number.
+6. (M) Derive the barometric formula's shape from hydrostatic balance.
+7. (M) Compute the effusion flux through a small hole and its scaling with pressure and temperature.
+8. (M) Derive the mean free path from a collision cylinder, and explain the origin of its $\sqrt{2}$ factor.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: maximise with two Lagrange multipliers, one per constraint
+(mean energy and particle number); the exponential family is the
+unique solution.
+
+Slot 8: the colliding particle sweeps a cylinder whose radius is
+twice the molecular radius, because both discs move; the $\sqrt{2}$
+is relative motion.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -7030,20 +7146,34 @@ The total mean-square voltage across the capacitor is $\langle V_C^2 \rangle = k
 
 :::note[Quick check]
 
-1. Write the perturbed Hamiltonian used in linear response and the response integral it produces.
-2. State the quantum response function and its ingredients.
-3. State the classical form of the fluctuation-dissipation theorem.
-4. What spectrum does a damped harmonic oscillator produce, and where does it peak?
-5. State the Johnson-Nyquist noise formula and name its ingredients.
-6. Compute the noise voltage squared for a 10 k$\Omega$ resistor at 300 K over a 1 MHz bandwidth.
-7. Why is Johnson-Nyquist noise fundamental rather than an engineering nuisance?
-8. Reconstruct Nyquist's 1928 equipartition argument from a matched line.
+1. (M) Derive the perturbed Hamiltonian used in linear response and the response integral it produces: for $\mathcal{H}(t) = \mathcal{H}_0 - f(t)A$, show the first-order response takes the convolution form.
+2. (M) Show that the quantum response function is a retarded (causal) commutator of the observable with itself, evaluated in equilibrium, and name its ingredients.
+3. (M) Connect the two sides of the classical fluctuation-dissipation theorem: identify which part of $S(\omega)$ is the fluctuation spectrum and which part of $\chi''(\omega)$ is the dissipation.
+4. (E) Decide what spectrum a damped harmonic oscillator produces, and locate its peak.
+5. (E) Write the Johnson-Nyquist noise formula and name its ingredients.
+6. (E) Compute the noise voltage squared for a 10 k$\Omega$ resistor at 300 K over a 1 MHz bandwidth.
+7. (M) Decide why Johnson-Nyquist noise is fundamental rather than an engineering nuisance.
+8. (H) Reconstruct Nyquist's 1928 equipartition argument from a matched line.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: the theorem's two sides are the fluctuation spectrum and the
+dissipation; name which part of $S(\omega)$ measures the noise and
+which part of $\chi''(\omega)$ measures the loss.
+
+Slot 8: equipartition gives every line mode $k_B T$; a Thevenin source
+of $V_n^2/4R$ delivers that to a matched load.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $\mathcal{H}(t) = \mathcal{H}_0 - f(t) A$ with $A$ the observable conjugate to the field $f(t)$; the first-order response is $\langle A(t) \rangle - \langle A \rangle_0 = \int_{-\infty}^{t} \chi_{AA}(t - t') f(t')\, dt'$. **2.** $\chi_{AA}(t) = \frac{i}{\hbar} \theta(t) \langle [A(t), A(0)] \rangle_0$: a retarded (causal) commutator of the observable with itself, evaluated in equilibrium. **3.** $S(\omega) = \frac{2 k_B T}{\omega} \chi''(\omega)$: the fluctuation power spectrum equals the absorptive (imaginary) part of the susceptibility times $2 k_B T / \omega$. **4.** A Lorentzian: $\chi''(\omega) = \gamma \omega / [(\omega_0^2 - \omega^2)^2 + \gamma^2 \omega^2]$, peaked at the natural frequency $\omega_0$. **5.** $\langle V^2 \rangle = 4 k_B T R \Delta f$ with $R$ the resistance and $\Delta f$ the measured bandwidth. **6.** $4 \times (1.38 \times 10^{-23}) \times 300 \times 10^4 \times 10^6 \approx 1.66 \times 10^{-10}\ \mathrm{V^2}$, that is about 13 microvolts rms. **7.** It arises from the thermal motion of the charge carriers themselves: no cooling of the circuit removes it short of cooling the resistor, and it sets the noise floor of every amplifier. **8.** Each line mode carries $k_B T$, so matched resistors trade $k_B T \Delta f$ per bandwidth; a Thevenin source delivers $V_n^2/4R$ to a matched load, and equating the two gives $\langle V^2 \rangle = 4 k_B T R \Delta f$.
+**1.** $\mathcal{H}(t) = \mathcal{H}_0 - f(t) A$ with $A$ the observable conjugate to the field $f(t)$; the first-order response is $\langle A(t) \rangle - \langle A \rangle_0 = \int_{-\infty}^{t} \chi_{AA}(t - t') f(t')\, dt'$. **2.** $\chi_{AA}(t) = \frac{i}{\hbar} \theta(t) \langle [A(t), A(0)] \rangle_0$: a retarded (causal) commutator of the observable with itself, evaluated in equilibrium. **3.** $S(\omega) = \frac{2 k_B T}{\omega} \chi''(\omega)$: the fluctuation power spectrum equals the absorptive (imaginary) part of the susceptibility times $2 k_B T / \omega$. The wrong path is adjusting one side independently: the theorem forbids reducing fluctuations without reducing dissipation, and vice versa, because both are the same correlation function read two ways. **4.** A Lorentzian: $\chi''(\omega) = \gamma \omega / [(\omega_0^2 - \omega^2)^2 + \gamma^2 \omega^2]$, peaked at the natural frequency $\omega_0$. **5.** $\langle V^2 \rangle = 4 k_B T R \Delta f$ with $R$ the resistance and $\Delta f$ the measured bandwidth. **6.** $4 \times (1.38 \times 10^{-23}) \times 300 \times 10^4 \times 10^6 \approx 1.66 \times 10^{-10}\ \mathrm{V^2}$, that is about 13 microvolts rms. **7.** It arises from the thermal motion of the charge carriers themselves: no cooling of the circuit removes it short of cooling the resistor, and it sets the noise floor of every amplifier. **8.** Each line mode carries $k_B T$, so matched resistors trade $k_B T \Delta f$ per bandwidth; a Thevenin source delivers $V_n^2/4R$ to a matched load, and equating the two gives $\langle V^2 \rangle = 4 k_B T R \Delta f$.
 
 </div>
 </details>
@@ -7415,20 +7545,34 @@ $\blacksquare$
 
 :::note[Quick check]
 
-1. State the time-domain fluctuation-dissipation theorem for the response function.
-2. Extract the Einstein relation from the Brownian velocity correlation $\langle v(t) v(0) \rangle = (k_B T/m) e^{-t/\tau}$.
-3. State the Johnson-Nyquist spectrum and the frequency range of its whiteness.
-4. Write the Jarzynski equality and define its average.
-5. Derive the second law from Jarzynski's equality in one line, and give the quasi-static limit.
-6. Where was the equality verified experimentally, and on what systems?
-7. Write the Crooks fluctuation theorem.
-8. Show how Crooks implies Jarzynski, and locate the crossing point of the two work distributions.
+1. (M) Show that the time-domain fluctuation-dissipation theorem expresses the response function as a derivative of an equilibrium autocorrelation.
+2. (M) Extract the Einstein relation from the Brownian velocity correlation $\langle v(t) v(0) \rangle = (k_B T/m) e^{-t/\tau}$, and name the memory time's role.
+3. (E) State the Johnson-Nyquist spectrum and the frequency range of its whiteness.
+4. (E) Write the Jarzynski equality and define its average.
+5. (M) Derive the second law from Jarzynski's equality in one line, diagnose the apparent single-trajectory violation, and give the quasi-static limit.
+6. (E) Decide where the equality was verified experimentally, and on what systems.
+7. (M) Write the Crooks fluctuation theorem, and identify what it compares.
+8. (H) Show how Crooks implies Jarzynski, and locate the crossing point of the two work distributions.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: Jensen's inequality turns the exponential average into a
+statement about the mean work; the quasi-static limit collapses the
+work distribution onto one point.
+
+Slot 8: the ratio $P_F(W)/P_R(-W)$ equals $e^{\beta(W - \Delta F)}$;
+the crossing is where the ratio is one.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $\chi(t) = \frac{1}{k_B T} \frac{d}{dt} \langle A(t) A(0) \rangle$: the response is a derivative of an equilibrium autocorrelation. **2.** Differentiating the correlation and integrating the response gives mobility $\mu = e\tau/m$: the memory time of the correlation is the mobility, and with $\langle v^2 \rangle = k_B T/m$ it becomes $D = \mu k_B T$. **3.** $S_V(f) = 4 k_B T R$, white (frequency-independent) up to $f \sim k_B T/h$; the variance in a bandwidth is $\langle V^2 \rangle = 4 k_B T R \Delta f$. **4.** $\langle e^{-\beta W} \rangle = e^{-\beta \Delta F}$, averaged over many realisations of a drive taking the system from equilibrium $A$ to equilibrium $B$. **5.** Jensen: $\langle e^{-\beta W} \rangle \ge e^{-\beta \langle W \rangle}$ gives $\langle W \rangle \ge \Delta F$. Quasi-static driving collapses the work distribution to a delta at $\Delta F$. **6.** Single-molecule pulling experiments (RNA, DNA hairpins) with optical tweezers: far-from-equilibrium pulls still satisfy the equality. **7.** $P_F(W)/P_R(-W) = e^{\beta (W - \Delta F)}$: the entire forward distribution against the reversed backward distribution. **8.** Multiply $P_F(W) e^{-\beta W}$ by $e^{-\beta\Delta F}$ rewritten via the theorem and integrate: $\int P_F(W) e^{-\beta W} dW = e^{-\beta \Delta F} \int P_R(-W) dW = e^{-\beta \Delta F}$. The crossing sits at $W = \Delta F$, where the ratio is 1.
+**1.** $\chi(t) = \frac{1}{k_B T} \frac{d}{dt} \langle A(t) A(0) \rangle$: the response is a derivative of an equilibrium autocorrelation. **2.** Differentiating the correlation and integrating the response gives mobility $\mu = e\tau/m$: the memory time of the correlation is the mobility, and with $\langle v^2 \rangle = k_B T/m$ it becomes $D = \mu k_B T$. **3.** $S_V(f) = 4 k_B T R$, white (frequency-independent) up to $f \sim k_B T/h$; the variance in a bandwidth is $\langle V^2 \rangle = 4 k_B T R \Delta f$. **4.** $\langle e^{-\beta W} \rangle = e^{-\beta \Delta F}$, averaged over many realisations of a drive taking the system from equilibrium $A$ to equilibrium $B$. **5.** Jensen: $\langle e^{-\beta W} \rangle \ge e^{-\beta \langle W \rangle}$ gives $\langle W \rangle \ge \Delta F$. The naive violation (a single trajectory with $W < \Delta F$) is a mistake of reading a sample as the average: rare trajectories with negative dissipated work are exactly balanced by the many that dissipate positively. Quasi-static driving collapses the work distribution to a delta at $\Delta F$. **6.** Single-molecule pulling experiments (RNA, DNA hairpins) with optical tweezers: far-from-equilibrium pulls still satisfy the equality. **7.** $P_F(W)/P_R(-W) = e^{\beta (W - \Delta F)}$: the entire forward distribution against the reversed backward distribution. **8.** Multiply $P_F(W) e^{-\beta W}$ by $e^{-\beta\Delta F}$ rewritten via the theorem and integrate: $\int P_F(W) e^{-\beta W} dW = e^{-\beta \Delta F} \int P_R(-W) dW = e^{-\beta \Delta F}$. The crossing sits at $W = \Delta F$, where the ratio is 1.
 
 </div>
 </details>
@@ -7964,22 +8108,104 @@ The specific heat jump at $T_c$: $\Delta C = T_c a_0^2/(2b) = 400 \times 0.25/(4
 
 Landau theory is a mathematical framework for understanding how systems choose between ordered and disordered states. The order parameter tracks the degree of ordering, like magnetization in a magnet. Above the critical temperature, thermal fluctuations destroy order. Below it, the free energy landscape develops two minima, and the system must choose one, breaking symmetry. The theory is powerful because it makes few assumptions about microscopic details, capturing universal features of continuous phase transitions through simple polynomial expansions.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. Write Landau's free energy for a ferromagnet and identify the order parameter.
-2. State the zero-field solutions of the theory above and below $T_c$.
-3. What is the temperature dependence of the spontaneous magnetisation, and which exponent does it give?
-4. Compute the susceptibility above $T_c$ and its divergence.
-5. What does Landau theory predict for the specific heat at $T_c$?
-6. Which symmetry is broken at the transition, and what does 'spontaneously' mean here?
-7. Why does Landau theory fail near $T_c$, and which framework repairs it?
-8. Give an everyday example of spontaneous symmetry breaking in a ferromagnet.
+1. (E) A ferromagnet's free energy per mole is $F = F_0 + 500 (T - T_c) M^2 + 10^4 M^4$ with $T_c = 1000\,\text{K}$. At $T = 990\,\text{K}$: compute the two stable magnetisations and the depth of each minimum below $F_0$.
+2. (E) Derive the susceptibility above $T_c$, $\chi = 1/(2a(T - T_c))$, for the same constants, and evaluate it at $T = T_c + 20\,\text{K}$.
+3. (M) Show that the singular part of the specific heat below $T_c$ is $C_\text{sing} = \frac{a^2}{2b}(T_c - T)$: a finite jump at $T_c$ with no divergence, and explain why real systems (the lambda transition) disagree.
+4. (M) In a small field $H$ above $T_c$, derive $M = H/(2a(T - T_c))$ and decide which laboratory measurement reads $\chi$ directly.
+5. (H) Trap: "Landau theory fails near $T_c$ because the coefficients $a$ and $b$ are temperature-dependent; refitting them with a smooth parametrisation repairs the theory." Diagnose the misdiagnosis, and name the repair that actually works.
+6. (M) Show that the zero-field Landau free energy is invariant under $M \to -M$, explain what dynamically breaks the symmetry below $T_c$, and state precisely what "spontaneous" adds beyond "the Hamiltonian treats both minima alike".
+7. (M) Identify the order parameter for (i) the helium-4 superfluid transition, (ii) a ferroelectric transition, (iii) the liquid-gas transition, and decide whether Landau predicts different exponents for the three.
+8. (H) Compute Landau's predicted $\beta$ and $\gamma$ for nickel, and set them against the measured $\beta = 0.36$, $\gamma = 1.35$. Decide whether the discrepancy is a small correction or a qualitative failure, and name the framework that repairs it.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: the coefficients being smooth functions of temperature is not
+the failure, because the failure appears *with* smooth coefficients
+already fitted; ask what quantity's fluctuations grow without bound as
+$T \to T_c$.
+
+Slot 8: compare each exponent's relative error, not its absolute value;
+then ask which theory resums the fluctuations mean-field drops.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $F = F_0 + a(T - T_c) M^2 + b M^4$ (plus $-HM$ with a field): the order parameter is the magnetisation $M$, the macroscopic quantity that is zero in the disordered phase and nonzero below $T_c$. **2.** Above $T_c$ ($a > 0$) the unique minimum is $M = 0$. Below $T_c$ ($a < 0$) $M = 0$ turns into a maximum and two minima appear at $M = \pm \sqrt{a_0 (T_c - T)/b}$. **3.** $M \propto (T_c - T)^{1/2}$: the mean-field exponent $\beta = 1/2$. **4.** Minimising with field gives $2 a (T - T_c) M - H = 0$, so $\chi = 1/(2 a (T - T_c))$: divergence with mean-field exponent $\gamma = 1$. **5.** A finite jump at $T_c$ (a second-order transition in the Ehrenfest sense), because $M^2 \propto T_c - T$ enters the free energy linearly: Landau theory predicts no divergence, while real systems (the lambda transition) diverge. **6.** The flip symmetry $M \to -M$ of the free energy: below $T_c$ the system must settle into one of the two minima, and which one it picks is decided by infinitesimal causes, not by the Hamiltonian, which treats both alike. **7.** It neglects fluctuations, which grow without bound as $T \to T_c$ and invalidate the analytic expansion: the renormalisation group resums them and yields the true exponents. **8.** A bar of iron cooled below its Curie point with no external field magnetises itself: the choice of north pole is spontaneous, an accident of thermal noise frozen in.
+**1.** Minimise: $\partial F/\partial M = 1000(T - T_c)M + 4\times10^4 M^3
+= 0$, so below $T_c$ the minima sit at $M = \pm\sqrt{\frac{500 (T_c -
+T)}{2\times10^4}} = \pm\sqrt{0.25} = \pm 0.5$. Depth below $F_0$:
+$\Delta F = 500(-10)(0.25) + 10^4(0.0625) = -1250 + 625 =
+-625\,\text{J/mol}$. Verification: $M = 0$ is a maximum below $T_c$
+(second derivative $-1000$), consistent with the minima being lower.
+
+**2.** With field: $2a(T - T_c)M = H$, so $M = H/(2a(T - T_c))$ and
+$\chi = \partial M/\partial H = 1/(2a(T-T_c)) = 1/(2 \times 500 \times
+20) = 5\times10^{-5}$. Verification: double the temperature above
+$T_c$ and the susceptibility halves; push $T \to T_c$ and it diverges,
+the mean-field exponent $\gamma = 1$.
+
+**3.** Below $T_c$, $F_\text{sing} = -\frac{a^2 (T_c - T)^2}{2b}$, and
+$C_\text{sing} = -\partial F_\text{sing}/\partial T =
+\frac{a^2}{b}(T_c - T)$: at $T_c$ this reaches $0$ but its slope
+differs from above, producing a finite jump of $\frac{a^2}{b}$.
+Disagreement with real systems: the lambda transition's $C$ *diverges*
+logarithmically (or with exponent $\alpha = -0.013$ in the modern
+sense), because fluctuations, not the mean value of $M$, dominate the
+energy budget near $T_c$.
+
+**4.** Linearising: $2a(T - T_c)M = H$ gives $M = \chi H$ with $\chi =
+1/(2a(T - T_c))$: the response is linear and diverges as $T \to T_c^+$.
+The direct measurement is the susceptibility itself: apply a small
+known $H$, measure $M$ (or the flux it induces), and the ratio is $\chi$
+at that temperature; this is the standard critical-scattering and
+magneto-optical protocol.
+
+**5.** The tempting move is the smooth refit, and it is the wrong path:
+$a(T) = a_0(T - T_c)$ is already such a refit, and Landau still fails, so coefficient temperature-dependence
+was never the disease. The actual failure: the *variance* of the order
+parameter, $\langle(\Delta M)^2\rangle$, diverges as $T \to T_c$
+(through the diverging susceptibility), so the $M^4$ expansion around
+a mean value loses its footing: fluctuations of the mean's own size are
+present at every scale. The repair that works is resumming those
+fluctuations across scales, the renormalisation group; refitting
+coefficients only re-buries the same divergences.
+
+**6.** $F(M) = F(-M)$ identically (only even powers of $M$ enter), so
+the Hamiltonian treats the two minima alike. Below $T_c$ the system
+must *settle into one*, and which one is decided by thermal noise or an
+infinitesimal stray field: causes absent from the Hamiltonian.
+"Spontaneous" names exactly that: symmetry broken in the *state* while
+intact in the *laws*, which is why the two degenerate minima are a
+genuine prediction, not an artefact.
+
+**7.** (i) Superfluid: the order parameter is the macroscopic wave
+amplitude $\Psi$ (a complex scalar, U(1) symmetry). (ii)
+Ferroelectric: the polarisation $P$ (a vector, dipolar symmetry). (iii)
+Liquid-gas: the density difference $\rho - \rho_c$ (scalar, no
+symmetry breaking, the distinction is liquid-likeness). Landau predicts
+the *same* mean-field exponents ($\beta = 1/2$, $\gamma = 1$) for all
+three, because its structure sees only "one scalar order parameter and
+an analytic expansion": the shared exponents are the universality
+claim in its mean-field form, corrected by M4's statistics and the
+renormalisation group.
+
+**8.** Landau: $\beta = 1/2$ and $\gamma = 1$. Measured for nickel:
+$\beta = 0.36$ and $\gamma = 1.35$. The relative errors are $28\%$ and
+$35\%$: not small corrections but a qualitative failure of the
+expansion, exactly in the regime ($T \to T_c$) where the theory is
+supposed to work hardest. The repair is the renormalisation group,
+which resums the critical fluctuations and yields the measured
+exponents: the verdict is Landau's structure with renormalised
+coefficients, the hybrid that Wilson's framework formalised.
 
 </div>
 </details>
@@ -9302,22 +9528,98 @@ $C/A = (2\pi^2 k_B^4)/(15\hbar^3 c^2)\,T^3 \propto T^3$ (Debye $T^3$ in 2D).
 
 </details>
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. Define the density matrix for a statistical mixture and the rule it gives for expectation values.
-2. State the purity test and the entropy built on the density matrix.
-3. Write the canonical ensemble's density operator.
-4. State the von Neumann equation and what closed-system evolution preserves.
-5. Write the grand partition function's sign pattern and state the classical limit.
-6. What happens to the chemical potential below $T_c$ in the ideal Bose gas, and how does $N$ split?
-7. Which quantity of the degenerate Fermi gas is linear in temperature, and how does it scale?
-8. Why is the chemical potential of a photon gas exactly zero?
+1. (E) Compute the purity $\mathrm{Tr}(\rho^2)$ of a maximally mixed qubit $\rho = I/2$, and of any pure state. State the two bounds the purity runs between.
+2. (E) Compute the von Neumann entropy $S = -k_B\,\mathrm{Tr}(\rho\ln\rho)$ of that maximally mixed qubit, and compare with the classical one-bit entropy from M1's counting.
+3. (M) Derive the canonical density operator $\rho = e^{-\beta H}/Z$ by maximising the von Neumann entropy subject to a fixed mean energy, using a Lagrange multiplier for the constraint.
+4. (M) Show that the von Neumann equation $\dot\rho = -\frac{i}{\hbar}[H,\rho]$ preserves purity: $\frac{d}{dt}\mathrm{Tr}(\rho^2) = 0$ for any closed system.
+5. (H) Trap: "A subsystem of a pure entangled state must itself be pure, since the whole has a wavefunction." Diagnose the error, compute the reduced density matrix of one spin of a Bell pair, and state what tracing out the partner did.
+6. (M) Show that the grand canonical ensemble produces both quantum statistics, with the $\mp 1$ in the denominator decided by whether the multiplicity counting allows one occupant per state or many.
+7. (M) Compute the linear-in-$T$ coefficient of copper's degenerate electron gas heat capacity ($E_F = 7\,\text{eV}$), and compare with the lattice's $3R$ at room temperature.
+8. (H) Derive that the photon gas's chemical potential is exactly zero from the grand partition function's structure, and decide what breaks if photons were massive.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: write the Bell state, trace out one spin, and inspect the
+resulting $2\times2$ matrix: is it rank one?
+
+Slot 8: the grand partition function sums over *all* particle numbers
+from zero to infinity; ask what that sum does when $\mu > 0$ and
+photons are free.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $\hat\rho = \sum_i p_i |\psi_i\rangle\langle\psi_i|$ with $\mathrm{Tr}\,\hat\rho = 1$, hermiticity, and $\langle \hat A \rangle = \mathrm{Tr}(\hat\rho \hat A)$: the most general quantum state description, pure or mixed. **2.** $\mathrm{Tr}(\hat\rho^2) = 1$ if and only if the state is pure; von Neumann entropy $S = -k_B \mathrm{Tr}(\hat\rho \ln \hat\rho)$ is zero for pure states and positive for thermal ones. **3.** $\hat\rho = \frac{1}{Z} e^{-\beta \hat H}$ with $Z = \mathrm{Tr}[e^{-\beta \hat H}]$. **4.** $i\hbar\, \partial \hat\rho/\partial t = [\hat H, \hat\rho]$, the quantum analogue of Liouville's equation; unitary evolution preserves the eigenvalues of $\hat\rho$, so the von Neumann entropy of a closed system stays constant. **5.** $\ln \mathcal{Z} = \pm \sum_{\mathbf{k}} \ln(1 \mp e^{-\beta(\epsilon_{\mathbf{k}} - \mu)})$, plus for fermions, minus for bosons; when $\beta(\epsilon-\mu) \gg 1$ both branches reduce to the Maxwell-Boltzmann weight $e^{-\beta(\epsilon-\mu)}$. **6.** It is pinned at the ground-state energy $\mu = \epsilon_0$; the particle number splits as $N = N_0 + N_{\text{ex}}$, with the excited fraction saturating and the surplus condensing into the ground state. **7.** The specific heat: $C_V \propto T/T_F$, from the Sommerfeld expansion; only the thermal shell of electrons within $k_B T$ of the Fermi surface responds. **8.** Photon number is not conserved: photons are created and destroyed freely by the walls, so the distribution $1/(e^{\beta\hbar\omega} - 1)$ carries $\mu = 0$, with temperature alone fixing the occupancy (Planck's law).
+**1.** $\mathrm{Tr}(\rho^2) = \mathrm{Tr}[(I/2)^2] = 1/2$: maximally
+mixed. Any pure state ($\rho^2 = \rho$) gives $1$. The bounds: purity
+runs between $1/d$ (full mixture in dimension $d$) and $1$ (pure), and
+every physical state sits between.
+
+**2.** $S = -k_B\,\mathrm{Tr}(\rho\ln\rho) = k_B\ln 2$: the same value
+M1's one-bit counting gave, now derived from the density matrix. The
+match is the bridge between M1's combinatorial entropy and the
+quantum-mechanical definition, and it is exact because the maximally
+mixed qubit has exactly two equally likely microstates.
+
+**3.** Maximise $S = -k_B\,\mathrm{Tr}(\rho\ln\rho)$ subject to
+$\mathrm{Tr}(\rho H) = \langle E\rangle$ and $\mathrm{Tr}(\rho) = 1$:
+the variation gives $\ln\rho + 1 + \beta H + \gamma = 0$, so $\rho =
+e^{-\beta H}/Z$ with $Z$ the normalisation. The canonical ensemble is
+not a choice but the maximum-entropy state consistent with a mean
+energy, which is why it reproduces every thermodynamic potential M3's
+machine produced.
+
+**4.** $\frac{d}{dt}\mathrm{Tr}(\rho^2) =
+\frac{2i}{\hbar}\mathrm{Tr}(\rho[\rho, H]) = \frac{2i}{\hbar}\mathrm{Tr}
+(\rho^2 H - \rho H \rho)$, and cyclically permuting the last term makes
+both traces identical: the difference is zero. Closed-unitary evolution
+is isospectral, so eigenvalues of $\rho$ (hence purity) are constants
+of the motion: the reason M4's statistics stay exact in a closed
+system.
+
+**5.** The Bell state $|\Phi^+\rangle = (|00\rangle + |11\rangle)/
+\sqrt{2}$ is pure as a whole, but spin A's reduced density matrix is
+$\rho_A = \mathrm{Tr}_B(|\Phi^+\rangle\langle\Phi^+|) = I/2$: maximally
+mixed, not pure. Tracing out the partner *mixes* the subsystem: the
+error is assuming "the whole has a wavefunction" implies "each part
+does". This is K5's measurement problem wearing entanglement's
+clothes, and it is why subsystems of pure states carry their own
+entropy.
+
+**6.** A single-particle state's grand partition function is
+$\Xi_\text{state} = 1 \pm ze^{-\beta E}$: minus for fermions (occupancy
+$0$ or $1$, two terms) and plus for bosons ($0$ to $\infty$, a
+geometric series). Mean occupancy:
+$\bar{N} = \frac{ze^{-\beta E}}{1 \pm ze^{-\beta E}} =
+\frac{1}{e^{\beta(E-\mu)} \pm 1}$: the $\mp 1$ in the denominator is
+the multiplicity counting, L2's exclusion versus M4's clumping.
+
+**7.** $C_V^e = \frac{\pi^2}{2}N k_B \frac{T}{T_F}$ per M4, so per mole
+$C_V^e = \frac{\pi^2}{2}R\frac{T}{T_F}$: for copper
+($T_F = 8.1\times10^4\,\text{K}$) at $300\,\text{K}$:
+$\frac{\pi^2}{2} \times \frac{300}{81000} R \approx 0.018R \approx
+0.22\,\text{J/(mol K)}$, the measured $\gamma T$ with $\gamma =
+0.70\,\text{mJ/(mol K}^2)$: against the lattice's $25$, the electrons
+are one per cent of room-temperature heat capacity and all of it at
+$1\,\text{K}$.
+
+**8.** The grand partition function sums over photon numbers $N = 0$
+to $\infty$; with $\mu > 0$ the $N$-sum diverges (each extra photon
+contributes $e^{\beta\mu} > 1$), so consistency demands $\mu \le 0$,
+and radiation equilibrium with any absorbing wall pins $\mu = 0$
+exactly: photon number is not conserved, so no chemical potential
+exists. Make photons massive and number-conserving (the S1 delusion),
+and $\mu$ becomes finite: the masslessness is the zero, which is why
+blackbody radiation is the purest $\mu = 0$ system in physics.
 
 </div>
 </details>
@@ -10623,22 +10925,100 @@ where $+$ is for fermions (Fermi-Dirac) and $-$ is for bosons (Bose-Einstein). T
 - **The fugacity $z = e^{\beta\mu}$ parameterises particle number:** The grand partition function is a power series in $z$, where each coefficient encodes the thermodynamics of the $N$-particle sector.
 - **Ideal gas statistics emerge:** The grand canonical treatment of the ideal gas reproduces the canonical results ($\langle E \rangle = \frac{3}{2}Nk_BT$, $PV = Nk_BT$) without the need to compute $N$-particle partition functions.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. What does the grand canonical ensemble fix, and what does it let fluctuate?
-2. Write the grand partition function.
-3. State the grand potential's relation to pressure for an ideal gas.
-4. What does the number fluctuation measure, and what does it equal?
-5. Name one physical problem the grand ensemble handles naturally.
-6. How do Fermi-Dirac and Bose-Einstein statistics emerge in the grand formalism?
-7. What is the chemical potential's role in the distribution?
-8. State the adsorption application's reading.
+1. (E) Write the grand partition function for a subsystem whose only accessible states are $E = 0$ (vacant) and $E = \varepsilon$, $N = 1$ (occupied), at temperature $T$ and chemical potential $\mu$. Compute the probability the site is occupied when $\beta\mu - \beta\varepsilon = 0$.
+2. (E) Derive the mean occupation number $\bar{N} = z\,\partial\Xi/\partial z$ for that same site, and confirm it reproduces the occupancy you just computed.
+3. (M) Show that the relative number fluctuation obeys $\frac{\langle(\Delta N)^2\rangle}{\langle N\rangle^2} = \frac{k_B T \kappa_T}{V}$, and evaluate it for one mole of ideal gas at $1\,\text{atm}$.
+4. (M) Prove the grand potential's relation $\Xi = -kT\ln\Xi = PV$ for the ideal gas by substituting $\ln\Xi = zV/\lambda^3$, and derive $P = kT z/\lambda^3$.
+5. (H) Trap: "The grand ensemble lets $N$ fluctuate, so energy conservation is violated: particles enter and leave carrying their energy, and the first law cannot hold." Diagnose the error, and state which conservation law the ensemble *does* enforce and through which parameter.
+6. (M) Show that the Fermi-Dirac and Bose-Einstein occupation numbers emerge as the mean occupancy of a single-particle state in the grand ensemble with the $\pm 1$ from the two statistics' multiplicity counting.
+7. (M) An adsorption surface has $N_s$ sites, each binding at most one molecule with binding energy $-\varepsilon_0$. Derive the Langmuir isotherm $\theta = \frac{KP}{1 + KP}$ from the grand ensemble's site occupancy.
+8. (H) A quantum gas's fugacity $z = e^{\beta\mu}$ approaches its classical limit $z \ll 1$ exactly when the gas is non-degenerate. Show that $z \ll 1$ is equivalent to $n\lambda^3 \ll 1$, and compute $n\lambda^3$ for helium gas at $300\,\text{K}$, $1\,\text{atm}$.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: track one particle entering: it carries energy in *with* it, and
+the reservoir's ledger absorbs the bookkeeping. What quantity is
+conserved *across* the exchange, and which Lagrange multiplier enforces
+it?
+
+Slot 8: write $n = z/\lambda^3$ from the ideal-gas grand potential, then
+read the degeneracy parameter off the product.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Temperature and chemical potential (via a reservoir); particle number fluctuates. **2.** Xi := sum_N sum_states e^{-beta (E - mu N)}. **3.** Grand potential Omega = -P V: for an ideal gas, P = kT lambda^{-3} z with z the fugacity. **4.** The compressibility: variance of N over N squared equals kT times the isothermal compressibility. **5.** Adsorption: a surface exchanging particles with a gas, counted by the grand ensemble's occupation numbers. **6.** They are the grand ensemble's mean occupation numbers for fermion and boson single-particle states. **7.** States fill until their single-particle energy reaches mu: occupancy is set by E - mu against kT. **8.** The surface's adsorbed fraction is counted by the same distribution the gas obeys: the grand ensemble gives the isotherm.
+**1.** $\Xi = 1 + ze^{-\beta\varepsilon}$ with the fugacity $z =
+e^{\beta\mu}$. Occupied probability $P = \frac{ze^{-\beta\varepsilon}}
+{1 + ze^{-\beta\varepsilon}}$; at $\beta\mu - \beta\varepsilon = 0$ the
+numerator is $1$, so $P = 1/2$: a coin flip, which is the claim's whole
+content (the site is half-bound when the binding energy equals the
+chemical potential).
+
+**2.** $\bar{N} = z\,\partial\Xi/\partial z = \frac{ze^{-\beta\varepsilon}}
+{1 + ze^{-\beta\varepsilon}}$: the same $0.5$ at $\beta(\mu - \varepsilon)
+= 0$. Verification: it is the Fermi-Dirac-like occupancy with the sign
+convention of a bound state, and it saturates at $1$ as $z \to \infty$,
+never exceeding one site's capacity.
+
+**3.** From $\langle(\Delta N)^2\rangle = kT\,\partial\langle N\rangle/
+\partial\mu = \langle N\rangle^2 k_B T\kappa_T/V$: for one mole at
+$1\,\text{atm}$, $\kappa_T \approx 1/V_m P$ with $V_m = 24.5\,\text{L}$,
+so $\frac{\langle(\Delta N)^2\rangle}{\langle N\rangle^2} = \frac{k_B
+T}{P V_m} = \frac{1}{N_A} \approx 1.7\times10^{-24}$: relative
+fluctuations of one part in $10^{12}$ per particle, invisible in
+bulk but decisive for single-molecule experiments.
+
+**4.** $\ln\Xi = \sum_{N=0}^\infty \frac{(zV/\lambda^3)^N}{N!} =
+zV/\lambda^3$ (the ideal-gas states are independent), so $\Xi =
+-kT\ln\Xi = -kT zV/\lambda^3 = -PV$, giving $P = kT z/\lambda^3$: the
+grand potential is the equation of state, and the fugacity is the
+pressure written in de Broglie units.
+
+**5.** The mistake is treating exchange as a violation: particle
+exchange *is* energy-conserving. Each
+particle entering carries its energy $E$ plus its $\mu N$ bookkeeping,
+and the reservoir absorbs the difference; the ensemble's constrained
+maximum fixes $\langle E \rangle - \mu\langle N\rangle$, which is the
+first law's ledger with $-\mu N$ as the chemical work term. The law
+actually enforced is energy conservation with the chemical potential as
+the exchange price (L4's $\mu$ from the same ledger); what fluctuates
+is the population, not the accounts.
+
+**6.** One single-particle state $E$ in the grand ensemble has
+$\Xi_\text{state} = 1 \pm ze^{-\beta E}$ (the sign depending on whether
+the statistics allow at most one occupant, for fermions, or any number,
+for bosons). Mean occupancy: $\bar{N} = \frac{1}{e^{\beta(E-\mu)}
+\mp 1}$: minus for fermions (exclusion), plus for bosons (clumping).
+The whole quantum statistics of M4 drops out of the ensemble's
+multiplicity signs.
+
+**7.** A site is vacant ($E = 0$, $N = 0$) or bound ($E = -\varepsilon_0$,
+$N = 1$), and the gas reservoir fixes $\mu$; the bound fraction $\theta
+= \frac{ze^{\beta\varepsilon_0}}{1 + ze^{\beta\varepsilon_0}}$. With the
+gas's fugacity $z = P/P_0(T)$ absorbed into one constant: $\theta =
+\frac{KP}{1 + KP}$, the Langmuir isotherm, where $K$ carries the
+binding energy. Its limits are the physics: $\theta \to 1$ as $P \to
+\infty$ (sites saturate) and $\theta \to 0$ as $P \to 0$ (sites empty),
+with no intermediate plateau unless there are two site species.
+
+**8.** From $P = kTz/\lambda^3$ and $P = nkT$: $z = n\lambda^3$, so the
+fugacity *is* the degeneracy parameter $n\lambda^3$. For helium at
+$300\,\text{K}$, $1\,\text{atm}$: $\lambda = h/\sqrt{2\pi mkT} \approx
+7.3\times10^{-11}\,\text{m}$, so $n\lambda^3 = 2.5\times10^{25} \times
+(7.3\times10^{-11})^3 \approx 9.7\times10^{-6} \ll 1$: helium at room
+conditions is deeply non-degenerate, classical counting is exact, and
+quantum degeneracy waits for either cold (higher $\lambda$) or dense
+(larger $n$).
 
 </div>
 </details>
@@ -15196,22 +15576,91 @@ This enormous gap demonstrates that current computing is limited not by thermody
 
 Landauer's principle reveals that information is physical: erasing a bit must dissipate at least kT ln 2 of heat because erasure reduces the entropy of the information-bearing system, and the second law demands compensation in the environment. Maxwell's demon fails because acquiring and erasing information about particles costs energy that exactly cancels the apparent entropy decrease. The vast gap between the Landauer limit and current CMOS technology shows that modern computing is limited by engineering, not by fundamental physics. Reversible computing aims to close this gap by never erasing information during computation.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. State the Landauer limit in energy and in electronvolts at room temperature, and the order-of-magnitude gap to a modern CMOS switch.
-2. What does closing the CMOS-to-Landauer gap require?
-3. What did Bennett's 1982 argument show about where computation pays?
-4. Name the canonical reversible logic gates and the tape-restoring trick.
-5. Write Shannon's entropy and the quasi-static erasure equality.
-6. Why does erasure cost while writing does not?
-7. Where does Maxwell's demon's cycle actually fail?
-8. Give the ATP energy scale, and the flip-flop example's cost in $k_B T$ per operation.
+1. (M) Compute the Landauer limit $k_B T\ln 2$ at room temperature in electronvolts, and set it against era-2000 CMOS ($\sim 10^4\,k_B T$ per switch) and modern nodes ($10^2$ to $10^3\,k_B T$): state the gap in orders of magnitude.
+2. (H) Diagnose what closing the CMOS-to-Landauer gap requires, and decide why incremental voltage tuning cannot reach it.
+3. (M) Show, following Bennett's 1982 argument, that a computation can be logically reversible at every step, and locate exactly where dissipation occurs in the cycle.
+4. (E) Name the canonical reversible logic gates and describe the tape-restoring trick that makes arbitrary computation reversible.
+5. (M) Write Shannon's entropy and derive the quasi-static erasure equality $Q \ge k_B T\ln 2$ from $\Delta S_{\text{system}} + \Delta S_{\text{bath}} = 0$.
+6. (M) Explain why erasure costs $k_B T\ln 2$ while writing is thermodynamically free, using the many-to-one versus one-to-many phase-space counting.
+7. (H) Trap: locate where Maxwell's demon's cycle actually fails, and show that the harvested work cancels against the demon's own bookkeeping.
+8. (M) Compute the ATP hydrolysis energy in $k_B T$ units, and the flip-flop example's dissipation per operation in the same units; state each against the Landauer limit.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: the limit is about *logical irreversibility*, not energy
+efficiency; ask whether a voltage change can make a map one-to-one.
+
+Slot 7: the demon must remember which molecules it let through; ask
+where that memory goes when the cycle repeats.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $k_B T \ln 2 \approx 0.018\ \mathrm{eV}$ at 300 K; era-2000 CMOS sat at $\sim 10^4 k_B T$ per switch and modern nodes at $10^2$ to $10^3 k_B T$, a gap of five to six orders of magnitude. **2.** Fundamentally different computing paradigms: reversible or adiabatic logic operating near equilibrium, not incremental voltage tuning. **3.** That a computer can be logically reversible at every step if it never erases: dissipation occurs only at initialisation and optional output, not during the computation itself. **4.** Fredkin and Toffoli gates; any computation can be made reversible by saving all intermediates and running the computation in reverse to restore the input tape. **5.** $H = -\sum_i p_i \log_2 p_i$; for a quasi-static bit erasure $\Delta S_{\text{system}} + \Delta S_{\text{bath}} = 0$, giving $Q \ge k_B T \ln 2$. **6.** Erasure is a many-to-one map: phase-space volume shrinks by 2, entropy drops $k_B \ln 2$, and the bath must absorb it. Writing is one-to-many and thermodynamically free. **7.** At the memory reset: measurement and sorting can be reversible in principle, but erasing the one-bit record costs $k_B T \ln 2$, cancelling the harvested work (Szilard-Bennett accounting). **8.** ATP hydrolysis delivers $\Delta G \approx 20 k_B T$; the worked flip-flop dissipates $E = 10\,\mu\mathrm{W}/3\,\mathrm{GHz} \approx 3.33 \times 10^{-15}\ \mathrm{J} \approx 8 \times 10^5 k_B T$ per operation, about $10^6$ times the Landauer limit.
+**1.** (M) $k_B T\ln 2 \approx 0.018\,\text{eV}$ at $300\,\text{K}$.
+Era-2000 CMOS: $10^4 k_B T \approx 0.26\,\text{eV}$ per switch, five to
+six orders above the limit; modern nodes at $10^2$ to $10^3\,k_B T$
+remain two to four orders above. The gap does not close by scaling
+lithography: it closes by changing the switching paradigm.
+
+**2.** (H) The limit is about *logical irreversibility*: a CMOS switch
+erases a bit (many input states, one output state), and that erasure
+is what dissipates. Reaching $k_B T\ln 2$ requires making the map
+reversible (adiabatic or ballistic logic), because no amount of
+voltage tuning changes the map's many-to-one structure. Incremental
+tuning buys constants, not the category change.
+
+**3.** (M) Bennett: if the computation never erases, each logical step
+is a bijection and can in principle be run quasi-statically, so
+dissipation occurs only at initialisation (clearing the input tape)
+and optionally at output readout, not during the computation itself.
+The demonstration: implement every irreversible gate as a reversible
+one with garbage outputs, then uncompute.
+
+**4.** (E) The Fredkin and Toffoli gates (both universal for reversible
+computation), plus Bennett's tape-restoring trick: save all
+intermediates, run the computation in reverse to restore the input
+tape, and discard only the (unchanged) input.
+
+**5.** (M) $H = -\sum_i p_i\log_2 p_i$; one erased bit has $H = 1$ bit
+before and $0$ after, so $\Delta S_\text{system} = -k_B\ln 2$. With
+$\Delta S_\text{sys} + \Delta S_\text{bath} = 0$ for a quasi-static
+erasure: $Q_\text{bath} = k_B T\ln 2$, the minimum heat that must be
+dumped. Faster erasure adds viscosity-style dissipation on top.
+
+**6.** (M) Erasure is a many-to-one map: phase-space volume per bit
+shrinks by $2$, entropy drops $k_B\ln 2$, and the bath must absorb it.
+Writing is one-to-many (one input state, many possible output
+records), phase space grows, and the expansion can be paid for by the
+bath's existing heat. Counting the states makes the asymmetry exact.
+
+**7.** (H) The demon's tempting trick fails at the memory reset:
+measurement and sorting can be reversible in principle, but the
+one-bit record of each molecule must be erased before the cycle
+repeats, and erasing costs $k_B T\ln 2$ per bit (Landauer). The
+bookkeeping: harvested work per sorted molecule $\leq k_BT\ln 2$ equals
+the erasure bill per bit, so the cycle's net work is at best zero
+(Szilard-Bennett accounting). The demon is a refrigerator whose
+compressor is its memory.
+
+**8.** (M) ATP hydrolysis: $\Delta G \approx 20\,k_B T$ per molecule
+(about $50\,\text{kJ/mol}$ at $300\,\text{K}$): twenty times the
+Landauer limit, and the cell's chosen currency because the surplus
+drives the machinery. The flip-flop: $E = 10\,\mu\text{W}/3\,\text{GHz}
+\approx 3.3\times10^{-15}\,\text{J} \approx 8\times10^5\,k_B T$ per
+operation, six orders above the limit. The comparison's moral:
+biology spends $20\,k_B T$ per step and superconducting logic dreams
+of $1\,k_B T$, while silicon spends $800{,}000$; and even the best
+case cannot beat Landauer because erasure is not negotiable.
 
 </div>
 </details>
@@ -44246,24 +44695,42 @@ model, different territory.
 
 :::note[Quick check]
 
-1. State the modelling loop's five steps in order, and say which step
+1. (E) State the modelling loop's five steps in order, and say which step
    carries the honesty of the whole enterprise.
-2. Give the four operational virtues of a good model.
-3. A model predicts a length as $4.0 \pm 0.1\,\text{cm}$ and measurement
+2. (E) Give the four operational virtues of a good model.
+3. (M) A model predicts a length as $4.0 \pm 0.1\,\text{cm}$ and measurement
    gives $4.5\,\text{cm}$. Decide whether the model is challenged, and
    what would have to happen repeatedly for the model to fail.
-4. Why does the frictionless plane, an object that does not exist, count
-   as progress rather than evasion?
-5. State the spherical-cow criterion: when is a spherical model of a
-   cow acceptable?
-6. At Earth's orbital speed, the relativistic correction to Newton is
+4. (M) Justify why the frictionless plane, an object that does not exist,
+   counts as progress rather than evasion: name the cause it isolates and
+   the measurement that tests the upgraded model.
+5. (M) Decide, for two cases (heat-loss per cow; cow-jumping-over-fence),
+   whether the spherical-cow model is acceptable, and state the criterion
+   your decisions used.
+6. (H) At Earth's orbital speed, the relativistic correction to Newton is
    about one part in $10^8$. Decide whether this fact makes Newton's
    mechanics true, false, or neither, and justify the adjective.
-7. Laplace's demon claims perfect prediction from perfect knowledge of
-   every position and velocity. Name the two twentieth-century theories
-   that each broke a pillar of the claim.
-8. Give the sentence that replaces "theory X was disproved" in careful
-   physics writing, and explain why the replacement is more informative.
+7. (M) Identify the two twentieth-century theories that each broke a
+   pillar of Laplace's demon's claim, and state which pillar each broke.
+8. (H) Rewrite the sentence "theory X was disproved" as the more
+   informative version careful physics uses, and justify the replacement
+   on three counts.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 6 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 6: the adjectives that apply are neither "true" nor "false"; ask
+what a passing measurement actually grants a model.
+
+Slot 8: the replacement should say where the theory works, where it
+fails, and which theory takes over.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -44285,7 +44752,7 @@ against real planes with the friction model added on top: isolation is
 how causes are studied, in physics as in chemistry. **5.** When every
 length scale in the question is large compared with the cow's deviations
 from sphericity: heat-loss per cow, yes; cow-jumping-over-fence, no.
-**6.** Neither. The one-part-in-$10^8$ agreement makes Newton's mechanics
+**6.** Neither; the tempting moves are the two wrong adjectives. The one-part-in-$10^8$ agreement makes Newton's mechanics
 a *tested, delimited model*, the low-speed limit of relativity: the
 adjectives that apply are tested and delimited, and the domain, not
 truth, is what physics tracks. **7.** Quantum mechanics broke
@@ -64878,23 +65345,48 @@ consistency rather than on data.
 
 :::note[Quick check]
 
-1. State the cosmic energy budget's three shares, and which shares
+1. (M) Compute the cosmic energy budget's three shares from the
+   published fractions ($68\%$, $27\%$, $5\%$), and decide which shares
    have identified constituents.
-2. List four independent dark-matter observations, and state why
+2. (E) List four independent dark-matter observations, and state why
    ordinary matter is excluded.
-3. Compute the enclosed mass a flat rotation curve demands at
-   $50\,\text{kpc}$, and the halo's growth pattern.
-4. Name the dark-matter candidates and their detection strategies,
-   and state the WIMP searches' forty-year score.
-5. Trap: "dark matter must be ordinary matter that is dark, like
-   rogue planets." Decide which measurements exclude that.
-6. State the vacuum energy problem's size, and what the $120$
-   orders of magnitude mean for quantum field theory's prestige.
-7. Decide why the Planck scale is experimentally unreachable, and
-   what energy a Planck-scale collider would need.
-8. Synthesise with K4 and J4: state what the measurement problem
+3. (M) Compute the enclosed mass a flat rotation curve demands at
+   $50\,\text{kpc}$, and state how the halo's growth pattern
+   continues past the visible disc. (The worked example computed
+   $5\,\text{kpc}$; scale the arithmetic.)
+4. (M) Identify the dark-matter candidates and their detection
+   strategies, and state the WIMP searches' forty-year score.
+5. (H) Trap: "dark matter must be ordinary matter that is dark, like
+   rogue planets." Decide which measurements exclude that, and name
+   the wrong path the fallback takes through the ledger.
+6. (H) State the vacuum energy problem's size in orders of magnitude,
+   and derive what that means for quantum field theory's prestige:
+   which measurement does the $120$-order overprediction defame, and
+   which parameter does the field refuse to fit?
+7. (H) Decide why the Planck scale is experimentally unreachable, and
+   compute the collider circumference a Planck-energy machine would
+   need if built with LHC magnetic-field technology.
+8. (H) Synthesise with K4 and J4: state what the measurement problem
    asks, what Bell's experiments ruled out, and which J4 principle
    entanglement's non-signalling preserves.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: two independent measurements fix the baryon budget before the
+fallback is even proposed; name them, and watch the fallback's mass
+vanish from both.
+
+Slot 7: the Planck energy is $10^{19}\,\text{GeV}$; the LHC reaches
+$10^4\,\text{GeV}$ at a $27\,\text{km}$ ring, and circumference
+scales linearly with energy at fixed dipole field.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -64921,8 +65413,8 @@ primordial black holes (microlensing surveys), modified gravity
 (rotation curves fit, Bullet Cluster and CMB fail). The WIMP
 score: nothing, which is why axions and primordial black holes
 absorbed the field's attention.
-**5.** Nucleosynthesis fixes the baryonic density at $5\%$ of the
-budget, and the CMB's peaks independently agree: rogue planets,
+**5.** The trap is the ordinary-matter fallback, and it fails twice:
+nucleosynthesis fixes the baryonic density at $5\%$ of the budget, and the CMB's peaks independently agree: rogue planets,
 dead stars, and dim gas are all baryonic and all already counted.
 Dark matter interacts too weakly to be any known particle, which
 is what "dark" means in the technical sense.

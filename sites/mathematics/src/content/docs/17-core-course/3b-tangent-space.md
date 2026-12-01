@@ -187,7 +187,7 @@ product rule holds for any derivation because the Leibniz algebra's
 defining identity is inherited. **3.** The tempting phrase 'constants are boring' hides the algebraic reason: applying
 the derivation to $1 = 1 \cdot 1$ gives $D(1) = D(1) + D(1)$, so
 $D(1) = 0$, and constants are multiples of $1$, so all are killed.
-What a derivation killing constants *cannot do*: detect scale — every
+What a derivation killing constants *cannot do*: detect scale, every
 derivation annihilates exactly the functions' constant parts, which
 is why derivations on a polynomial algebra correspond to partial
 derivatives and nothing else.
