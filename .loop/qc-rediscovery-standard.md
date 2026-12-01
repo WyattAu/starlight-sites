@@ -769,3 +769,31 @@ scope.
 
 Scorecard after j6-j7 repair: 21 of 146 compliant (j6-j7 confirmed on
 the compliant list post-repair).
+
+## RETROFIT BATCH 7 (2026-12-01)
+
+2b-completeness-and-metrisation fully retrofitted: all 4 blocks now
+born-4c v1.2.
+- block 2: nested-sets division of labour (completeness makes the
+  limit, closedness localises it), the disjoint-closed-sets-at-
+  distance-zero trap reconciled with Cantor (the sets lack nesting).
+- block 3: open-ball trap (nested open balls shrinking onto a missing
+  boundary point violate Cantor's closedness requirement), Baire's
+  second-order reading (Cauchy convergence is first order, countable
+  dodges are second), three corollaries identified with payees.
+- block 4: Sorgenfrey metrisability trap (regular + first countable
+  still insufficient; separable metric forces second countable), the
+  diagonal contradiction in one line, the licence's cost stated.
+
+Scorecard: 21 of 146 compliant per the audit's first-block lens;
+2b now compliant page-wide (all 4 blocks), a1 and o4 compliant,
+thermal single-block queue cleared, math core: 1c, h5, stage-l, 2b
+done.
+
+NEXT (worst-first): stage-b-counting.md (5 blocks, s17 -- one session
+for its Peano/addition ladder), j6-j7-geometry.md (s13 -- partially
+done: ladder retrofitted in batch 6 but the audit's first-block lens
+still scores it... recheck), 2_generalised-coordinates done,
+stage-d-the-continuum (s12), stage-m (s12), 13_fdt done, 19 done,
+7_classical done, 4_hamiltonian (s11), stage-g (s11), stage-i (s11),
+1d/2a/3b/3d/f9/h4 (s10 tail).
