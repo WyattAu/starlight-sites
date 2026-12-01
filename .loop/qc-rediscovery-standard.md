@@ -828,3 +828,21 @@ REMAINING (next sessions):
 3. Practice fixtures: per-distractor diagnosis.
 4. Gate-tools: KaTeX-error scan candidate (from the Stage A/B
    backslash incident).
+
+## RETROFIT BATCH 8b (2026-12-01)
+
+stage-d-the-continuum.md to full v1.2 (23 of 146): stems transformed
+to deliverable verbs, tags added, nudge layer added (retiree trap +
+upper-bound-by-definition), trap vocabulary injected into the slot-5
+answer, and the answers body converted to the **n.** marker format
+the audit parses. Echo=5 flagged as a watch item (the ladder mirrors
+the section's cut-conditions list; inherent, reviewed).
+
+AUDIT TOOLING LESSON: the answers-body format must match the audit's
+**n.** marker parse and the blank-line body delimiters; two format
+conversions were needed after the conversion itself. Retrofit scripts
+should normalise the body delimiters as a final step.
+
+NEXT: stage-m-the-functional-summit.md (s12, same retrofit shape),
+stage-g, stage-i, 4_hamiltonian, then the s10 tail (1d, 2a, 3b, 3d,
+f9, h4) and the physics tracks.
