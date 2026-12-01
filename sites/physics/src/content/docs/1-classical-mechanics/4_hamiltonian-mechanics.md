@@ -476,14 +476,28 @@ the Hamiltonian formulation requires special treatment (Dirac brackets or Constr
 
 :::note[Quick check]
 
-1. Define conjugate momentum, and state Hamilton's equations.
-2. Compute the Hamiltonian for L = (1/2) m v^2 - V(x), and state what it equals when V is time-independent.
-3. State the Legendre transform and what makes it invertible.
-4. State Liouville's theorem, and name the phase-space picture it supports.
-5. Why does dH/dt = 0 when the Lagrangian has no explicit time dependence?
-6. Derive Hamilton's equations for the harmonic oscillator, and name the phase-space curves.
-7. What does the Poisson bracket of two quantities compute?
-8. Contrast the Lagrangian and Hamiltonian pictures: which variables does each use?
+1. (E) Define conjugate momentum, and derive Hamilton's equations from the Legendre-transformed Hamiltonian.
+2. (M) Compute the Hamiltonian for $L = \tfrac{1}{2}mv^2 - V(x)$, and decide what it equals when $V$ is time-independent.
+3. (M) Derive the Legendre transform's invertibility condition, and decide what fails for a quadratic kinetic term with a singular mass matrix.
+4. (M) Prove Liouville's theorem's consequence for phase-space volume, and sketch the picture it supports.
+5. (M) Derive $dH/dt = 0$ when the Lagrangian has no explicit time dependence, and decide whether the converse holds.
+6. (M) Derive Hamilton's equations for the harmonic oscillator, and name the phase-space curves.
+7. (H) Compute the Poisson bracket $\{F, G\}$ of two quantities, and derive what it computes: the rate of change of $F$ under $G$'s generated flow.
+8. (H) Contrast the Lagrangian and Hamiltonian pictures: derive which variables each uses, and decide which formulation makes conserved quantities visible.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: the Legendre transform is invertible when the map velocity to
+momentum is strictly convex; ask which kinetic energies fail.
+
+Slot 7: the Poisson bracket of two observables computes the rate of
+change of one along the other's generated flow; dynamics is the
+special case $G = H$.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
