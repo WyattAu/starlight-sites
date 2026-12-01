@@ -258,21 +258,42 @@ outing.
 
 :::note[Quick check]
 
-1. State the five Peano declarations, and name the two game
+1. (E) State the five Peano declarations, and name the two game
    questions they answer.
-2. State the base case, induction hypothesis, and inductive step.
-3. The horse argument's step is true for which herds and false for
-   which?
-4. Prove: every nonzero counting number is a successor (induction on
-   $n$, property "$n = 0$ or $n = S(k)$").
-5. State well-ordering.
-6. State strong induction's supposition precisely, and explain why
-   it needs no separate base case.
-7. In the well-ordering proof, what is the property $P(n)$, and what
-   contradiction closes it?
-8. Why does induction need *no other cases* beyond $P(0)$ and
-   $P(n) \to P(S(n))$?
+2. (E) State the base case, induction hypothesis, and inductive step.
+3. (H) Trap: the horse argument. Decide exactly where its step is
+   true (which herds) and false (which step), and exhibit the empty
+   overlap that makes the step fail.
+4. (M) Prove: every nonzero counting number is a successor (induction
+   on $n$, property "$n = 0$ or $n = S(k)$").
+5. (M) Derive well-ordering's least-counterexample skeleton from
+   strong induction: suppose a set $X$ has no least element and
+   induct on the claim "no member of $X$ is $\leq n$".
+6. (M) Derive strong induction's supposition from ordinary induction
+   via the cumulative property $Q(n) := P(0) \wedge \cdots \wedge
+   P(n)$, and decide why no separate base case is needed.
+7. (M) Identify the property $P(n)$ in the well-ordering proof, and
+   the contradiction that closes it.
+8. (H) Synthesise: derive Declaration 5's finitely-many-next-moves
+   claim from the induction principle, and decide what "reached"
+   means that "infinitely many" forbids.
 
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: the step from one horse to two needs the overlap $H_1 \cap
+H_2$ nonempty; count the horses each side.
+
+Slot 8: "finitely many next-moves" is what separates a counting
+number from a nonstandard element; the induction principle is
+exactly the statement that no infinite descent from $0$ exists.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
@@ -281,8 +302,9 @@ outing.
 successor; successors are distinct for distinct inputs; induction.
 Game: the start is never revisited, and next-moves never collide.
 **2.** Base $P(0)$; hypothesis $P(n)$; step $P(n) \to P(S(n))$.
-**3.** True for herds of at least two horses; false for the step
-from one horse to two (the overlap is empty). **4.** Property "$n =
+**3.** The mistake is the empty overlap: the step is true for herds
+of at least two horses (their overlap is nonempty) and false for the
+step from one horse to two, which is where the universal claim dies. **4.** Property "$n =
 0$ or $n = S(k)$"; $P(0)$ trivial; $P(n) \to P(S(n))$ by the second
 branch; induction. **5.** Every nonempty set of counting numbers has
 a least element. **6.** Supposition: for every $n$, if $P$ holds of
@@ -491,20 +513,36 @@ in the proof job on every push.
 
 :::note[Quick check]
 
-1. State the two lines that define addition, and say which argument
-   the recursion walks.
-2. Prove $a + 1 = S(a)$ where $1 := S(0)$.
-3. Which theorem was needed before commutativity could be proved,
-   and why?
-4. Compute $S(2) + 3$ by unwalking the definition to $0$-side form.
-5. Prove: if $a + b = a + c$ then $b = c$ (induction on $a$).
-6. Prove $a + S(b) = S(a) + b$ (this is the successor swap with
+1. (E) Write the two lines that define addition, and say which
+   argument the recursion walks.
+2. (M) Prove $a + 1 = S(a)$ where $1 := S(0)$.
+3. (M) Identify the theorem needed before commutativity could be
+   proved, and decide why.
+4. (E) Compute $S(2) + 3$ by unwalking the definition to $0$-side
+   form.
+5. (M) Prove: if $a + b = a + c$ then $b = c$ (induction on $a$).
+6. (M) Prove $a + S(b) = S(a) + b$ (this is the successor swap with
    roles named).
-7. Why does the recursion-principle debt apply to multiplication's
-   definition too?
-8. Which Stage A tool does the uniqueness half of the recursion
-   principle consume?
+7. (H) Trap: "recursion-principle debts are bookkeeping curiosities."
+   Decide why the debt applies to multiplication's definition too.
+8. (M) Identify the Stage A tool the uniqueness half of the recursion
+   principle consumes.
 
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: commutativity swaps the recursion's walk argument; ask which
+earlier theorem legitimised that swap.
+
+Slot 8: the uniqueness half needs a Stage A counting identity; look
+at what the induction principle's verdicts share.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
@@ -632,19 +670,35 @@ for one.
 
 :::note[Quick check]
 
-1. State the two lines that define multiplication.
-2. Which two previously proved facts does distributivity's proof use
-   in its step case?
-3. Define $\leq$ on the counting numbers via addition.
-4. Why does $a < S(a)$ hold, by the definition of $<$?
-5. State $a^{S(b)}$ in terms of $a^b$.
-6. Prove: $a \times 0 = 0 \times a$ for all $a$ (which theorem does
-   the work?).
-7. Prove: if $a \leq b$ and $b \leq a$ then $a = b$ (use Stage B's
-   addition cancellation, Problem 5 of Section 2).
-8. Compute $a^{b + c}$ in terms of $a^b$ and $a^c$, and prove it by
-   induction on $c$.
+1. (E) Write the two lines that define multiplication.
+2. (M) Identify the two previously proved facts distributivity's
+   proof uses in its step case.
+3. (E) Define $\leq$ on the counting numbers via addition.
+4. (M) Derive $a < S(a)$ from the definition of $<$.
+5. (E) Express $a^{S(b)}$ in terms of $a^b$.
+6. (M) Prove: $a \times 0 = 0 \times a$ for all $a$ (which theorem
+   does the work?).
+7. (H) Trap: "if $a \leq b$ and $b \leq a$ then $a = b$ is obvious."
+   Prove it via Stage B's addition cancellation (Problem 5 of
+   Section 2), and show the cancellation is the load-bearing step.
+8. (H) Derive $a^{b + c} = a^b \times a^c$, and prove it by induction
+   on $c$.
 
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: $a^{S(b)}$ is defined by the recursion's step line; write it
+and read it.
+
+Slot 8: unwrap $b + c$'s successor on the left of the exponent, then
+use the multiplication step line twice.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
@@ -654,7 +708,7 @@ of addition and the multiplication step line. **3.** $a \leq b$
 when some $c$ satisfies $a + c = b$. **4.** Witness $c := 1$: $a +
 1 = S(a)$ by Section 2. **5.** $a^{S(b)} = a^b \times a$. **6.**
 The left-zero theorem ($0 \times b = 0$ by induction on $b$) does
-the work. **7.** $a + c = b$ and $b + d = a$ give $a + (c + d) = a$,
+the work. **7.** The tempting reading is that antisymmetry is obvious; the load-bearing step is Stage B cancellation: $a + c = b$ and $b + d = a$ give $a + (c + d) = a$,
 so $c + d = 0$ by Stage B cancellation, so $c = d = 0$, so $a = b$.
 **8.** $a^{b + S(c)} = a^{b + c} \times a = (a^b \times a^c)
 \times a$; $a^{S(b + c)} = a^{b + c} \times a$; equal by the
@@ -761,19 +815,34 @@ the second adds the bound $a \% b < b$ whenever $b \neq 0$, with the
 
 :::note[Quick check]
 
-1. In the existence proof, which proof shape carries the main
-   argument, and what is the induction on?
-2. Where does $r < b$ get used in the uniqueness proof?
-3. What are the two witnesses for $a = 0$ in the remainder theorem?
-4. State the Archimedean property for the counting numbers.
-5. What does Stage C keep from the remainder theorem?
-6. Prove: the remainder $r$ satisfies $r \leq a$ (which theorem and
-   which observation?).
-7. Why does the uniqueness proof's $b > d$ step need the strict
-   inequality $d < b$, not just $d \leq b$?
-8. Compute the quotient and remainder of $S(S(S(S(0))))$ upon $S(S(0))$
-   (that is, $4$ upon $2$) by the walking argument.
+1. (M) Identify the proof shape that carries the existence proof's
+   main argument, and what the induction is on.
+2. (M) Locate where $r < b$ gets used in the uniqueness proof.
+3. (E) Exhibit the two witnesses for $a = 0$ in the remainder theorem.
+4. (E) State the Archimedean property for the counting numbers.
+5. (M) Decide what Stage C keeps from the remainder theorem.
+6. (M) Prove: the remainder $r$ satisfies $r \leq a$ (which theorem
+   and which observation?).
+7. (H) Trap: the uniqueness proof's $b > d$ step. Decide why the
+   strict inequality $d < b$ is load-bearing, not just $d \leq b$.
+8. (M) Compute the quotient and remainder of $S(S(S(S(0))))$ upon
+   $S(S(0))$ (that is, $4$ upon $2$) by the walking argument.
 
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: the uniqueness proof subtracts the two decompositions; the
+inequality $d < b$ is what caps the possible quotients.
+
+Slot 7: with $d \leq b$ instead of $d < b$, two quotients pass the
+audit; find them.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
@@ -890,19 +959,35 @@ out the induction.) $\blacksquare$
 
 :::note[Quick check]
 
-1. State the pigeonhole principle with its exact hypotheses.
-2. Where does the removal lemma enter the pigeonhole proof?
-3. What does "the set $X$ has $n$ elements" mean in Stage A's
-   language?
-4. State the binomial recurrence and the two boundary values.
-5. Compute the convolution of $(0, 1, 1)$ with $(1, 0, 1)$
+1. (E) State the pigeonhole principle with its exact hypotheses.
+2. (M) Locate where the removal lemma enters the pigeonhole proof.
+3. (M) Explain what "the set $X$ has $n$ elements" means in Stage A's
+   language.
+4. (E) Write the binomial recurrence and the two boundary values.
+5. (M) Compute the convolution of $(0, 1, 1)$ with $(1, 0, 1)$
    coefficient by coefficient.
-6. Why does the pigeonhole proof's base case not need the removal
-   lemma?
-7. Which two Stage B tools does the binomial recurrence's proof
-   chain together?
-8. How many permutations does $[2]$ have, by the count recursion?
+6. (M) Decide why the pigeonhole proof's base case does not need the
+   removal lemma.
+7. (M) Identify the two Stage B tools the binomial recurrence's proof
+   chains together.
+8. (M) Compute how many permutations $[2]$ has, by the count
+   recursion.
 
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: split the objects by whether they contain a marked element;
+both halves are binomial coefficients.
+
+Slot 7: Pascal's triangle's recurrence chains the addition laws this
+stage proved; name which ones.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
