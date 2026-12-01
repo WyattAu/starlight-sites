@@ -215,20 +215,34 @@ $\blacksquare$
 
 :::note[Quick check]
 
-1. State the time-domain fluctuation-dissipation theorem for the response function.
-2. Extract the Einstein relation from the Brownian velocity correlation $\langle v(t) v(0) \rangle = (k_B T/m) e^{-t/\tau}$.
-3. State the Johnson-Nyquist spectrum and the frequency range of its whiteness.
-4. Write the Jarzynski equality and define its average.
-5. Derive the second law from Jarzynski's equality in one line, and give the quasi-static limit.
-6. Where was the equality verified experimentally, and on what systems?
-7. Write the Crooks fluctuation theorem.
-8. Show how Crooks implies Jarzynski, and locate the crossing point of the two work distributions.
+1. (M) Show that the time-domain fluctuation-dissipation theorem expresses the response function as a derivative of an equilibrium autocorrelation.
+2. (M) Extract the Einstein relation from the Brownian velocity correlation $\langle v(t) v(0) \rangle = (k_B T/m) e^{-t/\tau}$, and name the memory time's role.
+3. (E) State the Johnson-Nyquist spectrum and the frequency range of its whiteness.
+4. (E) Write the Jarzynski equality and define its average.
+5. (M) Derive the second law from Jarzynski's equality in one line, diagnose the apparent single-trajectory violation, and give the quasi-static limit.
+6. (E) Decide where the equality was verified experimentally, and on what systems.
+7. (M) Write the Crooks fluctuation theorem, and identify what it compares.
+8. (H) Show how Crooks implies Jarzynski, and locate the crossing point of the two work distributions.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: Jensen's inequality turns the exponential average into a
+statement about the mean work; the quasi-static limit collapses the
+work distribution onto one point.
+
+Slot 8: the ratio $P_F(W)/P_R(-W)$ equals $e^{\beta(W - \Delta F)}$;
+the crossing is where the ratio is one.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $\chi(t) = \frac{1}{k_B T} \frac{d}{dt} \langle A(t) A(0) \rangle$: the response is a derivative of an equilibrium autocorrelation. **2.** Differentiating the correlation and integrating the response gives mobility $\mu = e\tau/m$: the memory time of the correlation is the mobility, and with $\langle v^2 \rangle = k_B T/m$ it becomes $D = \mu k_B T$. **3.** $S_V(f) = 4 k_B T R$, white (frequency-independent) up to $f \sim k_B T/h$; the variance in a bandwidth is $\langle V^2 \rangle = 4 k_B T R \Delta f$. **4.** $\langle e^{-\beta W} \rangle = e^{-\beta \Delta F}$, averaged over many realisations of a drive taking the system from equilibrium $A$ to equilibrium $B$. **5.** Jensen: $\langle e^{-\beta W} \rangle \ge e^{-\beta \langle W \rangle}$ gives $\langle W \rangle \ge \Delta F$. Quasi-static driving collapses the work distribution to a delta at $\Delta F$. **6.** Single-molecule pulling experiments (RNA, DNA hairpins) with optical tweezers: far-from-equilibrium pulls still satisfy the equality. **7.** $P_F(W)/P_R(-W) = e^{\beta (W - \Delta F)}$: the entire forward distribution against the reversed backward distribution. **8.** Multiply $P_F(W) e^{-\beta W}$ by $e^{-\beta\Delta F}$ rewritten via the theorem and integrate: $\int P_F(W) e^{-\beta W} dW = e^{-\beta \Delta F} \int P_R(-W) dW = e^{-\beta \Delta F}$. The crossing sits at $W = \Delta F$, where the ratio is 1.
+**1.** $\chi(t) = \frac{1}{k_B T} \frac{d}{dt} \langle A(t) A(0) \rangle$: the response is a derivative of an equilibrium autocorrelation. **2.** Differentiating the correlation and integrating the response gives mobility $\mu = e\tau/m$: the memory time of the correlation is the mobility, and with $\langle v^2 \rangle = k_B T/m$ it becomes $D = \mu k_B T$. **3.** $S_V(f) = 4 k_B T R$, white (frequency-independent) up to $f \sim k_B T/h$; the variance in a bandwidth is $\langle V^2 \rangle = 4 k_B T R \Delta f$. **4.** $\langle e^{-\beta W} \rangle = e^{-\beta \Delta F}$, averaged over many realisations of a drive taking the system from equilibrium $A$ to equilibrium $B$. **5.** Jensen: $\langle e^{-\beta W} \rangle \ge e^{-\beta \langle W \rangle}$ gives $\langle W \rangle \ge \Delta F$. The naive violation (a single trajectory with $W < \Delta F$) is a mistake of reading a sample as the average: rare trajectories with negative dissipated work are exactly balanced by the many that dissipate positively. Quasi-static driving collapses the work distribution to a delta at $\Delta F$. **6.** Single-molecule pulling experiments (RNA, DNA hairpins) with optical tweezers: far-from-equilibrium pulls still satisfy the equality. **7.** $P_F(W)/P_R(-W) = e^{\beta (W - \Delta F)}$: the entire forward distribution against the reversed backward distribution. **8.** Multiply $P_F(W) e^{-\beta W}$ by $e^{-\beta\Delta F}$ rewritten via the theorem and integrate: $\int P_F(W) e^{-\beta W} dW = e^{-\beta \Delta F} \int P_R(-W) dW = e^{-\beta \Delta F}$. The crossing sits at $W = \Delta F$, where the ratio is 1.
 
 </div>
 </details>
