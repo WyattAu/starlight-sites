@@ -753,3 +753,19 @@ stage-b-counting (5 blocks), then the remaining physics reference
 ladders worst-first (13_fdt s12, 19_irreversible s12,
 7_classical-limit s12 trap=y, 4_hamiltonian s11, 1d s10, 2a s10,
 3b s10, 3d s10, f9 s10, h4 s10).
+
+## ESCAPE-CLASS LESSON (2026-12-01)
+
+The j6-j7 splice heredoc used a non-raw Python string: \t escapes
+corrupted \text into tab+ext across two sites in the ladder, caught by
+markdownlint MD010 (hard tab) and repaired by hand (the \nabla lost a
+backslash at the same spot). Lesson now explicit: EVERY splice heredoc
+must use r-triple-quoted strings (r-prefix), and post-splice scans must
+include a tab check plus a backslash-integrity check (backslash-command
+counts before vs after). The repo-wide scan found 7 similar damages in
+OTHER sites (ap, dse, leaving-cert, truenas) from earlier sessions'
+splices -- flagged for those tracks' owners, out of this course's
+scope.
+
+Scorecard after j6-j7 repair: 21 of 146 compliant (j6-j7 confirmed on
+the compliant list post-repair).
