@@ -122,23 +122,62 @@ inner product spaces are metric spaces (the Level 2 axioms), and the
 geometry is honest.
 
 **Quick check.**
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. State the three defining properties of an inner product.
-2. Why is $\|cv\| = |c|\, \|v\|$?
-3. State Cauchy-Schwarz and its equality case.
-4. Which polynomial does the Cauchy-Schwarz proof analyse?
-5. What does polarisation recover from the norm?
+1. (E) State the three defining properties of an inner product.
+2. (M) Derive $\|cv\| = |c|\,\|v\|$ from the defining properties.
+3. (M) Prove Cauchy-Schwarz by analysing the quadratic polynomial $\|u - \lambda v\|^2 \geq 0$, and decide when equality holds.
+4. (H) Trap: "Cauchy-Schwarz's proof analyses a quadratic polynomial, so in a complex space the polynomial's argument $\lambda$ must be real." Diagnose the error, and state what the Hermitian form $\langle u - \lambda v, u - \lambda v \rangle$ actually is.
+5. (M) Recover the inner product from the norm via polarisation, and decide why a norm failing the parallelogram law comes from no inner product.
+6. (H) Synthesise: decide which of the three defining properties fails for the semidefinite form $\langle u, v \rangle = u_1 v_1$ on $\mathbb{R}^2$, and what its nonzero-norm vectors break.
 
-*Answers:* **1.** Bilinearity, symmetry, positive definiteness. **2.**
-Bilinearity: $\langle cv, cv \rangle = c^2 \langle v, v \rangle$, and the
-norm is the nonnegative square root. **3.** $|\langle u, v \rangle| \leq
-\|u\|\|v\|$, with equality iff $u, v$ are dependent. **4.** $\|u + tv\|^2$
-as a quadratic in $t$; nonnegativity forces a nonpositive discriminant.
-**5.** The inner product: $2\langle u, v \rangle = \|u+v\|^2 - \|u\|^2 -
-\|v\|^2$.
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: the Hermitian form $\langle w, w \rangle$ is real by conjugate
+symmetry even when $w$ has complex coordinates; ask what the
+discriminant's nonpositivity then says about $\lambda$.
+
+Slot 6: check positive definiteness for the vector $(0, 1)$, and ask
+what the projection theorem does with a "norm" that vanishes on a
+nonzero vector.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Bilinearity, symmetry (conjugate symmetry over $\mathbb{C}$),
+positive definiteness: $\langle v, v \rangle \geq 0$ with equality
+only at $v = 0$. **2.** $\langle cv, cv \rangle = c \bar{c} \langle v,
+v \rangle = |c|^2 \langle v, v \rangle$, and the norm is the
+nonnegative square root. **3.** $\|u - \lambda v\|^2 \geq 0$ as a
+quadratic in $\lambda$ forces a nonpositive discriminant:
+$|\langle u, v \rangle|^2 \leq \|u\|^2 \|v\|^2$, with equality iff $u$
+and $v$ are dependent. **4.** The solver's mistake: $\lambda$ ranges over
+$\mathbb{C}$, and the Hermitian form $\langle w, w \rangle$ is *real*
+by conjugate symmetry, so the polynomial's argument is fine; equality
+holds iff $u$ and $v$ are linearly dependent over $\mathbb{C}$, the
+one-dimensional complex subspace. **5.** Polarisation: $2\langle u, v
+\rangle = \|u+v\|^2 - \|u\|^2 - \|v\|^2$ (real case). A norm failing
+the parallelogram law cannot come from any inner product, since every
+inner product's norm satisfies it: the law is the inner product's
+fingerprint on the norm. **6.** $\langle (0,1), (0,1) \rangle = 0$
+with $(0,1) \neq 0$: positive definiteness fails, so $(0, 1)$ is a
+nonzero vector of zero "norm", and the projection theorem's
+orthogonal decomposition has no unique foot for such a vector: the
+semidefinite form breaks the geometry the theorems run on.
+
+</div>
+</details>
 
 :::
+
 **Ponder (invent the projection subtractions).** Given two independent vectors $v, w$, attempt to invent a modified $w'$ that is orthogonal to $v$ while still spanning (with $v$) the same plane. What combination of $v$ and $w$ works, and what must you divide by?
 
 <details class="wn-spoiler">
