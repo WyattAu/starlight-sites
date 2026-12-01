@@ -150,22 +150,33 @@ $\Gamma^{-1}$ is bounded too; and $\|Tx\| \leq \|G\| \cdot
 \|(x, Tx)\|$ gives $T$ bounded. The closed graph theorem is the
 open mapping theorem read along the graph.
 
+**Quick check (v1.2 ladder).**
+
 :::note[Quick check]
 
-1. Define Banach space, and name three instances from earlier
-   stages.
-2. Give the sup-norm and prove the triangle inequality for it.
-3. In the uniform boundedness proof, what are the sets $C_n$, and
-   which theorem says one has interior?
-4. State Hahn-Banach, and name the extension technique.
-5. What does the open mapping theorem hand you for free, and why
-   does that matter for solving $Tx = y$?
-6. Give an example of a linear operator that is NOT bounded,
-   and identify the broken hypothesis.
-7. Prove: bounded linear maps send Cauchy sequences to Cauchy
-   sequences, and conclude what about their kernels.
-8. State the closed graph theorem's contrapositive in practical
-   terms for an unverified linear map.
+1. (E) Define Banach space, and name three instances from earlier stages.
+2. (M) Prove the sup-norm's triangle inequality from the pointwise triangle inequality and the supremum's monotonicity.
+3. (M) Identify the sets $C_n$ in the uniform boundedness proof, and name the theorem that says one has interior.
+4. (M) State Hahn-Banach, and name the extension technique.
+5. (M) Explain what the open mapping theorem hands you for solving $Tx = y$, and decide why that stability matters for numerical methods.
+6. (H) Trap: "the derivative operator $d/dt$ is unbounded, so differentiation is impossible." Identify the broken hypothesis, and locate the domain on which the operator is actually continuous.
+7. (M) Prove: bounded linear maps send Cauchy sequences to Cauchy sequences, and conclude what about their kernels.
+8. (H) Translate the closed graph theorem's contrapositive into the practical warning for an unverified linear map: exhibit the sequence $x_k \to 0$ with $Tx_k \to y \neq 0$ and state what it certifies.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 6 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 6: unbounded *on which domain*? The operator's definition is
+$d/dt : \mathcal{C}^1[0, 1] \to \mathcal{C}[0, 1]$; ask which norm
+makes it continuous.
+
+Slot 8: the graph is closed iff the map passes the pointwise
+verification; an unverified map's graph has holes, and the holes are
+sequences.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -182,7 +193,18 @@ from subspaces; extend one dimension at a time, then take a maximal
 extension. **5.** A continuous inverse: $Tx = y$ has the solution
 map $T^{-1}$ bounded, so small errors in $y$ mean small errors in
 the solution: the stability every numerical method needs.
-**6.** The derivative $d/dt$ on $\mathcal{C}^1[0, 1]$ with the sup-norm: $\|\sin(kt)\| = 1$ but the derivatives' norms are $k$, unbounded: continuity fails without the norm's completeness. **7.** $\|T x_k - T x_j\| \leq \|T\| \|x_k - x_j\|$: Cauchyness transfers; hence the kernel of a bounded operator is closed (limits of killed vectors are killed). **8.** Contrapositive: if an everywhere-defined linear map is unbounded, its graph is not closed: some sequence $x_k \to 0$ has $T x_k \to y \neq 0$, the practical warning that pointwise verification cannot be skipped.
+**6.** The trap is the domain: $d/dt$ is defined on
+$\mathcal{C}^1[0, 1] \subset \mathcal{C}[0, 1]$, a subspace with
+its own stronger norm, and there it *is* continuous. On the full
+sup-norm space it is not defined everywhere, which breaks the open
+mapping theorem's everywhere-defined hypothesis: unbounded means
+defined on too small a domain, not banned. **7.** $\|T x_k - T
+x_j\| \leq \|T\| \|x_k - x_j\|$: Cauchyness transfers; hence the
+kernel of a bounded operator is closed (limits of killed vectors
+are killed). **8.** Contrapositive: if an everywhere-defined
+linear map is unbounded, its graph is not closed: some sequence
+$x_k \to 0$ has $T x_k \to y \neq 0$, the practical warning that
+pointwise verification cannot be skipped.
 
 </div>
 </details>
