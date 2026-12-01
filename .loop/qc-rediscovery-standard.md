@@ -872,3 +872,22 @@ hardest, stem transforms, trap vocabulary in one answer).
 TOOLING CANDIDATES QUEUED: KaTeX-error scan of built pages;
 backslash-integrity scan (double-backslash corruption class);
 markdownlint --fix pre-commit hook for the content tree.
+
+## COMMIT-HYGIENE FINDING + STATE CORRECTION (2026-12-01)
+
+Found and fixed: the FDT retrofit edit had been sitting UNCOMMITTED
+since its batch (the batch commit added stage-g/stage-i/4_hamiltonian
+but missed the FDT file itself). Now committed. Every future batch
+must verify with `git status --short` that its own file list matches
+the ledger entry before pushing.
+
+STATE CORRECTION: 1d-inner-products was NOT retrofitted in this
+session -- its answers use plain italic format (no spoiler, no
+**n.** markers), which aborted the splice before writing. Its
+retrofit needs an adapted template (the nudge layer inserted as a
+spoiler, answers converted to the standard format). 2a-topology also
+remains untouched (stem mismatch aborted the splice). Both are
+next-session queue heads.
+
+SCORECARD: 25 of 146 compliant. The audit's wrap-tolerant TRAP
+upgrade promoted several already-correct ladders without edits.
