@@ -217,20 +217,34 @@ The total mean-square voltage across the capacitor is $\langle V_C^2 \rangle = k
 
 :::note[Quick check]
 
-1. Write the perturbed Hamiltonian used in linear response and the response integral it produces.
-2. State the quantum response function and its ingredients.
-3. State the classical form of the fluctuation-dissipation theorem.
-4. What spectrum does a damped harmonic oscillator produce, and where does it peak?
-5. State the Johnson-Nyquist noise formula and name its ingredients.
-6. Compute the noise voltage squared for a 10 k$\Omega$ resistor at 300 K over a 1 MHz bandwidth.
-7. Why is Johnson-Nyquist noise fundamental rather than an engineering nuisance?
-8. Reconstruct Nyquist's 1928 equipartition argument from a matched line.
+1. (M) Derive the perturbed Hamiltonian used in linear response and the response integral it produces: for $\mathcal{H}(t) = \mathcal{H}_0 - f(t)A$, show the first-order response takes the convolution form.
+2. (M) Show that the quantum response function is a retarded (causal) commutator of the observable with itself, evaluated in equilibrium, and name its ingredients.
+3. (M) Connect the two sides of the classical fluctuation-dissipation theorem: identify which part of $S(\omega)$ is the fluctuation spectrum and which part of $\chi''(\omega)$ is the dissipation.
+4. (E) Decide what spectrum a damped harmonic oscillator produces, and locate its peak.
+5. (E) Write the Johnson-Nyquist noise formula and name its ingredients.
+6. (E) Compute the noise voltage squared for a 10 k$\Omega$ resistor at 300 K over a 1 MHz bandwidth.
+7. (M) Decide why Johnson-Nyquist noise is fundamental rather than an engineering nuisance.
+8. (H) Reconstruct Nyquist's 1928 equipartition argument from a matched line.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: the theorem's two sides are the fluctuation spectrum and the
+dissipation; name which part of $S(\omega)$ measures the noise and
+which part of $\chi''(\omega)$ measures the loss.
+
+Slot 8: equipartition gives every line mode $k_B T$; a Thevenin source
+of $V_n^2/4R$ delivers that to a matched load.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $\mathcal{H}(t) = \mathcal{H}_0 - f(t) A$ with $A$ the observable conjugate to the field $f(t)$; the first-order response is $\langle A(t) \rangle - \langle A \rangle_0 = \int_{-\infty}^{t} \chi_{AA}(t - t') f(t')\, dt'$. **2.** $\chi_{AA}(t) = \frac{i}{\hbar} \theta(t) \langle [A(t), A(0)] \rangle_0$: a retarded (causal) commutator of the observable with itself, evaluated in equilibrium. **3.** $S(\omega) = \frac{2 k_B T}{\omega} \chi''(\omega)$: the fluctuation power spectrum equals the absorptive (imaginary) part of the susceptibility times $2 k_B T / \omega$. **4.** A Lorentzian: $\chi''(\omega) = \gamma \omega / [(\omega_0^2 - \omega^2)^2 + \gamma^2 \omega^2]$, peaked at the natural frequency $\omega_0$. **5.** $\langle V^2 \rangle = 4 k_B T R \Delta f$ with $R$ the resistance and $\Delta f$ the measured bandwidth. **6.** $4 \times (1.38 \times 10^{-23}) \times 300 \times 10^4 \times 10^6 \approx 1.66 \times 10^{-10}\ \mathrm{V^2}$, that is about 13 microvolts rms. **7.** It arises from the thermal motion of the charge carriers themselves: no cooling of the circuit removes it short of cooling the resistor, and it sets the noise floor of every amplifier. **8.** Each line mode carries $k_B T$, so matched resistors trade $k_B T \Delta f$ per bandwidth; a Thevenin source delivers $V_n^2/4R$ to a matched load, and equating the two gives $\langle V^2 \rangle = 4 k_B T R \Delta f$.
+**1.** $\mathcal{H}(t) = \mathcal{H}_0 - f(t) A$ with $A$ the observable conjugate to the field $f(t)$; the first-order response is $\langle A(t) \rangle - \langle A \rangle_0 = \int_{-\infty}^{t} \chi_{AA}(t - t') f(t')\, dt'$. **2.** $\chi_{AA}(t) = \frac{i}{\hbar} \theta(t) \langle [A(t), A(0)] \rangle_0$: a retarded (causal) commutator of the observable with itself, evaluated in equilibrium. **3.** $S(\omega) = \frac{2 k_B T}{\omega} \chi''(\omega)$: the fluctuation power spectrum equals the absorptive (imaginary) part of the susceptibility times $2 k_B T / \omega$. The wrong path is adjusting one side independently: the theorem forbids reducing fluctuations without reducing dissipation, and vice versa, because both are the same correlation function read two ways. **4.** A Lorentzian: $\chi''(\omega) = \gamma \omega / [(\omega_0^2 - \omega^2)^2 + \gamma^2 \omega^2]$, peaked at the natural frequency $\omega_0$. **5.** $\langle V^2 \rangle = 4 k_B T R \Delta f$ with $R$ the resistance and $\Delta f$ the measured bandwidth. **6.** $4 \times (1.38 \times 10^{-23}) \times 300 \times 10^4 \times 10^6 \approx 1.66 \times 10^{-10}\ \mathrm{V^2}$, that is about 13 microvolts rms. **7.** It arises from the thermal motion of the charge carriers themselves: no cooling of the circuit removes it short of cooling the resistor, and it sets the noise floor of every amplifier. **8.** Each line mode carries $k_B T$, so matched resistors trade $k_B T \Delta f$ per bandwidth; a Thevenin source delivers $V_n^2/4R$ to a matched load, and equating the two gives $\langle V^2 \rangle = 4 k_B T R \Delta f$.
 
 </div>
 </details>
