@@ -98,20 +98,29 @@ equation's derivative cannot see.
 
 :::note[Quick check]
 
-1. State the regularity condition, and the dimension formula.
-2. Prove the circle is a regular level set, and give its tangent
-   space at $(1, 0)$.
-3. Why does the figure eight fail at the crossing?
-4. State the implicit function theorem's role in one sentence.
-5. Give the tangent plane of the sphere at the north pole via the
-   kernel.
-6. Decide whether the hyperbola $xy = 1$ is a regular level set,
-   and give the tangent line at $(1, 1)$.
-7. Prove the level set $\{x = c\}$ of the coordinate function is a
-   flat submanifold of dimension $n - 1$.
-8. Give the dimension of the sphere $S^2$ in $\mathbb{R}^3$ by the
-   formula, and state the tangent plane at a general point
-   $(a, b, c)$.
+1. (E) State the regularity condition, and derive the dimension formula $\dim = n - (\text{codimension of } dF)$.
+2. (M) Prove the circle $x^2 + y^2 = 1$ is a regular level set, and give its tangent space at $(1, 0)$.
+3. (H) Trap: diagnose why the figure eight fails the regularity condition at the crossing, by computing $dF$ there and comparing with the two branches' tangent lines.
+4. (M) State the implicit function theorem's role in one sentence, and what it licenses you to do with a regular level set locally.
+5. (M) Give the tangent plane of the unit sphere at the north pole via the kernel, and decide which vectors lie in it.
+6. (M) Decide whether the hyperbola $xy = 1$ is a regular level set, and give the tangent line at $(1, 1)$.
+7. (M) Prove the level set $\{x = c\}$ of the coordinate function is a flat submanifold of dimension $n - 1$.
+8. (H) Derive the dimension of the sphere $S^2$ in $\mathbb{R}^3$ by the formula, and construct the tangent plane at a general point $(a, b, c)$.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: parametrise both branches near the crossing, write $F(x, y) =
+y^2 - x^2$ (or the curve's own defining function), and evaluate
+$\nabla F$ at the crossing point.
+
+Slot 8: the defining function is $F(x, y, z) = x^2 + y^2 + z^2 - R^2$;
+the gradient is the normal, and the tangent plane is the plane
+orthogonal to it.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
