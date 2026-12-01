@@ -121,17 +121,34 @@ $\blacksquare$
 
 :::note[Quick check]
 
-1. State the convergence contract, with both quantifiers in order.
-2. Why does "for every $\varepsilon$ there exists $N$" beat "the
-   terms get arbitrarily close sometimes"?
-3. Prove that $a_k = 1/k$ converges to $0$ by exhibiting $N$ for a
+1. (E) State the convergence contract, with both quantifiers in order.
+2. (M) Decide why "for every $\varepsilon$ there exists $N$" beats
+   "the terms get arbitrarily close sometimes": exhibit a sequence
+   whose terms get close sometimes without converging.
+3. (M) Prove that $a_k = 1/k$ converges to $0$ by exhibiting $N$ for a
    given $\varepsilon$.
-4. Show $a_k = (-1)^k$ diverges using the uniqueness theorem.
-5. State the Cauchy contract, and how it differs from convergence's.
-6. Prove: $a_k \to a$ implies $|a_k| \to |a|$.
-7. Show the contract is satisfied for $a_k = (-1)^k / k$, and name
-   the limit.
-8. Prove a convergent sequence is bounded.
+4. (M) Show $a_k = (-1)^k$ diverges using the uniqueness theorem.
+5. (E) State the Cauchy contract, and how it differs from
+   convergence's.
+6. (M) Prove: $a_k \to a$ implies $|a_k| \to |a|$.
+7. (H) Trap: a student exhibits, for every $\varepsilon$, some $k$
+   with $|a_k| < \varepsilon$, and claims convergence. Diagnose the
+   missing quantifier by testing $a_k = (-1)^k$ against the claim.
+8. (H) Prove a convergent sequence is bounded, and decide whether the
+   converse holds by testing the alternating sequence.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 7 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 7: the contract wants one $N$ that works for *all* later $k$;
+the student's claim gives a different $k$ per $\varepsilon$.
+
+Slot 8: bounded is an inequality; the alternating sequence bounds
+every term by 1 while refusing to converge.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
