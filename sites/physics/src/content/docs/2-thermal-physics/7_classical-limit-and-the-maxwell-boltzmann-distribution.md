@@ -261,14 +261,29 @@ The Maxwell-Boltzmann distribution is what quantum statistics looks like when pa
 
 :::note[Quick check]
 
-1. When do the Fermi-Dirac and Bose-Einstein distributions reduce to Maxwell-Boltzmann, and in terms of what criterion?
-2. State the Maxwell-Boltzmann speed distribution's shape and its most probable speed.
-3. Write the classical $N$-particle partition function and explain the role of the factor $1/N!$.
-4. State the equipartition theorem's assignment per quadratic degree of freedom, and give the mean energy of a 3D point particle.
-5. How does the Maxwell-Boltzmann distribution follow from maximum entropy?
-6. Derive the shape of the barometric formula from hydrostatic balance.
-7. What is the effusion flux through a small hole, and how does it scale with pressure and temperature?
-8. State the mean free path and the origin of its numerical factor.
+1. (M) Decide when the Fermi-Dirac and Bose-Einstein distributions reduce to Maxwell-Boltzmann, and state the criterion in terms of the degeneracy parameter.
+2. (E) Sketch the Maxwell-Boltzmann speed distribution's shape and compute its most probable speed for nitrogen at $300\,\text{K}$.
+3. (M) Write the classical $N$-particle partition function and explain what goes wrong without the factor $1/N!$ (the Gibbs paradox).
+4. (E) Compute the mean energy of a 3D point particle from equipartition's per-quadratic-degree assignment.
+5. (H) Show that the Maxwell-Boltzmann distribution maximises the Shannon entropy subject to fixed mean energy and particle number.
+6. (M) Derive the barometric formula's shape from hydrostatic balance.
+7. (M) Compute the effusion flux through a small hole and its scaling with pressure and temperature.
+8. (M) Derive the mean free path from a collision cylinder, and explain the origin of its $\sqrt{2}$ factor.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: maximise with two Lagrange multipliers, one per constraint
+(mean energy and particle number); the exponential family is the
+unique solution.
+
+Slot 8: the colliding particle sweeps a cylinder whose radius is
+twice the molecular radius, because both discs move; the $\sqrt{2}$
+is relative motion.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
