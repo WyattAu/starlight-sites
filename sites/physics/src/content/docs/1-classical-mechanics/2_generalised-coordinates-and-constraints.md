@@ -221,20 +221,34 @@ D'Alembert's principle requires that constraint forces do no virtual work. This 
 
 :::note[Quick check]
 
-1. State d'Alembert's principle, and name the displacement class it quantifies over.
-2. Classify: the bead on a wire, a gas molecule in a box, a pendulum of fixed length, a block on a table with friction. Which constraint is not ideal?
-3. A particle confined to a sphere of radius R: how many generalised coordinates, and what are the natural ones?
-4. Why do constraint forces never appear in the Lagrangian equations of the next section?
-5. What is the difference between holonomic and non-holonomic constraints, and which is harder?
-6. Give the degrees of freedom of two beads connected by a rigid rod of fixed length, free in 3D.
-7. Why does freezing time matter in the definition of virtual displacement?
-8. State the count: N particles, k independent holonomic constraints.
+1. (M) State d'Alembert's principle, and name the displacement class it quantifies over.
+2. (M) Classify: the bead on a wire, a gas molecule in a box, a pendulum of fixed length, a block on a table with friction. Decide which constraint is not ideal, and diagnose the mistake a friction-is-ideal classification would make downstream.
+3. (E) Construct the generalised coordinates for a particle confined to a sphere of radius R: how many, and what are the natural ones?
+4. (M) Explain why constraint forces never appear in the Lagrangian equations of the next section, from d'Alembert's principle.
+5. (M) Contrast holonomic and non-holonomic constraints, and decide which is harder by exhibiting the standard example that cannot be integrated away.
+6. (E) Count the degrees of freedom of two beads connected by a rigid rod of fixed length, free in 3D.
+7. (M) Decide why freezing time matters in the definition of virtual displacement, and exhibit the moving-constraint trap.
+8. (M) Derive the degrees-of-freedom count for N particles with k independent holonomic constraints.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: an ideal constraint does no work under virtual displacements;
+test each candidate by asking whether its force can act along an
+allowed displacement.
+
+Slot 5: try to integrate a rolling-without-slipping relation into a
+statement about coordinates alone, and watch the attempt fail.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** The virtual work of the applied forces vanishes for every virtual displacement compatible with the constraints; the quantifier is over virtual (constraint-compatible, time-frozen) displacements. **2.** Bead: holonomic ideal; box walls: ideal holonomic; pendulum: ideal holonomic; table friction: NOT ideal (it does work and depends on the normal force). **3.** Two: latitude and longitude on the sphere. **4.** Because d'Alembert's principle eliminated them: the principle is precisely the statement that ideal constraint forces do no virtual work, so the equations contain only applied forces. **5.** Holonomic constraints are equations among coordinates (finitely many generalised coordinates suffice); non-holonomic ones involve velocities or inequalities and generally cannot be integrated away: they are harder. **6.** Two free beads carry 6 coordinates; the fixed length is 5 constraints (the pair's relative position is fixed in direction and magnitude minus one): the pair has 5 degrees of freedom. **7.** Freezing time prevents moving constraints from doing work through their own motion: a moving wire CAN pump energy into the system during a real displacement. **8.** 3N minus k: the number of independent generalised coordinates equals the degrees of freedom.
+**1.** The virtual work of the applied forces vanishes for every virtual displacement compatible with the constraints; the quantifier is over virtual (constraint-compatible, time-frozen) displacements. **2.** Bead: holonomic ideal; box walls: ideal holonomic; pendulum: ideal holonomic; table friction: NOT ideal, the wrong one (its force does work along real displacements and depends on the normal force). Downstream mistake avoided: treating friction as ideal would let the Lagrangian equations silently drop the force that stops the block. **3.** Two: latitude and longitude on the sphere. **4.** Because d'Alembert's principle eliminated them: the principle is precisely the statement that ideal constraint forces do no virtual work, so the equations contain only applied forces. **5.** Holonomic constraints are equations among coordinates (finitely many generalised coordinates suffice); non-holonomic ones involve velocities or inequalities and generally cannot be integrated away: they are harder. **6.** Two free beads carry 6 coordinates; the fixed length is 5 constraints (the pair's relative position is fixed in direction and magnitude minus one): the pair has 5 degrees of freedom. **7.** Freezing time prevents moving constraints from doing work through their own motion: a moving wire CAN pump energy into the system during a real displacement. **8.** 3N minus k: the number of independent generalised coordinates equals the degrees of freedom.
 
 </div>
 </details>
