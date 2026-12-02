@@ -20,8 +20,7 @@ the plane stretches nothing: no direction survives a quarter turn, so
 it has no eigenvector at all. The shift on triples, $(x, y, z) \mapsto
 (0, x, y)$, has eigenvalue $0$ and nothing else, and a nonzero
 operator with only one eigenvalue cannot be diagonalised, since a
-diagonal operator with one eigenvalue is its scalar multiple and this
-one is not zero. The naive conjecture: without an eigenbasis an
+diagonal operator with one eigenvalue is i**3.** A diagonalisable operator with sole The naive reading conflates nilpotent with zero: the mistake is treating one eigenvalue as one operator.o. The naive conjecture: without an eigenbasis an
 operator is unclassifiable chaos. The repair is the exact opposite of
 chaos: over $\mathbb{C}$ every operator triangularises, every operator
 satisfies its own characteristic polynomial, and every operator is a
