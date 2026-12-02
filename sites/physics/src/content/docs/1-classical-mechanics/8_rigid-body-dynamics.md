@@ -25,6 +25,8 @@ description: "A is a system of particles in which the distance between every pai
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
+The naive shortcut (treating the rigid body as a point mass) misses the tensor's direction-dependence: the trap is confusing scalar mass with the moment-of-inertia tensor.
+
 Sum I = sum m r^2 with r measured perpendicular to the chosen axis: change the axis and the perpendicular distances all change, so the sum changes. The direction-dependence is exactly what a matrix encodes: the inertia TENSOR maps angular velocity to angular momentum, and its eigenvectors are the principal axes. A scalar cannot do this: spinning a book about different axes meets different resistance, and only a tensor tells the truth about all of them at once.
 
 </div>

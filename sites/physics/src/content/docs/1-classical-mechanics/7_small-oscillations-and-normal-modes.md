@@ -25,6 +25,8 @@ description: 'At a stable equilibrium, has a local minimum. Expanding around equ
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
+The naive reading (that all vibrations are alike) misses the eigenvalue structure: the trap is assuming any small motion is a normal mode rather than a superposition of them.
+
 Expand the potential in a Taylor series about the minimum: the linear term vanishes (the derivative is zero at a minimum), and the quadratic term survives: V(x) is approximately V0 + (1/2) k x^2 for some positive k. Every minimum, whatever the system, is locally a harmonic oscillator with stiffness k = V''(0). Small oscillations around equilibrium are universal: that is why the harmonic oscillator appears everywhere in physics, from molecules to bridges.
 
 </div>
