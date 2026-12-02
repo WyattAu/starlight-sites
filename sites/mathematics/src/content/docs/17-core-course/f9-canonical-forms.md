@@ -100,21 +100,29 @@ irreducible pieces left after the eigenvalue part is peeled off.
 
 :::note[Quick check]
 
-1. Compute the characteristic polynomial of the quarter-turn $R$, and
+1. (E) (E) (E) Compute the characteristic polynomial of the quarter-turn $R$, and
    state why it has no real root.
-2. Show the shift $S$ satisfies $S^3 = 0$ by computing $S^2$.
-3. Why does "only eigenvalue $0$, not the zero operator" refute
+2. (E) Show the shift $S$ satisfies $S^3 = 0$ by computing $S^2$.
+3. (M) Why does "only eigenvalue $0$, not the zero operator" refute
    diagonalisability?
-4. Over $\mathbb{C}$, diagonalise $R$: give eigenvalues and one
+4. (M) Over $\mathbb{C}$, diagonalise $R$: give eigenvalues and one
    eigenvector.
-5. Which operator, $R$ or $S$, is rescued by enlarging the field, and
+5. (H) Which operator, $R$ or $S$, is rescued by enlarging the field, and
    why is the other unrescuable?
-6. Give the eigenvector for eigenvalue $-i$, and verify
+6. (M) Give the eigenvector for eigenvalue $-i$, and verify
    $R v = -i v$ on it.
-7. Prove $S^2 \neq 0$ by evaluating at one well-chosen vector.
-8. Which of the two instances changes if the field is
+7. (H) Prove $S^2 \neq 0$ by evaluating at one well-chosen vector.
+8. (H) Which of the two instances changes if the field is
    $\mathbb{C}$ from the start, and what does that locate the
    failure in?
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: enlarging the field finds complex eigenvalues for R, but S's problem is not the field — the nilpotent block cannot be diagonalised over any field. Ask whether $S^2 \neq 0$ but $S^3 = 0$ is a field question or a structure question.
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

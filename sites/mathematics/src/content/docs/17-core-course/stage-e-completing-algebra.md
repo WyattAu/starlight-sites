@@ -114,20 +114,20 @@ product has degree $m + n$. $\blacksquare$
 
 :::note[Quick check]
 
-1. Write the coefficient sequences of $3 + 0 \times x + 5 \times x^2$
+1. (E) (E) (E) Write the coefficient sequences of $3 + 0 \times x + 5 \times x^2$
    and of $x$.
-2. Compute the convolution coefficient of $x^1$ for
+2. (E) Compute the convolution coefficient of $x^1$ for
    $(1, 2) \times (3, 4)$.
-3. Why does the $\mathbb{Z}/2$ example refute "a polynomial is its
+3. (M) Why does the $\mathbb{Z}/2$ example refute "a polynomial is its
    function"?
-4. State the degree-of-a-product theorem, and name the property of
+4. (M) State the degree-of-a-product theorem, and name the property of
    the coefficient system it consumes.
-5. Compute $(1, 2) \times (3, 4)$ completely (all coefficients).
-6. Evaluate the coefficient sequence $(2)$ at $x = 5$, and connect it
+5. (M) Compute $(1, 2) \times (3, 4)$ completely (all coefficients).
+6. (H) Evaluate the coefficient sequence $(2)$ at $x = 5$, and connect it
    to the constant polynomial $2$.
-7. Compute the convolution of $(1, 1)$ with $(1, 1)$, and name the
+7. (H) Compute the convolution of $(1, 1)$ with $(1, 1)$, and name the
    Stage B counting objects the coefficients $1, 2, 1$ recall.
-8. Why does the zero polynomial have *no degree* rather than degree
+8. (H) Why does the zero polynomial have *no degree* rather than degree
    $0$, given the leading-coefficient definition?
 
 *Answers:* **1.** $(3, 0, 5)$ and $(0, 1)$. **2.**

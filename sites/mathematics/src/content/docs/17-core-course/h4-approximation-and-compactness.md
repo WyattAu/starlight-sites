@@ -83,19 +83,27 @@ one $\delta$ serves all members.
 
 :::note[Quick check]
 
-1. State the failure chain: why does no subsequence of $t^k$
+1. (E) (E) (E) State the failure chain: why does no subsequence of $t^k$
    converge uniformly?
-2. Define equicontinuity, and say what one quantity serves all
+2. (E) Define equicontinuity, and say what one quantity serves all
    members.
-3. Is a single continuous function, as a one-element family,
+3. (M) Is a single continuous function, as a one-element family,
    equicontinuous?
-4. Show $\{t^k\}$ is not equicontinuous by computing at which pair
+4. (M) Show $\{t^k\}$ is not equicontinuous by computing at which pair
    the common $\delta$ fails.
-5. Which Stage G theorem does the failure chain consume?
-6. Prove the family $\{\sin(t + k)\}$ is equicontinuous.
-7. State Lipschitz's relation to equicontinuity.
-8. Show a uniformly convergent family of continuous functions is
+5. (M) Which Stage G theorem does the failure chain consume?
+6. (H) Prove the family $\{\sin(t + k)\}$ is equicontinuous.
+7. (M) State Lipschitz's relation to equicontinuity.
+8. (H) Show a uniformly convergent family of continuous functions is
    equicontinuous.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: Stone-Weierstrass needs a subalgebra that separates points and contains the constants; ask which hypothesis the trigonometric polynomials' closure under multiplication supplies.
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
