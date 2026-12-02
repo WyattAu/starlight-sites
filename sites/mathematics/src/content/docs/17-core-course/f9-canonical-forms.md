@@ -119,7 +119,7 @@ irreducible pieces left after the eigenvalue part is peeled off.
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
 
-Slot 5: enlarging the field finds complex eigenvalues for R, but S's problem is not the field — the nilpotent block cannot be diagonalised over any field. Ask whether $S^2 \neq 0$ but $S^3 = 0$ is a field question or a structure question.
+Slot 5: enlarging the field finds complex eigenvalues for R, but S's problem is not the field, the nilpotent block cannot be diagonalised over any field. Ask whether $S^2 \neq 0$ but $S^3 = 0$ is a field question or a structure question.
 </div>
 </details>
 
