@@ -158,25 +158,34 @@ rather than accumulating.
 
 :::note[Quick check]
 
-1. State both postulates, and which one contradicts Galilean speed
+1. (E) (E) State both postulates, and which one contradicts Galilean speed
    addition.
-2. A passenger moving at $0.9c$ chases a light beam. Compute the
+2. (E) A passenger moving at $0.9c$ chases a light beam. Compute the
    light's speed in the passenger's frame, and what Galileo would
    have said.
-3. Derive the time gap in the train's simultaneous-arrival case, and
+3. (M) Derive the time gap in the train's simultaneous-arrival case, and
    its sign convention.
-4. Compute $\gamma$ at $0.6c$, $0.99c$, and everyday $30\,\text{m/s}$,
+4. (M) Compute $\gamma$ at $0.6c$, $0.99c$, and everyday $30\,\text{m/s}$,
    and state where Newton's mechanics lives.
-5. Trap: "relativity says everything is relative." Decide what the
+5. (M) Trap: "relativity says everything is relative." Decide what the
    theory actually holds invariant.
-6. State what the Michelson-Morley null result demanded of any
+6. (M) State what the Michelson-Morley null result demanded of any
    theory, and how Einstein's answer differed from Lorentz's.
-7. The spacetime interval $c^2\Delta t^2 - \Delta x^2$ is invariant.
+7. (H) The spacetime interval $c^2\Delta t^2 - \Delta x^2$ is invariant.
    Verify it for the two frame descriptions of one event pair under
    a Lorentz transformation, and state what it replaces.
-8. Synthesise with B2 and H4: state which frames the first postulate
+8. (H) Synthesise with B2 and H4: state which frames the first postulate
    protects (inertial only), and what H4's constancy of $c$ supplied
    to the second.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: the spacetime interval is invariant; the speed c is invariant; proper times and lengths are invariant. Slot 8: the light clock's diagonal demands a signal speed that is constant in every frame.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

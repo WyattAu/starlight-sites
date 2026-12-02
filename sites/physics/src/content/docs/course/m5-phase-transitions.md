@@ -146,25 +146,34 @@ microscopic chemistry, is one of physics' deepest verified claims.
 
 :::note[Quick check]
 
-1. State water's triple point conditions, and why the kelvin is
+1. (E) (E) State water's triple point conditions, and why the kelvin is
    anchored near it.
-2. Compute the pressure at which water boils on Everest's summit
+2. (E) Compute the pressure at which water boils on Everest's summit
    ($P \approx 0.35\,\text{atm}$), from the Clausius-Clapeyron
    relation's direction, and state what temperature results.
-3. Define supercritical fluid, and state its two contradictory
+3. (M) Define supercritical fluid, and state its two contradictory
    properties.
-4. State Gibbs' phase rule $F = C - P + 2$, and compute the degrees
+4. (M) State Gibbs' phase rule $F = C - P + 2$, and compute the degrees
    of freedom at water's triple point.
-5. Trap: "at the critical point the substance is part liquid and
+5. (M) Trap: "at the critical point the substance is part liquid and
    part gas." Decide the error and the correct statement.
-6. Compute the energy to vaporize $1\,\text{kg}$ of water at
+6. (M) Compute the energy to vaporize $1\,\text{kg}$ of water at
    $100^\circ\text{C}$, and compare with heating it from $0^\circ
    \text{C}$: state what the difference's size means.
-7. Decide why liquid crystals have a phase of their own, and what
+7. (H) Decide why liquid crystals have a phase of their own, and what
    the order parameter is there.
-8. Synthesise with F5 and M4: state which law the phase boundary
+8. (H) Synthesise with F5 and M4: state which law the phase boundary
    ties equalize (free energies), and which statistics helium-4's
    superfluid transition runs on.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: the distinction between liquid and gas ceases to exist; ask what the meniscus looks like at the critical point. Slot 8: supercritical CO2 dissolves like a liquid and flows like a gas.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

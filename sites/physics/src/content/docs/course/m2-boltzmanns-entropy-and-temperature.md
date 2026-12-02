@@ -145,24 +145,33 @@ the industry's strangest temperature requirement.
 
 :::note[Quick check]
 
-1. Compute the slope definition's reading for the ideal gas: show
+1. (E) (E) Compute the slope definition's reading for the ideal gas: show
    $1/T = 3Nk/2E$, and recover F3's energy.
-2. State which entropy changes when heat flows, and why the second
+2. (E) State which entropy changes when heat flows, and why the second
    law picks the direction.
-3. Compute the temperature of M1's two-state solid at $60\%$
+3. (M) Compute the temperature of M1's two-state solid at $60\%$
    excited fraction, and its sign.
-4. State the two conditions negative temperature requires, and why
+4. (M) State the two conditions negative temperature requires, and why
    an ideal gas can never reach one.
-5. Trap: "negative temperature is below absolute zero." Decide the
+5. (M) Trap: "negative temperature is below absolute zero." Decide the
    ordering on the hotness scale.
-6. Compute the entropy of mixing for equal moles of two ideal
+6. (M) Compute the entropy of mixing for equal moles of two ideal
    gases, and connect to F5's free-expansion answer.
-7. Decide why the third law follows from the slope reading: what
+7. (H) Decide why the third law follows from the slope reading: what
    happens to $\partial S/\partial E$ near the ground state's
    ceiling?
-8. Synthesise with F3 and K1: state what F3's kinetic temperature
+8. (H) Synthesise with F3 and K1: state what F3's kinetic temperature
    is a special case of, and what K1's Planck counting shares with
    M2's slope.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: the hotness ordering wraps through infinity; negative temperature dumps heat into every positive system. Slot 8: the two-state solid's slope comparison is M2's temperature definition made visible.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

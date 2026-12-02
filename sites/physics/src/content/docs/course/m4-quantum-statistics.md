@@ -158,26 +158,35 @@ the next floor, held by the same principle with a heavier fermion.
 
 :::note[Quick check]
 
-1. State the occupancy formulas for bosons and fermions, and what
+1. (E) (E) State the occupancy formulas for bosons and fermions, and what
    the $+1$ versus $-1$ encodes.
-2. Compute the Bose-Einstein condensation temperature for
+2. (E) Compute the Bose-Einstein condensation temperature for
    rubidium-87 ($n = 10^{14}\,\text{cm}^{-3}$, $m = 1.44\times
    10^{-25}\,\text{kg}$), and compare with the $170\,\text{nK}$
    achieved.
-3. Compute the Fermi energy of copper's conduction electrons
+3. (M) Compute the Fermi energy of copper's conduction electrons
    ($n = 8.5\times10^{28}\,\text{m}^{-3}$).
-4. State which statistics governs photons, helium-4, and electrons,
+4. (M) State which statistics governs photons, helium-4, and electrons,
    and what the spin-statistics theorem says about the split.
-5. Trap: "bosons attract each other, that's why they condense."
+5. (M) Trap: "bosons attract each other, that's why they condense."
    Decide the actual mechanism.
-6. Compute a $2\,\text{eV}$ electron's probability of occupying a
+6. (M) Compute a $2\,\text{eV}$ electron's probability of occupying a
    state $0.5\,\text{eV}$ above the Fermi level at room temperature,
    from Fermi-Dirac.
-7. Decide why the laser is "bosons at work" and the transistor is
+7. (H) Decide why the laser is "bosons at work" and the transistor is
    "fermions at work," from each device's occupancy need.
-8. Synthesise with L2 and K1: state what the spin-statistics theorem
+8. (H) Synthesise with L2 and K1: state what the spin-statistics theorem
    connects, and what K1's blackbody spectrum is in this chapter's
    language.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: the minus sign in the boson denominator allows occupancy above one; the plus sign in the fermion denominator caps it at one. Slot 8: white dwarfs stand on symmetry, not on any force.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

@@ -151,25 +151,34 @@ rather than asserted.
 
 :::note[Quick check]
 
-1. Compute the ground-state energy of an electron confined to a
+1. (E) (E) Compute the ground-state energy of an electron confined to a
    $1\,\text{Å}$ box, and compare with hydrogen's $13.6\,\text{eV}$.
-2. The same box, level $n = 3$: compute the energy, and the number
+2. (E) The same box, level $n = 3$: compute the energy, and the number
    of nodes in $\psi_3$.
-3. State the two boundary conditions the box imposes, and why the
+3. (M) State the two boundary conditions the box imposes, and why the
    levels must be discrete.
-4. Write the time-independent Schrödinger equation for the box, and
+4. (M) Write the time-independent Schrödinger equation for the box, and
    verify $\psi_n$ satisfies it with $E_n$.
-5. Trap: "energy is quantized because physics forbids other
+5. (M) Trap: "energy is quantized because physics forbids other
    energies." Decide what quantization is, and what a
    superposition of two levels represents.
-6. Compute the confinement energy of an electron squeezed to
+6. (M) Compute the confinement energy of an electron squeezed to
    $0.1\,\text{nm}$ versus $1\,\text{nm}$, and connect to F3's
    kinetic pressure.
-7. State why the ground state cannot be a standing still: what
+7. (H) State why the ground state cannot be a standing still: what
    does $\psi_1$ look like, and what does its curvature cost?
-8. Synthesise with I4's standing waves and E5's eigenfunctions:
+8. (H) Synthesise with I4's standing waves and E5's eigenfunctions:
    state what the box's $\psi_n$ and the string's modes share, and
    what the Born rule adds that no classical mode ever carried.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: the ground state cannot be flat because the walls force curvature; the quantum jitter that survives at zero temperature is structural, not thermal. Slot 8: the Born rule's probabilities come from the amplitude's square, not from the amplitude itself.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

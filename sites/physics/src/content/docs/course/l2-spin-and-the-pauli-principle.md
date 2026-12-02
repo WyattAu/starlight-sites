@@ -144,25 +144,34 @@ architecture, only symmetry and shells.
 
 :::note[Quick check]
 
-1. State the electron's spin magnitude and its measured components,
+1. (E) (E) State the electron's spin magnitude and its measured components,
    and what Stern-Gerlach displayed.
-2. Compute the classical spinning-ball surface speed for a
+2. (E) Compute the classical spinning-ball surface speed for a
    $2.8\times10^{-15}\,\text{m}$ electron carrying $\hbar/2$
    angular momentum, and decide what the number means.
-3. State Pauli's principle, and give the two spin slots of the $1s$
+3. (M) State Pauli's principle, and give the two spin slots of the $1s$
    orbital as its first application.
-4. Shell arithmetic: compute the capacities of $n = 1, 2, 3$ shells,
+4. (M) Shell arithmetic: compute the capacities of $n = 1, 2, 3$ shells,
    and the noble-gas totals.
-5. Trap: "Pauli exclusion is a repulsive force keeping electrons
+5. (M) Trap: "Pauli exclusion is a repulsive force keeping electrons
    apart." Decide what it actually is, and what holds white dwarfs
    up.
-6. Decide why two electrons in the same orbital must have opposite
+6. (M) Decide why two electrons in the same orbital must have opposite
    spins, and what quantum numbers distinguish them.
-7. State what degeneracy pressure is, and compute nothing: explain
+7. (H) State what degeneracy pressure is, and compute nothing: explain
    it in one sentence from K5's confinement energy.
-8. Synthesise with L1 and K5: state which quantum numbers L1's
+8. (H) Synthesise with L1 and K5: state which quantum numbers L1's
    treatment already had, what spin adds, and which K5 principle
    the degeneracy pressure of white dwarfs cashes.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: the 720-degree return distinguishes spin from rotation; ask what top can claim that. Slot 8: the degeneracy pressure is the kinetic energy of confinement, not a force between electrons.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

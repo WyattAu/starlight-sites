@@ -139,24 +139,33 @@ exchange rate measured.
 
 :::note[Quick check]
 
-1. List the five magnetic behaviours with one material each, and
+1. (E) (E) List the five magnetic behaviours with one material each, and
    rank them by strength.
-2. Compute iron's Curie temperature in kelvin, and state what
+2. (E) Compute iron's Curie temperature in kelvin, and state what
    happens to a magnetized screwdriver heated past it in a bonfire.
-3. State what exchange force does and what distinguishes
+3. (M) State what exchange force does and what distinguishes
    ferromagnetism from paramagnetism.
-4. Compute a domain's linear size for $10^{13}$ spins at iron's
+4. (M) Compute a domain's linear size for $10^{13}$ spins at iron's
    atomic density ($8.5\times10^{28}\,\text{m}^{-3}$).
-5. Trap: "all metals are attracted to magnets." Decide which
+5. (M) Trap: "all metals are attracted to magnets." Decide which
    families the claim covers and what copper and gold do.
-6. State what hysteresis means for a transformer core, and why
+6. (M) State what hysteresis means for a transformer core, and why
    laminations and soft iron are chosen.
-7. Decide why diamagnetism is called "universal and invisible
+7. (H) Decide why diamagnetism is called "universal and invisible
    in normal settings," and which famous demonstration made it
    visible.
-8. Synthesise with L2 and H2: state which L2 property all of this
+8. (H) Synthesise with L2 and H2: state which L2 property all of this
    chapter's magnetism runs on, and which H2 counting the domains
    amplify.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: the frog levitated because diamagnetism is universal and the magnet was strong enough; ask what field strength the frog's water content demands. Slot 8: the Curie temperature is where thermal chaos overwhelms the exchange force.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

@@ -152,24 +152,33 @@ scale, and the Higgs's role in your mass is the one per cent.
 
 :::note[Quick check]
 
-1. List the standard model's twelve matter particles by generation,
+1. (E) (E) List the standard model's twelve matter particles by generation,
    and state what repeats.
-2. Compute a proton's charge from its $uud$ quarks ($+2/3$,
+2. (E) Compute a proton's charge from its $uud$ quarks ($+2/3$,
    $+2/3$, $-1/3$), and a neutron's from $udd$.
-3. State the four forces, their carriers, and their relative
+3. (M) State the four forces, their carriers, and their relative
    strengths at femtometre scale.
-4. State what beta decay's $d \to u$ conversion means for the
+4. (M) State what beta decay's $d \to u$ conversion means for the
    nucleus, and which carrier does it.
-5. Trap: "the LHC found the particle that gives everything mass."
+5. (M) Trap: "the LHC found the particle that gives everything mass."
    Decide the two half-truths.
-6. Compute the energy a free quark pair would need: attempt to
+6. (M) Compute the energy a free quark pair would need: attempt to
    separate two quarks by $1\,\text{fm}$ past the string tension's
    $10^{15}\,\text{N/m}$, and state what happens instead.
-7. Decide why neutrinos crossed the decades almost unmeasured, and
+7. (H) Decide why neutrinos crossed the decades almost unmeasured, and
    what their tiny masses implied for the standard model.
-8. Synthesise with G2 and J3: state why the strong force wins
+8. (H) Synthesise with G2 and J3: state why the strong force wins
    inside the nucleus while Coulomb rules atoms, and which ledger
    weighs the confined field energy.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: the Higgs gives elementary particles their masses; the proton's 938 MeV is gluon field energy, not the quark masses. Slot 8: dark matter is outside the inventory, and the neutrino masses already amended it once.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
