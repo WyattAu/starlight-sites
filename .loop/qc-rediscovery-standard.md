@@ -934,3 +934,23 @@ NEXT: remaining math core course files (stage-a, stage-c, stage-g,
 stage-i, stage-k, stage-n, stage-o, 1a, 3a, 3c), remaining physics
 reference tracks (5_noether, 14_microcanonical), and the remaining
 course chapters not yet in the batch.
+
+## RETROFIT BATCH 11 (2026-12-02)
+
+17 files tagged + nudged in one batch pass:
+math core course: 1a, 3a, 3c, stage-a, stage-c, stage-k, stage-n,
+stage-o. Physics: d2-keplers-laws, h4-maxwells-synthesis,
+i5-lenses-and-mirrors, n1-bonds-bands, n2-semiconductors,
+n4-superconductivity, o2-cosmology, o3-quantum-field-theory.
+14_microcanonical-ensemble (thermal physics).
+
+Fleet-wide after batch 11:
+- recall overuse: 19 -> 2 ladders (99%)
+- hint layer: 36 -> 58 ladders (39%)
+- difficulty tags: 62 -> 78 ladders (53%)
+- trap present: 47 -> 47 (stable; the trap-vocabulary pass is the
+  remaining gate for the batch-tagged files)
+
+REMAINING: ~20 files needing trap vocabulary injected into their
+answers (the tags and nudges are now in place; the trap gate is the
+last step). Then the physics reference tracks' ladders.
