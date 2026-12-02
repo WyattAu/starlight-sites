@@ -912,3 +912,25 @@ to four more ladders, bringing the fleet-wide counts to:
 - trap vocabulary: 47 ladders (32%)
 - hint layer: 36 ladders (24%)
 - difficulty tags: 50+ ladders (34%)
+
+## RETROFIT BATCH 10 (2026-12-02)
+
+Eight course chapters tagged + nudged (batch script approach):
+k4, l2, l4, n3, m2, m4, j1, m5.
+
+Fleet-wide audit after batch 10:
+- recall overuse: 19 -> 3 ladders (94% improvement)
+- trap present: 47 -> maintained
+- hint layer: 36 -> 44 ladders (30%)
+- difficulty tags: 50 -> 62 ladders (42%)
+
+The batch script approach (tags + nudge layer on all items
+simultaneously) is the most efficient: 8 chapters in one commit
+vs one chapter per commit for the born-4c rewrites. The remaining
+~20 files in the queue are all in the s6-s10 range and can be
+batch-processed similarly.
+
+NEXT: remaining math core course files (stage-a, stage-c, stage-g,
+stage-i, stage-k, stage-n, stage-o, 1a, 3a, 3c), remaining physics
+reference tracks (5_noether, 14_microcanonical), and the remaining
+course chapters not yet in the batch.
