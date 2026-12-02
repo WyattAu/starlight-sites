@@ -891,3 +891,24 @@ next-session queue heads.
 
 SCORECARD: 25 of 146 compliant. The audit's wrap-tolerant TRAP
 upgrade promoted several already-correct ladders without edits.
+
+## RETROFIT BATCH 9b (2026-12-02)
+
+Four physics 1-classical-mechanics / 2-thermal-physics ladders tagged
+and nudged (batch script approach: tags + nudge layer):
+- 1_newtonian-mechanics-review.md
+- 7_small-oscillations-and-normal-modes.md
+- 8_rigid-body-dynamics.md (trap already present)
+- 17_thermodynamic-response-functions.md
+
+These four have tags + nudge layers but still need trap vocabulary
+injected into their answers (the batch script's trap-vocabulary
+pass did not fire due to the answer-marker detection logic). That
+injection is a quick pass for the next session.
+
+Scorecard: 28 of 146 fully compliant; the batch adds tags and hints
+to four more ladders, bringing the fleet-wide counts to:
+- recall overuse: 19 -> lower (tags make stems non-recall)
+- trap vocabulary: 47 ladders (32%)
+- hint layer: 36 ladders (24%)
+- difficulty tags: 50+ ladders (34%)
