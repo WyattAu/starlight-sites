@@ -219,17 +219,17 @@ Normal modes are like the natural hum of a system. When you pluck a guitar strin
 
 :::note[Quick check]
 
-1. Define equilibrium and its stability in terms of the potential.
-2. Write the matrix formulation for two coupled oscillators.
-3. Define the secular equation.
-4. State the orthogonality of normal modes and what it enables.
-5. Describe the symmetric and antisymmetric modes of two identical
+1. (E) (E) Define equilibrium and its stability in terms of the potential.
+2. (E) Write the matrix formulation for two coupled oscillators.
+3. (M) Define the secular equation.
+4. (M) State the orthogonality of normal modes and what it enables.
+5. (M) Describe the symmetric and antisymmetric modes of two identical
    coupled pendulums, with their frequencies.
-6. For the double pendulum in the small-oscillation limit, how many
+6. (M) For the double pendulum in the small-oscillation limit, how many
    normal modes exist?
-7. What does "small oscillations" mean quantitatively, and what
+7. (H) What does "small oscillations" mean quantitatively, and what
    does the linearisation discard?
-8. Name the historical observation that motivated coupled
+8. (H) Name the historical observation that motivated coupled
    oscillator theory, and its year.
 
 <details class="wn-spoiler">

@@ -401,14 +401,14 @@ Thermodynamic response functions measure how a system reacts to small changes in
 
 :::note[Quick check]
 
-1. Define the three canonical response functions $C_X$, $\kappa_T$, and $\alpha$.
-2. State the identity linking $C_P$ and $C_V$, and evaluate it for the ideal gas.
-3. Why is $C_P$ never smaller than $C_V$?
-4. Generate the Maxwell relation from the Helmholtz potential $F(T,V)$.
-5. Generate the Maxwell relation from the Gibbs potential $G(T,P)$.
-6. State the Jacobian conversion rule for a constrained partial derivative.
-7. What is the triple-product rule and its sign?
-8. Use the worked example to give $C_P/C_V$ for a monatomic and a diatomic gas at room temperature.
+1. (E) (E) Define the three canonical response functions $C_X$, $\kappa_T$, and $\alpha$.
+2. (E) State the identity linking $C_P$ and $C_V$, and evaluate it for the ideal gas.
+3. (M) Why is $C_P$ never smaller than $C_V$?
+4. (M) Generate the Maxwell relation from the Helmholtz potential $F(T,V)$.
+5. (M) Generate the Maxwell relation from the Gibbs potential $G(T,P)$.
+6. (M) State the Jacobian conversion rule for a constrained partial derivative.
+7. (H) What is the triple-product rule and its sign?
+8. (H) Use the worked example to give $C_P/C_V$ for a monatomic and a diatomic gas at room temperature.
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

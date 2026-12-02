@@ -490,22 +490,22 @@ The action-reaction pair in Newton's third law always acts on different objects.
 
 :::note[Quick check]
 
-1. State Newton's three laws, and give the form of the second law
+1. (E) (E) State Newton's three laws, and give the form of the second law
    that survives variable mass.
-2. In polar coordinates, which extra acceleration terms appear, and
+2. (E) In polar coordinates, which extra acceleration terms appear, and
    which motion produces them?
-3. For a block on an incline with friction, attempt the failure
+3. (M) For a block on an incline with friction, attempt the failure
    condition: at which angle does the block begin to slide?
-4. State the conical pendulum's geometry, and what determines its
+4. (M) State the conical pendulum's geometry, and what determines its
    period.
-5. Derive momentum conservation for two interacting bodies from the
+5. (M) Derive momentum conservation for two interacting bodies from the
    third law in two lines.
-6. A ball dropped from height $h$ rebounds to $h/2$. What fraction
+6. (M) A ball dropped from height $h$ rebounds to $h/2$. What fraction
    of its kinetic energy did the collision remove, and is the
    collision elastic?
-7. State the rocket equation, and what happens to $\Delta v$ as the
+7. (H) State the rocket equation, and what happens to $\Delta v$ as the
    fuel fraction shrinks toward zero?
-8. In an elastic collision between identical masses where one
+8. (H) In an elastic collision between identical masses where one
    starts at rest, prove the final velocities are perpendicular.
 
 <details class="wn-spoiler">

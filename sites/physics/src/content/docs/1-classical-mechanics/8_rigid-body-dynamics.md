@@ -337,15 +337,15 @@ The parallel axis theorem for the inertia tensor is $I_{jk}' = I_{jk}^{(\mathrm{
 
 :::note[Quick check]
 
-1. Define the inertia tensor and the role of its eigenvectors.
-2. State Euler's equations of motion for torque-free rotation.
-3. What are the principal axes, and why are they useful?
-4. State the intermediate-axis theorem, and give its modern
+1. (E) (E) Define the inertia tensor and the role of its eigenvectors.
+2. (E) State Euler's equations of motion for torque-free rotation.
+3. (M) What are the principal axes, and why are they useful?
+4. (M) State the intermediate-axis theorem, and give its modern
    demonstration.
-5. Describe the spinning top's precession and what drives it.
-6. Why is the middle-axis rotation unstable, in one sentence?
-7. What role do Euler angles play in rigid body kinematics?
-8. State the gyroscopic precession rate for a spinning top, and
+5. (M) Describe the spinning top's precession and what drives it.
+6. (M) Why is the middle-axis rotation unstable, in one sentence?
+7. (H) What role do Euler angles play in rigid body kinematics?
+8. (H) State the gyroscopic precession rate for a spinning top, and
    name the mass, length, and spin quantities it is built from.
 
 <details class="wn-spoiler">
