@@ -90,11 +90,11 @@ prerequisites.
 **Quick check.**
 :::note[Quick check]
 
-1. What two axioms must a category's composition satisfy?
-2. In $\mathbf{Set}$, what is the identity morphism of a set $A$?
-3. Name a category whose objects are not sets.
-4. How many identity morphisms can an object have?
-5. What does the type $\operatorname{Hom}(B,C) \times \operatorname{Hom}(A,B) \to \operatorname{Hom}(A,C)$ encode about composability?
+1. (E) (E) What two axioms must a category's composition satisfy?
+2. (E) In $\mathbf{Set}$, what is the identity morphism of a set $A$?
+3. (M) Name a category whose objects are not sets.
+4. (M) How many identity morphisms can an object have?
+5. (M) What does the type $\operatorname{Hom}(B,C) \times \operatorname{Hom}(A,B) \to \operatorname{Hom}(A,C)$ encode about composability?
 
 *Answers:* **1.** Associativity; an identity morphism for every object. **2.** The identity function $\operatorname{id}_A$. **3.** $\mathbf{Mat}_k$: objects are natural numbers, morphisms are matrices. **4.** Exactly one (Theorem 1.1). **5.** The codomain of the first arrow must be the domain of the second.
 

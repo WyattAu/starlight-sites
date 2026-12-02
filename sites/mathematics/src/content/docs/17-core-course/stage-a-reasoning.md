@@ -170,18 +170,27 @@ hypothesis must have failed, or the implication would have been false.
 
 :::note[Quick check]
 
-1. Construct the truth table of $\neg(P \land Q)$ and of
+1. (E) (E) Construct the truth table of $\neg(P \land Q)$ and of
    $\neg P \lor \neg Q$; what do you observe?
-2. In which rows is $P \to Q$ true with $Q$ false?
-3. State the classical-logic axiom, and where it is recorded.
-4. How many rows does the table of three propositions $P, Q, R$
+2. (E) In which rows is $P \to Q$ true with $Q$ false?
+3. (M) State the classical-logic axiom, and where it is recorded.
+4. (M) How many rows does the table of three propositions $P, Q, R$
    have?
-5. Prove $P \to (Q \to P)$ from the table.
-6. Prove $\neg(P \to Q) \leftrightarrow (P \land \neg Q)$ from the
+5. (M) Prove $P \to (Q \to P)$ from the table.
+6. (M) Prove $\neg(P \to Q) \leftrightarrow (P \land \neg Q)$ from the
    table.
-7. What licence does each line of a proof carry?
-8. Prove or disprove: $(P \to Q) \to (Q \to P)$. Does the converse
+7. (H) What licence does each line of a proof carry?
+8. (H) Prove or disprove: $(P \to Q) \to (Q \to P)$. Does the converse
    carry the same information?
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: the constructive move is exhibiting the object, not describing it.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

@@ -161,26 +161,35 @@ and you have weighed its primary.
 
 :::note[Quick check]
 
-1. An orbit has $a = 4.0\,\text{AU}$ and $e = 0.5$. Compute the
+1. (E) (E) An orbit has $a = 4.0\,\text{AU}$ and $e = 0.5$. Compute the
    perihelion and aphelion distances, and the period in years.
-2. Compute the ratio of speeds at perihelion and aphelion for the orbit
+2. (E) Compute the ratio of speeds at perihelion and aphelion for the orbit
    in item 1.
-3. Use vis-viva with $GM = 4\pi^2\,\text{AU}^3/\text{yr}^2$ to compute
+3. (M) Use vis-viva with $GM = 4\pi^2\,\text{AU}^3/\text{yr}^2$ to compute
    Earth's orbital speed at $r = 1\,\text{AU}$, in km/s.
-4. State which focus holds the Sun, and what the other focus means
+4. (M) State which focus holds the Sun, and what the other focus means
    geometrically (nothing physical, or something?).
-5. Trap: "Kepler's third law is $T^2 = r^3$, so a satellite twice as
+5. (M) Trap: "Kepler's third law is $T^2 = r^3$, so a satellite twice as
    far out has a period eight times longer, in any units." Decide the
    two errors.
-6. An orbit has $a = 1.0\,\text{AU}$ and $e = 0.6$. Compute the
+6. (M) An orbit has $a = 1.0\,\text{AU}$ and $e = 0.6$. Compute the
    perihelion and aphelion speeds by vis-viva, and check their ratio
    against equal areas.
-7. Decide why Kepler's laws are exact for two bodies and approximate
+7. (H) Decide why Kepler's laws are exact for two bodies and approximate
    for the Solar System, and name the observation that first exposed
    the approximation.
-8. Synthesise with C3: draw the effective potential $U_\text{eff}(r) =
+8. (H) Synthesise with C3: draw the effective potential $U_\text{eff}(r) =
    -GMm/r + L^2/(2mr^2)$ and decide what the centrifugal term does to
    the shape of the well, and what it forbids.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: the ellipse is the orbit's shape; the area law is its speed; the harmonic law is its period.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

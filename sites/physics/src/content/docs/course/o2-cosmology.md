@@ -149,24 +149,33 @@ needed before the debate closed.
 
 :::note[Quick check]
 
-1. Compute the recession velocity of a galaxy at $100\,\text{Mpc}$
+1. (E) (E) Compute the recession velocity of a galaxy at $100\,\text{Mpc}$
    with $H_0 = 70\,\text{km/s/Mpc}$, and its redshift at small
    distances.
-2. State what Hubble's law says happens at every point, and why
+2. (E) State what Hubble's law says happens at every point, and why
    the universe has no centre.
-3. Compute the CMB's peak wavelength and photon energy, and state
+3. (M) Compute the CMB's peak wavelength and photon energy, and state
    which K1 law it obeys.
-4. State the three pillars of the hot big bang, and one observation
+4. (M) State the three pillars of the hot big bang, and one observation
    behind each.
-5. Trap: "the big bang happened at a point in space, so there must
+5. (M) Trap: "the big bang happened at a point in space, so there must
    be a direction pointing at it." Decide the errors.
-6. Compute how much the universe has stretched since the CMB's
+6. (M) Compute how much the universe has stretched since the CMB's
    emission ($z \approx 1100$), and what the $2.725\,\text{K}$
    background was then.
-7. Decide what the 1998 supernova data showed, and what dark
+7. (H) Decide what the 1998 supernova data showed, and what dark
    energy's share of the cosmic budget is.
-8. Synthesise with O1 and K1: state which equations O2 runs on,
+8. (H) Synthesise with O1 and K1: state which equations O2 runs on,
    and which K1 law identifies the microwave background's origin.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: the expansion is space itself growing, not galaxies flying through space.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

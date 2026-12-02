@@ -150,26 +150,35 @@ mirror image of Onnes' discovery.
 
 :::note[Quick check]
 
-1. Compute the magnetic pressure supporting a levitated
+1. (E) (E) Compute the magnetic pressure supporting a levitated
    superconductor under a $0.1\,\text{T}$ field, and the mass it
    can hold per square metre.
-2. State the Meissner effect, and why it distinguishes
+2. (E) State the Meissner effect, and why it distinguishes
    superconductors from perfect conductors.
-3. Compute BCS pair binding energy in kelvin for a
+3. (M) Compute BCS pair binding energy in kelvin for a
    $1\,\text{meV}$ gap, and compare with the critical
    temperature's typical value.
-4. State the three critical numbers every superconducting magnet
+4. (M) State the three critical numbers every superconducting magnet
    engineer must respect.
-5. Trap: "high-temperature superconductors work at room
+5. (M) Trap: "high-temperature superconductors work at room
    temperature." Decide the record, and what "high temperature"
    means in the field.
-6. Compute the energy gap a Josephson junction's photons need, and
+6. (M) Compute the energy gap a Josephson junction's photons need, and
    state what SQUIDs measure with them.
-7. Decide why persistent currents decay (or rather, why they do
+7. (H) Decide why persistent currents decay (or rather, why they do
    not), and what the decade-long experiments bounded.
-8. Synthesise with M4 and L2: state what the Cooper pair's bosonic
+8. (H) Synthesise with M4 and L2: state what the Cooper pair's bosonic
    nature owes to its spins, and which statistics its condensation
    runs.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: Cooper pairs are bosons; the condensate carries current with zero resistance.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

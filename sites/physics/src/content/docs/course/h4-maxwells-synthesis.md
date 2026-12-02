@@ -172,24 +172,33 @@ demand the experiment.
 
 :::note[Quick check]
 
-1. Compute $1/\sqrt{\varepsilon_0\mu_0}$ and compare with the exact
+1. (E) (E) Compute $1/\sqrt{\varepsilon_0\mu_0}$ and compare with the exact
    $c = 299{,}792{,}458\,\text{m/s}$.
-2. A $100\,\text{pF}$ capacitor charges at $dV/dt = 2\times10^5\,
+2. (E) A $100\,\text{pF}$ capacitor charges at $dV/dt = 2\times10^5\,
    \text{V/s}$. Compute the conduction current in the wire and the
    displacement current in the gap, and state their relation.
-3. State what each of the four equations says in one plain sentence.
-4. Trap: "the displacement current is electrons moving across the
+3. (M) State what each of the four equations says in one plain sentence.
+4. (M) Trap: "the displacement current is electrons moving across the
    gap." Decide what it actually is, and what moves (nothing).
-5. Compute the wavelength of Hertz's $30\,\text{cm}$ waves and their
+5. (M) Compute the wavelength of Hertz's $30\,\text{cm}$ waves and their
    frequency, and name the band.
-6. State why the wave needs no medium, and what that claim did to
+6. (M) State why the wave needs no medium, and what that claim did to
    the aether hypothesis.
-7. An electromagnetic wave's electric amplitude is $60\,\text{V/m}$.
+7. (H) An electromagnetic wave's electric amplitude is $60\,\text{V/m}$.
    Compute the magnetic amplitude, and state the two fields' phase
    relation.
-8. Synthesise with H3 and C2: state how the induction law and the
+8. (H) Synthesise with H3 and C2: state how the induction law and the
    displacement term together form the wave's self-renewal, and
    where the wave's energy sits (E3's answer, generalized).
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: Maxwell's displacement current closes the circuit: without it, changing electric fields make no magnetic field.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

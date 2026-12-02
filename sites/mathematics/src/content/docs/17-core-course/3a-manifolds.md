@@ -180,11 +180,11 @@ this one remark. $\blacksquare$
 **Quick check.**
 :::note[Quick check]
 
-1. Define the derivative of $f$ at $a$.
-2. Do partial derivatives at a point determine the derivative?
-3. Does existence of all partial derivatives force differentiability?
-4. What is the derivative of the product $gh$ at $a$?
-5. Which functions were proved smooth with no calculus input?
+1. (E) (E) Define the derivative of $f$ at $a$.
+2. (E) Do partial derivatives at a point determine the derivative?
+3. (M) Does existence of all partial derivatives force differentiability?
+4. (M) What is the derivative of the product $gh$ at $a$?
+5. (M) Which functions were proved smooth with no calculus input?
 
 *Answers:* **1.** The unique linear $L$ with $\|f(a+h) - f(a) - Lh\| = o(\|h\|)$. **2.** Yes, when the derivative exists: the entries are the partials (Proposition 1.1). **3.** No: the Caution's counterexample has every directional derivative and no derivative. **4.** $h(a)\, g'(a) + g(a)\, h'(a)$ (Proposition 1.2). **5.** Polynomials and rational functions on their domains (Corollary 1.3).
 

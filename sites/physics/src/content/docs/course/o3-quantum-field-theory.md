@@ -145,24 +145,33 @@ mechanics predicted from empty space.
 
 :::note[Quick check]
 
-1. State the field-first inversion in one sentence, and what it
+1. (E) (E) State the field-first inversion in one sentence, and what it
    explains about identical particles.
-2. Compute the minimum photon energy for electron-positron pair
+2. (E) Compute the minimum photon energy for electron-positron pair
    creation, and state what must supply it.
-3. Define virtual particles precisely, and decide whether they can
+3. (M) Define virtual particles precisely, and decide whether they can
    be detected.
-4. Compute the Casimir force per area at $100\,\text{nm}$, and the
+4. (M) Compute the Casimir force per area at $100\,\text{nm}$, and the
    scaling when $d$ doubles.
-5. Trap: "virtual particles violate energy conservation
+5. (M) Trap: "virtual particles violate energy conservation
    momentarily, borrowing from the vacuum." Decide the better
    statement.
-6. State the electron's g-factor anomaly's agreement with theory,
+6. (M) State the electron's g-factor anomaly's agreement with theory,
    and what the QED calculation series means.
-7. Decide what renormalization does, and why "absorbing infinities"
+7. (H) Decide what renormalization does, and why "absorbing infinities"
    is not cheating.
-8. Synthesise with H4 and L4: state what the photon field is in
+8. (H) Synthesise with H4 and L4: state what the photon field is in
    H4's language, and which L4 inventory entries are fields in
    this chapter's picture.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: fields are the substance; particles are their quanta.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

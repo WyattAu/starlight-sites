@@ -104,20 +104,29 @@ first non-abelian fundamental group.
 
 :::note[Quick check]
 
-1. Define $\pi_1(X, x_0)$ with its equivalence and composition.
-2. Why does every loop in the interval deform to the constant loop?
-3. State the winding number of a loop that circles twice
+1. (E) (E) Define $\pi_1(X, x_0)$ with its equivalence and composition.
+2. (E) Why does every loop in the interval deform to the constant loop?
+3. (M) State the winding number of a loop that circles twice
    anticlockwise, and of one circling once anticlockwise then once
    clockwise.
-4. What does the universal covering of $S^1$ look like, and what
+4. (M) What does the universal covering of $S^1$ look like, and what
    does each integer label on its fibre say?
-5. What does Van Kampen give for a wedge of two circles?
-6. Give the fundamental group of the wedge of two circles, and
+5. (M) What does Van Kampen give for a wedge of two circles?
+6. (M) Give the fundamental group of the wedge of two circles, and
    explain the word "free" in its name.
-7. Prove that a loop travelling out and back along the same path
+7. (H) Prove that a loop travelling out and back along the same path
    deforms to the constant loop.
-8. Why does the base point matter for the definition, and when can
+8. (H) Why does the base point matter for the definition, and when can
    it be ignored?
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: topology's open sets are the primitive; every other notion (continuity, compactness, connectedness) is defined through them.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

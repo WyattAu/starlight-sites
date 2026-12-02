@@ -158,18 +158,27 @@ d$ in $\mathbb{N}$; well-defined by the same representative bookkeeping
 
 :::note[Quick check]
 
-1. State the equivalence relation defining $\mathbb{Z}$.
-2. Why is the map $n \mapsto n_{\mathbb{Z}}$ injective?
-3. Compute $[(3, 7)] + [(5, 2)]$ and identify the resulting class in
+1. (E) (E) State the equivalence relation defining $\mathbb{Z}$.
+2. (E) Why is the map $n \mapsto n_{\mathbb{Z}}$ injective?
+3. (M) Compute $[(3, 7)] + [(5, 2)]$ and identify the resulting class in
    simple terms.
-4. Which Stage A tool made the quotient construction legal?
-5. What does $-[(a, b)]$ mean, and what does adding it produce?
-6. Decide, by the recognition rule alone, whether $[(2, 5)] = [(7,
+4. (M) Which Stage A tool made the quotient construction legal?
+5. (M) What does $-[(a, b)]$ mean, and what does adding it produce?
+6. (M) Decide, by the recognition rule alone, whether $[(2, 5)] = [(7,
    10)]$, and name the integer both represent.
-7. Show $[(a, b)] = [(a + k, b + k)]$ for every $k$: adding the same
+7. (H) Show $[(a, b)] = [(a + k, b + k)]$ for every $k$: adding the same
    amount to both sides of a difference changes nothing.
-8. Compute $[(3, 7)] \times [(2, 4)]$ on representatives and name the
+8. (H) Compute $[(3, 7)] \times [(2, 4)]$ on representatives and name the
    resulting integer.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: algebra's expansion is where arithmetic's patterns become structural.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

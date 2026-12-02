@@ -99,23 +99,32 @@ are the honest hypotheses. $\blacksquare$
 
 :::note[Quick check]
 
-1. Define filtration, adapted process, and martingale.
-2. Prove the zero-conditional-gain reading of the martingale
+1. (E) (E) Define filtration, adapted process, and martingale.
+2. (E) Prove the zero-conditional-gain reading of the martingale
    property for one step.
-3. Define a stopping time, and give one example that is one and
+3. (M) Define a stopping time, and give one example that is one and
    one that is not.
-4. State optional stopping with its gate hypothesis.
-5. What breaks in the doubling strategy, and which hypothesis
+4. (M) State optional stopping with its gate hypothesis.
+5. (M) What breaks in the doubling strategy, and which hypothesis
    fails?
-6. Prove that a constant process is a martingale for any
+6. (M) Prove that a constant process is a martingale for any
    filtration.
-7. Show that if $X$ and $Y$ are martingales, so is $aX + bY$ for
+7. (H) Show that if $X$ and $Y$ are martingales, so is $aX + bY$ for
    constants $a, b$.
-8. State the tower property $\mathbb{E}[\mathbb{E}[X \mid
+8. (H) State the tower property $\mathbb{E}[\mathbb{E}[X \mid
    \mathcal{F}_t] \mid \mathcal{F}_s] = \mathbb{E}[X \mid
    \mathcal{F}_s]$ for $s \leq t$, and use it to prove that
    $\mathbb{E}[X_t \mid \mathcal{F}_s] = X_s$ extends to all
    later times at once.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: probability at the research level is measure theory with interpretation.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

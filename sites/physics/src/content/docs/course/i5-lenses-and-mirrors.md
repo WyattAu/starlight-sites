@@ -146,23 +146,32 @@ fixture is worth microns of destiny.
 
 :::note[Quick check]
 
-1. An object sits $30\,\text{cm}$ from a $10\,\text{cm}$ converging
+1. (E) (E) An object sits $30\,\text{cm}$ from a $10\,\text{cm}$ converging
    lens. Compute the image distance, magnification, and image type.
-2. The same lens with the object at $5\,\text{cm}$ (inside $f$):
+2. (E) The same lens with the object at $5\,\text{cm}$ (inside $f$):
    compute the image distance and state the type and use.
-3. State the lensmaker's variables, and compute $f$ for a biconvex
+3. (M) State the lensmaker's variables, and compute $f$ for a biconvex
    glass lens ($n = 1.5$, $R_1 = 20\,\text{cm}$, $R_2 = -20\,\text{cm}$).
-4. State why a diverging lens cannot form a real image from a real
+4. (M) State why a diverging lens cannot form a real image from a real
    object, and what it can do in a compound system.
-5. Trap: "a virtual image is not real, so it cannot be photographed."
+5. (M) Trap: "a virtual image is not real, so it cannot be photographed."
    Decide the error.
-6. A myope's far point is $50\,\text{cm}$. Compute the corrective
+6. (M) A myope's far point is $50\,\text{cm}$. Compute the corrective
    lens power, and its type.
-7. A magnifier has $f = 5\,\text{cm}$. Compute its angular
+7. (H) A magnifier has $f = 5\,\text{cm}$. Compute its angular
    magnification used at the near point, and what limits it.
-8. Synthesise with I1 and I3: state which of I1's laws the lens
+8. (H) Synthesise with I1 and I3: state which of I1's laws the lens
    surface applies twice, and which I3 limit caps the final image's
    sharpness no matter the prescription.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: the thin-lens equation is geometry plus the small-angle approximation.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

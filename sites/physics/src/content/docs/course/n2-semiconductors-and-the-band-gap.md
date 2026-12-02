@@ -149,25 +149,34 @@ was the bottleneck that no circuit design could route around.
 
 :::note[Quick check]
 
-1. Compute silicon's intrinsic carrier density's ratio to its atom
+1. (E) (E) Compute silicon's intrinsic carrier density's ratio to its atom
    density ($5\times10^{22}\,\text{cm}^{-3}$), and what a
    $10^{16}$ doping does to it.
-2. State what n-type and p-type doping contribute, and which
+2. (E) State what n-type and p-type doping contribute, and which
    impurity family (valence) each comes from.
-3. Compute the current ratio through a diode when forward bias
+3. (M) Compute the current ratio through a diode when forward bias
    changes from $0.5\,\text{V}$ to $0.7\,\text{V}$ ($I \propto
    e^{qV/kT}$).
-4. State what the depletion region is made of, and why its field
+4. (M) State what the depletion region is made of, and why its field
    gates current.
-5. Trap: "doping adds electrons permanently, so the semiconductor
+5. (M) Trap: "doping adds electrons permanently, so the semiconductor
    becomes a metal." Decide the two errors.
-6. Compute the wavelength of an LED made from a $2.26\,\text{eV}$
+6. (M) Compute the wavelength of an LED made from a $2.26\,\text{eV}$
    gap material, and its colour.
-7. Decide why solar cells and LEDs are the same junction run
+7. (H) Decide why solar cells and LEDs are the same junction run
    backward, and what sets each one's efficiency limit.
-8. Synthesise with N1 and M3: state which band property doping
+8. (H) Synthesise with N1 and M3: state which band property doping
    shifts (the Fermi level), and what M3's partition arithmetic
    computes for the junction's carrier populations.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: doping turns silicon's band gap into an engineer's dial.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

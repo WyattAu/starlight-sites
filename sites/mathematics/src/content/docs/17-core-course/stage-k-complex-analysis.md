@@ -118,18 +118,27 @@ matrix, not a rotation-scale.
 
 :::note[Quick check]
 
-1. Compute the difference quotient's two directional limits for
+1. (E) (E) Compute the difference quotient's two directional limits for
    $f(z) = \bar{z}$, and conclude.
-2. State the Cauchy-Riemann equations for $f = u + iv$.
-3. Check holomorphy of $z^n$ and of $e^z$ via the equations.
-4. Where does Stage G's $C^1$ theorem enter the converse proof?
-5. What does "the Jacobian is a rotation-scaling" mean in matrix
+2. (E) State the Cauchy-Riemann equations for $f = u + iv$.
+3. (M) Check holomorphy of $z^n$ and of $e^z$ via the equations.
+4. (M) Where does Stage G's $C^1$ theorem enter the converse proof?
+5. (M) What does "the Jacobian is a rotation-scaling" mean in matrix
    form?
-6. Check the Cauchy-Riemann equations for $f(z) = z^3$ by
+6. (M) Check the Cauchy-Riemann equations for $f(z) = z^3$ by
    writing $u$ and $v$.
-7. Prove $e^z$ is entire directly from the limit definition, using
+7. (H) Prove $e^z$ is entire directly from the limit definition, using
    Stage G's constructed exponential.
-8. Which polynomials in $z$ and $\bar{z}$ are holomorphic?
+8. (H) Which polynomials in $z$ and $\bar{z}$ are holomorphic?
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: holomorphic means complex-differentiable, and the Cauchy-Riemann equations are the real and imaginary parts of that condition.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

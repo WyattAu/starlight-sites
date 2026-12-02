@@ -142,24 +142,33 @@ continuous by repetition.
 
 :::note[Quick check]
 
-1. State the three bond families and their representative solids.
-2. Compute the density of states argument: how many electron states
+1. (E) (E) State the three bond families and their representative solids.
+2. (E) Compute the density of states argument: how many electron states
    fit in copper's $4s$ band if copper has $10^{23}$ atoms, and how
    many conduction electrons it has.
-3. State why a completely filled band carries no net current, from
+3. (M) State why a completely filled band carries no net current, from
    the symmetry of filled states.
-4. Compute the band gap of silicon in joules, and the wavelength of
+4. (M) Compute the band gap of silicon in joules, and the wavelength of
    the photon that can promote an electron across it.
-5. Trap: "metals conduct because their electrons are free, while
+5. (M) Trap: "metals conduct because their electrons are free, while
    insulators have none." Decide the error and the correct
    distinction.
-6. Compute copper's Fermi velocity from $E_F = 7\,\text{eV}$
+6. (M) Compute copper's Fermi velocity from $E_F = 7\,\text{eV}$
    (M4), and compare with drift velocity (H1).
-7. Decide why diamond is transparent and silicon is opaque, from
+7. (H) Decide why diamond is transparent and silicon is opaque, from
    the gap and visible light's energy.
-8. Synthesise with M4 and L2: state what the Fermi sea owes to the
+8. (H) Synthesise with M4 and L2: state what the Fermi sea owes to the
    Pauli principle, and why only the $kT$-tail near $E_F$
    participates in conduction.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: bands come from splitting atomic levels as atoms crowd together.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

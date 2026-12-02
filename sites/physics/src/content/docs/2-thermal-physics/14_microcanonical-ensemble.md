@@ -270,14 +270,23 @@ For indistinguishable particles, the phase space volume must be divided by $N!$ 
 
 :::note[Quick check]
 
-1. Define the microcanonical state count $\Omega(E, V, N)$ and the entropy built on it.
-2. How is temperature defined inside the microcanonical ensemble?
-3. State the ideal-gas entropy's large-$N$ form (Sackur-Tetrode) and the mean energy it implies.
-4. State the classical virial theorem's consequence for a power-law potential $U \propto r^n$.
-5. What mechanism drives ensemble equivalence in the thermodynamic limit?
-6. Write the Legendre-transform relation between microcanonical entropy and canonical free energy.
-7. What does the microcanonical picture give for the third law?
-8. For the two-state paramagnet, give the multiplicity, the equation of state, and where $T \to \infty$.
+1. (E) (E) Define the microcanonical state count $\Omega(E, V, N)$ and the entropy built on it.
+2. (E) How is temperature defined inside the microcanonical ensemble?
+3. (M) State the ideal-gas entropy's large-$N$ form (Sackur-Tetrode) and the mean energy it implies.
+4. (M) State the classical virial theorem's consequence for a power-law potential $U \propto r^n$.
+5. (M) What mechanism drives ensemble equivalence in the thermodynamic limit?
+6. (M) Write the Legendre-transform relation between microcanonical entropy and canonical free energy.
+7. (H) What does the microcanonical picture give for the third law?
+8. (H) For the two-state paramagnet, give the multiplicity, the equation of state, and where $T \to \infty$.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: the microcanonical ensemble is the isolated system's fixed-energy counting; the Boltzmann entropy is the log of that count.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

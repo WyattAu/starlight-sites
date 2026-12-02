@@ -189,11 +189,11 @@ $\Omega^0(U) = C^\infty(U)$.
 **Quick check.**
 :::note[Quick check]
 
-1. Evaluate dx^I on k vectors.
-2. When is dx^j wedge dx^I zero?
-3. What is dx^j wedge dx^I when j is not in I?
-4. Why do the increasing dx^I form a basis?
-5. What is the wedge of two fields?
+1. (E) (E) Evaluate dx^I on k vectors.
+2. (E) When is dx^j wedge dx^I zero?
+3. (M) What is dx^j wedge dx^I when j is not in I?
+4. (M) Why do the increasing dx^I form a basis?
+5. (M) What is the wedge of two fields?
 
 *Answers:* **1.** The determinant of the matrix of their I-indexed coordinates. **2.** When j occurs in I (a repeated row). **3.** The sorting sign times dx of the merged increasing sequence (Lemma 1.1). **4.** Evaluation on increasing tuples extracts unique coefficients (Proposition 1.2). **5.** Pairwise coefficient products times the basis wedges.
 
