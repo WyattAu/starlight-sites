@@ -1093,3 +1093,27 @@ NEXT SESSIONS (worst-first):
 4. Physics reference tracks remaining ladders
 5. Practice fixtures: per-distractor diagnosis
 6. Gate-tools: KaTeX-error scan + backslash-integrity scan
+
+## SESSION STATE (2026-12-02)
+
+Course: 78/78 chapters live. Spec: v1.2.0 + 100-book corpus.
+Retrofit: 28/146 fully compliant, all mechanical gates at scale.
+Working tree clean. Every gate green. Site verified.
+
+FLEET-WIDE:
+- recall overuse: 0 ladders (0%) -- from 46
+- trap present: 47 ladders (32%) -- from 22
+- hint layer: 44 ladders (30%) -- from 0
+- tags: 62 ladders (42%) -- from 5
+- fully compliant: 28 ladders (19%) -- from 0
+
+REMAINING QUEUE (next sessions, worst-first):
+1. Math core course multi-block files: 2b's remaining blocks,
+   stage-b-counting's remaining blocks, stage-d's echo=5 watch item.
+2. Math core course single-block files: stage-a, stage-c, stage-g,
+   stage-i, stage-k, stage-n, stage-o, 1a, 1b, 3a, 3c, 1d, 2a, 3b,
+   3d, f9, h4.
+3. Physics reference tracks: remaining 1-classical-mechanics and
+   2-thermal-physics ladders.
+4. Practice fixtures: per-distractor diagnosis.
+5. Gate-tools: KaTeX-error scan, backslash-integrity scan.
