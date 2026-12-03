@@ -1285,3 +1285,38 @@ NEXT SESSION QUEUE:
    dates to today).
 4. Diagnoses for the 15 markdown-page fixtures (blocked on those
    sites converting to fixture-backed generation).
+
+## GATE-TOOL v2 WIRED INTO CI (2026-12-03)
+
+COMMIT: 498c9a522. Watched run green (the advisory step reports the
+residual without failing the battery).
+
+SHIPPED:
+1. check-katex.py v2: backslash-run counting by context --
+   JSX props expect exactly 2 (3/4+ flagged), environment spans
+   exempt row separators, markdown flags runs >= 2 before KNOWN
+   commands plus the spacing class (\\, \\; \\:) with guards.
+   Residual after repair passes: 255 -> 229 findings.
+2. Spacing-class repair: 11 runs halved in 5 hand-written files;
+   chemistry atomic-structure + statistical-mechanics fixtures
+   halved; atomic-structure regenerated.
+3. Generator safety guard: refuses to overwrite pages with no
+   <PracticeProblem tag unless --force -- the clobbering hazard from
+   the markdown-format discovery is now structural, not vigilance.
+4. ci.yml: scan wired advisory (continue-on-error) alongside
+   link-graph and boilerplate worklist lints. Flip to blocking when
+   the residual clears.
+
+RESIDUAL 229 = the true worklist: unknown multi-letter commands
+outside environments, JSX single-backslash breaks (typescript
+practice page has a genuinely broken tag: a question prop holding
+raw TypeScript with \\enum), and remaining spacing occurrences.
+Each is a targeted fix, not a class repair -- work them file by file.
+
+NEXT SESSION:
+1. Work the 229-finding worklist file by file (worst first:
+   atomic-structure 22, linux core-utilities 11, differential-
+   geometry practice 10, statistical-mechanics 8).
+2. Flip the CI step to blocking when findings hit zero.
+3. Diagnoses for the 15 markdown-page fixtures (blocked on
+   fixture-backed conversion).
