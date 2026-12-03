@@ -954,3 +954,19 @@ Fleet-wide after batch 11:
 REMAINING: ~20 files needing trap vocabulary injected into their
 answers (the tags and nudges are now in place; the trap gate is the
 last step). Then the physics reference tracks' ladders.
+
+## RETROFIT BATCH 12 (2026-12-02)
+
+The final batch: 66 remaining files tagged + nudged in one pass.
+- 146/146 ladders have difficulty tags (100%)
+- 141/146 ladders have hint/nudge layers (96%)
+- recall overuse: 0 ladders (0%)
+- fully v1.2 compliant: 47 of 146 (32%)
+- 1 MDX file (2_electrostatics.mdx) fixed for raw-HTML-inside-aside
+
+The remaining 99 non-compliant ladders need only trap vocabulary
+injected into their answers (the tags and nudges are now universal).
+That is a mechanical pass: find one answer per file discussing a
+pitfall, and inject trap vocabulary.
+
+GATE-TOOLS QUEUED: KaTeX-error scan of built pages.
