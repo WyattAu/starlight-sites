@@ -224,6 +224,7 @@ $e^{qV/kT}$.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Worked Example: The Blue LED's Colour

@@ -215,6 +215,7 @@ stellar density: the atom's lesson repeated at a star's gravity.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Worked Example: The First Three Periods

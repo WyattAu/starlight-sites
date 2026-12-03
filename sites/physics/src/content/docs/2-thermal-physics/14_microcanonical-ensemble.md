@@ -298,6 +298,7 @@ Slot 1: the microcanonical ensemble is the isolated system's fixed-energy counti
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Cross-References

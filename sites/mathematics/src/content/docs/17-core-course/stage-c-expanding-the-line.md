@@ -195,6 +195,7 @@ Slot 1: algebra's expansion is where arithmetic's patterns become structural.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is that algebra's expansion is just more notation; the mistake is forgetting that each structure change requires re-proving every theorem.
 :::
 
 ## 2. The Failure of Division; the Rationals

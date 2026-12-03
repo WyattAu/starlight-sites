@@ -126,6 +126,7 @@ theorem that uniform limits of continuous functions are continuous.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive shortcut is applying Stone-Weierstrass without checking separation; the mistake is assuming every closed subalgebra suffices.
 :::
 
 ## 2. Arzelà-Ascoli: the Compactness Criterion

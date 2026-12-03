@@ -212,6 +212,7 @@ the converse does not follow.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is that all reasoning is the same; the mistake is treating a definition's consequences as equivalent to its construction.
 :::
 
 ## 2. Sets: Membership, Operations, Products, Power Sets

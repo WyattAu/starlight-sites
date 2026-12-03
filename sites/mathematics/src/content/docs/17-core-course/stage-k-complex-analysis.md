@@ -160,6 +160,7 @@ $a + ib$, a rotation composed with a scaling.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is that complex analysis is real analysis with complex numbers; the mistake is forgetting that holomorphic functions are infinitely differentiable.
 :::
 
 ## 2. Contour Integrals and Cauchy's Theorem

@@ -217,6 +217,7 @@ the space worth studying. $\blacksquare$
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is that completeness and closure are interchangeable; the mistake is forgetting that closedness localises the limit while completeness produces it.
 :::
 
 ## 2. Nested Intervals: Completeness Doing Visible Work

@@ -141,6 +141,7 @@ the horizontal plane.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is that the crossing point is regular; the mistake is assuming smoothness of the parametrisation implies regularity of the image.
 :::
 
 ## 2. Immersions and Embeddings

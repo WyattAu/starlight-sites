@@ -218,6 +218,7 @@ blackbody curve is the birth certificate.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Worked Example: The Universe's Age

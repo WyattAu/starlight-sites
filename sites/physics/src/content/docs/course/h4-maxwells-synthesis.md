@@ -238,6 +238,7 @@ now travelling at $c$: the wave is the capacitor's field, moving.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Worked Example: Reading the Speed Off the Table

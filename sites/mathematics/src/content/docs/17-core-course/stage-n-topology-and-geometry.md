@@ -148,6 +148,7 @@ the first non-abelian example.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is that topology is set theory with new names; the mistake is forgetting that open sets are the primitive.
 :::
 
 ## 2. Homological Algebra: Chain Complexes, Ext, Tor

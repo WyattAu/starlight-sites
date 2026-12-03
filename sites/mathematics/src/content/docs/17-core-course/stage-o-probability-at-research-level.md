@@ -148,6 +148,7 @@ apply.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is that probability at the research level is just more counting; the mistake is forgetting that measure theory's rigor is what makes the limit theorems work.
 :::
 
 ## 2. Brownian Motion: Construction and Pathologies

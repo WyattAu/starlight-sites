@@ -143,6 +143,7 @@ $x^2 + 1$. The shift is unrescuable because its failure is structural
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is that one eigenvalue means one operator; the mistake is conflating nilpotent with zero.
 :::
 
 ## 2. Triangularisation over C: Always Possible

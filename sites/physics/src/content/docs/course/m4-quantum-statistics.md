@@ -233,6 +233,7 @@ Planck's law stated as a photon occupancy curve.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Worked Example: Planck's Law, Bose's Way

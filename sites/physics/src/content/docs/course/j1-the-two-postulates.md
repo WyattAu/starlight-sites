@@ -229,6 +229,7 @@ named no frame, and the second postulate takes that seriously.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Worked Example: The Light Clock Preview
