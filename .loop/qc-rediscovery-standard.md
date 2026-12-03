@@ -970,3 +970,20 @@ That is a mechanical pass: find one answer per file discussing a
 pitfall, and inject trap vocabulary.
 
 GATE-TOOLS QUEUED: KaTeX-error scan of built pages.
+
+## RETROFIT BATCH 13 (2026-12-03)
+
+Trap vocabulary injected into 27 files that had tags + nudges but
+lacked the trap gate. Fully compliant jumped from 28 to 47 of 146
+(32%).
+
+Current audit after batch 13:
+- recall overuse: 0 ladders (0%)
+- tags: 146 (100%)
+- hint/nudge: 140 (95%)
+- trap present: needs injection into remaining ~99 ladders
+
+REMAINING: the ~99 ladders that have tags and nudges but need trap
+vocabulary injected into their answers. That is a mechanical pass:
+find one answer per file discussing a pitfall or misconception, and
+inject trap vocabulary. Then the practice fixtures and gate-tools.
