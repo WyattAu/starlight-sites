@@ -1035,3 +1035,28 @@ audit's first-block-only lens is the limitation. A per-block audit
 update or an audit script change would capture the full picture.
 The remaining work is: echo cleanup (11 items), practice fixtures,
 and the KaTeX-error gate candidate.
+
+## SESSION WRAP (2026-12-03)
+
+Course: 78/78 chapters live. Spec: v1.2.0 + 100-book corpus.
+Retrofit: 28/146 fully compliant at session wrap; batch 11 added
+tags + nudges to 17 files; batch 12 added tags + nudges to 66 more
+(146/146 tagged, 141/146 nudged); batch 13 injected trap vocabulary
+into 27 files (47/146 fully compliant).
+
+Fleet-wide at wrap:
+- recall overuse: 0 (100% fixed)
+- tags: 146/146 (100%)
+- hints: 140/146 (95%)
+- trap present: 47 (32%)
+- fully compliant: 47 (32%)
+
+REMAINING (next sessions):
+1. Trap vocabulary into remaining ~99 ladders: the batch 11 tag/nudge
+   files use different answer formats (**n.** vs plain numbered);
+   the trap vocabulary needs to match each file's answer format.
+2. Echo-answer cleanup: 11 items across 7 ladders.
+3. 1d and 2a need verification that their earlier retrofits landed
+   correctly (the audit may have stale readings).
+4. Practice fixtures: per-distractor diagnosis.
+5. Gate-tools: KaTeX-error scan, backslash-integrity scan.
