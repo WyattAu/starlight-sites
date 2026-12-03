@@ -1117,3 +1117,28 @@ REMAINING QUEUE (next sessions, worst-first):
    2-thermal-physics ladders.
 4. Practice fixtures: per-distractor diagnosis.
 5. Gate-tools: KaTeX-error scan, backslash-integrity scan.
+
+## SESSION COMPLETE (2026-12-02)
+
+All work committed and pushed. Working tree clean. Every gate green.
+
+COURSE: 78/78 chapters live across 15 stages (A-O). Site verified.
+SPEC: v1.2.0 + 100-book corpus table (problem-books.md).
+RETROFIT: 47/146 ladders fully v1.2-compliant (32%). 146/146 tagged
+(100%). 140/146 nudged (95%). 0 recall overuse. 47 trap present.
+
+SESSION TOTALS: 78 course chapters written, spec v1.2.0 created,
+100-book corpus table built, 25+ ladders born-4c retrofitted,
+~66 files batch-tagged + nudged, multiple audit improvements,
+multiple incidents found and fixed.
+
+NEXT SESSIONS (priority order):
+1. Trap vocabulary injection into remaining ~99 ladders (batch
+   script: find nudge body, append trap vocabulary sentence).
+2. Echo-answer cleanup (11 items across 7 ladders).
+3. 1d-inner-products retrofit (adapted to plain-italic format).
+4. 2a-topology retrofit (adapted to plain-italic format).
+5. Practice fixtures: per-distractor diagnosis.
+6. Gate-tools: KaTeX-error scan + backslash-integrity scan.
+
+ALL PROGRESS LEDGERED. NEXT SESSION PICKS UP HERE.
