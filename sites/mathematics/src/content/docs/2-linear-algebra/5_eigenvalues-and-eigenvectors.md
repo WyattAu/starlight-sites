@@ -93,9 +93,9 @@ The polynomial $p(\lambda) = \det(A - \lambda I)$ is called the **characteristic
 $A$. Its roots (in the algebraic closure of $F$) are the eigenvalues of $A$.
 
 If
-$p(\lambda) = (\\lambda - \\lambda_1)^{m_1}(\\lambda - \\lambda_2)^{m_2}\cdots(\\lambda - \\lambda_k)^{m_k}$
-with $\\lambda_1, \ldots, \\lambda_k$ distinct, then $m_i$ is the **algebraic multiplicity** of
-$\\lambda_i$.
+$p(\lambda) = (\lambda - \lambda_1)^{m_1}(\lambda - \lambda_2)^{m_2}\cdots(\lambda - \lambda_k)^{m_k}$
+with $\lambda_1, \ldots, \lambda_k$ distinct, then $m_i$ is the **algebraic multiplicity** of
+$\lambda_i$.
 
 **Proposition 5.2.** For each eigenvalue $\lambda$, $1 \leq \mathrm{dim}(E_\lambda) \leq m_\lambda$
 (geometric multiplicity does not exceed algebraic multiplicity).

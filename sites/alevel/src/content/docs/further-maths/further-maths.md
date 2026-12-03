@@ -143,8 +143,8 @@ mechanics based on your module route.
 
 | Topic     | Formula                                                               |
 | --------- | --------------------------------------------------------------------- |
-| De Moivre | $(\\cos\\theta + i\\sin\\theta)^n = \\cos n\\theta + i\\sin n\\theta$ |
-| Maclaurin | $f(x) = f(0) + f'(0)x + \\frac{f''(0)}{2!}x^2 + \\ldots$              |
+| De Moivre | $(\\cos\theta + i\\sin\theta)^n = \\cos n\theta + i\\sin n\theta$ |
+| Maclaurin | $f(x) = f(0) + f'(0)x + \frac{f''(0)}{2!}x^2 + \ldots$              |
 
 </div>
 

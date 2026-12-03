@@ -33,10 +33,10 @@ tableOfContents: false
 
 **Question 1.** A car travelling at 20 m/s brakes uniformly and comes to rest in 4 seconds. What is its deceleration?
 
-(A) $5 \\, \\text{m/s}^2$
-(B) $80 \\, \\text{m/s}^2$
-(C) $0.2 \\, \\text{m/s}^2$
-(D) $4 \\, \\text{m/s}^2$
+(A) $5 \\, \text{m/s}^2$
+(B) $80 \\, \text{m/s}^2$
+(C) $0.2 \\, \text{m/s}^2$
+(D) $4 \\, \text{m/s}^2$
 
 ---
 
@@ -49,7 +49,7 @@ tableOfContents: false
 }
 </script>
 
-**Question 2.** What is the weight of a 5 kg object on Earth? (Take $g = 10 \\, \\text{m/s}^2$)
+**Question 2.** What is the weight of a 5 kg object on Earth? (Take $g = 10 \\, \text{m/s}^2$)
 
 (A) 0.5 N
 (B) 50 N
@@ -67,7 +67,7 @@ tableOfContents: false
 }
 </script>
 
-**Question 3.** A circuit contains a 9 V battery and three $3 \\, \\Omega$ resistors in series. What is the current in the circuit?
+**Question 3.** A circuit contains a 9 V battery and three $3 \\, \Omega$ resistors in series. What is the current in the circuit?
 
 (A) 9 A
 (B) 1 A
@@ -121,7 +121,7 @@ tableOfContents: false
 }
 </script>
 
-**Question 6.** In nuclear notation $^{14}_{\\ 6}\\text{C}$, the number of neutrons is:
+**Question 6.** In nuclear notation $^{14}_{\\ 6}\text{C}$, the number of neutrons is:
 
 (A) 14
 (B) 6

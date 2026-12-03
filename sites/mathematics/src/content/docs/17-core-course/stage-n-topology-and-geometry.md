@@ -438,7 +438,7 @@ to combinatorics is the chapter's crown.
 <div class="wn-spoiler-body">
 
 **1.** Locally trivial: $E$ over $B$ looks like $B \times F$ with
-smooth transition maps; the covering $\\mathbb{R} \to S^1$.
+smooth transition maps; the covering $\mathbb{R} \to S^1$.
 **2.** The rule $\nabla_U V$ for comparing neighbouring fibres;
 Stage J6's projected derivative. **3.** $F = dA + A \wedge A$: the
 failure of parallel transport around infinitesimal loops to be

@@ -53,8 +53,8 @@ tableOfContents: false
 
 (A) $(-1, 3)$
 (B) $(-3, 1)$
-(C) $(-\\infty, -1) \\cup (3, +\\infty)$
-(D) $(-\\infty, 1)$
+(C) $(-\infty, -1) \cup (3, +\infty)$
+(D) $(-\infty, 1)$
 
 ---
 
@@ -105,10 +105,10 @@ tableOfContents: false
 
 **题目 5.** 在 $\\triangle ABC$ 中，$\\sin A : \\sin B : \\sin C = 3 : 5 : 7$，则角 $C$ 等于:
 
-(A) $60^\\circ$
-(B) $90^\\circ$
-(C) $120^\\circ$
-(D) $150^\\circ$
+(A) $60^\circ$
+(B) $90^\circ$
+(C) $120^\circ$
+(D) $150^\circ$
 
 ---
 
@@ -121,12 +121,12 @@ tableOfContents: false
 }
 </script>
 
-**题目 6.** 双曲线 $\\dfrac{x^2}{4} - \\dfrac{y^2}{9} = 1$ 的渐近线方程为:
+**题目 6.** 双曲线 $\dfrac{x^2}{4} - \dfrac{y^2}{9} = 1$ 的渐近线方程为:
 
-(A) $y = \\pm \\dfrac{3}{2}x$
-(B) $y = \\pm \\dfrac{2}{3}x$
-(C) $y = \\pm \\dfrac{9}{4}x$
-(D) $y = \\pm \\dfrac{4}{9}x$
+(A) $y = \pm \dfrac{3}{2}x$
+(B) $y = \pm \dfrac{2}{3}x$
+(C) $y = \pm \dfrac{9}{4}x$
+(D) $y = \pm \dfrac{4}{9}x$
 
 ---
 
@@ -139,12 +139,12 @@ tableOfContents: false
 }
 </script>
 
-**题目 7.** 已知 $\\vec{a} = (1, 2)$，$\\vec{b} = (x, -1)$，若 $\\vec{a} \\perp \\vec{b}$，则 $x$ 的值为:
+**题目 7.** 已知 $\vec{a} = (1, 2)$，$\vec{b} = (x, -1)$，若 $\vec{a} \perp \vec{b}$，则 $x$ 的值为:
 
 (A) 2
 (B) $-2$
-(C) $\\dfrac{1}{2}$
-(D) $-\\dfrac{1}{2}$
+(C) $\dfrac{1}{2}$
+(D) $-\dfrac{1}{2}$
 
 ---
 
@@ -175,7 +175,7 @@ tableOfContents: false
 }
 </script>
 
-**题目 9.** $\\displaystyle\\int_0^{\\pi} \\sin x \\, dx$ 的值为:
+**题目 9.** $\displaystyle\int_0^{\pi} \\sin x \\, dx$ 的值为:
 
 (A) $-2$
 (B) 0

@@ -141,9 +141,9 @@ marks are consistently lost.
 
 | Topic                | Formula                                                 |
 | -------------------- | ------------------------------------------------------- |
-| Quadratic formula    | $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$             |
-| Chain rule           | $\\frac{dy}{dx} = \\frac{dy}{du} \\cdot \\frac{du}{dx}$ |
-| Integration by parts | $\\int u\\,dv = uv - \\int v\\,du$                      |
+| Quadratic formula    | $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$             |
+| Chain rule           | $\frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx}$ |
+| Integration by parts | $\int u\\,dv = uv - \int v\\,du$                      |
 
 </div>
 

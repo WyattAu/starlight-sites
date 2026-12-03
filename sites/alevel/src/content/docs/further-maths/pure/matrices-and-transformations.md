@@ -1192,7 +1192,7 @@ $\cos 2\theta = \cos^2\theta-\sin^2\theta = \dfrac{1-4}{5} = -\dfrac{3}{5}$.
 $\sin 2\theta = 2\sin\theta\cos\theta = \dfrac{4}{5}$.
 
 $$
-R = \begin{pmatrix}-\frac{3}{5}&\frac{4}{5}\\\frac{4}{5}&\frac{3}{5}\end{pmatrix}
+R = \begin{pmatrix}-\frac{3}{5}&\frac{4}{5}\\frac{4}{5}&\frac{3}{5}\end{pmatrix}
 $$
 
 </details>

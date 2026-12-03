@@ -859,11 +859,11 @@ Rotation by $90°$ anticlockwise about the origin. Find the matrix representing 
 
 **Solution.** The line $y = x\sqrt{3}$ makes angle $60°$ with the $x$-axis.
 
-$R = \begin{pmatrix}\cos 120°&\sin 120°\\\sin 120°&-\cos 120°\end{pmatrix} = \begin{pmatrix}-\frac{1}{2}&\frac{\sqrt{3}}{2}\\\frac{\sqrt{3}}{2}&\frac{1}{2}\end{pmatrix}$.
+$R = \begin{pmatrix}\cos 120°&\sin 120°\\\sin 120°&-\cos 120°\end{pmatrix} = \begin{pmatrix}-\frac{1}{2}&\frac{\sqrt{3}}{2}\\frac{\sqrt{3}}{2}&\frac{1}{2}\end{pmatrix}$.
 
 $S = \begin{pmatrix}0&-1\\1&0\end{pmatrix}$.
 
-$RS = \begin{pmatrix}-\frac{1}{2}&\frac{\sqrt{3}}{2}\\\frac{\sqrt{3}}{2}&\frac{1}{2}\end{pmatrix}\begin{pmatrix}0&-1\\1&0\end{pmatrix} = \begin{pmatrix}\frac{\sqrt{3}}{2}&\frac{1}{2}\\\frac{1}{2}&-\frac{\sqrt{3}}{2}\end{pmatrix}$.
+$RS = \begin{pmatrix}-\frac{1}{2}&\frac{\sqrt{3}}{2}\\frac{\sqrt{3}}{2}&\frac{1}{2}\end{pmatrix}\begin{pmatrix}0&-1\\1&0\end{pmatrix} = \begin{pmatrix}\frac{\sqrt{3}}{2}&\frac{1}{2}\\frac{1}{2}&-\frac{\sqrt{3}}{2}\end{pmatrix}$.
 
 $\det(RS) = -\dfrac{3}{4} - \dfrac{1}{4} = -1$ and $\text{tr}(RS) = 0$ Confirming this is a
 Reflection.

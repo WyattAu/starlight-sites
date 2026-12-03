@@ -49,7 +49,7 @@ tableOfContents: false
 }
 </script>
 
-**Question 2.** What is the value of $\\displaystyle\\lim_{x \\to 3} \\dfrac{x^2 - 9}{x - 3}$?
+**Question 2.** What is the value of $\displaystyle\\lim_{x \to 3} \dfrac{x^2 - 9}{x - 3}$?
 
 (A) 0
 (B) 3
@@ -67,12 +67,12 @@ tableOfContents: false
 }
 </script>
 
-**Question 3.** If $\\tan \\theta = \\dfrac{5}{12}$ and $\\theta$ is acute, what is $\\sin \\theta$?
+**Question 3.** If $\\tan \theta = \dfrac{5}{12}$ and $\theta$ is acute, what is $\\sin \theta$?
 
-(A) $\\dfrac{5}{13}$
-(B) $\\dfrac{12}{13}$
-(C) $\\dfrac{5}{12}$
-(D) $\\dfrac{13}{5}$
+(A) $\dfrac{5}{13}$
+(B) $\dfrac{12}{13}$
+(C) $\dfrac{5}{12}$
+(D) $\dfrac{13}{5}$
 
 ---
 
@@ -87,10 +87,10 @@ tableOfContents: false
 
 **Question 4.** A coin is flipped 3 times. What is the probability of getting exactly 2 heads?
 
-(A) $\\dfrac{1}{2}$
-(B) $\\dfrac{1}{4}$
-(C) $\\dfrac{3}{8}$
-(D) $\\dfrac{1}{8}$
+(A) $\dfrac{1}{2}$
+(B) $\dfrac{1}{4}$
+(C) $\dfrac{3}{8}$
+(D) $\dfrac{1}{8}$
 
 ---
 
@@ -123,10 +123,10 @@ tableOfContents: false
 
 **Question 6.** Which of the following is the derivative of $y = \\ln(2x)$?
 
-(A) $\\dfrac{1}{2x}$
-(B) $\\dfrac{1}{x}$
-(C) $\\dfrac{2}{x}$
-(D) $\\dfrac{x}{2}$
+(A) $\dfrac{1}{2x}$
+(B) $\dfrac{1}{x}$
+(C) $\dfrac{2}{x}$
+(D) $\dfrac{x}{2}$
 
 ---
 
@@ -157,9 +157,9 @@ tableOfContents: false
 }
 </script>
 
-**Question 8.** Simplify: $\\dfrac{x^2 - 4}{x + 2}$.
+**Question 8.** Simplify: $\dfrac{x^2 - 4}{x + 2}$.
 
-(A) $x - 2$, $x \\neq -2$
+(A) $x - 2$, $x \neq -2$
 (B) $x + 2$
 (C) $x^2 - 2$
 (D) $x - 4$
@@ -175,11 +175,11 @@ tableOfContents: false
 }
 </script>
 
-**Question 9.** What is the exact value of $\\sin\\left(\\dfrac{\\pi}{6}\\right)$?
+**Question 9.** What is the exact value of $\\sin\left(\dfrac{\pi}{6}\right)$?
 
-(A) $\\dfrac{\\sqrt{3}}{2}$
-(B) $\\dfrac{1}{2}$
-(C) $\\dfrac{\\sqrt{2}}{2}$
+(A) $\dfrac{\sqrt{3}}{2}$
+(B) $\dfrac{1}{2}$
+(C) $\dfrac{\sqrt{2}}{2}$
 (D) 1
 
 ---
@@ -193,7 +193,7 @@ tableOfContents: false
 }
 </script>
 
-**Question 10.** If events $A$ and $B$ are mutually exclusive with $P(A) = 0.3$ and $P(B) = 0.5$, then $P(A \\cup B)$ is:
+**Question 10.** If events $A$ and $B$ are mutually exclusive with $P(A) = 0.3$ and $P(B) = 0.5$, then $P(A \cup B)$ is:
 
 (A) 0.15
 (B) 0.65
