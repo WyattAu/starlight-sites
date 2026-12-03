@@ -1190,3 +1190,52 @@ REMAINING QUEUE (all non-retrofit):
    is heuristic, not a gate -- decide whether to pursue.
 4. Per-block audit lens (multi-block files' later blocks) remains a
    measurement limitation if we ever want per-section compliance.
+
+## PRACTICE FIXTURES COMPLETE (2026-12-03): per-distractor diagnosis shipped
+
+COMMITS: 52df601d1 (feature + repair), watched run green.
+
+WHAT SHIPPED:
+1. PracticeProblem.tsx: on a wrong pick the dialog now shows why THAT
+   option is wrong (diagnoses array aligned with options, None at the
+   correct slot, fallback to the general explanation).
+2. generate-practice-mdx.js: validates diagnoses (aligned length,
+   non-empty strings for wrong slots, None only at the correct answer)
+   and emits the diagnoses prop.
+3. Data: fault-specific diagnoses for all 93 questions across the 9
+   fixture-backed interactive pages (physics electromagnetism, gcse
+   physics/english, highers chemistry/physics/CS, leaving-cert
+   chemistry, languages python interactive, python basics).
+
+ALONG THE WAY -- PRACTICE FIXTURE CORRUPTION (pre-existing, user-visible):
+146 corrupted option strings repaired across 21 fixtures:
+- trailing `',` array-literal closers (most fixtures, last option)
+- leaked-JSX blobs: options swallowed the rest of the array plus tag
+  props (ib maths discrete-mathematics q2, ap statistics q4, languages
+  python interactive q6)
+- fused options: multiple options concatenated inside one string
+  (gcse english, gcse physics, ib english, highers physics/chemistry,
+  statistical mechanics, thermodynamics, atomic structure, history,
+  leaving-cert chemistry)
+- &quot; entities rendering literally
+Repair scripts: .loop/fix-practice-fixture-corruption.py (+ targeted
+patches). Regeneration notes: only 9 of the 24 fixtures back GENERATED
+pages; the other 15 sites carry hand-written MARKDOWN practice pages
+the fixtures merely parallel -- regenerating over those CLOBBERS their
+format (caught and reverted; python-site basics was the one GENERATED
+exception re-applied). The generator rewrites frontmatter dates.
+
+DIAGNOSIS SCHEMA LESSON: arrays are aligned with ALL options -- None
+at the correctAnswer index, diagnosis strings at wrong indexes. First
+drafts written as wrong-options-only lists were misaligned; the
+insert-None-at-correctAnswer helper is the safe pattern.
+
+REMAINING QUEUE:
+1. Diagnoses for the 15 markdown-page fixtures: their fixtures now
+   carry clean options but no diagnoses (the pages do not render them
+   until those sites convert to fixture-backed generation).
+2. Gate-tools candidates: KaTeX-error scan, backslash-integrity scan.
+3. Provenance heuristic (rule 11): only 2 ladders match; decide
+   whether to pursue.
+4. Practice MDX regeneration rewrites frontmatter dates -- consider
+   preserving the original date in the generator.
