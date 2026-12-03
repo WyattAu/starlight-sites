@@ -60,6 +60,28 @@ function validate(fixture) {
     if (typeof q.explanation !== 'string' || !q.explanation.trim()) {
       errors.push(`${label}.explanation is required`)
     }
+    if (q.diagnoses !== undefined) {
+      if (
+        !Array.isArray(q.diagnoses) ||
+        q.diagnoses.length !== q.options.length
+      ) {
+        errors.push(
+          `${label}.diagnoses must be an array aligned with options (${q.options.length} entries)`,
+        )
+      } else {
+        q.diagnoses.forEach((d, j) => {
+          if (d === null) {
+            if (j !== q.correctAnswer) {
+              errors.push(
+                `${label}.diagnoses[${j}] is null but not the correct answer -- wrong options need a diagnosis`,
+              )
+            }
+          } else if (typeof d !== 'string' || !d.trim()) {
+            errors.push(`${label}.diagnoses[${j}] must be a non-empty string or null`)
+          }
+        })
+      }
+    }
     if (q.difficulty && !['easy', 'medium', 'hard'].includes(q.difficulty)) {
       errors.push(`${label}.difficulty must be easy|medium|hard`)
     }
@@ -74,11 +96,19 @@ function buildTag(q, client) {
   const options = q.options.map(o => `"${jsString(o.trim())}"`).join(', ')
   const explanation = jsString(q.explanation.trim())
   const difficulty = q.difficulty || 'medium'
+  let diagnosesProp = ''
+  if (q.diagnoses) {
+    const entries = q.diagnoses
+      .map(d => (d === null ? 'null' : `"${jsString(d.trim())}"`))
+      .join(', ')
+    diagnosesProp = ` diagnoses={[${entries}]}`
+  }
   return (
     `<PracticeProblem client:only="${client}" question={"${question}"}` +
     ` options={[${options}]}` +
     ` correctAnswer={${q.correctAnswer}}` +
     ` explanation={"${explanation}"}` +
+    diagnosesProp +
     ` difficulty="${difficulty}" />`
   )
 }

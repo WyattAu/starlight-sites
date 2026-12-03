@@ -2,24 +2,57 @@
   "questions": [
     {
       "question": "What is the output of `type([1, 2, 3]) == type((1, 2, 3))`?",
-      "options": ["False", "True", "TypeError", "SyntaxError"],
+      "options": [
+        "False",
+        "True",
+        "TypeError",
+        "SyntaxError"
+      ],
       "correctAnswer": 0,
       "explanation": "`type([1, 2, 3])` is `<class 'list'>` and `type((1, 2, 3))` is `<class 'tuple'>`. These are different types, so `==` returns `False`. Lists use square brackets and tuples use parentheses.",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "diagnoses": [
+        null,
+        "list and tuple are DIFFERENT types -- the comparison is False even though both are sequences.",
+        "Comparing types with == is perfectly legal -- no error.",
+        "The expression parses fine; syntax errors need malformed code."
+      ]
     },
     {
       "question": "Which of the following is a mutable built-in type in Python?",
-      "options": ["str", "list", "int", "tuple"],
+      "options": [
+        "str",
+        "list",
+        "int",
+        "tuple"
+      ],
       "correctAnswer": 1,
       "explanation": "Lists are mutable -- you can append, remove, or modify elements in place. Strings, integers, and tuples are all immutable: any operation that appears to modify them actually creates a new object.",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "diagnoses": [
+        "Strings are immutable -- every 'change' builds a new str.",
+        null,
+        "Ints are immutable by design.",
+        "Tuples are immutable; that is their selling point over lists."
+      ]
     },
     {
       "question": "What does `def f(a, b=[]): b.append(a); return b` return when called as `f(1); f(2)`?",
-      "options": ["[1], [2]", "[1, 2]", "[2]", "TypeError"],
+      "options": [
+        "[1], [2]",
+        "[1, 2]",
+        "[2]",
+        "TypeError"
+      ],
       "correctAnswer": 1,
       "explanation": "Mutable default arguments are evaluated once at function definition time and shared across all calls. After `f(1)`, `b` is `[1]`. After `f(2)`, `b` is `[1, 2]`. The function returns `[1, 2]` on the second call. Use `None` as the default and create the list inside the function body to avoid this.",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "diagnoses": [
+        "Fresh defaults each call would give [1] then [2]; Python evaluates the default ONCE at def time.",
+        null,
+        "The second call appends to the FIRST call's list -- the shared default already holds 1.",
+        "Appending an int to a list is fine -- the mutable default is the trap, not a type error."
+      ]
     },
     {
       "question": "What does the LEGB rule stand for in Python variable resolution?",
@@ -27,18 +60,35 @@
         "Local, Enclosing, Global, Built-in",
         "Local, External, Global, Base",
         "Loop, Enclosing, Global, Built-in",
-        "Local, Enclosed, Generic, Built-in',"
+        "Local, Enclosed, Generic, Built-in"
       ],
       "correctAnswer": 0,
       "explanation": "Python resolves variable names using the LEGB scope order: Local (inside the current function), Enclosing (in enclosing functions for nested functions), Global (module level), and Built-in (the `builtins` module). The first match in this order is used.",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "diagnoses": [
+        null,
+        "'External' is not the term -- the enclosing function's scope is the E.",
+        "'Loop' has no scope in Python -- blocks do not create scopes.",
+        "'Generic' is a C++ template concept; Python's fourth layer is Built-ins."
+      ]
     },
     {
       "question": "Given `class A: x = 1` and `class B(A): pass`, what does `B.x` return?",
-      "options": ["AttributeError", "None", "1", "0"],
+      "options": [
+        "AttributeError",
+        "None",
+        "1",
+        "0"
+      ],
       "correctAnswer": 2,
       "explanation": "Class attributes are inherited. `B.x` is not found in `B`'s namespace, so Python looks up the MRO and finds `x = 1` in `A`. Assigning `B.x = 2` afterwards would shadow the inherited attribute without modifying `A.x`.",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "diagnoses": [
+        "AttributeError never fires: B finds x through inheritance.",
+        "None would require x to be explicitly set to None -- class attributes resolve to their defined values.",
+        null,
+        "x is 1, not 0 -- nothing initialises it to zero."
+      ]
     },
     {
       "question": "What is the MRO of `class D(B, C)` where `class B(A)` and `class C(A)`?",
@@ -50,7 +100,13 @@
       ],
       "correctAnswer": 1,
       "explanation": "Python uses C3 linearization for MRO. It respects the left-to-right order of base classes (`B` before `C`) while ensuring each class appears only once. The result is `D -> B -> C -> A -> object`. You can verify with `D.__mro__` or `D.mro()`.",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "diagnoses": [
+        "C before B contradicts the MRO: B is listed FIRST in D's bases, so it wins.",
+        null,
+        "A cannot precede its children B and C -- the MRO keeps subclass before base.",
+        "A before C breaks the same rule: bases resolve in declaration order before any shared base."
+      ]
     },
     {
       "question": "What does `@functools.lru_cache(maxsize=2)` do when applied to a recursive function?",
@@ -58,11 +114,17 @@
         "Caches up to 2 most recent distinct call results, eliminating redundant computation",
         "Caches all call results indefinitely",
         "Limits the function to 2 total calls",
-        "Raises an error when the cache is full',"
+        "Raises an error when the cache is full"
       ],
       "correctAnswer": 0,
       "explanation": "The LRU (Least Recently Used) cache stores up to `maxsize` distinct argument-result pairs. When the cache is full, the least recently used entry is evicted. For recursive functions like Fibonacci, this transforms exponential time complexity into linear by avoiding recomputation of subproblems.",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "diagnoses": [
+        null,
+        "maxsize=None would cache everything; maxsize=2 keeps only the two most recent entries.",
+        "2 is the CACHE SIZE, not a call budget -- the function runs as often as needed, evicting old entries.",
+        "A full cache EVICTS the least recently used entry -- no error exists."
+      ]
     },
     {
       "question": "What happens when a generator function uses `return value` instead of `yield`?",
@@ -70,11 +132,17 @@
         "It raises StopIteration with the value and terminates the generator",
         "It yields the value and continues",
         "It returns the value normally like a regular function",
-        "It raises SyntaxError',"
+        "It raises SyntaxError"
       ],
       "correctAnswer": 0,
       "explanation": "In a generator function, `return value` raises `StopIteration(value)` to signal the generator is exhausted. The `value` is attached to the exception and can be retrieved via the return value of `next()` (using a try/except StopIteration) or by capturing it from `yield from`. The generator cannot be resumed after `return`.",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "diagnoses": [
+        null,
+        "`yield value` continues; `return value` stops the generator for good.",
+        "A bare return just stops; `return value` ATTACHES the value to StopIteration for callers to read.",
+        "Returning a value from a generator is legal since PEP 380 -- no syntax error."
+      ]
     },
     {
       "question": "What happens when you call an `async def` function without using `await`?",
@@ -82,11 +150,17 @@
         "It returns a coroutine object without executing the function body",
         "It runs the function synchronously",
         "It raises SyntaxError",
-        "It returns None',"
+        "It returns None"
       ],
       "correctAnswer": 0,
       "explanation": "Calling an `async def` function does not execute its body. It creates and returns a coroutine object. To actually run the coroutine, you must `await` it inside another async function, or schedule it with `asyncio.run()`, `asyncio.create_task()`, or `asyncio.gather()`. The coroutine must be awaited or scheduled exactly once.",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "diagnoses": [
+        null,
+        "`async def` without await never runs the body -- you get a coroutine object that must be awaited.",
+        "Running synchronously is exactly what does NOT happen; the body is skipped until awaited.",
+        "It returns a coroutine OBJECT, not None -- that object is what you await."
+      ]
     },
     {
       "question": "What is the effect of defining `__slots__ = ('x', 'y')` on a class?",
@@ -94,11 +168,17 @@
         "It replaces the per-instance **dict** with fixed-size slots, preventing dynamic attribute assignment and reducing memory usage by 40-60%",
         "It makes the class abstract",
         "It enables multiple inheritance",
-        "It adds type checking to attributes x and y',"
+        "It adds type checking to attributes x and y"
       ],
       "correctAnswer": 0,
       "explanation": "`__slots__` tells the metaclass to allocate fixed attribute descriptors instead of a per-instance `__dict__`. This reduces memory overhead significantly for classes with many instances. Instances cannot have attributes not listed in `__slots__`, catching typos at runtime. All classes in the hierarchy must define `__slots__` for the full benefit.",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "diagnoses": [
+        null,
+        "Abstract-ness comes from ABC metaclasses, not __slots__.",
+        "Multiple inheritance is unaffected; __slots__ is about per-instance storage.",
+        "__slots__ fixes which attribute NAMES may exist -- it does no type checking."
+      ]
     }
   ],
   "client": "solid-js"

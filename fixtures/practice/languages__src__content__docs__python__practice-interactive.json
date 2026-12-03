@@ -2,57 +2,129 @@
   "questions": [
     {
       "question": "What does `list(map(lambda x: x",
-      "options": ["[1, 4, 9, 16, 25]", "[0, 1, 4, 9, 16]", "[0, 2, 4, 6, 8]", "[1, 2, 3, 4, 5]"],
+      "options": [
+        "[1, 4, 9, 16, 25]",
+        "[0, 1, 4, 9, 16]",
+        "[0, 2, 4, 6, 8]",
+        "[1, 2, 3, 4, 5]"
+      ],
       "correctAnswer": 1,
       "explanation": "range(5) produces [0, 1, 2, 3, 4]. Mapping x² gives [0, 1, 4, 9, 16].\"",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "diagnoses": [
+        "range(5) starts at 0: the squares are 0^2..4^2 -- this list forgot the 0.",
+        null,
+        "That is doubling, not squaring: the lambda computes x*x.",
+        "That is the raw range, untransformed -- the lambda applies x*x."
+      ]
     },
     {
       "question": "What is the time complexity of checking membership (`x in lst`) in a Python list?",
-      "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+      "options": [
+        "O(1)",
+        "O(log n)",
+        "O(n)",
+        "O(n log n)"
+      ],
       "correctAnswer": 2,
       "explanation": "Lists use a linear search for membership tests, which is O(n). For O(1) lookups, use a set or dict.\"",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "diagnoses": [
+        "List membership scans element by element: no hashing, no constant time.",
+        "Binary search gives O(log n), but plain lists are not searched that way by `in`.",
+        null,
+        "Sort-then-search complexity does not apply -- `in` does a linear scan."
+      ]
     },
     {
       "question": "What does `{'a': 1, 'b': 2}.get('c', 3)` return?",
-      "options": ["None", "KeyError", "3", "False"],
+      "options": [
+        "None",
+        "KeyError",
+        "3",
+        "False"
+      ],
       "correctAnswer": 2,
       "explanation": "dict.get(key, default) returns the default value (3) when the key ('c') is not found.\"",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "diagnoses": [
+        "None is what .get gives when NO default is supplied -- the 3 here is the default.",
+        "KeyError is what [] raises; .get never raises on a missing key.",
+        null,
+        "3 is returned because 'c' is absent -- a truthy default, not a falsy one."
+      ]
     },
     {
       "question": "What is printed by `print([x for x in range(10) if x % 3 == 0])`?",
-      "options": ["[3, 6, 9]", "[1, 2, 3, 4, 5, 6]", "[0, 3, 6, 9]", "[0, 1, 2, 3]"],
+      "options": [
+        "[3, 6, 9]",
+        "[1, 2, 3, 4, 5, 6]",
+        "[0, 3, 6, 9]",
+        "[0, 1, 2, 3]"
+      ],
       "correctAnswer": 2,
       "explanation": "The list comprehension filters for numbers divisible by 3: 0, 3, 6, 9.\"",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "diagnoses": [
+        "0 also satisfies x % 3 == 0 -- the multiples start at 0, not 3.",
+        "That lists range(6) unfiltered; the condition keeps only multiples of 3.",
+        null,
+        "That is range(4); the filter selects 0, 3, 6, 9."
+      ]
     },
     {
       "question": "What does `def f(a, b=[]): b.append(a); return b` return when called as `f(1); f(2)`?",
-      "options": ["[1], [2]", "[1, 2]", "[1, 2], [1, 2]", "TypeError"],
+      "options": [
+        "[1], [2]",
+        "[1, 2]",
+        "[1, 2], [1, 2]",
+        "TypeError"
+      ],
       "correctAnswer": 1,
       "explanation": "Mutable default arguments are shared across calls. After f(1), b = [1]. After f(2), b = [1, 2]. This is a common Python gotcha.\"",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "diagnoses": [
+        "A fresh default each call would give [1] then [2]; Python evaluates the default ONCE at def time.",
+        null,
+        "Both calls return the SAME list object -- the second call returns the accumulated [1, 2].",
+        "No type error: ints append to lists fine -- the trap is the shared default."
+      ]
     },
     {
       "question": "Which sorting algorithm does Python's built-in `sorted()` use?",
-      "options": ["Quicksort", "Merge sort (Timsort)", "Heap sort", "Bubble sort"],
+      "options": [
+        "Quicksort",
+        "Merge sort (Timsort)",
+        "Heap sort",
+        "Bubble sort"
+      ],
       "correctAnswer": 1,
       "explanation": "Python uses Timsort, a hybrid of merge sort and insertion sort. It is stable and has O(n log n) worst-case time complexity.\"",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "diagnoses": [
+        "Quicksort is not stable and is not what sorted() uses.",
+        null,
+        "Heap sort is list.sort's historical sibling, not the current implementation.",
+        "Bubble sort is a teaching algorithm, never CPython's built-in."
+      ]
     },
     {
       "question": "What is the result of `type((1, 2, 3))`?",
       "options": [
-        "'<class 'list'>\"",
+        "<class 'list'>",
         "<class 'set'>",
         "<class 'tuple'>",
-        "\"<class 'dict'>\"]} correctAnswer={2} explanation=\"(1, 2, 3) with parentheses and commas is a tuple, not a list or set.\"} difficulty=\"easy\"  />"
+        "<class 'dict'>"
       ],
       "correctAnswer": 2,
-      "explanation": "(1, 2, 3) with parentheses and commas is a tuple, not a list or set.\"",
-      "difficulty": "easy"
+      "explanation": "(1, 2, 3) with parentheses and commas is a tuple, not a list or set.",
+      "difficulty": "easy",
+      "diagnoses": [
+        "Parentheses with commas make a TUPLE; a list needs square brackets.",
+        "Sets need braces and hold unique unordered items -- (1, 2, 3) is neither.",
+        null,
+        "Dictionaries need key:value pairs in braces; this is a parenthesised sequence."
+      ]
     },
     {
       "question": "What does `(yield from x for x in range(3))` do?",
@@ -64,14 +136,31 @@
       ],
       "correctAnswer": 3,
       "explanation": "This is a generator expression. It returns a generator object that yields 0, 1, 2 when iterated.\"",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "diagnoses": [
+        "A generator EXPRESSION is (x for x in range(3)); it never materialises a list.",
+        "It parses fine: yield from accepts any iterable expression.",
+        "It yields VALUES drawn from the source one by one, not a single object.",
+        null
+      ]
     },
     {
       "question": "What is the output of `[i * j for i in range(3) for j in range(3) if i != j]`?",
-      "options": ["[2, 6]", "[0, 0, 2, 0, 6]", "[0, 2, 0, 6]", "IndexError"],
+      "options": [
+        "[2, 6]",
+        "[0, 0, 2, 0, 6]",
+        "[0, 2, 0, 6]",
+        "IndexError"
+      ],
       "correctAnswer": 1,
       "explanation": "The nested comprehension iterates all pairs (i,j) from 0-2, filters out i==j, and multiplies the remaining pairs: 0*1=0, 0*2=0, 1*0=0, 1*2=2, 2*0=0, 2*1=2. Result: [0, 0, 2, 0, 6].\"",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "diagnoses": [
+        "[2, 6] misses the i or j = 0 products -- the filter excludes only equality, not zeros.",
+        null,
+        "Order matters: i is the OUTER loop -- this sequence skips the i=1, j=0 product of 0.",
+        "i != j never indexes out of range; it only excludes equality."
+      ]
     },
     {
       "question": "What is the key advantage of `sum(i*i for i in range(10",
@@ -83,7 +172,13 @@
       ],
       "correctAnswer": 3,
       "explanation": "The generator expression yields one value at a time (constant memory), while the list comprehension materializes all 10^9 values in memory before summing. The generator avoids a memory allocation of ~8 GB.\"",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "diagnoses": [
+        "Speed is roughly similar or slower per element -- the win is memory, not time.",
+        "The sum is identical; generator or list changes storage, not arithmetic.",
+        "CPU time is comparable; the difference is peak allocation, not compute.",
+        null
+      ]
     },
     {
       "question": "Given `def timer(func): import time; def wrapper(*args,",
@@ -95,7 +190,13 @@
       ],
       "correctAnswer": 2,
       "explanation": "The @timer decorator replaces compute with the wrapper function. Each call to compute() now executes the original function, measures elapsed time, prints it, and returns the result.\"",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "diagnoses": [
+        "Caching is functools.lru_cache's job, not this decorator's -- the wrapper times and calls.",
+        "The wrapper accepts *args and calls func(*args) -- no signature error.",
+        null,
+        "Nothing here is async: the wrapper is an ordinary synchronous closure."
+      ]
     },
     {
       "question": "What does `with open('f.txt') as f: data = f.read()` guarantee even if an exception occurs?",
@@ -107,7 +208,13 @@
       ],
       "correctAnswer": 3,
       "explanation": "The with statement ensures the file is closed via **exit** regardless of whether an exception is raised inside the block. This prevents resource leaks and data corruption.\"",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "diagnoses": [
+        "Reading completely is not guaranteed -- an exception mid-read is exactly the case `with` protects against.",
+        "`with` guarantees cleanup, never data validation.",
+        "Exceptions inside the block still occur; `with` only promises to close the file afterwards.",
+        null
+      ]
     },
     {
       "question": "What does `await asyncio.gather(task1(), task2())` do compared to calling them sequentially?",
@@ -119,7 +226,13 @@
       ],
       "correctAnswer": 0,
       "explanation": "asyncio.gather schedules both coroutines to run concurrently on the event loop. It waits for both to complete and returns a list of results in the order the tasks were passed, not the order they completed.\"",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "diagnoses": [
+        null,
+        "That is sequential awaiting -- gather schedules both coroutines together.",
+        "Both tasks are collected: gather returns a list of all results in order.",
+        "SyntaxError applies to a bare await outside async -- gather lives inside async code."
+      ]
     },
     {
       "question": "What is the output of `print(list(map(lambda x, y: x + y, [1,2,3], [4,5,6])))`?",
@@ -131,7 +244,13 @@
       ],
       "correctAnswer": 0,
       "explanation": "map with two iterables passes corresponding elements as positional arguments to the lambda. It adds element-wise: 1+4=5, 2+5=7, 3+6=9.\"",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "diagnoses": [
+        null,
+        "That concatenates lists; map with a two-argument lambda PAIRS the elements instead.",
+        "That multiplies mismatched pairs; the lambda ADDS paired elements: 1+4, 2+5, 3+6.",
+        "map with multiple iterables is fully supported -- each iterable supplies one argument."
+      ]
     },
     {
       "question": "What does `*` unpacking do in `[1, *[2,3], 4]`?",
@@ -143,7 +262,13 @@
       ],
       "correctAnswer": 0,
       "explanation": "The * operator unpacks an iterable into individual elements in the enclosing list. [2,3] is unpacked to 2,3, so the result is [1, 2, 3, 4].\"",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "diagnoses": [
+        null,
+        "Without the star the list nests literally; the * splices its ELEMENTS into the outer list.",
+        "Unpacking a list inside a list literal is valid syntax -- no error.",
+        "The elements are spliced flat: no nested list survives."
+      ]
     }
   ],
   "client": "solid-js"
