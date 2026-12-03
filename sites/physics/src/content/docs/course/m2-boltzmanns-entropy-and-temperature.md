@@ -143,6 +143,7 @@ the industry's strangest temperature requirement.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is the trap: the mistake is assuming the obvious answer survives the standard's scrutiny.
 :::note[Quick check]
 
 1. (E) (E) Compute the slope definition's reading for the ideal gas: show

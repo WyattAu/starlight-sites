@@ -147,6 +147,7 @@ was the bottleneck that no circuit design could route around.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that doping adds charge; the mistake is forgetting that doping shifts the Fermi level, which changes the carrier populations.
 :::note[Quick check]
 
 1. (E) (E) Compute silicon's intrinsic carrier density's ratio to its atom

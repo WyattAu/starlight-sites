@@ -148,6 +148,7 @@ mirror image of Onnes' discovery.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that superconductors are perfect conductors; the mistake is forgetting that the Meissner effect is the defining property.
 :::note[Quick check]
 
 1. (E) (E) Compute the magnetic pressure supporting a levitated

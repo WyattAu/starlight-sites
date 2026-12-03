@@ -97,6 +97,7 @@ irreducible pieces left after the eigenvalue part is peeled off.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that one eigenvalue means one operator; the mistake is conflating nilpotent with zero.
 :::note[Quick check]
 
 1. (E) (E) (E) Compute the characteristic polynomial of the quarter-turn $R$, and

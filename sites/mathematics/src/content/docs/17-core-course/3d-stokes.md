@@ -168,6 +168,7 @@ $\blacksquare$
 **Quick check.**
 **Quick check (v1.2 ladder).**
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive shortcut is reading the boundary orientation as the interior's; the mistake is forgetting the outward-first convention's triangular independence.
 :::note[Quick check]
 
 1. (E) Define the orientation of a vector space, and decide how many orientations a 1-dimensional space has.

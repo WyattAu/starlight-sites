@@ -260,6 +260,7 @@ Critical exponents are universal: they depend only on the dimensionality of the 
 
 **Quick check (v1.2 ladder).**
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is the trap: the mistake is assuming the obvious answer survives the standard's scrutiny.
 :::note[Quick check]
 
 1. (E) Write the Ising Hamiltonian and explain each symbol's role: what $J > 0$ versus $J < 0$ chooses, and what $h$ drives.

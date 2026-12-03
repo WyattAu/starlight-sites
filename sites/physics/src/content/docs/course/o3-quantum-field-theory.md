@@ -143,6 +143,7 @@ mechanics predicted from empty space.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that virtual particles are real particles; the mistake is forgetting that they are calculation bookkeeping, not observable objects.
 :::note[Quick check]
 
 1. (E) (E) State the field-first inversion in one sentence, and what it

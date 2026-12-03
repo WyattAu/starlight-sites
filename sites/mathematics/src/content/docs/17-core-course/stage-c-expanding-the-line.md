@@ -156,6 +156,7 @@ can be chosen with $x = [(a, b)]$, $y = [(c, d)]$, and $b + c \leq a +
 d$ in $\mathbb{N}$; well-defined by the same representative bookkeeping
 (Problem 3).
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that algebra's expansion is just more notation; the mistake is forgetting that each structure change requires re-proving every theorem.
 :::note[Quick check]
 
 1. (E) (E) State the equivalence relation defining $\mathbb{Z}$.

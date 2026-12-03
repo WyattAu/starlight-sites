@@ -118,6 +118,7 @@ Cauchy sequences describe.
 
 **Quick check (v1.2 ladder).**
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that completeness and closure are interchangeable; the mistake is forgetting that closedness localises the limit while completeness produces it.
 :::note[Quick check]
 
 1. (E) Verify that $d(x, y) = |x - y|$ on $\mathbb{R}$ satisfies all three metric axioms, showing the triangle inequality step explicitly.

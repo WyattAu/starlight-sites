@@ -119,6 +119,7 @@ bounded, and a bounded sequence has a convergent subsequence whose
 limit is shown to drag the whole sequence with it (Problem 2).
 $\blacksquare$
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is the trap: the mistake is assuming the obvious answer survives the standard's scrutiny.
 :::note[Quick check]
 
 1. (E) State the convergence contract, with both quantifiers in order.

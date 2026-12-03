@@ -170,6 +170,7 @@ demand the experiment.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that Maxwell's equations are independent; the mistake is forgetting that the displacement current was needed to make them consistent.
 :::note[Quick check]
 
 1. (E) (E) Compute $1/\sqrt{\varepsilon_0\mu_0}$ and compare with the exact

@@ -81,6 +81,7 @@ on a metric space is **equicontinuous** when: for every $\varepsilon > 0$ there 
 $|f(x) - f(y)| < \varepsilon$ for *every* $f \in \mathcal{F}$. The
 one $\delta$ serves all members.
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive shortcut is applying Stone-Weierstrass without checking separation; the mistake is assuming every closed subalgebra suffices.
 :::note[Quick check]
 
 1. (E) (E) (E) State the failure chain: why does no subsequence of $t^k$

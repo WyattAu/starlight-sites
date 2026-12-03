@@ -116,6 +116,7 @@ the Jacobian must be a rotation-scaling, never a shear. The
 function $|z|^2$ fails because its Jacobian is a genuine symmetric
 matrix, not a rotation-scale.
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that complex analysis is real analysis with complex numbers; the mistake is forgetting that holomorphic functions are infinitely differentiable.
 :::note[Quick check]
 
 1. (E) (E) Compute the difference quotient's two directional limits for

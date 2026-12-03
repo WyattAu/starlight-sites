@@ -96,6 +96,7 @@ into a coordinate plane; being a manifold is never assumed, it is
 theorem output. The tangent space is the kernel: the directions the
 equation's derivative cannot see.
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that the crossing point is regular; the mistake is assuming smoothness of the parametrisation implies regularity of the image.
 :::note[Quick check]
 
 1. (E) State the regularity condition, and derive the dimension formula $\dim = n - (\text{codimension of } dF)$.

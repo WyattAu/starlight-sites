@@ -268,6 +268,7 @@ The ensembles are equivalent only in the thermodynamic limit ($N \to \infty$, $V
 **Mistake 3: Forgetting the $1/N!$ factor in the classical partition function**
 For indistinguishable particles, the phase space volume must be divided by $N!$ to avoid overcounting microstates that differ only by particle labels. Omitting this factor leads to the Gibbs paradox: the entropy of mixing two identical gases would be nonzero, which is physically incorrect. The $1/N!$ factor ensures extensivity of the entropy.
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that all microstates are equally important; the mistake is forgetting that only the accessible ones at fixed energy contribute.
 :::note[Quick check]
 
 1. (E) (E) Define the microcanonical state count $\Omega(E, V, N)$ and the entropy built on it.

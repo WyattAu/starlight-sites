@@ -168,6 +168,7 @@ $\blacksquare$
 is true are the same knowledge: if the conclusion fails, the
 hypothesis must have failed, or the implication would have been false.
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that all reasoning is the same; the mistake is treating a definition's consequences as equivalent to its construction.
 :::note[Quick check]
 
 1. (E) (E) Construct the truth table of $\neg(P \land Q)$ and of

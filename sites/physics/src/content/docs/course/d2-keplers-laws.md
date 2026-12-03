@@ -159,6 +159,7 @@ and you have weighed its primary.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that Kepler's laws are three independent rules; the mistake is forgetting that the first and second are consequences of the inverse-square law.
 :::note[Quick check]
 
 1. (E) (E) An orbit has $a = 4.0\,\text{AU}$ and $e = 0.5$. Compute the

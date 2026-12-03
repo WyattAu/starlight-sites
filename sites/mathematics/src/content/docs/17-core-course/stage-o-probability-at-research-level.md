@@ -97,6 +97,7 @@ doubling-strategy paradox), and the repair theorems (uniform
 integrability, the hypotheses of Stage I's convergence ladder)
 are the honest hypotheses. $\blacksquare$
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that probability at the research level is just more counting; the mistake is forgetting that measure theory's rigor is what makes the limit theorems work.
 :::note[Quick check]
 
 1. (E) (E) Define filtration, adapted process, and martingale.

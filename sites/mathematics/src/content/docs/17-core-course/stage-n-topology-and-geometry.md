@@ -102,6 +102,7 @@ $\pi_1(V)$ with the overlaps' relations imposed. It computes the
 wedge of two circles as the free group on two generators: the
 first non-abelian fundamental group.
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that topology is set theory with new names; the mistake is forgetting that open sets are the primitive from which everything is defined.
 :::note[Quick check]
 
 1. (E) (E) Define $\pi_1(X, x_0)$ with its equivalence and composition.

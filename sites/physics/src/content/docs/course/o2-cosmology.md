@@ -147,6 +147,7 @@ needed before the debate closed.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that galaxies fly through space; the mistake is forgetting that space itself expands, carrying the galaxies with it.
 :::note[Quick check]
 
 1. (E) (E) Compute the recession velocity of a galaxy at $100\,\text{Mpc}$
