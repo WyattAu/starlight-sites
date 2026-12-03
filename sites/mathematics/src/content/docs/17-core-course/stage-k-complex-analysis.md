@@ -147,7 +147,8 @@ Slot 1: holomorphic means complex-differentiable, and the Cauchy-Riemann equatio
 
 **1.** Along real $h$: quotient tends to $1$; along the imaginary
 direction: $-1$; no common limit, so $\bar{z}$ is holomorphic
-nowhere. **2.** $u_x = v_y$ and $u_y = -v_x$. **3.** For $z^n$:
+nowhere. The tempting shortcut is splitting a complex function into real and imaginary parts and applying real theorems; the error is that holomorphicity couples the parts through Cauchy-Riemann, which is where the rigidity comes from. **2.** $u_x = v_y$ and $u_y = -v_x$: the Cauchy-Riemann equations, read
+off the Jacobian of a holomorphic map. **3.** For $z^n$:
 $u, v$ are smooth polynomials satisfying the equations (the
 binomial expansion pairs them); for $e^z = e^x(\cos y + i \sin
 y)$: $u_x = e^x \cos y = v_y$ and $u_y = -e^x \sin y = -v_x$.

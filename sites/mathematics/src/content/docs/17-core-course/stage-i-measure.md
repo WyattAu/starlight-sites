@@ -150,7 +150,8 @@ full measure one. The tempting reading (density forces positive
 measure) is the mistake: density is a topological fact, and measure
 does not care about it. **5.** It is the indicator of a measure-zero
 set; the integral weighs level sets by their measure.
-**6.** $X$ is in both; a complement in the intersection lies in each, hence in the intersection; countable unions likewise: each sigma-algebra contains the union, so their intersection does. **7.** $\mu(A) := |A|$ (counting measure): total mass $3$. **8.** Pad a finite disjoint family with copies of $\emptyset$ (measure zero) to make it countable; the countable sum of zeros plus the real terms equals the finite sum.
+**6.** $X$ is in both; a complement in the intersection lies in each, hence in the intersection; countable unions likewise: each sigma-algebra contains the union, so their intersection does. **7.** $\mu(A) := |A|$ (counting measure): each of the three atoms
+carries mass $1$, and finite additivity sums them to $3$. **8.** Pad a finite disjoint family with copies of $\emptyset$ (measure zero) to make it countable; the countable sum of zeros plus the real terms equals the finite sum.
 
 </div>
 </details>

@@ -180,7 +180,7 @@ Slot 5: the 720-degree return distinguishes spin from rotation; ask what top can
 
 **1.** Magnitude $\sqrt{3}\,\hbar/2$, measured components
 $\pm\hbar/2$ along any axis; Stern-Gerlach's two spots were the
-display, space quantization on a screen.
+display, space quantization on a screen. The tempting shortcut is reading spin as literal rotation; the mistake is that spin-1/2 needs two full turns, and no classical rotation reproduces the statistics the Pauli principle encodes.
 **2.** $v = \omega r$ with $\omega = (\hbar/2)/I$ and
 $I = \tfrac{2}{5}mr^2$: $v = (\hbar/2)(2/5) \times 1/(mr^2) \times
 r = \hbar/(5mr) = 1.055\times10^{-34}/(5 \times 9.11\times10^{-31}

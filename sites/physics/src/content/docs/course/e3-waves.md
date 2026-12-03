@@ -207,7 +207,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 <div class="wn-spoiler-body">
 
 **1.** $v = \sqrt{100/0.004} = \sqrt{25000} = 158\,\text{m/s}$;
-fundamental $f = v/(2L) = 158/1.40 \approx 113\,\text{Hz}$.
+fundamental $f = v/(2L) = 158/1.40 \approx 113\,\text{Hz}$. The tempting shortcut is following the crest and calling that matter transport; the error is that the medium oscillates about fixed points while the pattern moves, so wave speed and particle speed are different quantities.
 **2.** $\lambda = v/f = 343/500 \approx 0.69\,\text{m}$; ultrasound in
 tissue ($\approx 1540\,\text{m/s}$): $\lambda \approx 1540/5\times10^6
 \approx 0.31\,\text{mm}$, small enough to resolve millimetre

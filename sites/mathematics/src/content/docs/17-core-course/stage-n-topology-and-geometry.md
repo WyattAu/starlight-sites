@@ -135,7 +135,7 @@ Slot 1: topology's open sets are the primitive; every other notion (continuity, 
 
 **1.** Homotopy classes of loops at $x_0$, composed by
 concatenation; identity: the constant loop; inverses: reversed
-loops. **2.** The straight-line homotopy sliding the loop back
+loops. The tempting shortcut is reading compactness as boundedness; the mistake is that boundedness is a metric accident while compactness is topological, and only compactness passes to continuous images. **2.** The straight-line homotopy sliding the loop back
 along itself: $(1 - s)\gamma(t)$ composes to the constant loop.
 **3.** $+2$ and $0$: winding numbers add under concatenation and
 reverse under traversal. **4.** The real line spiralling over the

@@ -186,7 +186,7 @@ Slot 1: doping turns silicon's band gap into an engineer's dial.
 **1.** Intrinsic ratio: $10^{10}/5\times10^{22} = 2\times10^{-13}$:
 two electrons per ten trillion atoms conduct intrinsically; doping
 to $10^{16}$ raises the conducting fraction to $2\times10^{-7}$,
-a millionfold lift from a millionfold dilution.
+a millionfold lift from a millionfold dilution. The tempting shortcut is treating doped semiconductors as simply better conductors; the mistake is that dopants set carrier type, and majority versus minority carriers is exactly what a junction exploits.
 **2.** n-type: donor electrons (phosphorus, five valence);
 p-type: acceptor holes (boron, three valence). The spare electron
 and the missing electron are the two currencies.

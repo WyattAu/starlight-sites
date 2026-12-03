@@ -187,7 +187,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 10^3\,\text{V}$; the electron's potential energy is $qV = -1.602
 \times10^{-19} \times 4500 \approx -7.2\times10^{-16}\,\text{J}$,
 negative because it is bound: it would *gain* kinetic energy falling
-inward. **2.** $U = -8.99\times10^9 (3\times10^{-6})(10^{-6})/0.04
+inward. The tempting shortcut is adding potentials as vectors; the mistake is that potential is a scalar, and the vector operation belongs to fields, so mixing the two double-counts signs. **2.** $U = -8.99\times10^9 (3\times10^{-6})(10^{-6})/0.04
 \approx -0.67\,\text{J}$; the charges attracted each other, so the
 field did the work and the pair released $0.67\,\text{J}$ (as
 kinetic energy, then heat) as they came together.

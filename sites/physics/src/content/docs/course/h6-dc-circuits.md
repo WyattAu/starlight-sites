@@ -201,7 +201,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 
 **1.** $R = 1.7\times10^{-8} \times 2.0/5\times10^{-7} = 0.068\,
 \Omega$; drop $V = IR = 0.68\,\text{V}$: real, and why long extension
-cords matter to power tools. **2.** $I = 1500/120 = 12.5\,\text{A}$,
+cords matter to power tools. The tempting shortcut is merging resistors before checking series versus parallel; the error is that topology decides, and combining across a junction erases the node the current actually splits at. **2.** $I = 1500/120 = 12.5\,\text{A}$,
 $R = V/I = 9.6\,\Omega$; at $90\,\text{V}$ (resistance unchanged):
 $P = 90^2/9.6 \approx 844\,\text{W}$, the $25\%$ voltage sag
 costing $44\%$ of the heat, the $V^2$ bite. **3.** Series

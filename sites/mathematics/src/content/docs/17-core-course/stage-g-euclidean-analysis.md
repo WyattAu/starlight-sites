@@ -155,8 +155,9 @@ every term by 1 while refusing to converge.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** For every $\varepsilon > 0$ there exists $N$ such that for
-all $k \geq N$: $|a_k - L| < \varepsilon$. **2.** The contract
+**1.** Past an index $N$ chosen after $\varepsilon$, every remaining term
+sits within $\varepsilon$ of $L$: formally $|a_k - L| < \varepsilon$
+for all $k \geq N$. The tempting shortcut is upgrading pointwise convergence to uniformity for free; the error is that the epsilon depends on the point unless a hypothesis forces it, and continuity of the limit is exactly what is at stake. **2.** The contract
 demands a *uniform threshold past which closeness never fails*;
 intermittent closeness satisfies no threshold. **3.** Given
 $\varepsilon$, take $N > 1/\varepsilon$: then $1/k < \varepsilon$

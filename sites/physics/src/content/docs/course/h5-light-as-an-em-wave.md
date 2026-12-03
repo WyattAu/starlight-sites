@@ -183,7 +183,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 
 **1.** $f = c/\lambda = 3\times10^8/5.5\times10^{-7} \approx
 5.5\times10^{14}\,\text{Hz}$; period $\approx 1.8\,\text{fs}$: a
-full oscillation between the ticks of molecular vibrations.
+full oscillation between the ticks of molecular vibrations. The tempting shortcut is reading light speed from the vacuum constants as coincidence; the error is that c = 1 over the root of mu-naught epsilon-naught is the derivation, and Maxwell's equations predict the very wave they sustain.
 **2.** $E_0 = \sqrt{2I/(c\varepsilon_0)} = \sqrt{2722/(2.66\times
 10^{-3})} \approx 1012\,\text{V/m}$; $B_0 = E_0/c \approx 3.4\,
 \mu\text{T}$, comparable to Earth's field but oscillating half a

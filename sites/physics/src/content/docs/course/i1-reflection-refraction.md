@@ -178,7 +178,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 
 **1.** Water: $v = 3\times10^8/1.33 \approx 2.26\times10^8\,
 \text{m/s}$; glass: $2.0\times10^8\,\text{m/s}$: a quarter to a
-third slower, which is the entire mechanism of bending.
+third slower, which is the entire mechanism of bending. The tempting shortcut is treating the ray as the whole story with no wave reasoning; the error is that Snell's laws descend from wavefront continuity, and total internal reflection is where the ray picture's index rule bites.
 **2.** $1\sin 40^\circ = 1.5\sin\theta_2$, so $\sin\theta_2 =
 0.643/1.5 = 0.428$ and $\theta_2 \approx 25.4^\circ$: bent toward
 the normal, as every air-to-glass ray is. **3.** $\theta_c =

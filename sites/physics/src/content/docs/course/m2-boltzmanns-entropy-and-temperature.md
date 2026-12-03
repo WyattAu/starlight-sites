@@ -180,7 +180,7 @@ Slot 5: the hotness ordering wraps through infinity; negative temperature dumps 
 
 **1.** For an ideal gas $S = Nk\ln(E^{3/2}) + \ldots$, so
 $1/T = \partial S/\partial E = 3Nk/2E$, giving $E = \tfrac{3}{2}
-NkT$: the kinetic identity derived from counting, not assumed.
+NkT$: the kinetic identity derived from counting, not assumed. The tempting shortcut is reading entropy as disorder; the mistake is that multiplicity is the definition, and 'disorder' collapses when microstates outnumber the intuitively messy ones.
 **2.** Both entropies change; the total rises when energy leaves
 the flatter slope for the steeper one: the direction chosen by
 which comparison makes $\delta S$ positive.

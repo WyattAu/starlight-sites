@@ -183,7 +183,7 @@ See the chapter's content for the mechanism behind each answer; the trap vocabul
 <div class="wn-spoiler-body">
 
 **1.** $77^\circ\text{F}$ ($25 \times 9/5 + 32$) and
-$298.15\,\text{K}$. **2.** $\Delta T = Q/(mc) = 20000/(0.25 \times
+$298.15\,\text{K}$. The tempting shortcut is equating temperature with heat; the error is that heat is energy in transit driven by temperature difference, and an object at higher temperature need not hold more thermal energy. **2.** $\Delta T = Q/(mc) = 20000/(0.25 \times
 900) \approx 89\,\text{K}$: aluminium heats fast for its price,
 which is why pans use it as a core under a stainless skin.
 **3.** $T_f = (200 \times 80 + 300 \times 20)/500 = 44^\circ\text{C}$,

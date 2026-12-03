@@ -348,7 +348,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** What does a canonical transformation preserve? **2.** The symplectic form: the pullback of omega under the transformation equals omega, which is stronger than preserving volume.
+**1.** What does a canonical transformation preserve? The tempting shortcut is treating canonical transformations as any invertible change of variables; the error is that only symplectic maps preserve the phase-space volume and Hamilton's form, which is the whole point. **2.** The symplectic form: the pullback of omega under the transformation equals omega, which is stronger than preserving volume.
 
 </div>
 </details>

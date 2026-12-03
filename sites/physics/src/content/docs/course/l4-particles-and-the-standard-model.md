@@ -188,7 +188,7 @@ Slot 5: the Higgs gives elementary particles their masses; the proton's 938 MeV 
 **1.** Generations one to three: (up, down), (charm, strange),
 (top, bottom) quarks; (electron, muon, tau) charged leptons with
 their three neutrinos: each generation repeats the same pattern at
-higher mass, and the repetition's reason is an open question.
+higher mass, and the repetition's reason is an open question. The tempting shortcut is reading the particle zoo as arbitrary; the error is that the quark model's quantum numbers compress the zoo into multiplets, and the patterns predicted the discoveries.
 **2.** Proton: $2/3 + 2/3 - 1/3 = +1\,e$; neutron: $2/3 - 1/3 -
 1/3 = 0$: the charges were *chosen* to make the observed particles,
 the theory's first credit line.

@@ -212,7 +212,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 <div class="wn-spoiler-body">
 
 **1.** $\omega = \sqrt{50/0.20} = 15.8\,\text{rad/s}$;
-$T = 2\pi/\omega \approx 0.40\,\text{s}$; $f \approx 2.5\,\text{Hz}$.
+$T = 2\pi/\omega \approx 0.40\,\text{s}$; $f \approx 2.5\,\text{Hz}$. The tempting shortcut is reading SHM from any periodic motion; the error is that SHM requires a restoring force proportional to displacement, and pendulums only obey it in the small-angle limit.
 **2.** $E = \tfrac{1}{2}kA^2 = \tfrac{1}{2}(50)(0.01) = 0.25\,\text{J}$;
 $v_\text{max} = A\omega = 0.10 \times 15.8 \approx 1.6\,\text{m/s}$.
 **3.** $\ddot\theta + (g/L)\theta = 0$ matches the harmonic equation

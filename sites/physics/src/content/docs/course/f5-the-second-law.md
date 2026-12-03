@@ -183,7 +183,7 @@ See the chapter's content for the mechanism behind each answer; the trap vocabul
 
 **1.** $\Delta S = mL/T = 334000/273.15 \approx 1223\,\text{J/K}$;
 exact because the phase change is isothermal, so the integral's
-$1/T$ is constant: the cleanest case in the chapter.
+$1/T$ is constant: the cleanest case in the chapter. The tempting shortcut is reconciling a heat engine's waste heat as an engineering flaw; the error is that the Kelvin statement forbids full conversion, and entropy bookkeeping makes complete conversion impossible, not merely hard.
 **2.** Water: $\Delta S = mc\ln(T_2/T_1) = 0.30 \times 4186 \times
 \ln(298/368) = 1256 \times (-0.2113) \approx -265\,\text{J/K}$. Room:
 the same energy enters at $298\,\text{K}$: $Q/T = 0.30 \times 4186

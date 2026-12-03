@@ -186,7 +186,30 @@ this one remark. $\blacksquare$
 4. (M) What is the derivative of the product $gh$ at $a$?
 5. (M) Which functions were proved smooth with no calculus input?
 
-*Answers:* **1.** The unique linear $L$ with $\|f(a+h) - f(a) - Lh\| = o(\|h\|)$. **2.** Yes, when the derivative exists: the entries are the partials (Proposition 1.1). **3.** No: the Caution's counterexample has every directional derivative and no derivative. **4.** $h(a)\, g'(a) + g(a)\, h'(a)$ (Proposition 1.2). **5.** Polynomials and rational functions on their domains (Corollary 1.3).
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: partials probe coordinate directions only; differentiability
+controls the limit along every path, so hunt for a two-path
+counterexample.
+
+Slot 5: the algebraic derivative makes smoothness a closure property;
+sums and products of polynomials never leave the class, no limits
+needed.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The unique linear $L$ with $\|f(a+h) - f(a) - Lh\| = o(\|h\|)$. The tempting shortcut is reading charts as global coordinates; the error is assuming a single atlas member covers the manifold, which fails the moment the topology demands nontrivial transitions. **2.** Yes, when the derivative exists: the entries are the partials (Proposition 1.1). **3.** No: the Caution's counterexample has every directional derivative and no derivative. **4.** $h(a)\, g'(a) + g(a)\, h'(a)$ (Proposition 1.2): the product rule
+lives in the algebra's derivation, independent of coordinates. **5.** Polynomials and rational functions on their domains (Corollary 1.3).
+
+</div>
+</details>
 
 
 The trap is assuming the naive reading suffices. The fallacy is reading the result as a fact about the system rather than a fact about the model's domain: the naive answer dies at the boundary.
@@ -268,7 +291,14 @@ charts cover $W$. $\blacksquare$
 4. Is an open subset of a manifold a manifold?
 5. Why is $\mathbb{R}^n$ second countable?
 
-*Answers:* **1.** Hausdorff; second countable; locally Euclidean of dimension $n$. **2.** A base is opens whose unions give all opens; second countable means a countable base. **3.** It is not Hausdorff: the two origins cannot be separated. **4.** Yes, with the restricted charts (Proposition 2.2). **5.** Balls with rational centres and rational radii (Proposition 2.1).
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Hausdorff; second countable; locally Euclidean of dimension $n$. **2.** A base is opens whose unions give all opens; second countable means a countable base. **3.** It is not Hausdorff: the two origins cannot be separated. **4.** Yes, with the restricted charts (Proposition 2.2). **5.** Balls with rational centres and rational radii (Proposition 2.1).
+
+</div>
+</details>
 
 The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
@@ -406,7 +436,14 @@ the smooth structure adds no topology.
 4. Is smooth compatibility transitive among arbitrary charts?
 5. What repairs transitivity, and how does Theorem 3.2 use it?
 
-*Answers:* **1.** A homeomorphism onto an open subset of $\mathbb{R}^n$; an atlas is charts covering $M$. **2.** $\psi \circ \varphi^{-1}$ on $\varphi(U \cap V)$. **3.** Both transition directions are smooth. **4.** No: the $\theta(t) = t + \frac{1}{4}|t-1|^3$ counterexample is compatible with $\psi$ but not with $\varphi$. **5.** Compatibility through a common covering atlas, applied locally (Proposition 3.1); that is what makes $\operatorname{Max}(\mathcal{A})$ consistent and unique (Theorem 3.2).
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** A homeomorphism onto an open subset of $\mathbb{R}^n$; an atlas is charts covering $M$. **2.** $\psi \circ \varphi^{-1}$ on $\varphi(U \cap V)$. **3.** Both transition directions are smooth. **4.** No: the $\theta(t) = t + \frac{1}{4}|t-1|^3$ counterexample is compatible with $\psi$ but not with $\varphi$. **5.** Compatibility through a common covering atlas, applied locally (Proposition 3.1); that is what makes $\operatorname{Max}(\mathcal{A})$ consistent and unique (Theorem 3.2).
+
+</div>
+</details>
 
 :::
 ## 4. Examples
@@ -518,7 +555,14 @@ $\blacksquare$
 4. Why is $M \times N$ a manifold, and of what dimension?
 5. What did the sphere construction not need?
 
-*Answers:* **1.** $\psi_N(y) = (2y/(\|y\|^2+1),\ (\|y\|^2-1)/(\|y\|^2+1))$. **2.** $y \mapsto y/\|y\|^2$ on $\mathbb{R}^n \setminus \{0\}$. **3.** It is a subspace of $\mathbb{R}^{n+1}$ (Proposition 2.1). **4.** Product charts form a smooth atlas (Theorem 4.1); dimension $m + n$. **5.** No trigonometry: only rational functions and algebra.
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\psi_N(y) = (2y/(\|y\|^2+1),\ (\|y\|^2-1)/(\|y\|^2+1))$. **2.** $y \mapsto y/\|y\|^2$ on $\mathbb{R}^n \setminus \{0\}$. **3.** It is a subspace of $\mathbb{R}^{n+1}$ (Proposition 2.1). **4.** Product charts form a smooth atlas (Theorem 4.1); dimension $m + n$. **5.** No trigonometry: only rational functions and algebra.
+
+</div>
+</details>
 
 :::
 ## 5. Smooth Maps Between Manifolds
@@ -649,7 +693,14 @@ rank–nullity make the dimension unforgeable.
 4. What is a diffeomorphism?
 5. Why is dimension a diffeomorphism invariant?
 
-*Answers:* **1.** Some chart at $p$ carries inside a chart at $f(p)$ with a smooth chart representation. **2.** Two lines: factor $f$ as $\psi^{-1}$ after representation after $\varphi$ on the chart domain (Proposition 5.1). **3.** Continuity lets domains shrink; transitions are smooth; the chain rule finishes (Proposition 5.2). **4.** A smooth bijection with smooth inverse. **5.** The chain rule gives $BA = I_n$ and $AB = I_m$; rank–nullity forces $n = m$ (Theorem 5.4).
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Some chart at $p$ carries inside a chart at $f(p)$ with a smooth chart representation. **2.** Two lines: factor $f$ as $\psi^{-1}$ after representation after $\varphi$ on the chart domain (Proposition 5.1). **3.** Continuity lets domains shrink; transitions are smooth; the chain rule finishes (Proposition 5.2). **4.** A smooth bijection with smooth inverse. **5.** The chain rule gives $BA = I_n$ and $AB = I_m$; rank–nullity forces $n = m$ (Theorem 5.4).
+
+</div>
+</details>
 
 :::
 ## 6. Problems

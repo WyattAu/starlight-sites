@@ -191,7 +191,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 **1.** $n = PV/RT = 101325 \times 0.002/(8.314 \times 293) \approx
 0.083\,\text{mol}$, carrying $0.083 \times 6.022\times10^{23} \approx
 5.0\times10^{22}$ molecules: a few tens of thousand trillion trillion,
-the reason gas mechanics needs statistics. **2.** $P_2 = 100 \times
+the reason gas mechanics needs statistics. The tempting shortcut is applying PV = nRT at high density; the mistake is that the ideal law neglects molecular volume and attraction, and both corrections are exactly what liquefaction needs. **2.** $P_2 = 100 \times
 500/200 = 250\,\text{kPa}$; reversible work $W = \int P\,dV = nRT
 \ln(V_2/V_1) = 50 \times \ln(0.4) \approx -46\,\text{J}$ from the
 gas's side (you do $+46\,\text{J}$ on it).

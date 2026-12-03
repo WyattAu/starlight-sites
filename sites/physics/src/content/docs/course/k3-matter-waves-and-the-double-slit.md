@@ -190,7 +190,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 **1.** $\lambda = 6.626\times10^{-34}/\sqrt{2 \times 9.11\times
 10^{-31} \times 8\times10^{-18}} \approx 1.7\,\text{Å}$, right at
 atomic spacings: hundred-volt electrons are atom-scale rulers,
-which is why low-energy electron diffraction probes surfaces.
+which is why low-energy electron diffraction probes surfaces. The tempting shortcut is asking which slit the particle took and keeping the fringes; the error is that which-path information destroys the superposition, and the fringe disappearance is the measurement's cost.
 **2.** $p = \sqrt{2mK}$ scales as $\sqrt{m}$, so the proton's
 $\lambda$ is $\sqrt{1836}$ times shorter, about $0.04\,\text{Å}$:
 electrons give longer wavelengths per volt, better diffraction per

@@ -306,7 +306,7 @@ See the chapter's content for the mechanism behind each answer; the trap vocabul
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Why is rotation about the largest or smallest principal axis stable, but the middle axis unstable? **2.** Linearising Euler's equations about pure spin shows the wobble growth rate has opposite signs for the two factors about the end axes (oscillation) and the same sign about the middle axis (exponential growth): the Dzhanibekov flip.
+**1.** Why is rotation about the largest or smallest principal axis stable, but the middle axis unstable? The tempting shortcut is treating angular momentum as always parallel to angular velocity; the error is that only principal-axis components align, which is precisely why free tops wobble. **2.** Linearising Euler's equations about pure spin shows the wobble growth rate has opposite signs for the two factors about the end axes (oscillation) and the same sign about the middle axis (exponential growth): the Dzhanibekov flip.
 
 </div>
 </details>

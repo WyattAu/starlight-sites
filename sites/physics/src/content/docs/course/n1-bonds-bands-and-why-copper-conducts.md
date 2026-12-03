@@ -176,7 +176,7 @@ Slot 1: bands come from splitting atomic levels as atoms crowd together.
 
 **1.** Ionic (NaCl), covalent (diamond, silicon), metallic (copper),
 with van der Waals as the fourth, weakest family (graphite layers,
-M5's liquid crystals).
+M5's liquid crystals). The tempting shortcut is reading conduction from atom count; the error is that band structure, not electron number alone, decides, and a half-filled band is what makes copper a conductor.
 **2.** One $4s$ level per atom gives $10^{23}$ levels, $2\times
 10^{23}$ electron slots; copper contributes one conduction electron
 per atom: $10^{23}$ electrons in $2\times10^{23}$ slots, a half-

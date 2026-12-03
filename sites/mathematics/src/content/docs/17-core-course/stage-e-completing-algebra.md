@@ -130,13 +130,35 @@ product has degree $m + n$. $\blacksquare$
 8. (H) Why does the zero polynomial have *no degree* rather than degree
    $0$, given the leading-coefficient definition?
 
-*Answers:* **1.** $(3, 0, 5)$ and $(0, 1)$. **2.**
+<details class="wn-spoiler">
+<summary>Nudges (slots 7 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 7: multiply term by term and collect by total degree; the
+coefficient pattern is convolution, and commutativity of
+multiplication is the mirror identity.
+
+Slot 8: compare $0$ with $x \cdot 0$ as polynomials; the degree
+axioms must exclude the zero polynomial or additivity of degree
+breaks.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $(3, 0, 5)$ and $(0, 1)$. The tempting shortcut is applying a theorem proven for fields to an arbitrary ring; the error is that inverses are exactly what rings lack, so every division step needs a re-proof or a hypothesis. **2.**
 $\sum_{i+j=1} a_i b_j = a_0 b_1 + a_1 b_0 = 1 \times 4 + 2 \times 3 =
-10$. **3.** On $\mathbb{Z}/2$ they define the same function but have
-different degrees: identity is syntactic (coefficients), not
-behavioural. **4.** $\deg(f \times g) = \deg f + \deg g$, consuming no
+10$. **3.** Over $\mathbb{Z}/2$ the two agree as functions yet carry unequal
+degrees: degree belongs to the coefficient syntax, never to the
+value table. **4.** $\deg(f \times g) = \deg f + \deg g$, consuming no
 zero divisors. **5.** Coefficient of $x^0$: $3$; of $x^1$: $4 + 6 =
 10$; of $x^2$: $8$. So $(3, 10, 8)$: check by expanding $(1 + 2x)(3 + 4x) = 3 + 10x + 8x^2$.
+
+</div>
+</details>
 
 ## 2. The Complex Numbers: Pairs with a Forced Rule
 
@@ -226,17 +248,25 @@ nonnegative, Stage D), so $z = 0$. $\blacksquare$
 12. (M) Why does $a^2 + b^2 = 0$ over $\mathbb{R}$ force $a = b = 0$,
     and where was this fact proved?
 
-*Answers:* **1.** $(2 \times 1 - 3 \times (-1), 2 \times (-1) + 3
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $(2 \times 1 - 3 \times (-1), 2 \times (-1) + 3
 \times 1) = (5, 1)$. **2.** $(0, 1) \times (0, 1) = (0 - 1, 0 + 0) =
-(-1, 0)$. **3.** Inverse $= \left(\frac{3}{25}, \frac{-4}{25}\right)$;
+(-1, 0)$: the forced rule reproduces $i^2 = -1$. **3.** Inverse $= \left(\frac{3}{25}, \frac{-4}{25}\right)$;
 product $= \left(\frac{9 + 16}{25}, \frac{12 - 12}{25}\right) = (1,
 0)$. **4.** Zero divisors: cancellation (Problem-style moves
 throughout Stage B and C) fails. **5.** $(2, 3)$ and the product is
 $(4 + 9, 0) = (13, 0)$: the modulus squared as a real. **6.**
-Componentwise addition commutes componentwise. **7.** Stage D's
+Componentwise addition commutes because each coordinate is added
+independently inside $\mathbb{R}$, where commutativity already lives. **7.** Stage D's
 square-root theorem: every positive real has a square root, so the
 $\sqrt{a^2 + b^2}$ exists and is unique. **8.** The square-root
 theorem (Section 2 of Stage D): the crisis resolved.
+
+</div>
+</details>
 
 ## 3. The Fundamental Theorem of Algebra: Declared
 
@@ -320,7 +350,11 @@ builds exactly enough rigidity to run this.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-*Answers:* **1.** Root form: every nonconstant $f$ over $\mathbb{C}$
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Root form: every nonconstant $f$ over $\mathbb{C}$
 has some $z$ with $f(z) = 0$; factor form: $f$ factors completely
 into linear factors. **2.** Exactly $n$, counted with multiplicity.
 **3.** Conjugation maps roots of real-coefficient polynomials to
@@ -332,6 +366,9 @@ splits. **7.** A whole, bounded function is constant (Liouville's
 consequence). **8.** The ledger bans silent assumptions: an undeclared
 use of an unproved theorem is exactly the failure mode the two-ledger
 design exists to prevent.
+
+</div>
+</details>
 
 The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::

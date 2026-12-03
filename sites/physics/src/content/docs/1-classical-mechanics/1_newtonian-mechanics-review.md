@@ -524,7 +524,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 
 **1.** Inertia: rest or uniform motion without net force; $\mathbf{F}
 = \dot{\mathbf{p}}$ (or $m\mathbf{a}$ for constant mass); equal and
-opposite reaction. The momentum form survives variable mass.
+opposite reaction. The momentum form survives variable mass. The tempting shortcut is applying F = ma along the trajectory with forces evaluated after the fact; the error is that the equation is second order in time, so initial conditions, not force guesses, select the motion.
 **2.** Radial ($-v^2/r$ toward the centre) and transverse terms:
 circular motion produces the centripetal term. **3.** Sliding
 begins when the gravity component along the incline,

@@ -198,10 +198,10 @@ Slot 1: the constructive move is exhibiting the object, not describing it.
 <div class="wn-spoiler-body">
 
 **1.** Identical columns in all four rows (De Morgan's
-law, by enumeration). **2.** None: $P \to Q$ is false exactly in row
-(T, F). **3.** T/F exclusivity and double-negation licensing;
-recorded in the course map's axiom table. **4.** Eight: every
-assignment of T/F to the three propositions. **5.** Rows 2 to 4 have
+law, by enumeration). The tempting shortcut is checking a truth table on one representative row; the mistake is that a single satisfying assignment proves nothing, so validity demands every row, not a favourite. **2.** None beyond that single row: $P \to Q$ fails in exactly one
+assignment, (T, F), where a true antecedent meets a false consequent. **3.** T/F exclusivity and double-negation licensing;
+recorded in the course map's axiom table. **4.** Eight: one row per assignment of T/F across the three
+propositions, and $2^3 = 8$ exhausts the possibilities. **5.** Rows 2 to 4 have
 $P$ false, so $P \to Q$ is true in them, whatever $Q$; in row 1, $Q$
 is true. **6.** The negation of $P \to Q$ is T only in row (T, F),
 which is exactly where $P \land \neg Q$ is T. **7.** Axiom,

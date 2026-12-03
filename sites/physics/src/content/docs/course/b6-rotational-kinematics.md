@@ -182,7 +182,7 @@ See the chapter's content for the mechanism behind each answer; the trap vocabul
 
 **1.** $120 \times 2\pi/60 \approx 12.6\,\text{rad/s}$. Radians
 are native because $\theta$ in radians makes $v = \omega r$ exact:
-the arc is radius times angle, by definition of radian. **2.**
+the arc is radius times angle, by definition of radian. The tempting shortcut is applying v = omega r about any point; the error is that the relation is about the centre or the instant centre, and picking the wrong reference point mixes translation with rotation. **2.**
 $t = 30/6 = 5\,\text{s}$; $\theta = \tfrac{1}{2} \times 6 \times
 25 = 75\,\text{rad}$, about twelve revolutions. **3.** $\omega =
 33 \times 2\pi/60 \approx 3.46\,\text{rad/s}$; $v = \omega r

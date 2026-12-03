@@ -129,7 +129,7 @@ Slot 5: enlarging the field finds complex eigenvalues for R, but S's problem is 
 <div class="wn-spoiler-body">
 
 **1.** $x^2 + 1$ (trace $0$, determinant $1$); its roots $\pm i$ are
-nonreal, so no real eigenvalue. **2.** $S^2(x, y, z) = S(0, x, y) =
+nonreal, so no real eigenvalue. The tempting shortcut is diagonalising as far as possible and stopping; the error is that a defective matrix has no eigenbasis, and the Jordan chain length is data the characteristic polynomial does not reveal. **2.** $S^2(x, y, z) = S(0, x, y) =
 (0, 0, x)$, and $S^3(x, y, z) = (0, 0, 0)$: the triple feeds down one
 slot per application. **3.** A diagonalisable operator with sole
 eigenvalue $\lambda$ is conjugate to $\lambda I$, which *is*

@@ -301,13 +301,16 @@ exactly the statement that no infinite descent from $0$ exists.
 **1.** Zero exists; successors exist; zero is no one's
 successor; successors are distinct for distinct inputs; induction.
 Game: the start is never revisited, and next-moves never collide.
-**2.** Base $P(0)$; hypothesis $P(n)$; step $P(n) \to P(S(n))$.
+**2.** Base $P(0)$ seeds the chain; the hypothesis $P(n)$ is assumed for
+the induction; the step $P(n) \to P(S(n))$ extends it to every
+successor.
 **3.** The mistake is the empty overlap: the step is true for herds
 of at least two horses (their overlap is nonempty) and false for the
 step from one horse to two, which is where the universal claim dies. **4.** Property "$n =
 0$ or $n = S(k)$"; $P(0)$ trivial; $P(n) \to P(S(n))$ by the second
-branch; induction. **5.** Every nonempty set of counting numbers has
-a least element. **6.** Supposition: for every $n$, if $P$ holds of
+branch; induction. **5.** Well-ordering: any nonempty collection of counting numbers
+contains a smallest member, which is why infinite-descent arguments
+must terminate. **6.** Supposition: for every $n$, if $P$ holds of
 every $k < n$, then $P$ holds of $n$. No base case is needed: at
 $n = 0$ the bundle of smaller numbers is empty, so the supposition
 itself delivers $P(0)$.

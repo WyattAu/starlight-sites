@@ -198,7 +198,7 @@ See the chapter's content for the mechanism behind each answer; the trap vocabul
 **1.** Random error scatters with varying sign and shrinks as
 $1/\sqrt{N}$ under repetition; systematic error shifts every reading
 identically and is immune to repetition, hunted by calibration and
-independent methods. **2.** $L = 21.6 \pm 0.05\,\text{cm}$: reading
+independent methods. The tempting shortcut is averaging the two extreme readings and reporting the mean alone; the mistake is that the spread is data too, and an unquoted uncertainty makes the measurement unusable. **2.** $L = 21.6 \pm 0.05\,\text{cm}$: reading
 to the millimetre means the endpoints of the object were each judged to
 about half a division, and the final digit claims millimetre knowledge,
 nothing finer. **3.** $f = 12.0$ with relative uncertainty

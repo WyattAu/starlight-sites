@@ -181,7 +181,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 **1.** Fixed temperature (contact with a reservoir), fluctuating
 energy; M1's microcanonical counting fixed energy instead, and the
 canonical trades exact energy for a temperature: the experimental
-norm.
+norm. The tempting shortcut is summing energies without degeneracies; the error is that each distinct state contributes, and missing degeneracy undercounts every thermodynamic quantity downstream.
 **2.** $Z = 1 + e^{-2} + e^{-4} \approx 1.1547$; ground
 probability $1/Z \approx 86.6\%$: the ladder's bottom floor takes
 the crowd, as Boltzmann's exponential demands.

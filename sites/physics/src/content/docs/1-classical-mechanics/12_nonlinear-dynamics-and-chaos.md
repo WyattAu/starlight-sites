@@ -287,7 +287,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Define the Lyapunov exponent, and its meaning for prediction. **2.** The exponential rate lambda at which nearby trajectories separate; positive lambda means any finite-precision prediction dies after the Lyapunov time.
+**1.** Define the Lyapunov exponent, and its meaning for prediction. The tempting shortcut is reading sensitive dependence as numerical error; the mistake is that the Lyapunov exponent is a property of the flow, so refining the integrator cannot remove the divergence. **2.** The exponential rate lambda at which nearby trajectories separate; positive lambda means any finite-precision prediction dies after the Lyapunov time.
 
 </div>
 </details>

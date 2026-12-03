@@ -133,7 +133,7 @@ Slot 1: probability at the research level is measure theory with interpretation.
 
 **1.** Increasing sigma-algebras; $X_t$ measurable in its own
 information; $\mathbb{E}[X_t \mid \mathcal{F}_s] = X_s$ for $s
-\leq t$. **2.** $\mathbb{E}[X_t - X_{t-1} \mid \mathcal{F}_{t-1}]
+\leq t$. The tempting shortcut is exchanging limit and expectation without a hypothesis; the error is that dominated convergence needs its dominating function, and the example where it fails is the point of the exercise. **2.** $\mathbb{E}[X_t - X_{t-1} \mid \mathcal{F}_{t-1}]
 = \mathbb{E}[X_t \mid \mathcal{F}_{t-1}] - X_{t-1} = 0$: the
 definition with $s = t-1$. **3.** A stopping time: decidable from
 the past ("the first time the fortune reaches $100$"); not one:

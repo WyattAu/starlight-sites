@@ -184,14 +184,18 @@ Slot 1: algebra's expansion is where arithmetic's patterns become structural.
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
-1. $(a, b) \sim (c, d)$ when $a + d = c + b$; $\mathbb{Z}$ is the set of equivalence classes.
-2. Equality of the classes forces $n = m$ by the base line of addition.
-3. $[(8, 9)]$, which behaves as $-1$: it is $-[(1, 0)]$.
-4. Equivalence relations and their quotient set (the partition correspondence).
-5. The class $[(b, a)]$; adding gives $[(a + b, b + a)] = 0_{\mathbb{Z}}$.
-6. $2 + 10 = 12 = 7 + 5$: equal classes, both meaning $3$.
-7. The recognition rule demands $a + (b + k) = (a + k) + b$, true by commutativity of addition on $\mathbb{N}$.
-8. $[(3 \times 2 + 7 \times 4, 3 \times 4 + 7 \times 2)] = [(34, 26)]$, which is the class of $(8, 0)$: the integer $8$ (check: $34 + 0 = 8 + 26$).
+
+**1.** $(a, b) \sim (c, d)$ when $a + d = c + b$; $\mathbb{Z}$ is the set of equivalence classes. The tempting shortcut is treating the new number line as the rationals with extras; the error is that completeness is a property of the ordering's cuts, not of how the elements are named.
+**2.** Equality of the classes forces $n = m$ by the base line of addition.
+**3.** $[(8, 9)]$, which behaves as $-1$: adding it to $[(1, 0)]$ gives
+the zero class by the recognition rule.
+**4.** Equivalence relations and their quotient set (the partition correspondence).
+**5.** The class $[(b, a)]$; adding gives $[(a + b, b + a)] = 0_{\mathbb{Z}}$.
+**6.** $2 + 10 = 12 = 7 + 5$: the recognition rule $a + d = c + b$
+holds, so both pairs name the same integer.
+**7.** The recognition rule demands $a + (b + k) = (a + k) + b$, true by commutativity of addition on $\mathbb{N}$.
+**8.** $[(3 \times 2 + 7 \times 4, 3 \times 4 + 7 \times 2)] = [(34, 26)]$, which is the class of $(8, 0)$: the integer $8$ (check: $34 + 0 = 8 + 26$).
+
 </div>
 </details>
 
@@ -318,14 +322,16 @@ built to prevent.
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
-1. $(p, q) \sim (p', q')$ when $p \times q' = p' \times q$, on pairs with $q \neq 0_{\mathbb{Z}}$.
-2. Stage 1's distributivity and commutativity on $\mathbb{Z}$ (Stage B's laws, lifted).
-3. $[(5, 3)]$; and $[(3, 5)] \times [(5, 3)] = [(15, 15)] = 1_{\mathbb{Q}}$.
-4. Between any two distinct rationals lies a third; it does not claim every point of the line is rational.
-5. The inverse definition divides by $q$; $q = 0_{\mathbb{Z}}$ has no inverse and encodes no fraction.
-6. $2 \times 6 = 12 = 3 \times 4$: yes, the same class, both meaning $1/2$.
-7. $[(1 \times 3 + 1 \times 2, 2 \times 3)] = [(5, 6)]$; between $[(5, 6)]$ and $[(1, 1)]$ lies $[(11, 12)]$.
-8. $(0, 0) \sim (p, q)$ for every legal pair, since $0 \times q = p \times 0$ always: every class would collapse into one, and $\mathbb{Q}$ would be a single object instead of a number system.
+
+**1.** $(p, q) \sim (p', q')$ when $p \times q' = p' \times q$, on pairs with $q \neq 0_{\mathbb{Z}}$.
+**2.** Stage 1's distributivity and commutativity on $\mathbb{Z}$ (Stage B's laws, lifted).
+**3.** $[(5, 3)]$; and $[(3, 5)] \times [(5, 3)] = [(15, 15)] = 1_{\mathbb{Q}}$.
+**4.** Between any two distinct rationals lies a third; it does not claim every point of the line is rational.
+**5.** The inverse definition divides by $q$; $q = 0_{\mathbb{Z}}$ has no inverse and encodes no fraction.
+**6.** $2 \times 6 = 12 = 3 \times 4$: yes, the same class, both meaning $1/2$.
+**7.** $[(1 \times 3 + 1 \times 2, 2 \times 3)] = [(5, 6)]$; between $[(5, 6)]$ and $[(1, 1)]$ lies $[(11, 12)]$.
+**8.** $(0, 0) \sim (p, q)$ for every legal pair, since $0 \times q = p \times 0$ always: every class would collapse into one, and $\mathbb{Q}$ would be a single object instead of a number system.
+
 </div>
 </details>
 
@@ -410,14 +416,16 @@ shape proved Stage B's division theorem; here it does historic work.
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
-1. An odd times an odd is odd (so $p \times p$ even forces $p$ even); and then $p$ even makes $q \times q$ even, so $q$ even.
-2. The lowest-terms hypothesis (no common factor) is contradicted by both $p$ and $q$ being even.
-3. It uses only Stage B's arithmetic, order, and well-ordering descent.
-4. It has no rational solution.
-5. The rational line has holes (the diagonal's length is missing); a completed line must contain that length. Its construction is Stage D. (Forward-honesty marker: Stage D is future content; this theorem stands on its own.)
-6. $p \times p = 4 \times q \times q$ forces $p$ even; write $p = 2 \times h$ and substitute: $4 \times h \times h = 4 \times q \times q$, so $h \times h = q \times q$. No contradiction: the descent stalls because $4$ is itself a square, so both factors of $2$ on the right are used up at once. Correct, since $x = 2$ solves the equation.
-7. $p \times p = 6 \times q \times q$ forces $p$ even (an odd square is odd) and $3 \mid p \times p$, so $3 \mid p$ by Euclid's lemma; write $p = 2 \times h$: then $2 \times h \times h = 3 \times q \times q$, so $2 \mid 3 \times q \times q$, and since $2 \nmid 3$, Euclid's lemma gives $2 \mid q$, so $q$ even. Both even contradicts lowest terms.
-8. The hypotenuse $d$ satisfies $d \times d = 1 \times 1 + 1 \times 1 = 2$ (the geometric fact motivating this section's algebra); if $d = p/q$ then $p \times p = 2 \times q \times q$, the crisis equation, and this section's theorem kills it.
+
+**1.** An odd times an odd is odd (so $p \times p$ even forces $p$ even); and then $p$ even makes $q \times q$ even, so $q$ even.
+**2.** The lowest-terms hypothesis (no common factor) is contradicted by both $p$ and $q$ being even.
+**3.** It uses only Stage B's arithmetic, order, and well-ordering descent.
+**4.** It has no rational solution.
+**5.** The rational line has holes (the diagonal's length is missing); a completed line must contain that length. Its construction is Stage D. (Forward-honesty marker: Stage D is future content; this theorem stands on its own.)
+**6.** $p \times p = 4 \times q \times q$ forces $p$ even; write $p = 2 \times h$ and substitute: $4 \times h \times h = 4 \times q \times q$, so $h \times h = q \times q$. No contradiction: the descent stalls because $4$ is itself a square, so both factors of $2$ on the right are used up at once. Correct, since $x = 2$ solves the equation.
+**7.** $p \times p = 6 \times q \times q$ forces $p$ even (an odd square is odd) and $3 \mid p \times p$, so $3 \mid p$ by Euclid's lemma; write $p = 2 \times h$: then $2 \times h \times h = 3 \times q \times q$, so $2 \mid 3 \times q \times q$, and since $2 \nmid 3$, Euclid's lemma gives $2 \mid q$, so $q$ even. Both even contradicts lowest terms.
+**8.** The hypotenuse $d$ satisfies $d \times d = 1 \times 1 + 1 \times 1 = 2$ (the geometric fact motivating this section's algebra); if $d = p/q$ then $p \times p = 2 \times q \times q$, the crisis equation, and this section's theorem kills it.
+
 </div>
 </details>
 
@@ -524,14 +532,16 @@ number, so the match propagates to the end.
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
-1. Each remainder is strictly smaller than the previous, and strictly decreasing counting numbers cannot descend forever (well-ordering).
-2. There exist integers $u, v$ with $a \times u + b \times v = \gcd(a, b)$.
-3. A prime dividing a product divides a factor; it consumes Bezout's identity.
-4. The existence induction is strong induction, justified by well-ordering's least-counterexample reading.
-5. $12$ is always two $2$s and one $3$: same primes, same multiplicities, any order.
-6. $48 = 2 \times 18 + 12$, $18 = 1 \times 12 + 6$, $12 = 2 \times 6 + 0$: the gcd is $6$; back-substitution gives $6 = 18 - 12 = 3 \times 18 - 48$, so $u = -1$, $v = 3$.
-7. Only $1$ or $p$: a common divisor of $p$ and $a$ divides the prime $p$, whose only divisors are $1$ and $p$.
-8. It does not: uniqueness means same primes with same multiplicities, in any order. Both factorisations carry two $2$s, one $3$, one $5$.
+
+**1.** Each remainder is strictly smaller than the previous, and strictly decreasing counting numbers cannot descend forever (well-ordering).
+**2.** There exist integers $u, v$ with $a \times u + b \times v = \gcd(a, b)$.
+**3.** A prime dividing a product divides a factor; it consumes Bezout's identity.
+**4.** The existence induction is strong induction, justified by well-ordering's least-counterexample reading.
+**5.** $12$ is always two $2$s and one $3$: same primes, same multiplicities, any order.
+**6.** $48 = 2 \times 18 + 12$, $18 = 1 \times 12 + 6$, $12 = 2 \times 6 + 0$: the gcd is $6$; back-substitution gives $6 = 18 - 12 = 3 \times 18 - 48$, so $u = -1$, $v = 3$.
+**7.** Only $1$ or $p$: a common divisor of $p$ and $a$ divides the prime $p$, whose only divisors are $1$ and $p$.
+**8.** It does not: uniqueness means same primes with same multiplicities, in any order. Both factorisations carry two $2$s, one $3$, one $5$.
+
 </div>
 </details>
 
@@ -659,14 +669,16 @@ contents, and these two are the first pair of contrasting specimens.
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
-1. $6 = 2 \times 3$ is composite, so $[2]$ and $[3]$ are nonzero non-units with $[2] \times [3] = [0]$: cancellation fails exactly when nonzero zero-divisors exist.
-2. Prime: every nonzero class is a unit; composite: at least one nonzero class is not.
-3. The binomial law and Euclid's lemma (via Bezout).
-4. $2^4 = 16 = 3 \times 5 + 1$, so $2^4 \equiv 1 = 2^{5 \ominus 1}$: matches Fermat.
-5. Exactly $n$ classes, represented by $0, 1, \dots, n \ominus 1$.
-6. $2^{6} = 64 = 9 \times 7 + 1$, so $2^{6} \equiv 1 = 2^{7 \ominus 1}$: exactly Fermat's claim when $p \nmid a$.
-7. Bezout on $(7, 3)$: $7 = 2 \times 3 + 1$, so $3 \times (-2) + 7 \times 1 = 1$; reduce mod $7$: $[3] \times [-2] = [1]$, and $[-2] = [5]$, so $[3]^{-1} = [5]$ (check: $3 \times 5 = 15 = 2 \times 7 + 1$).
-8. Units: $[1]$ and $[5]$ ($5 \times 5 = 25 = 4 \times 6 + 1$). Nonzero non-units: $[2], [3], [4]$, since $[2] \times [3] = [0]$ and $[4] \times [3] = [0]$: the zero-divisors pair up exactly as the factor pairs of $6$.
+
+**1.** $6 = 2 \times 3$ is composite, so $[2]$ and $[3]$ are nonzero non-units with $[2] \times [3] = [0]$: cancellation fails exactly when nonzero zero-divisors exist.
+**2.** Prime: every nonzero class is a unit; composite: at least one nonzero class is not.
+**3.** The binomial law and Euclid's lemma (via Bezout).
+**4.** $2^4 = 16 = 3 \times 5 + 1$, so $2^4 \equiv 1 = 2^{5 \ominus 1}$: matches Fermat.
+**5.** Exactly $n$ classes, represented by $0, 1, \dots, n \ominus 1$.
+**6.** $2^{6} = 64 = 9 \times 7 + 1$, so $2^{6} \equiv 1 = 2^{7 \ominus 1}$: exactly Fermat's claim when $p \nmid a$.
+**7.** Bezout on $(7, 3)$: $7 = 2 \times 3 + 1$, so $3 \times (-2) + 7 \times 1 = 1$; reduce mod $7$: $[3] \times [-2] = [1]$, and $[-2] = [5]$, so $[3]^{-1} = [5]$ (check: $3 \times 5 = 15 = 2 \times 7 + 1$).
+**8.** Units: $[1]$ and $[5]$ ($5 \times 5 = 25 = 4 \times 6 + 1$). Nonzero non-units: $[2], [3], [4]$, since $[2] \times [3] = [0]$ and $[4] \times [3] = [0]$: the zero-divisors pair up exactly as the factor pairs of $6$.
+
 </div>
 </details>
 
@@ -690,11 +702,13 @@ Section 4; 5: Section 5).
 <details class="wn-spoiler">
 <summary>Gate answers</summary>
 <div class="wn-spoiler-body">
-1. $(a, b) \sim (c, d)$ when $a + d = c + b$; classes of such pairs; addition and multiplication must be shown independent of representatives.
-2. Between any two rationals lies a third; Stage D must add completeness: every hole in the line is filled.
-3. If $p \times p = 3 \times q \times q$ in lowest terms, $p \times p$ divisible by $3$ forces $p$ divisible by $3$ (if $3 \mid p \times p$ with $p$ prime factorisation, Euclid's lemma with the prime $3$), write $p = 3 \times h$, substitute, cancel, $q$ divisible by $3$: contradicts lowest terms.
-4. $a \times u + b \times v = \gcd(a, b)$; and a prime dividing a product divides a factor.
-5. $\mathbb{Z}/p$: every nonzero class is a unit; and $a^p \equiv a \pmod p$ (so $a^{p \ominus 1} \equiv 1$ when $p \nmid a$).
+
+**1.** $(a, b) \sim (c, d)$ when $a + d = c + b$; classes of such pairs; addition and multiplication must be shown independent of representatives.
+**2.** Between any two rationals lies a third; Stage D must add completeness: every hole in the line is filled.
+**3.** If $p \times p = 3 \times q \times q$ in lowest terms, $p \times p$ divisible by $3$ forces $p$ divisible by $3$ (if $3 \mid p \times p$ with $p$ prime factorisation, Euclid's lemma with the prime $3$), write $p = 3 \times h$, substitute, cancel, $q$ divisible by $3$: contradicts lowest terms.
+**4.** $a \times u + b \times v = \gcd(a, b)$; and a prime dividing a product divides a factor.
+**5.** $\mathbb{Z}/p$: every nonzero class is a unit; and $a^p \equiv a \pmod p$ (so $a^{p \ominus 1} \equiv 1$ when $p \nmid a$).
+
 </div>
 </details>
 

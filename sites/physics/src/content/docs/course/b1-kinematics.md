@@ -164,7 +164,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 
 **1.** $v = \lim_{\Delta t \to 0} \Delta x/\Delta t$; distance
 over time is the *average* over the interval, which blurs every stop
-and sprint inside it. **2.** Uniform motion at $5\,\text{m/s}$ in the
+and sprint inside it. The tempting shortcut is dividing total distance by total time and calling it the velocity at any instant; the error is that the average blurs every stop and sprint, and only the derivative gives the instantaneous value. **2.** Uniform motion at $5\,\text{m/s}$ in the
 positive direction: position grows by five metres per second, no
 acceleration, velocity constant, acceleration zero. **3.**
 $v(t) = 6 - 2t$ and $a(t) = -2\,\text{m/s}^2$; the turn is at

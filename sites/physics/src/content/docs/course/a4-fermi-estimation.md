@@ -194,7 +194,7 @@ See the chapter's content for the mechanism behind each answer; the trap vocabul
 
 **1.** Decompose into guessable factors, bound each within a factor of
 ten, multiply keeping powers of ten. The honesty rule: one significant
-figure, because the second digit is noise on guesses this coarse.
+figure, because the second digit is noise on guesses this coarse. The tempting shortcut is chasing a precise constant instead of bounding the order of magnitude; the error is that Fermi estimates work by exponent arithmetic, and false precision hides the dominant uncertainty.
 **2.** In percentage terms the factors' errors partially cancel:
 over-guesses and under-guesses average out, and the expected total
 error grows with the square root of the number of factors, not with

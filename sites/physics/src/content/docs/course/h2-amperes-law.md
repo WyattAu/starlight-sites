@@ -199,7 +199,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 2\times10^{-7} \times 20/0.05 = 8\times10^{-5}\,\text{T} = 80\,
 \mu\text{T}$, about $1.6$ times Earth's field: a desk lamp's wire
 out-magnets the planet, which is why the demonstration works and why
-compasses on ships needed correction. **2.** Rectangle: only the
+compasses on ships needed correction. The tempting shortcut is reading a nonzero line integral as a strong field everywhere along the loop; the error is that only the component along the path integrates, and symmetry is what makes Amperian loops solvable at all. **2.** Rectangle: only the
 interior side contributes, $BL = \mu_0 nLI$, giving $B = \mu_0 nI =
 4\pi\times10^{-7} \times 1000 \times 5 \approx 6.3\,\text{mT}$.
 **3.** $I = B/(\mu_0 n) = 1.5/(4\pi\times10^{-7} \times 2\times10^4)

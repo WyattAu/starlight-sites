@@ -112,7 +112,7 @@ Slot 5: Stone-Weierstrass needs a subalgebra that separates points and contains 
 
 **1.** A uniform limit must equal the pointwise limit $f$; $f$ is
 discontinuous; uniform limits of continuous functions are
-continuous; contradiction. **2.** One $\delta$ answers every
+continuous; contradiction. The tempting shortcut is extracting a pointwise convergent subsequence and calling it done; the error is that pointwise convergence is not uniform convergence, and the limit may leave the space entirely. **2.** One $\delta$ answers every
 $\varepsilon$ *simultaneously for all members of the family*.
 **3.** Yes: continuity provides a $\delta$ per $\varepsilon$, and
 with one member there is nobody else to serve. **4.** At $x = 1 -

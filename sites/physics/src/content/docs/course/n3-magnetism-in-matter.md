@@ -177,7 +177,7 @@ Slot 5: the frog levitated because diamagnetism is universal and the magnet was 
 spins align, $\chi \propto 1/T$), antiferromagnetic (chromium;
 sublattices cancel), diamagnetic (copper, water, everything;
 induced opposition, $\chi < 0$, weakest): five families, one spin
-origin.
+origin. The tempting shortcut is equating magnetic response with ferromagnetism; the error is that diamagnetism is universal, and para and ferro are ordered stages above it with different temperature dependence.
 **2.** $1043\,\text{K}$ ($770^\circ\text{C}$); the screwdriver's
 domains thermalize into disorder and the tool demagnetizes in the
 fire, recovering its iron but not its memory: the Curie point is

@@ -250,7 +250,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 
 **1.** Equilibrium: all generalised forces vanish; stable if small
 displacements produce restoring forces, which for a potential means
-a local minimum. **2.** M q-ddot + K q = 0 for the mass matrix M
+a local minimum. The tempting shortcut is diagonalising the potential and kinetic matrices separately; the error is that only the generalised eigenproblem couples them, so separate diagonalisation misses the true frequencies. **2.** M q-ddot + K q = 0 for the mass matrix M
 and stiffness matrix K of the coupled system. **3.** The
 characteristic equation det(K - omega^2 M) = 0: setting its
 determinant to zero extracts the squared normal frequencies.

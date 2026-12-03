@@ -182,7 +182,27 @@ counting.
 4. (M) Why is dimension well defined?
 5. (M) What does basis extension give?
 
-*Answers:* **1.** Associative commutative addition with identity and inverses; $1v = v$; $(\alpha\beta)v = \alpha(\beta v)$; two distributivities. **2.** A dependent member can be deleted while still spanning, contradicting minimality (Theorem 1.2). **3.** An independent list in a finitely spanned space has length at most the spanning list (Lemma 1.3). **4.** Lemma 1.3 applied in both directions between two bases (Corollary 1.4). **5.** Any independent list extends, using pieces of a spanning list, to a basis (Lemma 1.5).
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 4)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: the exchange lemma swaps one spanning vector for another
+without shrinking the span; the argument lives on a single dependency.
+
+Slot 4: run the exchange lemma both ways between two minimal spanning
+lists; neither can be longer than the other, so their lengths agree.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Associative commutative addition with identity and inverses; $1v = v$; $(\alpha\beta)v = \alpha(\beta v)$; two distributivities. The tempting shortcut is computing a basis and hoping the answer is basis-independent; the mistake is that a statement expressed through components must be re-checked under change of basis before it counts. **2.** A dependent member can be deleted while still spanning, contradicting minimality (Theorem 1.2). **3.** An independent list in a finitely spanned space has length at most the spanning list (Lemma 1.3). **4.** Lemma 1.3 applied in both directions between two bases (Corollary 1.4). **5.** Any independent list extends, using pieces of a spanning list, to a basis (Lemma 1.5).
+
+</div>
+</details>
 
 
 The trap is assuming the naive reading suffices. The tempting shortcut skips the structural step: the trap is treating the formula as a substitute for understanding why it applies here.
@@ -286,7 +306,14 @@ transformation.
 4. What does Proposition 2.3 say?
 5. Compute $e^3(v)$ for $v = 2e_1 - e_3$.
 
-*Answers:* **1.** Functionals $e^j$ with $e^j(e_i) = \delta_{ij}$. **2.** $\operatorname{ev}$ uses no choice of basis; the isomorphism $V \cong V^*$ needs one. **3.** $T^*(\varphi) = \varphi \circ T$. **4.** $T^{**} \circ \operatorname{ev}_V = \operatorname{ev}_W \circ T$: the square commutes. **5.** $-1$.
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Functionals $e^j$ with $e^j(e_i) = \delta_{ij}$. **2.** $\operatorname{ev}$ uses no choice of basis; the isomorphism $V \cong V^*$ needs one. **3.** $T^*(\varphi) = \varphi \circ T$. **4.** $T^{**} \circ \operatorname{ev}_V = \operatorname{ev}_W \circ T$: the square commutes. **5.** $-1$.
+
+</div>
+</details>
 
 The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
@@ -335,7 +362,14 @@ freedom left. $\blacksquare$
 4. What is the dimension of the quotient?
 5. What makes a map out of the quotient well defined?
 
-*Answers:* **1.** v + U = v' + U exactly when v - v' lies in U. **2.** The quotient map sends v to U exactly when v lies in U. **3.** A map killing U factors uniquely through the quotient map (Theorem 3.2). **4.** dim V minus dim U. **5.** It must take the same value on every representative: its pre-composition must kill U.
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** v + U = v' + U exactly when v - v' lies in U. **2.** The quotient map sends v to U exactly when v lies in U. **3.** A map killing U factors uniquely through the quotient map (Theorem 3.2). **4.** dim V minus dim U. **5.** It must take the same value on every representative: its pre-composition must kill U.
+
+</div>
+</details>
 
 :::
 ## 4. Alternating Forms and the Determinant
@@ -599,7 +633,14 @@ falls out of composing an alternating form with a linear map.
 4. Why does the Leibniz form equal one on the basis?
 5. What is the determinant of the inverse in terms of the determinant?
 
-*Answers:* **1.** sigma P equals the sign times P, for P the product of (x_i - x_j) over i less than j (Proposition 4.3). **2.** Signs multiply: a transposition has sign minus one (Proposition 4.3). **3.** An alternating n-form is the Leibniz form times its value on the basis (Theorem 4.6). **4.** Only the identity permutation survives the delta coordinates. **5.** Its reciprocal: the two determinants multiply to the determinant of the identity, which is one.
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** sigma P equals the sign times P, for P the product of (x_i - x_j) over i less than j (Proposition 4.3). **2.** Signs multiply: a transposition has sign minus one (Proposition 4.3). **3.** An alternating n-form is the Leibniz form times its value on the basis (Theorem 4.6). **4.** Only the identity permutation survives the delta coordinates. **5.** Its reciprocal: the two determinants multiply to the determinant of the identity, which is one.
+
+</div>
+</details>
 
 :::
 ## 5. The Exterior Algebra
@@ -776,7 +817,14 @@ intervening levels use.
 5. What is $\dim \bigwedge^k V$, and what for $k > n$?
 6. Write $v_1 \wedge \cdots \wedge v_n$ in terms of the determinant.
 
-*Answers:* **1.** The coset in $F/R$ of a tuple's symbol. **2.** Expand $(v+w) \wedge (v+w) = 0$ (Theorem 5.1). **3.** Substitute the dependence; every resulting term repeats a factor (Corollary 5.2). **4.** Alternating $k$-linear maps factor uniquely through the wedge (Theorem 5.3). **5.** $\binom{n}{k}$; and $\bigwedge^k V = 0$ (Theorem 5.4). **6.** $v_1 \wedge \cdots \wedge v_n = \det(B)\, e_1 \wedge \cdots \wedge e_n$ (Corollary 5.5).
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The coset in $F/R$ of a tuple's symbol. **2.** Expand $(v+w) \wedge (v+w) = 0$ (Theorem 5.1). **3.** Substitute the dependence; every resulting term repeats a factor (Corollary 5.2). **4.** Alternating $k$-linear maps factor uniquely through the wedge (Theorem 5.3). **5.** $\binom{n}{k}$; and $\bigwedge^k V = 0$ (Theorem 5.4). **6.** $v_1 \wedge \cdots \wedge v_n = \det(B)\, e_1 \wedge \cdots \wedge e_n$ (Corollary 5.5).
+
+</div>
+</details>
 
 :::
 ## 6. Problems

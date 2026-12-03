@@ -208,11 +208,11 @@ thermally awake.
 \approx 0.004$: copper's electron sea lives at $81{,}000\,\text{K}$ of
 degeneracy temperature, and every laboratory is a deep freeze.
 
-**2.** Active fraction $kT/E_F = 0.026/7.0 \approx 0.4\%$: only
-electrons within $kT$ of the Fermi surface have empty states within
-reach of a thermal kick, the rest are locked below by filled states.
-"Active" means: able to absorb a thermal quantum, which is the only
-way to contribute to heat capacity.
+**2.** The thermally mobile slice is $kT/E_F = 0.026/7.0 \approx 0.4\%$:
+an electron can only move if an empty state awaits it, and solely
+those within $kT$ of the surface have one reachable, since everything
+beneath is already occupied. "Active" here means able to absorb a
+thermal quantum, the sole channel feeding heat capacity.
 
 **3.** The shell holds $N(kT/E_F)$ electrons, each carrying thermal
 energy of order $k_B T$ above the sea; differentiating against $T$

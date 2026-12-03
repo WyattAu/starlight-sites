@@ -193,7 +193,7 @@ See the chapter's content for the mechanism behind each answer; the trap vocabul
 = 8.99\times10^9 \times 6\times10^{-12}/2.5\times10^{-3} \approx
 21.6\,\text{N}$, attractive, along the line joining them: the force
 of a few kilograms' weight from millionths of a coulomb, electricity's
-strength made visible. **2.** $E = 8.99\times10^9 \times 5\times
+strength made visible. The tempting shortcut is applying the point-charge law to a distribution without integrating; the mistake is that the law is for points, and the integral is what sums the contributions correctly. **2.** $E = 8.99\times10^9 \times 5\times
 10^{-9}/(0.01)^2 = 4.5\times10^5\,\text{N/C}$ outward; on an
 electron, $F = eE = 1.602\times10^{-19} \times 4.5\times10^5 \approx
 7.2\times10^{-14}\,\text{N}$, inward toward the positive charge.

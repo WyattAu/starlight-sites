@@ -202,7 +202,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 
 **1.** $p = \rho g h = 1025 \times 9.81 \times 10 \approx
 101\,\text{kPa}$ gauge, almost exactly one atmosphere, so total is
-about $2\,\text{atm}$. **2.** $h = p/\rho g$: mercury $101325/
+about $2\,\text{atm}$. The tempting shortcut is applying p = rho g h across connected containers of different shapes; the error is that pressure depends on depth alone, and shape-based reasoning produces the very hydrostatic paradox it cannot resolve. **2.** $h = p/\rho g$: mercury $101325/
 (13534 \times 9.81) \approx 0.76\,\text{m}$; water $101325/(998
 \times 9.81) \approx 10.3\,\text{m}$. Mercury's $76\,\text{cm}$ tube
 is portable; a water barometer needs a two-storey instrument.

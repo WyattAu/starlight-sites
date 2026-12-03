@@ -212,7 +212,7 @@ See the chapter's content for the mechanism behind each answer; the trap vocabul
 <div class="wn-spoiler-body">
 
 **1.** $W = 50 \times 4 \times \cos 30^\circ \approx 173\,\text{J}$; the
-normal force is perpendicular, so $0\,\text{J}$. **2.** $W =
+normal force is perpendicular, so $0\,\text{J}$. The tempting shortcut is applying energy conservation to a system friction touches; the error is that thermal dissipation is energy leaving the mechanical ledger, and the books only balance when heat is counted. **2.** $W =
 mg\sin 20^\circ \times 5 \approx 33.5\,\text{J}$, so
 $v = \sqrt{2W/m} = \sqrt{33.5} \approx 5.8\,\text{m/s}$; kinematics
 gives $a = g\sin 20^\circ \approx 3.35\,\text{m/s}^2$ and

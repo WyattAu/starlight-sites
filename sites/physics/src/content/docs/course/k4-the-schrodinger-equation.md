@@ -189,7 +189,7 @@ Slot 5: the ground state cannot be flat because the walls force curvature; the q
 9.11\times10^{-31} \times 10^{-20}) \approx 6.0\times10^{-18}\,
 \text{J} \approx 38\,\text{eV}$, three times hydrogen's ground
 state: confinement to atom size costs atom-scale energies, the
-right order for free.
+right order for free. The tempting shortcut is reading the wavefunction's value as a matter density; the mistake is that the squared modulus is the amplitude rule, and the complex phase is where interference lives.
 **2.** $E_3 = 9E_1 \approx 340\,\text{eV}$; $\psi_3$ has two
 interior nodes (the sine completes one and a half periods): the
 node count is $n - 1$, the level's fingerprint.

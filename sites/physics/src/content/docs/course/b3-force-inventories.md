@@ -179,7 +179,7 @@ See the chapter's content for the mechanism behind each answer; the trap vocabul
 
 **1.** Touch? Distance action? Nameable partner? "The force of motion"
 fails all three: nothing touches, no field supplies it, no partner body
-exists, it is a name for inertia misread as a push. **2.** Weight
+exists, it is a name for inertia misread as a push. The tempting shortcut is adding ma as a force on the free-body diagram; the mistake is that ma is the result of the sum, not a member of it, and writing it in double-counts the physics. **2.** Weight
 $mg$ down (partner: box pulls Earth up); normal $N$ perpendicular out
 of the surface (partner: box presses into the incline); friction $f$
 up the slope, opposing sliding (partner: box drags down the slope on

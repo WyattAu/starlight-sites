@@ -220,7 +220,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 <div class="wn-spoiler-body">
 
 **1.** $\text{N} = [M][L][T]^{-2}$; $\text{J} = [M][L]^2[T]^{-2}$;
-$\text{W} = [M][L]^2[T]^{-3}$; $\text{Pa} = [M][L]^{-1}[T]^{-2}$.
+$\text{W} = [M][L]^2[T]^{-3}$; $\text{Pa} = [M][L]^{-1}[T]^{-2}$. The tempting shortcut is checking units only at the end; the error is that a dimensionally inconsistent intermediate step invalidates everything downstream, which is why the check runs first.
 **2.** $v = at$ balances ($[L][T]^{-1} = [L][T]^{-2}[T]$);
 $s = ut + \tfrac{1}{2}at^2$ balances (both terms $[L]$);
 $F = 6\pi\eta rv$ balances ($[M][L]^{-1}[T]^{-1} \cdot [L] \cdot [L][T]^{-1} = [M][L][T]^{-2}$):

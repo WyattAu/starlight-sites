@@ -184,7 +184,7 @@ Slot 1: the expansion is space itself growing, not galaxies flying through space
 
 **1.** $v = 70 \times 100 = 7000\,\text{km/s} \approx 0.023c$;
 redshift $z \approx v/c \approx 0.023$ at these distances: every
-$1\,\text{Mpc}$ adds $70\,\text{km/s}$ of recession.
+$1\,\text{Mpc}$ adds $70\,\text{km/s}$ of recession. The tempting shortcut is reading redshift as recession through space; the error is that cosmological redshift is the stretching of space itself, and Doppler bookkeeping fails for sufficiently distant galaxies.
 **2.** Expansion happens *between* all points simultaneously: from
 any galaxy, all others recede proportionally to distance, so every
 vantage is equivalent and no centre exists (the balloon's surface).

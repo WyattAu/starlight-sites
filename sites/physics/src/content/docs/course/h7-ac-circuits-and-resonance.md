@@ -194,7 +194,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 
 **1.** Peak $V_0 = \sqrt{2} \times 230 \approx 325\,\text{V}$,
 which the insulation sees twice per cycle; kettle current $I =
-2000/230 \approx 8.7\,\text{A}$ rms. **2.** $X_L = 2\pi \times 60
+2000/230 \approx 8.7\,\text{A}$ rms. The tempting shortcut is adding reactances like resistances; the mistake is that inductive and capacitive reactance carry opposite phase, and the difference, not the sum, sets the impedance. **2.** $X_L = 2\pi \times 60
 \times 0.05 \approx 18.8\,\Omega$; $X_C = 1/(2\pi \times 60 \times
 10^{-5}) \approx 265\,\Omega$: at house frequencies, capacitors
 pass, inductors resist. **3.** $f_0 = 1/(2\pi\sqrt{10^{-2} \times

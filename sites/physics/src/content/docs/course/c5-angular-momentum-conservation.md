@@ -204,7 +204,7 @@ See the chapter's content for the mechanism behind each answer; the trap vocabul
 
 **1.** $\Omega = Mgr/(I\omega) = (0.05)(9.81)(0.04)/((2.0\times10^{-4})
 (150)) = 0.0196/0.030 \approx 0.65\,\text{rad/s}$, about $0.10$ rev/s:
-one wobble per ten seconds, the lazy precession of a well-spun top.
+one wobble per ten seconds, the lazy precession of a well-spun top. The tempting shortcut is conserving linear momentum through a pivot impulse; the error is that the constraint force at the pivot carries impulse, so angular momentum about the pivot is the conserved quantity.
 **2.** $\Omega = (2.0)(9.81)(0.30)/((0.20)(50)) = 5.89/10 \approx
 0.59\,\text{rad/s}$, one revolution in $2\pi/0.59 \approx 11\,\text{s}$:
 slow enough to watch, the classic lecture demonstration.

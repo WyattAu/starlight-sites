@@ -183,7 +183,9 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 **1.** $\lambda = \ln 2/5730 \approx 1.21\times10^{-4}\,
 \text{yr}^{-1}$, about one decay per $8{,}270$ years for any given
 nucleus: the per-nucleus rate is the slow thing, the population
-statistic is the sharp one.
+statistic is the sharp one. The tempting error is waiting for one
+particular nucleus to decay on schedule; decay is stochastic case by
+case, and only the ensemble obeys the exponential clock.
 **2.** $12.5\% = 1/8$ is three half-lives: $17{,}190$ years, the
 range where calibration curves earn their keep.
 **3.** Alpha: nucleus loses two protons and two neutrons (tunnels,

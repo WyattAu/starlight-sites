@@ -205,7 +205,7 @@ See the chapter's content for the mechanism behind each answer; the trap vocabul
 **1.** $\Phi = Q/\varepsilon_0 = 3\times10^{-6}/8.85\times10^{-12}
 \approx 3.4\times10^5\,\text{N}\,\text{m}^2/\text{C}$, identical for
 the cube: the flux counts enclosed charge and nothing else, the
-chapter's whole thesis. **2.** Cylinder of length $L$: $E(2\pi rL) =
+chapter's whole thesis. The tempting shortcut is reading zero flux as zero field; the error is that flux measures net penetration, and a field with equal entry and exit through the surface has zero flux however strong it is. **2.** Cylinder of length $L$: $E(2\pi rL) =
 \lambda L/\varepsilon_0$ gives $E = \lambda/2\pi\varepsilon_0 r$;
 at $r = 0.02$: $2\times10^{-7}/(2\pi \times 8.85\times10^{-12}
 \times 0.02) \approx 1.8\times10^5\,\text{N/C}$.

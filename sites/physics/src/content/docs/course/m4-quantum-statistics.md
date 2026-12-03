@@ -196,7 +196,7 @@ Slot 5: the minus sign in the boson denominator allows occupancy above one; the 
 **1.** Bosons: $1/(e^{\beta(E-\mu)} - 1)$, the minus sign allowing
 occupancy above one (clumping); fermions: $1/(e^{\beta(E-\mu)} +
 1)$, the plus sign capping occupancy at one (exclusion): the sign
-is the statistics.
+is the statistics. The tempting shortcut is applying Maxwell-Boltzmann counting to identical particles; the mistake is that indistinguishability removes the n factorial, and bosons and fermions diverge in opposite directions from there.
 **2.** $T_c = 3.3\hbar^2 n^{2/3}/(mk) \approx 3.3(1.055\times
 10^{-34})^2 (10^{20})^{2/3}/(1.44\times10^{-25} \times 1.38\times
 10^{-23}) \approx 100\,\text{nK}$: the achieved $170\,\text{nK}$

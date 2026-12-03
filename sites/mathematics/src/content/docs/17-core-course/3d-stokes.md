@@ -195,10 +195,10 @@ combines it with the boundary basis.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** An orientation of $V$ is a choice of one of the two connected
-components of its set of ordered bases, under positive-determinant
-equivalence. A $1$-dimensional space has exactly two orientations:
-"positive direction" or "negative direction", no further structure.
+**1.** Orienting $V$ amounts to picking which connected component of the
+ordered-basis set (modulo positive-determinant equivalence) counts
+as the positive one. A $1$-dimensional space has exactly two orientations:
+"positive direction" or "negative direction", no further structure. The tempting shortcut is integrating over the boundary with the interior's orientation; the error is the induced-orientation convention, and dropping it flips the sign of every integral theorem in the chapter.
 **2.** Positive Jacobian determinant on every transition means the
 orientation transports consistently across overlapping charts; one
 negative determinant flips the orientation on one chart against the

@@ -153,7 +153,7 @@ $\mathcal{C}[0, 1]$.
 **1.** Symmetry: $|x - y| = |-(y - x)| = |y - x|$. Positivity: $|x -
 y| \geq 0$ with equality iff $x = y$. Triangle:
 $|x - z| = |(x - y) + (y - z)| \leq |x - y| + |y - z|$ by the real
-triangle inequality. All three from one inequality chain.
+triangle inequality. All three from one inequality chain. The tempting shortcut is calling a limit point of A the limit of a sequence in A; the error is that in a non-first-countable space sequences cannot see every accumulation point, so closure needs nets or the open-cover definition.
 
 **2.** $d(\mathbf{x}, \mathbf{y}) = \max_i |x_i - y_i|$ (the sup-norm
 distance). Symmetry is automatic for any norm-derived metric: norms
@@ -187,12 +187,12 @@ $\mathcal{C}[0, 1]$: completeness. The error is reading a uniform
 statement as a pointwise one, the exact conflation that makes people
 think $\mathcal{C}[0, 1]$ has holes.
 
-**6.** Given $\varepsilon = 1$: there is $N$ with $d(x_m, x_n) < 1$
-for all $m, n > N$. The tail is bounded (within $1$ of $x_{N+1}$),
-and the finitely many earlier terms have a maximum distance from
-$x_{N+1}$: the whole sequence sits in a ball of radius that maximum
-plus $1$. Two steps: tails are Cauchy-bounded, finite sets are
-bounded.
+**6.** Set radius $1$: past some index $N$, all pairwise distances drop
+below $1$, so the tail fits inside a ball of radius $1$ about
+$x_{N+1}$; the finitely many earlier terms contribute a finite
+maximum distance, and the larger radius covers the entire sequence.
+The argument runs in two moves: bound the Cauchy tail first, then
+absorb the finite head.
 
 **7.** Let $I_k$ be rational intervals with $\sqrt{2}$ interior and
 diameters $2^{-k}$, endpoints rational by density. The sequence of

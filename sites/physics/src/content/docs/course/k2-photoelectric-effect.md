@@ -171,7 +171,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 **1.** $\lambda_0 = hc/\phi = 1240\,\text{eV}\,\text{nm}/2.3\,
 \text{eV} \approx 539\,\text{nm}$: green light, just on the visible
 edge, which is why alkali photocells respond to the whole visible
-band and why sodium street lamps glow where they do.
+band and why sodium street lamps glow where they do. The tempting shortcut is waiting for intensity to eject electrons below threshold; the error is that frequency sets the quantum, and intensity only counts the quanta, so dim blue light wins where bright red fails.
 **2.** Photon energy $1240/400 = 3.1\,\text{eV}$; $K_\text{max} =
 3.1 - 2.3 = 0.8\,\text{eV}$, stopping potential $0.8\,\text{V}$:
 measurable with a student electrometer, the experiment's classroom

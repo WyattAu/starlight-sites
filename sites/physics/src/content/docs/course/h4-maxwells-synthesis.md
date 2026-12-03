@@ -208,7 +208,7 @@ Slot 1: Maxwell's displacement current closes the circuit: without it, changing 
 **1.** $1/\sqrt{8.854\times10^{-12} \times 1.2566\times10^{-6}} =
 1/\sqrt{1.1127\times10^{-17}} \approx 2.998\times10^8\,\text{m/s}$,
 matching the defined exact value to the digits the inputs carry:
-the number that made optics electrical. **2.** $I = C\,dV/dt = 100
+the number that made optics electrical. The tempting shortcut is treating the four equations as independent; the error is that the displacement current closes the loop between Ampere and charge conservation, and without it the set is inconsistent. **2.** $I = C\,dV/dt = 100
 \times10^{-12} \times 2\times10^5 = 2\times10^{-5}\,\text{A} = 20
 \,\mu\text{A}$ in the wire; the gap's displacement current is the
 same $20\,\mu\text{A}$, since $\varepsilon_0 A\,dE/dt = C\,dV/dt$:

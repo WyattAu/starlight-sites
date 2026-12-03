@@ -296,7 +296,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** What are action-angle variables, and when do they exist? **2.** Coordinates (J, theta) in which H depends only on the actions J and the angles advance linearly; they exist for integrable systems.
+**1.** What are action-angle variables, and when do they exist? The tempting shortcut is averaging the fast angle away without checking non-degeneracy; the error is that KAM survival requires the frequency map's non-degeneracy, and resonant tori are exactly where it fails. **2.** Coordinates (J, theta) in which H depends only on the actions J and the angles advance linearly; they exist for integrable systems.
 
 </div>
 </details>

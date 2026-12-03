@@ -202,7 +202,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 
 **1.** $v' = 12/6 = 2\,\text{m/s}$; $K_\text{before} = 36\,\text{J}$,
 $K_\text{after} = 12\,\text{J}$, so $24\,\text{J}$ lost to
-deformation. **2.** Momentum $12 = 2v_1' + 4v_2'$ and
+deformation. The tempting shortcut is conserving kinetic energy in every collision; the mistake is that only elastic collisions conserve it, and assuming so in a sticking collision manufactures phantom energy. **2.** Momentum $12 = 2v_1' + 4v_2'$ and
 $v_2' - v_1' = 6$: solving gives $v_1' = -2\,\text{m/s}$ and
 $v_2' = 4\,\text{m/s}$; $K_\text{after} = 4 + 32 = 36\,\text{J}$,
 unchanged. **3.** $\mu = 8/6 = 1.33\,\text{kg}$,

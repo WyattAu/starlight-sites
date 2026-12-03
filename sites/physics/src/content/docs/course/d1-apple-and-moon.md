@@ -197,7 +197,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 **1.** $g' = 9.81(6371/6771)^2 \approx 8.7\,\text{m/s}^2$: about
 $89\%$ of surface gravity, so the station is not in zero gravity. The
 crew floats because they and the station fall together, and
-weightlessness is the absence of a supporting normal force. **2.**
+weightlessness is the absence of a supporting normal force. The tempting shortcut is giving orbiting bodies a different gravity law; the error is that the same inverse-square law produces both the fall and the miss, and the Moon is perpetually falling around Earth. **2.**
 $r = (GMT^2/4\pi^2)^{1/3} \approx 4.22\times10^7\,\text{m}$ from
 Earth's centre, about $35{,}800\,\text{km}$ altitude;
 $v = 2\pi r/T \approx 3.07\,\text{km/s}$. **3.** $v^2 = GM/r$ and

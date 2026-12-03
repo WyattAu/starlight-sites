@@ -183,7 +183,7 @@ Slot 5: the distinction between liquid and gas ceases to exist; ask what the men
 coexist, and the triple point's temperature is reproducible to
 microkelvin by any laboratory, which is why the kelvin was defined
 there (now via $k_B$, with the water point preserved as a
-calibration).
+calibration). The tempting shortcut is extrapolating a gas's smooth equation of state through the critical point; the error is that non-analyticity is the transition's signature, and no smooth fit survives the diverging susceptibility.
 **2.** Lower pressure means lower boiling temperature: near
 $0.35\,\text{atm}$ water boils around $72^\circ\text{C}$, which is
 why mountain tea is weak and pressure cookers reverse the trick by

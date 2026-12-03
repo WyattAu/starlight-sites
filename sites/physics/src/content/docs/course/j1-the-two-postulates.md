@@ -194,7 +194,7 @@ Slot 5: the spacetime interval is invariant; the speed c is invariant; proper ti
 
 **1.** Same laws in all inertial frames; light's speed is $c$ in all
 inertial frames regardless of source or observer motion. The second
-breaks Galilean addition ($c' = c - v$ fails).
+breaks Galilean addition ($c' = c - v$ fails). The tempting shortcut is keeping absolute simultaneity and adjusting only light speed; the error is that the postulates together force relativity of simultaneity, and keeping both old intuitions breaks the second postulate.
 **2.** Still $c$: the postulate forbids catching up; Galileo would
 have said $0.1c$. Every measurement agrees with Einstein, which is
 why police radar works and why chasing light is futile.

@@ -197,7 +197,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 /5\times10^{-11} \approx 2.1\times10^{-24}\,\text{kg}\,\text{m/s}$;
 $\Delta v = \Delta p/m \approx 2.3\times10^6\,\text{m/s}$: confined
 to atomic size, an electron *must* carry million-metre-per-second
-uncertainty.
+uncertainty. The tempting shortcut is blaming measurement disturbance for the uncertainty; the error is that the bound holds for the state itself, and squeezed wavepackets trade the spreads without any instrument touching them.
 **2.** $\hbar^2/(2m\Delta x^2) = (1.055\times10^{-34})^2/(2
 \times9.11\times10^{-31} \times 2.5\times10^{-21}) \approx
 2.4\times10^{-18}\,\text{J} \approx 15\,\text{eV}$, hydrogen's

@@ -127,7 +127,7 @@ orthogonal to it.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $Dg(x)$ surjective on the level set; dimension $n - m$.
+**1.** $Dg(x)$ surjective on the level set; dimension $n - m$. The tempting shortcut is trusting the picture of two smooth curves crossing cleanly; the error is that self-intersections are properties of the parametrisation, not the image, so regularity must be checked at the differential.
 **2.** $g = x^2 + y^2$, level $1$: $Dg = (2x, 2y) = (2, 0) \neq 0$
 at $(1, 0)$; tangent space $\ker (2, 0) = $ the vertical direction
 $\\{v : v_x = 0\\}$. **3.** The derivative of the defining map

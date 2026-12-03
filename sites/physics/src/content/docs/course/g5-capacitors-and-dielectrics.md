@@ -211,7 +211,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 
 **1.** $C = 8.85\times10^{-12} \times 2.5\times10^{-3}/5\times
 10^{-4} \approx 4.4\times10^{-11}\,\text{F} = 44\,\text{pF}$;
-charge $Q = CV = 4.4\,\text{nC}$. **2.** $U = \tfrac{1}{2}CV^2 =
+charge $Q = CV = 4.4\,\text{nC}$. The tempting shortcut is reading capacitance as a property of the geometry alone; the error is that inserted dielectrics change C, and whether Q or V is held fixed decides which quantity survives the insertion. **2.** $U = \tfrac{1}{2}CV^2 =
 \tfrac{1}{2}(4.4\times10^{-11})(10^4) \approx 2.2\times10^{-7}\,
 \text{J}$; density $u = U/(Ad) = 2.2\times10^{-7}/(1.25\times
 10^{-6}) \approx 0.18\,\text{J/m}^3$, which equals

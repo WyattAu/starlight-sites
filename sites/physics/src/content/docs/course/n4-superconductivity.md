@@ -188,7 +188,7 @@ Slot 1: Cooper pairs are bosons; the condensate carries current with zero resist
 **1.** $P = B^2/2\mu_0 = 0.01/(2 \times 4\pi\times10^{-7})
 \approx 4000\,\text{Pa}$, supporting about $400\,\text{kg}$ per
 square metre: the maglev's arithmetic, ten times more at
-$0.3\,\text{T}$.
+$0.3\,\text{T}$. The tempting shortcut is reading superconductors as merely perfect conductors; the error is that the Meissner effect expels flux regardless of history, and perfect conductivity alone would freeze the field in.
 **2.** Expulsion of interior magnetic fields by surface
 supercurrents, at any field below the critical one. A perfect
 conductor would *retain* its interior field; a superconductor

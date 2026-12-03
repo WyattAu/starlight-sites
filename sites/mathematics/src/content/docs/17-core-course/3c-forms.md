@@ -195,7 +195,30 @@ $\Omega^0(U) = C^\infty(U)$.
 4. (M) Why do the increasing dx^I form a basis?
 5. (M) What is the wedge of two fields?
 
-*Answers:* **1.** The determinant of the matrix of their I-indexed coordinates. **2.** When j occurs in I (a repeated row). **3.** The sorting sign times dx of the merged increasing sequence (Lemma 1.1). **4.** Evaluation on increasing tuples extracts unique coefficients (Proposition 1.2). **5.** Pairwise coefficient products times the basis wedges.
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: evaluate a general k-form on increasing tuples and show each
+coefficient is forced; uniqueness of the extraction does the work.
+
+Slot 5: multiply out on basis wedges and collect by the merged
+increasing index; the sorting sign tracks the reordering.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The determinant of the matrix of their I-indexed coordinates. The tempting shortcut is treating d as an ordinary derivative acting component-wise; the mistake is forgetting the wedge term, so d of a product drops the sign flip and the algebra silently breaks. **2.** When $j$ already occurs in $I$ (a repeated row): antisymmetry
+makes the two factors equal, and equal rows give determinant zero. **3.** The sorting sign times dx of the merged increasing sequence (Lemma 1.1). **4.** Evaluation on increasing tuples extracts unique coefficients (Proposition 1.2). **5.** Pairwise coefficient products landing on the merged index, times
+the corresponding basis wedges: each output coefficient sums the
+products of matching inputs.
+
+</div>
+</details>
 
 
 The trap is assuming the naive reading suffices. The wrong path is plugging into the theorem without checking its hypotheses: the trap is that the theorem's conditions are the physics.
@@ -315,7 +338,14 @@ and summing gives $(-1)^k\, \omega \wedge d\eta$. $\blacksquare$
 4. Verify d of df vanishes for f = x squared y in coordinates.
 5. What is d of (a dx^I)?
 
-*Answers:* **1.** 2xy dx plus x squared dy. **2.** Mixed partials agree, and the antisymmetric pairing cancels the terms (Theorem 2.2, Clairaut). **3.** d of a wedge = d of the first wedge the second, plus minus one to the degree of the first, times the first wedge d of the second (Theorem 2.3). **4.** The dy-wedge-dx term and the dx-wedge-dy term cancel by antisymmetry. **5.** Sum over j of the j-th partial times dx^j wedge dx^I.
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** 2xy dx plus x squared dy. **2.** Mixed partials agree, and the antisymmetric pairing cancels the terms (Theorem 2.2, Clairaut). **3.** d of a wedge = d of the first wedge the second, plus minus one to the degree of the first, times the first wedge d of the second (Theorem 2.3). **4.** The dy-wedge-dx term and the dx-wedge-dy term cancel by antisymmetry. **5.** Sum over j of the j-th partial times dx^j wedge dx^I.
+
+</div>
+</details>
 
 The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
@@ -420,7 +450,14 @@ dx^n$, a computation included as a self-test.
 4. State the coordinate-independence theorem for d on manifolds.
 5. What is the pullback of (g times omega)?
 
-*Answers:* **1.** The pulled-back coefficient times the wedge of the pulled-back differentials. **2.** d squared equals zero on functions (Theorem 2.2). **3.** The chain rule (Theorem 3.1's first sum). **4.** The chart-wise d satisfies the compatibility condition because d commutes with transitions (Theorem 3.2). **5.** (g composed with f) times the pullback of omega.
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The pulled-back coefficient times the wedge of the pulled-back differentials. **2.** d squared equals zero on functions (Theorem 2.2). **3.** The chain rule (Theorem 3.1's first sum). **4.** The chart-wise d satisfies the compatibility condition because d commutes with transitions (Theorem 3.2). **5.** (g composed with f) times the pullback of omega.
+
+</div>
+</details>
 
 :::
 ## 4. Problems

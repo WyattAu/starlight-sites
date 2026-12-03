@@ -187,7 +187,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 **1.** Future cone (influenceable), past cone (could have
 influenced), elsewhere (neither); only worldlines *inside* the
 cones connect causally, and crossing into elsewhere requires speed
-beyond $c$. **2.** $(0.6 + 0.6)/(1 + 0.36) = 1.2/1.36 \approx
+beyond $c$. The tempting shortcut is reading diagram axes as sharing one simultaneity; the mistake is that tilted axes carry their own time slices, and events ordered in one frame can be unordered in another only outside the light cone. **2.** $(0.6 + 0.6)/(1 + 0.36) = 1.2/1.36 \approx
 0.882c$; rapidities: $2\times\operatorname{artanh}(0.6) =
 2\times0.693 = 1.386$, $\tanh(1.386) = 0.882$: same answer, the
 linear way. **3.** No invariant order: some frames rank A before B,

@@ -166,7 +166,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 
 **1.** The electric field's direction, perpendicular to travel and
 (to linear polarization) lying in one fixed plane; transversality
-is the two perpendicularities, wave direction and field direction.
+is the two perpendicularities, wave direction and field direction. The tempting shortcut is trying to polarise sound waves; the mistake is that polarisation requires transverse oscillation, and its absence in sound is the clue that sound is longitudinal.
 **2.** First filter: $50\%$ (unpolarized input, average of
 $\cos^2$). Second at $30^\circ$: $0.5 \times \cos^2 30^\circ =
 0.5 \times 0.75 = 37.5\%$. **3.** Glass: $\arctan 1.5 \approx

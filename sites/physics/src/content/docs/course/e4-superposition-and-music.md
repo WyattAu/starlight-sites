@@ -205,7 +205,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 **1.** $\lambda = 343/686 = 0.50\,\text{m}$, so loud and silent bands
 alternate every $0.25\,\text{m}$ (path difference half a wavelength
 flips the phase). The cancelled energy appears in the loud bands:
-superposition redistributes, conservation holds. **2.** $438$ or
+superposition redistributes, conservation holds. The tempting shortcut is adding intensities when waves overlap; the mistake is that superposition adds amplitudes, and interference lives in the cross term that intensities miss. **2.** $438$ or
 $442\,\text{Hz}$: the beat rate gives the magnitude of the detuning,
 not its sign, which is why tuners check which direction removes the
 beats. **3.** Fixed ends are nodes, so an integer number of

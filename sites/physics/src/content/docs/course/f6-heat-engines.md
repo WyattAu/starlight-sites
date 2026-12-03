@@ -198,7 +198,7 @@ See the chapter's content for the mechanism behind each answer; the trap vocabul
 $400/300 - 900/600 = 1.333 - 1.5 = -0.167\,\text{J/K}$ per cycle,
 negative, so the engine is impossible: it would run the second law
 backward. A reversible engine there absorbs at most $600\,\text{J}$
-from the hot side for the same output. **2.** $\eta = 1 - 300/810
+from the hot side for the same output. The tempting shortcut is computing efficiency from temperatures without checking reversibility; the error is that only the Carnot bound uses absolute temperatures, and irreversibility strictly lowers the ratio. **2.** $\eta = 1 - 300/810
 \approx 63\%$; real plants convert about $40\%$, the gap spent on
 turbine blade losses, boiler irreversibility, and condenser transfer,
 all $T_c\Delta S_\text{gen}$ by the Gouy-Stodola accounting.

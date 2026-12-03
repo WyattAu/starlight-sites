@@ -207,7 +207,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 <div class="wn-spoiler-body">
 
 **1.** $\omega_0 = \sqrt{200/0.5} = 20\,\text{rad/s}$;
-$\gamma = c/m = 8\,\text{s}^{-1}$; $Q = 20/8 = 2.5$, a low-Q system.
+$\gamma = c/m = 8\,\text{s}^{-1}$; $Q = 20/8 = 2.5$, a low-Q system. The tempting shortcut is driving at the natural frequency to maximise amplitude in every damped system; the error is that damping shifts the peak below the undamped frequency, and the shift is the resonance's signature.
 **2.** Envelope $e^{-\gamma t/2}$ gives $\tau = 2/\gamma =
 0.25\,\text{s}$; with period $0.31\,\text{s}$, about one visible swing
 before the motion dies: the car-suspension regime.

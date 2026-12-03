@@ -193,7 +193,7 @@ See the chapter's content for the mechanism behind each answer; the trap vocabul
 **1.** $\Delta U = 500 - 200 = +300\,\text{J}$; with the work done
 *on* the gas, $W = -200$, so $\Delta U = 500 + 200 = 700\,\text{J}$.
 The sign convention is the physics: energy entering as heat is
-positive, energy leaving as work is positive by the gas.
+positive, energy leaving as work is positive by the gas. The tempting shortcut is reading delta U as the heat added; the error is that work also changes internal energy, and path dependence is why state functions exist at all.
 **2.** $C_V = \tfrac{3}{2}R = 12.47\,\text{J/(mol}\,\text{K)}$,
 $C_P = \tfrac{5}{2}R = 20.79\,\text{J/(mol}\,\text{K)}$, difference
 exactly $R = 8.314$. **3.** $W = nRT\ln 2 = 8.314 \times 300 \times

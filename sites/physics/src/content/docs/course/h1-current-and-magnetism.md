@@ -200,7 +200,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 **1.** $v_d = 5/(8.5\times10^{28} \times 1.602\times10^{-19} \times
 2\times10^{-6}) \approx 1.8\times10^{-4}\,\text{m/s}$, a fifth of a
 millimetre per second, against thermal speeds near $10^6\,\text{m/s}$:
-the drift is a rounding error on chaos. **2.** Zero when the charge
+the drift is a rounding error on chaos. The tempting shortcut is applying the right-hand rule without fixing what the thumb represents; the error is that field, current, and force each own a finger, and swapping them flips the predicted direction. **2.** Zero when the charge
 is still ($v = 0$), when it moves along the field ($\theta = 0$), or
 when the field itself is zero; maximum at $\theta = 90^\circ$.
 **3.** $F/L = 2\times10^{-7} \times 100/0.005 = 4\times10^{-3}\,

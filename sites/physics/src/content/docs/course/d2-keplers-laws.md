@@ -197,8 +197,9 @@ Slot 1: the ellipse is the orbit's shape; the area law is its speed; the harmoni
 <div class="wn-spoiler-body">
 
 **1.** $r_p = 4(0.5) = 2\,\text{AU}$, $r_a = 4(1.5) = 6\,\text{AU}$;
-$T = a^{3/2} = 8$ years. **2.** $v_p/v_a = r_a/r_p = 3$: three times
-faster at perihelion. **3.** $v = 2\pi\,\text{AU}/\text{yr} \approx
+$T = a^{3/2} = 8$ years. The tempting shortcut is assuming circular orbits to simplify; the mistake is that the second law is about equal areas in equal times, and circularising the orbit discards the speed variation the law encodes. **2.** $v_p/v_a = r_a/r_p = 3$: equal areas in equal times force the
+speed to vary inversely with the radius, so perihelion motion runs
+three times faster than aphelion. **3.** $v = 2\pi\,\text{AU}/\text{yr} \approx
 6.28\,\text{AU/yr} \times 4.74\,\text{km/s per AU/yr} \approx
 29.8\,\text{km/s}$, Earth's measured value. **4.** The Sun sits at one
 focus; the other focus is empty space, a geometric partner with no

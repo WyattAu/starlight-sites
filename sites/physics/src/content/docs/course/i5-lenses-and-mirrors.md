@@ -179,7 +179,7 @@ Slot 1: the thin-lens equation is geometry plus the small-angle approximation.
 
 **1.** $1/d_i = 1/10 - 1/30 = 1/15$, so $d_i = 15\,\text{cm}$ on the
 far side; $m = -15/30 = -0.5$: half-size, inverted, real (projectable
-on paper). **2.** $1/d_i = 1/10 - 1/5 = -1/10$, so $d_i = -10\,\text{cm}$:
+on paper). The tempting shortcut is applying the thin-lens equation with signs from memory; the error is that sign conventions carry the geometry, and a flipped convention inverts the image decision. **2.** $1/d_i = 1/10 - 1/5 = -1/10$, so $d_i = -10\,\text{cm}$:
 virtual, upright, magnified $m = +2$: the magnifying-glass case,
 rays meeting only by back-projection, straight into the eye.
 **3.** $1/f = (n-1)(1/R_1 - 1/R_2) = 0.5(1/0.20 + 1/0.20) = 5$, so

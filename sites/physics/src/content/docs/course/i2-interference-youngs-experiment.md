@@ -193,7 +193,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 10^{-4} \approx 4.1\,\text{mm}$; third order at $\sin\theta =
 3\lambda/d = 8.25\times10^{-3}$, $\theta \approx 0.47^\circ$: the
 fringes crowd the centre, which is why $d$ must be tiny for visible
-spacing. **2.** The centre is white (all wavelengths constructive at
+spacing. The tempting shortcut is expecting fringes from any two slits; the mistake is that coherence is the requirement, and two independent sources give steady brightness, not fringes. **2.** The centre is white (all wavelengths constructive at
 $m = 0$); each order's edges are blue near centre and red outward,
 with orders overlapping into smeared colour after a few: white light
 interference is a few clean fringes then mush. **3.** Path

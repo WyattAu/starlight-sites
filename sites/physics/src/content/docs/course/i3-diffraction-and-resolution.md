@@ -187,7 +187,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 **1.** $\theta = 1.22 \times 5.5\times10^{-7}/0.1 = 6.7\times10^{-6}$
 rad $\approx 1.4$ arcsec: sharper than the eye's $46$ arcsec, which
 is why binoculars show detail your naked eye cannot, before
-magnification even enters. **2.** $\sin\theta = \lambda/a =
+magnification even enters. The tempting shortcut is reading resolution as a lens-quality issue; the error is that diffraction sets the aperture's floor, and no polishing beats the wavelength limit. **2.** $\sin\theta = \lambda/a =
 6\times10^{-7}/5\times10^{-5} = 0.012$, $\theta \approx 0.69^\circ$;
 full width $2\theta L \approx 4.8\,\text{cm}$: a half-millimetre
 slit fanning to five centimetres. **3.** Two point sources are

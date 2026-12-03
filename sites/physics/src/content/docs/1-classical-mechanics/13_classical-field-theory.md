@@ -245,7 +245,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Derive the Klein-Gordon equation from that density. **2.** The Euler-Lagrange equation for fields: partial_mu partial^mu phi + m^2 phi = 0, the relativistic wave equation.
+**1.** Derive the Klein-Gordon equation from that density. The tempting shortcut is minimising the energy instead of the action; the error is that field dynamics stationaries the action, and energy minimisation picks statics, losing every propagating mode. **2.** The Euler-Lagrange equation for fields: partial_mu partial^mu phi + m^2 phi = 0, the relativistic wave equation.
 
 </div>
 </details>

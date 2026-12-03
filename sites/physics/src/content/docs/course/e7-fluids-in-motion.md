@@ -206,7 +206,7 @@ See the chapter's content for the mechanism behind each answer; the trap vocabul
 <div class="wn-spoiler-body">
 
 **1.** Area ratio $4$ (diameter halved), so $v_2 = 4 \times 2 =
-8\,\text{m/s}$. **2.** $\Delta p = \tfrac{1}{2}\rho(v_2^2 - v_1^2) =
+8\,\text{m/s}$. The tempting shortcut is applying Bernoulli along a streamline that crosses a pump or a viscous loss; the mistake is that the equation holds only along a single lossless streamline, and mixing streams adds bookkeeping the formula cannot absorb. **2.** $\Delta p = \tfrac{1}{2}\rho(v_2^2 - v_1^2) =
 500(64 - 4) = 30\,\text{kPa}$, three tenths of an atmosphere across a
 centimetres-scale throat: the working pressure of atomizers and
 vacuum taps. **3.** Surface and jet both at atmospheric pressure and

@@ -194,7 +194,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 **1.** $1/\lambda = R(1/4 - 1/n^2)$: $n = 3$: $656.3\,\text{nm}$;
 $n = 4$: $486.1$; $n = 5$: $434.0$; $n = 6$: $410.2\,\text{nm}$,
 matching Balmer's four lines to his 1885 precision: the formula was
-right twenty-eight years before anyone knew why.
+right twenty-eight years before anyone knew why. The tempting shortcut is keeping planetary orbits for electrons; the error is that classical orbits radiate and spiral, and quantised standing waves are what stabilise the levels.
 **2.** $E_2 = -3.4\,\text{eV}$, $E_3 = -1.51\,\text{eV}$; the
 difference $1.89\,\text{eV}$ is H-alpha's photon ($\lambda =
 1240/1.89 \approx 656\,\text{nm}$, consistent: three routes, one

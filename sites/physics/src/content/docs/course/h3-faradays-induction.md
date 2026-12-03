@@ -194,7 +194,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 <div class="wn-spoiler-body">
 
 **1.** $\mathcal{E} = A\,\Delta B/\Delta t = 0.02 \times 0.4/0.4 =
-0.02\,\text{V}$; current $0.02/2 = 10\,\text{mA}$. **2.** Peak
+0.02\,\text{V}$; current $0.02/2 = 10\,\text{mA}$. The tempting shortcut is reading changing flux as changing field only; the mistake is that area change or orientation change drives EMF too, and a spinning loop in a constant field still induces current. **2.** Peak
 $\mathcal{E}_0 = N\,BA\omega = 50 \times 0.30 \times 0.01 \times
 (3000 \times 2\pi/60) = 50 \times 0.30 \times 0.01 \times 314
 \approx 47.1\,\text{V}$; rms $= 47.1/\sqrt{2} \approx 33\,\text{V}$,

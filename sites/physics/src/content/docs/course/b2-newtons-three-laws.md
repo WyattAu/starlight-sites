@@ -180,7 +180,7 @@ See the chapter's content for the mechanism behind each answer; the trap vocabul
 (drop it and no frame is privileged, dynamics loses its arena). Second:
 in those frames $\sum \mathbf{F} = m\mathbf{a}$ (drop it and force and
 acceleration decouple, no dynamics). Third: forces pair across bodies
-(drop it and momentum conservation fails, one-way forces appear).
+(drop it and momentum conservation fails, one-way forces appear). The tempting shortcut is listing forces from the motion; the error is that forces come from interactions, not from velocity, so an inventory built from 'it is moving' invents fictitious pushes.
 **2.** Car's frame: non-inertial, braking throws loose objects forward
 with no force. Lift at constant velocity: inertial, everything behaves
 as at rest. Earth's surface: nearly inertial; Earth's rotation

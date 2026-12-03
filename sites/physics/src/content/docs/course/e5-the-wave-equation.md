@@ -220,7 +220,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 **1.** $\partial^2 f/\partial t^2 = v^2 f''$ and $\partial^2 f/
 \partial x^2 = f''$, so both sides match the equation. Any rigid
 profile travels unchanged: the ideal string is nondispersive and
-shape-preserving. **2.** $v = \sqrt{700/0.0062} \approx 336\,
+shape-preserving. The tempting shortcut is verifying a solution at one instant; the error is that the wave equation constrains all time, and only substitution into the PDE proves the travelling wave. **2.** $v = \sqrt{700/0.0062} \approx 336\,
 \text{m/s}$; $f_1 = v/2L = 336/1.0 \approx 336\,\text{Hz}$, about the
 fourth guitar fret's E. **3.** The slope difference across $dx$ is
 $\partial^2 y/\partial x^2\,dx$, multiplied by tension; the

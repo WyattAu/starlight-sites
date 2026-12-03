@@ -186,7 +186,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 
 **1.** $a = v^2/r = 400/50 = 8\,\text{m/s}^2 \approx 0.8g$: nearly
 your weight's worth of inward push, supplied by tyre friction, which
-is why hard corners press hard. **2.** $a = 4\pi^2 r/T^2 \approx
+is why hard corners press hard. The tempting shortcut is adding an outward centrifugal force to the lab-frame diagram; the error is that in an inertial frame only inward forces exist, and the curvature of the velocity is the acceleration. **2.** $a = 4\pi^2 r/T^2 \approx
 4 \times 9.87 \times 4.2 \times 10^7 / (7.4 \times 10^9)^2\,
 \text{(seconds)} \approx 0.224\,\text{m/s}^2$: Earth's gravity at
 that altitude, exactly the pull the orbit needs. The check: the orbit

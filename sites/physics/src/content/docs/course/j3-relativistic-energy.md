@@ -192,7 +192,7 @@ See the chapter for the mechanism behind each answer; the trap vocabulary names 
 
 **1.** $E = mc^2 = 10^{-3} \times 9\times10^{16} = 9\times10^{13}\,
 \text{J} \approx 21$ kilotons of TNT: one gram, one Hiroshima, the
-scale sentence every history of the formula reaches for.
+scale sentence every history of the formula reaches for. The tempting shortcut is applying kinetic energy as half m v squared at all speeds; the error is that the formula is the low-speed limit of the gamma expansion, and using it past a fraction of c under-predicts the energy without bound.
 **2.** $K = (\gamma - 1)mc^2 = mc^2 \approx 938\,\text{MeV}$ for a
 proton (rest energy $1.67\times10^{-27} \times 9\times10^{16} \approx
 1.5\times10^{-10}\,\text{J}$); speed $v = c\sqrt{1 - 1/4} \approx

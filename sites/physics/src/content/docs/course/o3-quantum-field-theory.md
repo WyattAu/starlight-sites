@@ -181,7 +181,7 @@ Slot 1: fields are the substance; particles are their quanta.
 **1.** Fields are fundamental, particles are their quantized
 excitations: one electron field means every electron is the same
 object's ripple, and indistinguishability is unity, not
-coincidence. **2.** $2m_ec^2 = 1.022\,\text{MeV}$ minimum; the
+coincidence. The tempting shortcut is reading virtual particles as transient real particles; the mistake is that internal lines are perturbation bookkeeping, and only external legs correspond to detectable states. **2.** $2m_ec^2 = 1.022\,\text{MeV}$ minimum; the
 energy comes from a photon (in a nucleus's field, for momentum
 balance), a collision, or a virtual fluctuation near a real
 system. **3.** Virtual particles are internal lines in

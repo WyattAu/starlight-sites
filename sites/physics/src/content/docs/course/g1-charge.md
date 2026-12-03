@@ -181,7 +181,7 @@ See the chapter's content for the mechanism behind each answer; the trap vocabul
 
 **1.** Two signs (du Fay), conservation (every transfer leaves the
 total fixed), quantization in units of $e$ (Millikan's balanced
-drops). **2.** $N = q/e = 2.5\times10^{-9}/1.602\times10^{-19}
+drops). The tempting shortcut is treating charge as a continuous fluid in small systems; the error is that quantisation sets the electron as the unit, and macroscopic smoothness is a statistical statement, not a fact about individuals. **2.** $N = q/e = 2.5\times10^{-9}/1.602\times10^{-19}
 \approx 1.6\times10^{10}$ electrons left the glass for the silk:
 sixteen billion, a number that makes "charge" a counting quantity
 like F2's moles. **3.** Conduction: touch transfers charge (rod
