@@ -25,6 +25,26 @@ SITES = sorted(Path("sites").glob("*/src/content/docs"))
 CODE_FENCE = re.compile(r"```.*?```|~~~.*?~~~", re.DOTALL)
 INLINE_CODE = re.compile(r"`[^`]*`")
 CORRUPT_BS = re.compile(r"\\\\[a-zA-Z]")
+JSX_PROP_LINE = re.compile(r'(?:question|options|explanation|diagnoses|description)=\{?\[?"')
+
+# Known LaTeX commands: a doubled-backslash run before one of these is
+# corruption, not a matrix row separator (which is `\\` followed by cell
+# content -- usually a single letter or digit).
+KNOWN = set("""
+begin end frac dfrac tfrac mu nu pi theta alpha beta gamma delta epsilon
+varepsilon zeta eta kappa lambda sigma tau phi varphi chi psi omega
+Gamma Delta Theta Lambda Sigma Phi Psi Omega sum prod int oint iint iiint
+infty partial nabla times cdot div pm mp leq le geq ge neq ne approx equiv
+sim simeq propto to rightarrow leftarrow Rightarrow Leftarrow
+leftrightarrow Leftrightarrow mapsto longrightarrow in notin subset supset
+subseteq supseteq cup cap emptyset varnothing forall exists neg land lor
+sqrt text mathbb mathcal mathbf mathrm mathsf mathtt boldsymbol hat bar
+tilde vec dot overline underline left right langle rangle binom pmatrix
+bmatrix vmatrix cases aligned align gather array hline quad qquad
+displaystyle operatorname mathop over under stackrel overrightarrow
+overbrace underbrace angle perp parallel angle degree circ top bot vdots
+ddots ldots cdots
+""".split())
 ENV_PAIR = re.compile(r"\\begin\{([a-zA-Z*]+)\}(.*?)\\end\{\1\}", re.DOTALL)
 ENV_OPEN = re.compile(r"\\begin\{([a-zA-Z*]+)\}")
 
@@ -40,16 +60,96 @@ def findings_for(path: Path) -> list[str]:
     text = strip_code(raw)
     rel = str(path)
 
-    # 1. backslash-doubling corruption (per line for actionable output).
-    # Context matters: inside JSX prop strings (`question={"..."}"`) the
-    # generator's jsString escapes every backslash, so `\\x` is the
-    # CORRECT encoding there -- only `\\\\x` (4 literal) is corrupt.
-    # Everywhere else (markdown prose/math), `\\x` is already corrupt.
-    for i, line in enumerate(text.split("\n"), 1):
-        in_jsx_prop = bool(re.search(r'(?:question|options|explanation|diagnoses|description)=\{?\[?"', line))
-        pat = re.compile(r"\\\\\\\\[a-zA-Z]") if in_jsx_prop else CORRUPT_BS
-        for m in pat.finditer(line):
-            out.append(f"{rel}:{i} corrupt double-backslash command: {m.group(0)[-20:]!r} ...{line[max(0, m.start()-30):m.end()+20][-55:]!r}")
+    # protected spans: LaTeX environments -- `\\x` inside `\begin{...}`
+    # is a row separator (pmatrix et al), not a doubled command.
+    env_spans = [(m.start(), m.end()) for m in ENV_PAIR.finditer(text)]
+    for m in re.finditer(r"\\begin\{([a-zA-Z*]+)\}", text):
+        end_m = re.search(r"\\end\{" + re.escape(m.group(1)) + r"\}", text[m.start():])
+        if end_m:
+            env_spans.append((m.start(), m.start() + end_m.end()))
+    env_spans.sort()
+
+    def is_protected(pos: int) -> bool:
+        for s, e in env_spans:
+            if s <= pos < e:
+                return True
+        return False
+
+    def line_of(pos: int) -> int:
+        return text.count("\n", 0, pos) + 1
+
+    def line_snippet(pos: int, mlen: int) -> str:
+        line_start = text.rfind("\n", 0, pos) + 1
+        line_end = text.find("\n", pos)
+        if line_end == -1:
+            line_end = len(text)
+        line = text[line_start:line_end]
+        col = pos - line_start
+        return f"...{line[max(0, col - 30):col + mlen + 20][-55:]!r}"
+
+    # 1a. backslash-doubling corruption, counted by backslash-run length.
+    # Context rules:
+    #   JSX prop lines: the generator escapes each real backslash as two,
+    #     so a run of exactly 2 is CORRECT; 3 (broken escape), 4
+    #     (double-escaped fixture), or more is corrupt.
+    #   Environments: `\\x` inside \begin{...}...\end{...} is a row
+    #     separator -- never flagged.
+    #   Plain markdown/math: a run of 2 or more before a KNOWN command is
+    #     corrupt; a run of 2 before a single letter is a row separator
+    #     (`a\\b`) and is skipped; unknown multi-letter runs are flagged
+    #     for manual review.
+    for m in re.finditer(r"(\\+)([a-zA-Z]+)", text):
+        bs_run = len(m.group(1))
+        cmd = m.group(2)
+        if is_protected(m.start()):
+            continue
+        line_start = text.rfind("\n", 0, m.start()) + 1
+        nl = text.find("\n", m.start())
+        line = text[line_start:(nl if nl != -1 else len(text))]
+        in_jsx = bool(JSX_PROP_LINE.search(line))
+        bad = False
+        kind = ""
+        if in_jsx:
+            if bs_run != 2:
+                bad, kind = True, f"backslash-run {bs_run} inside JSX prop (expect exactly 2)"
+        elif bs_run >= 2:
+            if cmd in KNOWN:
+                bad, kind = True, "corrupt double-backslash command"
+            elif bs_run >= 3:
+                bad, kind = True, f"unknown command after {bs_run} backslashes"
+            # bs_run == 2 with a non-KNOWN (often single-letter) word:
+            # row separator, skipped
+        if bad:
+            out.append(f"{rel}:{line_of(m.start())} {kind}: {m.group(0)[-24:]!r} {line_snippet(m.start(), len(m.group(0)))}")
+
+    # 1b. spacing-command class (`\\,` `\\;` `\\:` `\\!`) -- a doubled run
+    # before punctuation outside environments; inside JSX only runs > 2.
+    for m in re.finditer(r"(\\+)([,;:!])", text):
+        bs_run = len(m.group(1))
+        if is_protected(m.start()):
+            continue
+        line_start = text.rfind("\n", 0, m.start()) + 1
+        nl = text.find("\n", m.start())
+        line = text[line_start:(nl if nl != -1 else len(text))]
+        in_jsx = bool(JSX_PROP_LINE.search(line))
+        bad = (bs_run >= 3) if in_jsx else (bs_run >= 2)
+        if bad:
+            out.append(f"{rel}:{line_of(m.start())} double-backslash spacing command: {m.group(0)[-24:]!r} {line_snippet(m.start(), len(m.group(0)))}")
+
+    # 2. unbalanced $ per paragraph
+    for para in re.split(r"\n\s*\n", text):
+        dollars = para.count("$") - para.count("\\$")
+        if dollars % 2 == 1:
+            head = " ".join(para.split())[:80]
+            out.append(f"{rel}: unbalanced $ ({dollars}) in paragraph: {head!r}")
+
+    # 3. unbalanced environments
+    opened = Counter(ENV_OPEN.findall(text))
+    for env, n in opened.items():
+        m = len(re.findall(r"\\end\{" + re.escape(env) + r"\}", text))
+        if n != m:
+            out.append(f"{rel}: \\begin{{{env}}} x{n} vs \\end{{{env}}} x{m}")
+    return out
 
     # 2. unbalanced $ per paragraph
     for para in re.split(r"\n\s*\n", text):

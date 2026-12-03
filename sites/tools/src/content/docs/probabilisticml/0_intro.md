@@ -183,7 +183,7 @@ machine learning:
 - **Bayes' theorem**:
   $p(\theta | \mathcal{D}) = \frac{p(\mathcal{D} | \theta) p(\theta)}{p(\mathcal{D})}$, the
   foundation of Bayesian inference.
-- **Law of total probability**: $p(x) = \int p(x | \theta) p(\theta)\\,d\theta$, used to compute
+- **Law of total probability**: $p(x) = \int p(x | \theta) p(\theta)\,d\theta$, used to compute
   marginal likelihoods.
 - **Jensen's inequality**: for a convex function $f$, $f(\mathbb{E}[X]) \leq \mathbb{E}[f(X)]$.
   This underpins the evidence lower bound (ELBO) used in variational inference.

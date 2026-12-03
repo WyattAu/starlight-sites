@@ -175,7 +175,7 @@ tableOfContents: false
 }
 </script>
 
-**题目 9.** $\displaystyle\int_0^{\pi} \\sin x \\, dx$ 的值为:
+**题目 9.** $\displaystyle\int_0^{\pi} \\sin x \, dx$ 的值为:
 
 (A) $-2$
 (B) 0

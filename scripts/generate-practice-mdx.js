@@ -141,6 +141,16 @@ function main() {
   if (fs.existsSync(outputArg)) {
     const existing = fs.readFileSync(outputArg, 'utf-8')
     const firstTag = existing.indexOf('<PracticeProblem')
+    if (firstTag === -1 && !process.argv.includes('--force')) {
+      // Hand-written markdown practice page (no generated tags): writing
+      // here would replace the page with generated tags and rewrite its
+      // frontmatter. Refuse unless --force is passed explicitly.
+      console.error(
+        `refusing to overwrite ${outputArg}: it has no <PracticeProblem tag ` +
+          '(hand-written page). Pass --force to convert it to generated format.',
+      )
+      process.exit(1)
+    }
     if (firstTag !== -1) {
       const prefix = existing.slice(0, firstTag)
       fs.writeFileSync(outputArg, `${prefix + blocks}\n`)

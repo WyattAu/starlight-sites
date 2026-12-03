@@ -13,15 +13,15 @@
       "difficulty": "medium"
     },
     {
-      "question": "What is the electron configuration of $\\text{Cr}$ (atomic number 24) and why does it deviate from the expected $[\\text{Ar}]\\\\,3d^4\\\\,4s^2$?",
+      "question": "What is the electron configuration of $\\text{Cr}$ (atomic number 24) and why does it deviate from the expected $[\\text{Ar}]\\,3d^4\\,4s^2$?",
       "options": [
-        "$[\\text{Ar}]\\\\,3d^5\\\\,4s^1$: half-filled $d$ subshell provides extra exchange energy stabilization",
-        "$[\\text{Ar}]\\\\,3d^4\\\\,4s^2$: no deviation occurs",
-        "$[\\text{Ar}]\\\\,3d^6$: the $4s$ orbital is completely empty",
-        "$[\\text{Ar}]\\\\,4s^2\\\\,3d^4$: no deviation; the order $4s$ before $3d$ is always followed"
+        "$[\\text{Ar}]\\,3d^5\\,4s^1$: half-filled $d$ subshell provides extra exchange energy stabilization",
+        "$[\\text{Ar}]\\,3d^4\\,4s^2$: no deviation occurs",
+        "$[\\text{Ar}]\\,3d^6$: the $4s$ orbital is completely empty",
+        "$[\\text{Ar}]\\,4s^2\\,3d^4$: no deviation; the order $4s$ before $3d$ is always followed"
       ],
       "correctAnswer": 0,
-      "explanation": "Cr has $[\\text{Ar}]\\\\,3d^5\\\\,4s^1$ instead of $[\\text{Ar}]\\\\,3d^4\\\\,4s^2$. The half-filled $d^5$ configuration ($d$ orbitals each with one electron, maximizing exchange energy) provides extra stability. Similarly, Cu ($Z=29$) is $[\\text{Ar}]\\\\,3d^{10}\\\\,4s^1$ (fully filled $d$). These are the two main exceptions to the Aufbau order in the first transition series.",
+      "explanation": "Cr has $[\\text{Ar}]\\,3d^5\\,4s^1$ instead of $[\\text{Ar}]\\,3d^4\\,4s^2$. The half-filled $d^5$ configuration ($d$ orbitals each with one electron, maximizing exchange energy) provides extra stability. Similarly, Cu ($Z=29$) is $[\\text{Ar}]\\,3d^{10}\\,4s^1$ (fully filled $d$). These are the two main exceptions to the Aufbau order in the first transition series.",
       "difficulty": "hard"
     },
     {
