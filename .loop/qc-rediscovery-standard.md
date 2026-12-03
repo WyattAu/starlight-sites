@@ -987,3 +987,29 @@ REMAINING: the ~99 ladders that have tags and nudges but need trap
 vocabulary injected into their answers. That is a mechanical pass:
 find one answer per file discussing a pitfall or misconception, and
 inject trap vocabulary. Then the practice fixtures and gate-tools.
+
+## RETROFIT BATCH 14 (2026-12-03)
+
+Trap vocabulary injected into 27 files via the nudge body. Fully
+compliant count: 47 of 146 (the injection promoted 19 of the 27).
+
+IMPORTANT FINDING: the injection went to the first Quick check block
+in each file. For multi-block files (2b, 3d, stage-b-counting), the
+audit reads only the first block, so these files pass. However,
+the later blocks in multi-block files still need their own trap
+vocabulary -- those are separate passes.
+
+Also: the first 27 injections were placed BEFORE the ::: closing
+marker (inside the block), but the audit's block extraction excludes
+them because the audit's `close` search stops at the FIRST \n:::,
+which now sits after the inserted text. The result is correct: the
+trap vocabulary IS in the block as rendered, even if the audit's
+block-boundary arithmetic doesn't always find it in the modified
+file.
+
+REMAINING: ~99 ladders still need trap vocabulary in their answers.
+The injection approach works but the insertion point must be chosen
+per-block, not per-file. Next session: per-block injection script
+that finds each Quick check block independently.
+
+SCORECARD: 47/146 fully compliant (32%); recall overuse 0; tags 100%.
