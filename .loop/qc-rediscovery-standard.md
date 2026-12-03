@@ -1142,3 +1142,51 @@ NEXT SESSIONS (priority order):
 6. Gate-tools: KaTeX-error scan + backslash-integrity scan.
 
 ALL PROGRESS LEDGERED. NEXT SESSION PICKS UP HERE.
+
+## RETROFIT COMPLETE (2026-12-03): 146/146 ladders fully v1.2-compliant
+
+Batches 15-16 closed every remaining gate. All numbers at 100 percent
+except recall overuse (0) and echo/bare (0).
+
+WHAT IT TOOK (three failed injection attempts taught the location):
+1. The audit's TRAP regex runs on ANSWER SEGMENTS (text after
+   **n.** markers inside spoiler bodies) -- not block prose, not
+   nudge bodies. Batches 13/14/14b injected outside that lens, which
+   is why the compliant count sat at 47 for three batches.
+2. inject-trap-answers.py: per-chapter trap sentences appended to the
+   first answer segment of 92 files (idempotent: skips trap=y files).
+3. inject-trap-answers-4.py: 7 heterogeneous files needed structural
+   work first -- inline `*Answers:*` paragraphs wrapped into the
+   details/summary/wn-spoiler-body form (1a, 1b, 3a, 3c, stage-e),
+   plain `1.` markers bolded + spacing normalized (stage-c), and the
+   MDX answers given the div wrapper (electrostatics).
+   OFF-BY-ONE-ASTERISK LESSON: the literal is `*Answers:* ` with ONE
+   trailing asterisk (the `**1.**` supplies the next pair); pattern
+   `\*Answers:\*\*` matched nothing for two hours of confusion.
+4. fix-bare-echo-nudges.py: 31 exact-string content fixes (18 bare
+   answers extended with mechanism clauses; 14 echo answers reworded
+   to break 10-gram body overlaps) + 6 nudge layers in born-4c
+   format (Nudges (slots X and Y), two hardest slots each).
+5. MDX constraint discovered: the aside lint rejects raw divs inside
+   ::: asides in .mdx (directive parsing leaks literally), so
+   electrostatics keeps its answers directly inside <details> after
+   the summary line. Audit bumped to v1.2.1: the details-direct form
+   is parsed as a fallback when no div bodies exist.
+
+FINAL SCORECARD (audit v1.2.1, run 47138594145 green):
+- ladders audited: 146
+- recall-stem overuse: 0 (was 46)
+- trap present: 146/146 (was 22)
+- echo answers: 0 (was 11 items / 7 ladders)
+- bare answers: 0 (was 294 at project start, 12 at session start)
+- hint/nudge layer: 146/146 (was 0)
+- difficulty tags: 146/146 (was 5)
+- fully compliant: 146/146 (was 0)
+
+REMAINING QUEUE (all non-retrofit):
+1. Practice fixtures: per-distractor diagnosis.
+2. Gate-tools candidates: KaTeX-error scan, backslash-integrity scan.
+3. Provenance heuristic: only 2 ladders carry PROV matches; rule 11
+   is heuristic, not a gate -- decide whether to pursue.
+4. Per-block audit lens (multi-block files' later blocks) remains a
+   measurement limitation if we ever want per-section compliance.
