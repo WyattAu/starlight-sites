@@ -261,6 +261,7 @@ whole real line is, topologically, a finite interval. $\blacksquare$
 
 *Answers:* **1.** The preimage of every open set is open. **2.** $(g \circ f)^{-1}(U) = f^{-1}(g^{-1}(U))$ and preimages inherit openness step by step (Theorem 2.1). **3.** A continuous bijection with continuous inverse. **4.** Any two nonempty open intervals, by affine maps; also $(0,1) \cong \mathbb{R}$ via $\tan$. **5.** Theorem 2.2.
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 ## 3. Closed Sets, Interior, Closure
 

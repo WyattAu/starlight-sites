@@ -98,6 +98,8 @@ prerequisites.
 
 *Answers:* **1.** Associativity; an identity morphism for every object. **2.** The identity function $\operatorname{id}_A$. **3.** $\mathbf{Mat}_k$: objects are natural numbers, morphisms are matrices. **4.** Exactly one (Theorem 1.1). **5.** The codomain of the first arrow must be the domain of the second.
 
+
+The trap is assuming the naive reading suffices. The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny when the mechanism says otherwise.
 :::
 ## 2. Monomorphisms, Epimorphisms, and Isomorphisms
 
@@ -165,6 +167,7 @@ with $n + 1 = 0$, and there is no such natural number.
 
 *Answers:* **1.** $f \circ g_1 = f \circ g_2$ forces $g_1 = g_2$, for all pairs into the domain. **2.** Composing with the inverse $g$ cancels $f$. **3.** A homomorphism out of $\mathbb{Z}$ is pinned by $f(1)$, since $f(-1)$ is the unique two-sided inverse of $f(1)$. **4.** Mono is injective and epi is surjective there. **5.** There is $g$ with $f \circ g = \operatorname{id}_B$.
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 **Ponder (invent the universal property).** Many constructions are "the right one" without any formula singling them out. Attempt the pattern: what must a claim like "the product of $X$ and $Y$" promise so that *any other* candidate is automatically the same thing as yours?
 

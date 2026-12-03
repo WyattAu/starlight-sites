@@ -299,6 +299,7 @@ next stage's raw material.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Decimals: Every Real Gets a Name

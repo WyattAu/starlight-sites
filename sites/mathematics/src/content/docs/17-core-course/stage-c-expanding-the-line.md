@@ -421,6 +421,7 @@ shape proved Stage B's division theorem; here it does historic work.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 4. Primes and the Fundamental Theorem of Arithmetic

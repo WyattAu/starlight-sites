@@ -566,6 +566,7 @@ with the same values on every input are the same set of pairs
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Multiplication, Order, Exponentiation: All Theorems

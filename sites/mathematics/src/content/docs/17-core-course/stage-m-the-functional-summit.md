@@ -272,6 +272,7 @@ orthogonal complement and Stage 1D's inner products.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Compact Operators and Their Spectral Theorem

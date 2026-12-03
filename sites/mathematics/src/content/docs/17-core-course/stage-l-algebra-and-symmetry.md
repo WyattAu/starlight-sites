@@ -251,6 +251,7 @@ multiplicative inverse; composite moduli have nonzero non-units.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Galois Theory: the Symmetry of Equations

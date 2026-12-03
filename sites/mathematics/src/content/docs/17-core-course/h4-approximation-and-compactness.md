@@ -200,6 +200,7 @@ equicontinuity clause is load-bearing.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Bernstein Polynomials: Weierstrass by Construction

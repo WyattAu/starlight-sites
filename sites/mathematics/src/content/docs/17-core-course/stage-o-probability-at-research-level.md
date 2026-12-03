@@ -233,6 +233,7 @@ $O(h)$): the nonzero limit is the signature of roughness.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. The Itô Calculus
