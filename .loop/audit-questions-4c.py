@@ -64,6 +64,14 @@ for root in SITES:
             # before the answers layer): collect across all of them, and
             # take the item-marked bodies as the answers.
             bodies = re.findall(r'<div class="wn-spoiler-body">\n\n(.*?)\n\n</div>', block, flags=re.DOTALL)
+            if not bodies:
+                # v1.2.1: MDX asides cannot carry raw divs (the aside lint
+                # rejects div/span/etc. because directive parsing leaks
+                # literally), so .mdx ladders keep their answers directly
+                # inside <details> after the summary line.
+                bodies = re.findall(
+                    r'<details class="wn-spoiler">\n<summary>Answers</summary>\n(.*?)\n</details>',
+                    block, flags=re.DOTALL)
             answers = []
             for b in bodies:
                 parts = re.split(r"\*\*\d+\.\*\*", b)
