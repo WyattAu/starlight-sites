@@ -149,22 +149,32 @@ growth rate.
 
 :::note[Quick check]
 
-1. Compute the decay constant of carbon-14 ($t_{1/2} = 5730$ yr),
+1. (E) Compute the decay constant of carbon-14 ($t_{1/2} = 5730$ yr),
    in per-year units.
-2. A sample shows $12.5\%$ of atmospheric carbon-14. Compute its
+2. (E) A sample shows $12.5\%$ of atmospheric carbon-14. Compute its
    age.
-3. State the three decay modes, what each changes in the nucleus,
+3. (M) State the three decay modes, what each changes in the nucleus,
    and which K5 mechanism drives the first.
-4. Compute the mass defect and binding energy per nucleon of
+4. (M) Compute the mass defect and binding energy per nucleon of
    helium-4 ($4.0026\,\text{u}$; parts: $2p + 2n = 4.0319\,\text{u}$).
-5. Trap: "after two half-lives, the radioactive material is gone."
+5. (M) Trap: "after two half-lives, the radioactive material is gone."
    Decide what remains and what the population statistic says.
-6. Decide why heavy nuclei grow neutron-rich, and what the N-Z
+6. (M) Decide why heavy nuclei grow neutron-rich, and what the N-Z
    ratio's drift means for stability.
-7. Decide why iron can't power a star or a reactor, from the
+7. (H) Decide why iron can't power a star or a reactor, from the
    binding curve.
-8. Synthesise with J3 and K5: state which law supplies the fission
+8. (H) Synthesise with J3 and K5: state which law supplies the fission
    energy, and which supplies the decay's timescale.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

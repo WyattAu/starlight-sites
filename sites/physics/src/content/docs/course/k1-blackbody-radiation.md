@@ -152,26 +152,36 @@ beginning.
 
 :::note[Quick check]
 
-1. Compute the peak wavelength of a $300\,\text{K}$ body, and state
+1. (E) Compute the peak wavelength of a $300\,\text{K}$ body, and state
    what band it lives in.
-2. Compute the total power radiated by $1\,\text{m}^2$ at
+2. (E) Compute the total power radiated by $1\,\text{m}^2$ at
    $1000\,\text{K}$ (blackbody), and at $2000\,\text{K}$: state the
    factor the doubling bought.
-3. Compute the photon energy $hf$ for $f = 5\times10^{14}\,\text{Hz}$
+3. (M) Compute the photon energy $hf$ for $f = 5\times10^{14}\,\text{Hz}$
    (green light), in joules and electron-volts.
-4. State Kirchhoff's definition of a blackbody, and why a cavity
+4. (M) State Kirchhoff's definition of a blackbody, and why a cavity
    with a small hole approximates one.
-5. Trap: "Planck quantized light, founding quantum theory in one
+5. (M) Trap: "Planck quantized light, founding quantum theory in one
    stroke." Decide what Planck actually quantized, and who made the
    quantum light's own.
-6. Compute the energy of the most energetic thermal photon in the
+6. (M) Compute the energy of the most energetic thermal photon in the
    cosmic microwave background (peak at $1.06\,\text{mm}$), and its
    temperature equivalent.
-7. State why the ultraviolet catastrophe is a counting problem, not
+7. (H) State why the ultraviolet catastrophe is a counting problem, not
    a force problem, and which law of F3 the fix violates.
-8. Synthesise with H5 and F6: state what the blackbody spectrum
+8. (H) Synthesise with H5 and F6: state what the blackbody spectrum
    owes to H5's wave picture, and why incandescent bulbs (peak
    infrared) waste their watts.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

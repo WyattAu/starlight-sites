@@ -172,28 +172,38 @@ the delivery curve, not the joule count.
 
 :::note[Quick check]
 
-1. A parallel-plate capacitor has $A = 25\,\text{cm}^2$, $d =
+1. (E) A parallel-plate capacitor has $A = 25\,\text{cm}^2$, $d =
    0.50\,\text{mm}$, vacuum gap. Compute $C$, and the charge at
    $100\,\text{V}$.
-2. Compute the stored energy for the same capacitor at $100\,\text{V}$,
+2. (E) Compute the stored energy for the same capacitor at $100\,\text{V}$,
    and the field energy density between the plates.
-3. A dielectric with $\kappa = 5$ fills the gap at fixed $100\,\text{V}$.
+3. (M) A dielectric with $\kappa = 5$ fills the gap at fixed $100\,\text{V}$.
    Compute the new charge, field inside, and stored energy.
-4. Derive $C = \varepsilon_0 A/d$ from G3's sheet field, and state
+4. (M) Derive $C = \varepsilon_0 A/d$ from G3's sheet field, and state
    which two geometry changes raise $C$ and why engineers rarely
    use the second.
-5. Trap: "capacitance measures how much charge a capacitor holds."
+5. (M) Trap: "capacitance measures how much charge a capacitor holds."
    Decide the error and what $C$ actually measures.
-6. Three capacitors $C_1 = 2\,\mu\text{F}$, $C_2 = 3\,\mu\text{F}$,
+6. (M) Three capacitors $C_1 = 2\,\mu\text{F}$, $C_2 = 3\,\mu\text{F}$,
    $C_3 = 6\,\mu\text{F}$: compute the equivalent capacitance in
    parallel and in series, and state the rule each obeys.
-7. A DRAM cell stores a bit on a $25\,\text{fF}$ capacitor charged
+7. (H) A DRAM cell stores a bit on a $25\,\text{fF}$ capacitor charged
    to $0.4\,\text{V}$. Compute the stored charge and the electron
    count, and why the bit still needs refreshing.
-8. Synthesise with G1 and F3: state what a dielectric's polarization
+8. (H) Synthesise with G1 and F3: state what a dielectric's polarization
    shares with G1's comb-and-water mechanism, and what makes the
    capacitor's stored energy a *field* quantity like F3's
    distributed molecular energy rather than a surface pile.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

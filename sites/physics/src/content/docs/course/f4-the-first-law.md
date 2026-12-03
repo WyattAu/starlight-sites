@@ -156,26 +156,35 @@ a law must decide which paths are possible at all.
 
 :::note[Quick check]
 
-1. A gas absorbs $500\,\text{J}$ of heat and does $200\,\text{J}$ of
+1. (E) A gas absorbs $500\,\text{J}$ of heat and does $200\,\text{J}$ of
    work. Compute $\Delta U$, and the case where the work is done
    *on* the gas instead.
-2. Compute $C_V$ and $C_P$ for one mole of monatomic ideal gas, and
+2. (E) Compute $C_V$ and $C_P$ for one mole of monatomic ideal gas, and
    verify $C_P - C_V = R$.
-3. An isothermal expansion doubles a gas's volume at $300\,\text{K}$,
+3. (M) An isothermal expansion doubles a gas's volume at $300\,\text{K}$,
    $n = 1\,\text{mol}$. Compute the work done, and the heat absorbed.
-4. Derive $C_P - C_V = R$ for an ideal gas, and state where the
+4. (M) Derive $C_P - C_V = R$ for an ideal gas, and state where the
    extra heat at constant pressure went.
-5. Trap: "adiabatic means the temperature stays constant because no
+5. (M) Trap: "adiabatic means the temperature stays constant because no
    heat enters or leaves." Decide the error and the correct
    statement.
-6. A diesel engine compresses air adiabatically by a factor of 18
+6. (M) A diesel engine compresses air adiabatically by a factor of 18
    from $293\,\text{K}$ ($\gamma = 1.4$). Compute the final
    temperature, and decide what the fuel injectors rely on.
-7. State Rumford's and Davy's results in one sentence each, and why
+7. (H) State Rumford's and Davy's results in one sentence each, and why
    Joule's precision mattered more than either.
-8. Synthesise with C2 and F3: state the first law as C2's work-energy
+8. (H) Synthesise with C2 and F3: state the first law as C2's work-energy
    theorem with F3's molecular $U$ substituted, and identify what
    "heat" becomes at the molecular level.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter's content for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

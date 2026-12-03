@@ -369,6 +369,16 @@ The integral form of Gauss's law $\oint \mathbf{E} \cdot d\mathbf{A} = Q_{\text{
 7. (M) Use Ampere's law on a rectangular loop straddling a solenoid wall to show $B_{\text{in}} - B_{\text{out}} = \mu_0 n I$, and explain why the outside field vanishes in the long-solenoid limit.
 8. (H) Take the divergence of the Ampere-Maxwell law, substitute Gauss's law, and derive $\nabla \cdot \mathbf{J} + \partial \rho/\partial t = 0$. Then show the pre-Maxwell law $\nabla \times \mathbf{B} = \mu_0 \mathbf{J}$ contradicts this whenever $\partial \rho/\partial t \ne 0$.
 
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
+
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">

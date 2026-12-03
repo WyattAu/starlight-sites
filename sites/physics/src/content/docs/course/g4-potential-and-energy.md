@@ -149,25 +149,35 @@ charge" caveat vanishes in the potential language.
 
 :::note[Quick check]
 
-1. Compute the potential $1.0\,\text{cm}$ from a $+5\,\text{nC}$
+1. (E) Compute the potential $1.0\,\text{cm}$ from a $+5\,\text{nC}$
    point charge, and the potential energy of an electron there.
-2. Two charges $+3\,\mu\text{C}$ and $-1\,\mu\text{C}$ sit $4\,\text{cm}$
+2. (E) Two charges $+3\,\mu\text{C}$ and $-1\,\mu\text{C}$ sit $4\,\text{cm}$
    apart. Compute the pair's potential energy, and state who did the
    work as they were brought together.
-3. Derive $E_x = -dV/dx$ from the work-energy relation for a test
+3. (M) Derive $E_x = -dV/dx$ from the work-energy relation for a test
    charge moved through $dx$.
-4. A battery moves $200\,\text{C}$ of charge through $12\,\text{V}$.
+4. (M) A battery moves $200\,\text{C}$ of charge through $12\,\text{V}$.
    Compute the energy delivered, and the power if it takes $10\,\text{s}$.
-5. Trap: "a high-voltage line is more dangerous than a car battery
+5. (M) Trap: "a high-voltage line is more dangerous than a car battery
    because $500{,}000\,\text{V}$ beats $12\,\text{V}$." Decide what
    the comparison ignores.
-6. Compute the electron-volt in joules, and the energy an electron
+6. (M) Compute the electron-volt in joules, and the energy an electron
    gains crossing a TV's $25\,\text{kV}$ tube potential.
-7. State why equipotentials and field lines cross at right angles,
+7. (H) State why equipotentials and field lines cross at right angles,
    and what a violation would permit.
-8. Synthesise with C2 and C3: state the electric potential's
+8. (H) Synthesise with C2 and C3: state the electric potential's
    relation to C3's potential energy diagrams, and what the
    $E = -dV/dx$ rule shares with the force-slope rule.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

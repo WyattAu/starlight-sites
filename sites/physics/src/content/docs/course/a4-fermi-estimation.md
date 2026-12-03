@@ -157,27 +157,36 @@ it next time. Estimates improve by audited factors, not by luck.
 
 :::note[Quick check]
 
-1. State the three moves of a Fermi estimate, and the honesty rule for
+1. (E) State the three moves of a Fermi estimate, and the honesty rule for
    the final answer's digits.
-2. Why can four factors, each guessed within a factor of ten, produce a
+2. (E) Why can four factors, each guessed within a factor of ten, produce a
    product within a factor of a few of the truth?
-3. Estimate the number of piano tuners in your own city from its
+3. (M) Estimate the number of piano tuners in your own city from its
    population, writing every factor and its bound.
-4. Estimate the number of atoms in a $70\,\text{kg}$ human, and state
+4. (M) Estimate the number of atoms in a $70\,\text{kg}$ human, and state
    which single remembered datum the estimate leans on hardest.
-5. Trap: "a Fermi estimate is a guess, so it is worthless next to a
+5. (M) Trap: "a Fermi estimate is a guess, so it is worthless next to a
    measurement." Decide what the estimate provides that a single
    measurement of one factor does not, and when the estimate beats a
    bad measurement.
-6. Your satellite-period algebra says 1 hour; the sense check says
+6. (M) Your satellite-period algebra says 1 hour; the sense check says
    about a day. Decide the priority: re-derive, re-measure, or re-check
    the input list, and why the sense check outranks the arithmetic.
-7. Fermi's Trinity estimate from paper scraps gave ten kilotons against
+7. (H) Fermi's Trinity estimate from paper scraps gave ten kilotons against
    an instrument reading near twenty. Decide what this pair of numbers
    demonstrates about the method, and what it does not.
-8. Synthesise with A2 and A3: dimensional analysis constrains the
+8. (H) Synthesise with A2 and A3: dimensional analysis constrains the
    form, uncertainty constrains the width. Decide what the Fermi method
    adds when you have neither a formula nor an instrument.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter's content for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

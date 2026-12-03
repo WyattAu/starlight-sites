@@ -149,24 +149,33 @@ cloudy the analysis) chose the geometry.
 
 :::note[Quick check]
 
-1. State the equivalence principle, and what it forbids gravity
+1. (E) State the equivalence principle, and what it forbids gravity
    from being.
-2. Compute the Schwarzschild radius of Earth ($M = 6\times
+2. (E) Compute the Schwarzschild radius of Earth ($M = 6\times
    10^{24}\,\text{kg}$) and of the Sun, and state what it marks.
-3. State why an orbiting astronaut is weightless (J2's answer) and
+3. (M) State why an orbiting astronaut is weightless (J2's answer) and
    how general relativity rewords it.
-4. Compute how much slower GPS satellite clocks run per day from
+4. (M) Compute how much slower GPS satellite clocks run per day from
    gravitational redshift alone ($r = 2.66\times10^7\,\text{m}$).
-5. Trap: "relativity says gravity is a force that bends
+5. (M) Trap: "relativity says gravity is a force that bends
    light." Decide the two errors.
-6. The ISS free-falls at $8.7\,\text{m/s}^2$ (D1). Decide why the
+6. (M) The ISS free-falls at $8.7\,\text{m/s}^2$ (D1). Decide why the
    crew feels nothing and what measurement inside would detect the
    fall.
-7. State what LIGO measures and how small the strain is, and what
+7. (H) State what LIGO measures and how small the strain is, and what
    event produced the 2015 chirp.
-8. Synthesise with B5 and D4: state what the equivalence principle
+8. (H) Synthesise with B5 and D4: state what the equivalence principle
    does to B5's fictitious forces, and which D4 tidal arithmetic
    becomes curvature itself.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter's content for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

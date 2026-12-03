@@ -144,29 +144,38 @@ what "statistical law" means.
 
 :::note[Quick check]
 
-1. Compute the entropy change when $1\,\text{kg}$ of ice melts at
+1. (E) Compute the entropy change when $1\,\text{kg}$ of ice melts at
    $0^\circ\text{C}$ ($L = 334\,\text{kJ/kg}$), and state why the
    answer is exact despite ice being a solid.
-2. A cup of $0.30\,\text{kg}$ water cools from $95^\circ\text{C}$ to
+2. (E) A cup of $0.30\,\text{kg}$ water cools from $95^\circ\text{C}$ to
    $25^\circ\text{C}$ in a room at $25^\circ\text{C}$. Compute the
    water's $\Delta S$, the room's, and the total.
-3. State the Clausius and Kelvin forms, and show why violating one
+3. (M) State the Clausius and Kelvin forms, and show why violating one
    violates the other.
-4. Compute the entropy gained when a mole of ideal gas doubles its
+4. (M) Compute the entropy gained when a mole of ideal gas doubles its
    volume freely, and decide where the "heat" came from.
-5. Trap: "entropy is disorder, so crystals forming must violate the
+5. (M) Trap: "entropy is disorder, so crystals forming must violate the
    second law." Decide the two errors.
-6. Landauer's principle: compute the minimum energy to erase one bit
+6. (M) Landauer's principle: compute the minimum energy to erase one bit
    at room temperature, and decide why present-day chips dissipate
    millions of times more per operation.
-7. A heat pump moves $5\,\text{kJ}$ from $5^\circ\text{C}$ outdoors
+7. (H) A heat pump moves $5\,\text{kJ}$ from $5^\circ\text{C}$ outdoors
    into $20^\circ\text{C}$ indoors. Compute the entropy change of
    (a) the transfer if done reversibly and (b) the total including
    the compressor's $1\,\text{kJ}$ of work dumped indoors.
-8. Synthesise with C5 and F3: the Earth receives low-entropy sunlight
+8. (H) Synthesise with C5 and F3: the Earth receives low-entropy sunlight
    and radiates high-entropy infrared. Decide why life's local
    ordering is no violation, and which conservation/inequality laws
    the biosphere's ledger uses.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter's content for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

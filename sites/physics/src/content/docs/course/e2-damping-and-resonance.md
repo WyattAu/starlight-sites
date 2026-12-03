@@ -170,27 +170,37 @@ depends on whether you are storing energy or destroying it.
 
 :::note[Quick check]
 
-1. A system with $m = 0.5\,\text{kg}$, $k = 200\,\text{N/m}$, and
+1. (E) A system with $m = 0.5\,\text{kg}$, $k = 200\,\text{N/m}$, and
    $c = 4\,\text{N}\,\text{s/m}$: compute $\omega_0$, $\gamma$, and $Q$.
-2. For the same system, compute the decay time for the amplitude to
+2. (E) For the same system, compute the decay time for the amplitude to
    fall to $1/e$, and the number of swings visible before the motion
    is effectively gone.
-3. Compute the resonance frequency $\omega_r$ versus $\omega_0$, and
+3. (M) Compute the resonance frequency $\omega_r$ versus $\omega_0$, and
    decide how much the peak moves for this damping level.
-4. Derive the half-power width $\Delta\omega \approx \gamma$ from the
+4. (M) Derive the half-power width $\Delta\omega \approx \gamma$ from the
    response formula, and state what it measures physically.
-5. Trap: "at resonance the amplitude grows without limit." Decide the
+5. (M) Trap: "at resonance the amplitude grows without limit." Decide the
    three things that stop it in real systems.
-6. A radio tuner needs to separate stations $200\,\text{kHz}$ apart at
+6. (M) A radio tuner needs to separate stations $200\,\text{kHz}$ apart at
    $100\,\text{MHz}$. Estimate the Q required, and decide why the
    filter is electrical rather than mechanical.
-7. The Taipei 101 damper is a $660\,\text{t}$ pendulum tuned to the
+7. (H) The Taipei 101 damper is a $660\,\text{t}$ pendulum tuned to the
    building's $6.7\,\text{s}$ sway period. Compute the pendulum length,
    and decide what the damper does with the building's energy.
-8. Synthesise with E1 and C3: the response peak sits at
+8. (H) Synthesise with E1 and C3: the response peak sits at
    $\sqrt{\omega_0^2 - \gamma^2/2}$. Decide what this means for the
    resonance of two wells of different curvature at equal damping, and
    which well rings longer.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

@@ -146,29 +146,39 @@ point stands still.
 
 :::note[Quick check]
 
-1. Compute $I$ for two $3\,\text{kg}$ masses on a rod, $0.5\,
+1. (E) Compute $I$ for two $3\,\text{kg}$ masses on a rod, $0.5\,
    \text{m}$ each side of the axis, and compare with the same masses
    at $0.25\,\text{m}$: state the scaling the comparison exhibits.
-2. Use the parallel-axis theorem: a disc ($I_\text{cm} =
+2. (E) Use the parallel-axis theorem: a disc ($I_\text{cm} =
    \tfrac{1}{2}MR^2$, $M = 4\,\text{kg}$, $R = 0.2\,\text{m}$)
    pivoted about a point on its rim. Compute $I$.
-3. Order the accelerations of a hoop, solid disc, and solid sphere
+3. (M) Order the accelerations of a hoop, solid disc, and solid sphere
    rolling down the same incline, and give each as a fraction of
    $g\sin\theta$.
-4. State the rolling constraint and use it to eliminate $\omega$ from
+4. (M) State the rolling constraint and use it to eliminate $\omega$ from
    $K = \tfrac{1}{2}Mv^2 + \tfrac{1}{2}I\omega^2$ for a sphere
    ($I = \tfrac{2}{5}MR^2$), giving $K$ in terms of $v$ alone.
-5. Trap: "a hoop and a disc of equal mass and radius reach the bottom
+5. (M) Trap: "a hoop and a disc of equal mass and radius reach the bottom
    together, since gravity pulls equally." Decide what the trap
    drops.
-6. Torque application: the same $50\,\text{N}$ push applied at the
+6. (M) Torque application: the same $50\,\text{N}$ push applied at the
    rim versus at half-radius of a wheel. Decide the torque ratio, and
    connect to the doorknob.
-7. Decide why static friction at a rolling contact point does no work,
+7. (H) Decide why static friction at a rolling contact point does no work,
    and what it does instead.
-8. Synthesise with A2: a flywheel stores energy in its spin, and the
+8. (H) Synthesise with A2: a flywheel stores energy in its spin, and the
    rim carries most of it. Decide, by $I = \sum mr^2$ and $K = L^2
    /2I$, why rim-heavy flywheels are the storage champions.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

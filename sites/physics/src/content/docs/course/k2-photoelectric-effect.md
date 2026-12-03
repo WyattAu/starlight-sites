@@ -135,24 +135,34 @@ becoming the confirmation when the arithmetic refuses to flatter.
 
 :::note[Quick check]
 
-1. Compute the threshold wavelength for sodium ($\phi = 2.3\,
+1. (E) Compute the threshold wavelength for sodium ($\phi = 2.3\,
    \text{eV}$), and state which band it sits in.
-2. Light at $400\,\text{nm}$ hits sodium. Compute $K_\text{max}$ and
+2. (E) Light at $400\,\text{nm}$ hits sodium. Compute $K_\text{max}$ and
    the stopping potential.
-3. The same light at double intensity: compute $K_\text{max}$, the
+3. (M) The same light at double intensity: compute $K_\text{max}$, the
    electron count rate, and which changed.
-4. State the three wave-theory predictions the effect contradicts,
+4. (M) State the three wave-theory predictions the effect contradicts,
    and the packet mechanism behind each correction.
-5. Trap: "the photoelectric effect proves light is not a wave."
+5. (M) Trap: "the photoelectric effect proves light is not a wave."
    Decide the precise claim the effect makes.
-6. Compute the work function from a stopping-potential slope of
+6. (M) Compute the work function from a stopping-potential slope of
    $4.1\times10^{-15}\,\text{V}\,\text{s}$ ( volts per hertz), and
    the metal's identity if $\phi = 2.3\,\text{eV}$.
-7. Decide why photocells at supermarket doors use near-infrared and
+7. (H) Decide why photocells at supermarket doors use near-infrared and
    alkali metals, from the threshold arithmetic.
-8. Synthesise with K1 and I2: state what Planck quantized versus
+8. (H) Synthesise with K1 and I2: state what Planck quantized versus
    what Einstein quantized, and what interference behaviour survives
    the packets untouched.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

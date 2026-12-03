@@ -216,14 +216,24 @@ The Ising model is the simplest system showing how local interactions create glo
 
 :::note[Quick check]
 
-1. Compute the partition function of a three-spin ring ($J > 0$, $h = 0$, $K = \beta J$) two ways: once by listing all $2^3 = 8$ configurations, once from $Z = \lambda_+^3 + \lambda_-^3$ with $\lambda_\pm = e^{K} \pm e^{-K}$. Show both routes give $Z = 2e^{3K} + 6e^{-K}$, and explain why the $\lambda_-$ term cannot be dropped at finite $N$.
-2. Using $m = \partial \ln \lambda_+ / \partial(\beta h)$ with $\lambda_+ = e^{\beta J} \cosh(\beta h) + \sqrt{e^{2\beta J} \sinh^2(\beta h) + e^{-2\beta J}}$, show that the one-dimensional chain has zero magnetisation at $h = 0$ for every finite temperature. Then find the trap: what happens if you take $\beta J \to \infty$ before $h \to 0$?
-3. Expand $m = \tanh(\beta z J m)$ at $h = 0$ to third order in $m$ and show that the nonzero branch obeys $m \approx \sqrt{3(T_c - T)/T_c}$ near the transition, where $T_c = zJ/k_B$. Why must the cubic term be kept when it is the smallest term in the expansion?
-4. Mean field assigns the one-dimensional chain ($z = 2$) a critical temperature $T_c = 2J/k_B$. Decide whether this prediction is inaccurate or qualitatively wrong, and state the lesson about which lattices mean field can be trusted on.
-5. A student argues: 'the mean-field overestimate on the square lattice ($4J$ against Onsager's $2.269J$) is an artefact of the crude decoupling, so a better trial ansatz should reproduce the exact exponents.' Decide whether refining the ansatz can fix the exponents, and identify the flawed step.
-6. Prove that $m = \tanh(\beta z J m)$ at $h = 0$ has a nonzero solution if and only if $\beta z J > 1$: use $\tanh x < x$ for $x > 0$ for one direction, and strict concavity of $g(m) = \tanh(\beta z J m) - m$ on $m > 0$ for the other.
-7. At $h = 0$ the eigenvalue ratio is $\lambda_-/\lambda_+ = \tanh(\beta J)$. Compute the relative error made by dropping $\lambda_-^N$ at $K = 1$, $N = 100$, and then show where in temperature the 1D transition was hiding all along.
-8. Linearise the self-consistency with a small field, $m = \tanh[\beta(zJm + h)]$, to derive the mean-field susceptibility above $T_c$. Then check the scaling relation $2\beta + \gamma = 2$ for both the mean-field exponents and Onsager's exact pair $\beta = 1/8$, $\gamma = 7/4$. What does the relation fix, and what does it leave open?
+1. (E) Compute the partition function of a three-spin ring ($J > 0$, $h = 0$, $K = \beta J$) two ways: once by listing all $2^3 = 8$ configurations, once from $Z = \lambda_+^3 + \lambda_-^3$ with $\lambda_\pm = e^{K} \pm e^{-K}$. Show both routes give $Z = 2e^{3K} + 6e^{-K}$, and explain why the $\lambda_-$ term cannot be dropped at finite $N$.
+2. (E) Using $m = \partial \ln \lambda_+ / \partial(\beta h)$ with $\lambda_+ = e^{\beta J} \cosh(\beta h) + \sqrt{e^{2\beta J} \sinh^2(\beta h) + e^{-2\beta J}}$, show that the one-dimensional chain has zero magnetisation at $h = 0$ for every finite temperature. Then find the trap: what happens if you take $\beta J \to \infty$ before $h \to 0$?
+3. (M) Expand $m = \tanh(\beta z J m)$ at $h = 0$ to third order in $m$ and show that the nonzero branch obeys $m \approx \sqrt{3(T_c - T)/T_c}$ near the transition, where $T_c = zJ/k_B$. Why must the cubic term be kept when it is the smallest term in the expansion?
+4. (M) Mean field assigns the one-dimensional chain ($z = 2$) a critical temperature $T_c = 2J/k_B$. Decide whether this prediction is inaccurate or qualitatively wrong, and state the lesson about which lattices mean field can be trusted on.
+5. (M) A student argues: 'the mean-field overestimate on the square lattice ($4J$ against Onsager's $2.269J$) is an artefact of the crude decoupling, so a better trial ansatz should reproduce the exact exponents.' Decide whether refining the ansatz can fix the exponents, and identify the flawed step.
+6. (M) Prove that $m = \tanh(\beta z J m)$ at $h = 0$ has a nonzero solution if and only if $\beta z J > 1$: use $\tanh x < x$ for $x > 0$ for one direction, and strict concavity of $g(m) = \tanh(\beta z J m) - m$ on $m > 0$ for the other.
+7. (H) At $h = 0$ the eigenvalue ratio is $\lambda_-/\lambda_+ = \tanh(\beta J)$. Compute the relative error made by dropping $\lambda_-^N$ at $K = 1$, $N = 100$, and then show where in temperature the 1D transition was hiding all along.
+8. (H) Linearise the self-consistency with a small field, $m = \tanh[\beta(zJm + h)]$, to derive the mean-field susceptibility above $T_c$. Then check the scaling relation $2\beta + \gamma = 2$ for both the mean-field exponents and Onsager's exact pair $\beta = 1/8$, $\gamma = 7/4$. What does the relation fix, and what does it leave open?
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

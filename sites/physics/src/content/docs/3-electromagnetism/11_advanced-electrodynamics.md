@@ -307,6 +307,16 @@ dipole ($D = 1.5$).
 7. (M) Two capacitor plates hold field $E$ between them and nothing outside. Use Maxwell's stress to compute the force per area on a plate, and decide which picture, tension along field lines or energy density, gives the number.
 8. (H) Synthesise: momentum conservation $\partial_\mu T^{\mu\nu} = -f^\nu$ means emitting light recoils the emitter. Decide the sail comparison (reflective sail versus absorbing), and name the chapter where this reappears as radiation reaction.
 
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
+
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">

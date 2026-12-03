@@ -181,27 +181,37 @@ MP3 to MRI.
 
 :::note[Quick check]
 
-1. Verify by substitution that $f(x - vt)$ solves the wave equation
+1. (E) Verify by substitution that $f(x - vt)$ solves the wave equation
    for any twice-differentiable $f$, and state what this says about
    wave shapes.
-2. A string has $T = 700\,\text{N}$ and $\mu = 6.2\,\text{g/m}$.
+2. (E) A string has $T = 700\,\text{N}$ and $\mu = 6.2\,\text{g/m}$.
    Compute $v$, and the fundamental for $L = 0.50\,\text{m}$.
-3. Derive the net transverse force $T\,dx\,\partial^2 y/\partial x^2$
+3. (M) Derive the net transverse force $T\,dx\,\partial^2 y/\partial x^2$
    on a string element, and state the two approximations used.
-4. A wave $y = A\sin(kx - \omega t)$: compute the wave equation's two
+4. (M) A wave $y = A\sin(kx - \omega t)$: compute the wave equation's two
    sides explicitly, and read off the dispersion relation.
-5. Trap: "the wave equation's solution is a sinusoid." Decide what is
+5. (M) Trap: "the wave equation's solution is a sinusoid." Decide what is
    true, what the sinusoid is, and what d'Alembert's contribution
    was.
-6. Two waves $y_1 = A\sin(kx - \omega t)$ and $y_2 = A\sin(kx - \omega
+6. (M) Two waves $y_1 = A\sin(kx - \omega t)$ and $y_2 = A\sin(kx - \omega
    t + \pi)$ overlap. Compute the sum, and state the energy's
    whereabouts.
-7. Decide why the ideal string is non-dispersive and water is not,
+7. (H) Decide why the ideal string is non-dispersive and water is not,
    from the form of each medium's equation.
-8. Synthesise with E1 and E2: the string's modes are coupled
+8. (H) Synthesise with E1 and E2: the string's modes are coupled
    oscillators. Decide what the mode frequencies depend on, what the
    pluck sets, and why a low-Q string's note dies before a high-Q
    one's.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

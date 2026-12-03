@@ -339,14 +339,23 @@ the symplectic structure page.
 
 :::note[Quick check]
 
-1. Define a representation and a character of a group.
-2. State Noether's theorem in one sentence.
-3. Prove energy conservation from time-translation symmetry.
-4. Why does the minus sign in L = T - V matter? Attempt L = T + V.
-5. Derive the Euler-Lagrange equation from Hamilton's principle.
-6. For the coupled pendulums, state the two normal modes and their frequencies.
-7. State the intermediate-axis instability, and name its demonstration.
-8. Name the two formulations the topic connects, and the theorem that links symmetry to conservation.
+1. (E) Define a representation and a character of a group.
+2. (E) State Noether's theorem in one sentence.
+3. (M) Prove energy conservation from time-translation symmetry.
+4. (M) Why does the minus sign in L = T - V matter? Attempt L = T + V.
+5. (M) Derive the Euler-Lagrange equation from Hamilton's principle.
+6. (M) For the coupled pendulums, state the two normal modes and their frequencies.
+7. (H) State the intermediate-axis instability, and name its demonstration.
+8. (H) Name the two formulations the topic connects, and the theorem that links symmetry to conservation.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter's content for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

@@ -176,11 +176,11 @@ counting.
 **Quick check.**
 :::note[Quick check]
 
-1. Recite the eight vector-space axioms in one breath.
-2. Why must a minimal spanning list be independent?
-3. State the exchange lemma.
-4. Why is dimension well defined?
-5. What does basis extension give?
+1. (E) Recite the eight vector-space axioms in one breath.
+2. (E) Why must a minimal spanning list be independent?
+3. (M) State the exchange lemma.
+4. (M) Why is dimension well defined?
+5. (M) What does basis extension give?
 
 *Answers:* **1.** Associative commutative addition with identity and inverses; $1v = v$; $(\alpha\beta)v = \alpha(\beta v)$; two distributivities. **2.** A dependent member can be deleted while still spanning, contradicting minimality (Theorem 1.2). **3.** An independent list in a finitely spanned space has length at most the spanning list (Lemma 1.3). **4.** Lemma 1.3 applied in both directions between two bases (Corollary 1.4). **5.** Any independent list extends, using pieces of a spanning list, to a basis (Lemma 1.5).
 

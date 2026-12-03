@@ -157,27 +157,37 @@ magnetic context.
 
 :::note[Quick check]
 
-1. A loop of area $0.02\,\text{m}^2$ sits perpendicular to a field
+1. (E) A loop of area $0.02\,\text{m}^2$ sits perpendicular to a field
    that grows from $0.1\,\text{T}$ to $0.5\,\text{T}$ in $0.4\,\text{s}$.
    Compute the emf, and the current for a $2\,\Omega$ loop.
-2. Compute the peak emf of a square loop ($10\,\text{cm}$ side,
+2. (E) Compute the peak emf of a square loop ($10\,\text{cm}$ side,
    $50$ turns) spinning at $3000\,\text{rpm}$ in a $0.30\,\text{T}$
    field, and its rms value.
-3. State the four ways to change $\Phi_B$, and which one the world's
+3. (M) State the four ways to change $\Phi_B$, and which one the world's
    generators use.
-4. Derive the motional emf of a rod of length $L$ sliding at $v$
+4. (M) Derive the motional emf of a rod of length $L$ sliding at $v$
    perpendicular to $B$, and state where the work comes from.
-5. Trap: "a transformer works on any current, because any current
+5. (M) Trap: "a transformer works on any current, because any current
    makes a magnetic field." Decide the error and why the world's
    grid chose AC.
-6. A transformer steps $230\,\text{V}$ down to $12\,\text{V}$ with a
+6. (M) A transformer steps $230\,\text{V}$ down to $12\,\text{V}$ with a
    $100$-turn primary. Compute the secondary turns, and the primary
    current for a $24\,\text{W}$ load (ideal transformer).
-7. Decide why a magnet falling through a copper pipe slows to a
+7. (H) Decide why a magnet falling through a copper pipe slows to a
    crawl, and what happens to the lost potential energy.
-8. Synthesise with H2 and F4: state which of Ampère's and Faraday's
+8. (H) Synthesise with H2 and F4: state which of Ampère's and Faraday's
    laws pair as causes, and how the minus sign enforces the first
    law's ledger inside an inductor.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

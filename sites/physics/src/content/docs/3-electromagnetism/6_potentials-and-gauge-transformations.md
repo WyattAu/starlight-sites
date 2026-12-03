@@ -247,6 +247,16 @@ Gauge symmetry is the idea that potentials are not unique but the fields they pr
 7. (M) The Lienard-Wiechert fields split into a velocity field falling as $1/R^2$ and an acceleration field falling as $1/R$. Decide which part a detector a kilometre away measures, and what that implies about the source's motion.
 8. (H) Heaviside called the potentials 'still-born'; Aharonov and Bohm disagreed in 1959: an electron path encircling a shielded flux tube has $\mathbf{B} = 0$ along the path yet acquires phase $\Delta\phi = (q/\hbar) \oint \mathbf{A} \cdot d\mathbf{l} \ne 0$. Decide what this does to 'potentials are bookkeeping', and name the flag it plants for the quantum chapters.
 
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
+
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">

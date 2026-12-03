@@ -144,25 +144,34 @@ not, and A5 certified exactly this freedom.
 
 :::note[Quick check]
 
-1. State the three inventory questions, and use them to reject "the
+1. (E) State the three inventory questions, and use them to reject "the
    force of motion" as a candidate force.
-2. A box slides down a rough incline. List every force in the box's
+2. (E) A box slides down a rough incline. List every force in the box's
    inventory, naming each force's pair partner.
-3. Trap: "the normal force and gravity are third-law partners, since
+3. (M) Trap: "the normal force and gravity are third-law partners, since
    they are equal and opposite." Decide the two separate errors.
-4. For the Atwood machine with $m_1 = 3\,\text{kg}$ and
+4. (M) For the Atwood machine with $m_1 = 3\,\text{kg}$ and
    $m_2 = 2\,\text{kg}$, compute the acceleration and the tension.
-5. Why does the tension survive unchanged along a massless rope over a
+5. (M) Why does the tension survive unchanged along a massless rope over a
    frictionless pulley, and what would a massive rope change?
-6. On a $30^\circ$ frictionless incline, compute the acceleration and
+6. (M) On a $30^\circ$ frictionless incline, compute the acceleration and
    the normal force per kilogram, and decide which axis choice shortens
    the work.
-7. A student's free-body diagram of a car turning a corner includes an
+7. (H) A student's free-body diagram of a car turning a corner includes an
    outward "centrifugal force." Apply the inventory questions to it,
    and state what the correct inward force is.
-8. Synthesise with B2: why does every inventory terminate in exactly
+8. (H) Synthesise with B2: why does every inventory terminate in exactly
    the question "what is the partner body?", and which of Newton's laws
    makes that question mandatory?
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter's content for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

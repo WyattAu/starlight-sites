@@ -169,28 +169,38 @@ which is why the ride ends where the pattern dies.
 
 :::note[Quick check]
 
-1. Compute the wave speed on a string with $T = 100\,\text{N}$ and
+1. (E) Compute the wave speed on a string with $T = 100\,\text{N}$ and
    $\mu = 4\,\text{g/m}$, and the frequency of a $0.70\,\text{m}$
    length's fundamental.
-2. A wave has $f = 500\,\text{Hz}$ in air. Compute its wavelength,
+2. (E) A wave has $f = 500\,\text{Hz}$ in air. Compute its wavelength,
    and compare with a $5\,\text{MHz}$ medical ultrasound wavelength.
-3. Derive $v = f\lambda$ from the wave's definition, and state why it
+3. (M) Derive $v = f\lambda$ from the wave's definition, and state why it
    is not a derivation of the speed itself.
-4. A storm generates $15\,\text{s}$ swells. Compute the deep-water
+4. (M) A storm generates $15\,\text{s}$ swells. Compute the deep-water
    wavelength and speed, and the arrival time for a coast
    $2000\,\text{km}$ away.
-5. Trap: "sound travels faster in humid air because water molecules
+5. (M) Trap: "sound travels faster in humid air because water molecules
    are lighter." Decide what is right, what is incomplete, and what
    the humidity really changes.
-6. A shout across a canyon returns in $1.2\,\text{s}$. Compute the
+6. (M) A shout across a canyon returns in $1.2\,\text{s}$. Compute the
    wall's distance, and decide why temperature matters more than
    wind for the answer's accuracy.
-7. Decide why a cracked bell's pitch goes dull and muddy, in terms of
+7. (H) Decide why a cracked bell's pitch goes dull and muddy, in terms of
    the modes this chapter's speed relation supports.
-8. Synthesise with E1 and E2: a wave is a chain of coupled
+8. (H) Synthesise with E1 and E2: a wave is a chain of coupled
    oscillators. Decide which properties of each oscillator set $v$,
    and what a chain of low-Q oscillators does to a pulse travelling
    through it.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

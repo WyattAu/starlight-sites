@@ -144,23 +144,33 @@ convincingly from the side.
 
 :::note[Quick check]
 
-1. Compute the speed of light in water ($n = 1.33$) and in glass
+1. (E) Compute the speed of light in water ($n = 1.33$) and in glass
    ($n = 1.5$).
-2. A ray hits an air-glass boundary at $40^\circ$. Compute the
+2. (E) A ray hits an air-glass boundary at $40^\circ$. Compute the
    refraction angle ($n_\text{glass} = 1.5$).
-3. Compute the critical angle for water-to-air, and state what the
+3. (M) Compute the critical angle for water-to-air, and state what the
    underwater swimmer sees looking up at wide angles.
-4. Derive Snell's law from Fermat's principle for a flat boundary.
-5. Trap: "light bends because it speeds up entering glass." Decide
+4. (M) Derive Snell's law from Fermat's principle for a flat boundary.
+5. (M) Trap: "light bends because it speeds up entering glass." Decide
    the error and the correct sign.
-6. A prism splits white light because $n$ varies with wavelength.
+6. (M) A prism splits white light because $n$ varies with wavelength.
    State which colour bends most for typical glass, and why.
-7. State why optical fibres keep light inside with no mirrors, and
+7. (H) State why optical fibres keep light inside with no mirrors, and
    what the critical-angle condition is doing along the length.
-8. Synthesise with H5 and C3: state what the refractive index
+8. (H) Synthesise with H5 and C3: state what the refractive index
    measures about the wave inside matter, and how dispersion is a
    resonance story (the response of electrons at different
    frequencies).
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

@@ -290,8 +290,17 @@ coupled or driven systems, numerical integration of the full Euler equations is 
 
 :::note[Quick check]
 
-1. Write Euler's equations in the body frame, and why that frame?
-2. I1 w1-dot = (I2 - I3) w2 w3 and cyclic permutations; the body frame rotates with the body so the inertia tensor is constant there, while the lab-frame tensor would tumble.
+1. (E) Write Euler's equations in the body frame, and why that frame?
+2. (E) I1 w1-dot = (I2 - I3) w2 w3 and cyclic permutations; the body frame rotates with the body so the inertia tensor is constant there, while the lab-frame tensor would tumble.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter's content for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

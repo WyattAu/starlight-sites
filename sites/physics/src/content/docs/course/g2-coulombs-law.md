@@ -157,24 +157,33 @@ gravity on the large scales where neutrality is enforced.
 
 :::note[Quick check]
 
-1. Compute the force between charges $+2\,\mu\text{C}$ and
+1. (E) Compute the force between charges $+2\,\mu\text{C}$ and
    $-3\,\mu\text{C}$ at $5\,\text{cm}$, and state its direction.
-2. Compute the electric field $1.0\,\text{cm}$ from a point charge of
+2. (E) Compute the electric field $1.0\,\text{cm}$ from a point charge of
    $+5\,\text{nC}$, and the force on an electron placed there.
-3. Two charges of $+1\,\mu\text{C}$ sit $10\,\text{cm}$ apart. Compute
+3. (M) Two charges of $+1\,\mu\text{C}$ sit $10\,\text{cm}$ apart. Compute
    the field at the midpoint, and decide why the answer is zero.
-4. State the three rules of field lines, and what property of the
+4. (M) State the three rules of field lines, and what property of the
    field each encodes.
-5. Trap: "the electric field at a point depends on the test charge
+5. (M) Trap: "the electric field at a point depends on the test charge
    used to measure it." Decide the error, and the role of the test
    charge's smallness.
-6. Compute the electron-proton force in hydrogen at the Bohr radius
+6. (M) Compute the electron-proton force in hydrogen at the Bohr radius
    $5.29\times10^{-11}\,\text{m}$, and the electron's acceleration.
-7. Decide why the inverse-square exponent's precision matters, and
+7. (H) Decide why the inverse-square exponent's precision matters, and
    what a deviation would imply about light.
-8. Synthesise with B2 and G1: state Coulomb's law as the third law
+8. (H) Synthesise with B2 and G1: state Coulomb's law as the third law
    applied to charges, and identify what G1's polarization does to
    the "two-body" assumption.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter's content for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

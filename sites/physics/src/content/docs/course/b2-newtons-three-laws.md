@@ -143,25 +143,34 @@ inventory is done per body, which is B3's discipline.
 
 :::note[Quick check]
 
-1. State what each law claims, and what breaks if that one law alone
+1. (E) State what each law claims, and what breaks if that one law alone
    is dropped.
-2. Decide whether the car's frame, a lift descending at constant
+2. (E) Decide whether the car's frame, a lift descending at constant
    velocity, and Earth's surface are inertial, with one test each.
-3. A $2\,\text{kg}$ body accelerates at $3\,\text{m/s}^2$ under a
+3. (M) A $2\,\text{kg}$ body accelerates at $3\,\text{m/s}^2$ under a
    single unknown force. Compute the force, then the acceleration of
    the same force on $6\,\text{kg}$.
-4. Identify the third-law partner of each: (a) Earth pulls the Moon;
+4. (M) Identify the third-law partner of each: (a) Earth pulls the Moon;
    (b) a floor pushes up on your feet; (c) a bat hits a ball.
-5. Trap: "when you push a wall, the wall pushes back equally, so the
+5. (M) Trap: "when you push a wall, the wall pushes back equally, so the
    net force is zero and nothing can accelerate." Decide the double
    error.
-6. A lift accelerates upward at $a$. Write the scale reading in terms
+6. (M) A lift accelerates upward at $a$. Write the scale reading in terms
    of $m$, $g$, and $a$, and decide what a scale would show in free
    fall.
-7. What does the second law say a body needs to *move* at constant
+7. (H) What does the second law say a body needs to *move* at constant
    velocity, and which pre-Newtonian doctrine does that answer kill?
-8. Derive total-momentum conservation from the three laws in three
+8. (H) Derive total-momentum conservation from the three laws in three
    lines, naming where the third law does the work.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter's content for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

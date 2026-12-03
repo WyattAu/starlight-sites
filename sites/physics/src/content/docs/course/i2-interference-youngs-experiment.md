@@ -154,26 +154,36 @@ rhetoric.
 
 :::note[Quick check]
 
-1. Two slits $0.20\,\text{mm}$ apart, screen at $1.5\,\text{m}$,
+1. (E) Two slits $0.20\,\text{mm}$ apart, screen at $1.5\,\text{m}$,
    green $550\,\text{nm}$: compute the fringe spacing, and the
    third-order bright angle.
-2. The same apparatus with white light: describe the centre fringe
+2. (E) The same apparatus with white light: describe the centre fringe
    and the first few orders.
-3. State the condition for destructive interference in path
+3. (M) State the condition for destructive interference in path
    difference, and what happens to the *energy* at the dark fringes.
-4. Compute the thickness of a quarter-wave $\text{MgF}_2$ coating
+4. (M) Compute the thickness of a quarter-wave $\text{MgF}_2$ coating
    ($n = 1.38$) designed for $550\,\text{nm}$.
-5. Trap: "the dark fringes show light being absorbed or blocked."
+5. (M) Trap: "the dark fringes show light being absorbed or blocked."
    Decide what actually happens to the photons that would have
    landed there.
-6. Newton's rings form between a lens and a flat plate. Compute the
+6. (M) Newton's rings form between a lens and a flat plate. Compute the
    air-gap thickness at the third dark ring for $550\,\text{nm}$.
-7. Two speakers driven in phase emit $686\,\text{Hz}$; state the
+7. (H) Two speakers driven in phase emit $686\,\text{Hz}$; state the
    spacing of loud bands two metres away, and the phase of the
    quiet bands.
-8. Synthesise with E4 and C1: state what superposition adds (amplitudes
+8. (H) Synthesise with E4 and C1: state what superposition adds (amplitudes
    or intensities), and why the dark fringe's missing energy
    appears in the bright ones, the optical twin of C1's redistribution.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

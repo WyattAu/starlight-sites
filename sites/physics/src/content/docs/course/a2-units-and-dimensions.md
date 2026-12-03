@@ -182,28 +182,38 @@ the grammar, experiment fixes the content.
 
 :::note[Quick check]
 
-1. Express the newton, the joule, the watt, and the pascal in base
+1. (E) Express the newton, the joule, the watt, and the pascal in base
    dimensions $[M]$, $[L]$, $[T]$.
-2. Check each for homogeneity and flag the failures:
+2. (E) Check each for homogeneity and flag the failures:
    $v = at$; $s = ut + \tfrac{1}{2}at^2$; $F = 6\pi\eta r v$ for
    Stokes drag with $[\eta] = [M][L]^{-1}[T]^{-1}$.
-3. Derive the form of the wave speed $v$ on a string in terms of tension
+3. (M) Derive the form of the wave speed $v$ on a string in terms of tension
    $T$ (dimensions $[M][L][T]^{-2}$) and mass per length $\mu$.
-4. What did the Mars Climate Orbiter's two teams disagree about, and why
+4. (M) What did the Mars Climate Orbiter's two teams disagree about, and why
    did the trajectory equations fail to complain?
-5. Trap: "dimensional analysis proves the pendulum formula
+5. (M) Trap: "dimensional analysis proves the pendulum formula
    $T = 2\pi\sqrt{L/g}$." Decide exactly what the method proves and
    what it cannot reach.
-6. Apply the pi theorem: the oscillation period $\omega$ of a mass on a
+6. (M) Apply the pi theorem: the oscillation period $\omega$ of a mass on a
    spring involves $m$ and $k$ with $[k] = [M][T]^{-2}$. Count
    quantities, dimensions, and dimensionless groups, and state the forced
    form.
-7. The fine-structure constant is $1/137$. Decide why a dimensionless
+7. (H) The fine-structure constant is $1/137$. Decide why a dimensionless
    constant's *value* bothers physicists more than its size, and contrast
    a constant of $10^{-35}$.
-8. Synthesise with A1: units are a type system. Decide what the Orbiter's
+8. (H) Synthesise with A1: units are a type system. Decide what the Orbiter's
    failure was in type language, and what Chapter A3 will add to every
    number a type system can carry.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

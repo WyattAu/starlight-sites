@@ -145,26 +145,35 @@ winter physics is real physics.
 
 :::note[Quick check]
 
-1. State the three properties of electric charge that this chapter
+1. (E) State the three properties of electric charge that this chapter
    establishes, and give the experiment behind one of them.
-2. A glass rod is rubbed with silk and acquires $+2.5\,\text{nC}$.
+2. (E) A glass rod is rubbed with silk and acquires $+2.5\,\text{nC}$.
    Compute the number of electrons transferred and their direction.
-3. Explain the difference between charging by conduction, charging
+3. (M) Explain the difference between charging by conduction, charging
    by induction, and polarization, with one demonstration each.
-4. A charged comb attracts neutral paper bits. State the mechanism,
+4. (M) A charged comb attracts neutral paper bits. State the mechanism,
    and decide whether the paper could be repelled by the same comb
    at any distance.
-5. Trap: "static electricity means charge that does not move, so
+5. (M) Trap: "static electricity means charge that does not move, so
    conductors cannot hold static charge." Decide the two errors.
-6. Millikan balances a drop of mass $8.0\times10^{-15}\,\text{kg}$
+6. (M) Millikan balances a drop of mass $8.0\times10^{-15}\,\text{kg}$
    against a field of $4.9\times10^4\,\text{V/m}$. Compute the
    charge, and its value in units of $e$.
-7. Decide why humidity ruins static demonstrations, and what it does
+7. (H) Decide why humidity ruins static demonstrations, and what it does
    to the held charge.
-8. Synthesise with A2 and F2: charge is quantized in units whose size
+8. (H) Synthesise with A2 and F2: charge is quantized in units whose size
    Millikan measured; state why the quantization was invisible in
    Franklin's era, and what the gas law's mole arithmetic has to do
    with the same counting logic.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter's content for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

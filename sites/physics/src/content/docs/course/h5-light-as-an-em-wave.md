@@ -149,23 +149,33 @@ of matter's timescales the wave's frequency matches.
 
 :::note[Quick check]
 
-1. Compute the frequency of green light ($\lambda = 550\,\text{nm}$),
+1. (E) Compute the frequency of green light ($\lambda = 550\,\text{nm}$),
    and the period in femtoseconds.
-2. Compute the electric and magnetic amplitudes of sunlight with
+2. (E) Compute the electric and magnetic amplitudes of sunlight with
    $I = 1361\,\text{W/m}^2$.
-3. State the phase relation of $\mathbf{E}$ and $\mathbf{B}$ in a
+3. (M) State the phase relation of $\mathbf{E}$ and $\mathbf{B}$ in a
    plane wave, and the two perpendicularity rules.
-4. Compute the intensity of a wave with $E_0 = 100\,\text{V/m}$, and
+4. (M) Compute the intensity of a wave with $E_0 = 100\,\text{V/m}$, and
    compare with a phone's Wi-Fi exposure.
-5. Trap: "X-rays are more dangerous than radio because they are
+5. (M) Trap: "X-rays are more dangerous than radio because they are
    stronger waves." Decide the two errors in the sentence.
-6. Compute the wavelength range of visible light in frequency, and
+6. (M) Compute the wavelength range of visible light in frequency, and
    state why vision sits where the Sun's output peaks.
-7. A polarizer passes $50\%$ of unpolarized light. Compute the
+7. (H) A polarizer passes $50\%$ of unpolarized light. Compute the
    transmission through a second at $60^\circ$, using Malus's law.
-8. Synthesise with H4 and E3: state what the wave's speed owes to
+8. (H) Synthesise with H4 and E3: state what the wave's speed owes to
    $\varepsilon_0$ and $\mu_0$, and what a radio wave and a green
    photon share that a sound wave and a water wave do not.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

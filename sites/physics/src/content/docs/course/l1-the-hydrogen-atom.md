@@ -157,25 +157,35 @@ casualty.
 
 :::note[Quick check]
 
-1. Compute the Balmer series' first four wavelengths from Rydberg's
+1. (E) Compute the Balmer series' first four wavelengths from Rydberg's
    formula, and compare with Balmer's 1885 measurements.
-2. Compute the energy of the $n = 3$ and $n = 2$ levels, and the
+2. (E) Compute the energy of the $n = 3$ and $n = 2$ levels, and the
    H-alpha photon's energy.
-3. State which series is visible, which is ultraviolet, and which
+3. (M) State which series is visible, which is ultraviolet, and which
    the quasar redshifts read.
-4. Derive $E_n = -13.6/n^2\,\text{eV}$'s radius counterpart,
+4. (M) Derive $E_n = -13.6/n^2\,\text{eV}$'s radius counterpart,
    $r_n = n^2 \times 0.529\,\text{Å}$, and state how the orbits'
    spacing behaves as $n$ grows.
-5. Trap: "Bohr's orbits show the electron circling like a planet."
+5. (M) Trap: "Bohr's orbits show the electron circling like a planet."
    Decide what the modern picture is and why the circling must go.
-6. An absorption line at $121.6\,\text{nm}$ appears at
+6. (M) An absorption line at $121.6\,\text{nm}$ appears at
    $486.4\,\text{nm}$ in a quasar's spectrum. Compute the redshift,
    and what it measures.
-7. Decide why Kirchhoff and Bunsen could discover new elements by
+7. (H) Decide why Kirchhoff and Bunsen could discover new elements by
    spectrum, and which two they found.
-8. Synthesise with K4 and C3: state what the atom's eigenfunctions
+8. (H) Synthesise with K4 and C3: state what the atom's eigenfunctions
    are in C3's landscape language, and what the Lamb shift's demand
    for QED added to K4's equation.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

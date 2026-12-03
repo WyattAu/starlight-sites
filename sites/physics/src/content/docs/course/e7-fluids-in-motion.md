@@ -172,25 +172,34 @@ them.
 
 :::note[Quick check]
 
-1. Water flows at $2\,\text{m/s}$ in a $5\,\text{cm}$ pipe that
+1. (E) Water flows at $2\,\text{m/s}$ in a $5\,\text{cm}$ pipe that
    narrows to $2.5\,\text{cm}$. Compute the new speed.
-2. For the same constriction, compute the pressure drop across it.
-3. Derive Torricelli's law from Bernoulli, and compute the efflux
+2. (E) For the same constriction, compute the pressure drop across it.
+3. (M) Derive Torricelli's law from Bernoulli, and compute the efflux
    speed for a hole $1\,\text{m}$ below the surface.
-4. State the four conditions Bernoulli's derivation assumes, and name
+4. (M) State the four conditions Bernoulli's derivation assumes, and name
    one flow where each fails.
-5. Trap: "a jet of fast air has low pressure, so it cannot push a
+5. (M) Trap: "a jet of fast air has low pressure, so it cannot push a
    ping-pong ball into it." Decide what the trap ignores about driven
    jets.
-6. A Pitot tube reads stagnation-to-static difference $500\,\text{Pa}$
+6. (M) A Pitot tube reads stagnation-to-static difference $500\,\text{Pa}$
    in air ($\rho = 1.2\,\text{kg/m}^3$). Compute the airspeed.
-7. Decide why a chimney draws better when it is taller, in Bernoulli
+7. (H) Decide why a chimney draws better when it is taller, in Bernoulli
    language, and why the answer involves the air's density
    difference rather than speed.
-8. Synthesise with E6 and C2: state what is conserved along a
+8. (H) Synthesise with E6 and C2: state what is conserved along a
    streamline, what continuity adds, and why the narrowing pipe's
    pressure drop is energy conservation wearing E6's statics as a
    baseline.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter's content for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

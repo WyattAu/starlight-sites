@@ -156,27 +156,37 @@ active feedback.
 
 :::note[Quick check]
 
-1. A potential is $U(x) = \tfrac{1}{2}kx^2$ with $k = 40\,\text{N/m}$.
+1. (E) A potential is $U(x) = \tfrac{1}{2}kx^2$ with $k = 40\,\text{N/m}$.
    Compute the force at $x = 0.2\,\text{m}$, and state its direction.
-2. For $U(x) = ax^4 - bx^2$ with $a, b > 0$, find every equilibrium
+2. (E) For $U(x) = ax^4 - bx^2$ with $a, b > 0$, find every equilibrium
    and classify each by the second derivative.
-3. A particle of total energy $E = 5\,\text{J}$ moves in a well whose
+3. (M) A particle of total energy $E = 5\,\text{J}$ moves in a well whose
    minimum is $0\,\text{J}$ at $x = 0$. Compute its speed at the
    bottom for $m = 0.5\,\text{kg}$, and describe the turning points.
-4. State why the body cannot be found where $U(x) > E$, in classical
+4. (M) State why the body cannot be found where $U(x) > E$, in classical
    mechanics, and name the theory where the statement fails.
-5. Trap: "at the bottom of the well the force is zero, so a body
+5. (M) Trap: "at the bottom of the well the force is zero, so a body
    placed there stays at rest forever." Decide what the trap confuses,
    and what happens to a body given a small push.
-6. A bond potential has $U''(r_0) = 57\,\text{J/m}^2$ and the reduced
+6. (M) A bond potential has $U''(r_0) = 57\,\text{J/m}^2$ and the reduced
    mass is $1.6 \times 10^{-26}\,\text{kg}$. Compute the vibrational
    angular frequency and convert it to a wavenumber in $\text{cm}^{-1}$.
-7. Decide, from the graph alone, how the period of oscillation in a
+7. (H) Decide, from the graph alone, how the period of oscillation in a
    well changes as the energy line rises, and why the harmonic
    approximation fails first at large amplitude.
-8. Synthesise with C2: the loop-the-loop's minimum height came from a
+8. (H) Synthesise with C2: the loop-the-loop's minimum height came from a
    speed condition. Decide how the same problem looks on a $U(x)$
    diagram along the track, and where the turning point sits.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

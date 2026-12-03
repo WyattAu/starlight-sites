@@ -150,25 +150,35 @@ postulate is the velocity law's fixed point.
 
 :::note[Quick check]
 
-1. Sketch the three causal zones of an event, and state what can
+1. (E) Sketch the three causal zones of an event, and state what can
    cross into each.
-2. Compute the composed speed of $0.6c$ and $0.6c$, and the same via
+2. (E) Compute the composed speed of $0.6c$ and $0.6c$, and the same via
    rapidities.
-3. State why spacelike-separated events have no invariant order,
+3. (M) State why spacelike-separated events have no invariant order,
    and why that cannot cause causal contradictions.
-4. A muon lives $2.2\,\mu\text{s}$ proper. Compute its rapidity if
+4. (M) A muon lives $2.2\,\mu\text{s}$ proper. Compute its rapidity if
    $\gamma = 10$, and its speed.
-5. Trap: "relativity forbids anything from moving faster than
+5. (M) Trap: "relativity forbids anything from moving faster than
    light." Decide what is forbidden, and give two things that do
    move faster without carrying information.
-6. Two events are simultaneous in one frame and separated by
+6. (M) Two events are simultaneous in one frame and separated by
    $3\times10^8\,\text{m}$. Compute their interval's sign, and
    state which zone they occupy.
-7. Decide why the light cone's $45^\circ$ boundary is the same line
+7. (H) Decide why the light cone's $45^\circ$ boundary is the same line
    in every frame, and what that means for the cone's universality.
-8. Synthesise with J1 and D1: state which postulate sets the cone's
+8. (H) Synthesise with J1 and D1: state which postulate sets the cone's
    opening, and what the cone does to J1's "elsewhere" versus D1's
    gravity reach (which extends without limit).
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

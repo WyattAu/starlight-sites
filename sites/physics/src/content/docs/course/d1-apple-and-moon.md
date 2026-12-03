@@ -160,25 +160,35 @@ see it circling overhead.
 
 :::note[Quick check]
 
-1. Compute $g$ at the altitude of the International Space Station
+1. (E) Compute $g$ at the altitude of the International Space Station
    ($400\,\text{km}$), and state whether the crew is in "zero gravity."
-2. Use Kepler's third law to find the orbital radius of a
+2. (E) Use Kepler's third law to find the orbital radius of a
    geostationary satellite ($T = 24\,\text{h}$), and its speed.
-3. Derive $T^2 \propto r^3$ for a circular orbit from
+3. (M) Derive $T^2 \propto r^3$ for a circular orbit from
    $GMm/r^2 = mv^2/r$.
-4. Compute the escape speed from Earth's surface, and the orbital
+4. (M) Compute the escape speed from Earth's surface, and the orbital
    speed at the surface, and state their ratio.
-5. Trap: "the Moon does not fall because it is beyond Earth's
+5. (M) Trap: "the Moon does not fall because it is beyond Earth's
    gravity." Decide the two errors, and give the observation that
    refutes the second.
-6. A body sits at the centre of a uniform spherical shell. Decide the
+6. (M) A body sits at the centre of a uniform spherical shell. Decide the
    net force, and why the shell theorem makes the interior of a planet
    a different problem from its surface.
-7. Decide why $G$ is so much harder to measure than $g$, and what
+7. (H) Decide why $G$ is so much harder to measure than $g$, and what
    Cavendish's torsion balance actually measured.
-8. Synthesise with C2: the Moon's kinetic energy is constant on a
+8. (H) Synthesise with C2: the Moon's kinetic energy is constant on a
    circular orbit. Decide what gravity's work is, and how an elliptical
    orbit changes the ledger.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

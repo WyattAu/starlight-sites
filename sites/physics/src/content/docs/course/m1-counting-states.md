@@ -137,25 +137,35 @@ closely.
 
 :::note[Quick check]
 
-1. Define microstate, macrostate, and multiplicity, with one
+1. (E) Define microstate, macrostate, and multiplicity, with one
    example each for a gas in a box.
-2. Compute the number of microstates of $10$ distinguishable coins,
+2. (E) Compute the number of microstates of $10$ distinguishable coins,
    and the multiplicity of the $5$-$5$ split.
-3. State the fundamental postulate, and what it makes equally
+3. (M) State the fundamental postulate, and what it makes equally
    likely.
-4. Compute the entropy change of F5's free expansion ($1$ mole into
+4. (M) Compute the entropy change of F5's free expansion ($1$ mole into
    doubled volume) from the multiplicity ratio, and compare with
    the answer there.
-5. Trap: "the most probable macrostate is the only state the system
+5. (M) Trap: "the most probable macrostate is the only state the system
    can be in." Decide what large $N$ actually guarantees, and what
    fluctuations do to the claim.
-6. Compute the relative energy fluctuation of a system of $10^{18}$
+6. (M) Compute the relative energy fluctuation of a system of $10^{18}$
    particles, and state the experimental regime it describes.
-7. Decide why irreversibility strengthens with system size, from
+7. (H) Decide why irreversibility strengthens with system size, from
    the multiplicity ratio's scaling.
-8. Synthesise with F5 and C5: state what M1's counting supplies
+8. (H) Synthesise with F5 and C5: state what M1's counting supplies
    that F5's thermodynamic entropy lacked, and which conservation
    law the wandering respects while it explores.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

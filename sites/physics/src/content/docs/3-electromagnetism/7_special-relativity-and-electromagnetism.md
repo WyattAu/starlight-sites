@@ -238,6 +238,16 @@ Special relativity and electromagnetism are two aspects of the same theory. Elec
 7. (M) A field $\mathbf{E} = E_0\hat{\mathbf{y}}$, $\mathbf{B} = 0$ is boosted along $\hat{\mathbf{x}}$. Compute which components change and which do not, and state the parallel-versus-perpendicular rule the pitfalls warn about.
 8. (H) Synthesise the direction of the logic: Maxwell's equations contain $c$; relativity declares $c$ invariant for everyone. Decide which theory constrained which, and what this says about finding Maxwell's equations in a post-relativistic course.
 
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
+
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">

@@ -143,29 +143,38 @@ by Newton's gravity eighty years later.
 
 :::note[Quick check]
 
-1. Convert $120\,\text{rpm}$ to radians per second, and state why
+1. (E) Convert $120\,\text{rpm}$ to radians per second, and state why
    radians are the native unit of $\omega$.
-2. A wheel brakes from $30\,\text{rad/s}$ to rest with constant
+2. (E) A wheel brakes from $30\,\text{rad/s}$ to rest with constant
    $\alpha = -6\,\text{rad/s}^2$. Compute the stopping time and the
    angle swept.
-3. A record spins at $33\,\text{rpm}$ with radius $0.15\,\text{m}$.
+3. (M) A record spins at $33\,\text{rpm}$ with radius $0.15\,\text{m}$.
    Compute the speed of a point on its rim, via $v = \omega r$.
-4. A skater at $I = 4.6\,\text{kg}\,\text{m}^2$ spins at
+4. (M) A skater at $I = 4.6\,\text{kg}\,\text{m}^2$ spins at
    $0.5\,\text{rev/s}$ and pulls in to
    $I = 1.0\,\text{kg}\,\text{m}^2$. Compute the new spin rate and
    the ratio of kinetic energies.
-5. Trap: "angular momentum is conserved, so a spinning body's angular
+5. (M) Trap: "angular momentum is conserved, so a spinning body's angular
    velocity never changes." Decide the hidden assumption the trap
    drops.
-6. Kepler's second law: a comet moves fastest at perihelion. Decide
+6. (M) Kepler's second law: a comet moves fastest at perihelion. Decide
    what is conserved that forces this, and what gravity cannot supply.
-7. State the torque definition this chapter's conservation law points
+7. (H) State the torque definition this chapter's conservation law points
    toward: what must be zero for $L$ to stay fixed, and what quantity
    changes $L$ at what rate?
-8. Synthesise with A5: angular momentum is $\mathbf{r} \times
+8. (H) Synthesise with A5: angular momentum is $\mathbf{r} \times
    \mathbf{p}$, a cross product. Decide why the lever arm's
    perpendicular component is the one that counts, and what a push
    along the line to the axis cannot do.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter's content for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

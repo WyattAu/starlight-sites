@@ -165,29 +165,38 @@ fitted.
 
 :::note[Quick check]
 
-1. A top with $I = 2.0 \times 10^{-4}\,\text{kg}\,\text{m}^2$ spins at
+1. (E) A top with $I = 2.0 \times 10^{-4}\,\text{kg}\,\text{m}^2$ spins at
    $150\,\text{rad/s}$, its centre of mass $0.04\,\text{m}$ from the
    pivot, mass $0.05\,\text{kg}$. Compute the precession rate in
    rad/s and in revolutions per second.
-2. A bicycle wheel of $I = 0.20\,\text{kg}\,\text{m}^2$ spins at
+2. (E) A bicycle wheel of $I = 0.20\,\text{kg}\,\text{m}^2$ spins at
    $50\,\text{rad/s}$ and is held by one axle end, centre of mass
    $0.30\,\text{m}$ out, mass $2.0\,\text{kg}$. Compute $\Omega$, and
    the time for one revolution.
-3. State why a torque perpendicular to $\mathbf{L}$ cannot change
+3. (M) State why a torque perpendicular to $\mathbf{L}$ cannot change
    $|\mathbf{L}|$, using the dot product $d(\mathbf{L}\cdot\mathbf{L})$.
-4. Earth's precession takes 26,000 years. Compute the angular rate in
+4. (M) Earth's precession takes 26,000 years. Compute the angular rate in
    rad/s, and state which torque supplies it.
-5. Trap: "the gyroscope stays up because its spin cancels gravity's
+5. (M) Trap: "the gyroscope stays up because its spin cancels gravity's
    torque." Decide the error, and say what the torque actually does.
-6. A phone is tossed spinning about its long axis, its thin axis, and
+6. (M) A phone is tossed spinning about its long axis, its thin axis, and
    its middle axis. Rank the outcomes by stability, and name the
    theorem.
-7. A spacecraft points a telescope by spinning a reaction wheel. Decide
+7. (H) A spacecraft points a telescope by spinning a reaction wheel. Decide
    which angular momentum is conserved, and why the body turns the
    other way.
-8. Synthesise with B6 and C4: the skater's spin-up, the rifle's
+8. (H) Synthesise with B6 and C4: the skater's spin-up, the rifle's
    bullet, and the elastic collision's angular momentum. Decide what
    all three share, and what each one adds that the others do not.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter's content for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

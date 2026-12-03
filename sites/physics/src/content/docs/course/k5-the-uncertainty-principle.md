@@ -159,25 +159,35 @@ microseconds to $10^{10}$ years across neighbours.
 
 :::note[Quick check]
 
-1. Compute the momentum uncertainty of an electron confined to
+1. (E) Compute the momentum uncertainty of an electron confined to
    $0.5\,\text{Å}$, and its speed uncertainty.
-2. Compute the kinetic energy that uncertainty implies
+2. (E) Compute the kinetic energy that uncertainty implies
    ($\hbar^2/2m\Delta x^2$), and compare with hydrogen's
    $13.6\,\text{eV}$.
-3. State what pairs with what in the two uncertainty relations, and
+3. (M) State what pairs with what in the two uncertainty relations, and
    which constant prices the exchange.
-4. Derive why the uncertainty is Fourier reciprocity, connecting to
+4. (M) Derive why the uncertainty is Fourier reciprocity, connecting to
    E5's aperture-spread trade.
-5. Trap: "the uncertainty principle means we can't measure precisely
+5. (M) Trap: "the uncertainty principle means we can't measure precisely
    because instruments are imperfect." Decide the error.
-6. Compute the STM current change when the tip-sample gap shrinks
+6. (M) Compute the STM current change when the tip-sample gap shrinks
    by $1\,\text{Å}$ ($\kappa \approx 10\,\text{nm}^{-1}$).
-7. Decide why the Sun burns at $15$ million kelvin instead of the
+7. (H) Decide why the Sun burns at $15$ million kelvin instead of the
    billions the classical barrier demands, and which law supplies
    the discount.
-8. Synthesise with J4 and K3: state what the uncertainty shares with
+8. (H) Synthesise with J4 and K3: state what the uncertainty shares with
    E5's Fourier pair, what Bell's experiments said about hidden
    variables, and why entanglement carries no signal (J4's cone).
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

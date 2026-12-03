@@ -144,25 +144,35 @@ discipline's single object of worship.
 
 :::note[Quick check]
 
-1. Define the canonical ensemble's setting, and what distinguishes
+1. (E) Define the canonical ensemble's setting, and what distinguishes
    it from M1's isolated counting.
-2. Compute $Z$ for a three-level ladder ($0$, $\varepsilon$,
+2. (E) Compute $Z$ for a three-level ladder ($0$, $\varepsilon$,
    $2\varepsilon$) and the ground-state probability at
    $\beta\varepsilon = 2$.
-3. Derive the Boltzmann factor from M2's slope, and state where the
+3. (M) Derive the Boltzmann factor from M2's slope, and state where the
    reservoir's entropy enters.
-4. Compute the average energy of the two-level system at
+4. (M) Compute the average energy of the two-level system at
    $\beta\varepsilon = 1$, and the excited fraction.
-5. Trap: "the partition function is just the normalization, so it
+5. (M) Trap: "the partition function is just the normalization, so it
    carries no physics." Decide what the derivatives actually give.
-6. State Einstein's and Debye's use of the partition function for
+6. (M) State Einstein's and Debye's use of the partition function for
    solids, and what the Einstein model gets right and wrong.
-7. Decide why the equipartition theorem (F3's $\tfrac{1}{2}kT$ per
+7. (H) Decide why the equipartition theorem (F3's $\tfrac{1}{2}kT$ per
    degree) emerges from the partition function at high temperature,
    and when it fails (K1's catastrophe).
-8. Synthesise with K1 and F6: state which of K1's spectra is the
+8. (H) Synthesise with K1 and F6: state which of K1's spectra is the
    radiation field's partition function, and what F6's engines
    compute with $F = -kT\ln Z$.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

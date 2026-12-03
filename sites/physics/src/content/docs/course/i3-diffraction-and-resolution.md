@@ -148,27 +148,37 @@ Abbe's limit actually assumed.
 
 :::note[Quick check]
 
-1. Compute the angular resolution of a $100\,\text{mm}$ binocular at
+1. (E) Compute the angular resolution of a $100\,\text{mm}$ binocular at
    $550\,\text{nm}$, in arcseconds.
-2. A single slit of width $0.05\,\text{mm}$ is lit by
+2. (E) A single slit of width $0.05\,\text{mm}$ is lit by
    $600\,\text{nm}$. Compute the first minimum's angle and the
    central band's full width on a $2\,\text{m}$ screen.
-3. State Rayleigh's criterion in words, and why the factor is 1.22
+3. (M) State Rayleigh's criterion in words, and why the factor is 1.22
    for circles and absent for slits.
-4. Compute the diffraction-limited resolution of a $2.4\,\text{m}$
+4. (M) Compute the diffraction-limited resolution of a $2.4\,\text{m}$
    telescope at $550\,\text{nm}$, and the smallest crater it could
    resolve on the Moon ($3.8\times10^8\,\text{m}$ away).
-5. Trap: "a bigger magnification resolves more detail." Decide what
+5. (M) Trap: "a bigger magnification resolves more detail." Decide what
    magnification cannot buy, and what actually raises resolution.
-6. Compute the human eye's diffraction limit ($D = 3\,\text{mm}$)
+6. (M) Compute the human eye's diffraction limit ($D = 3\,\text{mm}$)
    and compare with the $0.1\,\text{mm}$ cones' spacing at the
    fovea: which limit are you living under?
-7. A grating has $600$ lines per millimetre. Compute the first-order
+7. (H) A grating has $600$ lines per millimetre. Compute the first-order
    angle for $550\,\text{nm}$, and state what makes gratings better
    dispersers than prisms.
-8. Synthesise with E5 and I2: state the Fourier reciprocity between
+8. (H) Synthesise with E5 and I2: state the Fourier reciprocity between
    aperture and spread, and what interference and diffraction share
    (phase bookkeeping) that reflection lacks.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

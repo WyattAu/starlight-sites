@@ -176,29 +176,39 @@ arithmetic in different costumes.
 
 :::note[Quick check]
 
-1. A $1200\,\text{Hz}$ siren moves at $30\,\text{m/s}$. Compute the
+1. (E) A $1200\,\text{Hz}$ siren moves at $30\,\text{m/s}$. Compute the
    frequency heard approaching and receding, and the pitch jump at
    the pass.
-2. Derive the moving-source formula from wavefront spacing, and state
+2. (E) Derive the moving-source formula from wavefront spacing, and state
    why the source's speed cannot exceed the wave speed without the
    formula failing.
-3. An observer at $20\,\text{m/s}$ approaches a stationary
+3. (M) An observer at $20\,\text{m/s}$ approaches a stationary
    $500\,\text{Hz}$ horn. Compute the heard frequency, and compare
    with the same relative motion but source-driven.
-4. Compute the relativistic redshift for $u = 0.1c$, and compare with
+4. (M) Compute the relativistic redshift for $u = 0.1c$, and compare with
    the sound-like first-order guess.
-5. Trap: "the siren's frequency changes when the ambulance passes."
+5. (M) Trap: "the siren's frequency changes when the ambulance passes."
    Decide what changes and what does not, at the source.
-6. Radar at $10.5\,\text{GHz}$ reflects from a car approaching at
+6. (M) Radar at $10.5\,\text{GHz}$ reflects from a car approaching at
    $30\,\text{m/s}$. Compute the beat between transmitted and
    received waves, and decide why the gun needs gigahertz carriers.
-7. A galaxy's $z = 1$: its lines arrive at double their emitted
+7. (H) A galaxy's $z = 1$: its lines arrive at double their emitted
    wavelength. Compute the recession speed under the simple
    interpretation, and state what the relativistic formula gives.
-8. Synthesise with E4: a stationary siren and its receding echo beat
+8. (H) Synthesise with E4: a stationary siren and its receding echo beat
    against each other. Compute the beat rate for a wall receding at
    $5\,\text{m/s}$ from a $400\,\text{Hz}$ source, and identify the
    setup as an interference measurement of speed.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

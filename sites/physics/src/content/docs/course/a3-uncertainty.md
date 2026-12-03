@@ -160,27 +160,36 @@ uncertainty, because that is where the width lives.
 
 :::note[Quick check]
 
-1. State the difference between random and systematic error, and the
+1. (E) State the difference between random and systematic error, and the
    remedy for each.
-2. A reading of $L = 21.6\,\text{cm}$ is recorded to the millimetre.
+2. (E) A reading of $L = 21.6\,\text{cm}$ is recorded to the millimetre.
    State the honest uncertainty and explain what the last digit claims.
-3. Compute $f = a \cdot b$ with $a = 3.0 \pm 0.1$ and
+3. (M) Compute $f = a \cdot b$ with $a = 3.0 \pm 0.1$ and
    $b = 4.00 \pm 0.04$: give $f$ with its propagated width.
-4. Why does repeating a measurement 100 times reduce the random scatter
+4. (M) Why does repeating a measurement 100 times reduce the random scatter
    of the average by only a factor of ten, and what does repetition do
    to a systematic offset?
-5. Trap: "the laboratory's value of $g$ is $9.81\,\text{m/s}^2$
+5. (M) Trap: "the laboratory's value of $g$ is $9.81\,\text{m/s}^2$
    exactly, since it is printed in the textbook." Decide what the
    printed value actually is, and what uncertainty hides in the print.
-6. A measured $g = 9.70 \pm 0.03$ from a pendulum disagrees with the
+6. (M) A measured $g = 9.70 \pm 0.03$ from a pendulum disagrees with the
    accepted $9.81 \pm 0.01$. Decide what kind of error this is evidence
    of, and name the two suspects in a pendulum measurement.
-7. Apply the power rule: $V = a^3$ with $a = 1.00 \pm 0.01$. Give $V$
+7. (H) Apply the power rule: $V = a^3$ with $a = 1.00 \pm 0.01$. Give $V$
    and its width, and state which rule you used and why the factor of
    three appears.
-8. Synthesise with A1: the modelling loop's test step compares prediction
+8. (H) Synthesise with A1: the modelling loop's test step compares prediction
    to measurement. Decide what a prediction without an error bar fails
    to do, and what two numbers every honest comparison needs.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter's content for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

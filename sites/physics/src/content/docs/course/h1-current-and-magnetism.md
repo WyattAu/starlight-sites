@@ -163,25 +163,35 @@ carriers merely wiggle.
 
 :::note[Quick check]
 
-1. Compute the drift velocity for $5\,\text{A}$ in a $2\,\text{mm}^2$
+1. (E) Compute the drift velocity for $5\,\text{A}$ in a $2\,\text{mm}^2$
    copper wire, and the electron's thermal speed for comparison.
-2. State the three conditions that make the magnetic force zero, and
+2. (E) State the three conditions that make the magnetic force zero, and
    the angle that maximises it.
-3. Compute the force per metre between two parallel $10\,\text{A}$
+3. (M) Compute the force per metre between two parallel $10\,\text{A}$
    wires $5\,\text{mm}$ apart, and state the direction rule.
-4. Derive why magnetic forces do no work, from $dW = \mathbf{F}\cdot
+4. (M) Derive why magnetic forces do no work, from $dW = \mathbf{F}\cdot
    d\mathbf{s}$ and the cross product's geometry.
-5. Trap: "electricity travels at light speed because electrons move
+5. (M) Trap: "electricity travels at light speed because electrons move
    that fast in wires." Decide the two speeds being confused.
-6. An electron moves perpendicular to a $0.5\,\text{T}$ field at
+6. (M) An electron moves perpendicular to a $0.5\,\text{T}$ field at
    $2\times10^6\,\text{m/s}$. Compute the force and the circle's
    radius.
-7. Decide why motors need coils with hundreds of turns rather than
+7. (H) Decide why motors need coils with hundreds of turns rather than
    single straight wires, from the force formula's size.
-8. Synthesise with G2 and C5: state what the magnetic force shares
+8. (H) Synthesise with G2 and C5: state what the magnetic force shares
    with Coulomb's (and what it lacks), and why a charged particle's
    circular motion conserves kinetic energy the way the skater's
    spin did.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

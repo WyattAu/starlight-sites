@@ -157,29 +157,38 @@ principle.
 
 :::note[Quick check]
 
-1. An engine absorbs $900\,\text{J}$ at $600\,\text{K}$ and rejects
+1. (E) An engine absorbs $900\,\text{J}$ at $600\,\text{K}$ and rejects
    $400\,\text{J}$ at $300\,\text{K}$. Compute its efficiency, its
    total entropy change, and whether it is possible.
-2. Compute the Carnot efficiency for a steam turbine with steam at
+2. (E) Compute the Carnot efficiency for a steam turbine with steam at
    $810\,\text{K}$ rejecting to $300\,\text{K}$, and compare with a
    real plant's $40\%$.
-3. State why the bound depends only on temperatures, in one sentence,
+3. (M) State why the bound depends only on temperatures, in one sentence,
    and what quantity the temperatures price.
-4. A refrigerator holds $4^\circ\text{C}$ against a
+4. (M) A refrigerator holds $4^\circ\text{C}$ against a
    $25^\circ\text{C}$ kitchen. Compute the maximum COP, and the
    minimum work to remove $1\,\text{kJ}$.
-5. Trap: "a Carnot engine with $T_h = T_c$ still delivers work if
+5. (M) Trap: "a Carnot engine with $T_h = T_c$ still delivers work if
    the cycle is run very slowly." Decide the error.
-6. The Stirling engine's regenerator stores heat internally. Decide
+6. (M) The Stirling engine's regenerator stores heat internally. Decide
    whether it can beat Carnot, and what its real efficiency limit
    is.
-7. A coal plant produces $1\,\text{GW}$ electric at $40\%$
+7. (H) A coal plant produces $1\,\text{GW}$ electric at $40\%$
    efficiency. Compute the heat rejected per second, and the river's
    temperature rise if cooled by $50\,\text{m}^3/\text{s}$ of water.
-8. Synthesise with F5 and F4: state where entropy is generated in an
+8. (H) Synthesise with F5 and F4: state where entropy is generated in an
    Otto cycle, what the exhaust's temperature says about the
    irreversible loss, and which law caps the plant that F4's
    processes run.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter's content for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

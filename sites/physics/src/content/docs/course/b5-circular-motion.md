@@ -147,28 +147,38 @@ questions.
 
 :::note[Quick check]
 
-1. Compute the centripetal acceleration of a car at $20\,\text{m/s}$
+1. (E) Compute the centripetal acceleration of a car at $20\,\text{m/s}$
    on a curve of radius $50\,\text{m}$, in units of $g$.
-2. Derive the circular-orbit acceleration in period form,
+2. (E) Derive the circular-orbit acceleration in period form,
    $a = 4\pi^2 r/T^2$, and evaluate it for a geostationary satellite
    ($r = 4.2 \times 10^7\,\text{m}$, $T = 86{,}164\,\text{s}$).
-3. Derive the ideal banked-curve relation $\tan\theta = v^2/(gr)$
+3. (M) Derive the ideal banked-curve relation $\tan\theta = v^2/(gr)$
    from the two components of the normal force on a frictionless bank.
-4. A roller-coaster cart passes the top of a loop of radius $r$ at
+4. (M) A roller-coaster cart passes the top of a loop of radius $r$ at
    speed $v$. Write the track's normal force there, and derive the
    minimum speed that keeps contact.
-5. Trap: "the centrifugal force is real: you feel it pressed against
+5. (M) Trap: "the centrifugal force is real: you feel it pressed against
    the carousel wall." Decide what is real, what is bookkeeping, and
    which inventory questions the outward force fails.
-6. Decide the hurricane mechanism: why do northern-hemisphere storms
+6. (M) Decide the hurricane mechanism: why do northern-hemisphere storms
    spiral counterclockwise, and why does bathtub drainage not follow
    the same rule?
-7. An astronaut floats weightless inside the station. Decide whether
+7. (H) An astronaut floats weightless inside the station. Decide whether
    gravity has vanished, what $a = v^2/r$ equals at the station's
    altitude, and what weightlessness is the absence of.
-8. Synthesise: Einstein's 1907 thought, free fall feels like no force.
+8. (H) Synthesise: Einstein's 1907 thought, free fall feels like no force.
    Decide what that makes fictitious forces and gravity share, and
    name the theory that grew from taking it seriously.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

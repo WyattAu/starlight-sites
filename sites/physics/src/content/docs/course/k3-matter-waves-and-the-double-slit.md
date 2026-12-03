@@ -152,26 +152,36 @@ anyone noticed the finer structure.
 
 :::note[Quick check]
 
-1. Compute the de Broglie wavelength of an electron at $50\,\text{eV}$,
+1. (E) Compute the de Broglie wavelength of an electron at $50\,\text{eV}$,
    and compare with atomic spacings.
-2. Compute the wavelength of a proton at the same kinetic energy,
+2. (E) Compute the wavelength of a proton at the same kinetic energy,
    and state why the electron is the preferred probe.
-3. State the Bragg condition used in Davisson-Germer, and compute
+3. (M) State the Bragg condition used in Davisson-Germer, and compute
    the angle for $\lambda = 1.2\,\text{Å}$ off $d = 0.91\,\text{Å}$
    planes (first order).
-4. Compute the baseball's wavelength at $40\,\text{m/s}$, and the
+4. (M) Compute the baseball's wavelength at $40\,\text{m/s}$, and the
    aperture size needed to diffract it measurably.
-5. Trap: "matter waves are waves of matter density, the electron
+5. (M) Trap: "matter waves are waves of matter density, the electron
    physically smears through both slits." Decide what actually
    waves, and what the single-electron buildup shows.
-6. An electron microscope uses $100\,\text{keV}$ electrons. Compute
+6. (M) An electron microscope uses $100\,\text{keV}$ electrons. Compute
    $\lambda$, and the resolution gain over visible light
    ($550\,\text{nm}$).
-7. Decide why the which-slit detection kills the fringes, and what
+7. (H) Decide why the which-slit detection kills the fringes, and what
    information's role is in the pattern.
-8. Synthesise with K2 and E5: state the symmetry de Broglie asserted
+8. (H) Synthesise with K2 and E5: state the symmetry de Broglie asserted
    (light's momentum versus matter's wavelength), and which E5
    machinery the electron's interference runs on.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

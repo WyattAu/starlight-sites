@@ -143,25 +143,35 @@ about.
 
 :::note[Quick check]
 
-1. State both friction laws with their inequality/equality structure,
+1. (E) State both friction laws with their inequality/equality structure,
    and say why one is an inequality.
-2. A crate needs $200\,\text{N}$ to start sliding and $160\,
+2. (E) A crate needs $200\,\text{N}$ to start sliding and $160\,
    \text{N}$ to keep sliding, with $N = 500\,\text{N}$. Compute both
    coefficients.
-3. Derive the sliding angle: the incline angle $\theta_s$ at which a
+3. (M) Derive the sliding angle: the incline angle $\theta_s$ at which a
    block breaks loose, and show $\tan\theta_s = \mu_s$.
-4. Decide whether friction always opposes motion, and give the two
+4. (M) Decide whether friction always opposes motion, and give the two
    standard counterexamples where friction drives the motion.
-5. Trap: "since $\mu_s > \mu_k$, an object once moving is easier to
+5. (M) Trap: "since $\mu_s > \mu_k$, an object once moving is easier to
    keep moving; therefore friction is less at higher speeds."
    Distinguish the static-kinetic boundary from speed dependence.
-6. Why do the coefficients belong to the *pair* of surfaces? Give one
+6. (M) Why do the coefficients belong to the *pair* of surfaces? Give one
    pairing change that transforms the coefficient.
-7. Compute the maximum speed for a car on an unbanked curve of radius
+7. (H) Compute the maximum speed for a car on an unbanked curve of radius
    $r = 50\,\text{m}$ with $\mu_s = 0.7$, from $\mu_s m g = m
    v^2/r$.
-8. Synthesise with A1: state the friction "laws" as a model with a
+8. (H) Synthesise with A1: state the friction "laws" as a model with a
    domain, naming two regime changes the table ignores.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

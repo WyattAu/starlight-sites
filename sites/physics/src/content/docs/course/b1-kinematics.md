@@ -127,26 +127,36 @@ dualities are unit-analysis predictions confirmed by the calculus.
 
 :::note[Quick check]
 
-1. Define instantaneous velocity as a limit, and explain why
+1. (E) Define instantaneous velocity as a limit, and explain why
    "distance over time" is only an average.
-2. A position-time graph is a straight line with slope
+2. (E) A position-time graph is a straight line with slope
    $5\,\text{m/s}$. Describe the motion fully in words.
-3. Compute, for $x(t) = 6t - t^2$ (metres, seconds): the velocity and
+3. (M) Compute, for $x(t) = 6t - t^2$ (metres, seconds): the velocity and
    acceleration functions, the instant the particle turns around, and
    the position where it turns.
-4. Distinguish speed from velocity with one example where speed is
+4. (M) Distinguish speed from velocity with one example where speed is
    constant and velocity is not.
-5. A braking car's velocity-time graph runs straight from
+5. (M) A braking car's velocity-time graph runs straight from
    $20\,\text{m/s}$ to zero in $5\,\text{s}$. Compute the
    acceleration and the braking distance, stating which graph reading
    gives which.
-6. Trap: "acceleration means speeding up." Decide what acceleration
+6. (M) Trap: "acceleration means speeding up." Decide what acceleration
    actually measures, and give a case of acceleration at constant speed.
-7. A stone and a feather fall together in vacuum. Decide whether they
+7. (H) A stone and a feather fall together in vacuum. Decide whether they
    share position, velocity, and acceleration functions, and what
    Galileo's inclined planes established about the *shape* of fall.
-8. Derive the braking-distance rule: doubling the speed quadruples the
+8. (H) Derive the braking-distance rule: doubling the speed quadruples the
    stopping distance, from $d = v^2/(2\mu g)$.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

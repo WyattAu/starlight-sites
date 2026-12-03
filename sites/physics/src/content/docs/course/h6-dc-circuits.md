@@ -164,26 +164,36 @@ discovery.
 
 :::note[Quick check]
 
-1. Compute the resistance of a $2.0\,\text{m}$ copper wire of
+1. (E) Compute the resistance of a $2.0\,\text{m}$ copper wire of
    $0.5\,\text{mm}^2$ cross-section, and the voltage drop at $10\,
    \text{A}$.
-2. A $1500\,\text{W}$ heater runs on $120\,\text{V}$. Compute its
+2. (E) A $1500\,\text{W}$ heater runs on $120\,\text{V}$. Compute its
    current and resistance, and the power at $90\,\text{V}$ (sagging
    grid).
-3. Three resistors $2\,\Omega$, $3\,\Omega$, $6\,\Omega$: compute the
+3. (M) Three resistors $2\,\Omega$, $3\,\Omega$, $6\,\Omega$: compute the
    equivalent resistance in series and in parallel, and state which
    arrangement is smaller than the smallest element.
-4. State Kirchhoff's two rules and the conservation each restates.
-5. Trap: "current is used up as it passes through resistors, so the
+4. (M) State Kirchhoff's two rules and the conservation each restates.
+5. (M) Trap: "current is used up as it passes through resistors, so the
    current after a resistor is smaller." Decide the error.
-6. A $12\,\text{V}$ battery with $0.5\,\Omega$ internal resistance
+6. (M) A $12\,\text{V}$ battery with $0.5\,\Omega$ internal resistance
    drives $4\,\Omega$ and $6\,\Omega$ in parallel. Compute the
    external resistance, the current, and the terminal voltage.
-7. Decide why transmission grids raise voltage for long lines, from
+7. (H) Decide why transmission grids raise voltage for long lines, from
    the three power formulas.
-8. Synthesise with F4 and C1: a battery lifts charge through its
+8. (H) Synthesise with F4 and C1: a battery lifts charge through its
    emf, the resistors burn it. State where the potential rises and
    falls in a loop, and which law governs each leg.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

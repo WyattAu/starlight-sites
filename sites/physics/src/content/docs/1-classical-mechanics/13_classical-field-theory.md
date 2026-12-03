@@ -228,8 +228,18 @@ Classical field theory extends mechanics from particles to continuous media. A f
 
 :::note[Quick check]
 
-1. Define the Lagrangian density and write it for the Klein-Gordon field.
-2. L = (1/2)(phi-dot)^2 - (1/2)(grad phi)^2 - (1/2) m^2 phi^2; the relativistic wave's kinetic and mass terms.
+1. (E) Define the Lagrangian density and write it for the Klein-Gordon field.
+2. (E) L = (1/2)(phi-dot)^2 - (1/2)(grad phi)^2 - (1/2) m^2 phi^2; the relativistic wave's kinetic and mass terms.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

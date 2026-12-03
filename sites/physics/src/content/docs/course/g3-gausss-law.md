@@ -168,26 +168,35 @@ why the advice is "get into a car" and not "stand near one."
 
 :::note[Quick check]
 
-1. Compute the flux through a sphere of radius $20\,\text{cm}$
+1. (E) Compute the flux through a sphere of radius $20\,\text{cm}$
    enclosing $+3\,\mu\text{C}$, and the flux through a cube enclosing
    the same charge.
-2. Derive the field of an infinite line charge from Gauss's law, and
+2. (E) Derive the field of an infinite line charge from Gauss's law, and
    compute $E$ at $2\,\text{cm}$ from a line carrying $\lambda = 2\times
    10^{-7}\,\text{C/m}$.
-3. A uniformly charged insulating sphere of radius $R$ carries total
+3. (M) A uniformly charged insulating sphere of radius $R$ carries total
    $Q$. State $E$ inside and outside, and where the maximum sits.
-4. State why the field inside a conductor in electrostatic
+4. (M) State why the field inside a conductor in electrostatic
    equilibrium is zero, and what that implies for where the charge
    lives.
-5. Trap: "Gauss's law fails for a dipole because there is no
+5. (M) Trap: "Gauss's law fails for a dipole because there is no
    symmetry." Decide what is wrong in that sentence.
-6. Compute Earth's net charge if its fair-weather surface field is
+6. (M) Compute Earth's net charge if its fair-weather surface field is
    $E = 130\,\text{V/m}$ at $R = 6.37\times10^6\,\text{m}$.
-7. Decide why parallel plates with $\pm\sigma$ have field
+7. (H) Decide why parallel plates with $\pm\sigma$ have field
    $\sigma/\varepsilon_0$ between them and zero outside, using
    superposition on Gauss's sheet result.
-8. Synthesise with D1 and G2: state what Newton's shell theorem and
+8. (H) Synthesise with D1 and G2: state what Newton's shell theorem and
    Gauss's law share, and what the field concept adds between them.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter's content for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

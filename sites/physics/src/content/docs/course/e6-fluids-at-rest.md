@@ -164,27 +164,37 @@ bathtub.
 
 :::note[Quick check]
 
-1. Compute the gauge pressure at $10\,\text{m}$ depth in seawater
+1. (E) Compute the gauge pressure at $10\,\text{m}$ depth in seawater
    ($\rho = 1025\,\text{kg/m}^3$), and the total pressure there.
-2. Derive the barometer height from $p_\text{atm} = \rho g h$ for
+2. (E) Derive the barometer height from $p_\text{atm} = \rho g h$ for
    mercury and for water, and state why meteorology kept mercury for
    300 years.
-3. A block floats with $70\%$ of its volume submerged. Compute its
+3. (M) A block floats with $70\%$ of its volume submerged. Compute its
    density, and state the general flotation rule.
-4. Decide whether the buoyant force on a submerged steel sphere
+4. (M) Decide whether the buoyant force on a submerged steel sphere
    changes if it is moved deeper, and why.
-5. Trap: "a vacuum cleaner works because the vacuum pulls the dust
+5. (M) Trap: "a vacuum cleaner works because the vacuum pulls the dust
    in." Decide the error, and restate the mechanism in pressure
    language.
-6. A hydraulic lift has a $2\,\text{cm}$ input piston and a
+6. (M) A hydraulic lift has a $2\,\text{cm}$ input piston and a
    $20\,\text{cm}$ output piston. Compute the force multiplication,
    and the distance trade-off.
-7. The Puy-de-Dôme experiment: the column dropped by about $8\,\text{cm}$
+7. (H) The Puy-de-Dôme experiment: the column dropped by about $8\,\text{cm}$
    of mercury over $1000\,\text{m}$ of climb. Compute the pressure
    change, and what fraction of atmospheric pressure it is.
-8. Synthesise with D1 and C2: the atmosphere is a fluid in gravity.
+8. (H) Synthesise with D1 and C2: the atmosphere is a fluid in gravity.
    Decide why its density falls exponentially rather than linearly,
    and what the scale height $8.4\,\text{km}$ is made of.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

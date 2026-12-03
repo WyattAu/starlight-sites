@@ -270,8 +270,18 @@ Nonlinear dynamics reveals that deterministic systems can produce unpredictable 
 
 :::note[Quick check]
 
-1. Define the logistic map and its chaos parameter range.
-2. x_{n+1} = r x_n (1 - x_n); chaotic for r above approximately 3.5699, with period-doubling cascades on the way.
+1. (E) Define the logistic map and its chaos parameter range.
+2. (E) x_{n+1} = r x_n (1 - x_n); chaotic for r above approximately 3.5699, with period-doubling cascades on the way.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

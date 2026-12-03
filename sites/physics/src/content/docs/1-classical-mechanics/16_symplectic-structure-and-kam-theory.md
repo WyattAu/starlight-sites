@@ -331,8 +331,18 @@ ergodic; common in statistical mechanics reasoning; is unjustified.
 
 :::note[Quick check]
 
-1. Define the symplectic two-form on phase space, and its coordinate expression.
-2. omega((delta q1, delta p1), (delta q2, delta p2)) = delta q1 delta p2 - delta p1 delta q2: the signed sum of conjugate-parallelogram areas.
+1. (E) Define the symplectic two-form on phase space, and its coordinate expression.
+2. (E) omega((delta q1, delta p1), (delta q2, delta p2)) = delta q1 delta p2 - delta p1 delta q2: the signed sum of conjugate-parallelogram areas.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

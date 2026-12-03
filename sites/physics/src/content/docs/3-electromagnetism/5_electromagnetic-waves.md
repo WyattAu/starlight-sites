@@ -387,6 +387,16 @@ The Poynting vector $\mathbf{S} = \mathbf{E} \times \mathbf{B}/\mu_0$ gives the 
 7. (M) Compute copper's skin depth ($\sigma = 5.96 \times 10^7$) at 50 Hz and at 1 GHz via $\delta = \sqrt{2/\mu_0 \sigma \omega}$, and decide why power lines are thick aluminium while RF interconnects only need surface plating.
 8. (H) In a hollow waveguide, measurements show $v_p = \omega/k > c$ while $v_g = d\omega/dk < c$. Decide whether relativity is violated, which velocity carries information, and why the waveguide's dispersion makes this possible at all.
 
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
+
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">

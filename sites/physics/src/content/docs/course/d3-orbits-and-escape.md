@@ -179,28 +179,38 @@ avoided.
 
 :::note[Quick check]
 
-1. Classify by energy: a body at $r = 2R_E$ with $v = 5\,\text{km/s}$,
+1. (E) Classify by energy: a body at $r = 2R_E$ with $v = 5\,\text{km/s}$,
    with $v = 7.9\,\text{km/s}$, and with $v = 12\,\text{km/s}$.
-2. Compute the escape speed from Earth's surface and from
+2. (E) Compute the escape speed from Earth's surface and from
    geostationary radius, and state the ratio to the circular speeds
    there.
-3. Compute the delta-v for a Hohmann transfer from a $400\,\text{km}$
+3. (M) Compute the delta-v for a Hohmann transfer from a $400\,\text{km}$
    orbit to geostationary, and the transfer time.
-4. Derive $\Delta v = v_e\ln(m_0/m_1)$ from momentum conservation for
+4. (M) Derive $\Delta v = v_e\ln(m_0/m_1)$ from momentum conservation for
    a rocket in free space.
-5. Trap: "escape velocity is the speed you must keep to leave Earth,
+5. (M) Trap: "escape velocity is the speed you must keep to leave Earth,
    so a rocket that slows down after the burn falls back." Decide the
    error.
-6. A rocket with $v_e = 3.5\,\text{km/s}$ needs $9.0\,\text{km/s}$.
+6. (M) A rocket with $v_e = 3.5\,\text{km/s}$ needs $9.0\,\text{km/s}$.
    Compute the mass ratio, and the payload fraction if the structure
    is $6\%$ of the stage.
-7. Decide why a geostationary satellite must be at $35{,}800\,\text{km}$
+7. (H) Decide why a geostationary satellite must be at $35{,}800\,\text{km}$
    altitude rather than at any convenient height, and what fixes the
    number.
-8. Synthesise with C3 and C2: draw the effective potential for
+8. (H) Synthesise with C3 and C2: draw the effective potential for
    $L \ne 0$, mark the circular orbit's minimum, and decide what the
    energy line does for a transfer ellipse and for a hyperbolic
    flyby.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

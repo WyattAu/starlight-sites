@@ -167,26 +167,36 @@ instruments from the same ladders Helmholtz measured.
 
 :::note[Quick check]
 
-1. Two speakers in phase emit $686\,\text{Hz}$. Compute the spacing of
+1. (E) Two speakers in phase emit $686\,\text{Hz}$. Compute the spacing of
    loud and silent bands along a line $2\,\text{m}$ away, and state
    what happens to the cancelled energy.
-2. A piano tuner hears $2$ beats per second between a $440\,\text{Hz}$
+2. (E) A piano tuner hears $2$ beats per second between a $440\,\text{Hz}$
    fork and a string. State the string's two possible frequencies.
-3. Derive the standing-wave condition $L = n\lambda/2$ for a string
+3. (M) Derive the standing-wave condition $L = n\lambda/2$ for a string
    fixed at both ends, and compute the first four frequencies for
    $L = 0.70\,\text{m}$, $v = 158\,\text{m/s}$.
-4. Compute the fundamental of a $1.32\,\text{m}$ stopped pipe, and
+4. (M) Compute the fundamental of a $1.32\,\text{m}$ stopped pipe, and
    compare with the same-length open pipe.
-5. Trap: "in destructive interference the two waves annihilate and
+5. (M) Trap: "in destructive interference the two waves annihilate and
    their energy vanishes." Decide the error and where the energy is.
-6. A guitar string's second harmonic is $220\,\text{Hz}$. Compute the
+6. (M) A guitar string's second harmonic is $220\,\text{Hz}$. Compute the
    fundamental, and state what the player changed to reach it.
-7. Compute the size of equal temperament's fifth in cents above the
+7. (H) Compute the size of equal temperament's fifth in cents above the
    pure fifth, and decide why orchestras accept it.
-8. Synthesise with E2: a flute note near $600\,\text{Hz}$ can be
+8. (H) Synthesise with E2: a flute note near $600\,\text{Hz}$ can be
    blown into its second mode by mistake. Decide, with resonance
    language, why the note jumps, and what the player's breath pressure
    does to the ladder.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

@@ -250,6 +250,16 @@ Faraday's law $\nabla \times \mathbf{E} = -\partial\mathbf{B}/\partial t$ applie
 7. (M) A copper pendulum swings between magnet poles and stops dead; a slotted copper pendulum of identical size swings freely. Decide why the slots kill the braking.
 8. (H) Take the curl of Faraday's law, substitute the Ampere-Maxwell law, and show that induction plus displacement current is exactly a wave equation: identify the mechanism that carries light.
 
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
+
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">

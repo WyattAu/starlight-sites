@@ -147,28 +147,38 @@ passed.
 
 :::note[Quick check]
 
-1. State the defect in identifying a vector with its coordinate triple,
+1. (E) State the defect in identifying a vector with its coordinate triple,
    using an axis rotation as the witness.
-2. Compute $\mathbf{a} \cdot \mathbf{b}$ for $\mathbf{a} = (2, 0, 1)$
+2. (E) Compute $\mathbf{a} \cdot \mathbf{b}$ for $\mathbf{a} = (2, 0, 1)$
    and $\mathbf{b} = (0, 3, 0)$, and state the geometric verdict.
-3. Why is the cross product's right-hand rule a convention rather than
+3. (M) Why is the cross product's right-hand rule a convention rather than
    a fact of nature, and what would break in a mirror world?
-4. Compute the area of the parallelogram spanned by
+4. (M) Compute the area of the parallelogram spanned by
    $\mathbf{a} = (1, 0, 0)$ and $\mathbf{b} = (1, 1, 0)$ via the cross
    product.
-5. Trap: "the cross product's magnitude $ab\sin\theta$ gives the
+5. (M) Trap: "the cross product's magnitude $ab\sin\theta$ gives the
    component of $\mathbf{b}$ perpendicular to $\mathbf{a}$." Decide
    what it actually measures, and what operation measures projections.
-6. Decompose a projectile's motion into horizontal and vertical parts
+6. (M) Decompose a projectile's motion into horizontal and vertical parts
    (Galileo's split), and decide which parts influence each other under
    gravity.
-7. Apply the invariance test: which of these survives an axis rotation,
+7. (H) Apply the invariance test: which of these survives an axis rotation,
    and why: "$\mathbf{F} \cdot \mathbf{v} = 5\,\text{W}$" versus
    "$F_x = 5\,\text{N}$"?
-8. Synthesise with A1: coordinate freedom is the map-territory rule
+8. (H) Synthesise with A1: coordinate freedom is the map-territory rule
    for algebra. Decide what the "territory" of a vector equation is,
    and what habit makes later chapters' coordinate-free statements
    readable.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

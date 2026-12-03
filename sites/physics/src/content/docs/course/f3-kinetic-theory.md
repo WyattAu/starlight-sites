@@ -177,28 +177,38 @@ called statistical rather than mechanical.
 
 :::note[Quick check]
 
-1. Compute $v_\text{rms}$ for oxygen ($M = 0.032\,\text{kg/mol}$) at
+1. (E) Compute $v_\text{rms}$ for oxygen ($M = 0.032\,\text{kg/mol}$) at
    $300\,\text{K}$, and the corresponding temperature the same speed
    would need for hydrogen ($M = 0.002$).
-2. Derive $\langle v_x^2\rangle = \tfrac{1}{3}\langle v^2\rangle$
+2. (E) Derive $\langle v_x^2\rangle = \tfrac{1}{3}\langle v^2\rangle$
    from isotropy, and state why the argument fails for a gas with a
    drift wind.
-3. Compute the mean kinetic energy of a molecule at $300\,\text{K}$,
+3. (M) Compute the mean kinetic energy of a molecule at $300\,\text{K}$,
    and the total thermal energy of a mole of monatomic gas.
-4. Maxwell's distribution: state the ordering of $v_p$, $\bar v$,
+4. (M) Maxwell's distribution: state the ordering of $v_p$, $\bar v$,
    $v_\text{rms}$, and why the tail is the interesting part for
    evaporation.
-5. Trap: "temperature is how fast the molecules move." Decide what is
+5. (M) Trap: "temperature is how fast the molecules move." Decide what is
    right, what is incomplete, and what happens to each half of the
    sentence for a mixture of light and heavy gases.
-6. Air's mean free path at STP is $68\,\text{nm}$. Compute it at
+6. (M) Air's mean free path at STP is $68\,\text{nm}$. Compute it at
    $100\,\text{kPa}$ lower pressure, and decide when the fluid
    picture fails for a laboratory apparatus.
-7. State what Perrin measured in 1908 and why Brownian motion could
+7. (H) State what Perrin measured in 1908 and why Brownian motion could
    not be explained without molecules.
-8. Synthesise with F2 and E2: the kinetic picture derives $R$ rather
+8. (H) Synthesise with F2 and E2: the kinetic picture derives $R$ rather
    than measuring it. Decide what the derivation's probabilistic
    input was, and what a low-Q gas of collisions does to sound.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

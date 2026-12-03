@@ -201,6 +201,16 @@ width $\sim 1/\gamma$ around the plane perpendicular to the motion. This is the 
 7. (M) A charge $q$ sits a distance $r$ from a small magnetic dipole $\mathbf{m}$. Compute the field momentum $\mathbf{p}_\text{field} = \mathbf{m} \times \mathbf{E}/c^2$, and decide how anything static can carry momentum.
 8. (H) Synthesise: the charge-monopole field angular momentum $L = qg/(4\pi)$ quantised in units of $\hbar/2$ gives Dirac's $eg = n\hbar/2$. Decide what a single confirmed monopole would do to charge quantisation, and why the classical theory cannot deliver that conclusion alone.
 
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
+
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">

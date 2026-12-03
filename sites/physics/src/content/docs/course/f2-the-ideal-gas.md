@@ -152,27 +152,37 @@ workhorse for air and a caricature for steam.
 
 :::note[Quick check]
 
-1. A $2.0\,\text{L}$ bottle at $1.0\,\text{atm}$ and
+1. (E) A $2.0\,\text{L}$ bottle at $1.0\,\text{atm}$ and
    $20^\circ\text{C}$: compute the moles and the molecule count.
-2. Boyle: a gas at $100\,\text{kPa}$ and $500\,\text{cm}^3$ is
+2. (E) Boyle: a gas at $100\,\text{kPa}$ and $500\,\text{cm}^3$ is
    compressed to $200\,\text{cm}^3$ isothermally. Compute the new
    pressure, and the work done if it is done reversibly.
-3. A car tyre reads $30\,\text{psi}$ (gauge) at $20^\circ\text{C}$.
+3. (M) A car tyre reads $30\,\text{psi}$ (gauge) at $20^\circ\text{C}$.
    Compute the reading at $40^\circ\text{C}$, and state why the
    kelvin conversion is mandatory.
-4. Derive $R$'s universality's meaning from Avogadro's hypothesis in
+4. (M) Derive $R$'s universality's meaning from Avogadro's hypothesis in
    one sentence, and give the volume one mole occupies at STP.
-5. Trap: "at constant volume, doubling the Celsius temperature
+5. (M) Trap: "at constant volume, doubling the Celsius temperature
    doubles the pressure." Decide the error and the correct statement.
-6. van der Waals: state what $a$ and $b$ correct, and predict which
+6. (M) van der Waals: state what $a$ and $b$ correct, and predict which
    is dominant near the critical point where gas and liquid
    merge.
-7. A diver's air tank holds $200\,\text{bar}$ in $12\,\text{L}$.
+7. (H) A diver's air tank holds $200\,\text{bar}$ in $12\,\text{L}$.
    Compute the gas volume at $1\,\text{atm}$ surface pressure, and
    the dive-time logic that follows.
-8. Synthesise with A1 and F1: state the ideal gas law as a model with
+8. (H) Synthesise with A1 and F1: state the ideal gas law as a model with
    a domain, the observable that defines its temperature, and the
    deviation that measures molecular sociability.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

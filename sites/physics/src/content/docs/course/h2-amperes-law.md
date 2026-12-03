@@ -162,24 +162,34 @@ N's door.
 
 :::note[Quick check]
 
-1. Compute $B$ at $5\,\text{cm}$ from a wire carrying $20\,\text{A}$,
+1. (E) Compute $B$ at $5\,\text{cm}$ from a wire carrying $20\,\text{A}$,
    and compare with Earth's $50\,\mu\text{T}$.
-2. Derive the solenoid field from Ampère's law, and compute $B$ for
+2. (E) Derive the solenoid field from Ampère's law, and compute $B$ for
    $n = 1000\,\text{m}^{-1}$ at $5\,\text{A}$.
-3. An MRI solenoid needs $1.5\,\text{T}$ with $n = 20{,}000\,\text{m}^{-1}$.
+3. (M) An MRI solenoid needs $1.5\,\text{T}$ with $n = 20{,}000\,\text{m}^{-1}$.
    Compute the current, and decide why the wire is superconducting.
-4. State what the Biot-Savart law provides that Ampère's law does
+4. (M) State what the Biot-Savart law provides that Ampère's law does
    not, and when each is the right tool.
-5. Trap: "magnetic field lines start at the north pole and end at
+5. (M) Trap: "magnetic field lines start at the north pole and end at
    the south pole." Decide the error and the correct topology.
-6. A toroid has $500$ turns, mean radius $10\,\text{cm}$, current
+6. (M) A toroid has $500$ turns, mean radius $10\,\text{cm}$, current
    $2\,\text{A}$. Compute the interior field and the exterior field.
-7. Decide why cutting a bar magnet in half never isolates a pole,
+7. (H) Decide why cutting a bar magnet in half never isolates a pole,
    from the electron-loop picture, and what the smallest "magnet"
    is.
-8. Synthesise with G3 and H1: state what Ampère's law and Gauss's
+8. (H) Synthesise with G3 and H1: state what Ampère's law and Gauss's
    law share as counting tools, and what the circular-field geometry
    of H1 explains about Ørsted's needle.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

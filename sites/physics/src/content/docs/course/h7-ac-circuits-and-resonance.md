@@ -158,25 +158,35 @@ for the spring and flywheel.
 
 :::note[Quick check]
 
-1. Compute the peak voltage of a $230\,\text{V}$ rms supply, and the
+1. (E) Compute the peak voltage of a $230\,\text{V}$ rms supply, and the
    rms current for a $2\,\text{kW}$ kettle.
-2. Compute $X_L$ for $L = 50\,\text{mH}$ at $60\,\text{Hz}$, and
+2. (E) Compute $X_L$ for $L = 50\,\text{mH}$ at $60\,\text{Hz}$, and
    $X_C$ for $C = 10\,\mu\text{F}$ at the same frequency.
-3. A series RLC has $R = 20\,\Omega$, $L = 0.10\,\text{H}$, $C =
+3. (M) A series RLC has $R = 20\,\Omega$, $L = 0.10\,\text{H}$, $C =
    10\,\mu\text{F}$. Compute $f_0$, and the current at resonance for
    $V = 20\,\text{V}$ rms.
-4. State what inductors and capacitors do with the energy they
+4. (M) State what inductors and capacitors do with the energy they
    borrow, and why neither appears on your electricity bill.
-5. Trap: "AC won the war of currents because AC is safer." Decide
+5. (M) Trap: "AC won the war of currents because AC is safer." Decide
    the physics that actually decided it.
-6. Compute the Q of the circuit in item 3, and its bandwidth in
+6. (M) Compute the Q of the circuit in item 3, and its bandwidth in
    hertz.
-7. A circuit draws $10\,\text{A}$ rms at $230\,\text{V}$ rms with
+7. (H) A circuit draws $10\,\text{A}$ rms at $230\,\text{V}$ rms with
    power factor $0.6$ lagging. Compute the real power, and what a
    capacitor bank does to the factor.
-8. Synthesise with E2 and H3: state what the RLC peak shares with
+8. (H) Synthesise with E2 and H3: state what the RLC peak shares with
    E2's resonance (height-width trade), and what the transformer
    and the tuned circuit each do with Faraday's law.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

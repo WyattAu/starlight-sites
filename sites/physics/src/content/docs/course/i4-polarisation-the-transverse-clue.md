@@ -132,23 +132,33 @@ kill water glare while barely dimming the scene.
 
 :::note[Quick check]
 
-1. State what oscillates in polarized light, and the two
+1. (E) State what oscillates in polarized light, and the two
    perpendicularities that define transversality.
-2. Unpolarized light passes a polarizer. Compute the transmitted
+2. (E) Unpolarized light passes a polarizer. Compute the transmitted
    intensity, and the result after a second at $30^\circ$.
-3. Compute Brewster's angle for glass ($n = 1.5$) and for water.
-4. The three-filter puzzle: compute the final intensity with all
+3. (M) Compute Brewster's angle for glass ($n = 1.5$) and for water.
+4. (M) The three-filter puzzle: compute the final intensity with all
    three at $45^\circ$ steps, and compare with two crossed filters.
-5. Trap: "polarizing sunglasses make images dimmer, so they must be
+5. (M) Trap: "polarizing sunglasses make images dimmer, so they must be
    coloured filters." Decide what they actually select.
-6. Compute the maximum polarization of skylight by single scattering,
+6. (M) Compute the maximum polarization of skylight by single scattering,
    and state where in the sky it peaks.
-7. Decide why LCD screens have polarizers at both faces, and what
+7. (H) Decide why LCD screens have polarizers at both faces, and what
    the liquid crystal layer does between them.
-8. Synthesise with I3 and Stage K: state what polarization proves
+8. (H) Synthesise with I3 and Stage K: state what polarization proves
    about light's oscillation, and what the single-photon
    polarization experiment (a photon "passing" a polarizer) prepares
    the quantum stages for.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

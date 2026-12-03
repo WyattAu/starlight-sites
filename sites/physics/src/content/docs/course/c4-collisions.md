@@ -161,30 +161,40 @@ robotic probes use to gain speed without fuel.
 
 :::note[Quick check]
 
-1. A $2\,\text{kg}$ cart at $6\,\text{m/s}$ hits a stationary
+1. (E) A $2\,\text{kg}$ cart at $6\,\text{m/s}$ hits a stationary
    $4\,\text{kg}$ cart and they stick. Compute the final velocity and
    the kinetic energy lost.
-2. The same carts collide elastically. Compute both final velocities
+2. (E) The same carts collide elastically. Compute both final velocities
    from momentum plus $e = 1$, and check that kinetic energy is
    unchanged.
-3. Derive the perfectly inelastic loss $K_\text{cm} =
+3. (M) Derive the perfectly inelastic loss $K_\text{cm} =
    \tfrac{1}{2}\mu v_\text{rel}^2$ for the two carts above, and compare
    with your answer to item 1.
-4. Compute the reduced mass for a $1\,\text{kg}$ and a
+4. (M) Compute the reduced mass for a $1\,\text{kg}$ and a
    $1000\,\text{kg}$ body, and explain why the light body's energy
    change is nearly all of the loss.
-5. Trap: "in an inelastic collision the momentum is lost along with
+5. (M) Trap: "in an inelastic collision the momentum is lost along with
    the energy." Decide which law the trap misapplies, and give the
    ledger for a clay ball hitting a wall.
-6. A ball dropped from $1.0\,\text{m}$ rebounds to $0.64\,\text{m}$.
+6. (M) A ball dropped from $1.0\,\text{m}$ rebounds to $0.64\,\text{m}$.
    Compute $e$ from the height ratio, and state the assumption that
    makes the ratio $e^2$.
-7. Two identical carts approach each other at $3\,\text{m/s}$ each and
+7. (H) Two identical carts approach each other at $3\,\text{m/s}$ each and
    stick. Compute the final state, and decide which frame makes the
    answer look trivial.
-8. Synthesise with C1 and C2: state the three conservation statements
+8. (H) Synthesise with C1 and C2: state the three conservation statements
    this chapter uses, their conditions, and the one collision that
    conserves all three.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

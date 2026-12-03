@@ -174,29 +174,38 @@ planets run for billions of years and sliding crates do not.
 
 :::note[Quick check]
 
-1. Compute the work done by a $50\,\text{N}$ push at $30^\circ$ below
+1. (E) Compute the work done by a $50\,\text{N}$ push at $30^\circ$ below
    horizontal over $4\,\text{m}$, and the work done by the normal force
    over the same displacement.
-2. A $2\,\text{kg}$ block slides from rest down a frictionless
+2. (E) A $2\,\text{kg}$ block slides from rest down a frictionless
    $5\,\text{m}$ ramp inclined at $20^\circ$. Compute the bottom speed
    by the work-energy theorem, then by kinematics, and compare.
-3. Derive the work-energy theorem for a constant force in one
+3. (M) Derive the work-energy theorem for a constant force in one
    dimension, starting from $v^2 = v_0^2 + 2a\Delta x$.
-4. State the condition for mechanical energy conservation, and give one
+4. (M) State the condition for mechanical energy conservation, and give one
    force that satisfies it and one that does not.
-5. Trap: "the Moon does no work, so Earth's gravity does nothing to
+5. (M) Trap: "the Moon does no work, so Earth's gravity does nothing to
    it." Decide what is true in the circular approximation, what fails
    in the real elliptical orbit, and what changes for the Moon.
-6. A $70\,\text{kg}$ climber ascends $300\,\text{m}$ in $30$ minutes.
+6. (M) A $70\,\text{kg}$ climber ascends $300\,\text{m}$ in $30$ minutes.
    Compute the work against gravity and the average power, and decide
    why the metabolic cost exceeds both.
-7. A spring with $k = 200\,\text{N/m}$ is compressed $0.10\,\text{m}$.
+7. (H) A spring with $k = 200\,\text{N/m}$ is compressed $0.10\,\text{m}$.
    Compute the stored energy, and the speed it gives a $0.5\,\text{kg}$
    ball.
-8. Synthesise with C1: momentum conservation needs zero external
+8. (H) Synthesise with C1: momentum conservation needs zero external
    impulse; energy conservation needs zero external work and no
    dissipation. Decide why the two conditions differ, and give a
    collision that conserves one but not the other.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter's content for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

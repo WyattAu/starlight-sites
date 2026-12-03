@@ -149,25 +149,34 @@ laws silently used.
 
 :::note[Quick check]
 
-1. Convert $25^\circ\text{C}$ to Fahrenheit and to kelvin.
-2. A $250\,\text{g}$ aluminium block ($c = 900\,\text{J/(kg}\,
+1. (E) Convert $25^\circ\text{C}$ to Fahrenheit and to kelvin.
+2. (E) A $250\,\text{g}$ aluminium block ($c = 900\,\text{J/(kg}\,
    \text{K)}$) absorbs $20\,\text{kJ}$. Compute its temperature rise.
-3. $200\,\text{g}$ of water at $80^\circ\text{C}$ mixes with $300\,
+3. (M) $200\,\text{g}$ of water at $80^\circ\text{C}$ mixes with $300\,
    \text{g}$ at $20^\circ\text{C}$. Compute the final temperature.
-4. State why the same "hot" applies to a $1500^\circ\text{C}$ spark
+4. (M) State why the same "hot" applies to a $1500^\circ\text{C}$ spark
    and a $40^\circ\text{C}$ bath with different consequences.
-5. Trap: "heat flows from hot to cold because cold bodies have a
+5. (M) Trap: "heat flows from hot to cold because cold bodies have a
    shortage of heat-fluid." Decide the era of that sentence, the
    theory it belonged to, and the observation that killed it.
-6. A copper rod ($k = 400\,\text{W/(m}\,\text{K)}$, $L = 0.5\,\text{m}$,
+6. (M) A copper rod ($k = 400\,\text{W/(m}\,\text{K)}$, $L = 0.5\,\text{m}$,
    $A = 1\times10^{-4}\,\text{m}^2$) spans $100^\circ\text{C}$ to
    $20^\circ\text{C}$. Compute the conducted power.
-7. Decide what the Puy-de-Dôme result (F1's D-stage cousin, the 1648
+7. (H) Decide what the Puy-de-Dôme result (F1's D-stage cousin, the 1648
    barometer ascent) and Fowler's zeroth law have in common as
    scientific moves.
-8. Synthesise with E2 and Stage A: a thermometer is a low-Q or high-Q
+8. (H) Synthesise with E2 and Stage A: a thermometer is a low-Q or high-Q
    device? Decide which serves measurement, and connect to A3's
    uncertainty discipline for reading it.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter's content for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

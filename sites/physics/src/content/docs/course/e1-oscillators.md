@@ -175,27 +175,37 @@ changing the swing changes only the size and not the time.
 
 :::note[Quick check]
 
-1. A spring with $k = 50\,\text{N/m}$ carries $0.20\,\text{kg}$.
+1. (E) A spring with $k = 50\,\text{N/m}$ carries $0.20\,\text{kg}$.
    Compute $\omega$, the period, and the frequency.
-2. The same spring is pulled $0.10\,\text{m}$ and released. Compute the
+2. (E) The same spring is pulled $0.10\,\text{m}$ and released. Compute the
    maximum speed and the total energy.
-3. Derive $T_0 = 2\pi\sqrt{L/g}$ from the small-angle pendulum
+3. (M) Derive $T_0 = 2\pi\sqrt{L/g}$ from the small-angle pendulum
    equation, and state the two approximations used.
-4. Compute the period of a $1.0\,\text{m}$ pendulum at $5^\circ$ and at
+4. (M) Compute the period of a $1.0\,\text{m}$ pendulum at $5^\circ$ and at
    $60^\circ$ amplitude, and state the percentage difference.
-5. Trap: "the pendulum's period is independent of amplitude because
+5. (M) Trap: "the pendulum's period is independent of amplitude because
    Galileo proved it." Decide what is true, what the proof is worth,
    and what Huygens did about the error.
-6. A $0.30\,\text{kg}$ block on $k = 120\,\text{N/m}$ passes the centre
+6. (M) A $0.30\,\text{kg}$ block on $k = 120\,\text{N/m}$ passes the centre
    at $1.5\,\text{m/s}$. Compute the amplitude and the energy.
-7. A torsional oscillator (balance wheel) with $I = 5\times
+7. (H) A torsional oscillator (balance wheel) with $I = 5\times
    10^{-7}\,\text{kg}\,\text{m}^2$ and torsion constant $\kappa =
    8\times10^{-6}\,\text{N}\,\text{m/rad}$ beats at what frequency?
    State why a watch's balance wheel must be temperature-compensated.
-8. Synthesise with C3: state the curvature-to-frequency rule
+8. (H) Synthesise with C3: state the curvature-to-frequency rule
    $\omega = \sqrt{U''/m}$, apply it to the Lennard-Jones potential
    ($U''(r_0) \approx 57\varepsilon/\sigma^2$), and explain why the
    same rule makes *every* molecule vibrate when barely excited.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

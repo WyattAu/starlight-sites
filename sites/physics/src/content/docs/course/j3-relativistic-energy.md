@@ -156,25 +156,35 @@ the table can't reach.
 
 :::note[Quick check]
 
-1. Compute the rest energy of one gram of matter, and its TNT
+1. (E) Compute the rest energy of one gram of matter, and its TNT
    equivalent ($4.2\,\text{GJ/t}$).
-2. Compute the kinetic energy of a proton at $\gamma = 2$, and its
+2. (E) Compute the kinetic energy of a proton at $\gamma = 2$, and its
    speed.
-3. State what happens to a body's acceleration as $v \to c$ under
+3. (M) State what happens to a body's acceleration as $v \to c$ under
    constant applied force, and why $c$ is an energy wall.
-4. Compute the mass defect of deuterium ($2.22\,\text{MeV}$ binding
+4. (M) Compute the mass defect of deuterium ($2.22\,\text{MeV}$ binding
    energy) in kilograms and in atomic mass units.
-5. Trap: "E = mc² means mass can be converted into energy, so mass
+5. (M) Trap: "E = mc² means mass can be converted into energy, so mass
    is not conserved." Decide the modern reading and what actually
    is conserved.
-6. The Sun's luminosity is $3.8\times10^{26}\,\text{W}$. Compute its
+6. (M) The Sun's luminosity is $3.8\times10^{26}\,\text{W}$. Compute its
    mass-conversion rate, and how many kilograms the Sun has spent
    in five billion years.
-7. Decide why fission of heavy nuclei and fusion of light nuclei
+7. (H) Decide why fission of heavy nuclei and fusion of light nuclei
    both release energy, and what sits at the summit between them.
-8. Synthesise with C2 and F4: state the first law's ledger with the
+8. (H) Synthesise with C2 and F4: state the first law's ledger with the
    rest-energy row added, and why every stage before J could ignore
    it.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

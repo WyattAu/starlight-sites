@@ -155,31 +155,41 @@ cleanest definition of "they stuck together."
 
 :::note[Quick check]
 
-1. Compute the momentum of a $0.145\,\text{kg}$ baseball at
+1. (E) Compute the momentum of a $0.145\,\text{kg}$ baseball at
    $40\,\text{m/s}$, and of a $1200\,\text{kg}$ car at $2\,\text{m/s}$.
    Which is larger, and what does the comparison say about mass?
-2. State the impulse-momentum theorem, and compute the average force on
+2. (E) State the impulse-momentum theorem, and compute the average force on
    a $70\,\text{kg}$ driver stopping from $15\,\text{m/s}$ in
    $0.10\,\text{s}$, then in $1.0\,\text{s}$ with an airbag.
-3. Derive $d\mathbf{P}/dt = \mathbf{F}_\text{ext}$ for three bodies,
+3. (M) Derive $d\mathbf{P}/dt = \mathbf{F}_\text{ext}$ for three bodies,
    naming each internal pair that cancels.
-4. A $3\,\text{kg}$ cart at $4\,\text{m/s}$ hits a stationary
+4. (M) A $3\,\text{kg}$ cart at $4\,\text{m/s}$ hits a stationary
    $1\,\text{kg}$ cart and they lock together. Compute the final
    velocity two ways: with momentum conservation and with the
    centre-of-mass frame.
-5. Trap: "momentum is conserved in every collision." Decide the two
+5. (M) Trap: "momentum is conserved in every collision." Decide the two
    hidden conditions the trap drops, and give a case where the law
    fails for the system as stated.
-6. A rocket in deep space accelerates by throwing gas backward. Decide
+6. (M) A rocket in deep space accelerates by throwing gas backward. Decide
    which system conserves momentum, and why the rocket still
    accelerates.
-7. A $60\,\text{kg}$ skater pushes off a $40\,\text{kg}$ skater on
+7. (H) A $60\,\text{kg}$ skater pushes off a $40\,\text{kg}$ skater on
    frictionless ice; they separate at $3\,\text{m/s}$ relative. Compute
    each speed from momentum conservation plus the relative-velocity
    constraint.
-8. Synthesise with B2: state momentum conservation as a corollary of
+8. (H) Synthesise with B2: state momentum conservation as a corollary of
    the third law, and decide what happens to the law if the third law
    were violated for a pair of particles.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

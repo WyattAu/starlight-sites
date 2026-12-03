@@ -218,12 +218,12 @@ nonnegative, Stage D), so $z = 0$. $\blacksquare$
 7. Why is the modulus well-defined (not just "take a root")?
 8. Which Stage D theorem is consumed by the definition of the
    modulus?
-9. Compute $(1, 2) \times (4, -3)$ by the forced rule.
-10. Prove $\overline{\overline{z}} = z$ from Section 2's conjugation
+9. (M) Compute $(1, 2) \times (4, -3)$ by the forced rule.
+10. (M) Prove $\overline{\overline{z}} = z$ from Section 2's conjugation
     definition.
-11. Compute $i^{3}$ and $i^{4}$ from $i \times i = -1$, and state
+11. (M) Compute $i^{3}$ and $i^{4}$ from $i \times i = -1$, and state
     the pattern.
-12. Why does $a^2 + b^2 = 0$ over $\mathbb{R}$ force $a = b = 0$,
+12. (M) Why does $a^2 + b^2 = 0$ over $\mathbb{R}$ force $a = b = 0$,
     and where was this fact proved?
 
 *Answers:* **1.** $(2 \times 1 - 3 \times (-1), 2 \times (-1) + 3

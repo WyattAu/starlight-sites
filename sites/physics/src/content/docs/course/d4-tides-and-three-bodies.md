@@ -184,26 +184,36 @@ volcanically active (Io) and why the Moon's own face is frozen.
 
 :::note[Quick check]
 
-1. Compute the Moon's tidal acceleration across Earth, and the Sun's,
+1. (E) Compute the Moon's tidal acceleration across Earth, and the Sun's,
    and state the ratio.
-2. State why the tidal force scales as $1/r^3$ while gravity scales as
+2. (E) State why the tidal force scales as $1/r^3$ while gravity scales as
    $1/r^2$, and what the extra factor of $r$ is.
-3. A comet of density $500\,\text{kg/m}^3$ approaches Jupiter
+3. (M) A comet of density $500\,\text{kg/m}^3$ approaches Jupiter
    ($R = 7.15\times10^7\,\text{m}$, $\rho = 1326\,\text{kg/m}^3$).
    Compute the Roche limit in Jupiter radii.
-4. Explain why the open ocean's tide is small while some bays amplify
+4. (M) Explain why the open ocean's tide is small while some bays amplify
    it enormously, and name the resonance involved.
-5. Trap: "the far-side bulge is caused by centrifugal force pushing
+5. (M) Trap: "the far-side bulge is caused by centrifugal force pushing
    the water outward." Decide what is right and what is misleading in
    that statement.
-6. The Moon recedes $3.8\,\text{cm/yr}$ while Earth's day lengthens.
+6. (M) The Moon recedes $3.8\,\text{cm/yr}$ while Earth's day lengthens.
    Decide which conservation law connects the two, and which body gains
    angular momentum.
-7. Decide why the James Webb telescope orbits at Sun-Earth L2 rather
+7. (H) Decide why the James Webb telescope orbits at Sun-Earth L2 rather
    than at Earth, and what L2's stability property is.
-8. Synthesise with C5 and D2: state what tidal locking conserves, what
+8. (H) Synthesise with C5 and D2: state what tidal locking conserves, what
    it does not, and why the Moon's locked face is a consequence of
    angular momentum bookkeeping rather than a coincidence.
+
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
