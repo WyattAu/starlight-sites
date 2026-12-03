@@ -1060,3 +1060,36 @@ REMAINING (next sessions):
    correctly (the audit may have stale readings).
 4. Practice fixtures: per-distractor diagnosis.
 5. Gate-tools: KaTeX-error scan, backslash-integrity scan.
+
+## SESSION STATE VERIFIED (2026-12-02)
+
+All retrofits committed and pushed. Working tree clean. Site live
+and verified. Every gate green through the final push.
+
+COURSE: 78/78 chapters live, verified 200, 0 KaTeX errors on
+retrofitted pages.
+
+SPEC: v1.2.0 + 100-book corpus table (problem-books.md).
+
+RETROFIT SCORECARD (146 ladders audited):
+- recall overuse: 3 ladders (2%)
+- trap present: 47 ladders (32%)
+- hint/nudge: 44 ladders (30%)
+- tags: 62 ladders (42%)
+- fully compliant: 28 ladders (19%)
+- batches 1-9b + course chapters + math core: ~40 ladders retrofitted
+
+AUDIT TOOLING: v1.2 gates (tags + hint + trap as compliance checks),
+multi-spoiler parsing, wrap-tolerant TRAP regex, full-answer capture.
+
+LESSONS LEDGERED: raw-string heredocs, post-splice scans,
+git-status-vs-ledger cross-check, CI gate is the build,
+per-file first-block audit lens is the limitation.
+
+NEXT SESSIONS (worst-first):
+1. 2b-completeness blocks 2-4 (per-section retrofits)
+2. stage-b-counting blocks 2-5 (per-section retrofits)
+3. Math core course remaining single-block files
+4. Physics reference tracks remaining ladders
+5. Practice fixtures: per-distractor diagnosis
+6. Gate-tools: KaTeX-error scan + backslash-integrity scan
