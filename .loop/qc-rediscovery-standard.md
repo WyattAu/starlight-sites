@@ -1239,3 +1239,49 @@ REMAINING QUEUE:
    whether to pursue.
 4. Practice MDX regeneration rewrites frontmatter dates -- consider
    preserving the original date in the generator.
+
+## GATE-TOOL SHIPPED + BACKSLASH CAMPAIGN (2026-12-03)
+
+COMMITS: a685bedfd (scanner + 480-command repair + 2 fixture halvings),
+d8c743a5f (prose cleanup). Watched runs green.
+
+SHIPPED:
+- scripts/check-katex.py: gate-tool candidate. Scans 3,419 files for
+  (1) double-backslash commands, (2) unbalanced $ paragraphs, (3)
+  unbalanced environments. JSX-prop aware: inside `question={...}`
+  style props the generator's `\\` escaping is correct, so only
+  `\\\\` (4 literal) counts there. Exit code is CI-ready.
+- Fleet repair: 480 corrupt commands across 26 hand-written pages
+  (alevel maths/vectors, dse economics x8, ib history/biology/CS/
+  economics x12, tools probabilisticml, hsc + gaokao diagnostics,
+  cbse practice physics, linux, eigenvalues, ...). Guard: only KNOWN
+  LaTeX commands de-double, so pmatrix row separators (a\\\\b)
+  survive; code fences skipped.
+- chemistry atomic-structure + chemical-kinetics fixtures were
+  DOUBLE-ESCAPED (raw JSON 4 bs, decoded 2 bs); pair-counting halving
+  + regeneration fixed both. LESSON: a 2-bs regex on 4-bs raw JSON
+  consumes the last pair and yields 3 bs (invalid JSON) -- count the
+  pairs, halve the count, re-parse to validate.
+
+RESIDUAL (known limitation, ledgered for follow-up):
+- ~318 findings remain: the `\\,`-class spacing commands (comma/
+  semicolon/colon args are not in the letter-command list) and the
+  row-separator-vs-command ambiguity (a row break followed directly
+  by a single-letter variable).
+- The two regenerated chemistry pages may still render spurious line
+  breaks where `\\,` survives inside option props (cosmetic, not
+  error-class).
+
+PROVENANCE (rule 11) DECISION: stays advisory. Only 2 ladders match
+the PROV heuristic; the standard's rule 11 is judgment-level (manual
+checklist), not a mechanical gate. No fleet campaign.
+
+NEXT SESSION QUEUE:
+1. Extend check-katex.py with the `\\,` spacing-command class (guard
+   against row-separator-then-punctuation), re-run the repair pass.
+2. Consider wiring check-katex.py into the gate workflow as a
+   non-blocking report step first, blocking once residuals clear.
+3. Generator date preservation (regeneration rewrites frontmatter
+   dates to today).
+4. Diagnoses for the 15 markdown-page fixtures (blocked on those
+   sites converting to fixture-backed generation).
