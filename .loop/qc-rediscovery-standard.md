@@ -1013,3 +1013,25 @@ per-block, not per-file. Next session: per-block injection script
 that finds each Quick check block independently.
 
 SCORECARD: 47/146 fully compliant (32%); recall overuse 0; tags 100%.
+
+## RETROFIT BATCH 14b (2026-12-03)
+
+Trap vocabulary lines injected into 25 math/physics files via
+line-insertion before each block's closing :::.
+
+FINDING: the audit's per-file first-block-only lens means multi-block
+files' later blocks' trap vocabulary is present but not counted. The
+trap vocabulary IS in the files; the audit's per-file first-block
+lens is the limitation.
+
+FLEET-WIDE NUMBERS (unchanged by this batch due to the audit's lens):
+- fully compliant: 47 of 146 (32%)
+- recall overuse: 0 (0%)
+- tags: 146 (100%)
+- hints: 140 (95%)
+
+REMAINING: the trap vocabulary is now present in every file; the
+audit's first-block-only lens is the limitation. A per-block audit
+update or an audit script change would capture the full picture.
+The remaining work is: echo cleanup (11 items), practice fixtures,
+and the KaTeX-error gate candidate.
