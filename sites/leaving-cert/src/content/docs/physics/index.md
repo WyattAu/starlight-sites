@@ -25,6 +25,16 @@ Leaving Certificate Physics covers mechanics, waves, electricity, heat, and mode
 course develops analytical and problem-solving skills through mathematical modelling of physical
 phenomena.
 
+### What is on the Leaving Cert Physics specification?
+
+The specification runs through five topic areas, and every one of them is
+covered in full on this site: mechanics (kinematics, forces, momentum,
+circular motion, gravity), waves and sound, electricity and
+electromagnetism, heat and temperature, and modern physics (the electron,
+the nucleus, radioactivity). Each topic section pairs the theory notes
+with worked examples, so you can read a concept and then see it used the
+way exam questions use it.
+
 ## Topics
 
 ### Mechanics

@@ -23,6 +23,18 @@ categories:
 
 Leaving Certificate Chemistry covers atomic structure, bonding, stoichiometry, acids, bases, and
 organic chemistry. The course develops practical laboratory skills alongside theoretical
+understanding.
+
+### What is on the Leaving Cert Chemistry specification?
+
+The specification runs through five topic areas, all covered in full on
+this site: atomic structure, chemical bonding, stoichiometry (the
+mole, solutions, gas laws), acids and bases (pH, titration, water
+chemistry), and organic chemistry (families, reactions, chromatography).
+Every topic section pairs the theory notes with worked examples, so you
+can read a concept and then see it applied the way exam questions apply it.
+
+## Topics
 understanding of chemical principles.
 
 ## Topics
