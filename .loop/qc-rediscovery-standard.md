@@ -1320,3 +1320,49 @@ NEXT SESSION:
 2. Flip the CI step to blocking when findings hit zero.
 3. Diagnoses for the 15 markdown-page fixtures (blocked on
    fixture-backed conversion).
+
+## KATEX WORKLIST CLEARED: SCANNER BLOCKING IN CI (2026-12-05)
+
+COMMIT: 14d4db220. Gate green WITH check-katex as a blocking step.
+
+RESULT: 229 findings -> 0 across 3,419 files. The scanner is now a
+blocking gate alongside lint-depth, no-emoji, and prose-damage.
+
+WHAT THE WORKLIST TURNED OUT TO BE (each a real rendering defect):
+- statistical-mechanics page: 8 truncated option lines (A. $... never
+  closed) -- repaired by mirroring the clean fixture's correct options
+- complex-numbers: missing \\end{aligned} before a $$ block
+- dse maths/economics: fused math spans ($a$$b$ and $a = 3$b = -3$),
+  missing separators, currency (HK\$x12 files) unescaped inside
+  math-bearing paragraphs -- remark-math was pairing currency dollars
+  with real math and rendering garbage
+- 1_number-and-algebra: TEXT FUSION (a truncated sentence fused with
+  hub boilerplate mid-paragraph)
+- bash-scripting: unterminated code span (5 backticks on one line)
+- sets-relations x2: misplaced row-end dollars
+- coordination-chemistry: missing closer in CN^- (generated page)
+
+SCANNER v3 REFINEMENTS (each bought by a false-positive class):
+- unbalanced-$ uses a math-opener heuristic: only odd totals where the
+  leftover dollar is followed by letter/bs/paren count; currency
+  ($100) and shell positionals ($1) are silent
+- <div> tags split paragraphs (div-wrapped tables are not prose)
+- template literals: single-bs escapes (\\n, \\`) are legit in JSX
+  props; quoted-string props still expect runs of exactly 2
+- `ell` added to the known-command list (quantum number ell)
+
+DECISIONS:
+- ci.yml: check-katex is BLOCKING (was advisory one session ago; the
+  backlog cleared in one working session)
+- generator: refuses to overwrite pages with no <PracticeProblem tag
+  unless --force (structural guard, proved itself on statistical-
+  mechanics during this session)
+
+NEXT SESSION QUEUE:
+1. Markdown->fixture conversion pilot for the 15 hand-written practice
+   pages (unblocks diagnoses fleet-wide; needs a decision on which
+   site pilots it)
+2. Distractor-quality standard (spec step 2 for practice content)
+3. Per-block audit lens upgrade (multi-ladder files)
+4. Review-checklist passes over highest-traffic chapters (judgment
+   work, the real quality ceiling)
