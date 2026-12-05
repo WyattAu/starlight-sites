@@ -1277,7 +1277,7 @@ If you get this wrong, revise: [Fiscal Multipliers](/economics/6-government-poli
 
 An economy has national saving $S = 200 + 5r$ (where $r$ is the real interest rate in %) and planned
 investment $I = 500 - 10r$. The government initially has a balanced budget ($G = T$). It then
-increases spending by HK$80 billion, financing it entirely by borrowing (no tax change).
+increases spending by HK\$80 billion, financing it entirely by borrowing (no tax change).
 
 (a) Calculate the initial equilibrium interest rate and investment. (b) Calculate the new
 equilibrium interest rate and investment after the spending increase. (c) Calculate the amount of

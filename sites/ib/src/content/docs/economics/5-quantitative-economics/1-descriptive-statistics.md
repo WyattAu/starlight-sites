@@ -1878,7 +1878,7 @@ A country's nominal data and CPI are:
 
 <div class="table-wrap">
 
-| Year | Nominal GDP ($bn) | CPI (2015 = 100) | Population (m) |
+| Year | Nominal GDP (\$bn) | CPI (2015 = 100) | Population (m) |
 | ---- | ----------------- | ---------------- | -------------- |
 | 2015 | 800               | 100              | 40             |
 | 2018 | 1000              | 115              | 42             |
@@ -2032,7 +2032,7 @@ However, risk considerations matter:
 
 - Project A has no risk (certain benefits)
 - Project B has uncertainty: there is a 40% chance that annual benefits are only
-  $30 million,
+  \$30 million,
  giving $\text{NPV} = -200 + 30 \times 6.710 = -200 + 201.3 = \$1.3$ million (barely
   positive)
 

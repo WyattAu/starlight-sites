@@ -1465,10 +1465,10 @@ If you get this wrong, revise: [PPC and Opportunity Cost](/economics/1-basic-eco
 
 ### Problem 10: Mixed Economy -- Government Intervention in Hong Kong Housing
 
-Hong Kong's housing market has the following characteristics: average flat price $= $HK$6$ million,
-median household income $= $HK$27,500/month, price-to-income ratio $= 18.2$ (one of the highest in
+Hong Kong's housing market has the following characteristics: average flat price $= $HK\$6$ million,
+median household income $= $HK\$27,500/month, price-to-income ratio $= 18.2$ (one of the highest in
 the world). The government provides public rental housing (PRH) to 30% of the population at average
-rent of $HK$2,000/month.
+rent of $HK\$2,000/month.
 
 (a) Calculate how many months of income are needed to buy an average flat. (b) Explain the market
 failure that justifies government provision of public housing. (c) Calculate the implicit subsidy

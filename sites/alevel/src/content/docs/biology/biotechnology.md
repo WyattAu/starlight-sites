@@ -1384,7 +1384,7 @@ Mitigation strategies:
   identity.
 - **Ecological risks**: gene drives could have unintended consequences for ecosystems (e.g.,
   eliminating a mosquito species could affect food webs).
-- **Equity**: gene therapy treatments are extremely expensive ($\approx \$1$--$2 million per
+- **Equity**: gene therapy treatments are extremely expensive ($\approx \$1$--\$2 million per
   patient), creating a "genetic divide" between rich and poor.
 
 ## 23. Genetic Engineering: Detailed Protocol
@@ -1867,7 +1867,7 @@ Animal cells are grown in vitro for research, drug testing, and biotechnology:
 - **Delivery**: getting the gene to the right cells in sufficient numbers is difficult.
 - **Duration of effect**: some vectors provide only transient expression (adenoviral vectors are not
   integrated; expression is lost as cells divide).
-- **Cost**: gene therapies are extremely expensive ($\approx \$1$--$3.5 million per patient for
+- **Cost**: gene therapies are extremely expensive ($\approx \$1$--\$3.5 million per patient for
   single-dose treatments).
 
 ## 35. GMO Case Studies: Benefits and Risks

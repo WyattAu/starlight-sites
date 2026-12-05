@@ -292,7 +292,7 @@ you recommend for Hong Kong's electricity market, and why?
 
 **Solution:**
 
-(a) Monopoly: $MR = 100 - Q$. $MC = 20$. Set $MR = MC$: $100 - Q = 20$$Q_m = 80$ GWh.
+(a) Monopoly: $MR = 100 - Q$. $MC = 20$. Set $MR = MC$: \$100 - Q = 20$$Q_m = 80$ GWh.
 $P_m = 100 - 0.5(80) = \text{HK}\$60$/MWh$.
 
 Profit $= TR - TC = 60(80) - [500 + 20(80)] = 4800 - [500 + 1600] = 4800 - 2100 = 2700$ (million HKD
@@ -302,7 +302,7 @@ $=$ HK$2.7 billion).
 
 Profit $= 20(160) - [500 + 20(160)] = 3200 - [500 + 3200] = 3200 - 3700 = -500$ (million HKD).
 
-The firm makes a loss of HK$500 million equal to its fixed costs. This is unsustainable without
+The firm makes a loss of HK\$500 million equal to its fixed costs. This is unsustainable without
 subsidy.
 
 (c) Average cost pricing: $P = AC = \frac{500 + 20Q}{Q} = \frac{500}{Q} + 20$.
@@ -312,7 +312,7 @@ $0.5Q^2 - 80Q + 500 = 0$. $Q^2 - 160Q + 1000 = 0$.
 
 $Q = \frac{160 \pm \sqrt{25600 - 4000}}{2} = \frac{160 \pm \sqrt{21600}}{2} = \frac{160 \pm 147.0}{2}$.
 
-$Q = 153.5$ GWh (taking the larger root). $P = 100 - 0.5(153.5) = \text{HK}\$23.25$/MWh$.
+$Q = 153.5$ GWh (taking the larger root). $P = 100 - 0.5(153.5) = \text{HK}\$23.25$/MWh.
 
 Profit $\approx 0$ (the firm breaks even by construction of average cost pricing).
 
@@ -321,7 +321,7 @@ approach (known as the Scheme of Control Agreement) is appropriate.
 
 _Rationale:_
 
-- Marginal cost pricing (HK$20/MWh) is economically efficient (zero DWL) but requires a permanent
+- Marginal cost pricing (HK\$20/MWh) is economically efficient (zero DWL) but requires a permanent
   government subsidy of HK$500 million, creating a fiscal burden and moral hazard.
 - Profit-maximising monopoly (HK$60/MWh) creates large DWL and is politically unacceptable (high
   electricity prices burden households and businesses).

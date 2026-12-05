@@ -85,7 +85,7 @@ $\blacksquare$
 Read Committed, can T2 see an inconsistent state?
 
 **Solution.** Yes: T2 could read A after T1 debits it but before T1 credits B. The total appears
-reduced by $100. This is a non-repeatable read. At Repeatable Read, T2 would see consistent
+reduced by \$100. This is a non-repeatable read. At Repeatable Read, T2 would see consistent
 snapshot but may still see phantoms (rows appearing/disappearing in range queries). $\blacksquare$
 
 ## Summary

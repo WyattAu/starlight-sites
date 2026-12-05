@@ -1819,7 +1819,7 @@ If you get this wrong, revise: Section 5.2.
 <details>
 <summary>Solution to Problem 10</summary>
 
-String: "mississippi$" ($N = 12$).
+String: "mississippi\$" ($ N = 12$).
 
 All suffixes (with starting index): 0: mississippi$
 1: ississippi$ 2: ssissippi$

@@ -681,10 +681,10 @@ $2 \text{ h } 30 \text{ min} = 2.5 \text{ h}$. Speed $= 180 \div 2.5 = 72 \text{
 
 **Correct: A** (index 0)
 
-$480 \times 1.25 = \$600$. After spending $375, remaining = $\$225$. Convert back:
-$225 \div 1.25 = £180$. Wait, $600 - 375 = 225$. $225 \div 1.25 = £180$. That is not £66. Let me
-correct: Actually $480 \times 1.25 = \$600$. Spends $\$375$, remainder $\$225$.
-$225 \div 1.25 = £180$. None of the options match, the correct answer based on these numbers is
+\$480 \times 1.25 = \$600$. After spending \$375, remaining = $\$225$. Convert back:
+\$225 \div 1.25 = £180$. Wait, \$600 - 375 = 225$. \$225 \div 1.25 = £180$. That is not £66. Let me
+correct: Actually \$480 \times 1.25 = \$600$. Spends $\$375$, remainder $\$225$.
+\$225 \div 1.25 = £180$. None of the options match, the correct answer based on these numbers is
 £180, but reviewing the options:
 
 Let me recalculate properly. $480 \times 1.25 = 600$. $600 - 375 = 225$. $225 \div 1.25 = 180$.

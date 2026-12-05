@@ -1406,7 +1406,7 @@ If you get this wrong, revise: [Market Equilibrium](#market-equilibrium)
 ### Problem 10: Agricultural Price Support with Buffer Stocks
 
 The government wants to maintain a minimum price for rice at
-HK$100 per kg. Market demand is $Q_d = 500 - 3P$ and supply is $Q_s = -100 + 4P$ (in thousand kg).
+HK\$100 per kg. Market demand is $Q_d = 500 - 3P$ and supply is $Q_s = -100 + 4P$ (in thousand kg).
 
 (a) Calculate the free market equilibrium. (b) Calculate the surplus created by the price support.
 (c) If the government buys the surplus, calculate the cost to the government. (d) If the government
@@ -1442,7 +1442,7 @@ If you get this wrong, revise: [Government Price Controls](/economics/2-demand-s
 
 ### Problem 11: Tax Incidence with Different Elasticities
 
-The government imposes a HK$20 per unit tax on smartphones. Demand: $Q_d = 300 - 2P$. Two supply
+The government imposes a HK\$20 per unit tax on smartphones. Demand: $Q_d = 300 - 2P$. Two supply
 scenarios: Supply A: $Q_s = -50 + 3P$ (elastic supply). Supply B: $Q_s = -200 + 5P$ (more elastic
 supply).
 

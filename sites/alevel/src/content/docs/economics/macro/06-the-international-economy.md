@@ -994,10 +994,10 @@ Globalisation is the story of the world getting more connected, and more complic
 </div>
 
 **Before the customs union:** Country A imports from C at
-$60 (cheapest source). Tariff on C: $20/tonne. Price in A: $80.
+\$60 (cheapest source). Tariff on C: \$20/tonne. Price in A: \$80.
 Imports from C: $Q_D(80) - Q_S(80)$.
 Assume demand $Q_D = 300 - P$ and supply $Q_S = P$. $Q_D = 300 - 80 = 220$. $Q_S = 80$. Imports
-$= 220 - 80 = 140$. Tariff revenue: $20 \times 140 = 2800$.
+$= 220 - 80 = 140$. Tariff revenue: \$$20 \times 140 = 2800$.
 
 **After forming a customs union with B (tariff-free trade with B, common external tariff of 20 on
 C):** A can import from B at

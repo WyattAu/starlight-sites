@@ -33,7 +33,7 @@ Where $C$ is the constant of integration.
 | Rule              | Formula                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
 | Power rule        | $\displaystyle\int x^n\,dx = \frac{x^{n+1}}{n+1} + C \quad (n \neq -1)$   |
-| Reciprocal        | $\displaystyle\int \frac{1}{x}\,dx = \ln\|x\|                             |
+| Reciprocal        | $\displaystyle\int \frac{1}{x}\,dx = \ln\|x\|$                             |
 | Constant multiple | $\displaystyle\int kf(x)\,dx = k\int f(x)\,dx$                            |
 | Sum/difference    | $\displaystyle\int [f(x) \pm g(x)]\,dx = \int f(x)\,dx \pm \int g(x)\,dx$ |
 

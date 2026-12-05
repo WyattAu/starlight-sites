@@ -227,7 +227,7 @@ messaging, keeping the actual file on secure servers. For sensitive video, encry
 
 ## Common Mistakes
 
-**Confusing relative and absolute cell references in spreadsheets:** Relative references (A1) change when copied. Absolute references ($A$1) stay fixed. Use $ to lock rows or columns when copying formulas.
+**Confusing relative and absolute cell references in spreadsheets:** Relative references (A1) change when copied. Absolute references ($A\$1) stay fixed. Use $ to lock rows or columns when copying formulas.
 
 **Forgetting that mail merge requires a data source:** Mail merge combines a template document with a structured data source (spreadsheet or database). Without the data source, the merge cannot work.
 

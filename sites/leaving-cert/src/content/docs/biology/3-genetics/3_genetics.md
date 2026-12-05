@@ -293,7 +293,7 @@ If the blood type AB frequency is 10%, then $q^2 = 0.10$ So $q = 0.316$.
 
 $p + q + r = 1$ So $p = 1 - 0.6 - 0.316 = 0.084$.
 
-Carrier frequency for blood type A (I$^A$I$): $2pr = 2(0.084)(0.6) = 0.101 = 10.1\%$.
+Carrier frequency for blood type A (I$^A$I$): \$2pr = 2(0.084)(0.6) = 0.101 = 10.1\%$.
 
 ## Evolution
 

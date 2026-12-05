@@ -431,7 +431,7 @@ Significantly.
 
 ### Example 1: Calculating GDP
 
-Country X has the following data (in $ billions): $C = 800$, $I = 200$, $G = 300$, $X = 150$,
+Country X has the following data (in \$ billions): $C = 800$, $I = 200$, $G = 300$, $X = 150$,
 $M = 180$.
 
 $$

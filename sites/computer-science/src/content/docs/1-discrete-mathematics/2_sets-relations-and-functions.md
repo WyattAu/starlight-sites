@@ -44,7 +44,7 @@ A relation $R$ on $A$ is:
 - **Reflexive:** $\forall a \in A$, $(a,a) \in R$.
 - **Symmetric:** $(a,b) \in R \implies (b,a) \in R$.
 - **Antisymmetric:** $(a,b) \in R$ and $(b,a) \in R \implies a = b$.
-- **Transitive:** $(a,b) \in R$ and $(b,c) \in R \implies $(a,c) \in R$.
+- **Transitive:** $(a,b) \in R$ and $(b,c) \in R \implies (a,c) \in R$.
 
 **Equivalence relation:** reflexive, symmetric, transitive. Partitions the set into equivalence
 classes.

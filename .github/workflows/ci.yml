@@ -95,8 +95,7 @@ jobs:
         continue-on-error: true
         run: node scripts/lint-boilerplate.js
 
-      - name: KaTeX / backslash-integrity scan (advisory -- corruption backlog tracked in .loop ledger)
-        continue-on-error: true
+      - name: KaTeX / backslash-integrity lint (content)
         run: python3 scripts/check-katex.py
 
       - name: Content validation

@@ -329,7 +329,7 @@ costing less than a universal subsidy while protecting those most affected.
 $P_{uber} = 60$. (a) Calculate the cross-price elasticity of demand for taxi rides with respect to
 Uber prices. (b) Are taxis and Uber substitutes or complements? (c) If Uber reduces its price by
 20%, calculate the effect on taxi demand. (d) If the government imposes a tax of
-HK$10 per ride on both taxis and Uber, calculate the impact on equilibrium in each market, assuming taxi supply is $Q_s = 100 + P_{taxi}$
+HK\$10 per ride on both taxis and Uber, calculate the impact on equilibrium in each market, assuming taxi supply is $Q_s = 100 + P_{taxi}$
 and Uber supply is $Q_s = 50 + P_{uber}$.
 
 **Solution:**
@@ -567,7 +567,7 @@ elasticities together determine the price and quantity outcomes. With inelastic 
 is not enough to overcome a 20% demand increase.
 
 (c) For price to remain at
-HK$15,000 (0% change), the supply shift must exactly offset the demand shift. Setting $P' = 15$:
+HK\$15,000 (0% change), the supply shift must exactly offset the demand shift. Setting $P' = 15$:
 
 $129.6 - 3.84(15) = c' + 1.84(15)$. $129.6 - 57.6 = c' + 27.6$. $72 = c' + 27.6$. $c' = 44.4$.
 

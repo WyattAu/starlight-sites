@@ -1373,7 +1373,7 @@ If you get this wrong, revise:
 
 Cigarettes are a demerit good. The market demand is $Q_d = 500 - 5P$ and supply is
 $Q_s = -100 + 10P$ (in thousands of packs per month, $P$ in HKD). Each pack of cigarettes generates
-an external cost of HK$8 (healthcare costs, second-hand smoke).
+an external cost of HK\$8 (healthcare costs, second-hand smoke).
 
 (a) Calculate the free market equilibrium. (b) Calculate the socially optimal quantity. (c)
 Calculate the optimal specific tax and the resulting deadweight loss reduction. (d) If the
@@ -1419,7 +1419,7 @@ If you get this wrong, revise: [Government Intervention Methods](/economics/4-ma
 
 Hong Kong's fishing grounds are open access. The relationship between the number of fishing boats
 $B$ and the total catch $C$ (in tonnes per month) is $C = 100B - 0.5B^2$. The cost per boat per
-month is HK$200,000$ And the market price of fish is HK$10,000 per tonne.
+month is HK\$200,000 and the market price of fish is HK\$10,000 per tonne.
 
 (a) Calculate the number of boats under open access. (b) Calculate the socially optimal number of
 boats. (c) Calculate the maximum sustainable yield. (d) Design a policy to achieve the socially

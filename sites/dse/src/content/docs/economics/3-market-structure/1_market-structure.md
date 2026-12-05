@@ -1846,8 +1846,8 @@ If you get this wrong, revise: [Oligopoly Models](/economics/3-market-structure/
 ### Problem 11: Natural Monopoly Regulation in Practice
 
 Hong Kong's two power companies (HK Electric and CLP Power) operate as regulated monopolies under
-the Scheme of Control Agreement (SCA). HK Electric's cost function is $TC = 800 + 15Q$ (HK$ million,
-Q in GWh). Demand is $P = 80 - 0.2Q$ (HK$/MWh$).
+the Scheme of Control Agreement (SCA). HK Electric's cost function is $TC = 800 + 15Q$ (HK\$ million,
+Q in GWh). Demand is $P = 80 - 0.2Q$ (HK\$/MWh).
 
 (a) Calculate the unregulated monopoly outcome. (b) Under the SCA, the permitted rate of return on
 capital is 8%. If the regulatory asset base is HK$1,000 million, calculate the maximum permitted
@@ -2101,7 +2101,7 @@ and CLP Power (Kowloon, New Territories, Lantau). HK Electric has no competitors
 Island.
 
 HK Electric's demand: $P = 200 - 0.001Q$ (in HKD/MWh, Q in MWh). MC = 40 HKD/MWh. Fixed costs =
-HK$500 million.
+HK\$500 million.
 
 (a) Calculate the single-price monopoly outcome (price, quantity, profit, DWL). (b) If HK Electric
 can practice perfect first-degree price discrimination, calculate the quantity, profit, and DWL. (c)

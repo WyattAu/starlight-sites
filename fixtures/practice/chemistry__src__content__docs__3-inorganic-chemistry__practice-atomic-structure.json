@@ -9,7 +9,7 @@
         "7 orbitals; maximum 14 electrons"
       ],
       "correctAnswer": 0,
-      "explanation": "The $n=3$ shell has $s$ ($\\\\ell=0$, 1 orbital), $p$ ($\\\\ell=1$, 3 orbitals), and $d$ ($\\\\ell=2$, 5 orbitals), totaling 9 orbitals. Each orbital holds 2 electrons (Pauli principle), so maximum capacity = 18 electrons. For $n$: total orbitals = $n^2 = 9$; max electrons = $2n^2 = 18$.",
+      "explanation": "The $n=3$ shell has $s$ ($\\ell=0$, 1 orbital), $p$ ($\\ell=1$, 3 orbitals), and $d$ ($\\ell=2$, 5 orbitals), totaling 9 orbitals. Each orbital holds 2 electrons (Pauli principle), so maximum capacity = 18 electrons. For $n$: total orbitals = $n^2 = 9$; max electrons = $2n^2 = 18$.",
       "difficulty": "medium"
     },
     {
@@ -99,13 +99,13 @@
     {
       "question": "Penetration and shielding effects explain why the $4s$ orbital is filled before the $3d$ orbital despite having a higher principal quantum number. Which orbital penetrates closer to the nucleus?",
       "options": [
-        "$4s$ (lower angular momentum $\\\\ell=0$, no radial nodes, higher probability near nucleus)",
+        "$4s$ (lower angular momentum $\\ell=0$, no radial nodes, higher probability near nucleus)",
         "$3d$ (higher angular momentum, deeper penetration)",
         "Both penetrate equally",
         "Neither penetrates the core; they are both outer orbitals"
       ],
       "correctAnswer": 0,
-      "explanation": "Lower $\\\\ell$ orbitals (s < p < d < f) have less angular momentum and penetrate closer to the nucleus (spend more time near the nucleus). The $4s$ orbital has no angular nodes ($\\\\ell=0$) and penetrates through inner shells better than $3d$ ($\\\\ell=2$, 2 angular nodes). This gives $4s$ lower energy than $3d$ for $Z \\approx 20$, but for higher $Z$, $3d$ drops below $4s$.",
+      "explanation": "Lower $\\ell$ orbitals (s < p < d < f) have less angular momentum and penetrate closer to the nucleus (spend more time near the nucleus). The $4s$ orbital has no angular nodes ($\\ell=0$) and penetrates through inner shells better than $3d$ ($\\ell=2$, 2 angular nodes). This gives $4s$ lower energy than $3d$ for $Z \\approx 20$, but for higher $Z$, $3d$ drops below $4s$.",
       "difficulty": "hard"
     }
   ],

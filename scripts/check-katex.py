@@ -43,7 +43,7 @@ tilde vec dot overline underline left right langle rangle binom pmatrix
 bmatrix vmatrix cases aligned align gather array hline quad qquad
 displaystyle operatorname mathop over under stackrel overrightarrow
 overbrace underbrace angle perp parallel angle degree circ top bot vdots
-ddots ldots cdots
+ddots ldots cdots ell ell prime
 """.split())
 ENV_PAIR = re.compile(r"\\begin\{([a-zA-Z*]+)\}(.*?)\\end\{\1\}", re.DOTALL)
 ENV_OPEN = re.compile(r"\\begin\{([a-zA-Z*]+)\}")
@@ -110,8 +110,12 @@ def findings_for(path: Path) -> list[str]:
         bad = False
         kind = ""
         if in_jsx:
-            if bs_run != 2:
-                bad, kind = True, f"backslash-run {bs_run} inside JSX prop (expect exactly 2)"
+            # backtick template literals legitimately carry single-bs
+            # escapes (\n, \t, \`, \', \") -- only runs != 1 are suspect
+            if bs_run == 1:
+                bad = False
+            elif bs_run != 2:
+                bad, kind = True, f"backslash-run {bs_run} inside JSX prop (expect 1 in template literals, 2 in quoted strings)"
         elif bs_run >= 2:
             if cmd in KNOWN:
                 bad, kind = True, "corrupt double-backslash command"
@@ -132,14 +136,23 @@ def findings_for(path: Path) -> list[str]:
         nl = text.find("\n", m.start())
         line = text[line_start:(nl if nl != -1 else len(text))]
         in_jsx = bool(JSX_PROP_LINE.search(line))
-        bad = (bs_run >= 3) if in_jsx else (bs_run >= 2)
+        if in_jsx:
+            continue  # template-literal escapes (\n, \`, \') handled in 1a
+        bad = bs_run >= 2
         if bad:
             out.append(f"{rel}:{line_of(m.start())} double-backslash spacing command: {m.group(0)[-24:]!r} {line_snippet(m.start(), len(m.group(0)))}")
 
-    # 2. unbalanced $ per paragraph
-    for para in re.split(r"\n\s*\n", text):
+    # 2. unbalanced $ per paragraph. Block-level div tags are paragraph
+    #    breaks (a div-wrapped table followed by prose is NOT one
+    #    paragraph). An odd total count is only a finding when the
+    #    leftover dollar looks like an unclosed MATH opener (followed by
+    #    a letter, backslash, or paren). Currency ($100), shell
+    #    positionals ($1), and `${x}` expansions read as digit/brace/
+    #    slash followers and are skipped.
+    mathy = re.sub(r"</?div[^>]*>", "\n\n", text)
+    for para in re.split(r"\n\s*\n", mathy):
         dollars = para.count("$") - para.count("\\$")
-        if dollars % 2 == 1:
+        if dollars % 2 == 1 and re.search(r"\$(?=[A-Za-z\\(])", para):
             head = " ".join(para.split())[:80]
             out.append(f"{rel}: unbalanced $ ({dollars}) in paragraph: {head!r}")
 
@@ -150,13 +163,6 @@ def findings_for(path: Path) -> list[str]:
         if n != m:
             out.append(f"{rel}: \\begin{{{env}}} x{n} vs \\end{{{env}}} x{m}")
     return out
-
-    # 2. unbalanced $ per paragraph
-    for para in re.split(r"\n\s*\n", text):
-        dollars = para.count("$") - para.count("\\$")
-        if dollars % 2 == 1:
-            head = " ".join(para.split())[:80]
-            out.append(f"{rel}: unbalanced $ ({dollars}) in paragraph: {head!r}")
 
     # 3. unbalanced environments
     opened = Counter(ENV_OPEN.findall(text))

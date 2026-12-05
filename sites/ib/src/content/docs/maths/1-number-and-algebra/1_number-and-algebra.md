@@ -485,7 +485,7 @@ A deposit of $5,000 earns 4% per year, compounded annually. Find the value after
 
 $A = 5000(1.04)^{10} \approx 5000 \times 1.48024 = 7401.22$
 
-The value is approximately $7,401.22.
+The value is approximately \$7,401.22.
 
 </details>
 
@@ -833,7 +833,7 @@ $1$. Meanwhile, $\{1\} \subseteq \{1, 2, 3\}$ is true, but $\{1\} \in \{1, 2, 3\
 
 When finding inverse functions, always check that the original function is bijective on the given
 Domain. A common error is to write $f^{-1}(x) = \sqrt{x}$ for $f(x) = x^2$ without restricting the
-domain to $ contains the hardest questions
+domain to $[0, \infty)$.
 within the IB specification for this topic, each with a full worked solution.
 
 **Unit tests** probe edge cases and common misconceptions. **Integration tests** combine Number and

@@ -218,7 +218,7 @@ Probability is the **mathematics of uncertainty**, it quantifies how likely even
 - Confusing disjoint with independent
 - Forgetting to check the 10% condition for the binomial approximation
 - Misapplying the central limit theorem with small sample sizes
-$
+
 - Confusing the mean of a random variable with its most probable value
 
 ## Cross-References

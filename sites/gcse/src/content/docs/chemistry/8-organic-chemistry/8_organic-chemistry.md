@@ -759,7 +759,7 @@ Biodegradable.
 
 ### 10.4 Worked Examples
 
-**Worked Example.** A polymer has the repeating unit $-$ CH$_2$-CHCl-$-$\_n$. (a) Identify the
+**Worked Example.** A polymer has the repeating unit $-$ CH$_2$-CHCl-$-$ (repeated $n$ times). (a) Identify the
 Monomer. (b) Draw the displayed formula of the monomer. (c) Name the polymer.
 
 (a) The monomer is chloroethene, C$_2$H$_3$Cl.
