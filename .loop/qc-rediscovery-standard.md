@@ -1404,3 +1404,38 @@ CONVERSION BACKLOG (remaining markdown pages, by parity gap):
   languages dart (9 vs 17): gap ~+8 to +11 -- fixtures need extending
 - ib discrete-mathematics (29 vs 58) + number-algebra (28 vs 56):
   gap ~+30 -- biggest lifts, page has ~2x the fixture
+
+## CHEMISTRY RECOVERY + AP STATISTICS + EXTRACTION NOTES (2026-12-05)
+
+COMMITS: eeee2fd61, 02ab8d58a. Gates green, scanner 0.
+
+1. CHEMISTRY COVERAGE VERIFIED -- regression confirmed and recovered:
+   chemical-kinetics lost its experimental-rate-law question and
+   atomic-structure lost the quantum-numbers-4d question in the
+   repair-side-effect conversion. Both recovered from git history,
+   rebuilt as fixture questions WITH aligned diagnoses, pages
+   regenerated at 10 questions each.
+   LESSON: the validator caught my missing None -- the generator's
+   diagnosis validation is doing its job; trust it, never bypass.
+
+2. AP STATISTICS CONVERTED (gap-0 pilot #2): 10 questions, 30
+   per-distractor diagnoses (confidence-interval interpretation,
+   p-value direction, Type I/II, r-squared vs r, empirical rule).
+
+3. EXTRACTION NOTES for the remaining markdown pages (the blocker):
+   the pages carry HTML-entity-encoded angle brackets (&lt;int&gt;) and
+   their option markup differs per site (not `^- A.` lists), so
+   conversion needs a per-site extraction pass -- each page-only
+   question must be hand-rebuilt into the fixture with options and
+   diagnoses authored. Remaining: languages dart (+8), rust (+4 page
+   unique), python basics (+11), ib english (+10), history (+10),
+   statistical-mechanics (+5), cbse physics (+4), discrete-maths
+   (+29), number-algebra (+28).
+   ALEVEL biology biotechnology + intl-economy: currency escapes
+   landed; verified clean by the scanner.
+
+NEXT SESSION:
+1. Continue conversions site by site (dart languages next: 4 questions
+   to extract, smallest real lift).
+2. Distractor-quality standard authoring.
+3. Per-block audit lens.
