@@ -1366,3 +1366,41 @@ NEXT SESSION QUEUE:
 3. Per-block audit lens upgrade (multi-ladder files)
 4. Review-checklist passes over highest-traffic chapters (judgment
    work, the real quality ceiling)
+
+## CONVERSION PILOT COMPLETE: ap english (2026-12-05)
+
+COMMIT: 43143df58. Gate green. All lints clean, scanner at 0.
+
+THE PILOT PATTERN (now proven end-to-end):
+1. Fixture/pages parity check: ap english was 10/10 -- fixture covers
+   exactly the page's Q&A set, same order.
+2. Per-distractor diagnoses authored for all 10 questions (30 strings,
+   English-analysis faults: device confusion, overgeneralisation,
+   appeal-type mix-ups).
+3. Generator --force path (new): converts a hand-written page while
+   PRESERVING its frontmatter; the accidental-run refusal stays.
+4. Regenerate, lint, ship. Page is now interactive with diagnoses.
+
+PILOT FINDINGS:
+- q7 carried two stray-quote options (leading/trailing \" artifacts) --
+  the corruption class reached even this fixture; cleaned during
+  conversion.
+- HELPER CONTRACT: wrongs-only arrays + insert-None-at-correctAnswer;
+  passing a pre-None'd array double-inserts and aborts the whole file.
+
+ALREADY-CONVERTED SIDE EFFECT (verify next session): chemistry
+chemical-kinetics + atomic-structure pages became generated during the
+corruption repair. Their fixtures hold 9 questions vs the former
+pages' 10 -- ONE question may have been dropped from each live page.
+Recover from git history and extend the fixtures if confirmed.
+
+CONVERSION BACKLOG (remaining markdown pages, by parity gap):
+- ap statistics (10/10, gap 0) -- next pilot, ready now
+- rust ownership (14 vs 16, gap +2)
+- dart basics (9 vs 10, gap +1)
+- statistical-mechanics (10 vs 15, gap +5)
+- cbse physics (9 vs 13, gap +4)
+- ib english (9 vs 19), history (8 vs 18), python basics (10 vs 21),
+  languages dart (9 vs 17): gap ~+8 to +11 -- fixtures need extending
+- ib discrete-mathematics (29 vs 58) + number-algebra (28 vs 56):
+  gap ~+30 -- biggest lifts, page has ~2x the fixture
