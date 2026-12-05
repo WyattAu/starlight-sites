@@ -157,6 +157,18 @@ function main() {
       console.log(`Replaced ${fixture.questions.length} questions in ${outputArg}`)
       return
     }
+    // --force conversion of a hand-written page: keep its frontmatter,
+    // replace the body with the import + generated blocks.
+    const fmMatch = /^---\n([\s\S]*?)\n---\n/.exec(existing)
+    if (fmMatch) {
+      const importLine = 'import PracticeProblem from "@components/PracticeProblem";'
+      const body = ` ${importLine}\n\n${blocks}\n`
+      fs.writeFileSync(outputArg, `${fmMatch[0]}\n${body}`)
+      console.log(
+        `Converted ${fixture.questions.length} questions in ${outputArg} (--force, frontmatter preserved)`,
+      )
+      return
+    }
   }
 
   // New file: emit standard header + blocks
