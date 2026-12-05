@@ -10,7 +10,13 @@
       ],
       "correctAnswer": 2,
       "explanation": "The empirical rule states that for approximately normal distributions, approximately 68% of the data falls within one standard deviation of the mean. Since 45 and 55 are each one standard deviation (5) from the mean (50), approximately 68% of the data falls in this range. The range 40-60 covers two standard deviations (approximately 95%), and 35-65 covers three (approximately 99.7%).\"",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "diagnoses": [
+        "95% is the two-sigma band: one standard deviation either side of the mean captures 68% under the empirical rule.",
+        "99.7% is the three-sigma band -- the question asks for ONE standard deviation.",
+        null,
+        "50% would be the band within roughly 0.674 sigma (the interquartile range), not one sigma."
+      ]
     },
     {
       "question": "A fair six-sided die is rolled three times. What is the probability of getting at least one 6?",
@@ -22,7 +28,13 @@
       ],
       "correctAnswer": 2,
       "explanation": "This is best solved using the complement rule. The probability of NOT getting a 6 on one roll is 5/6. The probability of not getting a 6 in three independent rolls is (5/6)^3 = 125/216. Therefore, the probability of getting at least one 6 is 1 - 125/216 = 91/216. The complement approach is much simpler than calculating P(exactly one 6) + P(exactly two 6s) + P(exactly three 6s).\"",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "diagnoses": [
+        "1/6 is the chance of a six on ONE roll -- three rolls give three independent chances.",
+        "1/2 treats 'at least one six' as an even bet; compute the complement instead.",
+        null,
+        "125/216 = (5/6)^3 is the probability of NO sixes -- 'at least one' is its complement."
+      ]
     },
     {
       "question": "Two events A and B are such that P(A) = 0.4, P(B) = 0.5, and P(A and B) = 0.2. Are A and B independent?",
@@ -34,7 +46,13 @@
       ],
       "correctAnswer": 0,
       "explanation": "Two events are independent if and only if P(A and B) = P(A) x P(B). Here, P(A) x P(B) = 0.4 x 0.5 = 0.2, which equals P(A and B) = 0.2. Since the condition is satisfied, A and B are independent. Note that independence is different from mutual exclusivity -- mutually exclusive events cannot be independent (unless one event has probability zero).\"",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "diagnoses": [
+        null,
+        "The product rule check passes: 0.4 x 0.5 = 0.2 = P(A and B), so 'does not equal' misreads the arithmetic.",
+        "P(A) + P(B) = 0.9 concerns the UNION and only when events are disjoint -- independence is defined by the product rule.",
+        "Three numbers fully determine the test: compute P(A) x P(B) and compare -- nothing more is needed."
+      ]
     },
     {
       "question": "A 95% confidence interval for a population mean is calculated as (12.3, 18.7). Which of the following is the correct interpretation of this interval?",
@@ -46,7 +64,13 @@
       ],
       "correctAnswer": 1,
       "explanation": "The correct interpretation is: \"We are 95% confident that the true population mean is between 12.3 and 18.7.'' This means that if we were to take many random samples and construct 95% confidence intervals from each, approximately 95% of those intervals would contain the true population mean. The population mean is a fixed (unknown) value, not a random variable, so we do not say there is a probability that it falls in the interval.",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "diagnoses": [
+        "The confidence LEVEL describes the procedure across repeated samples, not the probability this particular interval captured mu.",
+        null,
+        "That describes the DISTRIBUTION of individual data values, not a confidence interval for the mean.",
+        "That is the correct idea for SAMPLE MEANS across resamples -- but the interval given bounds mu, not x-bar."
+      ]
     },
     {
       "question": "In a hypothesis test with H0: mu = 100 and Ha: mu > 100, a researcher obtains a p-value of 0.03. Using a significance level of alpha = 0.05, what conclusion should be drawn?",
@@ -58,7 +82,13 @@
       ],
       "correctAnswer": 1,
       "explanation": "Since the p-value (0.03) is less than the significance level (alpha = 0.05) we reject the null hypothesis. This means there is sufficient evidence at the 0.05 significance level to conclude that the population mean mu is greater than 100. Note: we never 'accept' the null hypothesis; we either reject it or fail to reject it. The conclusion must be stated in context referring to the alternative hypothesis direction.",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "diagnoses": [
+        "p = 0.03 < alpha = 0.05: the evidence crosses the threshold, so 'fail to reject' misreads the comparison.",
+        null,
+        "We never 'accept' H0 -- the correct conclusion rejects H0 in favour of the alternative.",
+        "Ha is mu > 100, so the alternative direction is GREATER, not less."
+      ]
     },
     {
       "question": "A researcher wants to reduce the margin of error in a confidence interval for a population proportion. Which change would accomplish this?",
@@ -70,7 +100,13 @@
       ],
       "correctAnswer": 2,
       "explanation": "Both decreasing the confidence level and increasing the sample size reduce the margin of error. The margin of error for a proportion is z*(sqrt(p-hat(1-p-hat)/n)), where z* is the critical value. Decreasing the confidence level reduces z* (e.g., from 1.96 to 1.645), and increasing n reduces the fraction under the square root. Both changes produce a narrower interval. The trade-off is that a lower confidence level means less certainty that the interval captures the true parameter.\"",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "diagnoses": [
+        "Lower confidence alone narrows the interval -- true, but it is only half the answer here.",
+        "Bigger samples shrink the margin -- true, but again only half: both A and B work.",
+        null,
+        "Both listed changes DO reduce the margin, so 'neither' contradicts the mechanics."
+      ]
     },
     {
       "question": "A chi-square goodness-of-fit test is conducted with 5 categories. The calculated chi-square test statistic is 9.488. What is the approximate p-value?",
@@ -82,7 +118,13 @@
       ],
       "correctAnswer": 1,
       "explanation": "For a chi-square goodness-of-fit test with k = 5 categories, degrees of freedom = k - 1 = 4. From the chi-square distribution table: the critical value for df = 4 at alpha = 0.05 is 9.488, and at alpha = 0.10 is 7.779. Since the test statistic (9.488) equals the critical value at 0.05 and exceeds the critical value at 0.10, the p-value is approximately 0.05. More precisely, p is between 0.05 and 0.10 (the test statistic falls between the critical values for these two significance levels).\"",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "diagnoses": [
+        "With df = 4, chi-square 9.488 sits between the 0.05 and 0.10 critical values -- p exceeds 0.10 is wrong.",
+        null,
+        "A p-value below 0.01 needs chi-square far above 13-ish at df = 4; 9.488 does not reach it.",
+        "p-values are continuous -- an exact equality like 0.05 is essentially never right."
+      ]
     },
     {
       "question": "A Type I error occurs when a researcher:",
@@ -94,7 +136,13 @@
       ],
       "correctAnswer": 1,
       "explanation": "A Type I error (false positive) occurs when the null hypothesis is true but is rejected by the test. The probability of a Type I error is equal to the significance level alpha. A Type II error (false negative) occurs when the null hypothesis is false but the test fails to reject it. The power of a test is 1 - P(Type II error), representing the probability of correctly rejecting a false null hypothesis.\"",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "diagnoses": [
+        "That is a Type II error -- failing to catch a false null.",
+        null,
+        "Failing to reject a TRUE null is the correct decision, not an error.",
+        "Rejecting a false null is the correct decision -- the system working as intended."
+      ]
     },
     {
       "question": "A least-squares regression line has the equation y-hat = 3.2 + 1.5x. If x increases by 2 units, by how much does the predicted value of y change?",
@@ -106,7 +154,13 @@
       ],
       "correctAnswer": 0,
       "explanation": "The slope of the regression line (1.5) represents the change in the predicted value of y for each one-unit increase in x. If x increases by 2 units, the predicted y increases by 2 x 1.5 = 3.0 units. The y-intercept (3.2) is the predicted y when x = 0 and does not affect how y changes with x.\"",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "diagnoses": [
+        null,
+        "The slope is 1.5 per unit of x; a 2-unit rise moves y-hat by 2 x 1.5, not 1.5.",
+        "6.2 confuses the intercept's role: 3.2 is the x = 0 baseline -- changes in y-hat come only from the slope.",
+        "The slope alone answers this -- no data needed: change in y-hat = slope x change in x."
+      ]
     },
     {
       "question": "In a regression analysis, the coefficient of determination r-squared = 0.81. Which of the following is the correct interpretation?",
@@ -118,7 +172,13 @@
       ],
       "correctAnswer": 2,
       "explanation": "The coefficient of determination (r-squared) represents the proportion of the total variation in the response variable y that is explained by the linear relationship with the explanatory variable x. An r-squared of 0.81 means that 81% of the variation in y is accounted for by its linear relationship with x, and the remaining 19% is due to other factors or random variation. The correlation r would be sqrt(0.81) = 0.9 (or -0.9), not 0.81.\"",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "diagnoses": [
+        "r = 0.81 would give r-squared = 0.656; correlation and determination are different quantities.",
+        "r-squared is about explained VARIATION, not about points sitting exactly on the line.",
+        null,
+        "The slope is a separate parameter -- r-squared says nothing about its value."
+      ]
     }
   ],
   "client": "solid-js"

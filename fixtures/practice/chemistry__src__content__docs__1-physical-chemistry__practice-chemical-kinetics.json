@@ -37,6 +37,24 @@
       "difficulty": "hard"
     },
     {
+      "question": "For a reaction with the experimental rate law $v = k[A]^2[B]$, if the concentration of $A$ is doubled and $B$ is tripled, by what factor does the rate increase?",
+      "options": [
+        "6",
+        "12",
+        "5",
+        "36"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The rate is proportional to $[A]^2[B]$. Doubling $[A]$ gives a factor of $2^2 = 4$, and tripling $[B]$ gives a factor of $3$. The combined effect is $4 \\times 3 = 12$: the new rate is 12 times the original. Overall this is a third-order reaction (second order in A, first in B).",
+      "difficulty": "easy",
+      "diagnoses": [
+        "Counts each order once ($2 \\times 3$): the rate law squares $[A]$, so the doubling contributes $2^2 = 4$, not 2.",
+        null,
+        "Adds the factor changes instead of multiplying them: $2 + 3 = 5$ has no basis in a multiplicative rate law.",
+        "Squares the already-multiplied result ($6^2 = 36$): only the $[A]$ doubling is squared, nothing else."
+      ]
+    },
+    {
       "question": "For a reaction mechanism with a slow rate-determining step followed by fast steps, what is the relationship between the rate law and the rate-determining step?",
       "options": [
         "The rate law reflects the molecularity of the rate-determining step (for an elementary step)",

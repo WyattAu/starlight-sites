@@ -25,6 +25,24 @@
       "difficulty": "hard"
     },
     {
+      "question": "Which set of four quantum numbers $(n, \\ell, m_\\ell, m_s)$ is valid for an electron in a $4d$ orbital?",
+      "options": [
+        "$(4, 3, 0, -1/2)$",
+        "$(4, 2, 3, +1/2)$",
+        "$(4, 2, 0, +1)$",
+        "$(4, 2, -1, +1/2)$"
+      ],
+      "correctAnswer": 3,
+      "explanation": "For a $4d$ orbital: $n = 4$, $\\ell = 2$ (d orbital), $m_\\ell$ ranges from $-\\ell$ to $+\\ell$ ($-2, -1, 0, +1, +2$), and $m_s = \\pm 1/2$. $(4, 2, -1, +1/2)$ is valid. $(4, 3, 0, -1/2)$ has $\\ell = 3$ (an f orbital, not d). $(4, 2, 3, +1/2)$ has $m_\\ell = 3 > \\ell = 2$ (invalid). $(4, 2, 0, +1)$ has $m_s = +1$ (invalid; must be $\\pm 1/2$).",
+      "difficulty": "easy",
+      "diagnoses": [
+        "$\\ell = 3$ describes an f orbital; a $4d$ electron has $\\ell = 2$, so the third number must lie in $-2..+2$.",
+        "$m_\\ell$ cannot exceed $\\ell$: with $\\ell = 2$ the allowed values stop at $+2$, so $m_\\ell = 3$ is impossible.",
+        "Spin is restricted to $\\pm 1/2$; $m_s = +1$ would need a third spin state.",
+        null
+      ]
+    },
+    {
       "question": "The effective nuclear charge $Z_{\\text{eff}}$ experienced by a valence electron in sodium ($\\text{Na}$) is approximately:",
       "options": [
         "$Z_{\\text{eff}} \\approx 2.5$ (the 3s electron is partially shielded by 10 inner electrons)",
