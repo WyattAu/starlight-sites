@@ -16,6 +16,9 @@ export interface PracticeQuestionData {
   correctAnswer?: number
   explanation: string
   difficulty?: Difficulty
+  /** Per-option diagnosis: why THAT option is wrong (null at the correct
+   * index). Falls back to the general explanation when absent. */
+  diagnoses?: (string | null)[]
 }
 
 export interface PracticeProblemProps {
@@ -24,6 +27,7 @@ export interface PracticeProblemProps {
   correctAnswer?: number
   explanation?: string
   difficulty?: Difficulty
+  diagnoses?: (string | null)[]
   questions?: PracticeQuestionData[]
 }
 
@@ -37,6 +41,7 @@ export default function PracticeProblem(props: PracticeProblemProps) {
             options={q.options}
             correctAnswer={q.correctAnswer ?? q.correct ?? 0}
             explanation={q.explanation}
+            diagnoses={q.diagnoses}
             difficulty={q.difficulty ?? 'medium'}
           />
         ))}
@@ -50,6 +55,7 @@ export default function PracticeProblem(props: PracticeProblemProps) {
       options={props.options ?? []}
       correctAnswer={props.correctAnswer ?? 0}
       explanation={props.explanation ?? ''}
+      diagnoses={props.diagnoses}
       difficulty={props.difficulty ?? 'medium'}
     />
   )
@@ -87,12 +93,23 @@ function PracticeProblemItem(props: {
   options: string[]
   correctAnswer: number
   explanation: string
+  diagnoses?: (string | null)[]
   difficulty: Difficulty
 }) {
   const [selected, setSelected] = createSignal<number | null>(null)
   const [submitted, setSubmitted] = createSignal(false)
 
   const isCorrect = () => submitted() && selected() === props.correctAnswer
+
+  // Per-distractor diagnosis: on an incorrect submit, show why THAT
+  // option is wrong; fall back to the general explanation when the
+  // fixture has no diagnosis for the picked index (or on a correct
+  // answer, where the explanation is the reinforcement).
+  const feedback = () => {
+    if (isCorrect()) return props.explanation
+    const dx = props.diagnoses?.[selected() ?? -1]
+    return typeof dx === 'string' && dx.trim() ? dx : props.explanation
+  }
 
   // Kobalte RadioGroup uses string values; selected is the option index.
   const selectedValue = () => (selected() !== null ? String(selected()) : undefined)
@@ -231,7 +248,7 @@ function PracticeProblemItem(props: {
               <strong class={`block ${isCorrect() ? 'text-success' : 'text-error'}`}>
                 {isCorrect() ? 'Well done!' : 'Not quite right.'}
               </strong>
-              <div class="mt-2 leading-relaxed" innerHTML={sanitizeHtml(props.explanation)} />
+              <div class="mt-2 leading-relaxed" innerHTML={sanitizeHtml(feedback())} />
             </div>
           </QuestionDialog>
         )}
