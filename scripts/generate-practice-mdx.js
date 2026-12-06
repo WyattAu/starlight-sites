@@ -61,10 +61,7 @@ function validate(fixture) {
       errors.push(`${label}.explanation is required`)
     }
     if (q.diagnoses !== undefined) {
-      if (
-        !Array.isArray(q.diagnoses) ||
-        q.diagnoses.length !== q.options.length
-      ) {
+      if (!Array.isArray(q.diagnoses) || q.diagnoses.length !== q.options.length) {
         errors.push(
           `${label}.diagnoses must be an array aligned with options (${q.options.length} entries)`,
         )
