@@ -29,6 +29,13 @@ const surfaces = [
 ]
 
 const ALLOWLIST = new Set(['wyattsnotes', 'search'])
+// Estate projects are catalogued on the landing surfaces but are not
+// sites/ directories; their slugs come from the SSOT meta file.
+const meta = JSON.parse(fs.readFileSync(path.join(root, 'sites.meta.json'), 'utf8'))
+for (const p of meta.estate_projects || []) {
+  const m = p.url.match(/^https:\/\/([a-z0-9-]+)\.wyattau\.com/)
+  if (m) ALLOWLIST.add(m[1])
+}
 const domainRe = /https:\/\/([a-z0-9-]+)\.wyattau\.com/g
 
 const actual = fs
