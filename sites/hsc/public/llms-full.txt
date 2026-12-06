@@ -1724,7 +1724,7 @@ URL: https://hsc.wyattau.com/diagnostics/diag-mathematics/
 }
 </script>
 
-**Question 2.** What is the value of $\\displaystyle\\lim_{x \\to 3} \\dfrac{x^2 - 9}{x - 3}$?
+**Question 2.** What is the value of $\displaystyle\\lim_{x \to 3} \dfrac{x^2 - 9}{x - 3}$?
 
 (A) 0
 (B) 3
@@ -1742,12 +1742,12 @@ URL: https://hsc.wyattau.com/diagnostics/diag-mathematics/
 }
 </script>
 
-**Question 3.** If $\\tan \\theta = \\dfrac{5}{12}$ and $\\theta$ is acute, what is $\\sin \\theta$?
+**Question 3.** If $\\tan \theta = \dfrac{5}{12}$ and $\theta$ is acute, what is $\\sin \theta$?
 
-(A) $\\dfrac{5}{13}$
-(B) $\\dfrac{12}{13}$
-(C) $\\dfrac{5}{12}$
-(D) $\\dfrac{13}{5}$
+(A) $\dfrac{5}{13}$
+(B) $\dfrac{12}{13}$
+(C) $\dfrac{5}{12}$
+(D) $\dfrac{13}{5}$
 
 ---
 
@@ -1762,10 +1762,10 @@ URL: https://hsc.wyattau.com/diagnostics/diag-mathematics/
 
 **Question 4.** A coin is flipped 3 times. What is the probability of getting exactly 2 heads?
 
-(A) $\\dfrac{1}{2}$
-(B) $\\dfrac{1}{4}$
-(C) $\\dfrac{3}{8}$
-(D) $\\dfrac{1}{8}$
+(A) $\dfrac{1}{2}$
+(B) $\dfrac{1}{4}$
+(C) $\dfrac{3}{8}$
+(D) $\dfrac{1}{8}$
 
 ---
 
@@ -1798,10 +1798,10 @@ URL: https://hsc.wyattau.com/diagnostics/diag-mathematics/
 
 **Question 6.** Which of the following is the derivative of $y = \\ln(2x)$?
 
-(A) $\\dfrac{1}{2x}$
-(B) $\\dfrac{1}{x}$
-(C) $\\dfrac{2}{x}$
-(D) $\\dfrac{x}{2}$
+(A) $\dfrac{1}{2x}$
+(B) $\dfrac{1}{x}$
+(C) $\dfrac{2}{x}$
+(D) $\dfrac{x}{2}$
 
 ---
 
@@ -1832,9 +1832,9 @@ URL: https://hsc.wyattau.com/diagnostics/diag-mathematics/
 }
 </script>
 
-**Question 8.** Simplify: $\\dfrac{x^2 - 4}{x + 2}$.
+**Question 8.** Simplify: $\dfrac{x^2 - 4}{x + 2}$.
 
-(A) $x - 2$, $x \\neq -2$
+(A) $x - 2$, $x \neq -2$
 (B) $x + 2$
 (C) $x^2 - 2$
 (D) $x - 4$
@@ -1850,11 +1850,11 @@ URL: https://hsc.wyattau.com/diagnostics/diag-mathematics/
 }
 </script>
 
-**Question 9.** What is the exact value of $\\sin\\left(\\dfrac{\\pi}{6}\\right)$?
+**Question 9.** What is the exact value of $\\sin\left(\dfrac{\pi}{6}\right)$?
 
-(A) $\\dfrac{\\sqrt{3}}{2}$
-(B) $\\dfrac{1}{2}$
-(C) $\\dfrac{\\sqrt{2}}{2}$
+(A) $\dfrac{\sqrt{3}}{2}$
+(B) $\dfrac{1}{2}$
+(C) $\dfrac{\sqrt{2}}{2}$
 (D) 1
 
 ---
@@ -1868,7 +1868,7 @@ URL: https://hsc.wyattau.com/diagnostics/diag-mathematics/
 }
 </script>
 
-**Question 10.** If events $A$ and $B$ are mutually exclusive with $P(A) = 0.3$ and $P(B) = 0.5$, then $P(A \\cup B)$ is:
+**Question 10.** If events $A$ and $B$ are mutually exclusive with $P(A) = 0.3$ and $P(B) = 0.5$, then $P(A \cup B)$ is:
 
 (A) 0.15
 (B) 0.65
@@ -1962,10 +1962,10 @@ URL: https://hsc.wyattau.com/diagnostics/diag-physics/
 
 **Question 1.** A car travelling at 20 m/s brakes uniformly and comes to rest in 4 seconds. What is its deceleration?
 
-(A) $5 \\, \\text{m/s}^2$
-(B) $80 \\, \\text{m/s}^2$
-(C) $0.2 \\, \\text{m/s}^2$
-(D) $4 \\, \\text{m/s}^2$
+(A) $5 \, \text{m/s}^2$
+(B) $80 \, \text{m/s}^2$
+(C) $0.2 \, \text{m/s}^2$
+(D) $4 \, \text{m/s}^2$
 
 ---
 
@@ -1978,7 +1978,7 @@ URL: https://hsc.wyattau.com/diagnostics/diag-physics/
 }
 </script>
 
-**Question 2.** What is the weight of a 5 kg object on Earth? (Take $g = 10 \\, \\text{m/s}^2$)
+**Question 2.** What is the weight of a 5 kg object on Earth? (Take $g = 10 \, \text{m/s}^2$)
 
 (A) 0.5 N
 (B) 50 N
@@ -1996,7 +1996,7 @@ URL: https://hsc.wyattau.com/diagnostics/diag-physics/
 }
 </script>
 
-**Question 3.** A circuit contains a 9 V battery and three $3 \\, \\Omega$ resistors in series. What is the current in the circuit?
+**Question 3.** A circuit contains a 9 V battery and three $3 \, \Omega$ resistors in series. What is the current in the circuit?
 
 (A) 9 A
 (B) 1 A
@@ -2050,7 +2050,7 @@ URL: https://hsc.wyattau.com/diagnostics/diag-physics/
 }
 </script>
 
-**Question 6.** In nuclear notation $^{14}_{\\ 6}\\text{C}$, the number of neutrons is:
+**Question 6.** In nuclear notation $^{14}_{\\ 6}\text{C}$, the number of neutrons is:
 
 (A) 14
 (B) 6

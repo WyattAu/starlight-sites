@@ -9,6 +9,91 @@
     "url": "https://wyattsnotes.wyattau.com",
     "project": "wyattsnotes"
   },
+  "estate_projects": [
+    {
+      "name": "Aileron",
+      "url": "https://aileron.wyattau.com/",
+      "desc": "Keyboard-driven web environment for developers with native tiling"
+    },
+    {
+      "name": "CrawlKit",
+      "url": "https://crawlkit.wyattau.com/",
+      "desc": "SEO and AEO site crawler used to audit this network"
+    },
+    {
+      "name": "Suture",
+      "url": "https://suture.wyattau.com/",
+      "desc": "Document and data connector suite"
+    },
+    {
+      "name": "Morph",
+      "url": "https://morph.wyattau.com/",
+      "desc": "Specification for an agentic programming language"
+    },
+    {
+      "name": "LDIR",
+      "url": "https://ldir.wyattau.com/",
+      "desc": "Low-level document intermediate representation"
+    },
+    {
+      "name": "Aether Core",
+      "url": "https://aether-core.wyattau.com/",
+      "desc": "Open core logic for Aether"
+    },
+    {
+      "name": "CivitForge",
+      "url": "https://civitforge.wyattau.com/",
+      "desc": "Federated software forge"
+    },
+    { "name": "Plychart", "url": "https://plychart.wyattau.com/", "desc": "Interactive charting" },
+    { "name": "Dissect", "url": "https://dissect.wyattau.com/", "desc": "Binary analysis toolkit" },
+    {
+      "name": "Polyfont",
+      "url": "https://polyfont.wyattau.com/",
+      "desc": "Multi-font editor plugin"
+    },
+    {
+      "name": "Solid FX",
+      "url": "https://solid-fx.wyattau.com/",
+      "desc": "Animated interactive SolidJS components"
+    },
+    {
+      "name": "Shroom Theme",
+      "url": "https://shroom-theme.wyattau.com/",
+      "desc": "VS Code colour theme with 7 variants"
+    },
+    {
+      "name": "Runner Images",
+      "url": "https://runnerimages.wyattau.com/",
+      "desc": "Base images for CI"
+    },
+    {
+      "name": "Evergreen Shims",
+      "url": "https://evergreenshims.wyattau.com/",
+      "desc": "Container image build shims"
+    },
+    {
+      "name": "Evergreen Image Registry",
+      "url": "https://evergreenimageregistry.wyattau.com/",
+      "desc": "LTS container images"
+    },
+    {
+      "name": "Tachyon",
+      "url": "https://tachyon.wyattau.com/",
+      "desc": "JIT documentation server"
+    },
+    {
+      "name": "OmniLaTeX Template",
+      "url": "https://omnilatex-template.wyattau.com/",
+      "desc": "LaTeX thesis and paper template"
+    },
+    {
+      "name": "Engineering Standards",
+      "url": "https://engineering-standards.wyattau.com/",
+      "desc": "The estate engineering contract, gates, and registry"
+    },
+    { "name": "Clawdius", "url": "https://clawdius.co.uk/", "desc": "Agentic Rust workspace" }
+  ],
   "sites": {
     "admissions": {
       "name": "Admissions",

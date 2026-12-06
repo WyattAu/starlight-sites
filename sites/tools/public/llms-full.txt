@@ -42921,19 +42921,19 @@ machine learning:
 ### Key Results Used Throughout
 
 - **Bayes' theorem**:
-  $p(\\theta | \\mathcal{D}) = \\frac{p(\\mathcal{D} | \\theta) p(\\theta)}{p(\\mathcal{D})}$, the
+  $p(\theta | \mathcal{D}) = \frac{p(\mathcal{D} | \theta) p(\theta)}{p(\mathcal{D})}$, the
   foundation of Bayesian inference.
-- **Law of total probability**: $p(x) = \\int p(x | \\theta) p(\\theta)\\,d\\theta$, used to compute
+- **Law of total probability**: $p(x) = \int p(x | \theta) p(\theta)\,d\theta$, used to compute
   marginal likelihoods.
-- **Jensen's inequality**: for a convex function $f$, $f(\\mathbb{E}[X]) \\leq \\mathbb{E}[f(X)]$.
+- **Jensen's inequality**: for a convex function $f$, $f(\mathbb{E}[X]) \leq \mathbb{E}[f(X)]$.
   This underpins the evidence lower bound (ELBO) used in variational inference.
 - **Chain rule of probability**:
-  $p(x_1, \\ldots, x_n) = \\prod_{i=1}^{n} p(x_i | x_1, \\ldots, x_{i-1})$, the basis for
+  $p(x_1, \ldots, x_n) = \prod_{i=1}^{n} p(x_i | x_1, \ldots, x_{i-1})$, the basis for
   autoregressive models.
-- **Central limit theorem**: the sample mean $\\bar{X}_n \\to \\mathcal{N}(\\mu, \\sigma^2/n)$ as
-  $n \\to \\infty$, justifying Gaussian approximations.
-- **Entropy**: $H(X) = -\\sum_x p(x) \\log p(x)$ measures the uncertainty in a random variable.
-- **Cross-entropy**: $H(p, q) = -\\sum_x p(x) \\log q(x)$ is the objective function for
+- **Central limit theorem**: the sample mean $\bar{X}_n \to \mathcal{N}(\mu, \sigma^2/n)$ as
+  $n \to \infty$, justifying Gaussian approximations.
+- **Entropy**: $H(X) = -\sum_x p(x) \\log p(x)$ measures the uncertainty in a random variable.
+- **Cross-entropy**: $H(p, q) = -\sum_x p(x) \\log q(x)$ is the objective function for
   classification.
 
 ## Summary

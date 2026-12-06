@@ -17166,14 +17166,39 @@ prerequisites.
 **Quick check.**
 :::note[Quick check]
 
-1. What two axioms must a category's composition satisfy?
-2. In $\mathbf{Set}$, what is the identity morphism of a set $A$?
-3. Name a category whose objects are not sets.
-4. How many identity morphisms can an object have?
-5. What does the type $\operatorname{Hom}(B,C) \times \operatorname{Hom}(A,B) \to \operatorname{Hom}(A,C)$ encode about composability?
+1. (E) (E) What two axioms must a category's composition satisfy?
+2. (E) In $\mathbf{Set}$, what is the identity morphism of a set $A$?
+3. (M) Name a category whose objects are not sets.
+4. (M) How many identity morphisms can an object have?
+5. (M) What does the type $\operatorname{Hom}(B,C) \times \operatorname{Hom}(A,B) \to \operatorname{Hom}(A,C)$ encode about composability?
 
-*Answers:* **1.** Associativity; an identity morphism for every object. **2.** The identity function $\operatorname{id}_A$. **3.** $\mathbf{Mat}_k$: objects are natural numbers, morphisms are matrices. **4.** Exactly one (Theorem 1.1). **5.** The codomain of the first arrow must be the domain of the second.
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 5)</summary>
+<div class="wn-spoiler-body">
 
+Slot 4: suppose one object carries two identity arrows; compose each
+with a third arrow and let the identity laws force them equal.
+
+Slot 5: the type signature is bookkeeping, not decoration; it says a
+composable pair must meet at a shared object, with codomain of the
+second matching domain of the first.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Associativity; an identity morphism for every object. The tempting shortcut is treating objects as labelled sets with structure-preserving maps; the error is that only the morphism data determines the statement, so an isomorphism of objects proves nothing without the arrow between them. **2.** The identity arrow $\operatorname{id}_A$: composing it with any
+morphism returns that morphism unchanged. **3.** $\mathbf{Mat}_k$: objects are natural numbers, morphisms are matrices. **4.** Exactly one (Theorem 1.1): two candidate identities must compose
+to each other, so they coincide. **5.** The codomain of the first arrow must be the domain of the second.
+
+</div>
+</details>
+
+
+The trap is assuming the naive reading suffices. The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny when the mechanism says otherwise.
 :::
 ## 2. Monomorphisms, Epimorphisms, and Isomorphisms
 
@@ -17239,8 +17264,16 @@ with $n + 1 = 0$, and there is no such natural number.
 4. Why does mono plus epi give an isomorphism in $\mathbf{Set}$?
 5. What is a split epimorphism?
 
-*Answers:* **1.** $f \circ g_1 = f \circ g_2$ forces $g_1 = g_2$, for all pairs into the domain. **2.** Composing with the inverse $g$ cancels $f$. **3.** A homomorphism out of $\mathbb{Z}$ is pinned by $f(1)$, since $f(-1)$ is the unique two-sided inverse of $f(1)$. **4.** Mono is injective and epi is surjective there. **5.** There is $g$ with $f \circ g = \operatorname{id}_B$.
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
 
+**1.** $f \circ g_1 = f \circ g_2$ forces $g_1 = g_2$, for all pairs into the domain. **2.** Composing with the inverse $g$ cancels $f$. **3.** A homomorphism out of $\mathbb{Z}$ is pinned by $f(1)$, since $f(-1)$ is the unique two-sided inverse of $f(1)$. **4.** Mono is injective and epi is surjective there. **5.** There is $g$ with $f \circ g = \operatorname{id}_B$.
+
+</div>
+</details>
+
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 **Ponder (invent the universal property).** Many constructions are "the right one" without any formula singling them out. Attempt the pattern: what must a claim like "the product of $X$ and $Y$" promise so that *any other* candidate is automatically the same thing as yours?
 
@@ -17306,7 +17339,14 @@ configuration.
 4. State the kernel's universal property.
 5. How does the disjoint union dualise the product?
 
-*Answers:* **1.** Terminal: every object has exactly one arrow to it; initial: exactly one from it. **2.** An isomorphism $T \cong T'$, and it is the only one compatible with the universal arrows. **3.** Projections $\pi_A, \pi_B$; every pair $f: C \to A$, $g: C \to B$ factors uniquely through $h: C \to A \times B$. **4.** Every $k: K \to G$ with $\varphi \circ k$ trivial factors uniquely through $\ker \varphi \to G$. **5.** Every pair of maps from $A$ and from $B$ extends uniquely to a map $A \sqcup B \to C$.
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Terminal: every object has exactly one arrow to it; initial: exactly one from it. **2.** An isomorphism $T \cong T'$, and it is the only one compatible with the universal arrows. **3.** Projections $\pi_A, \pi_B$; every pair $f: C \to A$, $g: C \to B$ factors uniquely through $h: C \to A \times B$. **4.** Every $k: K \to G$ with $\varphi \circ k$ trivial factors uniquely through $\ker \varphi \to G$. **5.** Every pair of maps from $A$ and from $B$ extends uniquely to a map $A \sqcup B \to C$.
+
+</div>
+</details>
 
 :::
 ## 4. Functors
@@ -17354,7 +17394,14 @@ $g \circ f = \operatorname{id}$" – the functorial axioms do the rest.
 4. In what sense is the fundamental group a functor?
 5. Give one functor from this page and one thing it preserves or forgets.
 
-*Answers:* **1.** $F(\operatorname{id}_A) = \operatorname{id}_{F(A)}$ and $F(g \circ f) = F(g) \circ F(f)$. **2.** Carry them to isomorphisms (Theorem 4.1). **3.** The group structure; it keeps the underlying set and functions. **4.** Continuous pointed maps induce group homomorphisms, compatibly with composition. **5.** For instance: $U$ forgets; $\pi_1$ preserves loop composition.
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $F(\operatorname{id}_A) = \operatorname{id}_{F(A)}$ and $F(g \circ f) = F(g) \circ F(f)$. **2.** Carry them to isomorphisms (Theorem 4.1). **3.** The group structure; it keeps the underlying set and functions. **4.** Continuous pointed maps induce group homomorphisms, compatibly with composition. **5.** For instance: $U$ forgets; $\pi_1$ preserves loop composition.
+
+</div>
+</details>
 
 :::
 ## 5. Natural Transformations and Adjunctions
@@ -17420,7 +17467,14 @@ in topology, the base-change adjunction in geometry.
 4. What do the free and forgetful functors form?
 5. In words: what does $\operatorname{Hom}_{\mathbf{Grp}}(F(S), G) \cong \operatorname{Hom}_{\mathbf{Set}}(S, U(G))$ say?
 
-*Answers:* **1.** $G(f) \circ \eta_A = \eta_B \circ F(f)$. **2.** A bijection $\operatorname{Hom}_{\mathcal{D}}(F(A), B) \cong \operatorname{Hom}_{\mathcal{C}}(A, G(B))$. **3.** $\Phi_{A',B}(h \circ F(a)) = \Phi_{A,B}(h) \circ a$ and $\Phi_{A,B'}(b \circ h) = G(b) \circ \Phi_{A,B}(h)$. **4.** An adjunction $F \dashv U$. **5.** A homomorphism from the free group on $S$ is exactly a function from $S$ into $G$.
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $G(f) \circ \eta_A = \eta_B \circ F(f)$. **2.** A bijection $\operatorname{Hom}_{\mathcal{D}}(F(A), B) \cong \operatorname{Hom}_{\mathcal{C}}(A, G(B))$. **3.** $\Phi_{A',B}(h \circ F(a)) = \Phi_{A,B}(h) \circ a$ and $\Phi_{A,B'}(b \circ h) = G(b) \circ \Phi_{A,B}(h)$. **4.** An adjunction $F \dashv U$. **5.** A homomorphism from the free group on $S$ is exactly a function from $S$ into $G$.
+
+</div>
+</details>
 
 :::
 ## 6. Problems
@@ -17661,14 +17715,36 @@ counting.
 **Quick check.**
 :::note[Quick check]
 
-1. Recite the eight vector-space axioms in one breath.
-2. Why must a minimal spanning list be independent?
-3. State the exchange lemma.
-4. Why is dimension well defined?
-5. What does basis extension give?
+1. (E) Recite the eight vector-space axioms in one breath.
+2. (E) Why must a minimal spanning list be independent?
+3. (M) State the exchange lemma.
+4. (M) Why is dimension well defined?
+5. (M) What does basis extension give?
 
-*Answers:* **1.** Associative commutative addition with identity and inverses; $1v = v$; $(\alpha\beta)v = \alpha(\beta v)$; two distributivities. **2.** A dependent member can be deleted while still spanning, contradicting minimality (Theorem 1.2). **3.** An independent list in a finitely spanned space has length at most the spanning list (Lemma 1.3). **4.** Lemma 1.3 applied in both directions between two bases (Corollary 1.4). **5.** Any independent list extends, using pieces of a spanning list, to a basis (Lemma 1.5).
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 4)</summary>
+<div class="wn-spoiler-body">
 
+Slot 3: the exchange lemma swaps one spanning vector for another
+without shrinking the span; the argument lives on a single dependency.
+
+Slot 4: run the exchange lemma both ways between two minimal spanning
+lists; neither can be longer than the other, so their lengths agree.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Associative commutative addition with identity and inverses; $1v = v$; $(\alpha\beta)v = \alpha(\beta v)$; two distributivities. The tempting shortcut is computing a basis and hoping the answer is basis-independent; the mistake is that a statement expressed through components must be re-checked under change of basis before it counts. **2.** A dependent member can be deleted while still spanning, contradicting minimality (Theorem 1.2). **3.** An independent list in a finitely spanned space has length at most the spanning list (Lemma 1.3). **4.** Lemma 1.3 applied in both directions between two bases (Corollary 1.4). **5.** Any independent list extends, using pieces of a spanning list, to a basis (Lemma 1.5).
+
+</div>
+</details>
+
+
+The trap is assuming the naive reading suffices. The tempting shortcut skips the structural step: the trap is treating the formula as a substitute for understanding why it applies here.
 :::
 **Ponder (invent the dual basis).** Given a basis $e_1, \ldots, e_n$ of $V$, attempt to invent linear functionals $e^1, \ldots, e^n$ on $V$ that "read off" coordinates: what must $e^i(e_j)$ be for the reading to work, and why do the $e^i$ form a basis of the dual?
 
@@ -17769,8 +17845,16 @@ transformation.
 4. What does Proposition 2.3 say?
 5. Compute $e^3(v)$ for $v = 2e_1 - e_3$.
 
-*Answers:* **1.** Functionals $e^j$ with $e^j(e_i) = \delta_{ij}$. **2.** $\operatorname{ev}$ uses no choice of basis; the isomorphism $V \cong V^*$ needs one. **3.** $T^*(\varphi) = \varphi \circ T$. **4.** $T^{**} \circ \operatorname{ev}_V = \operatorname{ev}_W \circ T$: the square commutes. **5.** $-1$.
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
 
+**1.** Functionals $e^j$ with $e^j(e_i) = \delta_{ij}$. **2.** $\operatorname{ev}$ uses no choice of basis; the isomorphism $V \cong V^*$ needs one. **3.** $T^*(\varphi) = \varphi \circ T$. **4.** $T^{**} \circ \operatorname{ev}_V = \operatorname{ev}_W \circ T$: the square commutes. **5.** $-1$.
+
+</div>
+</details>
+
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 ## 3. Quotient Spaces
 
@@ -17817,7 +17901,14 @@ freedom left. $\blacksquare$
 4. What is the dimension of the quotient?
 5. What makes a map out of the quotient well defined?
 
-*Answers:* **1.** v + U = v' + U exactly when v - v' lies in U. **2.** The quotient map sends v to U exactly when v lies in U. **3.** A map killing U factors uniquely through the quotient map (Theorem 3.2). **4.** dim V minus dim U. **5.** It must take the same value on every representative: its pre-composition must kill U.
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** v + U = v' + U exactly when v - v' lies in U. **2.** The quotient map sends v to U exactly when v lies in U. **3.** A map killing U factors uniquely through the quotient map (Theorem 3.2). **4.** dim V minus dim U. **5.** It must take the same value on every representative: its pre-composition must kill U.
+
+</div>
+</details>
 
 :::
 ## 4. Alternating Forms and the Determinant
@@ -18081,7 +18172,14 @@ falls out of composing an alternating form with a linear map.
 4. Why does the Leibniz form equal one on the basis?
 5. What is the determinant of the inverse in terms of the determinant?
 
-*Answers:* **1.** sigma P equals the sign times P, for P the product of (x_i - x_j) over i less than j (Proposition 4.3). **2.** Signs multiply: a transposition has sign minus one (Proposition 4.3). **3.** An alternating n-form is the Leibniz form times its value on the basis (Theorem 4.6). **4.** Only the identity permutation survives the delta coordinates. **5.** Its reciprocal: the two determinants multiply to the determinant of the identity, which is one.
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** sigma P equals the sign times P, for P the product of (x_i - x_j) over i less than j (Proposition 4.3). **2.** Signs multiply: a transposition has sign minus one (Proposition 4.3). **3.** An alternating n-form is the Leibniz form times its value on the basis (Theorem 4.6). **4.** Only the identity permutation survives the delta coordinates. **5.** Its reciprocal: the two determinants multiply to the determinant of the identity, which is one.
+
+</div>
+</details>
 
 :::
 ## 5. The Exterior Algebra
@@ -18258,7 +18356,14 @@ intervening levels use.
 5. What is $\dim \bigwedge^k V$, and what for $k > n$?
 6. Write $v_1 \wedge \cdots \wedge v_n$ in terms of the determinant.
 
-*Answers:* **1.** The coset in $F/R$ of a tuple's symbol. **2.** Expand $(v+w) \wedge (v+w) = 0$ (Theorem 5.1). **3.** Substitute the dependence; every resulting term repeats a factor (Corollary 5.2). **4.** Alternating $k$-linear maps factor uniquely through the wedge (Theorem 5.3). **5.** $\binom{n}{k}$; and $\bigwedge^k V = 0$ (Theorem 5.4). **6.** $v_1 \wedge \cdots \wedge v_n = \det(B)\, e_1 \wedge \cdots \wedge e_n$ (Corollary 5.5).
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The coset in $F/R$ of a tuple's symbol. **2.** Expand $(v+w) \wedge (v+w) = 0$ (Theorem 5.1). **3.** Substitute the dependence; every resulting term repeats a factor (Corollary 5.2). **4.** Alternating $k$-linear maps factor uniquely through the wedge (Theorem 5.3). **5.** $\binom{n}{k}$; and $\bigwedge^k V = 0$ (Theorem 5.4). **6.** $v_1 \wedge \cdots \wedge v_n = \det(B)\, e_1 \wedge \cdots \wedge e_n$ (Corollary 5.5).
+
+</div>
+</details>
 
 :::
 ## 6. Problems
@@ -19000,6 +19105,7 @@ the same successive spans. **4.** Otherwise $w_i$ would lie in the previous
 span, contradicting independence. **5.** The inner products $\langle v, e_i
 \rangle$ (Theorem 2.5).
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 ## 3. Orthogonal Complements and Projection
 
@@ -19525,6 +19631,7 @@ whole real line is, topologically, a finite interval. $\blacksquare$
 
 *Answers:* **1.** The preimage of every open set is open. **2.** $(g \circ f)^{-1}(U) = f^{-1}(g^{-1}(U))$ and preimages inherit openness step by step (Theorem 2.1). **3.** A continuous bijection with continuous inverse. **4.** Any two nonempty open intervals, by affine maps; also $(0,1) \cong \mathbb{R}$ via $\tan$. **5.** Theorem 2.2.
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 ## 3. Closed Sets, Interior, Closure
 
@@ -20067,6 +20174,7 @@ Cauchy sequences describe.
 
 **Quick check (v1.2 ladder).**
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that completeness and closure are interchangeable; the mistake is forgetting that closedness localises the limit while completeness produces it.
 :::note[Quick check]
 
 1. (E) Verify that $d(x, y) = |x - y|$ on $\mathbb{R}$ satisfies all three metric axioms, showing the triangle inequality step explicitly.
@@ -20101,7 +20209,7 @@ $\mathcal{C}[0, 1]$.
 **1.** Symmetry: $|x - y| = |-(y - x)| = |y - x|$. Positivity: $|x -
 y| \geq 0$ with equality iff $x = y$. Triangle:
 $|x - z| = |(x - y) + (y - z)| \leq |x - y| + |y - z|$ by the real
-triangle inequality. All three from one inequality chain.
+triangle inequality. All three from one inequality chain. The tempting shortcut is calling a limit point of A the limit of a sequence in A; the error is that in a non-first-countable space sequences cannot see every accumulation point, so closure needs nets or the open-cover definition.
 
 **2.** $d(\mathbf{x}, \mathbf{y}) = \max_i |x_i - y_i|$ (the sup-norm
 distance). Symmetry is automatic for any norm-derived metric: norms
@@ -20135,12 +20243,12 @@ $\mathcal{C}[0, 1]$: completeness. The error is reading a uniform
 statement as a pointwise one, the exact conflation that makes people
 think $\mathcal{C}[0, 1]$ has holes.
 
-**6.** Given $\varepsilon = 1$: there is $N$ with $d(x_m, x_n) < 1$
-for all $m, n > N$. The tail is bounded (within $1$ of $x_{N+1}$),
-and the finitely many earlier terms have a maximum distance from
-$x_{N+1}$: the whole sequence sits in a ball of radius that maximum
-plus $1$. Two steps: tails are Cauchy-bounded, finite sets are
-bounded.
+**6.** Set radius $1$: past some index $N$, all pairwise distances drop
+below $1$, so the tail fits inside a ball of radius $1$ about
+$x_{N+1}$; the finitely many earlier terms contribute a finite
+maximum distance, and the larger radius covers the entire sequence.
+The argument runs in two moves: bound the Cauchy tail first, then
+absorb the finite head.
 
 **7.** Let $I_k$ be rational intervals with $\sqrt{2}$ interior and
 diameters $2^{-k}$, endpoints rational by density. The sequence of
@@ -20165,6 +20273,7 @@ the space worth studying. $\blacksquare$
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is that completeness and closure are interchangeable; the mistake is forgetting that closedness localises the limit while completeness produces it.
 :::
 
 ## 2. Nested Intervals: Completeness Doing Visible Work
@@ -20284,6 +20393,7 @@ the frozen coordinate contributes zero.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Nowhere Dense Sets and the Baire Category Theorem
@@ -20779,14 +20889,39 @@ this one remark. $\blacksquare$
 **Quick check.**
 :::note[Quick check]
 
-1. Define the derivative of $f$ at $a$.
-2. Do partial derivatives at a point determine the derivative?
-3. Does existence of all partial derivatives force differentiability?
-4. What is the derivative of the product $gh$ at $a$?
-5. Which functions were proved smooth with no calculus input?
+1. (E) (E) Define the derivative of $f$ at $a$.
+2. (E) Do partial derivatives at a point determine the derivative?
+3. (M) Does existence of all partial derivatives force differentiability?
+4. (M) What is the derivative of the product $gh$ at $a$?
+5. (M) Which functions were proved smooth with no calculus input?
 
-*Answers:* **1.** The unique linear $L$ with $\|f(a+h) - f(a) - Lh\| = o(\|h\|)$. **2.** Yes, when the derivative exists: the entries are the partials (Proposition 1.1). **3.** No: the Caution's counterexample has every directional derivative and no derivative. **4.** $h(a)\, g'(a) + g(a)\, h'(a)$ (Proposition 1.2). **5.** Polynomials and rational functions on their domains (Corollary 1.3).
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 5)</summary>
+<div class="wn-spoiler-body">
 
+Slot 3: partials probe coordinate directions only; differentiability
+controls the limit along every path, so hunt for a two-path
+counterexample.
+
+Slot 5: the algebraic derivative makes smoothness a closure property;
+sums and products of polynomials never leave the class, no limits
+needed.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The unique linear $L$ with $\|f(a+h) - f(a) - Lh\| = o(\|h\|)$. The tempting shortcut is reading charts as global coordinates; the error is assuming a single atlas member covers the manifold, which fails the moment the topology demands nontrivial transitions. **2.** Yes, when the derivative exists: the entries are the partials (Proposition 1.1). **3.** No: the Caution's counterexample has every directional derivative and no derivative. **4.** $h(a)\, g'(a) + g(a)\, h'(a)$ (Proposition 1.2): the product rule
+lives in the algebra's derivation, independent of coordinates. **5.** Polynomials and rational functions on their domains (Corollary 1.3).
+
+</div>
+</details>
+
+
+The trap is assuming the naive reading suffices. The fallacy is reading the result as a fact about the system rather than a fact about the model's domain: the naive answer dies at the boundary.
 :::
 ## 2. Topological Manifolds
 
@@ -20865,8 +21000,16 @@ charts cover $W$. $\blacksquare$
 4. Is an open subset of a manifold a manifold?
 5. Why is $\mathbb{R}^n$ second countable?
 
-*Answers:* **1.** Hausdorff; second countable; locally Euclidean of dimension $n$. **2.** A base is opens whose unions give all opens; second countable means a countable base. **3.** It is not Hausdorff: the two origins cannot be separated. **4.** Yes, with the restricted charts (Proposition 2.2). **5.** Balls with rational centres and rational radii (Proposition 2.1).
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
 
+**1.** Hausdorff; second countable; locally Euclidean of dimension $n$. **2.** A base is opens whose unions give all opens; second countable means a countable base. **3.** It is not Hausdorff: the two origins cannot be separated. **4.** Yes, with the restricted charts (Proposition 2.2). **5.** Balls with rational centres and rational radii (Proposition 2.1).
+
+</div>
+</details>
+
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 **Ponder (attempt the atlas on the sphere).** Attempt to cover the whole sphere with a single chart (one bijection from the sphere to an open piece of the plane). Where does the attempt fail, and what does the failure force?
 
@@ -21002,7 +21145,14 @@ the smooth structure adds no topology.
 4. Is smooth compatibility transitive among arbitrary charts?
 5. What repairs transitivity, and how does Theorem 3.2 use it?
 
-*Answers:* **1.** A homeomorphism onto an open subset of $\mathbb{R}^n$; an atlas is charts covering $M$. **2.** $\psi \circ \varphi^{-1}$ on $\varphi(U \cap V)$. **3.** Both transition directions are smooth. **4.** No: the $\theta(t) = t + \frac{1}{4}|t-1|^3$ counterexample is compatible with $\psi$ but not with $\varphi$. **5.** Compatibility through a common covering atlas, applied locally (Proposition 3.1); that is what makes $\operatorname{Max}(\mathcal{A})$ consistent and unique (Theorem 3.2).
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** A homeomorphism onto an open subset of $\mathbb{R}^n$; an atlas is charts covering $M$. **2.** $\psi \circ \varphi^{-1}$ on $\varphi(U \cap V)$. **3.** Both transition directions are smooth. **4.** No: the $\theta(t) = t + \frac{1}{4}|t-1|^3$ counterexample is compatible with $\psi$ but not with $\varphi$. **5.** Compatibility through a common covering atlas, applied locally (Proposition 3.1); that is what makes $\operatorname{Max}(\mathcal{A})$ consistent and unique (Theorem 3.2).
+
+</div>
+</details>
 
 :::
 ## 4. Examples
@@ -21114,7 +21264,14 @@ $\blacksquare$
 4. Why is $M \times N$ a manifold, and of what dimension?
 5. What did the sphere construction not need?
 
-*Answers:* **1.** $\psi_N(y) = (2y/(\|y\|^2+1),\ (\|y\|^2-1)/(\|y\|^2+1))$. **2.** $y \mapsto y/\|y\|^2$ on $\mathbb{R}^n \setminus \{0\}$. **3.** It is a subspace of $\mathbb{R}^{n+1}$ (Proposition 2.1). **4.** Product charts form a smooth atlas (Theorem 4.1); dimension $m + n$. **5.** No trigonometry: only rational functions and algebra.
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\psi_N(y) = (2y/(\|y\|^2+1),\ (\|y\|^2-1)/(\|y\|^2+1))$. **2.** $y \mapsto y/\|y\|^2$ on $\mathbb{R}^n \setminus \{0\}$. **3.** It is a subspace of $\mathbb{R}^{n+1}$ (Proposition 2.1). **4.** Product charts form a smooth atlas (Theorem 4.1); dimension $m + n$. **5.** No trigonometry: only rational functions and algebra.
+
+</div>
+</details>
 
 :::
 ## 5. Smooth Maps Between Manifolds
@@ -21245,7 +21402,14 @@ rank–nullity make the dimension unforgeable.
 4. What is a diffeomorphism?
 5. Why is dimension a diffeomorphism invariant?
 
-*Answers:* **1.** Some chart at $p$ carries inside a chart at $f(p)$ with a smooth chart representation. **2.** Two lines: factor $f$ as $\psi^{-1}$ after representation after $\varphi$ on the chart domain (Proposition 5.1). **3.** Continuity lets domains shrink; transitions are smooth; the chain rule finishes (Proposition 5.2). **4.** A smooth bijection with smooth inverse. **5.** The chain rule gives $BA = I_n$ and $AB = I_m$; rank–nullity forces $n = m$ (Theorem 5.4).
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Some chart at $p$ carries inside a chart at $f(p)$ with a smooth chart representation. **2.** Two lines: factor $f$ as $\psi^{-1}$ after representation after $\varphi$ on the chart domain (Proposition 5.1). **3.** Continuity lets domains shrink; transitions are smooth; the chain rule finishes (Proposition 5.2). **4.** A smooth bijection with smooth inverse. **5.** The chain rule gives $BA = I_n$ and $AB = I_m$; rank–nullity forces $n = m$ (Theorem 5.4).
+
+</div>
+</details>
 
 :::
 ## 6. Problems
@@ -21674,6 +21838,7 @@ coordinate descriptions in different charts.
 
 *Answers:* **1.** The derivations of the germ algebra at p. **2.** X maps to the list of X applied to the coordinate germs, an isomorphism onto R^n. **3.** A germ f maps to the i-th partial of f composed with phi inverse, at phi(p). **4.** By the Jacobian matrix of the transition map (Theorem 2.2). **5.** n: the transport is a linear isomorphism.
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 ## 3. The Differential
 
@@ -22078,14 +22243,39 @@ $\Omega^0(U) = C^\infty(U)$.
 **Quick check.**
 :::note[Quick check]
 
-1. Evaluate dx^I on k vectors.
-2. When is dx^j wedge dx^I zero?
-3. What is dx^j wedge dx^I when j is not in I?
-4. Why do the increasing dx^I form a basis?
-5. What is the wedge of two fields?
+1. (E) (E) Evaluate dx^I on k vectors.
+2. (E) When is dx^j wedge dx^I zero?
+3. (M) What is dx^j wedge dx^I when j is not in I?
+4. (M) Why do the increasing dx^I form a basis?
+5. (M) What is the wedge of two fields?
 
-*Answers:* **1.** The determinant of the matrix of their I-indexed coordinates. **2.** When j occurs in I (a repeated row). **3.** The sorting sign times dx of the merged increasing sequence (Lemma 1.1). **4.** Evaluation on increasing tuples extracts unique coefficients (Proposition 1.2). **5.** Pairwise coefficient products times the basis wedges.
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 5)</summary>
+<div class="wn-spoiler-body">
 
+Slot 4: evaluate a general k-form on increasing tuples and show each
+coefficient is forced; uniqueness of the extraction does the work.
+
+Slot 5: multiply out on basis wedges and collect by the merged
+increasing index; the sorting sign tracks the reordering.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The determinant of the matrix of their I-indexed coordinates. The tempting shortcut is treating d as an ordinary derivative acting component-wise; the mistake is forgetting the wedge term, so d of a product drops the sign flip and the algebra silently breaks. **2.** When $j$ already occurs in $I$ (a repeated row): antisymmetry
+makes the two factors equal, and equal rows give determinant zero. **3.** The sorting sign times dx of the merged increasing sequence (Lemma 1.1). **4.** Evaluation on increasing tuples extracts unique coefficients (Proposition 1.2). **5.** Pairwise coefficient products landing on the merged index, times
+the corresponding basis wedges: each output coefficient sums the
+products of matching inputs.
+
+</div>
+</details>
+
+
+The trap is assuming the naive reading suffices. The wrong path is plugging into the theorem without checking its hypotheses: the trap is that the theorem's conditions are the physics.
 :::
 **Ponder (invent the derivative of forms).** On functions, the derivative $df$ is Stage J's differential. Attempt to invent $d$ on 1-forms: what should $d(f \, dx)$ be, if the rule "differentiate the coefficient, wedge with the differential" and the product rule $d(fg) = f \, dg + g \, df$ are your only guides?
 
@@ -22202,8 +22392,16 @@ and summing gives $(-1)^k\, \omega \wedge d\eta$. $\blacksquare$
 4. Verify d of df vanishes for f = x squared y in coordinates.
 5. What is d of (a dx^I)?
 
-*Answers:* **1.** 2xy dx plus x squared dy. **2.** Mixed partials agree, and the antisymmetric pairing cancels the terms (Theorem 2.2, Clairaut). **3.** d of a wedge = d of the first wedge the second, plus minus one to the degree of the first, times the first wedge d of the second (Theorem 2.3). **4.** The dy-wedge-dx term and the dx-wedge-dy term cancel by antisymmetry. **5.** Sum over j of the j-th partial times dx^j wedge dx^I.
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
 
+**1.** 2xy dx plus x squared dy. **2.** Mixed partials agree, and the antisymmetric pairing cancels the terms (Theorem 2.2, Clairaut). **3.** d of a wedge = d of the first wedge the second, plus minus one to the degree of the first, times the first wedge d of the second (Theorem 2.3). **4.** The dy-wedge-dx term and the dx-wedge-dy term cancel by antisymmetry. **5.** Sum over j of the j-th partial times dx^j wedge dx^I.
+
+</div>
+</details>
+
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 ## 3. Pullbacks and Coordinate Independence
 
@@ -22306,7 +22504,14 @@ dx^n$, a computation included as a self-test.
 4. State the coordinate-independence theorem for d on manifolds.
 5. What is the pullback of (g times omega)?
 
-*Answers:* **1.** The pulled-back coefficient times the wedge of the pulled-back differentials. **2.** d squared equals zero on functions (Theorem 2.2). **3.** The chain rule (Theorem 3.1's first sum). **4.** The chart-wise d satisfies the compatibility condition because d commutes with transitions (Theorem 3.2). **5.** (g composed with f) times the pullback of omega.
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The pulled-back coefficient times the wedge of the pulled-back differentials. **2.** d squared equals zero on functions (Theorem 2.2). **3.** The chain rule (Theorem 3.1's first sum). **4.** The chart-wise d satisfies the compatibility condition because d commutes with transitions (Theorem 3.2). **5.** (g composed with f) times the pullback of omega.
+
+</div>
+</details>
 
 :::
 ## 4. Problems
@@ -22538,6 +22743,7 @@ $\blacksquare$
 **Quick check.**
 **Quick check (v1.2 ladder).**
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive shortcut is reading the boundary orientation as the interior's; the mistake is forgetting the outward-first convention's triangular independence.
 :::note[Quick check]
 
 1. (E) Define the orientation of a vector space, and decide how many orientations a 1-dimensional space has.
@@ -22564,10 +22770,10 @@ combines it with the boundary basis.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** An orientation of $V$ is a choice of one of the two connected
-components of its set of ordered bases, under positive-determinant
-equivalence. A $1$-dimensional space has exactly two orientations:
-"positive direction" or "negative direction", no further structure.
+**1.** Orienting $V$ amounts to picking which connected component of the
+ordered-basis set (modulo positive-determinant equivalence) counts
+as the positive one. A $1$-dimensional space has exactly two orientations:
+"positive direction" or "negative direction", no further structure. The tempting shortcut is integrating over the boundary with the interior's orientation; the error is the induced-orientation convention, and dropping it flips the sign of every integral theorem in the chapter.
 **2.** Positive Jacobian determinant on every transition means the
 orientation transports consistently across overlapping charts; one
 negative determinant flips the orientation on one chart against the
@@ -22591,6 +22797,7 @@ chosen, but the convention assigns one formally for functoriality.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive shortcut is reading the boundary orientation as the interior's; the mistake is forgetting the outward-first convention's triangular independence.
 :::
 
 **Ponder (attempt the coordinate change).** Attempt to integrate the 2-form $dx \wedge dy$ over a region and then over the same region read through the map $(x, y) \mapsto (2x, 3y)$. What must happen to the form for the integral to be invariant, and what object computes the correction?
@@ -22694,6 +22901,7 @@ support of $\omega$. $\blacksquare$
 
 *Answers:* **1.** The support is compact inside one positively oriented chart domain. **2.** The change-of-variables formula with positive Jacobian (Proposition 3.1). **3.** A locally finite smooth family between zero and one, supports in chart domains, summing to one. **4.** Refine both partitions through the pairwise products and apply Proposition 3.1 (Proposition 3.2). **5.** Fubini; the change-of-variables formula; existence of smooth partitions of unity.
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 ## 4. The Local Stokes Theorem
 
@@ -23032,8 +23240,7 @@ the plane stretches nothing: no direction survives a quarter turn, so
 it has no eigenvector at all. The shift on triples, $(x, y, z) \mapsto
 (0, x, y)$, has eigenvalue $0$ and nothing else, and a nonzero
 operator with only one eigenvalue cannot be diagonalised, since a
-diagonal operator with one eigenvalue is its scalar multiple and this
-one is not zero. The naive conjecture: without an eigenbasis an
+diagonal operator with one eigenvalue is i**3.** A diagonalisable operator with sole The naive reading conflates nilpotent with zero: the mistake is treating one eigenvalue as one operator.o. The naive conjecture: without an eigenbasis an
 operator is unclassifiable chaos. The repair is the exact opposite of
 chaos: over $\mathbb{C}$ every operator triangularises, every operator
 satisfies its own characteristic polynomial, and every operator is a
@@ -23110,30 +23317,39 @@ irreducible pieces left after the eigenvalue part is peeled off.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that one eigenvalue means one operator; the mistake is conflating nilpotent with zero.
 :::note[Quick check]
 
-1. Compute the characteristic polynomial of the quarter-turn $R$, and
+1. (E) (E) (E) Compute the characteristic polynomial of the quarter-turn $R$, and
    state why it has no real root.
-2. Show the shift $S$ satisfies $S^3 = 0$ by computing $S^2$.
-3. Why does "only eigenvalue $0$, not the zero operator" refute
+2. (E) Show the shift $S$ satisfies $S^3 = 0$ by computing $S^2$.
+3. (M) Why does "only eigenvalue $0$, not the zero operator" refute
    diagonalisability?
-4. Over $\mathbb{C}$, diagonalise $R$: give eigenvalues and one
+4. (M) Over $\mathbb{C}$, diagonalise $R$: give eigenvalues and one
    eigenvector.
-5. Which operator, $R$ or $S$, is rescued by enlarging the field, and
+5. (H) Which operator, $R$ or $S$, is rescued by enlarging the field, and
    why is the other unrescuable?
-6. Give the eigenvector for eigenvalue $-i$, and verify
+6. (M) Give the eigenvector for eigenvalue $-i$, and verify
    $R v = -i v$ on it.
-7. Prove $S^2 \neq 0$ by evaluating at one well-chosen vector.
-8. Which of the two instances changes if the field is
+7. (H) Prove $S^2 \neq 0$ by evaluating at one well-chosen vector.
+8. (H) Which of the two instances changes if the field is
    $\mathbb{C}$ from the start, and what does that locate the
    failure in?
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: enlarging the field finds complex eigenvalues for R, but S's problem is not the field, the nilpotent block cannot be diagonalised over any field. Ask whether $S^2 \neq 0$ but $S^3 = 0$ is a field question or a structure question.
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
 **1.** $x^2 + 1$ (trace $0$, determinant $1$); its roots $\pm i$ are
-nonreal, so no real eigenvalue. **2.** $S^2(x, y, z) = S(0, x, y) =
+nonreal, so no real eigenvalue. The tempting shortcut is diagonalising as far as possible and stopping; the error is that a defective matrix has no eigenbasis, and the Jordan chain length is data the characteristic polynomial does not reveal. **2.** $S^2(x, y, z) = S(0, x, y) =
 (0, 0, x)$, and $S^3(x, y, z) = (0, 0, 0)$: the triple feeds down one
 slot per application. **3.** A diagonalisable operator with sole
 eigenvalue $\lambda$ is conjugate to $\lambda I$, which *is*
@@ -23147,6 +23363,7 @@ $x^2 + 1$. The shift is unrescuable because its failure is structural
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is that one eigenvalue means one operator; the mistake is conflating nilpotent with zero.
 :::
 
 ## 2. Triangularisation over C: Always Possible
@@ -23221,6 +23438,7 @@ with; over $\mathbb{R}$ its triangularisation is impossible.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Cayley-Hamilton in Four Lines
@@ -23777,21 +23995,30 @@ on a metric space is **equicontinuous** when: for every $\varepsilon > 0$ there 
 $|f(x) - f(y)| < \varepsilon$ for *every* $f \in \mathcal{F}$. The
 one $\delta$ serves all members.
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive shortcut is applying Stone-Weierstrass without checking separation; the mistake is assuming every closed subalgebra suffices.
 :::note[Quick check]
 
-1. State the failure chain: why does no subsequence of $t^k$
+1. (E) (E) (E) State the failure chain: why does no subsequence of $t^k$
    converge uniformly?
-2. Define equicontinuity, and say what one quantity serves all
+2. (E) Define equicontinuity, and say what one quantity serves all
    members.
-3. Is a single continuous function, as a one-element family,
+3. (M) Is a single continuous function, as a one-element family,
    equicontinuous?
-4. Show $\{t^k\}$ is not equicontinuous by computing at which pair
+4. (M) Show $\{t^k\}$ is not equicontinuous by computing at which pair
    the common $\delta$ fails.
-5. Which Stage G theorem does the failure chain consume?
-6. Prove the family $\{\sin(t + k)\}$ is equicontinuous.
-7. State Lipschitz's relation to equicontinuity.
-8. Show a uniformly convergent family of continuous functions is
+5. (M) Which Stage G theorem does the failure chain consume?
+6. (H) Prove the family $\{\sin(t + k)\}$ is equicontinuous.
+7. (M) State Lipschitz's relation to equicontinuity.
+8. (H) Show a uniformly convergent family of continuous functions is
    equicontinuous.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: Stone-Weierstrass needs a subalgebra that separates points and contains the constants; ask which hypothesis the trigonometric polynomials' closure under multiplication supplies.
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -23799,7 +24026,7 @@ one $\delta$ serves all members.
 
 **1.** A uniform limit must equal the pointwise limit $f$; $f$ is
 discontinuous; uniform limits of continuous functions are
-continuous; contradiction. **2.** One $\delta$ answers every
+continuous; contradiction. The tempting shortcut is extracting a pointwise convergent subsequence and calling it done; the error is that pointwise convergence is not uniform convergence, and the limit may leave the space entirely. **2.** One $\delta$ answers every
 $\varepsilon$ *simultaneously for all members of the family*.
 **3.** Yes: continuity provides a $\delta$ per $\varepsilon$, and
 with one member there is nobody else to serve. **4.** At $x = 1 -
@@ -23813,6 +24040,7 @@ theorem that uniform limits of continuous functions are continuous.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive shortcut is applying Stone-Weierstrass without checking separation; the mistake is assuming every closed subalgebra suffices.
 :::
 
 ## 2. Arzelà-Ascoli: the Compactness Criterion
@@ -23886,6 +24114,7 @@ equicontinuity clause is load-bearing.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Bernstein Polynomials: Weierstrass by Construction
@@ -24379,6 +24608,7 @@ integer periods in both coordinates.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. The Price: Hausdorff Can Fail
@@ -25073,6 +25303,7 @@ into a coordinate plane; being a manifold is never assumed, it is
 theorem output. The tangent space is the kernel: the directions the
 equation's derivative cannot see.
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that the crossing point is regular; the mistake is assuming smoothness of the parametrisation implies regularity of the image.
 :::note[Quick check]
 
 1. (E) State the regularity condition, and derive the dimension formula $\dim = n - (\text{codimension of } dF)$.
@@ -25103,7 +25334,7 @@ orthogonal to it.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $Dg(x)$ surjective on the level set; dimension $n - m$.
+**1.** $Dg(x)$ surjective on the level set; dimension $n - m$. The tempting shortcut is trusting the picture of two smooth curves crossing cleanly; the error is that self-intersections are properties of the parametrisation, not the image, so regularity must be checked at the differential.
 **2.** $g = x^2 + y^2$, level $1$: $Dg = (2x, 2y) = (2, 0) \neq 0$
 at $(1, 0)$; tangent space $\ker (2, 0) = $ the vertical direction
 $\\{v : v_x = 0\\}$. **3.** The derivative of the defining map
@@ -25117,6 +25348,7 @@ the horizontal plane.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is that the crossing point is regular; the mistake is assuming smoothness of the parametrisation implies regularity of the image.
 :::
 
 ## 2. Immersions and Embeddings
@@ -25169,6 +25401,7 @@ function theorem, via the local graph form.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Moving Frames and Curvature
@@ -25518,30 +25751,40 @@ $\blacksquare$
 is true are the same knowledge: if the conclusion fails, the
 hypothesis must have failed, or the implication would have been false.
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that all reasoning is the same; the mistake is treating a definition's consequences as equivalent to its construction.
 :::note[Quick check]
 
-1. Construct the truth table of $\neg(P \land Q)$ and of
+1. (E) (E) Construct the truth table of $\neg(P \land Q)$ and of
    $\neg P \lor \neg Q$; what do you observe?
-2. In which rows is $P \to Q$ true with $Q$ false?
-3. State the classical-logic axiom, and where it is recorded.
-4. How many rows does the table of three propositions $P, Q, R$
+2. (E) In which rows is $P \to Q$ true with $Q$ false?
+3. (M) State the classical-logic axiom, and where it is recorded.
+4. (M) How many rows does the table of three propositions $P, Q, R$
    have?
-5. Prove $P \to (Q \to P)$ from the table.
-6. Prove $\neg(P \to Q) \leftrightarrow (P \land \neg Q)$ from the
+5. (M) Prove $P \to (Q \to P)$ from the table.
+6. (M) Prove $\neg(P \to Q) \leftrightarrow (P \land \neg Q)$ from the
    table.
-7. What licence does each line of a proof carry?
-8. Prove or disprove: $(P \to Q) \to (Q \to P)$. Does the converse
+7. (H) What licence does each line of a proof carry?
+8. (H) Prove or disprove: $(P \to Q) \to (Q \to P)$. Does the converse
    carry the same information?
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: the constructive move is exhibiting the object, not describing it.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
 **1.** Identical columns in all four rows (De Morgan's
-law, by enumeration). **2.** None: $P \to Q$ is false exactly in row
-(T, F). **3.** T/F exclusivity and double-negation licensing;
-recorded in the course map's axiom table. **4.** Eight: every
-assignment of T/F to the three propositions. **5.** Rows 2 to 4 have
+law, by enumeration). The tempting shortcut is checking a truth table on one representative row; the mistake is that a single satisfying assignment proves nothing, so validity demands every row, not a favourite. **2.** None beyond that single row: $P \to Q$ fails in exactly one
+assignment, (T, F), where a true antecedent meets a false consequent. **3.** T/F exclusivity and double-negation licensing;
+recorded in the course map's axiom table. **4.** Eight: one row per assignment of T/F across the three
+propositions, and $2^3 = 8$ exhausts the possibilities. **5.** Rows 2 to 4 have
 $P$ false, so $P \to Q$ is true in them, whatever $Q$; in row 1, $Q$
 is true. **6.** The negation of $P \to Q$ is T only in row (T, F),
 which is exactly where $P \land \neg Q$ is T. **7.** Axiom,
@@ -25552,6 +25795,7 @@ the converse does not follow.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is that all reasoning is the same; the mistake is treating a definition's consequences as equivalent to its construction.
 :::
 
 ## 2. Sets: Membership, Operations, Products, Power Sets
@@ -25889,6 +26133,7 @@ lands in some group (the covering half of the correspondence).
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 4. Functions: Relations with Two Extra Laws
@@ -26477,13 +26722,16 @@ exactly the statement that no infinite descent from $0$ exists.
 **1.** Zero exists; successors exist; zero is no one's
 successor; successors are distinct for distinct inputs; induction.
 Game: the start is never revisited, and next-moves never collide.
-**2.** Base $P(0)$; hypothesis $P(n)$; step $P(n) \to P(S(n))$.
+**2.** Base $P(0)$ seeds the chain; the hypothesis $P(n)$ is assumed for
+the induction; the step $P(n) \to P(S(n))$ extends it to every
+successor.
 **3.** The mistake is the empty overlap: the step is true for herds
 of at least two horses (their overlap is nonempty) and false for the
 step from one horse to two, which is where the universal claim dies. **4.** Property "$n =
 0$ or $n = S(k)$"; $P(0)$ trivial; $P(n) \to P(S(n))$ by the second
-branch; induction. **5.** Every nonempty set of counting numbers has
-a least element. **6.** Supposition: for every $n$, if $P$ holds of
+branch; induction. **5.** Well-ordering: any nonempty collection of counting numbers
+contains a smallest member, which is why infinite-descent arguments
+must terminate. **6.** Supposition: for every $n$, if $P$ holds of
 every $k < n$, then $P$ holds of $n$. No base case is needed: at
 $n = 0$ the bundle of smaller numbers is empty, so the supposition
 itself delivers $P(0)$.
@@ -26742,6 +26990,7 @@ with the same values on every input are the same set of pairs
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Multiplication, Order, Exponentiation: All Theorems
@@ -27438,35 +27687,50 @@ can be chosen with $x = [(a, b)]$, $y = [(c, d)]$, and $b + c \leq a +
 d$ in $\mathbb{N}$; well-defined by the same representative bookkeeping
 (Problem 3).
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that algebra's expansion is just more notation; the mistake is forgetting that each structure change requires re-proving every theorem.
 :::note[Quick check]
 
-1. State the equivalence relation defining $\mathbb{Z}$.
-2. Why is the map $n \mapsto n_{\mathbb{Z}}$ injective?
-3. Compute $[(3, 7)] + [(5, 2)]$ and identify the resulting class in
+1. (E) (E) State the equivalence relation defining $\mathbb{Z}$.
+2. (E) Why is the map $n \mapsto n_{\mathbb{Z}}$ injective?
+3. (M) Compute $[(3, 7)] + [(5, 2)]$ and identify the resulting class in
    simple terms.
-4. Which Stage A tool made the quotient construction legal?
-5. What does $-[(a, b)]$ mean, and what does adding it produce?
-6. Decide, by the recognition rule alone, whether $[(2, 5)] = [(7,
+4. (M) Which Stage A tool made the quotient construction legal?
+5. (M) What does $-[(a, b)]$ mean, and what does adding it produce?
+6. (M) Decide, by the recognition rule alone, whether $[(2, 5)] = [(7,
    10)]$, and name the integer both represent.
-7. Show $[(a, b)] = [(a + k, b + k)]$ for every $k$: adding the same
+7. (H) Show $[(a, b)] = [(a + k, b + k)]$ for every $k$: adding the same
    amount to both sides of a difference changes nothing.
-8. Compute $[(3, 7)] \times [(2, 4)]$ on representatives and name the
+8. (H) Compute $[(3, 7)] \times [(2, 4)]$ on representatives and name the
    resulting integer.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: algebra's expansion is where arithmetic's patterns become structural.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
-1. $(a, b) \sim (c, d)$ when $a + d = c + b$; $\mathbb{Z}$ is the set of equivalence classes.
-2. Equality of the classes forces $n = m$ by the base line of addition.
-3. $[(8, 9)]$, which behaves as $-1$: it is $-[(1, 0)]$.
-4. Equivalence relations and their quotient set (the partition correspondence).
-5. The class $[(b, a)]$; adding gives $[(a + b, b + a)] = 0_{\mathbb{Z}}$.
-6. $2 + 10 = 12 = 7 + 5$: equal classes, both meaning $3$.
-7. The recognition rule demands $a + (b + k) = (a + k) + b$, true by commutativity of addition on $\mathbb{N}$.
-8. $[(3 \times 2 + 7 \times 4, 3 \times 4 + 7 \times 2)] = [(34, 26)]$, which is the class of $(8, 0)$: the integer $8$ (check: $34 + 0 = 8 + 26$).
+
+**1.** $(a, b) \sim (c, d)$ when $a + d = c + b$; $\mathbb{Z}$ is the set of equivalence classes. The tempting shortcut is treating the new number line as the rationals with extras; the error is that completeness is a property of the ordering's cuts, not of how the elements are named.
+**2.** Equality of the classes forces $n = m$ by the base line of addition.
+**3.** $[(8, 9)]$, which behaves as $-1$: adding it to $[(1, 0)]$ gives
+the zero class by the recognition rule.
+**4.** Equivalence relations and their quotient set (the partition correspondence).
+**5.** The class $[(b, a)]$; adding gives $[(a + b, b + a)] = 0_{\mathbb{Z}}$.
+**6.** $2 + 10 = 12 = 7 + 5$: the recognition rule $a + d = c + b$
+holds, so both pairs name the same integer.
+**7.** The recognition rule demands $a + (b + k) = (a + k) + b$, true by commutativity of addition on $\mathbb{N}$.
+**8.** $[(3 \times 2 + 7 \times 4, 3 \times 4 + 7 \times 2)] = [(34, 26)]$, which is the class of $(8, 0)$: the integer $8$ (check: $34 + 0 = 8 + 26$).
+
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is that algebra's expansion is just more notation; the mistake is forgetting that each structure change requires re-proving every theorem.
 :::
 
 ## 2. The Failure of Division; the Rationals
@@ -27589,14 +27853,16 @@ built to prevent.
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
-1. $(p, q) \sim (p', q')$ when $p \times q' = p' \times q$, on pairs with $q \neq 0_{\mathbb{Z}}$.
-2. Stage 1's distributivity and commutativity on $\mathbb{Z}$ (Stage B's laws, lifted).
-3. $[(5, 3)]$; and $[(3, 5)] \times [(5, 3)] = [(15, 15)] = 1_{\mathbb{Q}}$.
-4. Between any two distinct rationals lies a third; it does not claim every point of the line is rational.
-5. The inverse definition divides by $q$; $q = 0_{\mathbb{Z}}$ has no inverse and encodes no fraction.
-6. $2 \times 6 = 12 = 3 \times 4$: yes, the same class, both meaning $1/2$.
-7. $[(1 \times 3 + 1 \times 2, 2 \times 3)] = [(5, 6)]$; between $[(5, 6)]$ and $[(1, 1)]$ lies $[(11, 12)]$.
-8. $(0, 0) \sim (p, q)$ for every legal pair, since $0 \times q = p \times 0$ always: every class would collapse into one, and $\mathbb{Q}$ would be a single object instead of a number system.
+
+**1.** $(p, q) \sim (p', q')$ when $p \times q' = p' \times q$, on pairs with $q \neq 0_{\mathbb{Z}}$.
+**2.** Stage 1's distributivity and commutativity on $\mathbb{Z}$ (Stage B's laws, lifted).
+**3.** $[(5, 3)]$; and $[(3, 5)] \times [(5, 3)] = [(15, 15)] = 1_{\mathbb{Q}}$.
+**4.** Between any two distinct rationals lies a third; it does not claim every point of the line is rational.
+**5.** The inverse definition divides by $q$; $q = 0_{\mathbb{Z}}$ has no inverse and encodes no fraction.
+**6.** $2 \times 6 = 12 = 3 \times 4$: yes, the same class, both meaning $1/2$.
+**7.** $[(1 \times 3 + 1 \times 2, 2 \times 3)] = [(5, 6)]$; between $[(5, 6)]$ and $[(1, 1)]$ lies $[(11, 12)]$.
+**8.** $(0, 0) \sim (p, q)$ for every legal pair, since $0 \times q = p \times 0$ always: every class would collapse into one, and $\mathbb{Q}$ would be a single object instead of a number system.
+
 </div>
 </details>
 
@@ -27681,17 +27947,20 @@ shape proved Stage B's division theorem; here it does historic work.
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
-1. An odd times an odd is odd (so $p \times p$ even forces $p$ even); and then $p$ even makes $q \times q$ even, so $q$ even.
-2. The lowest-terms hypothesis (no common factor) is contradicted by both $p$ and $q$ being even.
-3. It uses only Stage B's arithmetic, order, and well-ordering descent.
-4. It has no rational solution.
-5. The rational line has holes (the diagonal's length is missing); a completed line must contain that length. Its construction is Stage D. (Forward-honesty marker: Stage D is future content; this theorem stands on its own.)
-6. $p \times p = 4 \times q \times q$ forces $p$ even; write $p = 2 \times h$ and substitute: $4 \times h \times h = 4 \times q \times q$, so $h \times h = q \times q$. No contradiction: the descent stalls because $4$ is itself a square, so both factors of $2$ on the right are used up at once. Correct, since $x = 2$ solves the equation.
-7. $p \times p = 6 \times q \times q$ forces $p$ even (an odd square is odd) and $3 \mid p \times p$, so $3 \mid p$ by Euclid's lemma; write $p = 2 \times h$: then $2 \times h \times h = 3 \times q \times q$, so $2 \mid 3 \times q \times q$, and since $2 \nmid 3$, Euclid's lemma gives $2 \mid q$, so $q$ even. Both even contradicts lowest terms.
-8. The hypotenuse $d$ satisfies $d \times d = 1 \times 1 + 1 \times 1 = 2$ (the geometric fact motivating this section's algebra); if $d = p/q$ then $p \times p = 2 \times q \times q$, the crisis equation, and this section's theorem kills it.
+
+**1.** An odd times an odd is odd (so $p \times p$ even forces $p$ even); and then $p$ even makes $q \times q$ even, so $q$ even.
+**2.** The lowest-terms hypothesis (no common factor) is contradicted by both $p$ and $q$ being even.
+**3.** It uses only Stage B's arithmetic, order, and well-ordering descent.
+**4.** It has no rational solution.
+**5.** The rational line has holes (the diagonal's length is missing); a completed line must contain that length. Its construction is Stage D. (Forward-honesty marker: Stage D is future content; this theorem stands on its own.)
+**6.** $p \times p = 4 \times q \times q$ forces $p$ even; write $p = 2 \times h$ and substitute: $4 \times h \times h = 4 \times q \times q$, so $h \times h = q \times q$. No contradiction: the descent stalls because $4$ is itself a square, so both factors of $2$ on the right are used up at once. Correct, since $x = 2$ solves the equation.
+**7.** $p \times p = 6 \times q \times q$ forces $p$ even (an odd square is odd) and $3 \mid p \times p$, so $3 \mid p$ by Euclid's lemma; write $p = 2 \times h$: then $2 \times h \times h = 3 \times q \times q$, so $2 \mid 3 \times q \times q$, and since $2 \nmid 3$, Euclid's lemma gives $2 \mid q$, so $q$ even. Both even contradicts lowest terms.
+**8.** The hypotenuse $d$ satisfies $d \times d = 1 \times 1 + 1 \times 1 = 2$ (the geometric fact motivating this section's algebra); if $d = p/q$ then $p \times p = 2 \times q \times q$, the crisis equation, and this section's theorem kills it.
+
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 4. Primes and the Fundamental Theorem of Arithmetic
@@ -27794,14 +28063,16 @@ number, so the match propagates to the end.
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
-1. Each remainder is strictly smaller than the previous, and strictly decreasing counting numbers cannot descend forever (well-ordering).
-2. There exist integers $u, v$ with $a \times u + b \times v = \gcd(a, b)$.
-3. A prime dividing a product divides a factor; it consumes Bezout's identity.
-4. The existence induction is strong induction, justified by well-ordering's least-counterexample reading.
-5. $12$ is always two $2$s and one $3$: same primes, same multiplicities, any order.
-6. $48 = 2 \times 18 + 12$, $18 = 1 \times 12 + 6$, $12 = 2 \times 6 + 0$: the gcd is $6$; back-substitution gives $6 = 18 - 12 = 3 \times 18 - 48$, so $u = -1$, $v = 3$.
-7. Only $1$ or $p$: a common divisor of $p$ and $a$ divides the prime $p$, whose only divisors are $1$ and $p$.
-8. It does not: uniqueness means same primes with same multiplicities, in any order. Both factorisations carry two $2$s, one $3$, one $5$.
+
+**1.** Each remainder is strictly smaller than the previous, and strictly decreasing counting numbers cannot descend forever (well-ordering).
+**2.** There exist integers $u, v$ with $a \times u + b \times v = \gcd(a, b)$.
+**3.** A prime dividing a product divides a factor; it consumes Bezout's identity.
+**4.** The existence induction is strong induction, justified by well-ordering's least-counterexample reading.
+**5.** $12$ is always two $2$s and one $3$: same primes, same multiplicities, any order.
+**6.** $48 = 2 \times 18 + 12$, $18 = 1 \times 12 + 6$, $12 = 2 \times 6 + 0$: the gcd is $6$; back-substitution gives $6 = 18 - 12 = 3 \times 18 - 48$, so $u = -1$, $v = 3$.
+**7.** Only $1$ or $p$: a common divisor of $p$ and $a$ divides the prime $p$, whose only divisors are $1$ and $p$.
+**8.** It does not: uniqueness means same primes with same multiplicities, in any order. Both factorisations carry two $2$s, one $3$, one $5$.
+
 </div>
 </details>
 
@@ -27929,14 +28200,16 @@ contents, and these two are the first pair of contrasting specimens.
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
-1. $6 = 2 \times 3$ is composite, so $[2]$ and $[3]$ are nonzero non-units with $[2] \times [3] = [0]$: cancellation fails exactly when nonzero zero-divisors exist.
-2. Prime: every nonzero class is a unit; composite: at least one nonzero class is not.
-3. The binomial law and Euclid's lemma (via Bezout).
-4. $2^4 = 16 = 3 \times 5 + 1$, so $2^4 \equiv 1 = 2^{5 \ominus 1}$: matches Fermat.
-5. Exactly $n$ classes, represented by $0, 1, \dots, n \ominus 1$.
-6. $2^{6} = 64 = 9 \times 7 + 1$, so $2^{6} \equiv 1 = 2^{7 \ominus 1}$: exactly Fermat's claim when $p \nmid a$.
-7. Bezout on $(7, 3)$: $7 = 2 \times 3 + 1$, so $3 \times (-2) + 7 \times 1 = 1$; reduce mod $7$: $[3] \times [-2] = [1]$, and $[-2] = [5]$, so $[3]^{-1} = [5]$ (check: $3 \times 5 = 15 = 2 \times 7 + 1$).
-8. Units: $[1]$ and $[5]$ ($5 \times 5 = 25 = 4 \times 6 + 1$). Nonzero non-units: $[2], [3], [4]$, since $[2] \times [3] = [0]$ and $[4] \times [3] = [0]$: the zero-divisors pair up exactly as the factor pairs of $6$.
+
+**1.** $6 = 2 \times 3$ is composite, so $[2]$ and $[3]$ are nonzero non-units with $[2] \times [3] = [0]$: cancellation fails exactly when nonzero zero-divisors exist.
+**2.** Prime: every nonzero class is a unit; composite: at least one nonzero class is not.
+**3.** The binomial law and Euclid's lemma (via Bezout).
+**4.** $2^4 = 16 = 3 \times 5 + 1$, so $2^4 \equiv 1 = 2^{5 \ominus 1}$: matches Fermat.
+**5.** Exactly $n$ classes, represented by $0, 1, \dots, n \ominus 1$.
+**6.** $2^{6} = 64 = 9 \times 7 + 1$, so $2^{6} \equiv 1 = 2^{7 \ominus 1}$: exactly Fermat's claim when $p \nmid a$.
+**7.** Bezout on $(7, 3)$: $7 = 2 \times 3 + 1$, so $3 \times (-2) + 7 \times 1 = 1$; reduce mod $7$: $[3] \times [-2] = [1]$, and $[-2] = [5]$, so $[3]^{-1} = [5]$ (check: $3 \times 5 = 15 = 2 \times 7 + 1$).
+**8.** Units: $[1]$ and $[5]$ ($5 \times 5 = 25 = 4 \times 6 + 1$). Nonzero non-units: $[2], [3], [4]$, since $[2] \times [3] = [0]$ and $[4] \times [3] = [0]$: the zero-divisors pair up exactly as the factor pairs of $6$.
+
 </div>
 </details>
 
@@ -27960,11 +28233,13 @@ Section 4; 5: Section 5).
 <details class="wn-spoiler">
 <summary>Gate answers</summary>
 <div class="wn-spoiler-body">
-1. $(a, b) \sim (c, d)$ when $a + d = c + b$; classes of such pairs; addition and multiplication must be shown independent of representatives.
-2. Between any two rationals lies a third; Stage D must add completeness: every hole in the line is filled.
-3. If $p \times p = 3 \times q \times q$ in lowest terms, $p \times p$ divisible by $3$ forces $p$ divisible by $3$ (if $3 \mid p \times p$ with $p$ prime factorisation, Euclid's lemma with the prime $3$), write $p = 3 \times h$, substitute, cancel, $q$ divisible by $3$: contradicts lowest terms.
-4. $a \times u + b \times v = \gcd(a, b)$; and a prime dividing a product divides a factor.
-5. $\mathbb{Z}/p$: every nonzero class is a unit; and $a^p \equiv a \pmod p$ (so $a^{p \ominus 1} \equiv 1$ when $p \nmid a$).
+
+**1.** $(a, b) \sim (c, d)$ when $a + d = c + b$; classes of such pairs; addition and multiplication must be shown independent of representatives.
+**2.** Between any two rationals lies a third; Stage D must add completeness: every hole in the line is filled.
+**3.** If $p \times p = 3 \times q \times q$ in lowest terms, $p \times p$ divisible by $3$ forces $p$ divisible by $3$ (if $3 \mid p \times p$ with $p$ prime factorisation, Euclid's lemma with the prime $3$), write $p = 3 \times h$, substitute, cancel, $q$ divisible by $3$: contradicts lowest terms.
+**4.** $a \times u + b \times v = \gcd(a, b)$; and a prime dividing a product divides a factor.
+**5.** $\mathbb{Z}/p$: every nonzero class is a unit; and $a^p \equiv a \pmod p$ (so $a^{p \ominus 1} \equiv 1$ when $p \nmid a$).
+
 </div>
 </details>
 
@@ -28161,7 +28436,9 @@ by definition.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Nonempty, proper, downward closed, no greatest element. **2.** The cut $\{r : r < q\}$; every rational law holds in its cut, so the embedding is faithful. **3.** Every nonempty bounded-above set of cuts has a least upper bound; the supremum is the union of the set. **4.** Dedekind's definition made "least upper bound" mean "the union of the cuts", and unions of downward-closed proper sets are themselves cuts. **5.** The tempting reading is that the reals' completeness was inherited from $\mathbb{Q}$, and that is the mistake: the least-upper-bound property of $\mathbb{Q}$ does not exist to be borrowed, and the construction's point is building completeness rather than assuming it. **6.** $1.4 \times 1.4 = 1.96 < 2$, so $1.4 \in \alpha$; $1.5 \times 1.5 = 2.25 > 2$, so $1.5 \notin \alpha$. **7.** The union is $\{r \in \mathbb{Q} : r < 1/2\}$ (every member of a $q^*$ with $q < 1/2$ is itself below $1/2$, and every $r < 1/2$ lies in some $q^*$ by density): the cut $(1/2)^*$, the real we call one half. **8.** The union contains every member of the set by construction: $\sigma \supseteq \alpha$ for each $\alpha \in T$ is exactly what union means, so being an upper bound is not an extra fact to verify but the definition read aloud.
+**1.** Nonempty, proper, downward closed, and without a greatest element:
+the four clauses together rule out $\emptyset$, all of $\mathbb{Q}$,
+and any set that would fake a bound from above. **2.** The cut $q^* = \{r : r < q\}$; because each rational law translates into an identity between the corresponding cuts, the copy is faithful. **3.** Any nonempty family of cuts with an upper bound has a supremum, given by the union of its members. **4.** Dedekind's move turned the supremum into a set operation: uniting downward-closed proper sets that lack a greatest member yields another such set, so completeness becomes closure under unions. **5.** The tempting reading is that the reals' completeness was inherited from $\mathbb{Q}$, and that is the mistake: the least-upper-bound property of $\mathbb{Q}$ does not exist to be borrowed, and the construction's point is building completeness rather than assuming it. **6.** $1.4 \times 1.4 = 1.96 < 2$, so $1.4 \in \alpha$; $1.5 \times 1.5 = 2.25 > 2$, so $1.5 \notin \alpha$. **7.** The union collapses to $\{r \in \mathbb{Q} : r < 1/2\}$: membership below $1/2$ is downward closed inside any $q^*$ having $q < 1/2$, while density guarantees each rational under $1/2$ appears in one of them. The result is the cut $(1/2)^*$, the real named one half. **8.** $\sigma \supseteq \alpha$ for each $\alpha \in T$ holds by how unions work, not by a check: containing all members is the meaning of the union, so the upper-bound property arrives free with the construction.
 
 </div></div>
 </details>
@@ -28323,6 +28600,7 @@ next stage's raw material.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Decimals: Every Real Gets a Name
@@ -28967,29 +29245,51 @@ product has degree $m + n$. $\blacksquare$
 
 :::note[Quick check]
 
-1. Write the coefficient sequences of $3 + 0 \times x + 5 \times x^2$
+1. (E) (E) (E) Write the coefficient sequences of $3 + 0 \times x + 5 \times x^2$
    and of $x$.
-2. Compute the convolution coefficient of $x^1$ for
+2. (E) Compute the convolution coefficient of $x^1$ for
    $(1, 2) \times (3, 4)$.
-3. Why does the $\mathbb{Z}/2$ example refute "a polynomial is its
+3. (M) Why does the $\mathbb{Z}/2$ example refute "a polynomial is its
    function"?
-4. State the degree-of-a-product theorem, and name the property of
+4. (M) State the degree-of-a-product theorem, and name the property of
    the coefficient system it consumes.
-5. Compute $(1, 2) \times (3, 4)$ completely (all coefficients).
-6. Evaluate the coefficient sequence $(2)$ at $x = 5$, and connect it
+5. (M) Compute $(1, 2) \times (3, 4)$ completely (all coefficients).
+6. (H) Evaluate the coefficient sequence $(2)$ at $x = 5$, and connect it
    to the constant polynomial $2$.
-7. Compute the convolution of $(1, 1)$ with $(1, 1)$, and name the
+7. (H) Compute the convolution of $(1, 1)$ with $(1, 1)$, and name the
    Stage B counting objects the coefficients $1, 2, 1$ recall.
-8. Why does the zero polynomial have *no degree* rather than degree
+8. (H) Why does the zero polynomial have *no degree* rather than degree
    $0$, given the leading-coefficient definition?
 
-*Answers:* **1.** $(3, 0, 5)$ and $(0, 1)$. **2.**
+<details class="wn-spoiler">
+<summary>Nudges (slots 7 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 7: multiply term by term and collect by total degree; the
+coefficient pattern is convolution, and commutativity of
+multiplication is the mirror identity.
+
+Slot 8: compare $0$ with $x \cdot 0$ as polynomials; the degree
+axioms must exclude the zero polynomial or additivity of degree
+breaks.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $(3, 0, 5)$ and $(0, 1)$. The tempting shortcut is applying a theorem proven for fields to an arbitrary ring; the error is that inverses are exactly what rings lack, so every division step needs a re-proof or a hypothesis. **2.**
 $\sum_{i+j=1} a_i b_j = a_0 b_1 + a_1 b_0 = 1 \times 4 + 2 \times 3 =
-10$. **3.** On $\mathbb{Z}/2$ they define the same function but have
-different degrees: identity is syntactic (coefficients), not
-behavioural. **4.** $\deg(f \times g) = \deg f + \deg g$, consuming no
+10$. **3.** Over $\mathbb{Z}/2$ the two agree as functions yet carry unequal
+degrees: degree belongs to the coefficient syntax, never to the
+value table. **4.** $\deg(f \times g) = \deg f + \deg g$, consuming no
 zero divisors. **5.** Coefficient of $x^0$: $3$; of $x^1$: $4 + 6 =
 10$; of $x^2$: $8$. So $(3, 10, 8)$: check by expanding $(1 + 2x)(3 + 4x) = 3 + 10x + 8x^2$.
+
+</div>
+</details>
 
 ## 2. The Complex Numbers: Pairs with a Forced Rule
 
@@ -29071,25 +29371,33 @@ nonnegative, Stage D), so $z = 0$. $\blacksquare$
 7. Why is the modulus well-defined (not just "take a root")?
 8. Which Stage D theorem is consumed by the definition of the
    modulus?
-9. Compute $(1, 2) \times (4, -3)$ by the forced rule.
-10. Prove $\overline{\overline{z}} = z$ from Section 2's conjugation
+9. (M) Compute $(1, 2) \times (4, -3)$ by the forced rule.
+10. (M) Prove $\overline{\overline{z}} = z$ from Section 2's conjugation
     definition.
-11. Compute $i^{3}$ and $i^{4}$ from $i \times i = -1$, and state
+11. (M) Compute $i^{3}$ and $i^{4}$ from $i \times i = -1$, and state
     the pattern.
-12. Why does $a^2 + b^2 = 0$ over $\mathbb{R}$ force $a = b = 0$,
+12. (M) Why does $a^2 + b^2 = 0$ over $\mathbb{R}$ force $a = b = 0$,
     and where was this fact proved?
 
-*Answers:* **1.** $(2 \times 1 - 3 \times (-1), 2 \times (-1) + 3
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $(2 \times 1 - 3 \times (-1), 2 \times (-1) + 3
 \times 1) = (5, 1)$. **2.** $(0, 1) \times (0, 1) = (0 - 1, 0 + 0) =
-(-1, 0)$. **3.** Inverse $= \left(\frac{3}{25}, \frac{-4}{25}\right)$;
+(-1, 0)$: the forced rule reproduces $i^2 = -1$. **3.** Inverse $= \left(\frac{3}{25}, \frac{-4}{25}\right)$;
 product $= \left(\frac{9 + 16}{25}, \frac{12 - 12}{25}\right) = (1,
 0)$. **4.** Zero divisors: cancellation (Problem-style moves
 throughout Stage B and C) fails. **5.** $(2, 3)$ and the product is
 $(4 + 9, 0) = (13, 0)$: the modulus squared as a real. **6.**
-Componentwise addition commutes componentwise. **7.** Stage D's
+Componentwise addition commutes because each coordinate is added
+independently inside $\mathbb{R}$, where commutativity already lives. **7.** Stage D's
 square-root theorem: every positive real has a square root, so the
 $\sqrt{a^2 + b^2}$ exists and is unique. **8.** The square-root
 theorem (Section 2 of Stage D): the crisis resolved.
+
+</div>
+</details>
 
 ## 3. The Fundamental Theorem of Algebra: Declared
 
@@ -29173,7 +29481,11 @@ builds exactly enough rigidity to run this.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-*Answers:* **1.** Root form: every nonconstant $f$ over $\mathbb{C}$
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Root form: every nonconstant $f$ over $\mathbb{C}$
 has some $z$ with $f(z) = 0$; factor form: $f$ factors completely
 into linear factors. **2.** Exactly $n$, counted with multiplicity.
 **3.** Conjugation maps roots of real-coefficient polynomials to
@@ -29186,6 +29498,10 @@ consequence). **8.** The ledger bans silent assumptions: an undeclared
 use of an unproved theorem is exactly the failure mode the two-ledger
 design exists to prevent.
 
+</div>
+</details>
+
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 </div>
@@ -29397,6 +29713,7 @@ bounded, and a bounded sequence has a convergent subsequence whose
 limit is shown to drag the whole sequence with it (Problem 2).
 $\blacksquare$
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is the trap: the mistake is assuming the obvious answer survives the standard's scrutiny.
 :::note[Quick check]
 
 1. (E) State the convergence contract, with both quantifiers in order.
@@ -29432,8 +29749,9 @@ every term by 1 while refusing to converge.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** For every $\varepsilon > 0$ there exists $N$ such that for
-all $k \geq N$: $|a_k - L| < \varepsilon$. **2.** The contract
+**1.** Past an index $N$ chosen after $\varepsilon$, every remaining term
+sits within $\varepsilon$ of $L$: formally $|a_k - L| < \varepsilon$
+for all $k \geq N$. The tempting shortcut is upgrading pointwise convergence to uniformity for free; the error is that the epsilon depends on the point unless a hypothesis forces it, and continuity of the limit is exactly what is at stake. **2.** The contract
 demands a *uniform threshold past which closeness never fails*;
 intermittent closeness satisfies no threshold. **3.** Given
 $\varepsilon$, take $N > 1/\varepsilon$: then $1/k < \varepsilon$
@@ -29449,6 +29767,7 @@ convergence.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## 2. Series and the Exchange of Limits
@@ -29543,6 +29862,7 @@ allows a private threshold per point.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Continuity in Several Variables
@@ -30400,7 +30720,8 @@ full measure one. The tempting reading (density forces positive
 measure) is the mistake: density is a topological fact, and measure
 does not care about it. **5.** It is the indicator of a measure-zero
 set; the integral weighs level sets by their measure.
-**6.** $X$ is in both; a complement in the intersection lies in each, hence in the intersection; countable unions likewise: each sigma-algebra contains the union, so their intersection does. **7.** $\mu(A) := |A|$ (counting measure): total mass $3$. **8.** Pad a finite disjoint family with copies of $\emptyset$ (measure zero) to make it countable; the countable sum of zeros plus the real terms equals the finite sum.
+**6.** $X$ is in both; a complement in the intersection lies in each, hence in the intersection; countable unions likewise: each sigma-algebra contains the union, so their intersection does. **7.** $\mu(A) := |A|$ (counting measure): each of the three atoms
+carries mass $1$, and finite additivity sums them to $3$. **8.** Pad a finite disjoint family with copies of $\emptyset$ (measure zero) to make it countable; the countable sum of zeros plus the real terms equals the finite sum.
 
 </div>
 </details>
@@ -30493,6 +30814,7 @@ satisfies the measure axioms on the sigma-algebra of audited sets.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. The Integral, and the Convergence Ladder
@@ -31191,20 +31513,30 @@ the Jacobian must be a rotation-scaling, never a shear. The
 function $|z|^2$ fails because its Jacobian is a genuine symmetric
 matrix, not a rotation-scale.
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that complex analysis is real analysis with complex numbers; the mistake is forgetting that holomorphic functions are infinitely differentiable.
 :::note[Quick check]
 
-1. Compute the difference quotient's two directional limits for
+1. (E) (E) Compute the difference quotient's two directional limits for
    $f(z) = \bar{z}$, and conclude.
-2. State the Cauchy-Riemann equations for $f = u + iv$.
-3. Check holomorphy of $z^n$ and of $e^z$ via the equations.
-4. Where does Stage G's $C^1$ theorem enter the converse proof?
-5. What does "the Jacobian is a rotation-scaling" mean in matrix
+2. (E) State the Cauchy-Riemann equations for $f = u + iv$.
+3. (M) Check holomorphy of $z^n$ and of $e^z$ via the equations.
+4. (M) Where does Stage G's $C^1$ theorem enter the converse proof?
+5. (M) What does "the Jacobian is a rotation-scaling" mean in matrix
    form?
-6. Check the Cauchy-Riemann equations for $f(z) = z^3$ by
+6. (M) Check the Cauchy-Riemann equations for $f(z) = z^3$ by
    writing $u$ and $v$.
-7. Prove $e^z$ is entire directly from the limit definition, using
+7. (H) Prove $e^z$ is entire directly from the limit definition, using
    Stage G's constructed exponential.
-8. Which polynomials in $z$ and $\bar{z}$ are holomorphic?
+8. (H) Which polynomials in $z$ and $\bar{z}$ are holomorphic?
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: holomorphic means complex-differentiable, and the Cauchy-Riemann equations are the real and imaginary parts of that condition.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -31212,7 +31544,8 @@ matrix, not a rotation-scale.
 
 **1.** Along real $h$: quotient tends to $1$; along the imaginary
 direction: $-1$; no common limit, so $\bar{z}$ is holomorphic
-nowhere. **2.** $u_x = v_y$ and $u_y = -v_x$. **3.** For $z^n$:
+nowhere. The tempting shortcut is splitting a complex function into real and imaginary parts and applying real theorems; the error is that holomorphicity couples the parts through Cauchy-Riemann, which is where the rigidity comes from. **2.** $u_x = v_y$ and $u_y = -v_x$: the Cauchy-Riemann equations, read
+off the Jacobian of a holomorphic map. **3.** For $z^n$:
 $u, v$ are smooth polynomials satisfying the equations (the
 binomial expansion pairs them); for $e^z = e^x(\cos y + i \sin
 y)$: $u_x = e^x \cos y = v_y$ and $u_y = -e^x \sin y = -v_x$.
@@ -31225,6 +31558,7 @@ $a + ib$, a rotation composed with a scaling.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is that complex analysis is real analysis with complex numbers; the mistake is forgetting that holomorphic functions are infinitely differentiable.
 :::
 
 ## 2. Contour Integrals and Cauchy's Theorem
@@ -31359,6 +31693,7 @@ Taylor series on every disk in the domain.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Liouville and the Residue Calculus
@@ -31872,6 +32207,7 @@ multiplicative inverse; composite moduli have nonzero non-units.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Galois Theory: the Symmetry of Equations
@@ -32459,6 +32795,7 @@ orthogonal complement and Stage 1D's inner products.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Compact Operators and Their Spectral Theorem
@@ -32987,22 +33324,32 @@ $\pi_1(V)$ with the overlaps' relations imposed. It computes the
 wedge of two circles as the free group on two generators: the
 first non-abelian fundamental group.
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that topology is set theory with new names; the mistake is forgetting that open sets are the primitive from which everything is defined.
 :::note[Quick check]
 
-1. Define $\pi_1(X, x_0)$ with its equivalence and composition.
-2. Why does every loop in the interval deform to the constant loop?
-3. State the winding number of a loop that circles twice
+1. (E) (E) Define $\pi_1(X, x_0)$ with its equivalence and composition.
+2. (E) Why does every loop in the interval deform to the constant loop?
+3. (M) State the winding number of a loop that circles twice
    anticlockwise, and of one circling once anticlockwise then once
    clockwise.
-4. What does the universal covering of $S^1$ look like, and what
+4. (M) What does the universal covering of $S^1$ look like, and what
    does each integer label on its fibre say?
-5. What does Van Kampen give for a wedge of two circles?
-6. Give the fundamental group of the wedge of two circles, and
+5. (M) What does Van Kampen give for a wedge of two circles?
+6. (M) Give the fundamental group of the wedge of two circles, and
    explain the word "free" in its name.
-7. Prove that a loop travelling out and back along the same path
+7. (H) Prove that a loop travelling out and back along the same path
    deforms to the constant loop.
-8. Why does the base point matter for the definition, and when can
+8. (H) Why does the base point matter for the definition, and when can
    it be ignored?
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: topology's open sets are the primitive; every other notion (continuity, compactness, connectedness) is defined through them.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -33010,7 +33357,7 @@ first non-abelian fundamental group.
 
 **1.** Homotopy classes of loops at $x_0$, composed by
 concatenation; identity: the constant loop; inverses: reversed
-loops. **2.** The straight-line homotopy sliding the loop back
+loops. The tempting shortcut is reading compactness as boundedness; the mistake is that boundedness is a metric accident while compactness is topological, and only compactness passes to continuous images. **2.** The straight-line homotopy sliding the loop back
 along itself: $(1 - s)\gamma(t)$ composes to the constant loop.
 **3.** $+2$ and $0$: winding numbers add under concatenation and
 reverse under traversal. **4.** The real line spiralling over the
@@ -33023,6 +33370,7 @@ the first non-abelian example.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is that topology is set theory with new names; the mistake is forgetting that open sets are the primitive.
 :::
 
 ## 2. Homological Algebra: Chain Complexes, Ext, Tor
@@ -33087,6 +33435,7 @@ kernels, and the quotient has no meaning.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Homology: Simplicial and Singular
@@ -33311,7 +33660,7 @@ to combinatorics is the chapter's crown.
 <div class="wn-spoiler-body">
 
 **1.** Locally trivial: $E$ over $B$ looks like $B \times F$ with
-smooth transition maps; the covering $\\mathbb{R} \to S^1$.
+smooth transition maps; the covering $\mathbb{R} \to S^1$.
 **2.** The rule $\nabla_U V$ for comparing neighbouring fibres;
 Stage J6's projected derivative. **3.** $F = dA + A \wedge A$: the
 failure of parallel transport around infinitesimal loops to be
@@ -33648,25 +33997,35 @@ doubling-strategy paradox), and the repair theorems (uniform
 integrability, the hypotheses of Stage I's convergence ladder)
 are the honest hypotheses. $\blacksquare$
 
+The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that probability at the research level is just more counting; the mistake is forgetting that measure theory's rigor is what makes the limit theorems work.
 :::note[Quick check]
 
-1. Define filtration, adapted process, and martingale.
-2. Prove the zero-conditional-gain reading of the martingale
+1. (E) (E) Define filtration, adapted process, and martingale.
+2. (E) Prove the zero-conditional-gain reading of the martingale
    property for one step.
-3. Define a stopping time, and give one example that is one and
+3. (M) Define a stopping time, and give one example that is one and
    one that is not.
-4. State optional stopping with its gate hypothesis.
-5. What breaks in the doubling strategy, and which hypothesis
+4. (M) State optional stopping with its gate hypothesis.
+5. (M) What breaks in the doubling strategy, and which hypothesis
    fails?
-6. Prove that a constant process is a martingale for any
+6. (M) Prove that a constant process is a martingale for any
    filtration.
-7. Show that if $X$ and $Y$ are martingales, so is $aX + bY$ for
+7. (H) Show that if $X$ and $Y$ are martingales, so is $aX + bY$ for
    constants $a, b$.
-8. State the tower property $\mathbb{E}[\mathbb{E}[X \mid
+8. (H) State the tower property $\mathbb{E}[\mathbb{E}[X \mid
    \mathcal{F}_t] \mid \mathcal{F}_s] = \mathbb{E}[X \mid
    \mathcal{F}_s]$ for $s \leq t$, and use it to prove that
    $\mathbb{E}[X_t \mid \mathcal{F}_s] = X_s$ extends to all
    later times at once.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: probability at the research level is measure theory with interpretation.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -33674,7 +34033,7 @@ are the honest hypotheses. $\blacksquare$
 
 **1.** Increasing sigma-algebras; $X_t$ measurable in its own
 information; $\mathbb{E}[X_t \mid \mathcal{F}_s] = X_s$ for $s
-\leq t$. **2.** $\mathbb{E}[X_t - X_{t-1} \mid \mathcal{F}_{t-1}]
+\leq t$. The tempting shortcut is exchanging limit and expectation without a hypothesis; the error is that dominated convergence needs its dominating function, and the example where it fails is the point of the exercise. **2.** $\mathbb{E}[X_t - X_{t-1} \mid \mathcal{F}_{t-1}]
 = \mathbb{E}[X_t \mid \mathcal{F}_{t-1}] - X_{t-1} = 0$: the
 definition with $s = t-1$. **3.** A stopping time: decidable from
 the past ("the first time the fortune reaches $100$"); not one:
@@ -33689,6 +34048,7 @@ apply.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: The naive reading is that probability at the research level is just more counting; the mistake is forgetting that measure theory's rigor is what makes the limit theorems work.
 :::
 
 ## 2. Brownian Motion: Construction and Pathologies
@@ -33773,6 +34133,7 @@ $O(h)$): the nonzero limit is the signature of roughness.
 </div>
 </details>
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. The Itô Calculus
@@ -34173,9 +34534,9 @@ The polynomial $p(\lambda) = \det(A - \lambda I)$ is called the **characteristic
 $A$. Its roots (in the algebraic closure of $F$) are the eigenvalues of $A$.
 
 If
-$p(\lambda) = (\\lambda - \\lambda_1)^{m_1}(\\lambda - \\lambda_2)^{m_2}\cdots(\\lambda - \\lambda_k)^{m_k}$
-with $\\lambda_1, \ldots, \\lambda_k$ distinct, then $m_i$ is the **algebraic multiplicity** of
-$\\lambda_i$.
+$p(\lambda) = (\lambda - \lambda_1)^{m_1}(\lambda - \lambda_2)^{m_2}\cdots(\lambda - \lambda_k)^{m_k}$
+with $\lambda_1, \ldots, \lambda_k$ distinct, then $m_i$ is the **algebraic multiplicity** of
+$\lambda_i$.
 
 **Proposition 5.2.** For each eigenvalue $\lambda$, $1 \leq \mathrm{dim}(E_\lambda) \leq m_\lambda$
 (geometric multiplicity does not exceed algebraic multiplicity).
@@ -55987,7 +56348,7 @@ collection of subsets Of $\Omega$ satisfying:
 _Remark._ From (2) and (3), $\mathcal{F}$ is also closed under countable intersections (by De
 Morgan's laws). The pair $(\Omega, \mathcal{F})$ is called a **measurable space**.
 
-**Example 1.1.** For any set $\Omega$ The **trivial sigma-algebra** is `\\{\\emptyset, \\Omega\\}`
+**Example 1.1.** For any set $\Omega$ The **trivial sigma-algebra** is `\\{\emptyset, \Omega\\}`
 and the **power Set** $\mathcal{P}(\Omega)$ is also a sigma-algebra.
 
 **Example 1.2.** If $\Omega = \{1, 2, 3, 4, 5, 6\}$ (a fair die), then
@@ -56001,7 +56362,7 @@ intersections, and complements of open Sets. We write $(\mathbb{R}, \mathcal{B})
 **Proposition 1.0.** The intersection of any collection of sigma-algebras on $\Omega$ is a
 sigma-algebra.
 
-_Proof._ Let `\\{\\mathcal{F}_\\alpha\\}` be a collection of sigma-algebras. Then: (1)
+_Proof._ Let `\\{\mathcal{F}_\alpha\\}` be a collection of sigma-algebras. Then: (1)
 $\Omega \in \mathcal{F}_\alpha$ for all $\alpha$ So $\Omega \in \bigcap_\alpha \mathcal{F}_\alpha$.
 (2) If $A \in \bigcap_\alpha \mathcal{F}_\alpha$ Then $A \in \mathcal{F}_\alpha$ for all $\alpha$ So
 $A^c \in \mathcal{F}_\alpha$ for all $\alpha$ Hence $A^c \in \bigcap_\alpha \mathcal{F}_\alpha$. (3)

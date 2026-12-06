@@ -215,6 +215,35 @@ Certification preparation for language proficiency and professional IT qualifica
 
 ---
 
+## Estate Projects and Tools
+
+The study network is one half of the estate. The other half is the open-source
+tooling that builds and audits it, each with its own documentation site:
+
+| Project | Site | What it is |
+|---|---|---|
+| Aileron | [aileron.wyattau.com](https://aileron.wyattau.com/) | Keyboard-driven web environment for developers, native tiling |
+| CrawlKit | [crawlkit.wyattau.com](https://crawlkit.wyattau.com/) | SEO and AEO site crawler used to audit this network |
+| Suture | [suture.wyattau.com](https://suture.wyattau.com/) | Document and data connector suite |
+| Morph | [morph.wyattau.com](https://morph.wyattau.com/) | Specification for an agentic programming language |
+| LDIR | [ldir.wyattau.com](https://ldir.wyattau.com/) | Low-level document intermediate representation |
+| Aether Core | [aether-core.wyattau.com](https://aether-core.wyattau.com/) | Open core logic for Aether |
+| CivitForge | [civitforge.wyattau.com](https://civitforge.wyattau.com/) | Federated software forge |
+| Plychart | [plychart.wyattau.com](https://plychart.wyattau.com/) | Interactive charting |
+| Dissect | [dissect.wyattau.com](https://dissect.wyattau.com/) | Binary analysis toolkit |
+| Polyfont | [polyfont.wyattau.com](https://polyfont.wyattau.com/) | Multi-font editor plugin |
+| Solid FX | [solid-fx.wyattau.com](https://solid-fx.wyattau.com/) | Animated interactive SolidJS components |
+| Shroom Theme | [shroom-theme.wyattau.com](https://shroom-theme.wyattau.com/) | VS Code colour theme, 7 variants |
+| Runner Images | [runnerimages.wyattau.com](https://runnerimages.wyattau.com/) | Base images for CI |
+| Evergreen Shims | [evergreenshims.wyattau.com](https://evergreenshims.wyattau.com/) | Container image build shims |
+| Evergreen Image Registry | [evergreenimageregistry.wyattau.com](https://evergreenimageregistry.wyattau.com/) | LTS container images |
+| Tachyon | [tachyon.wyattau.com](https://tachyon.wyattau.com/) | JIT documentation server |
+| OmniLaTeX Template | [omnilatex-template.wyattau.com](https://omnilatex-template.wyattau.com/) | LaTeX thesis and paper template |
+| Engineering Standards | [engineering-standards.wyattau.com](https://engineering-standards.wyattau.com/) | The estate engineering contract and gates |
+| Clawdius | [clawdius.co.uk](https://clawdius.co.uk/) | Agentic Rust workspace |
+
+---
+
 ## Frequently Asked Questions
 
 ### What is Wyatt's Notes?

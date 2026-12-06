@@ -135272,8 +135272,8 @@ mechanics based on your module route.
 
 | Topic     | Formula                                                               |
 | --------- | --------------------------------------------------------------------- |
-| De Moivre | $(\\cos\\theta + i\\sin\\theta)^n = \\cos n\\theta + i\\sin n\\theta$ |
-| Maclaurin | $f(x) = f(0) + f'(0)x + \\frac{f''(0)}{2!}x^2 + \\ldots$              |
+| De Moivre | $(\\cos\theta + i\\sin\theta)^n = \\cos n\theta + i\\sin n\theta$ |
+| Maclaurin | $f(x) = f(0) + f'(0)x + \frac{f''(0)}{2!}x^2 + \ldots$              |
 
 </div>
 
@@ -140840,11 +140840,11 @@ Rotation by $90°$ anticlockwise about the origin. Find the matrix representing 
 
 **Solution.** The line $y = x\sqrt{3}$ makes angle $60°$ with the $x$-axis.
 
-$R = \begin{pmatrix}\cos 120°&\sin 120°\\\sin 120°&-\cos 120°\end{pmatrix} = \begin{pmatrix}-\frac{1}{2}&\frac{\sqrt{3}}{2}\\\frac{\sqrt{3}}{2}&\frac{1}{2}\end{pmatrix}$.
+$R = \begin{pmatrix}\cos 120°&\sin 120°\\\sin 120°&-\cos 120°\end{pmatrix} = \begin{pmatrix}-\frac{1}{2}&\frac{\sqrt{3}}{2}\\frac{\sqrt{3}}{2}&\frac{1}{2}\end{pmatrix}$.
 
 $S = \begin{pmatrix}0&-1\\1&0\end{pmatrix}$.
 
-$RS = \begin{pmatrix}-\frac{1}{2}&\frac{\sqrt{3}}{2}\\\frac{\sqrt{3}}{2}&\frac{1}{2}\end{pmatrix}\begin{pmatrix}0&-1\\1&0\end{pmatrix} = \begin{pmatrix}\frac{\sqrt{3}}{2}&\frac{1}{2}\\\frac{1}{2}&-\frac{\sqrt{3}}{2}\end{pmatrix}$.
+$RS = \begin{pmatrix}-\frac{1}{2}&\frac{\sqrt{3}}{2}\\frac{\sqrt{3}}{2}&\frac{1}{2}\end{pmatrix}\begin{pmatrix}0&-1\\1&0\end{pmatrix} = \begin{pmatrix}\frac{\sqrt{3}}{2}&\frac{1}{2}\\frac{1}{2}&-\frac{\sqrt{3}}{2}\end{pmatrix}$.
 
 $\det(RS) = -\dfrac{3}{4} - \dfrac{1}{4} = -1$ and $\text{tr}(RS) = 0$ Confirming this is a
 Reflection.
@@ -142447,7 +142447,7 @@ $\cos 2\theta = \cos^2\theta-\sin^2\theta = \dfrac{1-4}{5} = -\dfrac{3}{5}$.
 $\sin 2\theta = 2\sin\theta\cos\theta = \dfrac{4}{5}$.
 
 $$
-R = \begin{pmatrix}-\frac{3}{5}&\frac{4}{5}\\\frac{4}{5}&\frac{3}{5}\end{pmatrix}
+R = \begin{pmatrix}-\frac{3}{5}&\frac{4}{5}\\frac{4}{5}&\frac{3}{5}\end{pmatrix}
 $$
 
 </details>
@@ -190866,9 +190866,9 @@ marks are consistently lost.
 
 | Topic                | Formula                                                 |
 | -------------------- | ------------------------------------------------------- |
-| Quadratic formula    | $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$             |
-| Chain rule           | $\\frac{dy}{dx} = \\frac{dy}{du} \\cdot \\frac{du}{dx}$ |
-| Integration by parts | $\\int u\\,dv = uv - \\int v\\,du$                      |
+| Quadratic formula    | $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$             |
+| Chain rule           | $\frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx}$ |
+| Integration by parts | $\int u\,dv = uv - \int v\,du$                      |
 
 </div>
 
@@ -203924,7 +203924,7 @@ Point: $\begin{pmatrix}1+2\\0+1\\2-1\end{pmatrix} = \begin{pmatrix}3\\1\\1\end{p
 
 <details>
 <summary>Problem 5</summary>
-Find $\lambda$ such that $\begin{pmatrix}\lambda\\3\\-1\end{pmatrix}$ is perpendicular to $\begin{pmatrix}2\\\lambda\\4\end{pmatrix}$.
+Find $\lambda$ such that $\begin{pmatrix}\lambda\\3\\-1\end{pmatrix}$ is perpendicular to $\begin{pmatrix}2\\lambda\\4\end{pmatrix}$.
 </details>
 
 <details>
@@ -228296,7 +228296,7 @@ $$
 $\square$
 
 The same rule applies for division ($z = x/y$) since $\\ln z = \\ln x - \\ln y$ gives
-$\\Delta z/z = \\Delta x/x + \\Delta y/y$ (uncertainties always add).
+$\Delta z/z = \Delta x/x + \Delta y/y$ (uncertainties always add).
 
 <hr />
 

@@ -207,6 +207,17 @@ for (const [slug, info] of Object.entries(meta.sites)) {
   main.push(`- [${info.name}](${siteUrl(slug)}/): ${siteUrl(slug)}/llms.txt`)
 }
 main.push('')
+main.push('## Estate Projects')
+main.push('')
+main.push(
+  'Open-source tools, libraries, and platforms maintained in the same estate, ' +
+    'each with its own documentation site and llms.txt index.',
+)
+main.push('')
+for (const p of meta.estate_projects || []) {
+  main.push(`- [${p.name}](${p.url}): ${p.desc}`)
+}
+main.push('')
 emit('sites/main/public/llms.txt', main.join('\n'))
 
 if (CHECK) {
