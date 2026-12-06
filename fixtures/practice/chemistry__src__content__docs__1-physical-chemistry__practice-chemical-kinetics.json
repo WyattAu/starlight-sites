@@ -38,12 +38,7 @@
     },
     {
       "question": "For a reaction with the experimental rate law $v = k[A]^2[B]$, if the concentration of $A$ is doubled and $B$ is tripled, by what factor does the rate increase?",
-      "options": [
-        "6",
-        "12",
-        "5",
-        "36"
-      ],
+      "options": ["6", "12", "5", "36"],
       "correctAnswer": 1,
       "explanation": "The rate is proportional to $[A]^2[B]$. Doubling $[A]$ gives a factor of $2^2 = 4$, and tripling $[B]$ gives a factor of $3$. The combined effect is $4 \\times 3 = 12$: the new rate is 12 times the original. Overall this is a third-order reaction (second order in A, first in B).",
       "difficulty": "easy",
