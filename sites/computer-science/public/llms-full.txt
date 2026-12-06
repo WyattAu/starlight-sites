@@ -5173,7 +5173,7 @@ A relation $R$ on $A$ is:
 - **Reflexive:** $\forall a \in A$, $(a,a) \in R$.
 - **Symmetric:** $(a,b) \in R \implies (b,a) \in R$.
 - **Antisymmetric:** $(a,b) \in R$ and $(b,a) \in R \implies a = b$.
-- **Transitive:** $(a,b) \in R$ and $(b,c) \in R \implies $(a,c) \in R$.
+- **Transitive:** $(a,b) \in R$ and $(b,c) \in R \implies (a,c) \in R$.
 
 **Equivalence relation:** reflexive, symmetric, transitive. Partitions the set into equivalence
 classes.
@@ -9735,7 +9735,7 @@ If you get this wrong, revise: Section 5.2.
 <details>
 <summary>Solution to Problem 10</summary>
 
-String: "mississippi$" ($N = 12$).
+String: "mississippi\$" ($ N = 12$).
 
 All suffixes (with starting index): 0: mississippi$
 1: ississippi$ 2: ssissippi$
@@ -24391,7 +24391,7 @@ $\blacksquare$
 Read Committed, can T2 see an inconsistent state?
 
 **Solution.** Yes: T2 could read A after T1 debits it but before T1 credits B. The total appears
-reduced by $100. This is a non-repeatable read. At Repeatable Read, T2 would see consistent
+reduced by \$100. This is a non-repeatable read. At Repeatable Read, T2 would see consistent
 snapshot but may still see phantoms (rows appearing/disappearing in range queries). $\blacksquare$
 
 ## Summary
@@ -41875,7 +41875,7 @@ A relation $R$ on $A$ is:
 - **Reflexive:** $\forall a \in A$, $(a,a) \in R$.
 - **Symmetric:** $(a,b) \in R \implies (b,a) \in R$.
 - **Antisymmetric:** $(a,b) \in R$ and $(b,a) \in R \implies a = b$.
-- **Transitive:** $(a,b) \in R$ and $(b,c) \in R \implies $(a,c) \in R$.
+- **Transitive:** $(a,b) \in R$ and $(b,c) \in R \implies (a,c) \in R$.
 
 **Equivalence relation:** reflexive, symmetric, transitive. Partitions the set into equivalence
 classes.

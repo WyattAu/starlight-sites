@@ -74726,7 +74726,7 @@ A country's nominal data and CPI are:
 
 <div class="table-wrap">
 
-| Year | Nominal GDP ($bn) | CPI (2015 = 100) | Population (m) |
+| Year | Nominal GDP (\$bn) | CPI (2015 = 100) | Population (m) |
 | ---- | ----------------- | ---------------- | -------------- |
 | 2015 | 800               | 100              | 40             |
 | 2018 | 1000              | 115              | 42             |
@@ -74880,7 +74880,7 @@ However, risk considerations matter:
 
 - Project A has no risk (certain benefits)
 - Project B has uncertainty: there is a 40% chance that annual benefits are only
-  $30 million,
+  \$30 million,
  giving $\text{NPV} = -200 + 30 \times 6.710 = -200 + 201.3 = \$1.3$ million (barely
   positive)
 
@@ -84191,7 +84191,7 @@ Significantly.
 
 ### Example 1: Calculating GDP
 
-Country X has the following data (in $ billions): $C = 800$, $I = 200$, $G = 300$, $X = 150$,
+Country X has the following data (in \$ billions): $C = 800$, $I = 200$, $G = 300$, $X = 150$,
 $M = 180$.
 
 $$
@@ -120769,6 +120769,7 @@ The equivalence of Euler and polar form can be shown by their Taylor series expa
 $$
 \begin{aligned}
  re^{i\theta} = r\left(1 + i\theta + \frac{(i\theta)^2}{2!} + \frac{(i\theta)^3}{3!} + \cdots \right)
+\end{aligned}
 $$
 
 Separating real and imaginary parts:
@@ -130677,7 +130678,7 @@ Where $C$ is the constant of integration.
 | Rule              | Formula                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
 | Power rule        | $\displaystyle\int x^n\,dx = \frac{x^{n+1}}{n+1} + C \quad (n \neq -1)$   |
-| Reciprocal        | $\displaystyle\int \frac{1}{x}\,dx = \ln\|x\|                             |
+| Reciprocal        | $\displaystyle\int \frac{1}{x}\,dx = \ln\|x\|$                             |
 | Constant multiple | $\displaystyle\int kf(x)\,dx = k\int f(x)\,dx$                            |
 | Sum/difference    | $\displaystyle\int [f(x) \pm g(x)]\,dx = \int f(x)\,dx \pm \int g(x)\,dx$ |
 
@@ -136699,7 +136700,7 @@ A deposit of $5,000 earns 4% per year, compounded annually. Find the value after
 
 $A = 5000(1.04)^{10} \approx 5000 \times 1.48024 = 7401.22$
 
-The value is approximately $7,401.22.
+The value is approximately \$7,401.22.
 
 </details>
 
@@ -137047,7 +137048,7 @@ $1$. Meanwhile, $\{1\} \subseteq \{1, 2, 3\}$ is true, but $\{1\} \in \{1, 2, 3\
 
 When finding inverse functions, always check that the original function is bijective on the given
 Domain. A common error is to write $f^{-1}(x) = \sqrt{x}$ for $f(x) = x^2$ without restricting the
-domain to $ contains the hardest questions
+domain to $[0, \infty)$.
 within the IB specification for this topic, each with a full worked solution.
 
 **Unit tests** probe edge cases and common misconceptions. **Integration tests** combine Number and

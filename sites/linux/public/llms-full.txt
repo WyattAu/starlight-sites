@@ -866,7 +866,7 @@ Common shellcheck warnings and fixes:
 | Code   | Issue                                    | Fix                               |
 | ------ | ---------------------------------------- | --------------------------------- |
 | SC2086 | Double-quote to prevent globbing         | `"$VAR"` instead of `$VAR`        |
-| SC2004 | `$/${} is unnecessary on arithmetic vars | `((count++))` instead of `$count` |
+| SC2004 | `$/${}` is unnecessary on arithmetic vars | `((count++))` instead of `$count` |
 | SC2181 | Check exit code directly                 | `if mycmd;` instead of `if $?`    |
 | SC2034 | Variable appears unused                  | Remove or use the variable        |
 | SC2155 | Declare and assign separately            | Split `local a=$(cmd)` into two   |

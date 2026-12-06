@@ -17062,6 +17062,8 @@ Right-hand side of Green's identity vanishes for a different reason. We again co
 $\nabla U = \mathbf{0}$ So $U$ is constant. $\blacksquare$
 
 **Ponder (attempt the construction).** A charge $q$ sits a distance $d$ above a grounded infinite plane. Attempt to invent the image configuration that forces $V = 0$ on the plane: what sign, what position, and why does that combination cancel there? Then attempt the bookkeeping: what is the total induced surface charge?
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
@@ -17070,6 +17072,9 @@ $\nabla U = \mathbf{0}$ So $U$ is constant. $\blacksquare$
 An image $-q$ at the mirror point $z = -d$: on the plane every point is equidistant from the pair, so the two potentials cancel identically. Integrating the induced $\sigma$ over the plane gives $-q$: the conductor's electrons have rearranged to hide the charge's flux, and the attraction the charge feels is exactly the Coulomb force toward the image, $F = -q^2 \hat{\mathbf{z}}/(4\pi\varepsilon_0 (2d)^2)$.
 
 
+
+</div>
+</details>
 
 ### 2.8 Method of Images
 

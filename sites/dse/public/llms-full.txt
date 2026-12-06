@@ -49846,10 +49846,10 @@ If you get this wrong, revise: [PPC and Opportunity Cost](/economics/1-basic-eco
 
 ### Problem 10: Mixed Economy -- Government Intervention in Hong Kong Housing
 
-Hong Kong's housing market has the following characteristics: average flat price $= $HK$6$ million,
-median household income $= $HK$27,500/month, price-to-income ratio $= 18.2$ (one of the highest in
+Hong Kong's housing market has the following characteristics: average flat price $= $HK\$6$ million,
+median household income $= $HK\$27,500/month, price-to-income ratio $= 18.2$ (one of the highest in
 the world). The government provides public rental housing (PRH) to 30% of the population at average
-rent of $HK$2,000/month.
+rent of $HK\$2,000/month.
 
 (a) Calculate how many months of income are needed to buy an average flat. (b) Explain the market
 failure that justifies government provision of public housing. (c) Calculate the implicit subsidy
@@ -51487,7 +51487,7 @@ If you get this wrong, revise: [Market Equilibrium](#market-equilibrium)
 ### Problem 10: Agricultural Price Support with Buffer Stocks
 
 The government wants to maintain a minimum price for rice at
-HK$100 per kg. Market demand is $Q_d = 500 - 3P$ and supply is $Q_s = -100 + 4P$ (in thousand kg).
+HK\$100 per kg. Market demand is $Q_d = 500 - 3P$ and supply is $Q_s = -100 + 4P$ (in thousand kg).
 
 (a) Calculate the free market equilibrium. (b) Calculate the surplus created by the price support.
 (c) If the government buys the surplus, calculate the cost to the government. (d) If the government
@@ -51523,7 +51523,7 @@ If you get this wrong, revise: [Government Price Controls](/economics/2-demand-s
 
 ### Problem 11: Tax Incidence with Different Elasticities
 
-The government imposes a HK$20 per unit tax on smartphones. Demand: $Q_d = 300 - 2P$. Two supply
+The government imposes a HK\$20 per unit tax on smartphones. Demand: $Q_d = 300 - 2P$. Two supply
 scenarios: Supply A: $Q_s = -50 + 3P$ (elastic supply). Supply B: $Q_s = -200 + 5P$ (more elastic
 supply).
 
@@ -52553,7 +52553,7 @@ costing less than a universal subsidy while protecting those most affected.
 $P_{uber} = 60$. (a) Calculate the cross-price elasticity of demand for taxi rides with respect to
 Uber prices. (b) Are taxis and Uber substitutes or complements? (c) If Uber reduces its price by
 20%, calculate the effect on taxi demand. (d) If the government imposes a tax of
-HK$10 per ride on both taxis and Uber, calculate the impact on equilibrium in each market, assuming taxi supply is $Q_s = 100 + P_{taxi}$
+HK\$10 per ride on both taxis and Uber, calculate the impact on equilibrium in each market, assuming taxi supply is $Q_s = 100 + P_{taxi}$
 and Uber supply is $Q_s = 50 + P_{uber}$.
 
 **Solution:**
@@ -52791,7 +52791,7 @@ elasticities together determine the price and quantity outcomes. With inelastic 
 is not enough to overcome a 20% demand increase.
 
 (c) For price to remain at
-HK$15,000 (0% change), the supply shift must exactly offset the demand shift. Setting $P' = 15$:
+HK\$15,000 (0% change), the supply shift must exactly offset the demand shift. Setting $P' = 15$:
 
 $129.6 - 3.84(15) = c' + 1.84(15)$. $129.6 - 57.6 = c' + 27.6$. $72 = c' + 27.6$. $c' = 44.4$.
 
@@ -54889,7 +54889,7 @@ you recommend for Hong Kong's electricity market, and why?
 
 **Solution:**
 
-(a) Monopoly: $MR = 100 - Q$. $MC = 20$. Set $MR = MC$: $100 - Q = 20$$Q_m = 80$ GWh.
+(a) Monopoly: $MR = 100 - Q$. $MC = 20$. Set $MR = MC$: \$100 - Q = 20$$Q_m = 80$ GWh.
 $P_m = 100 - 0.5(80) = \text{HK}\$60$/MWh$.
 
 Profit $= TR - TC = 60(80) - [500 + 20(80)] = 4800 - [500 + 1600] = 4800 - 2100 = 2700$ (million HKD
@@ -54899,7 +54899,7 @@ $=$ HK$2.7 billion).
 
 Profit $= 20(160) - [500 + 20(160)] = 3200 - [500 + 3200] = 3200 - 3700 = -500$ (million HKD).
 
-The firm makes a loss of HK$500 million equal to its fixed costs. This is unsustainable without
+The firm makes a loss of HK\$500 million equal to its fixed costs. This is unsustainable without
 subsidy.
 
 (c) Average cost pricing: $P = AC = \frac{500 + 20Q}{Q} = \frac{500}{Q} + 20$.
@@ -54909,7 +54909,7 @@ $0.5Q^2 - 80Q + 500 = 0$. $Q^2 - 160Q + 1000 = 0$.
 
 $Q = \frac{160 \pm \sqrt{25600 - 4000}}{2} = \frac{160 \pm \sqrt{21600}}{2} = \frac{160 \pm 147.0}{2}$.
 
-$Q = 153.5$ GWh (taking the larger root). $P = 100 - 0.5(153.5) = \text{HK}\$23.25$/MWh$.
+$Q = 153.5$ GWh (taking the larger root). $P = 100 - 0.5(153.5) = \text{HK}\$23.25$/MWh.
 
 Profit $\approx 0$ (the firm breaks even by construction of average cost pricing).
 
@@ -54918,7 +54918,7 @@ approach (known as the Scheme of Control Agreement) is appropriate.
 
 _Rationale:_
 
-- Marginal cost pricing (HK$20/MWh) is economically efficient (zero DWL) but requires a permanent
+- Marginal cost pricing (HK\$20/MWh) is economically efficient (zero DWL) but requires a permanent
   government subsidy of HK$500 million, creating a fiscal burden and moral hazard.
 - Profit-maximising monopoly (HK$60/MWh) creates large DWL and is politically unacceptable (high
   electricity prices burden households and businesses).
@@ -58071,7 +58071,7 @@ If you get this wrong, revise: [Fiscal Multipliers](/economics/6-government-poli
 
 An economy has national saving $S = 200 + 5r$ (where $r$ is the real interest rate in %) and planned
 investment $I = 500 - 10r$. The government initially has a balanced budget ($G = T$). It then
-increases spending by HK$80 billion, financing it entirely by borrowing (no tax change).
+increases spending by HK\$80 billion, financing it entirely by borrowing (no tax change).
 
 (a) Calculate the initial equilibrium interest rate and investment. (b) Calculate the new
 equilibrium interest rate and investment after the spending increase. (c) Calculate the amount of
@@ -62311,7 +62311,7 @@ If you get this wrong, revise:
 
 Cigarettes are a demerit good. The market demand is $Q_d = 500 - 5P$ and supply is
 $Q_s = -100 + 10P$ (in thousands of packs per month, $P$ in HKD). Each pack of cigarettes generates
-an external cost of HK$8 (healthcare costs, second-hand smoke).
+an external cost of HK\$8 (healthcare costs, second-hand smoke).
 
 (a) Calculate the free market equilibrium. (b) Calculate the socially optimal quantity. (c)
 Calculate the optimal specific tax and the resulting deadweight loss reduction. (d) If the
@@ -62357,7 +62357,7 @@ If you get this wrong, revise: [Government Intervention Methods](/economics/4-ma
 
 Hong Kong's fishing grounds are open access. The relationship between the number of fishing boats
 $B$ and the total catch $C$ (in tonnes per month) is $C = 100B - 0.5B^2$. The cost per boat per
-month is HK$200,000$ And the market price of fish is HK$10,000 per tonne.
+month is HK\$200,000 and the market price of fish is HK\$10,000 per tonne.
 
 (a) Calculate the number of boats under open access. (b) Calculate the socially optimal number of
 boats. (c) Calculate the maximum sustainable yield. (d) Design a policy to achieve the socially
@@ -64323,8 +64323,8 @@ If you get this wrong, revise: [Oligopoly Models](/economics/3-market-structure/
 ### Problem 11: Natural Monopoly Regulation in Practice
 
 Hong Kong's two power companies (HK Electric and CLP Power) operate as regulated monopolies under
-the Scheme of Control Agreement (SCA). HK Electric's cost function is $TC = 800 + 15Q$ (HK$ million,
-Q in GWh). Demand is $P = 80 - 0.2Q$ (HK$/MWh$).
+the Scheme of Control Agreement (SCA). HK Electric's cost function is $TC = 800 + 15Q$ (HK\$ million,
+Q in GWh). Demand is $P = 80 - 0.2Q$ (HK\$/MWh).
 
 (a) Calculate the unregulated monopoly outcome. (b) Under the SCA, the permitted rate of return on
 capital is 8%. If the regulatory asset base is HK$1,000 million, calculate the maximum permitted
@@ -64578,7 +64578,7 @@ and CLP Power (Kowloon, New Territories, Lantau). HK Electric has no competitors
 Island.
 
 HK Electric's demand: $P = 200 - 0.001Q$ (in HKD/MWh, Q in MWh). MC = 40 HKD/MWh. Fixed costs =
-HK$500 million.
+HK\$500 million.
 
 (a) Calculate the single-price monopoly outcome (price, quantity, profit, DWL). (b) If HK Electric
 can practice perfect first-degree price discrimination, calculate the quantity, profit, and DWL. (c)
@@ -78134,7 +78134,7 @@ messaging, keeping the actual file on secure servers. For sensitive video, encry
 
 ## Common Mistakes
 
-**Confusing relative and absolute cell references in spreadsheets:** Relative references (A1) change when copied. Absolute references ($A$1) stay fixed. Use $ to lock rows or columns when copying formulas.
+**Confusing relative and absolute cell references in spreadsheets:** Relative references (A1) change when copied. Absolute references ($A\$1) stay fixed. Use $ to lock rows or columns when copying formulas.
 
 **Forgetting that mail merge requires a data source:** Mail merge combines a template document with a structured data source (spreadsheet or database). Without the data source, the merge cannot work.
 
@@ -102819,7 +102819,7 @@ Key observations:
 - The vertex is at $(-1, -4)$.
 - (a) Domain $\mathbb{R}$: Since the parabola opens upward with minimum $-4$ Range is $[-4, \infty)$.
 - (b) Domain $[0, 4]$:
-- $f(0) = -3$$f(4) = 16 + 8 - 3 = 21$.
+- $f(0) = -3$ and $f(4) = 16 + 8 - 3 = 21$.
 - On $[0, 4]$ The function is increasing (vertex at $x = -1$ is to the left of the interval).
 - Range: $[-3, 21]$.
 
@@ -102965,7 +102965,7 @@ $f$ has an inverse.
 
 <summary>Solution</summary>
 
-$f(x) = (x - 1)^2 + 2$. Since $x \geq 1$ and the vertex is at $(1, 2)$f$ is strictly increasing on
+$f(x) = (x - 1)^2 + 2$. Since $x \geq 1$ and the vertex is at $(1, 2)$. $f$ is strictly increasing on
 $[1, \infty)$.
 
 Range: $[2, \infty)$.
@@ -102973,11 +102973,11 @@ Range: $[2, \infty)$.
 Since $f$ is strictly increasing (hence injective) on $[1, \infty)$ It has an inverse.
 
 **DSE Practice 3.** A function is defined by $f(x) = \lfloor x \rfloor$ (the greatest integer less
-than or equal to $x$). Find $f(3.7)$f(-2.1)$ And $f(0)$.
+than or equal to $x$). Find $f(3.7)$, $f(-2.1)$ and $f(0)$.
 
 <summary>Solution</summary>
 
-$f(3.7) = 3$f(-2.1) = -3$f(0) = 0$.
+$f(3.7) = 3$, $f(-2.1) = -3$ and $f(0) = 0$.
 
 **DSE Practice 4.** Determine whether $f(x) = x^3 + x$ is odd, even, or neither.
 

@@ -22040,118 +22040,27 @@ The AP English Language exam consists of two sections:
 ## Practice English
 URL: https://ap.wyattau.com/english/practice-english/
 
-import PracticeProblem from "@components/PracticeProblem"
+import PracticeProblem from "@components/PracticeProblem";
 
-**Q1. A political speech begins: "Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal.'' Which rhetorical device is most prominently used in this passage?**
+<PracticeProblem client:only="solid-js" question={"A political speech begins: \"Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal.'' Which rhetorical device is most prominently used in this passage?"} options={["Metaphor", "Allusion and parallel structure", "Irony", "Hyperbole"]} correctAnswer={1} explanation={"This passage (from Lincoln's Gettysburg Address) uses parallel structure through its balanced rhythmic phrasing and allusion by referencing the founding of the nation and the Declaration of Independence ('all men are created equal'). The parallelism is evident in the balanced clauses: \"brought forth... a new nation,'' \"conceived in Liberty,' 'dedicated to the proposition.' The allusion connects the current moment (civil war) to the nation's founding ideals, establishing ethos and framing the war as a test of those founding principles."} diagnoses={["'Four score and seven' recalls the Declaration (allusion) and the balanced clauses are parallel structure -- no figurative transfer occurs, so it is neither metaphor nor hyperbole.", null, "There is no gap between stated and intended meaning; the speech is earnest, so irony does not apply.", "Nothing is exaggerated for effect: the reference is historical allusion and the effect is structural cadence."]} difficulty="hard" />
 
-A. Metaphor
-B. Allusion and parallel structure
-C. Irony
-D. Hyperbole
+<PracticeProblem client:only="solid-js" question={"An author writes: \"The factory stood silent, its smokestacks cold as the workers'' forgotten dreams.\" This sentence primarily uses which literary device to create its effect?"} options={["Personification", "Simile", "Alliteration", "Antithesis"]} correctAnswer={1} explanation={"The sentence uses a simile ('cold as the workers' forgotten dreams') to compare the physical state of the factory's smokestacks to the emotional state of the workers' aspirations. The simile connects the industrial setting with human experience, creating a sense of loss and abandonment. The cold smokestacks metaphorically represent the failed promises of industrialisation, while 'forgotten dreams' evokes pathos by emphasising human suffering.\""} diagnoses={["'Stood silent' only edges toward personification; the governing device is the 'as' comparison of smokestacks to dreams.", null, "No repeated initial consonants carry the effect -- the 'as' comparison does.", "Antithesis sets opposing ideas in parallel form; this sentence compares one image to another, it does not contrast them."]} difficulty="hard" />
 
-**Answer: B**
-- This passage (from Lincoln's Gettysburg Address) uses parallel structure through its balanced rhythmic phrasing and allusion by referencing the founding of the nation and the Declaration of Independence ('all men are created equal'). The parallelism is evident in the balanced clauses: "brought forth... a new nation,'' "conceived in Liberty,' 'dedicated to the proposition.' The allusion connects the current moment (civil war) to the nation's founding ideals, establishing ethos and framing the war as a test of those founding principles.
-*Difficulty: hard*
+<PracticeProblem client:only="solid-js" question={"In a persuasive essay, an author cites statistics from a peer-reviewed study, shares a personal anecdote about her own experience, and quotes a well-known expert in the field. Which three types of rhetorical appeal is the author primarily using?"} options={["Ethos, pathos, and logos", "Kairos, logos, and telos", "Pathos, pathos, and ethos", "Logos, logos, and ethos"]} correctAnswer={0} explanation={"The author uses all three classical rhetorical appeals: logos (appeal to logic) through citing statistical evidence from a peer-reviewed study, pathos (appeal to emotion) through sharing a personal anecdote that engages the reader's empathy, and ethos (appeal to credibility) through quoting a recognised expert. Effective persuasion often combines multiple appeals to strengthen the argument.\""} diagnoses={[null, "Kairos is timeliness and telos is purpose -- neither names the appeal made by statistics, anecdote, or expert quote.", "Pathos twice is wrong: the anecdote is the single pathos appeal; the statistics are logos and the expert's authority is ethos.", "Logos twice is wrong: the statistics are logos, but the anecdote is pathos and the expert quote is ethos."]} difficulty="hard" />
 
-**Q2. An author writes: "The factory stood silent, its smokestacks cold as the workers'' forgotten dreams." This sentence primarily uses which literary device to create its effect?**
+<PracticeProblem client:only="solid-js" question={"An editorial argues: \"We must either invest in renewable energy now or face catastrophic climate consequences. There is no middle ground.'' Which logical fallacy is most apparent in this reasoning?"} options={["Ad hominem", "False dichotomy (false dilemma)", "Straw man", "Slippery slope"]} correctAnswer={1} explanation={"A false dichotomy (or false dilemma) presents only two options as the only possibilities when in fact more alternatives exist. The editorial claims the only choices are investing in renewables now or facing catastrophe, ignoring possibilities such as gradual transition, investment in multiple energy strategies, carbon capture technology, or nuclear energy. This oversimplification weakens the argument by eliminating reasonable middle-ground positions.\""} diagnoses={["No character attack occurs -- the opponent is not the target; the options themselves are the problem.", null, "A straw man misrepresents an opposing view; here the claim rules out alternatives directly, without distorting anyone.", "Close cousin, but slippery slope chains escalating consequences -- the text instead asserts only two outcomes exist."]} difficulty="hard" />
 
-A. Personification
-B. Simile
-C. Alliteration
-D. Antithesis
+<PracticeProblem client:only="solid-js" question={"Which of the following is the strongest thesis statement for an argumentative essay about social media's impact on democracy?"} options={["Social media has many effects on democracy, both good and bad.", "While social media has facilitated political engagement and information sharing, its algorithms and echo chambers have fundamentally undermined informed democratic discourse by prioritising outrage over accuracy.", "Social media is bad for democracy and should be banned.", "Many people use social media to share political opinions."]} correctAnswer={1} explanation={"The strongest thesis is specific, arguable, and provides a clear position. Option B acknowledges a counterpoint ('While social media has facilitated...') while presenting a nuanced claim about its negative impact. It is specific (algorithms, echo chambers, outrage over accuracy) and debatable. Option A is vague and non-argumentative. Option C is extreme and lacks nuance. Option D states a fact rather than making an arguable claim.\""} diagnoses={["Too vague to argue: 'many effects, both good and bad' commits to no position a reader could contest.", null, "An unsupported extreme demand ('should be banned') is a position without a defensible reasoned stance.", "A plain statement of fact -- there is nothing contestable, so there is nothing to argue."]} difficulty="hard" />
 
-**Answer: B**
-- The sentence uses a simile ('cold as the workers' forgotten dreams') to compare the physical state of the factory's smokestacks to the emotional state of the workers' aspirations. The simile connects the industrial setting with human experience, creating a sense of loss and abandonment. The cold smokestacks metaphorically represent the failed promises of industrialisation, while 'forgotten dreams' evokes pathos by emphasising human suffering."
-*Difficulty: hard*
+<PracticeProblem client:only="solid-js" question={"According to the Toulmin model of argumentation, which element connects the evidence (data) to the claim?"} options={["Backing", "Qualifier", "Warrant", "Rebuttal"]} correctAnswer={2} explanation={"In the Toulmin model, the warrant is the logical bridge (often implicit) that connects the evidence (data) to the claim. It explains why the data supports the claim. For example, if the data is 'This vaccine has a 95% efficacy rate in clinical trials' and the claim is 'You should get this vaccine,' the warrant might be 'Vaccines with high efficacy rates in trials effectively prevent disease in the general population.' Backing supports the warrant, qualifiers limit the claim, and rebuttals address counterarguments.\""} diagnoses={["Backing supports the warrant itself; it never links data to claim.", "A qualifier limits a claim's scope ('usually', 'most') -- it connects nothing.", null, "A rebuttal concedes and answers counter-arguments; it is not the data-to-claim link."]} difficulty="hard" />
 
-**Q3. In a persuasive essay, an author cites statistics from a peer-reviewed study, shares a personal anecdote about her own experience, and quotes a well-known expert in the field. Which three types of rhetorical appeal is the author primarily using?**
+<PracticeProblem client:only="solid-js" question={"A debater argues: \"My opponent wants to abolish private property and give everyone the same house regardless of effort.'' The opponent actually argued for increased progressive taxation. Which logical fallacy has the debater committed?"} options={["Appeal to authority", "Straw man", "Circular reasoning", "Bandwagon"]} correctAnswer={1} explanation={"The debater has committed the straw man fallacy by misrepresenting the opponent's actual position (progressive taxation) as an extreme position that is easier to attack than the real argument (abolishing private property). A straw man is a distorted or oversimplified version of an argument that is easier to attack than the real argument. This fallacy weakens credibility because astute audiences recognise the misrepresentation.\""} diagnoses={["No authority is cited at all -- the appeal is not to who said something but to a distorted version of it.", null, "Circular reasoning presumes its conclusion; this debater instead distorts the opponent's actual proposal.", "Bandwagon appeals to popularity; nothing about numbers or fashion appears here."]} difficulty="hard" />
 
-A. Ethos, pathos, and logos
-B. Kairos, logos, and telos
-C. Pathos, pathos, and ethos
-D. Logos, logos, and ethos
+<PracticeProblem client:only="solid-js" question={"Which of the following best describes the purpose of a concession in an argumentative essay?"} options={["To undermine the opponent by showing their strongest argument is correct", "To acknowledge an opposing viewpoint and then refute it", "strengthening the writer's credibility and argument", "To agree with the opposing position completely", "To avoid addressing the main counterargument"]} correctAnswer={1} explanation={"A concession acknowledges a valid aspect of the opposing view before refuting it or qualifying it. This technique strengthens the argument by demonstrating that the writer has considered multiple perspectives (building ethos), addressing the strongest counterarguments before they can be raised by the reader, and creating a more nuanced and persuasive position. Effective concession and refutation show intellectual honesty and critical thinking.\""} diagnoses={["Concession does not undermine by agreeing -- it acknowledges merit, then rebuts with a stronger consideration.", null, "That describes ethos-building in general; concession's specific move is acknowledge-then-refute.", "Complete agreement abandons the writer's own argument -- concession acknowledges, it does not surrender.", "The opposite of the truth: concession exists precisely to face the strongest counterargument head-on."]} difficulty="hard" />
 
-**Answer: A**
-- The author uses all three classical rhetorical appeals: logos (appeal to logic) through citing statistical evidence from a peer-reviewed study, pathos (appeal to emotion) through sharing a personal anecdote that engages the reader's empathy, and ethos (appeal to credibility) through quoting a recognised expert. Effective persuasion often combines multiple appeals to strengthen the argument."
-*Difficulty: hard*
+<PracticeProblem client:only="solid-js" question={"When synthesising information from multiple sources in an essay, which approach best demonstrates independent thinking?"} options={["Summarising each source in a separate paragraph", "Using sources as evidence to support an original argument that goes beyond what any single source claims", "Quoting extensively from the most authoritative source", "Arranging sources in chronological order"]} correctAnswer={1} explanation={"Effective synthesis requires the writer to use sources as building blocks for an original argument, not merely to summarise them. The strongest synthesis essays develop a unique thesis informed by multiple sources but going beyond them -- connecting ideas, identifying patterns across sources, filling gaps, or drawing new conclusions. Summarising each source separately does not demonstrate synthesis; integrating evidence from multiple sources to support independent analysis does.\""} diagnoses={["Source-by-source summary is a book report; synthesis must organise sources around the writer's own idea.", null, "Extended quotation from one authority defers to it -- the opposite of independent thinking.", "Chronological arrangement is mechanical; no analytical stance emerges from ordering alone."]} difficulty="hard" />
 
-**Q4. An editorial argues: "We must either invest in renewable energy now or face catastrophic climate consequences. There is no middle ground.'' Which logical fallacy is most apparent in this reasoning?**
-
-A. Ad hominem
-B. False dichotomy (false dilemma)
-C. Straw man
-D. Slippery slope
-
-**Answer: B**
-- A false dichotomy (or false dilemma) presents only two options as the only possibilities when in fact more alternatives exist. The editorial claims the only choices are investing in renewables now or facing catastrophe, ignoring possibilities such as gradual transition, investment in multiple energy strategies, carbon capture technology, or nuclear energy. This oversimplification weakens the argument by eliminating reasonable middle-ground positions."
-*Difficulty: hard*
-
-**Q5. Which of the following is the strongest thesis statement for an argumentative essay about social media's impact on democracy?**
-
-A. Social media has many effects on democracy, both good and bad.
-B. While social media has facilitated political engagement and information sharing, its algorithms and echo chambers have fundamentally undermined informed democratic discourse by prioritising outrage over accuracy.
-C. Social media is bad for democracy and should be banned.
-D. Many people use social media to share political opinions.
-
-**Answer: B**
-- The strongest thesis is specific, arguable, and provides a clear position. Option B acknowledges a counterpoint ('While social media has facilitated...') while presenting a nuanced claim about its negative impact. It is specific (algorithms, echo chambers, outrage over accuracy) and debatable. Option A is vague and non-argumentative. Option C is extreme and lacks nuance. Option D states a fact rather than making an arguable claim."
-*Difficulty: hard*
-
-**Q6. According to the Toulmin model of argumentation, which element connects the evidence (data) to the claim?**
-
-A. Backing
-B. Qualifier
-C. Warrant
-D. Rebuttal
-
-**Answer: C**
-- In the Toulmin model, the warrant is the logical bridge (often implicit) that connects the evidence (data) to the claim. It explains why the data supports the claim. For example, if the data is 'This vaccine has a 95% efficacy rate in clinical trials' and the claim is 'You should get this vaccine,' the warrant might be 'Vaccines with high efficacy rates in trials effectively prevent disease in the general population.' Backing supports the warrant, qualifiers limit the claim, and rebuttals address counterarguments."
-*Difficulty: hard*
-
-**Q7. A debater argues: "My opponent wants to abolish private property and give everyone the same house regardless of effort.'' The opponent actually argued for increased progressive taxation. Which logical fallacy has the debater committed?**
-
-A. Appeal to authority
-B. Straw man
-C. Circular reasoning
-D. Bandwagon
-
-**Answer: B**
-- The debater has committed the straw man fallacy by misrepresenting the opponent's actual position (progressive taxation) as an extreme position that is easier to attack than the real argument (abolishing private property). A straw man is a distorted or oversimplified version of an argument that is easier to attack than the real argument. This fallacy weakens credibility because astute audiences recognise the misrepresentation."
-*Difficulty: hard*
-
-**Q8. Which of the following best describes the purpose of a concession in an argumentative essay?**
-
-A. To undermine the opponent by showing their strongest argument is correct
-B. "To acknowledge an opposing viewpoint and then refute it
-C. strengthening the writer's credibility and argument\
-D. To agree with the opposing position completely
-E. To avoid addressing the main counterargument
-
-**Answer: B**
-- A concession acknowledges a valid aspect of the opposing view before refuting it or qualifying it. This technique strengthens the argument by demonstrating that the writer has considered multiple perspectives (building ethos), addressing the strongest counterarguments before they can be raised by the reader, and creating a more nuanced and persuasive position. Effective concession and refutation show intellectual honesty and critical thinking."
-*Difficulty: hard*
-
-**Q9. When synthesising information from multiple sources in an essay, which approach best demonstrates independent thinking?**
-
-A. Summarising each source in a separate paragraph
-B. Using sources as evidence to support an original argument that goes beyond what any single source claims
-C. Quoting extensively from the most authoritative source
-D. Arranging sources in chronological order
-
-**Answer: B**
-- Effective synthesis requires the writer to use sources as building blocks for an original argument, not merely to summarise them. The strongest synthesis essays develop a unique thesis informed by multiple sources but going beyond them -- connecting ideas, identifying patterns across sources, filling gaps, or drawing new conclusions. Summarising each source separately does not demonstrate synthesis; integrating evidence from multiple sources to support independent analysis does."
-*Difficulty: hard*
-
-**Q10. In a close reading of a passage, an author's word choice of 'meticulous' rather than 'careful' most likely suggests:**
-
-A. The author is being ironic about the level of attention to detail
-B. The author wants to convey a higher degree of precision, thoroughness, or even obsessiveness than the more common word would suggest
-C. The author is writing for an audience unfamiliar with advanced vocabulary
-D. The two words are completely interchangeable with no difference in connotation
-
-**Answer: B**
-- 'Meticulous' carries a stronger connotation than 'careful,' suggesting extreme precision, thoroughness, and attention to fine detail. It can imply almost excessive or fastidious attention to detail, depending on context. The choice of 'meticulous' over the more neutral 'careful' reveals the author's desire to emphasise the intensity or thoroughness of the action, and close reading should explore why this specific word was chosen and what effect it creates."
-*Difficulty: hard*
+<PracticeProblem client:only="solid-js" question={"In a close reading of a passage, an author's word choice of 'meticulous' rather than 'careful' most likely suggests:"} options={["The author is being ironic about the level of attention to detail", "The author wants to convey a higher degree of precision, thoroughness, or even obsessiveness than the more common word would suggest", "The author is writing for an audience unfamiliar with advanced vocabulary", "The two words are completely interchangeable with no difference in connotation"]} correctAnswer={1} explanation={"'Meticulous' carries a stronger connotation than 'careful,' suggesting extreme precision, thoroughness, and attention to fine detail. It can imply almost excessive or fastidious attention to detail, depending on context. The choice of 'meticulous' over the more neutral 'careful' reveals the author's desire to emphasise the intensity or thoroughness of the action, and close reading should explore why this specific word was chosen and what effect it creates.\""} diagnoses={["Nothing in the passage signals irony -- 'meticulous' is selected for its precision, not for mockery.", null, "Diction serves connotation regardless of the reader's vocabulary level; simplification is not the effect.", "The words overlap in denotation but differ in connotation -- exacting thoroughness is exactly the point."]} difficulty="hard" />
 
 ---
 
@@ -39445,116 +39354,27 @@ The AP Statistics exam consists of two sections:
 ## Practice Statistics
 URL: https://ap.wyattau.com/statistics/practice-statistics/
 
-import PracticeProblem from "@components/PracticeProblem"
+import PracticeProblem from "@components/PracticeProblem";
 
-**Q1. A dataset has a mean of 50 and a standard deviation of 5. According to the empirical rule (68-95-99.7), approximately what percentage of the data falls between 45 and 55?**
+<PracticeProblem client:only="solid-js" question={"A dataset has a mean of 50 and a standard deviation of 5. According to the empirical rule (68-95-99.7), approximately what percentage of the data falls between 45 and 55?"} options={["95%", "99.7%", "68%", "50%"]} correctAnswer={2} explanation={"The empirical rule states that for approximately normal distributions, approximately 68% of the data falls within one standard deviation of the mean. Since 45 and 55 are each one standard deviation (5) from the mean (50), approximately 68% of the data falls in this range. The range 40-60 covers two standard deviations (approximately 95%), and 35-65 covers three (approximately 99.7%).\""} diagnoses={["95% is the two-sigma band: one standard deviation either side of the mean captures 68% under the empirical rule.", "99.7% is the three-sigma band -- the question asks for ONE standard deviation.", null, "50% would be the band within roughly 0.674 sigma (the interquartile range), not one sigma."]} difficulty="hard" />
 
-A. 95%
-B. 99.7%
-C. 68%
-D. 50%
+<PracticeProblem client:only="solid-js" question={"A fair six-sided die is rolled three times. What is the probability of getting at least one 6?"} options={["1/6", "1/2", "91/216", "125/216"]} correctAnswer={2} explanation={"This is best solved using the complement rule. The probability of NOT getting a 6 on one roll is 5/6. The probability of not getting a 6 in three independent rolls is (5/6)^3 = 125/216. Therefore, the probability of getting at least one 6 is 1 - 125/216 = 91/216. The complement approach is much simpler than calculating P(exactly one 6) + P(exactly two 6s) + P(exactly three 6s).\""} diagnoses={["1/6 is the chance of a six on ONE roll -- three rolls give three independent chances.", "1/2 treats 'at least one six' as an even bet; compute the complement instead.", null, "125/216 = (5/6)^3 is the probability of NO sixes -- 'at least one' is its complement."]} difficulty="hard" />
 
-**Answer: C**
-- The empirical rule states that for approximately normal distributions, approximately 68% of the data falls within one standard deviation of the mean. Since 45 and 55 are each one standard deviation (5) from the mean (50), approximately 68% of the data falls in this range. The range 40-60 covers two standard deviations (approximately 95%), and 35-65 covers three (approximately 99.7%)."
-*Difficulty: hard*
+<PracticeProblem client:only="solid-js" question={"Two events A and B are such that P(A) = 0.4, P(B) = 0.5, and P(A and B) = 0.2. Are A and B independent?"} options={["Yes, because P(A and B) = P(A) x P(B)", "No, because P(A and B) does not equal P(A) x P(B)", "Yes, because P(A) + P(B) = P(A or B)", "Cannot be determined from the given information"]} correctAnswer={0} explanation={"Two events are independent if and only if P(A and B) = P(A) x P(B). Here, P(A) x P(B) = 0.4 x 0.5 = 0.2, which equals P(A and B) = 0.2. Since the condition is satisfied, A and B are independent. Note that independence is different from mutual exclusivity -- mutually exclusive events cannot be independent (unless one event has probability zero).\""} diagnoses={[null, "The product rule check passes: 0.4 x 0.5 = 0.2 = P(A and B), so 'does not equal' misreads the arithmetic.", "P(A) + P(B) = 0.9 concerns the UNION and only when events are disjoint -- independence is defined by the product rule.", "Three numbers fully determine the test: compute P(A) x P(B) and compare -- nothing more is needed."]} difficulty="hard" />
 
-**Q2. A fair six-sided die is rolled three times. What is the probability of getting at least one 6?**
+<PracticeProblem client:only="solid-js" question={"A 95% confidence interval for a population mean is calculated as (12.3, 18.7). Which of the following is the correct interpretation of this interval?"} options={["There is a 95% probability that the population mean is between 12.3 and 18.7", "We are 95% confident that the true population mean is between 12.3 and 18.7", "95% of the data falls between 12.3 and 18.7", "If we repeated the sampling many times, 95% of the sample means would fall between 12.3 and 18.7"]} correctAnswer={1} explanation={"The correct interpretation is: \"We are 95% confident that the true population mean is between 12.3 and 18.7.'' This means that if we were to take many random samples and construct 95% confidence intervals from each, approximately 95% of those intervals would contain the true population mean. The population mean is a fixed (unknown) value, not a random variable, so we do not say there is a probability that it falls in the interval."} diagnoses={["The confidence LEVEL describes the procedure across repeated samples, not the probability this particular interval captured mu.", null, "That describes the DISTRIBUTION of individual data values, not a confidence interval for the mean.", "That is the correct idea for SAMPLE MEANS across resamples -- but the interval given bounds mu, not x-bar."]} difficulty="hard" />
 
-A. 1/6
-B. 1/2
-C. 91/216
-D. 125/216
+<PracticeProblem client:only="solid-js" question={"In a hypothesis test with H0: mu = 100 and Ha: mu > 100, a researcher obtains a p-value of 0.03. Using a significance level of alpha = 0.05, what conclusion should be drawn?"} options={["Fail to reject H0; there is insufficient evidence that mu > 100", "Reject H0; there is sufficient evidence that mu > 100", "Accept H0; mu = 100", "Reject H0; mu is significantly less than 100"]} correctAnswer={1} explanation={"Since the p-value (0.03) is less than the significance level (alpha = 0.05) we reject the null hypothesis. This means there is sufficient evidence at the 0.05 significance level to conclude that the population mean mu is greater than 100. Note: we never 'accept' the null hypothesis; we either reject it or fail to reject it. The conclusion must be stated in context referring to the alternative hypothesis direction."} diagnoses={["p = 0.03 < alpha = 0.05: the evidence crosses the threshold, so 'fail to reject' misreads the comparison.", null, "We never 'accept' H0 -- the correct conclusion rejects H0 in favour of the alternative.", "Ha is mu > 100, so the alternative direction is GREATER, not less."]} difficulty="hard" />
 
-**Answer: C**
-- This is best solved using the complement rule. The probability of NOT getting a 6 on one roll is 5/6. The probability of not getting a 6 in three independent rolls is (5/6)^3 = 125/216. Therefore, the probability of getting at least one 6 is 1 - 125/216 = 91/216. The complement approach is much simpler than calculating P(exactly one 6) + P(exactly two 6s) + P(exactly three 6s)."
-*Difficulty: hard*
+<PracticeProblem client:only="solid-js" question={"A researcher wants to reduce the margin of error in a confidence interval for a population proportion. Which change would accomplish this?"} options={["Decreasing the confidence level from 95% to 90%", "Increasing the sample size", "Both A and B would reduce the margin of error", "Neither A nor B would reduce the margin of error"]} correctAnswer={2} explanation={"Both decreasing the confidence level and increasing the sample size reduce the margin of error. The margin of error for a proportion is z*(sqrt(p-hat(1-p-hat)/n)), where z* is the critical value. Decreasing the confidence level reduces z* (e.g., from 1.96 to 1.645), and increasing n reduces the fraction under the square root. Both changes produce a narrower interval. The trade-off is that a lower confidence level means less certainty that the interval captures the true parameter.\""} diagnoses={["Lower confidence alone narrows the interval -- true, but it is only half the answer here.", "Bigger samples shrink the margin -- true, but again only half: both A and B work.", null, "Both listed changes DO reduce the margin, so 'neither' contradicts the mechanics."]} difficulty="hard" />
 
-**Q3. Two events A and B are such that P(A) = 0.4, P(B) = 0.5, and P(A and B) = 0.2. Are A and B independent?**
+<PracticeProblem client:only="solid-js" question={"A chi-square goodness-of-fit test is conducted with 5 categories. The calculated chi-square test statistic is 9.488. What is the approximate p-value?"} options={["p-value > 0.10", "0.05 < p-value < 0.10", "p-value < 0.01", "p-value = 0.05 exactly"]} correctAnswer={1} explanation={"For a chi-square goodness-of-fit test with k = 5 categories, degrees of freedom = k - 1 = 4. From the chi-square distribution table: the critical value for df = 4 at alpha = 0.05 is 9.488, and at alpha = 0.10 is 7.779. Since the test statistic (9.488) equals the critical value at 0.05 and exceeds the critical value at 0.10, the p-value is approximately 0.05. More precisely, p is between 0.05 and 0.10 (the test statistic falls between the critical values for these two significance levels).\""} diagnoses={["With df = 4, chi-square 9.488 sits between the 0.05 and 0.10 critical values -- p exceeds 0.10 is wrong.", null, "A p-value below 0.01 needs chi-square far above 13-ish at df = 4; 9.488 does not reach it.", "p-values are continuous -- an exact equality like 0.05 is essentially never right."]} difficulty="hard" />
 
-A. Yes, because P(A and B) = P(A) x P(B)
-B. No, because P(A and B) does not equal P(A) x P(B)
-C. Yes, because P(A) + P(B) = P(A or B)
-D. Cannot be determined from the given information
+<PracticeProblem client:only="solid-js" question={"A Type I error occurs when a researcher:"} options={["Fails to reject a false null hypothesis", "Rejects a true null hypothesis", "Fails to reject a true null hypothesis", "Rejects a false null hypothesis"]} correctAnswer={1} explanation={"A Type I error (false positive) occurs when the null hypothesis is true but is rejected by the test. The probability of a Type I error is equal to the significance level alpha. A Type II error (false negative) occurs when the null hypothesis is false but the test fails to reject it. The power of a test is 1 - P(Type II error), representing the probability of correctly rejecting a false null hypothesis.\""} diagnoses={["That is a Type II error -- failing to catch a false null.", null, "Failing to reject a TRUE null is the correct decision, not an error.", "Rejecting a false null is the correct decision -- the system working as intended."]} difficulty="hard" />
 
-**Answer: A**
-- Two events are independent if and only if P(A and B) = P(A) x P(B). Here, P(A) x P(B) = 0.4 x 0.5 = 0.2, which equals P(A and B) = 0.2. Since the condition is satisfied, A and B are independent. Note that independence is different from mutual exclusivity -- mutually exclusive events cannot be independent (unless one event has probability zero)."
-*Difficulty: hard*
+<PracticeProblem client:only="solid-js" question={"A least-squares regression line has the equation y-hat = 3.2 + 1.5x. If x increases by 2 units, by how much does the predicted value of y change?"} options={["Increase by 3.0 units", "Increase by 1.5 units", "Increase by 6.2 units", "Cannot be determined without the data"]} correctAnswer={0} explanation={"The slope of the regression line (1.5) represents the change in the predicted value of y for each one-unit increase in x. If x increases by 2 units, the predicted y increases by 2 x 1.5 = 3.0 units. The y-intercept (3.2) is the predicted y when x = 0 and does not affect how y changes with x.\""} diagnoses={[null, "The slope is 1.5 per unit of x; a 2-unit rise moves y-hat by 2 x 1.5, not 1.5.", "6.2 confuses the intercept's role: 3.2 is the x = 0 baseline -- changes in y-hat come only from the slope.", "The slope alone answers this -- no data needed: change in y-hat = slope x change in x."]} difficulty="medium" />
 
-**Q4. A 95% confidence interval for a population mean is calculated as (12.3, 18.7). Which of the following is the correct interpretation of this interval?**
-
-A. There is a 95% probability that the population mean is between 12.3 and 18.7
-B. We are 95% confident that the true population mean is between 12.3 and 18.7
-C. 95% of the data falls between 12.3 and 18.7
-D. If we repeated the sampling many times, 95% of the sample means would fall between 12.3 and 18.7
-
-**Answer: B**
-- The correct interpretation is: "We are 95% confident that the true population mean is between 12.3 and 18.7.'' This means that if we were to take many random samples and construct 95% confidence intervals from each, approximately 95% of those intervals would contain the true population mean. The population mean is a fixed (unknown) value, not a random variable, so we do not say there is a probability that it falls in the interval.
-*Difficulty: hard*
-
-**Q5. In a hypothesis test with H0: mu = 100 and Ha: mu > 100, a researcher obtains a p-value of 0.03. Using a significance level of alpha = 0.05, what conclusion should be drawn?**
-
-A. "Fail to reject H0; there is insufficient evidence that mu > 100
-B. Reject H0; there is sufficient evidence that mu > 100
-C. Accept H0; mu = 100
-D. Reject H0; mu is significantly less than 100',
-
-**Answer: B**
-"} correctAnswer={1} explanation={"Since the p-value (0.03) is less than the significance level (alpha = 0.05), we reject the null hypothesis. This means there is sufficient evidence at the 0.05 significance level to conclude that the population mean mu is greater than 100. Note: we never 'accept' the null hypothesis; we either reject it or fail to reject it. The conclusion must be stated in context, referring to the alternative hypothesis direction.\""} difficulty="hard" />
-
-**Q6. A researcher wants to reduce the margin of error in a confidence interval for a population proportion. Which change would accomplish this?**
-
-A. Decreasing the confidence level from 95% to 90%
-B. Increasing the sample size
-C. Both A and B would reduce the margin of error
-D. Neither A nor B would reduce the margin of error
-
-**Answer: C**
-- Both decreasing the confidence level and increasing the sample size reduce the margin of error. The margin of error for a proportion is z*(sqrt(p-hat(1-p-hat)/n)), where z* is the critical value. Decreasing the confidence level reduces z* (e.g., from 1.96 to 1.645), and increasing n reduces the fraction under the square root. Both changes produce a narrower interval. The trade-off is that a lower confidence level means less certainty that the interval captures the true parameter."
-*Difficulty: hard*
-
-**Q7. A chi-square goodness-of-fit test is conducted with 5 categories. The calculated chi-square test statistic is 9.488. What is the approximate p-value?**
-
-A. p-value > 0.10
-B. 0.05 < p-value < 0.10
-C. p-value < 0.01
-D. p-value = 0.05 exactly
-
-**Answer: B**
-- For a chi-square goodness-of-fit test with k = 5 categories, degrees of freedom = k - 1 = 4. From the chi-square distribution table: the critical value for df = 4 at alpha = 0.05 is 9.488, and at alpha = 0.10 is 7.779. Since the test statistic (9.488) equals the critical value at 0.05 and exceeds the critical value at 0.10, the p-value is approximately 0.05. More precisely, p is between 0.05 and 0.10 (the test statistic falls between the critical values for these two significance levels)."
-*Difficulty: hard*
-
-**Q8. A Type I error occurs when a researcher:**
-
-A. Fails to reject a false null hypothesis
-B. Rejects a true null hypothesis
-C. Fails to reject a true null hypothesis
-D. Rejects a false null hypothesis
-
-**Answer: B**
-- A Type I error (false positive) occurs when the null hypothesis is true but is rejected by the test. The probability of a Type I error is equal to the significance level alpha. A Type II error (false negative) occurs when the null hypothesis is false but the test fails to reject it. The power of a test is 1 - P(Type II error), representing the probability of correctly rejecting a false null hypothesis."
-*Difficulty: hard*
-
-**Q9. A least-squares regression line has the equation y-hat = 3.2 + 1.5x. If x increases by 2 units, by how much does the predicted value of y change?**
-
-A. Increase by 3.0 units
-B. Increase by 1.5 units
-C. Increase by 6.2 units
-D. Cannot be determined without the data
-
-**Answer: A**
-- The slope of the regression line (1.5) represents the change in the predicted value of y for each one-unit increase in x. If x increases by 2 units, the predicted y increases by 2 x 1.5 = 3.0 units. The y-intercept (3.2) is the predicted y when x = 0 and does not affect how y changes with x."
-*Difficulty: medium*
-
-**Q10. In a regression analysis, the coefficient of determination r-squared = 0.81. Which of the following is the correct interpretation?**
-
-A. The correlation between x and y is 0.81
-B. 81% of the data points fall on the regression line
-C. 81% of the variation in y is accounted for by the linear relationship with x
-D. The slope of the regression line is 0.81
-
-**Answer: C**
-- The coefficient of determination (r-squared) represents the proportion of the total variation in the response variable y that is explained by the linear relationship with the explanatory variable x. An r-squared of 0.81 means that 81% of the variation in y is accounted for by its linear relationship with x, and the remaining 19% is due to other factors or random variation. The correlation r would be sqrt(0.81) = 0.9 (or -0.9), not 0.81."
-*Difficulty: hard*
+<PracticeProblem client:only="solid-js" question={"In a regression analysis, the coefficient of determination r-squared = 0.81. Which of the following is the correct interpretation?"} options={["The correlation between x and y is 0.81", "81% of the data points fall on the regression line", "81% of the variation in y is accounted for by the linear relationship with x", "The slope of the regression line is 0.81"]} correctAnswer={2} explanation={"The coefficient of determination (r-squared) represents the proportion of the total variation in the response variable y that is explained by the linear relationship with the explanatory variable x. An r-squared of 0.81 means that 81% of the variation in y is accounted for by its linear relationship with x, and the remaining 19% is due to other factors or random variation. The correlation r would be sqrt(0.81) = 0.9 (or -0.9), not 0.81.\""} diagnoses={["r = 0.81 would give r-squared = 0.656; correlation and determination are different quantities.", "r-squared is about explained VARIATION, not about points sitting exactly on the line.", null, "The slope is a separate parameter -- r-squared says nothing about its value."]} difficulty="hard" />
 
 ---
 
@@ -39768,7 +39588,7 @@ Probability is the **mathematics of uncertainty**, it quantifies how likely even
 - Confusing disjoint with independent
 - Forgetting to check the 10% condition for the binomial approximation
 - Misapplying the central limit theorem with small sample sizes
-$
+
 - Confusing the mean of a random variable with its most probable value
 
 ## Cross-References
