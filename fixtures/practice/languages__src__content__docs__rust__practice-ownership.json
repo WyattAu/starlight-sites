@@ -167,6 +167,60 @@
       "correctAnswer": 0,
       "explanation": "if let is a pattern match that handles only one variant. If option_value is Some(x), x is bound to the inner value and the block executes. If it is Nothing, the block is skipped. It is a concise alternative to a full match statement.",
       "difficulty": "medium"
+    },
+    {
+      "question": "When should you use `Arc<T>` instead of `Rc<T>`?",
+      "options": [
+        "When you need to share data across multiple threads",
+        "When you need mutable access to shared data",
+        "When you want to avoid heap allocation",
+        "When the data is very small"
+      ],
+      "correctAnswer": 0,
+      "explanation": "`Arc<T>` (Atomic Reference Counted) is the thread-safe version of `Rc<T>`. It uses atomic operations for reference counting, making it safe to share across threads. Use `Arc` when data needs to be accessed from multiple threads. For interior mutability with `Arc`, combine with `Mutex<T>` or `RwLock<T>`.",
+      "difficulty": "medium",
+      "diagnoses": [
+        null,
+        "Mutability needs `RefCell`/`Mutex` combined with the pointer -- `Arc` alone is shared read-only ownership.",
+        "Both allocate on the heap; the difference is the reference counter's atomicity, not allocation.",
+        "Size of the data is irrelevant -- the choice is single-threaded `Rc` versus cross-thread `Arc`."
+      ]
+    },
+    {
+      "question": "What is the size of a `Box<dyn Display>` compared to a `Box<i32>`?",
+      "options": [
+        "`Box<dyn Display>` is larger (fat pointer with vtable); `Box<i32>` is a single pointer",
+        "They are the same size",
+        "`Box<dyn Display>` is smaller",
+        "`dyn Display` is unsized, so `Box` cannot hold it"
+      ],
+      "correctAnswer": 0,
+      "explanation": "`Box<dyn Display>` is a fat pointer: it holds both a data pointer and a vtable pointer (2 `usize`). `Box<i32>` is a thin pointer to a single `i32` on the heap (1 `usize`). The fat pointer enables dynamic dispatch at runtime.",
+      "difficulty": "medium",
+      "diagnoses": [
+        null,
+        "The trait object's pointer is fat (data + vtable), so the two are NOT the same size.",
+        "The fat pointer is LARGER: two machine words against one.",
+        "`Box` holds any sized allocation behind a pointer -- `dyn Display` behind `Box` is exactly the trait-object pattern."
+      ]
+    },
+    {
+      "question": "What does `RefCell<T>` provide that `Box<T>` does not?",
+      "options": [
+        "Interior mutability with runtime borrow checking",
+        "Compile-time borrow checking",
+        "Thread-safe shared ownership",
+        "Automatic garbage collection"
+      ],
+      "correctAnswer": 0,
+      "explanation": "`RefCell<T>` provides interior mutability: you can modify the inner value even through an immutable reference. It enforces borrow rules at runtime (panics if violated) rather than compile time. `Box<T>` enforces exclusive ownership with no interior mutability.",
+      "difficulty": "medium",
+      "diagnoses": [
+        null,
+        "Compile-time checking is `Box`'s own strength -- `RefCell` moves the borrow check to RUNTIME.",
+        "Thread-safe sharing is `Arc` + `Mutex` territory -- `RefCell` is single-threaded only.",
+        "Rust has no garbage collector -- `RefCell` tracks borrows at runtime, not memory."
+      ]
     }
   ],
   "client": "solid-js"
