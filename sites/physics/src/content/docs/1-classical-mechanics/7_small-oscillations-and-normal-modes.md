@@ -234,12 +234,9 @@ Normal modes are like the natural hum of a system. When you pluck a guitar strin
 8. (H) Name the historical observation that motivated coupled
    oscillator theory, and its year.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

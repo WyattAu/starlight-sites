@@ -164,12 +164,9 @@ discipline's single object of worship.
    radiation field's partition function, and what F6's engines
    compute with $F = -kT\ln Z$.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

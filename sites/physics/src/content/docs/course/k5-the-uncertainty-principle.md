@@ -179,12 +179,9 @@ microseconds to $10^{10}$ years across neighbours.
    E5's Fourier pair, what Bell's experiments said about hidden
    variables, and why entanglement carries no signal (J4's cone).
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

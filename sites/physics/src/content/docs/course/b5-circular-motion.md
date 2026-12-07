@@ -170,12 +170,9 @@ questions.
    Decide what that makes fictitious forces and gravity share, and
    name the theory that grew from taking it seriously.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

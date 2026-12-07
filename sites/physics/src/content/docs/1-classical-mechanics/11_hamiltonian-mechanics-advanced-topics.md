@@ -282,12 +282,9 @@ Hamiltonian mechanics reformulates Newton's laws in terms of energy rather than 
 1. (E) Define a canonical transformation, and what it preserves.
 2. (E) A change of phase-space coordinates preserving Hamilton's equations' form; it preserves the symplectic structure and phase-space volume (Liouville).
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

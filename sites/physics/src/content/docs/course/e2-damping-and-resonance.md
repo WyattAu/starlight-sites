@@ -192,12 +192,9 @@ depends on whether you are storing energy or destroying it.
    resonance of two wells of different curvature at equal damping, and
    which well rings longer.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

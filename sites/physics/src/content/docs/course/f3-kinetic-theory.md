@@ -200,12 +200,9 @@ called statistical rather than mechanical.
    than measuring it. Decide what the derivation's probabilistic
    input was, and what a low-Q gas of collisions does to sound.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

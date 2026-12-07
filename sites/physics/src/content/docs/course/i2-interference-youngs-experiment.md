@@ -175,12 +175,9 @@ rhetoric.
    or intensities), and why the dark fringe's missing energy
    appears in the bright ones, the optical twin of C1's redistribution.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

@@ -183,12 +183,9 @@ carriers merely wiggle.
    circular motion conserves kinetic energy the way the skater's
    spin did.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

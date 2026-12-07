@@ -170,12 +170,9 @@ postulate is the velocity law's fixed point.
    opening, and what the cone does to J1's "elsewhere" versus D1's
    gravity reach (which extends without limit).
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

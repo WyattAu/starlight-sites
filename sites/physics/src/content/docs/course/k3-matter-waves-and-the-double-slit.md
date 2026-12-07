@@ -173,12 +173,9 @@ anyone noticed the finer structure.
    (light's momentum versus matter's wavelength), and which E5
    machinery the electron's interference runs on.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

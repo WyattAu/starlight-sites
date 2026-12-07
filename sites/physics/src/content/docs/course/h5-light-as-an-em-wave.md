@@ -167,12 +167,9 @@ of matter's timescales the wave's frequency matches.
    $\varepsilon_0$ and $\mu_0$, and what a radio wave and a green
    photon share that a sound wave and a water wave do not.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

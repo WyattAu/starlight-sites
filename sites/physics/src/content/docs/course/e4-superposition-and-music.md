@@ -188,12 +188,9 @@ instruments from the same ladders Helmholtz measured.
    language, why the note jumps, and what the player's breath pressure
    does to the ladder.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

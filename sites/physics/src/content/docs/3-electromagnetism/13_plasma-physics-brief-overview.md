@@ -129,12 +129,9 @@ A plasma is not directly an ionised gas; it is a gas where charged particles int
 7. (M) Decide the quasi-neutral condition: state what must hold between $\lambda_D$, the system size $L$, and the particle count in a Debye sphere for shielding to work, and classify the failure cases.
 8. (H) Synthesise: shielding, plasma frequency, and Chapter 5's $n^2$ criterion are one story. Decide how the three combine to explain a metal's mirror shine, and name the plasmas where the same physics runs at $10^8\,\text{K}$.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

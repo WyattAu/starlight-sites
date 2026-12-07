@@ -176,12 +176,9 @@ neither story is more real. This is the shape of every relativity
    and the rotation of a vector share, and why the twin's bent
    worldline echoes the skater's bent arms.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

@@ -181,12 +181,9 @@ cleanest definition of "they stuck together."
    the third law, and decide what happens to the law if the third law
    were violated for a pair of particles.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

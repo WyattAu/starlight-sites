@@ -154,12 +154,9 @@ becoming the confirmation when the arithmetic refuses to flatter.
    what Einstein quantized, and what interference behaviour survives
    the packets untouched.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

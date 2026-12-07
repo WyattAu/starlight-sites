@@ -170,12 +170,9 @@ point stands still.
    rim carries most of it. Decide, by $I = \sum mr^2$ and $K = L^2
    /2I$, why rim-heavy flywheels are the storage champions.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

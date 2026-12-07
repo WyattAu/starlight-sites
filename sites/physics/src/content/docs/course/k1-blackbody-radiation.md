@@ -173,12 +173,9 @@ beginning.
    owes to H5's wave picture, and why incandescent bulbs (peak
    infrared) waste their watts.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

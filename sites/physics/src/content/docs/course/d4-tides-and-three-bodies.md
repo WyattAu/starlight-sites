@@ -205,12 +205,9 @@ volcanically active (Io) and why the Moon's own face is frozen.
    it does not, and why the Moon's locked face is a consequence of
    angular momentum bookkeeping rather than a coincidence.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

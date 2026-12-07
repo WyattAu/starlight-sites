@@ -205,12 +205,9 @@ the grammar, experiment fixes the content.
    failure was in type language, and what Chapter A3 will add to every
    number a type system can carry.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

@@ -215,12 +215,9 @@ TE$_{101}$ at 9.01 GHz is closest to 10 GHz. Fine-tuning the dimensions or inser
 7. (M) A cubic cavity has $a = b = d = 4\,\text{cm}$. Compute the lowest TE101 resonance via $f = (c/2)\sqrt{(m/a)^2 + (n/b)^2 + (p/d)^2}$, then decide the scale factor needed to move it to 2.45 GHz.
 8. (H) Decide the engineering synthesis: why did the cavity magnetron decide the radar war, in terms of $Q$, power density, and the cavity concept itself, and what modern machine inherits the same role?
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

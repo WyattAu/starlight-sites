@@ -195,12 +195,9 @@ the delivery curve, not the joule count.
    capacitor's stored energy a *field* quantity like F3's
    distributed molecular energy rather than a surface pile.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

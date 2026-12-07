@@ -169,12 +169,9 @@ charge" caveat vanishes in the potential language.
    relation to C3's potential energy diagrams, and what the
    $E = -dV/dx$ rule shares with the force-slope rule.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

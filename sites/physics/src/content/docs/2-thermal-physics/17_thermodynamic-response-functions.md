@@ -410,12 +410,9 @@ Thermodynamic response functions measure how a system reacts to small changes in
 7. (H) What is the triple-product rule and its sign?
 8. (H) Use the worked example to give $C_P/C_V$ for a monatomic and a diatomic gas at room temperature.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

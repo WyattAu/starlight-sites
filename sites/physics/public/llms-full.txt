@@ -473,12 +473,9 @@ Classical field theory extends mechanics from particles to continuous media. A f
 1. (E) Define the Lagrangian density and write it for the Klein-Gordon field.
 2. (E) L = (1/2)(phi-dot)^2 - (1/2)(grad phi)^2 - (1/2) m^2 phi^2; the relativistic wave's kinetic and mass terms.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -1638,12 +1635,9 @@ Hamiltonian mechanics reformulates Newton's laws in terms of energy rather than 
 1. (E) Define a canonical transformation, and what it preserves.
 2. (E) A change of phase-space coordinates preserving Hamilton's equations' form; it preserves the symplectic structure and phase-space volume (Liouville).
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -2970,12 +2964,9 @@ The action-reaction pair in Newton's third law always acts on different objects.
 8. (H) In an elastic collision between identical masses where one
    starts at rest, prove the final velocities are perpendicular.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -3674,12 +3665,9 @@ Nonlinear dynamics reveals that deterministic systems can produce unpredictable 
 1. (E) Define the logistic map and its chaos parameter range.
 2. (E) x_{n+1} = r x_n (1 - x_n); chaotic for r above approximately 3.5699, with period-doubling cascades on the way.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -4877,12 +4865,9 @@ The parallel axis theorem for the inertia tensor is $I_{jk}' = I_{jk}^{(\mathrm{
 8. (H) State the gyroscopic precession rate for a spinning top, and
    name the mass, length, and spin quantities it is built from.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -5467,12 +5452,9 @@ Normal modes are like the natural hum of a system. When you pluck a guitar strin
 8. (H) Name the historical observation that motivated coupled
    oscillator theory, and its year.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -5850,12 +5832,9 @@ ergodic; common in statistical mechanics reasoning; is unjustified.
 1. (E) Define the symplectic two-form on phase space, and its coordinate expression.
 2. (E) omega((delta q1, delta p1), (delta q2, delta p2)) = delta q1 delta p2 - delta p1 delta q2: the signed sum of conjugate-parallelogram areas.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -11384,12 +11363,9 @@ The Ising model is the simplest system showing how local interactions create glo
 7. (H) At $h = 0$ the eigenvalue ratio is $\lambda_-/\lambda_+ = \tanh(\beta J)$. Compute the relative error made by dropping $\lambda_-^N$ at $K = 1$, $N = 100$, and then show where in temperature the 1D transition was hiding all along.
 8. (H) Linearise the self-consistency with a small field, $m = \tanh[\beta(zJm + h)]$, to derive the mean-field susceptibility above $T_c$. Then check the scaling relation $2\beta + \gamma = 2$ for both the mean-field exponents and Onsager's exact pair $\beta = 1/8$, $\gamma = 7/4$. What does the relation fix, and what does it leave open?
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -12169,12 +12145,9 @@ Thermodynamic response functions measure how a system reacts to small changes in
 7. (H) What is the triple-product rule and its sign?
 8. (H) Use the worked example to give $C_P/C_V$ for a monatomic and a diatomic gas at room temperature.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -16132,12 +16105,9 @@ dipole ($D = 1.5$).
 7. (M) Two capacitor plates hold field $E$ between them and nothing outside. Use Maxwell's stress to compute the force per area on a plate, and decide which picture, tension along field lines or energy density, gives the number.
 8. (H) Synthesise: momentum conservation $\partial_\mu T^{\mu\nu} = -f^\nu$ means emitting light recoils the emitter. Decide the sail comparison (reflective sail versus absorbing), and name the chapter where this reappears as radiation reaction.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -16424,12 +16394,9 @@ Faraday's law $\nabla \times \mathbf{E} = -\partial\mathbf{B}/\partial t$ applie
 7. (M) A copper pendulum swings between magnet poles and stops dead; a slotted copper pendulum of identical size swings freely. Decide why the slots kill the braking.
 8. (H) Take the curl of Faraday's law, substitute the Ampere-Maxwell law, and show that induction plus displacement current is exactly a wave equation: identify the mechanism that carries light.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -16846,12 +16813,9 @@ The Poynting vector $\mathbf{S} = \mathbf{E} \times \mathbf{B}/\mu_0$ gives the 
 7. (M) Compute copper's skin depth ($\sigma = 5.96 \times 10^7$) at 50 Hz and at 1 GHz via $\delta = \sqrt{2/\mu_0 \sigma \omega}$, and decide why power lines are thick aluminium while RF interconnects only need surface plating.
 8. (H) In a hollow waveguide, measurements show $v_p = \omega/k > c$ while $v_g = d\omega/dk < c$. Decide whether relativity is violated, which velocity carries information, and why the waveguide's dispersion makes this possible at all.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -17027,8 +16991,6 @@ $$
 
 Pin $V$ (Dirichlet) on the closed boundary: if $V_1$ and $V_2$ both solved it, $U = V_1 - V_2$ is harmonic with $U = 0$ on the boundary. Green's first identity gives $\int |\nabla U|^2 dV = \oint U (\partial U/\partial n) dA = 0$, so $\nabla U = 0$ everywhere: $U$ is constant, and zero on the boundary makes it zero. Uniqueness is the licence: the image solution satisfies the same boundary data, so it is the truth.
 
-
-
 ### 2.7 The Uniqueness Theorem
 
 **Theorem 2.3 (Uniqueness for Dirichlet conditions).** The solution to Poisson's equation
@@ -17070,8 +17032,6 @@ $\nabla U = \mathbf{0}$ So $U$ is constant. $\blacksquare$
 <div class="wn-spoiler-body">
 
 An image $-q$ at the mirror point $z = -d$: on the plane every point is equidistant from the pair, so the two potentials cancel identically. Integrating the induced $\sigma$ over the plane gives $-q$: the conductor's electrons have rearranged to hide the charge's flux, and the attraction the charge feels is exactly the Coulomb force toward the image, $F = -q^2 \hat{\mathbf{z}}/(4\pi\varepsilon_0 (2d)^2)$.
-
-
 
 </div>
 </details>
@@ -17303,11 +17263,6 @@ The normal component of $\mathbf{E}$ is discontinuous across a surface charge de
 6. (H) Prove the Dirichlet uniqueness theorem in three lines with Green's first identity: assume two solutions, form $U = V_1 - V_2$, and conclude $U \equiv 0$.
 7. (M) At a dielectric interface with no free surface charge, derive the condition on $\mathbf{D}$'s normal component and on $\mathbf{E}$'s tangential component, and identify which bound quantity breaks the continuity of $\mathbf{E}_n$.
 8. (H) A neutral atom has dipole moment $p = 10^{-30}\,\text{C}\cdot\text{m}$. Show that its far-field potential leads with the $1/r^3$ dipole term rather than $1/r^2$, and compute $E$ at $r = 1\,\text{nm}$.
-
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
-
-
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 6 and 8)</summary>
@@ -17870,12 +17825,9 @@ In linear magnetic materials, $\mathbf{B} = \mu \mathbf{H}$, so they are paralle
 7. (M) A cylinder of radius $R$ carries uniform magnetisation $M\hat{\mathbf{z}}$. Compute the bound surface current from $\mathbf{K}_b = \mathbf{M} \times \hat{\mathbf{n}}$, and name the familiar device it makes the magnet equivalent to.
 8. (H) A loop of radius $a$ carries $I$. Show that on-axis, for $z \gg a$, $B \approx \mu_0 m/(2\pi z^3)$ with $m = I\pi a^2$, and compare the falloff with an electric dipole's field: what does this exponent pair promise for Chapter 5's waves?
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -18273,12 +18225,9 @@ The integral form of Gauss's law $\oint \mathbf{E} \cdot d\mathbf{A} = Q_{\text{
 7. (M) Use Ampere's law on a rectangular loop straddling a solenoid wall to show $B_{\text{in}} - B_{\text{out}} = \mu_0 n I$, and explain why the outside field vanishes in the long-solenoid limit.
 8. (H) Take the divergence of the Ampere-Maxwell law, substitute Gauss's law, and derive $\nabla \cdot \mathbf{J} + \partial \rho/\partial t = 0$. Then show the pre-Maxwell law $\nabla \times \mathbf{B} = \mu_0 \mathbf{J}$ contradicts this whenever $\partial \rho/\partial t \ne 0$.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -18437,12 +18386,9 @@ A plasma is not directly an ionised gas; it is a gas where charged particles int
 7. (M) Decide the quasi-neutral condition: state what must hold between $\lambda_D$, the system size $L$, and the particle count in a Debye sphere for shielding to work, and classify the failure cases.
 8. (H) Synthesise: shielding, plasma frequency, and Chapter 5's $n^2$ criterion are one story. Decide how the three combine to explain a metal's mirror shine, and name the plasmas where the same physics runs at $10^8\,\text{K}$.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -18792,12 +18738,9 @@ Gauge symmetry is the idea that potentials are not unique but the fields they pr
 7. (M) The Lienard-Wiechert fields split into a velocity field falling as $1/R^2$ and an acceleration field falling as $1/R$. Decide which part a detector a kilometre away measures, and what that implies about the source's motion.
 8. (H) Heaviside called the potentials 'still-born'; Aharonov and Bohm disagreed in 1959: an electron path encircling a shielded flux tube has $\mathbf{B} = 0$ along the path yet acquires phase $\Delta\phi = (q/\hbar) \oint \mathbf{A} \cdot d\mathbf{l} \ne 0$. Decide what this does to 'potentials are bookkeeping', and name the flag it plants for the quantum chapters.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -19965,12 +19908,9 @@ The fraction is $E_{\text{rad}}/K \approx 3.76 \times 10^{-14}$, which is neglig
 7. (M) A proton in a 1 T cyclotron at $v = 0.5c$ radiates via transverse acceleration. Decide the relativistic scaling that applies ($\gamma^4$ or $\gamma^6$), compute the rough centripetal $a$, and decide why circular machines lose energy faster than the Larmor estimate suggests.
 8. (H) Synthesise: LEP's electrons lost a few percent of their 100 GeV energy per turn to this effect. Decide the design consequence for the radio-frequency cavities, and name the quantum story the classical formula cannot tell.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -20242,12 +20182,9 @@ Special relativity and electromagnetism are two aspects of the same theory. Elec
 7. (M) A field $\mathbf{E} = E_0\hat{\mathbf{y}}$, $\mathbf{B} = 0$ is boosted along $\hat{\mathbf{x}}$. Compute which components change and which do not, and state the parallel-versus-perpendicular rule the pitfalls warn about.
 8. (H) Synthesise the direction of the logic: Maxwell's equations contain $c$; relativity declares $c$ invariant for everyone. Decide which theory constrained which, and what this says about finding Maxwell's equations in a post-relativistic course.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -20478,12 +20415,9 @@ width $\sim 1/\gamma$ around the plane perpendicular to the motion. This is the 
 7. (M) A charge $q$ sits a distance $r$ from a small magnetic dipole $\mathbf{m}$. Compute the field momentum $\mathbf{p}_\text{field} = \mathbf{m} \times \mathbf{E}/c^2$, and decide how anything static can carry momentum.
 8. (H) Synthesise: the charge-monopole field angular momentum $L = qg/(4\pi)$ quantised in units of $\hbar/2$ gives Dirac's $eg = n\hbar/2$. Decide what a single confirmed monopole would do to charge quantisation, and why the classical theory cannot deliver that conclusion alone.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -20729,12 +20663,9 @@ TE$_{101}$ at 9.01 GHz is closest to 10 GHz. Fine-tuning the dimensions or inser
 7. (M) A cubic cavity has $a = b = d = 4\,\text{cm}$. Compute the lowest TE101 resonance via $f = (c/2)\sqrt{(m/a)^2 + (n/b)^2 + (p/d)^2}$, then decide the scale factor needed to move it to 2.45 GHz.
 8. (H) Decide the engineering synthesis: why did the cavity magnetron decide the radar war, in terms of $Q$, power density, and the cavity concept itself, and what modern machine inherits the same role?
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -45277,12 +45208,9 @@ the grammar, experiment fixes the content.
    failure was in type language, and what Chapter A3 will add to every
    number a type system can carry.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -46077,12 +46005,9 @@ passed.
    and what habit makes later chapters' coordinate-free statements
    readable.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -46317,12 +46242,9 @@ dualities are unit-analysis predictions confirmed by the calculus.
 8. (H) Derive the braking-distance rule: doubling the speed quadruples the
    stopping distance, from $d = v^2/(2\mu g)$.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -47054,12 +46976,9 @@ about.
 8. (H) Synthesise with A1: state the friction "laws" as a model with a
    domain, naming two regime changes the table ignores.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -47312,12 +47231,9 @@ questions.
    Decide what that makes fictitious forces and gravity share, and
    name the theory that grew from taking it seriously.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -47831,12 +47747,9 @@ point stands still.
    rim carries most of it. Decide, by $I = \sum mr^2$ and $K = L^2
    /2I$, why rim-heavy flywheels are the storage champions.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -48100,12 +48013,9 @@ cleanest definition of "they stuck together."
    the third law, and decide what happens to the law if the third law
    were violated for a pair of particles.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -48677,12 +48587,9 @@ active feedback.
    speed condition. Decide how the same problem looks on a $U(x)$
    diagram along the track, and where the turning point sits.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -48980,12 +48887,9 @@ robotic probes use to gain speed without fuel.
    this chapter uses, their conditions, and the one collision that
    conserves all three.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -49547,12 +49451,9 @@ see it circling overhead.
    circular orbit. Decide what gravity's work is, and how an elliptical
    orbit changes the ledger.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -50133,12 +50034,9 @@ avoided.
    energy line does for a transfer ellipse and for a hyperbolic
    flyby.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -50446,12 +50344,9 @@ volcanically active (Io) and why the Moon's own face is frozen.
    it does not, and why the Moon's locked face is a consequence of
    angular momentum bookkeeping rather than a coincidence.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -50744,12 +50639,9 @@ changing the swing changes only the size and not the time.
    ($U''(r_0) \approx 57\varepsilon/\sigma^2$), and explain why the
    same rule makes *every* molecule vibrate when barely excited.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -51030,12 +50922,9 @@ depends on whether you are storing energy or destroying it.
    resonance of two wells of different curvature at equal damping, and
    which well rings longer.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -51330,12 +51219,9 @@ which is why the ride ends where the pattern dies.
    and what a chain of low-Q oscillators does to a pulse travelling
    through it.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -51624,12 +51510,9 @@ instruments from the same ladders Helmholtz measured.
    language, why the note jumps, and what the player's breath pressure
    does to the ladder.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -51923,12 +51806,9 @@ MP3 to MRI.
    pluck sets, and why a low-Q string's note dies before a high-Q
    one's.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -52211,12 +52091,9 @@ bathtub.
    Decide why its density falls exponentially rather than linearly,
    and what the scale height $8.4\,\text{km}$ is made of.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -52789,12 +52666,9 @@ arithmetic in different costumes.
    $5\,\text{m/s}$ from a $400\,\text{Hz}$ source, and identify the
    setup as an interference measurement of speed.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -53341,12 +53215,9 @@ workhorse for air and a caricature for steam.
    a domain, the observable that defines its temperature, and the
    deviation that measures molecular sociability.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -53638,12 +53509,9 @@ called statistical rather than mechanical.
    than measuring it. Decide what the derivation's probabilistic
    input was, and what a low-Q gas of collisions does to sound.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -55599,12 +55467,9 @@ charge" caveat vanishes in the potential language.
    relation to C3's potential energy diagrams, and what the
    $E = -dV/dx$ rule shares with the force-slope rule.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -55894,12 +55759,9 @@ the delivery curve, not the joule count.
    capacitor's stored energy a *field* quantity like F3's
    distributed molecular energy rather than a surface pile.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -56182,12 +56044,9 @@ carriers merely wiggle.
    circular motion conserves kinetic energy the way the skater's
    spin did.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -56464,12 +56323,9 @@ N's door.
    law share as counting tools, and what the circular-field geometry
    of H1 explains about Ørsted's needle.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -56749,12 +56605,9 @@ magnetic context.
    laws pair as causes, and how the minus sign enforces the first
    law's ledger inside an inductor.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -57303,12 +57156,9 @@ of matter's timescales the wave's frequency matches.
    $\varepsilon_0$ and $\mu_0$, and what a radio wave and a green
    photon share that a sound wave and a water wave do not.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -57589,12 +57439,9 @@ discovery.
    emf, the resistors burn it. State where the potential rises and
    falls in a loop, and which law governs each leg.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -57862,12 +57709,9 @@ for the spring and flywheel.
    E2's resonance (height-width trade), and what the transformer
    and the tuned circuit each do with Faraday's law.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -58122,12 +57966,9 @@ convincingly from the side.
    resonance story (the response of electrons at different
    frequencies).
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -58393,12 +58234,9 @@ rhetoric.
    or intensities), and why the dark fringe's missing energy
    appears in the bright ones, the optical twin of C1's redistribution.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -58660,12 +58498,9 @@ Abbe's limit actually assumed.
    aperture and spread, and what interference and diffraction share
    (phase bookkeeping) that reflection lacks.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -58913,12 +58748,9 @@ kill water glare while barely dimming the scene.
    polarization experiment (a photon "passing" a polarizer) prepares
    the quantum stages for.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -59794,12 +59626,9 @@ neither story is more real. This is the shape of every relativity
    and the rotation of a vector share, and why the twin's bent
    worldline echoes the skater's bent arms.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -60074,12 +59903,9 @@ the table can't reach.
    rest-energy row added, and why every stage before J could ignore
    it.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -60345,12 +60171,9 @@ postulate is the velocity law's fixed point.
    opening, and what the cone does to J1's "elsewhere" versus D1's
    gravity reach (which extends without limit).
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -60616,12 +60439,9 @@ beginning.
    owes to H5's wave picture, and why incandescent bulbs (peak
    infrared) waste their watts.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -60881,12 +60701,9 @@ becoming the confirmation when the arithmetic refuses to flatter.
    what Einstein quantized, and what interference behaviour survives
    the packets untouched.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -61157,12 +60974,9 @@ anyone noticed the finer structure.
    (light's momentum versus matter's wavelength), and which E5
    machinery the electron's interference runs on.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -61712,12 +61526,9 @@ microseconds to $10^{10}$ years across neighbours.
    E5's Fourier pair, what Bell's experiments said about hidden
    variables, and why entanglement carries no signal (J4's cone).
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -62005,12 +61816,9 @@ casualty.
    are in C3's landscape language, and what the Lamb shift's demand
    for QED added to K4's equation.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -62540,12 +62348,9 @@ growth rate.
 8. (H) Synthesise with J3 and K5: state which law supplies the fission
    energy, and which supplies the decay's timescale.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -63074,12 +62879,9 @@ closely.
    that F5's thermodynamic entropy lacked, and which conservation
    law the wandering respects while it explores.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
@@ -63613,12 +63415,9 @@ discipline's single object of worship.
    radiation field's partition function, and what F6's engines
    compute with $F = -kT\ln Z$.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

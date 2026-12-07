@@ -200,12 +200,9 @@ arithmetic in different costumes.
    $5\,\text{m/s}$ from a $400\,\text{Hz}$ source, and identify the
    setup as an interference measurement of speed.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

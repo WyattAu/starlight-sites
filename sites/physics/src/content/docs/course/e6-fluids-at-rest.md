@@ -186,12 +186,9 @@ bathtub.
    Decide why its density falls exponentially rather than linearly,
    and what the scale height $8.4\,\text{km}$ is made of.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

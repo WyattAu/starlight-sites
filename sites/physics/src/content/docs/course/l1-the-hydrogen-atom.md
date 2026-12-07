@@ -177,12 +177,9 @@ casualty.
    are in C3's landscape language, and what the Lamb shift's demand
    for QED added to K4's equation.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

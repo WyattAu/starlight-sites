@@ -225,12 +225,9 @@ The Ising model is the simplest system showing how local interactions create glo
 7. (H) At $h = 0$ the eigenvalue ratio is $\lambda_-/\lambda_+ = \tanh(\beta J)$. Compute the relative error made by dropping $\lambda_-^N$ at $K = 1$, $N = 100$, and then show where in temperature the 1D transition was hiding all along.
 8. (H) Linearise the self-consistency with a small field, $m = \tanh[\beta(zJm + h)]$, to derive the mean-field susceptibility above $T_c$. Then check the scaling relation $2\beta + \gamma = 2$ for both the mean-field exponents and Onsager's exact pair $\beta = 1/8$, $\gamma = 7/4$. What does the relation fix, and what does it leave open?
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

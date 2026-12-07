@@ -225,12 +225,9 @@ The fraction is $E_{\text{rad}}/K \approx 3.76 \times 10^{-14}$, which is neglig
 7. (M) A proton in a 1 T cyclotron at $v = 0.5c$ radiates via transverse acceleration. Decide the relativistic scaling that applies ($\gamma^4$ or $\gamma^6$), compute the rough centripetal $a$, and decide why circular machines lose energy faster than the Larmor estimate suggests.
 8. (H) Synthesise: LEP's electrons lost a few percent of their 100 GeV energy per turn to this effect. Decide the design consequence for the radio-frequency cavities, and name the quantum story the classical formula cannot tell.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

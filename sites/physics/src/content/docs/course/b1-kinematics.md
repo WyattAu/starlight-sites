@@ -148,12 +148,9 @@ dualities are unit-analysis predictions confirmed by the calculus.
 8. (H) Derive the braking-distance rule: doubling the speed quadruples the
    stopping distance, from $d = v^2/(2\mu g)$.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

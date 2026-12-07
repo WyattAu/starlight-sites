@@ -333,12 +333,9 @@ In linear magnetic materials, $\mathbf{B} = \mu \mathbf{H}$, so they are paralle
 7. (M) A cylinder of radius $R$ carries uniform magnetisation $M\hat{\mathbf{z}}$. Compute the bound surface current from $\mathbf{K}_b = \mathbf{M} \times \hat{\mathbf{n}}$, and name the familiar device it makes the magnet equivalent to.
 8. (H) A loop of radius $a$ carries $I$. Show that on-axis, for $z \gg a$, $B \approx \mu_0 m/(2\pi z^3)$ with $m = I\pi a^2$, and compare the falloff with an electric dipole's field: what does this exponent pair promise for Chapter 5's waves?
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>

@@ -197,12 +197,9 @@ changing the swing changes only the size and not the time.
    ($U''(r_0) \approx 57\varepsilon/\sigma^2$), and explain why the
    same rule makes *every* molecule vibrate when barely excited.
 
-
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-See the chapter for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
 </div>
 </details>
