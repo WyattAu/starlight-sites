@@ -3,6 +3,7 @@ title: "Practice"
 description: "Auto-generated practice questions."
 date: 2026-12-03
 ---
+import PracticeProblem from "@components/PracticeProblem";
 
 
 <PracticeProblem client:only="solid-js" question={"For a first-order reaction, the integrated rate law is $\\ln[A] = -kt + \\ln[A]_0$. What is the half-life in terms of the rate constant $k$?"} options={["$t_{1/2} = \\ln 2 / k = 0.693/k$", "$t_{1/2} = [A]_0 / 2k$", "$t_{1/2} = 1/k[A]_0$", "$t_{1/2} = 1/k$"]} correctAnswer={0} explanation={"At half-life: $[A] = [A]_0/2$, so $\\ln([A]_0/2) = -kt_{1/2} + \\ln[A]_0$, giving $-\\ln 2 = -kt_{1/2}$, thus $t_{1/2} = \\ln 2/k$. For a first-order reaction, the half-life is independent of the initial concentration. For zero-order: $t_{1/2} = [A]_0/2k$ (depends on $[A]_0$). For second-order: $t_{1/2} = 1/k[A]_0$."} difficulty="hard" />
