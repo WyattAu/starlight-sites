@@ -1439,3 +1439,34 @@ NEXT SESSION:
    to extract, smallest real lift).
 2. Distractor-quality standard authoring.
 3. Per-block audit lens.
+
+## LANGUAGES DART + RUST OWNERSHIP CONVERTED (2026-12-07)
+
+COMMIT: a7e0f61f9. Gate green (blocking KaTeX step included). All
+lints clean.
+
+CONVERTED:
+- languages dart: 4 page-unique questions extracted (nullable List
+  type, async return type, sealed-class exhaustiveness, mixin
+  dispatch) with aligned diagnoses. Page: 13 interactive questions.
+- rust ownership: 3 page-unique questions extracted (Arc vs Rc,
+  Box<dyn Display> fat pointer, RefCell interior mutability) with
+  aligned diagnoses. Page: 17 questions.
+- rust Q1 (move-then-use) was truncated beyond recovery in the page;
+  its topic is covered by fixture Q12 (move semantics) -- skipped.
+
+NEW FIXTURE LESSON: an explicit `diagnoses: null` FAILS validation --
+the key must be ABSENT for questions without diagnoses. The
+validating generator caught it immediately both times it happened.
+
+CONVERSION STATE: 12 of 15 markdown pages converted (11 via repair/
+pilot + 2 this session + chemistry pair). REMAINING 3 with small
+page-unique sets: python basics (+11), ib english (+10), ib history
+(+10) -- plus the two big ib maths pages (+29/+28) and statistical-
+mechanics (+5), cbse physics (+4).
+
+NEXT SESSION:
+1. python basics conversion (11 questions to extract -- biggest
+   single-site lift available at moderate size).
+2. Distractor-quality standard authoring (docs/standards/questions/).
+3. Per-block audit lens upgrade.
