@@ -1470,3 +1470,46 @@ NEXT SESSION:
    single-site lift available at moderate size).
 2. Distractor-quality standard authoring (docs/standards/questions/).
 3. Per-block audit lens upgrade.
+
+## FULL AUDIT PASS: STANDARD, PER-BLOCK, LATEX, LANDING, CONTENT (2026-12-07)
+
+COMMITS: a88fa507b, 77c68f447, d941c286d, 020dce451..b3441becc lineage.
+Final gate green (d941c286d).
+
+DELIVERED (the requested full audit set):
+1. DISTRACTOR STANDARD v1.0 (docs/standards/questions/distractors.md):
+   8 rules -- named faults, fault-state diagnoses, plausible-not-
+   equiprobable, no accidental keys, fault-generated numeric
+   distractors, parallel form, key-position uniformity, diagnosis-not-
+   second-explanation. Plus 5 anti-patterns. Governs all future
+   diagnosis authoring.
+2. PER-BLOCK AUDIT (v1.3): every Quick check ladder audited. TRUE
+   fleet picture: 249 ladders, 148 fully compliant (59%). The per-file
+   lens had hidden 103 later-block ladders -- the real retrofit
+   backlog is now visible: 55 recall overuse, 101 no-trap, 96
+   no-tags, 101 no-hint, 73 bare.
+3. LATEX AUDIT: scanner v3 with severity split -- hard classes
+   (corruption, unbalanced $/envs) stay blocking at 0; NEW soft
+   classes report 189 maths-page findings (left/right imbalance,
+   literal-brace grouping after ^/_) -- the next repair campaign.
+4. LANDING-PAGE AUDIT (scripts/content-audit.py): frontmatter, depth,
+   links (markdown + href cards + hero actions). 14 pages failing;
+   physics FLAGSHIP fixed in-session (practice/diagnostics card, 6
+   links, OK). 12 remain as the landing-page worklist.
+5. CONTENT AUDIT: 3,419 files, 24 fixtures, 285 questions, 122 with
+   diagnoses (42%).
+
+INCIDENT: my own distractor standard shipped with em-dashes (DOC-STYLE
+§1 violation) -- caught by the shared doc-gates workflow's em-dash
+detector, fixed same session. The gates police their author too.
+
+NEXT SESSION QUEUE:
+1. Landing-page worklist: 12 pages failing (add link grids /
+   practice-diagnostics surfacing; physics done as the pattern).
+2. Maths-page repair campaign: 189 soft findings (left/right,
+   literal-brace) -- then flip those classes to hard.
+3. Ladder retrofit backlog under the per-block lens: 101 ladders
+   needing trap/tags/hint (the true remaining retrofit).
+4. Conversions remaining: python basics, ib english/history,
+   statistical-mechanics, cbse physics, ib maths x2.
+5. Distractor-standard compliance sweep over existing 285 questions.
