@@ -19546,6 +19546,8 @@ Dart is a language designed for building user interfaces, particularly with Flut
 ## Practice Dart Basics
 URL: https://dart.wyattau.com/practice-dart-basics/
 
+import PracticeProblem from "@components/PracticeProblem";
+
 ## Dart -- Interactive Practice
 
 10 auto-graded practice problems covering core Dart concepts. Select an answer, submit, and review
