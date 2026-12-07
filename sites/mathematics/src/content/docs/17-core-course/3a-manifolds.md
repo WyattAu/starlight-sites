@@ -211,7 +211,6 @@ lives in the algebra's derivation, independent of coordinates. **5.** Polynomial
 </div>
 </details>
 
-
 The trap is assuming the naive reading suffices. The fallacy is reading the result as a fact about the system rather than a fact about the model's domain: the naive answer dies at the boundary.
 :::
 ## 2. Topological Manifolds

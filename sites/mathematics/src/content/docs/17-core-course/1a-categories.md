@@ -121,7 +121,6 @@ to each other, so they coincide. **5.** The codomain of the first arrow must be 
 </div>
 </details>
 
-
 The trap is assuming the naive reading suffices. The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny when the mechanism says otherwise.
 :::
 ## 2. Monomorphisms, Epimorphisms, and Isomorphisms

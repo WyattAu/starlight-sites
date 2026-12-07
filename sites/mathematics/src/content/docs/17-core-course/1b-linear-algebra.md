@@ -204,7 +204,6 @@ lists; neither can be longer than the other, so their lengths agree.
 </div>
 </details>
 
-
 The trap is assuming the naive reading suffices. The tempting shortcut skips the structural step: the trap is treating the formula as a substitute for understanding why it applies here.
 :::
 **Ponder (invent the dual basis).** Given a basis $e_1, \ldots, e_n$ of $V$, attempt to invent linear functionals $e^1, \ldots, e^n$ on $V$ that "read off" coordinates: what must $e^i(e_j)$ be for the reading to work, and why do the $e^i$ form a basis of the dual?
