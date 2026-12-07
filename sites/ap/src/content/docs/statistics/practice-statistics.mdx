@@ -4,7 +4,7 @@ description: "Auto-generated practice questions."
 date: 2026-09-09
 ---
 
- import PracticeProblem from "@components/PracticeProblem";
+import PracticeProblem from "@components/PracticeProblem";
 
 <PracticeProblem client:only="solid-js" question={"A dataset has a mean of 50 and a standard deviation of 5. According to the empirical rule (68-95-99.7), approximately what percentage of the data falls between 45 and 55?"} options={["95%", "99.7%", "68%", "50%"]} correctAnswer={2} explanation={"The empirical rule states that for approximately normal distributions, approximately 68% of the data falls within one standard deviation of the mean. Since 45 and 55 are each one standard deviation (5) from the mean (50), approximately 68% of the data falls in this range. The range 40-60 covers two standard deviations (approximately 95%), and 35-65 covers three (approximately 99.7%).\""} diagnoses={["95% is the two-sigma band: one standard deviation either side of the mean captures 68% under the empirical rule.", "99.7% is the three-sigma band -- the question asks for ONE standard deviation.", null, "50% would be the band within roughly 0.674 sigma (the interquartile range), not one sigma."]} difficulty="hard" />
 
