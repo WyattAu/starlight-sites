@@ -51,6 +51,26 @@ const infrastructure = [
   { name: 'Licensing', meta: '2 pages', url: 'https://licensing.wyattau.com/' },
   { name: 'Machine Learning', meta: '2 pages', url: 'https://machine-learning.wyattau.com/' },
 ]
+const estateTools = [
+  { name: 'Aileron', meta: 'keyboard-driven web environment', url: 'https://aileron.wyattau.com/' },
+  { name: 'CrawlKit', meta: 'SEO/AEO site crawler', url: 'https://crawlkit.wyattau.com/' },
+  { name: 'Suture', meta: 'document & data connectors', url: 'https://suture.wyattau.com/' },
+  { name: 'Morph', meta: 'agentic language spec', url: 'https://morph.wyattau.com/' },
+  { name: 'LDIR', meta: 'document intermediate representation', url: 'https://ldir.wyattau.com/' },
+  { name: 'Aether Core', meta: 'open core logic', url: 'https://aether-core.wyattau.com/' },
+  { name: 'CivitForge', meta: 'federated software forge', url: 'https://civitforge.wyattau.com/' },
+  { name: 'Plychart', meta: 'interactive charting', url: 'https://plychart.wyattau.com/' },
+  { name: 'Dissect', meta: 'binary analysis', url: 'https://dissect.wyattau.com/' },
+  { name: 'Tachyon', meta: 'JIT documentation server', url: 'https://tachyon.wyattau.com/' },
+  { name: 'Polyfont', meta: 'multi-font editor plugin', url: 'https://polyfont.wyattau.com/' },
+  { name: 'Solid FX', meta: 'animated SolidJS components', url: 'https://solid-fx.wyattau.com/' },
+  { name: 'Shroom Theme', meta: 'VS Code colour themes', url: 'https://shroom-theme.wyattau.com/' },
+  { name: 'Runner Images', meta: 'CI base images', url: 'https://runnerimages.wyattau.com/' },
+  { name: 'Evergreen', meta: 'LTS container images', url: 'https://evergreenimageregistry.wyattau.com/' },
+  { name: 'OmniLaTeX', meta: 'LaTeX template', url: 'https://omnilatex-template.wyattau.com/' },
+  { name: 'Standards', meta: 'the engineering contract', url: 'https://engineering-standards.wyattau.com/' },
+  { name: 'Clawdius', meta: 'agentic Rust workspace', url: 'https://clawdius.co.uk/' },
+]
 const licensingCivics = [
   { name: 'Driving UK', meta: '29 pages', url: 'https://driving-uk.wyattau.com/' },
   { name: 'Driving EU', meta: '9 pages', url: 'https://driving-eu.wyattau.com/' },
@@ -247,6 +267,31 @@ const dirSubjects = [
             No registration. No advertising. No premium tier. The entire library is open and
             free, sustained by one educator and its readers.
           </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ea-section" aria-label="Estate projects and tools">
+      <div class="ea-section-head reveal">
+        <span class="ea-section-num" aria-hidden="true">03</span>
+        <h2 class="ea-section-title">Estate Projects &amp; Tools</h2>
+      </div>
+      <p class="reveal" style="color: var(--wn-text-dim); max-width: 44rem;">
+        The open-source tooling behind this library &mdash; the crawler that audits it, the
+        document pipeline that builds it, and the platforms it runs on &mdash; each with its own
+        documentation site:
+      </p>
+      <div class="ea-index" style="margin-top: 1.25rem;">
+        <div class="ea-group">
+          {estateTools.map((site) => (
+            <a class="ea-row reveal" href={site.url} rel="noopener noreferrer">
+              <span class="ea-row-name">
+                {site.name}
+                <span class="ea-row-leader" aria-hidden="true" />
+              </span>
+              <span class="ea-row-meta">{site.meta}</span>
+            </a>
+          ))}
         </div>
       </div>
     </section>
