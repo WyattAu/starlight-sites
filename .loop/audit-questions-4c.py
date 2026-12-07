@@ -50,42 +50,46 @@ for root in SITES:
     for pat in ("*.md", "*.mdx"):
         for p in sorted(root.rglob(pat)):
             t = p.read_text(encoding="utf-8", errors="ignore")
-            idx = t.find(":::note[Quick check]")
-            if idx < 0:
-                continue
-            close = t.find("\n:::", idx)
-            if close < 0:
-                continue
-            block = t[idx:close]
-            body = t[:idx] + t[close:]
-            body_sh = shingles(body)
-            qs = re.findall(r"^\d+\. (.+)$", block, flags=re.MULTILINE)
-            # v1.2 ladders may carry multiple spoiler bodies (nudge layer
-            # before the answers layer): collect across all of them, and
-            # take the item-marked bodies as the answers.
-            bodies = re.findall(r'<div class="wn-spoiler-body">\n\n(.*?)\n\n</div>', block, flags=re.DOTALL)
-            if not bodies:
-                # v1.2.1: MDX asides cannot carry raw divs (the aside lint
-                # rejects div/span/etc. because directive parsing leaks
-                # literally), so .mdx ladders keep their answers directly
-                # inside <details> after the summary line.
-                bodies = re.findall(
-                    r'<details class="wn-spoiler">\n<summary>Answers</summary>\n(.*?)\n</details>',
-                    block, flags=re.DOTALL)
-            answers = []
-            for b in bodies:
-                parts = re.split(r"\*\*\d+\.\*\*", b)
-                segs = [s.strip() for s in parts[1:] if s.strip()]
-                if segs:
-                    answers.extend(segs)
-            recall = sum(1 for q in qs if RECALL.match(q))
-            trap = any(TRAP.search(a) for a in answers)
-            echo = sum(1 for a in answers if shingles(a) & body_sh)
-            bare = sum(1 for a in answers if len(a) < 60)
-            hint = "Hint" in block or "Nudge" in block
-            tags = bool(re.search(r"\((?:E|M|H)\)", block))
-            prov = any(PROV.search(a) for a in answers)
-            rows.append((str(p), len(qs), recall, trap, echo, bare, hint, tags, prov))
+            # v1.3: audit EVERY Quick check block in the file, not just
+            # the first -- multi-section files carry several ladders.
+            block_spans = []
+            for m in re.finditer(r":::note\[Quick check\]", t):
+                close = t.find("\n:::", m.end())
+                if close < 0:
+                    continue
+                block_spans.append((m.start(), close))
+            for bi, (idx, close) in enumerate(block_spans):
+                block = t[idx:close]
+                tag = f"{p}:{bi + 1}"
+                body = t[:idx] + t[close:]
+                body_sh = shingles(body)
+                qs = re.findall(r"^\d+\. (.+)$", block, flags=re.MULTILINE)
+                # v1.2 ladders may carry multiple spoiler bodies (nudge layer
+                # before the answers layer): collect across all of them, and
+                # take the item-marked bodies as the answers.
+                bodies = re.findall(r'<div class="wn-spoiler-body">\n\n(.*?)\n\n</div>', block, flags=re.DOTALL)
+                if not bodies:
+                    # v1.2.1: MDX asides cannot carry raw divs (the aside lint
+                    # rejects div/span/etc. because directive parsing leaks
+                    # literally), so .mdx ladders keep their answers directly
+                    # inside <details> after the summary line.
+                    bodies = re.findall(
+                        r'<details class="wn-spoiler">\n<summary>Answers</summary>\n(.*?)\n</details>',
+                        block, flags=re.DOTALL)
+                answers = []
+                for b in bodies:
+                    parts = re.split(r"\*\*\d+\.\*\*", b)
+                    segs = [s.strip() for s in parts[1:] if s.strip()]
+                    if segs:
+                        answers.extend(segs)
+                recall = sum(1 for q in qs if RECALL.match(q))
+                trap = any(TRAP.search(a) for a in answers)
+                echo = sum(1 for a in answers if shingles(a) & body_sh)
+                bare = sum(1 for a in answers if len(a) < 60)
+                hint = "Hint" in block or "Nudge" in block
+                tags = bool(re.search(r"\((?:E|M|H)\)", block))
+                prov = any(PROV.search(a) for a in answers)
+                rows.append((str(tag), len(qs), recall, trap, echo, bare, hint, tags, prov))
 
 total = len(rows)
 over = [r for r in rows if r[2] > 2]

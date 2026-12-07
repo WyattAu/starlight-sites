@@ -87,6 +87,7 @@ def findings_for(path: Path) -> list[str]:
         col = pos - line_start
         return f"...{line[max(0, col - 30):col + mlen + 20][-55:]!r}"
 
+    # (classes 1-3 are HARD: they fail the gate. 4-5 are SOFT: report-only.)
     # 1a. backslash-doubling corruption, counted by backslash-run length.
     # Context rules:
     #   JSX prop lines: the generator escapes each real backslash as two,
@@ -124,7 +125,7 @@ def findings_for(path: Path) -> list[str]:
             # bs_run == 2 with a non-KNOWN (often single-letter) word:
             # row separator, skipped
         if bad:
-            out.append(f"{rel}:{line_of(m.start())} {kind}: {m.group(0)[-24:]!r} {line_snippet(m.start(), len(m.group(0)))}")
+            out.append(("hard", f"{rel}:{line_of(m.start())} {kind}: {m.group(0)[-24:]!r} {line_snippet(m.start(), len(m.group(0)))}"))
 
     # 1b. spacing-command class (`\\,` `\\;` `\\:` `\\!`) -- a doubled run
     # before punctuation outside environments; inside JSX only runs > 2.
@@ -140,7 +141,7 @@ def findings_for(path: Path) -> list[str]:
             continue  # template-literal escapes (\n, \`, \') handled in 1a
         bad = bs_run >= 2
         if bad:
-            out.append(f"{rel}:{line_of(m.start())} double-backslash spacing command: {m.group(0)[-24:]!r} {line_snippet(m.start(), len(m.group(0)))}")
+            out.append(("hard", f"{rel}:{line_of(m.start())} double-backslash spacing command: {m.group(0)[-24:]!r} {line_snippet(m.start(), len(m.group(0)))}"))
 
     # 2. unbalanced $ per paragraph. Block-level div tags are paragraph
     #    breaks (a div-wrapped table followed by prose is NOT one
@@ -154,14 +155,33 @@ def findings_for(path: Path) -> list[str]:
         dollars = para.count("$") - para.count("\\$")
         if dollars % 2 == 1 and re.search(r"\$(?=[A-Za-z\\(])", para):
             head = " ".join(para.split())[:80]
-            out.append(f"{rel}: unbalanced $ ({dollars}) in paragraph: {head!r}")
+            out.append(("hard", f"{rel}: unbalanced $ ({dollars}) in paragraph: {head!r}"))
 
     # 3. unbalanced environments
     opened = Counter(ENV_OPEN.findall(text))
     for env, n in opened.items():
         m = len(re.findall(r"\\end\{" + re.escape(env) + r"\}", text))
         if n != m:
-            out.append(f"{rel}: \\begin{{{env}}} x{n} vs \\end{{{env}}} x{m}")
+            out.append(("hard", f"{rel}: \\begin{{{env}}} x{n} vs \\end{{{env}}} x{m}"))
+
+    # 4. \left without \right (and vice versa) inside math delimiters --
+    #    REPORT-ONLY until the maths-page repair campaign runs (189-class).
+    for para in re.split(r"\n\s*\n", text):
+        segs = re.findall(r"\$[^$]+\$", para)
+        for seg in segs:
+            nl = len(re.findall(r"\\left(?![a-zA-Z])", seg))
+            nr = len(re.findall(r"\\right(?![a-zA-Z])", seg))
+            if nl != nr:
+                out.append(("soft", f"{rel}: \\left x{nl} vs \\right x{nr} in: {' '.join(seg.split())[:70]!r}"))
+
+    # 5. escaped-brace math corruption: `\{` used as a grouping brace in
+    #    math after ^/_ -- REPORT-ONLY (same campaign).
+    for para in re.split(r"\n\s*\n", text):
+        if para.count("$") % 2 == 1:
+            continue
+        for m in re.finditer(r"[\^_]\\\{", para):
+            out.append(("soft", f"{rel}: literal-brace grouping after ^/_ : {para[max(0, m.start()-25):m.start()+30]!r}"))
+            break
     return out
 
     # 3. unbalanced environments
@@ -170,7 +190,7 @@ def findings_for(path: Path) -> list[str]:
     for env, n in opened.items():
         m = len(re.findall(r"\\end\{" + re.escape(env) + r"\}", text))
         if n != m:
-            out.append(f"{rel}: \\begin{{{env}}} x{n} vs \\end{{{env}}} x{m}")
+            out.append(("hard", f"{rel}: \\begin{{{env}}} x{n} vs \\end{{{env}}} x{m}"))
     if closed_pairs == 0 and not opened:
         pass
     return out
@@ -178,16 +198,20 @@ def findings_for(path: Path) -> list[str]:
 
 def main() -> int:
     files_scanned = 0
-    findings: list[str] = []
+    hard: list[str] = []
+    soft: list[str] = []
     for root in SITES:
         for pat in ("*.md", "*.mdx"):
             for p in sorted(root.rglob(pat)):
                 files_scanned += 1
-                findings.extend(findings_for(p))
-    for f in findings:
+                for sev, msg in findings_for(p):
+                    (hard if sev == "hard" else soft).append(msg)
+    for f in hard:
         print(f)
-    print(f"\nscanned {files_scanned} files, findings: {len(findings)}")
-    return 1 if findings else 0
+    print(f"\nscanned {files_scanned} files, hard findings: {len(hard)}, soft (report-only worklist): {len(soft)}")
+    for f in soft[:50]:
+        print(f"[soft] {f}")
+    return 1 if hard else 0
 
 
 if __name__ == "__main__":
