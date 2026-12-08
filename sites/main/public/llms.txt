@@ -59,22 +59,180 @@ Each site below exposes its own `/llms.txt` page index.
 
 Open-source tools, libraries, and platforms maintained in the same estate, each with its own documentation site and llms.txt index.
 
-- [Aileron](https://aileron.wyattau.com/): Keyboard-driven web environment for developers with native tiling
-- [CrawlKit](https://crawlkit.wyattau.com/): SEO and AEO site crawler used to audit this network
-- [Suture](https://suture.wyattau.com/): Document and data connector suite
-- [Morph](https://morph.wyattau.com/): Specification for an agentic programming language
-- [LDIR](https://ldir.wyattau.com/): Low-level document intermediate representation
+- [a11y-kit](https://a11y-kit.wyattau.com/): a published Rust crate: accessibility semantics layer for the estate: platform-free semantic node model (role, name, states, relations), tree audit as a CI gate, AccessKit conversion behind a feature
+- [a2l-parse](https://a2l-parse.wyattau.com/): a published Rust crate: aSAP2/A2L ECU description parser: PROJECT/MODULE/CHARACTERISTIC/MEASUREMENT/RECORD_LAYOUT/COMPU_METHOD, calibration data model
+- [accessctl](https://accessctl.wyattau.com/): a published Rust crate: role-based access control for Rust: Cedar policy engine integration with typed roles and Axum middleware
+- [actor-kit](https://actor-kit.wyattau.com/): a published Rust crate: work-stealing actor runtime: OTP supervision trees, crossbeam work-stealing, bounded backpressure
 - [Aether Core](https://aether-core.wyattau.com/): Open core logic for Aether
+- [Aileron](https://aileron.wyattau.com/): Keyboard-driven web environment for developers with native tiling
+- [alertkit](https://alertkit.wyattau.com/): a published Rust crate: rule-based alerting for the argus intelligence platform
+- [algo-kit](https://algo-kit.wyattau.com/): a published Rust crate family: compensated summation and online statistics: Kahan/Neumaier sums, Welford moments, EWMA
+- [alloc-kit](https://alloc-kit.wyattau.com/): a published Rust crate: allocation budgeting: counting global allocator, budget guards, *
+- [ap-kit](https://ap-kit.wyattau.com/): a published Rust crate: accounts payable: supplier bills, input VAT recoverability, and the three-way split between payable, deductible tax and expense
+- [api-types](https://api-types.wyattau.com/): a published Rust crate: standard API response types for Rust: Success, Error, and List wrappers with OpenAPI derives and RFC 7807 Problem Details
+- [app-error](https://app-error.wyattau.com/): a published Rust crate family: common application error variants with recovery classification
+- [atomic-write-kit](https://atomic-write-kit.wyattau.com/): a published Rust crate: crash-safe file persistence: sibling temp file, fsync, atomic rename
+- [audiobook-core](https://audiobook-core.wyattau.com/): a published Rust crate: audiobook domain model for Rust: format-independent titles, parts and chapters from MP3 and M4B
+- [auditlog](https://auditlog.wyattau.com/): a published Rust crate: tamper-evident audit logging for Rust: SHA-256 chain, immutable entries, and queryable audit trail
+- [axum-stack](https://axum-stack.wyattau.com/): a published Rust crate: axum server utilities: shutdown, CORS, request ID, health routes, middleware stack
+- [barbican](https://barbican.wyattau.com/): a published Rust crate: authentication and authorization middleware for Axum: extractors, role-based guards, and public path bypass
+- [bench-kit](https://bench-kit.wyattau.com/): a published Rust crate: deterministic bench fixture builders: arithmetic-chain buffers, seeded byte streams, sorted sequences — reproducible iai inputs, no_std
+- [billing-kit](https://billing-kit.wyattau.com/): a published Rust crate: billing primitives: Price with tax/discount, re-exporting decimal-money CurrencyAmount
+- [bizkit](https://bizkit.wyattau.com/): a published Rust crate family: business-trend crawler CLI: EDGAR M&amp;A signals, idea taxonomy reports
+- [blobkit](https://blobkit.wyattau.com/): a published Rust crate: typed object storage: BlobStore trait with S3/Local/Memory backends, audit, presigned URLs
+- [book-kit](https://book-kit.wyattau.com/): a published Rust crate: lock-free limit order book: price-time priority, single-writer/multi-reader snapshots, zero-allocation hot path, loom-verified
+- [breaker](https://breaker.wyattau.com/): a published Rust crate: async circuit breaker for Rust: sliding-window failure-rate tripping
+- [cachekit](https://cachekit.wyattau.com/): a published Rust crate: unified caching for Rust: in-memory (moka) and Redis backends with TTL, stale-while-revalidate, and eviction listeners
+- [cal-model](https://cal-model.wyattau.com/): a published Rust crate: a2L calibration data model and session layer: characteristic binding, COMPU_METHOD conversions, limit validation, curve calibration
+- [can-core: CAN 2](https://can-core.wyattau.com/): a published Rust crate: cAN 2
+- [cas-kit](https://cas-kit.wyattau.com/): a published Rust crate: content-addressed blob store: BLAKE3 addressing, 2-hex bucketing, optional Zstd, packfiles, verify-on-read
+- [chaos-kit](https://chaos-kit.wyattau.com/): a published Rust crate: deterministic fault injection for Rust tests: latency, errors, partitions, and resource starvation with seeded scheduling
+- [chisel-platform](https://chisel-platform.wyattau.com/): a published Rust crate family: platform side of Chisel Docs: identity, assets, and the tamper-evident document audit trail: composed from the WyattAu kit estate
+- [civil-date](https://civil-date.wyattau.com/): a published Rust crate: total civil-calendar math: Hinnant days_from_civil/civil_from_days as const fns, no_std, zero deps
 - [CivitForge](https://civitforge.wyattau.com/): Federated software forge
-- [Plychart](https://plychart.wyattau.com/): Interactive charting
-- [Dissect](https://dissect.wyattau.com/): Binary analysis toolkit
-- [Polyfont](https://polyfont.wyattau.com/): Multi-font editor plugin
-- [Solid FX](https://solid-fx.wyattau.com/): Animated interactive SolidJS components
-- [Shroom Theme](https://shroom-theme.wyattau.com/): VS Code colour theme with 7 variants
-- [Runner Images](https://runnerimages.wyattau.com/): Base images for CI
-- [Evergreen Shims](https://evergreenshims.wyattau.com/): Container image build shims
-- [Evergreen Image Registry](https://evergreenimageregistry.wyattau.com/): LTS container images
-- [Tachyon](https://tachyon.wyattau.com/): JIT documentation server
-- [OmniLaTeX Template](https://omnilatex-template.wyattau.com/): LaTeX thesis and paper template
-- [Engineering Standards](https://engineering-standards.wyattau.com/): The estate engineering contract, gates, and registry
 - [Clawdius](https://clawdius.co.uk/): Agentic Rust workspace
+- [clock](https://clock.wyattau.com/): a published Rust crate: trait-based time abstraction with mock clock for testing
+- [clock-kit](https://clock-kit.wyattau.com/): a published Rust crate: time-source abstraction for Rust: monotonic/wall separation, TSC calibration, PTP quality detection, deterministic test clock
+- [Coa](https://coa.wyattau.com/): Chart-of-accounts accounting platform documentation
+- [color-kit](https://color-kit.wyattau.com/): a published Rust crate: colour science leaf for Rust: linear-sRGB core, Oklab/OkLCH, WCAG 2
+- [comfyui-kit](https://comfyui-kit.wyattau.com/): a published Rust crate: typed Rust client for the ComfyUI HTTP API: queue workflows, track history, fetch generations
+- [config-kit](https://config-kit.wyattau.com/): a published Rust crate: layered typed configuration for Rust: file → env → overrides with unknown-field denial, secret redaction, and hot reload
+- [contact-miner](https://contact-miner.wyattau.com/): a published Rust crate: multi-engine web contact discovery: emails, phones, WhatsApp/Telegram/Signal handles from public pages
+- [CrawlKit](https://crawlkit.wyattau.com/): SEO and AEO site crawler used to audit this network
+- [crdts-kit](https://crdts-kit.wyattau.com/): a published Rust crate: cRDT toolkit: RGA replicated string with tombstones, participant presence, serde + wasm support
+- [cryptkit](https://cryptkit.wyattau.com/): a published Rust crate: cryptographic primitives for Rust: HMAC-SHA256, AES-GCM, constant-time comparison, and secure random with zeroize
+- [dbc-parse](https://dbc-parse.wyattau.com/): a published Rust crate: dBC file parser: CAN message definitions, signal layout (bit-offset/length/endianness/scaling), value tables, extended multiplexing
+- [delta-kit](https://delta-kit.wyattau.com/): a published Rust crate: binary delta codec: Rabin rolling-hash copy/insert opcodes, prefix/suffix fast-path, binary-safe
+- [Dissect](https://dissect.wyattau.com/): Binary analysis toolkit
+- [docs-compiler](https://docs-compiler.wyattau.com/): a published Rust crate: docs compiler composing the estate's docs crates: include-symbol, witness, lean-check, and island fences resolved to static HTML via docs-core (docs-core extension program, SPEC
+- [docs-core](https://docs-core.wyattau.com/): a published Rust crate: rust docs pipeline core: CommonMark+GFM to static HTML with astro-island-compatible island emission, so a Rust shell hydrates the estate's existing SolidJS bundles
+- [docs-pipeline](https://docs-pipeline.wyattau.com/): a published Rust crate: markdown rendering and tree-sitter syntax highlighting pipeline for documentation sites
+- [docs-proof](https://docs-proof.wyattau.com/): a published Rust crate: lean proof certificates for docs sites: versioned record (theorem, source hash, toolchain, kernel result) with a verifier that flags stale sources or toolchains
+- [docs-search](https://docs-search.wyattau.com/): a published Rust crate: client-side search index for docs sites: FST term dictionary, tf postings with full BM25, optional quantized-vector section (vectors feature), wasm32-clean bytes-in/bytes-out format (docs-core extension program, SPEC
+- [docs-symbols](https://docs-symbols.wyattau.com/): a published Rust crate: symbol-anchored source extraction for docs sites: resolve a symbol path through a tree-sitter AST and return its exact span with a position-independent anchor ID
+- [docs-witness](https://docs-witness.wyattau.com/): a published Rust crate: deterministic WASI snippet execution witnesses for docs sites: fresh wasmtime instance per run, fuel-bounded, captured stdout/exit/fuel, serializable payload
+- [double-entry](https://double-entry.wyattau.com/): a published Rust crate: immutable double-entry accounting core: append-only journals, balanced posting, period close, reversal by counter-entry
+- [ds-kit](https://ds-kit.wyattau.com/): a published Rust crate family: fixed-capacity ring buffers: sample/latency ring and SPSC, loom-tested
+- [dsp-core](https://dsp-core.wyattau.com/): a published Rust crate: foundational audio DSP primitives: biquad filters, FFT, convolution, windowing, dynamics, oscillators: allocation-free process paths
+- [dsp-spectral](https://dsp-spectral.wyattau.com/): a published Rust crate: spectral audio analysis and restoration: STFT/ISTFT, mel/MFCC features, spectral gating, HPSS source separation
+- [enc-kit](https://enc-kit.wyattau.com/): a published Rust crate family: checked fixed-width primitive reads/writes over raw buffers: both byte orders, hostile-buffer posture, no_std
+- [Engineering Standards](https://engineering-standards.wyattau.com/): The estate engineering contract, gates, and registry
+- [envstack](https://envstack.wyattau.com/): a published Rust crate: layered configuration for Rust: environment variables, TOML files, and CLI args with type-safe extraction and validation
+- [errcode](https://errcode.wyattau.com/): a published Rust crate: structured error handling for Rust: derive macros for error codes, HTTP status mapping, and RFC 7807 Problem Details
+- [eventbus](https://eventbus.wyattau.com/): a published Rust crate: async event bus for Rust — typed pub/sub with optional persistence, replay, and wildcard subscriptions
+- [Evergreen Image Registry](https://evergreenimageregistry.wyattau.com/): LTS container images
+- [Evergreen Shims](https://evergreenshims.wyattau.com/): Container image build shims
+- [feedkit](https://feedkit.wyattau.com/): a published Rust crate: normalized open-source feed adapters for the argus intelligence platform
+- [fetch-kit](https://fetch-kit.wyattau.com/): a published Rust crate family: resilient HTTP client for Rust: retry, circuit breaker, connection pooling, and typed JSON helpers built on reqwest, with a native middleware stack that mirrors the reqwest-middleware shape
+- [flag-kit](https://flag-kit.wyattau.com/): a published Rust crate: feature flags: FlagSet rollout, targeting, audit, OTel
+- [font-model](https://font-model.wyattau.com/): a published Rust crate: editable in-memory font model: glyph outlines, cmap formats 4 and 12, metrics, validation, and subsetting
+- [font-parse](https://font-parse.wyattau.com/): a published Rust crate: sFNT/OTF/TrueType/WOFF/WOFF2 binary font parser: offset tables, character maps, glyph outlines, variable fonts
+- [font-shape](https://font-shape.wyattau.com/): a published Rust crate: glyph rasterization and text measurement: scanline fill, stroke expansion
+- [formula-lang](https://formula-lang.wyattau.com/): a published Rust crate: spreadsheet formula language: tokenizer, Pratt parser, AST, evaluator core
+- [fresco](https://fresco.wyattau.com/): a published Rust crate family: 2D geometry for the fresco UI engine: beziers, adaptive flattening, arc length, stroking, dashing, robust predicates
+- [fx-kit](https://fx-kit.wyattau.com/): a published Rust crate: currency revaluation per IAS 21: exact rational rates, closing-rate restatement, unrealized gain/loss
+- [geo-kit](https://geo-kit.wyattau.com/): a published Rust crate: typed newtypes for validated geo primitives: postcodes, country codes, coordinates, addresses
+- [graceful](https://graceful.wyattau.com/): a published Rust crate: graceful shutdown for Rust services: signal handling, connection draining, and RAII cleanup guards
+- [graphkit](https://graphkit.wyattau.com/): a published Rust crate: typed link graph with n-hop queries for the argus intelligence platform
+- [group-kit](https://group-kit.wyattau.com/): a published Rust crate: multi-entity consolidation: intercompany matching that surfaces instead of guessing
+- [hash-kit](https://hash-kit.wyattau.com/): a published Rust crate family: fast non-cryptographic hashing: the FxHash-family Hasher for maps and dedup tables, no_std, oracle-verified, avalanche-tested
+- [hdwallet](https://hdwallet.wyattau.com/): a published Rust crate: hD wallet for Rust: BIP32/39/44 derivation with multi-chain address generation (BTC, ETH, SOL, TRON)
+- [healthkit](https://healthkit.wyattau.com/): a published Rust crate: health check endpoints for Rust: liveness, readiness, and startup probes with dependency checking for Kubernetes and Docker
+- [http-error](https://http-error.wyattau.com/): a published Rust crate: derive macro for mapping error enums to HTTP status codes
+- [hw-kit](https://hw-kit.wyattau.com/): a published Rust crate: hardware topology and control for Rust: CPU/NUMA discovery, core pinning, NUMA binding, hugepage reservation (Linux)
+- [i18n-kit](https://i18n-kit.wyattau.com/): a published Rust crate: runtime i18n for Rust: BCP 47 locales, flat catalogs with dot-notation keys, fallback chains, interpolation, simple pluralization
+- [id3-core](https://id3-core.wyattau.com/): a published Rust crate: iD3v1/ID3v2 audio tag reader and writer for Rust: CHAP/CTOC chapters, APIC art, no_std
+- [idempotency-kit](https://idempotency-kit.wyattau.com/): a published Rust crate: idempotency keys for Rust: scoped BLAKE3 key derivation, TTL claims with response replay, pluggable memory/redis stores
+- [input-kit](https://input-kit.wyattau.com/): a published Rust crate: toolkit-neutral text-composition semantics for Rust: IME preedit state machine, grapheme-cluster caret mapping, and dead-key composition
+- [invoice-kit](https://invoice-kit.wyattau.com/): a published Rust crate: accounts-receivable invoicing for an SME ledger: three orthogonal document states, Peppol/EN 16931 arithmetic, per-jurisdiction rounding policy
+- [json-envelope](https://json-envelope.wyattau.com/): a published Rust crate: standard API response envelope for Rust services
+- [keymoat](https://keymoat.wyattau.com/): a published Rust crate: bounded Hybrid Logical Clock — drift-bounded receive with typed quarantine (L0 pattern, ADR-0012)
+- [LDIR](https://ldir.wyattau.com/): Low-level document intermediate representation
+- [ledger-api](https://ledger-api.wyattau.com/): a published Rust crate: hTTP API over the WyattAu accounting estate — ledger, reconciliation, reports, tax, all from the released crates
+- [ledger-kit](https://ledger-kit.wyattau.com/): a published Rust crate: double-entry ledger for Rust: decimal-money postings, outbox-backed journal, idempotent posting, tamper-evident history
+- [ledger-pg](https://ledger-pg.wyattau.com/): a published Rust crate: postgreSQL persistence for double-entry ledgers — per-tenant isolation, optimistic concurrency via conditional update, period close, atomic reversal
+- [leptos-capital-markers](https://leptos-capital-markers.wyattau.com/): a published Rust crate: capital city markers for leptos-leaflet: renders weather-aware markers on a Leaflet map
+- [leptos-crypto-ws: Leptos component (see repo)](https://leptos-crypto-ws.wyattau.com/): a published Rust crate: leptos component (see repo)
+- [leptos-leaflet: Leptos components for [Leaflet](https://leptos-leaflet.wyattau.com/): a published Rust crate: leptos components for [Leaflet
+- [leptos-macro](https://leptos-macro.wyattau.com/): a published Rust crate family: procedural macros for Leptos components — boilerplate reduction for lib
+- [leptos-map-search](https://leptos-map-search.wyattau.com/): a published Rust crate: map search/typeahead component for Leptos: filter and select countries with keyboard navigation
+- [leptos-sparkline: Leptos component (see repo)](https://leptos-sparkline.wyattau.com/): a published Rust crate: leptos component (see repo)
+- [leptos-stale-indicator](https://leptos-stale-indicator.wyattau.com/): a published Rust crate: data freshness indicator for Leptos: shows LIVE/DATA STALE status based on fetch timestamps
+- [mail-sync-kit](https://mail-sync-kit.wyattau.com/): a published Rust crate: protocol-agnostic mail sync engines: IMAP (QRESYNC/CONDSTORE/IDLE), JMAP, SMTP submission (XOAUTH2), outbox queue
+- [mailkit](https://mailkit.wyattau.com/): a published Rust crate: email delivery for Rust: SMTP, Resend, AWS SES, SendGrid, and Postmark
+- [marketdata-kit](https://marketdata-kit.wyattau.com/): a published Rust crate: market-data adapters for the argus intelligence platform
+- [math-kit](https://math-kit.wyattau.com/): a published Rust crate family: law-checked category theory and algebra: categories, morphisms, injective witnesses (by construction), the algebraic hierarchy
+- [media-kit](https://media-kit.wyattau.com/): a published Rust crate: full image pipeline: sniff, meta, resize, encode, composite, variants with bomb-guard and async support
+- [metrics-kit](https://metrics-kit.wyattau.com/): a published Rust crate: lock-free Prometheus-exposition metrics kit: counters, gauges, histograms with cache-line padding, cardinality guards, VictoriaMetrics/Grafana-compatible output
+- [model-router](https://model-router.wyattau.com/): a published Rust crate: cost-aware LLM routing core: per-model pricing, USD budget tracking, task-class routing with fallback chains
+- [money](https://money.wyattau.com/): a published Rust crate: money types for Rust: CurrencyAmount with Decimal precision, multi-currency support, FX conversion, and formatting
+- [Morph](https://morph.wyattau.com/): Specification for an agentic programming language
+- [mp4-core](https://mp4-core.wyattau.com/): a published Rust crate: iSO-BMFF (MP4/M4A/M4B) box reader and writer for Rust: ilst metadata, chpl chapters, no_std
+- [num-kit](https://num-kit.wyattau.com/): a published Rust crate: dense linear algebra with property-tested accuracy bounds: Gaussian elimination with partial pivoting, Cholesky for SPD, no-panic failure modes
+- [oauth-toolkit](https://oauth-toolkit.wyattau.com/): a published Rust crate: shared OAuth2/OIDC primitives: crypto, PKCE, scopes, CSRF, social login, OIDC, JWKS validation
+- [OmniLaTeX Template](https://omnilatex-template.wyattau.com/): LaTeX thesis and paper template
+- [ontokit](https://ontokit.wyattau.com/): a published Rust crate: entity ontology with provenance for the argus intelligence platform
+- [os-core](https://os-core.wyattau.com/): a published Rust crate family: block-device seam for the omniosk microcore: BlockRam model device and the write/read-back smoke contract, no_std, panic-free (REQ-OS-006)
+- [otel-stack](https://otel-stack.wyattau.com/): a published Rust crate: openTelemetry integration for Rust: unified tracing, metrics, and OTLP export with version-pinned dependencies
+- [otelkit](https://otelkit.wyattau.com/): a published Rust crate: tracing and telemetry initialization for Rust: OpenTelemetry, OTLP export, Sentry integration, and structured logging
+- [outbox-kit](https://outbox-kit.wyattau.com/): a published Rust crate: transactional outbox for Rust: durable event envelopes, at-least-once dispatch with breaker-aware backoff, replay after restart
+- [paginate](https://paginate.wyattau.com/): a published Rust crate: pagination types for Rust APIs: offset-based and cursor-based pagination with OpenAPI support
+- [pay-kit](https://pay-kit.wyattau.com/): a published Rust crate: payment webhooks to settled ledger entries — Stripe and GoCardless signature verification via webhookkit, settlements posted through double-entry
+- [percentile-kit](https://percentile-kit.wyattau.com/): a published Rust crate: latency percentile tracking and budget gates for Rust: P50/P99 from criterion output, committed budgets, CI regression enforcement
+- [pid-manager](https://pid-manager.wyattau.com/): a published Rust crate: pID file management with RAII cleanup and process liveness checks
+- [pipe-kit](https://pipe-kit.wyattau.com/): a published Rust crate family: bounded producer/consumer handoff pairs over ds-ring's SpscRing: stage-composition contracts, drop-oldest and block semantics, no per-message allocation
+- [Plychart](https://plychart.wyattau.com/): Interactive charting
+- [policy-kit](https://policy-kit.wyattau.com/): a published Rust crate: fail-closed Rego policy evaluation for Rust: bundle loading, dialect auto-detect, typed verdicts
+- [Polyfont](https://polyfont.wyattau.com/): Multi-font editor plugin
+- [poolkit](https://poolkit.wyattau.com/): a published Rust crate: database connection pooling for Rust: SQLx wrapper with health checks, lazy connections, test containers, and metrics
+- [ratelimit](https://ratelimit.wyattau.com/): a published Rust crate: rate limiting for Rust: GCRA (Generic Cell Rate Algorithm) with pluggable
+- [recon-kit](https://recon-kit.wyattau.com/): a published Rust crate: bank statement types and a matching engine for reconciling statements against a ledger: no format parsing, no floats, no silent auto-matching
+- [report-kit](https://report-kit.wyattau.com/): a published Rust crate: trial balance and aging reports over a double-entry ledger: per-currency by construction, with the accounting equation as a runtime check
+- [retry-backoff](https://retry-backoff.wyattau.com/): a published Rust crate: generic async retry with exponential backoff and jitter
+- [Runner Images](https://runnerimages.wyattau.com/): Base images for CI
+- [sales-tax](https://sales-tax.wyattau.com/): a published Rust crate: uS sales tax document arithmetic — nexus-gated, destination-sourced, exact rational rates, explicit rounding scope
+- [salting](https://salting.wyattau.com/): a published Rust crate: opinionated Argon2id password hashing for Rust with OWASP-recommended defaults
+- [scim-kit: Self-contained SCIM 2](https://scim-kit.wyattau.com/): a published Rust crate: self-contained SCIM 2
+- [shared-state](https://shared-state.wyattau.com/): a published Rust crate: concurrent state utilities: readiness gates, TTL caches, shared counters, type aliases
+- [sheet-core](https://sheet-core.wyattau.com/): a published Rust crate: spreadsheet data model: sparse cells, dependency DAG, topological order, formula reference extraction
+- [sheet-engine](https://sheet-engine.wyattau.com/): a published Rust crate: spreadsheet calculation engine: dependency-driven incremental recalculation, Excel-compatible semantics, volatile function tracking
+- [sheet-xlsx](https://sheet-xlsx.wyattau.com/): a published Rust crate: xLSX codec: workbook, worksheets, shared strings, styles, calc chain
+- [shm-rings](https://shm-rings.wyattau.com/): a published Rust crate: lock-free shared-memory SPMC ring: power-of-two masked, cache-line aligned, zero SeqCst, loom+miri verified
+- [Shroom Theme](https://shroom-theme.wyattau.com/): VS Code colour theme with 7 variants
+- [sieve-kit](https://sieve-kit.wyattau.com/): a published Rust crate: rule-based mail filtering engine: conditions, actions, bounded regex evaluation
+- [signalkit](https://signalkit.wyattau.com/): a published Rust crate family: snapshot, store, and score any counter: umbrella crate for signalkit-core + signalkit-integrity
+- [simd-tokenizer](https://simd-tokenizer.wyattau.com/): a published Rust crate: safe SWAR-accelerated whitespace token estimator with optional exact tiktoken backend
+- [skillkit](https://skillkit.wyattau.com/): a published Rust crate family: tooling for the agent-skill economy: lint, package, verify, and audit SKILL
+- [slab-pool](https://slab-pool.wyattau.com/): a published Rust crate: lock-free slab object pool: tagged-pointer ABA protection, RAII guards, loom+miri verified
+- [Solid FX](https://solid-fx.wyattau.com/): Animated interactive SolidJS components
+- [statement-camt: ISO 20022 CAMT](https://statement-camt.wyattau.com/): a published Rust crate: iSO 20022 CAMT
+- [statement-ofx](https://statement-ofx.wyattau.com/): a published Rust crate: oFX bank statement adapter producing recon-kit Statements: sign-normalising, float-free amounts, zero dependencies beyond the model
+- [Suture](https://suture.wyattau.com/): Document and data connector suite
+- [Tachyon](https://tachyon.wyattau.com/): JIT documentation server
+- [tantivy-ext](https://tantivy-ext.wyattau.com/): a published Rust crate: full-text search for Rust: Tantivy wrapper with autocomplete, highlighting, and typed queries
+- [telemetry-init](https://telemetry-init.wyattau.com/): a published Rust crate: one-call observability bootstrap for Rust services: tracing + metrics + OTLP wired with estate defaults
+- [test-kit](https://test-kit.wyattau.com/): a published Rust crate: executor probes and poll assertion helpers for async tests: deterministic busy_block_on, noop contexts, Ready/Pending assertions
+- [text-kit](https://text-kit.wyattau.com/): a published Rust crate: total text primitives: HTML/XML escaping, percent encoding, ASCII slugs, boundary-safe truncation
+- [theme-egui](https://theme-egui.wyattau.com/): a published Rust crate: egui/epaint lowering for theme-kit: the adapter that makes the estate token contract real in chisel-doc, chisel-platform's future front-end, and any egui app
+- [theme-kit](https://theme-kit.wyattau.com/): a published Rust crate: typed design-token contract for the estate: DTCG 2025
+- [tokenkit](https://tokenkit.wyattau.com/): a published Rust crate: type-safe JWT encode/decode for Rust with configurable validation, secret rotation, key rotation, and revocation support
+- [trendkit](https://trendkit.wyattau.com/): a published Rust crate family: dev-trend crawler CLI: snapshot collectors, velocity report, personal ranking
+- [tui-actions](https://tui-actions.wyattau.com/): a published Rust crate: terminal action/keymap layer for Rust: chord parsing (ctrl+s, leader sequences), modal context stacks, conflict and unbound-key detection, help rows derived from the live keymap
+- [type-kit](https://type-kit.wyattau.com/): a published Rust crate: fixed-point decimals with explicit rounding policy
+- [typed-id: Type-safe ID newtypes via derive macro](https://typed-id.wyattau.com/): a published Rust crate family: type-safe ID newtypes via derive macro
+- [uds-kit](https://uds-kit.wyattau.com/): a published Rust crate: timeout-aware Unix domain socket connect/read/write helpers for Tokio: transport-only, protocol-agnostic
+- [ui-text-edit](https://ui-text-edit.wyattau.com/): a published Rust crate: text-field semantics for Rust GUIs: a buffer-agnostic TextBuffer, a grapheme-correct caret/selection/edit model, and an a11y-state bridge
+- [uring-http-kit](https://uring-http-kit.wyattau.com/): a published Rust crate family: single-thread io_uring event loop with hand-written HTTP/1
+- [uring-kit](https://uring-kit.wyattau.com/): a published Rust crate: reusable io_uring socket substrate: ring lifecycle, registered buffers, zero-copy socket ops (Linux)
+- [validkit](https://validkit.wyattau.com/): a published Rust crate family: unified input validation: typed newtypes for email, URL, phone, cron, tenant, locale with proptest
+- [vane](https://vane.wyattau.com/): a published Rust crate family: rust SDK for Vane's shared-memory sidecar transport
+- [vat-mtd](https://vat-mtd.wyattau.com/): a published Rust crate: hMRC Making Tax Digital VAT bridge — the typed submit/obligations contract, fraud-prevention headers, and the mapping from vat-return boxes
+- [vat-return](https://vat-return.wyattau.com/): a published Rust crate: vAT return boxes from AR invoices and AP bills: deductible-only input tax, per-currency, tax-point filtered
+- [vat-rules](https://vat-rules.wyattau.com/): a published Rust crate: tax categories, exemption codes, document types and rounding regimes shared by the AR and AP sides of an accounting ledger
+- [webauthn-kit](https://webauthn-kit.wyattau.com/): a published Rust crate: standalone WebAuthn/FIDO2 passkey verification kit for Rust: CTAP2 parsing, COSE ES256/RS256 via ring, replay/freshness protection, sign-count clone detection
+- [webhookkit](https://webhookkit.wyattau.com/): a published Rust crate: verify webhook signatures in Rust: with a nostd-compatible core
+- [wire-kit](https://wire-kit.wyattau.com/): a published Rust crate: zero-copy binary wire codecs: SBE block encoding and FIX 4
+- [worker-kit](https://worker-kit.wyattau.com/): a published Rust crate: periodic job scheduling for Rust services: jittered intervals, graceful drain, breaker-aware failure budgets, optional leader election
+- [ws-barbican](https://ws-barbican.wyattau.com/): a published Rust crate: barbican wrapper for ws-kit: JWT auth via header/query/cookie
+- [ws-kit](https://ws-kit.wyattau.com/): a published Rust crate: generic authenticated typed WebSocket: BroadcastHub, RoomManager, heartbeat
+- [xcp-core](https://xcp-core.wyattau.com/): a published Rust crate: xCP on CAN: Universal Measurement and Calibration Protocol: commands, responses, DAQ lists
