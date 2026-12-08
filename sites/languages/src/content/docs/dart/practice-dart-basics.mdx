@@ -9,7 +9,7 @@ categories:
   - Dart
 ---
 
- import PracticeProblem from "@components/PracticeProblem";
+import PracticeProblem from "@components/PracticeProblem";
 
 <PracticeProblem client:only="solid-js" question={"What happens when you declare `String name;` in a Dart file with null safety enabled?"} options={["Compilation error: non-nullable variable must be initialized", "name is set to null", "name is set to an empty string", "It compiles successfully"]} correctAnswer={0} explanation={"With null safety enabled, all non-nullable variables must be initialized at declaration. `String name;` without an initializer or `late` keyword produces a compilation error. To fix: initialize it (`String name = 'Alice';`), make it nullable (`String? name;`), or defer with `late` (`late String name;`)."} difficulty="hard" />
 

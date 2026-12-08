@@ -7,7 +7,7 @@ tags:
 description: "8 auto-graded practice problems covering Rust ownership, lifetimes, references, and smart pointers. Select an answer, submit, and review the explanation."
 ---
 
- import PracticeProblem from "@components/PracticeProblem";
+import PracticeProblem from "@components/PracticeProblem";
 
 <PracticeProblem client:only="solid-js" question={"Which of the following will compile without errors?"} options={["let x = 5; let y = x; println!(\\\"{}\\\", x);", "let x = String::from(\\\"hi\\\"); let y = x; println!(\\\"{}\\\", x);", "let x = vec![1]; let y = x; x.push(2);", "let r1 = &mut s; let r2 = &mut s;"]} correctAnswer={0} explanation={"Integer types like `i32` implement the `Copy` trait, so `let y = x` copies the value rather than moving it. `x` remains valid and can still be used. `String` and `Vec` do not implement `Copy`, so the other options fail."} difficulty="medium" />
 
