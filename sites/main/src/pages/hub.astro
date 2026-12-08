@@ -1,0 +1,56 @@
+---
+import Layout from '../layouts/Layout.astro'
+import meta from '../../../sites.meta.json'
+
+const subjects = Object.entries(meta.sites)
+  .map(([slug, info]) => ({ slug, name: info.name, url: `https://${slug}.wyattau.com/` }))
+  .sort((a, b) => a.name.localeCompare(b.name))
+const estate = (meta.estate_projects || []).slice().sort((a, b) => a.name.localeCompare(b.name))
+const total = subjects.length
+---
+
+<Layout title={`Site Hub | Wyatt's Notes`} description={`Every site in the Wyatt's Notes study network plus the open-source projects behind it: ${total} subject sites and ${estate.length} estate projects, all on one page.`}>
+  <style>
+    .hub-wrap{max-width:54rem;margin:0 auto;padding:2.5rem 1.5rem 3rem}
+    .hub-estate{font-size:.85rem;color:var(--wn-text-dim);margin-bottom:2rem}
+    .hub-estate a{color:var(--wn-accent,#ff6b35);text-decoration:none}
+    h1{font-size:2.2rem;letter-spacing:-.02em;margin-bottom:.5rem}
+    .hub-lead{color:var(--wn-text-dim);font-size:1.1rem;margin-bottom:1.5rem;max-width:44rem}
+    h2{font-size:1.35rem;margin-top:2.25rem;margin-bottom:.75rem}
+    .hub-list{list-style:none;padding:0;margin:0}
+    .hub-list li{border-bottom:1px solid rgba(128,128,140,.25);padding:.55rem 0;display:flex;gap:.75rem;align-items:baseline;flex-wrap:wrap}
+    .hub-list a{color:var(--wn-accent,#ff6b35);text-decoration:none;font-weight:600}
+    .hub-list a:hover{text-decoration:underline}
+    .hub-desc{color:var(--wn-text-dim);font-size:.92rem}
+    .hub-count{font-size:.8rem;color:var(--wn-text-dim);margin-left:auto}
+    .hub-llms{margin-top:2rem;font-size:.85rem;color:var(--wn-text-dim)}
+    .hub-llms a{color:var(--wn-accent,#ff6b35)}
+  </style>
+  <div class="hub-wrap">
+    <p class="hub-estate">Part of the <a href="https://wyattsnotes.wyattau.com/">WyattAu estate</a> &middot; <a href="https://engineering-standards.wyattau.com/">engineering contract</a></p>
+    <h1>Site Hub</h1>
+    <p class="hub-lead">One page, every destination: the {total} subject sites of the Wyatt's Notes study network and the open-source projects that build and audit it.</p>
+
+    <h2>Subject Sites</h2>
+    <ul class="hub-list">
+      {subjects.map((s) => (
+        <li>
+          <a href={s.url}>{s.name}</a>
+          <span class="hub-count">{s.url.replace('https://', '').replace('/', '')}</span>
+        </li>
+      ))}
+    </ul>
+
+    <h2>Estate Projects</h2>
+    <ul class="hub-list">
+      {estate.map((p) => (
+        <li>
+          <a href={p.url}>{p.name}</a>
+          <span class="hub-desc">{p.desc}</span>
+        </li>
+      ))}
+    </ul>
+
+    <p class="hub-llms">Machine-readable index: <a href="/llms.txt">/llms.txt</a> (includes both sections)</p>
+  </div>
+</Layout>
