@@ -1,6 +1,6 @@
 ---
-import Layout from '../layouts/Layout.astro'
 import meta from '../../../sites.meta.json'
+import Layout from '../layouts/Layout.astro'
 
 const subjects = Object.entries(meta.sites)
   .map(([slug, info]) => ({ slug, name: info.name, url: `https://${slug}.wyattau.com/` }))
