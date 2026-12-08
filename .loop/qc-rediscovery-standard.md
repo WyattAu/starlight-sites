@@ -1513,3 +1513,32 @@ NEXT SESSION QUEUE:
 4. Conversions remaining: python basics, ib english/history,
    statistical-mechanics, cbse physics, ib maths x2.
 5. Distractor-standard compliance sweep over existing 285 questions.
+
+## LANDING-PAGE WORKLIST CLEARED (2026-12-08)
+
+COMMIT: 11f2bfd75. Gate green.
+
+All 12 failing landing pages fixed with curated explore sections
+linking their real content: admissions (derived from top-level
+pages), chemistry, databases, gaokao, hsc, licensing (full 10-link
+section matching its 18-page corpus), linux, networking, security,
+truenas, tuning, professional-certs.
+
+AUDIT REFINEMENTS:
+- href-card links and frontmatter hero actions now count (the .mdx
+  card-component pages were false-flagged by the markdown-only
+  counter)
+- single-page sites exempt from the internal-link floor
+
+STATUS: landing pages failing 14 -> 0.
+
+REMAINING QUEUE:
+1. Maths-page repair campaign: 189 soft findings (left/right
+   imbalance, literal-brace grouping) -- then flip to hard.
+2. Ladder retrofit backlog under the per-block lens: 101 ladders
+   needing trap/tags/hint (true compliance 148/249).
+3. Conversions remaining: python basics (+11), ib english (+10),
+   ib history (+10), statistical-mechanics (+5), cbse physics (+4),
+   ib maths x2 (+29/+28).
+4. Distractor-standard compliance sweep over the 285 existing
+   questions (42% currently carry diagnoses).
