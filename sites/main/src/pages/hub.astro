@@ -1,6 +1,10 @@
 ---
-import meta from '../../../sites.meta.json'
+import fs from 'node:fs'
+import path from 'node:path'
 import Layout from '../layouts/Layout.astro'
+
+// SSOT meta lives at the repo root; read at build time (CI cwd = sites/main).
+const meta = JSON.parse(fs.readFileSync(path.join(process.cwd(), '../../sites.meta.json'), 'utf8'))
 
 const subjects = Object.entries(meta.sites)
   .map(([slug, info]) => ({ slug, name: info.name, url: `https://${slug}.wyattau.com/` }))
