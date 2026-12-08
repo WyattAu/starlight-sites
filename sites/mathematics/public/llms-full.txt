@@ -17197,7 +17197,6 @@ to each other, so they coincide. **5.** The codomain of the first arrow must be 
 </div>
 </details>
 
-
 The trap is assuming the naive reading suffices. The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny when the mechanism says otherwise.
 :::
 ## 2. Monomorphisms, Epimorphisms, and Isomorphisms
@@ -17742,7 +17741,6 @@ lists; neither can be longer than the other, so their lengths agree.
 
 </div>
 </details>
-
 
 The trap is assuming the naive reading suffices. The tempting shortcut skips the structural step: the trap is treating the formula as a substitute for understanding why it applies here.
 :::
@@ -20919,7 +20917,6 @@ lives in the algebra's derivation, independent of coordinates. **5.** Polynomial
 
 </div>
 </details>
-
 
 The trap is assuming the naive reading suffices. The fallacy is reading the result as a fact about the system rather than a fact about the model's domain: the naive answer dies at the boundary.
 :::

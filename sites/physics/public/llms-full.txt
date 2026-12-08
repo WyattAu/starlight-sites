@@ -41969,6 +41969,14 @@ This site holds two different things, and it matters which one you open.
 
     **Enter at [the Introduction](/intro/).**
   </Card>
+  <Card title="Practice and diagnostics" icon="seti:test">
+    Interactive practice with per-answer diagnosis, flashcard decks,
+    and diagnostic tests that tell you what you actually know --
+    spaced-repetition scheduling included.
+
+    **Test yourself at [Practice Mechanics](/practice-mechanics/) or the
+    [practice mega-test](/practice-problems/).**
+  </Card>
 </CardGrid>
 
 ## Why a course on this site at all
