@@ -50,6 +50,10 @@ def audit_landing(site: Path) -> tuple[str, list[str]]:
     words = len(re.sub(r"<[^>]+>|`[^`]*`", " ", body).split())
     if words < 150:
         fails.append(f"thin landing body ({words} words < 150)")
+    # single-page sites cannot meet an internal-link floor
+    page_count = len(list((site / "src/content/docs").rglob("*.md*"))) - 1
+    if page_count < 3:
+        return f"{site.name}: {page.name} (single-page site)", []
     links = len(re.findall(r"\]\(/", body)) + len(re.findall(r'href="', body)) + len(re.findall(r"link:\s*/", fmtext))
     if links < 3:
         fails.append(f"few internal links ({links})")

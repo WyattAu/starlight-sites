@@ -78,3 +78,8 @@ Keep practising and reviewing to master this topic.
 
 - [About This Site | professional-certs](/about/)
 - [AWS Cloud Practitioner | professional-certs](/aws/cloud-practitioner/)
+
+
+## Explore the site
+
+- [AWS Cloud Practitioner Essentials](/aws/cloud-practitioner-essentials/)
