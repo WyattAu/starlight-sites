@@ -1,5 +1,5 @@
 ---
-title: Chemistry - Atomic Structure and Bonding
+title: Chemistry - Atomic Structure and Bonding -- Chemistry
 description: "Particle properties and atomic structure for DSE Chemistry"
 -------- | ------------ | ---------------- | --------------- | --------------- | |"
 tags: [DSE, Chemistry]

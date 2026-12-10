@@ -1,6 +1,6 @@
 ---
 
-title: "Basics | Languages - Wyatt's Notes"
+title: "Basics | Languages - Wyatt's Notes -- Dart Basics"
 description: "This section covers basics concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---

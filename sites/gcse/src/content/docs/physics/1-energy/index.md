@@ -1,6 +1,6 @@
 ---
 
-title: "Energy | GCSE - Wyatt's Notes"
+title: "Energy | GCSE - Wyatt's Notes -- Physics Energy"
 description: "This section covers energy concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---

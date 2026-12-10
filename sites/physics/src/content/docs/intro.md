@@ -1,7 +1,7 @@
 ---
 
 date: 2026-07-23T21:57:32+01:00
-title: "Physics"
+title: "Physics -- Physics (Intro)"
 description: "Study notes for Physics with worked examples, practice problems, and key concepts for exam preparation."
 ---
 

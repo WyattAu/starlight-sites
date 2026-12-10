@@ -1,6 +1,6 @@
 ---
 
-title: "The Cold War"
+title: "The Cold War -- History (Cold war)"
 date: 2026-05-31
 tags:
   - IB History

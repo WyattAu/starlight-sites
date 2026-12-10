@@ -1,6 +1,6 @@
 ---
 
-title: "Nuclear Physics"
+title: "Nuclear Physics -- Physics"
 description: "This section covers nuclear physics concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---

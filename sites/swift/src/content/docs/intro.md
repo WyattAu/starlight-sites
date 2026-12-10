@@ -1,7 +1,7 @@
 ---
 
 date: 2026-07-23T21:57:32+01:00
-title: "Swift - Wyatt's Notes"
+title: "Swift - Wyatt's Notes -- Swift (Intro)"
 description: "Study notes for Swift with worked examples, practice problems, and key concepts for exam preparation."
 ---
 

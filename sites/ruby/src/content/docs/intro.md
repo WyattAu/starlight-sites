@@ -1,7 +1,7 @@
 ---
 
 date: 2026-07-23T21:57:32+01:00
-title: "Ruby - Wyatt's Notes"
+title: "Ruby - Wyatt's Notes -- Ruby (Intro)"
 description: "Study notes for Ruby with worked examples, practice problems, and key concepts for exam preparation."
 ---
 import Citations from '@components/Citations.astro'

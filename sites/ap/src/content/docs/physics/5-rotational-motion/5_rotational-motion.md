@@ -1,6 +1,6 @@
 ---
 
-title: "Rotational Motion"
+title: "Rotational Motion -- Physics (5_rotational motion)"
 description: "Study notes for Rotational Motion | AP - Wyatt's Notes with worked examples and practice questions."
 ---------------- | ----------------------------- | --------------- | | Displacement | Angle | | |"
 date: 2026-04-14

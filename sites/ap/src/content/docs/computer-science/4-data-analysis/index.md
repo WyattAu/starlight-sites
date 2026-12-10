@@ -1,6 +1,6 @@
 ---
 
-title: "Data Analysis"
+title: "Data Analysis -- Computer Science"
 description: "This section covers data analysis concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---

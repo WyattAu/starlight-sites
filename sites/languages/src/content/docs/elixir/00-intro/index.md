@@ -1,6 +1,6 @@
 ---
 
-title: "Intro | Languages - Wyatt's Notes"
+title: "Intro | Languages - Wyatt's Notes -- Elixir Intro"
 description: "This section covers intro concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---

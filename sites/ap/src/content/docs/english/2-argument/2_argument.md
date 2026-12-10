@@ -1,6 +1,6 @@
 ---
 
-title: "Argument"
+title: "Argument -- English (2_argument)"
 description: "Study notes for Argument with worked examples, practice problems, and key concepts for exam preparation."
 date: 2026-06-04T10:00:00.000Z
 tags:

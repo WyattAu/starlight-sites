@@ -1,7 +1,7 @@
 ---
 
 date: 2026-07-23T21:57:32+01:00
-title: "Kinematics -- Diagnostic Tests"
+title: "Kinematics -- Diagnostic Tests -- Maths Diagnostics"
 description: "A-Level Maths Kinematics -- Diagnostic Tests notes covering key definitions, core concepts, worked examples, and practice questions for solid revision."
 tableOfContents: false
 ---

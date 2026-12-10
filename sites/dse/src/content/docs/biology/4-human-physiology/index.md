@@ -1,6 +1,6 @@
 ---
 
-title: "Human Physiology"
+title: "Human Physiology -- Biology"
 description: "This section covers human physiology concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---

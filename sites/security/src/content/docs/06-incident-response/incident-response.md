@@ -254,7 +254,7 @@ Detection rules translate threat intelligence into automated alerts in your SIEM
 
 ```yaml
 ## Sigma rule: Detect suspicious PowerShell execution
-title: Suspicious PowerShell Encoded Command
+title: Incident Response
 status: production
 description: "NIST SP 800-61 Rev. 2 defines the incident response lifecycle as four phases: Preparation, Detection And Analysis, Containment Eradication and Recovery, and"
 logsource:

@@ -1,6 +1,6 @@
 ---
 
-title: "Diagnostics"
+title: "Diagnostics -- Biology"
 description: "Diagnostic test notes for highers Diagnostics covering key concepts, worked examples, and practice problems for exam preparation."
 date: 2026-01-01T00:00:00Z
 ---

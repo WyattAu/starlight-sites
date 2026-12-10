@@ -1,7 +1,7 @@
 ---
 
 date: 2026-07-23T21:57:32+01:00
-title: "Developmental Psychology"
+title: "Developmental Psychology -- Psychology Developmental"
 description: "Study notes for Developmental Psychology with worked examples, practice problems, and key concepts for exam preparation."
 ---
 

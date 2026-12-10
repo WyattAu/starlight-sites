@@ -1,6 +1,6 @@
 ---
 
-title: "Basic Economic Concepts"
+title: "Basic Economic Concepts -- Economics"
 description: "This section covers basic economic concepts concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---

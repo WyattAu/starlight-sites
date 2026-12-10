@@ -1,6 +1,6 @@
 ---
 
-title: "Magnetism"
+title: "Magnetism -- Physics"
 description: "This section covers magnetism concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---

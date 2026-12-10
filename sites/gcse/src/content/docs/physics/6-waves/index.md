@@ -1,6 +1,6 @@
 ---
 
-title: "Waves | GCSE - Wyatt's Notes"
+title: "Waves | GCSE - Wyatt's Notes -- Physics Waves"
 description: "This section covers waves concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---

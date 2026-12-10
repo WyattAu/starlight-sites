@@ -1,6 +1,6 @@
 ---
 
-title: "Cell Biology"
+title: "Cell Biology -- Biology"
 description: "This section covers cell biology concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---

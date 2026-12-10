@@ -1,6 +1,6 @@
 ---
 
-title: "Molecular Biology"
+title: "Molecular Biology -- Biology"
 description: "This section covers molecular biology concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---

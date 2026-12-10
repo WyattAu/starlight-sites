@@ -1,6 +1,6 @@
 ---
 
-title: "Atomic Structure"
+title: "Atomic Structure -- Chemistry (1_atomic structure)"
 description: "Study notes for Atomic Structure with worked examples, practice problems, and key concepts for exam preparation."
 date: 2026-04-14
 tags:

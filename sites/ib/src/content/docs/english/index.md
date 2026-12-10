@@ -1,6 +1,6 @@
 ---
 
-title: "English"
+title: "English -- Ib (Overview)"
 description: "This section covers english concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---

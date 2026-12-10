@@ -1,6 +1,6 @@
 ---
 
-title: "Network Tools"
+title: "Network Tools -- Networking (Overview)"
 description: "This section covers network tools concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---

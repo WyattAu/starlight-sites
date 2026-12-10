@@ -1,6 +1,6 @@
 ---
 
-title: "Incident Response"
+title: "Incident Response -- Security (Overview)"
 description: "This section covers incident response concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---

@@ -1,7 +1,7 @@
 ---
 
 date: 2026-07-23T21:57:32+01:00
-title: Special Relativity and Electromagnetism
+title: Special Relativity and Electromagnetism -- Electromagnetism (7_special relativity and electromagnetism)
 tags:
   - Physics
   - University

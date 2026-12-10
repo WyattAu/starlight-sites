@@ -1,6 +1,6 @@
 ---
 
-title: "Error Handling"
+title: "Error Handling -- Rust (Overview)"
 description: "This section covers error handling concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---

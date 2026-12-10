@@ -1,6 +1,6 @@
 ---
 
-title: "Control Flow"
+title: "Control Flow -- Ruby (1_control flow)"
 description: "Study notes for Control Flow with worked examples, practice problems, and key concepts for exam preparation."
 date: 2026-06-04T10:00:00.000Z
 tags:

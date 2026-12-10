@@ -1,7 +1,7 @@
 ---
 
 date: 2026-07-23T21:57:32+01:00
-title: "Lasers | Physics - Wyatt's Notes"
+title: "Lasers | Physics - Wyatt's Notes -- Optics And Waves (9_lasers)"
 tags:
   - Physics
   - University

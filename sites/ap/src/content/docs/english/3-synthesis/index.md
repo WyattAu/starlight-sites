@@ -1,6 +1,6 @@
 ---
 
-title: "Synthesis"
+title: "Synthesis -- English"
 description: "This section covers synthesis concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---

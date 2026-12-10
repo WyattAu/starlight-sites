@@ -1,6 +1,6 @@
 ---
 
-title: "Networks"
+title: "Networks -- Computer Science (3_networks)"
 description: "Study notes for Networks | GCSE - Wyatt's Notes with worked examples and practice questions."
 --------- | ----------------------------------- | --------------------------------------"
 date: 2026-04-14

@@ -1,7 +1,7 @@
 ---
 
 date: 2026-07-23T21:57:32+01:00
-title: "Coherence Theory"
+title: "Coherence Theory -- Optics And Waves (15_coherence theory)"
 tags:
   - Physics
   - University

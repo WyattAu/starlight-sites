@@ -1,6 +1,6 @@
 ---
 
-title: "Literary Analysis"
+title: "Literary Analysis -- English (1_literary analysis)"
 date: 2026-01-15T00:00:00.000Z
 tags:
   - alevel

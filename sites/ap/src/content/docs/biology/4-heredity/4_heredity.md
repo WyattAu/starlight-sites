@@ -1,6 +1,6 @@
 ---
 
-title: "Heredity"
+title: "Heredity -- Biology (4_heredity)"
 description: "Qualifications Biology Heredity notes covering key definitions, core concepts, worked examples, and practice questions for practical revision."
 date: 2026-04-14
 tags:

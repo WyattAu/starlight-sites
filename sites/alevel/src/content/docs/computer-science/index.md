@@ -1,6 +1,6 @@
 ---
 
-title: "Computer Science"
+title: "Computer Science -- Alevel (Overview)"
 description: "This section covers computer science concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---

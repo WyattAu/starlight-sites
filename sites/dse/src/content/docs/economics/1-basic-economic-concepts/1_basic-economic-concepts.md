@@ -1,5 +1,5 @@
 ---
-title: "Basic Economic Concepts"
+title: "Basic Economic Concepts -- Economics (1_basic economic concepts)"
 description: "Scarcity is the fundamental economic problem: human wants are unlimited, but the resources available To satisfy those wants are limited. Because resources"
 date: 2026-04-08T00:00:00.000Z
 tags: [DSE, Economics]

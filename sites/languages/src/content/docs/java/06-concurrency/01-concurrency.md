@@ -1,7 +1,7 @@
 ---
 
 date: 2026-07-23T21:57:32+01:00
-title: "Concurrency"
+title: "Concurrency -- Java (01 concurrency)"
 description: "Study notes for Concurrency with worked examples, practice problems, and key concepts for exam preparation."
 categories: ["java"]
 ---

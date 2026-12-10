@@ -1,7 +1,7 @@
 ---
 
 date: 2026-07-23T21:57:32+01:00
-title: "Mechanics"
+title: "Mechanics -- Physics"
 description: "A-Level Physics Mechanics notes covering key definitions, core concepts, worked examples, and practice questions for in-depth review and exam preparation."
 ---
 

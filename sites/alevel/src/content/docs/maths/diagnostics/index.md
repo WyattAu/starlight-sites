@@ -1,6 +1,6 @@
 ---
 
-title: "Diagnostics"
+title: "Diagnostics -- Maths"
 description: "Study notes and resources for Diagnostics"
 date: 2026-01-01T00:00:00Z
 ---

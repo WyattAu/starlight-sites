@@ -1,6 +1,6 @@
 ---
 
-title: "Forces | GCSE - Wyatt's Notes"
+title: "Forces | GCSE - Wyatt's Notes -- Physics Forces"
 description: "This section covers forces concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---

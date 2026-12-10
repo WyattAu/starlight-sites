@@ -1,6 +1,6 @@
 ---
 
-title: "Kinematics"
+title: "Kinematics -- Maths Mechanics"
 description: "Study notes for Kinematics | A-Level - Wyatt's Notes with worked examples and practice questions."
 ---------- | ------- | ------------------------------ | | AQA | Paper 1 | 1D kinematics, projectiles | | Edexcel | P1 | Similar"
 date: 2025-06-02T16:25:28.480Z

@@ -1,6 +1,6 @@
 ---
 
-title: "Computing Systems"
+title: "Computing Systems -- Computer Science (2_computing systems)"
 description: "Study notes for Computing Systems | AP - Wyatt's Notes with worked examples and practice questions."
 ---------------- | ---------------------------------------------- | | CPU | Executes instructions, performs calculations | | RAM"
 date: 2026-04-14

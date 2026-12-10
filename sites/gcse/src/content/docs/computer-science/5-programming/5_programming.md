@@ -1,6 +1,6 @@
 ---
 
-title: "Programming"
+title: "Programming -- Computer Science (5_programming)"
 description: "Programming: comprehensive educational content notes with precise definitions, worked examples, common pitfalls, and practice problems."
 date: 2026-04-14
 tags:

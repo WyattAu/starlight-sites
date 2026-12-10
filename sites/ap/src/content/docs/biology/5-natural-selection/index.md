@@ -1,6 +1,6 @@
 ---
 
-title: "Natural Selection"
+title: "Natural Selection -- Biology"
 description: "This section covers natural selection concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---

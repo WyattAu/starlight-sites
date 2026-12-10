@@ -1,7 +1,7 @@
 ---
 
 date: 2026-07-23T21:57:32+01:00
-title: "Fourier Optics"
+title: "Fourier Optics -- Optics And Waves (14_fourier optics 10)"
 tags:
   - Physics
   - University

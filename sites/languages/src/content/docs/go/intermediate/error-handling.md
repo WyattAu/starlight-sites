@@ -1,6 +1,6 @@
 ---
 
-title: "Error Handling"
+title: "Error Handling -- Go Intermediate"
 description: "Study notes for Error Handling with worked examples, practice problems, and key concepts for exam preparation."
 date: 2026-04-18
 tags:

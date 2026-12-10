@@ -1,6 +1,6 @@
 ---
 
-title: "Async | Languages - Wyatt's Notes"
+title: "Async | Languages - Wyatt's Notes -- Python Async"
 description: "This section covers async concepts, definitions, and applications with worked examples and practice problems."
 date: 2026-01-01T00:00:00Z
 ---

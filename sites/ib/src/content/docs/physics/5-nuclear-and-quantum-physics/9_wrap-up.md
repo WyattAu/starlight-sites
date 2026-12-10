@@ -1,6 +1,6 @@
 ---
 
-title: "Wrap Up"
+title: "Wrap Up -- Physics Nuclear And Quantum Physics"
 description: "Study notes for Wrap Up with worked examples, practice problems, and key concepts for exam preparation."
 date: 2024-01-01T00:00:00Z
 tags:
