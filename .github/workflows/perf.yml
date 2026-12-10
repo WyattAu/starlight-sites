@@ -1,0 +1,51 @@
+name: Perf
+
+# Phase-0 performance baseline (pilot: physics, the flagship site).
+# Advisory while the baseline is being established; thresholds flip to
+# blocking per docs/perf-audit.md once the numbers land.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "sites/physics/**"
+      - "shared/**"
+      - ".github/workflows/perf.yml"
+  workflow_dispatch:
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: oven-sh/setup-bun@v2
+
+      - name: Install dependencies
+        run: cd sites/physics && bun install --frozen-lockfile
+
+      - name: Build physics
+        run: cd sites/physics && bun run build
+
+      - name: Lighthouse (page classes x 3 runs, advisory)
+        continue-on-error: true
+        run: |
+          npx --yes @lhci/cli@0.14.x autorun \
+            --collect.staticDistDir=sites/physics/dist \
+            --collect.numberOfRuns=3 \
+            --collect.url=http://localhost/index.html \
+            --collect.url=http://localhost/course/a1-models-not-truths/index.html \
+            --collect.url=http://localhost/3-electromagnetism/1_maxwell-s-equations/index.html \
+            --collect.url=http://localhost/practice-mechanics/index.html \
+            --collect.url=http://localhost/diagnostics/diag-physics/index.html
+
+      - name: Upload Lighthouse results
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-results
+          path: |
+            .lighthouseci/**/*.report.html
+            .lighthouseci/lhr-*.json
+          retention-days: 30
+          if-no-files-found: warn
