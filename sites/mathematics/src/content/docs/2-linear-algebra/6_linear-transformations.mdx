@@ -125,7 +125,7 @@ in different bases and share the same eigenvalues, determinant, and trace.
 
 **Problem.** Let $T : \mathbb{R}^2 \to \mathbb{R}^2$ be defined by $T(x, y) = (2x + y, x + 2y)$. (a)
 Find $[T]_{\mathcal{E}}$ where $\mathcal{E}$ is the standard basis. (b) Find $[T]_{\mathcal{B}}$
-where $\mathcal{B} = \{(1, 1), (1, -1)\}$. (c) Verify that
+where $\mathcal{B} = {(1, 1), (1, -1)}$. (c) Verify that
 $[T]_{\mathcal{B}} = P^{-1}[T]_{\mathcal{E}} P$.
 
 <details>
@@ -172,7 +172,7 @@ Linear functionals $f : V \to F$. Elements of $V^*$ are called **covectors**.
 **Proposition 6.6.** If $\dim(V) = n \lt \infty$ Then $\dim(V^*) = n$.
 
 _Proof._ Let $\{\mathbf{e}_1, \ldots, \mathbf{e}_n\}$ be a basis for $V$. Define the **dual basis**
-$\{\varphi_1, \ldots, \varphi_n\} \subseteq V^*$ by $\varphi_i(\mathbf{e}_j) = \delta_{ij}$ (the
+${\varphi_1, \ldots, \varphi_n} \subseteq V^*$ by $\varphi_i(\mathbf{e}_j) = \delta_{ij}$ (the
 Kronecker Delta). Each $\varphi_i$ is a well-defined linear functional since it is defined on a
 basis and Extended linearly. These are linearly independent: if $\sum c_i \varphi_i = 0$ Then
 applying to $\mathbf{e}_j$ gives $c_j = 0$. They span $V^*$: for any $f \in V^*$,
@@ -187,7 +187,7 @@ _Intuition._ The double dual "recovers" the original space. A vector $\mathbf{v}
 with the functional on $V^*$ that evaluates each covector at $\mathbf{v}$.
 
 **Example.** For $V = \mathbb{R}^3$ with standard basis, the dual basis
-$\{\varphi_1, \varphi_2, \varphi_3\}$ Is given by $\varphi_i(x_1, x_2, x_3) = x_i$. The functional
+${\varphi_1, \varphi_2, \varphi_3}$ Is given by $\varphi_i(x_1, x_2, x_3) = x_i$. The functional
 $f(x_1, x_2, x_3) = 3x_1 - 2x_2 + x_3$ Corresponds to the covector
 $3\varphi_1 - 2\varphi_2 + \varphi_3$ in $V^*$.
 
@@ -211,7 +211,7 @@ Intersection of subspaces is a subspace.
 
 For the dimension: let $\dim(W) = k$ and extend a basis $\{\mathbf{w}_1, \ldots, \mathbf{w}_k\}$ Of
 $W$ to a basis $\{\mathbf{w}_1, \ldots, \mathbf{w}_k, \mathbf{w}_{k+1}, \ldots, \mathbf{w}_n\}$ of
-$V$. Let $\{\varphi_1, \ldots, \varphi_n\}$ be the dual basis. Then $f \in W^0$ iff
+$V$. Let ${\varphi_1, \ldots, \varphi_n}$ be the dual basis. Then $f \in W^0$ iff
 $f(\mathbf{w}_i) = 0$ For $i = 1, \ldots, k$. Writing $f = \sum c_j \varphi_j$ We need $c_i = 0$ for
 $i = 1, \ldots, k$. So $f = \sum_{j=k+1}^n c_j \varphi_j$ Giving $\dim(W^0) = n - k$. $\blacksquare$
 

@@ -292,8 +292,8 @@ $$
 
 Bosons: $[a_i, a_j^\dagger] = \delta_{ij}$, $[a_i, a_j] = 0$, $[a_i^\dagger, a_j^\dagger] = 0$
 
-Fermions: $\{a_i, a_j^\dagger\} = \delta_{ij}$, $\{a_i, a_j\} = 0$,
-$\{a_i^\dagger, a_j^\dagger\} = 0$
+Fermions: ${a_i, a_j^\dagger} = \delta_{ij}$, ${a_i, a_j} = 0$,
+${a_i^\dagger, a_j^\dagger} = 0$
 
 The many-body Hamiltonian for interacting fermions:
 
@@ -506,7 +506,7 @@ $$
 $$
 
 where $\gamma^0 = \beta$, $\gamma^i = \beta\alpha_i$, and
-$\{ \gamma^\mu, \gamma^\nu \} = 2g^{\mu\nu}$.
+${ \gamma^\mu, \gamma^\nu } = 2g^{\mu\nu}$.
 
 There are two positive-energy spinors ($E = +\sqrt{p^2c^2 + m^2c^4}$, spin up/down) and two
 negative-energy spinors ($E = -\sqrt{p^2c^2 + m^2c^4}$). The negative-energy solutions are
@@ -774,7 +774,7 @@ not from irreversible logic.
 
 ### 8.4 The Deutsch–Jozsa Algorithm
 
-**Problem:** Given a function $f: \{0,1\}^n \to \{0,1\}$ promised to be either constant (all 0s or
+**Problem:** Given a function $f: {0,1}^n \to {0,1}$ promised to be either constant (all 0s or
 all 1s) or balanced (exactly half 0s, half 1s), determine which.
 
 **Classical:** Requires $2^{n-1} + 1$ queries in the worst case.

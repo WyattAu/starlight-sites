@@ -58,7 +58,7 @@ regular representation.
 
 **Definition (F).** A **representation** of $G$ on a complex vector space $V$
 is a homomorphism $\rho : G \to GL(V)$. It is **irreducible** if the only
-$G$-invariant subspaces are $\{0\}$ and $V$.
+$G$-invariant subspaces are ${0}$ and $V$.
 
 **Definition (F).** The **character** of $\rho$ is $\chi_\rho(g) = \operatorname{tr}(\rho(g))$.
 

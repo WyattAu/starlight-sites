@@ -143,7 +143,7 @@ The Phragmén-Lindelöf principle extends the maximum modulus principle to unbou
 imposing growth conditions.
 
 **Theorem 11.9 (Phragmén-Lindelöf).** Let $f$ be analytic on the sector
-$S = \{z : 0 < \arg z < \pi/\alpha\}$ and continuous on its closure. If $|f(z)| \leq M$ on the
+$S = {z : 0 < \arg z < \pi/\alpha}$ and continuous on its closure. If $|f(z)| \leq M$ on the
 boundary and $|f(z)| \leq Ce^{|z|^\beta}$ for some $\beta < \alpha$, then $|f(z)| \leq M$ for all
 $z \in S$.
 

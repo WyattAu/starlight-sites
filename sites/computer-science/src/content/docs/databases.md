@@ -258,12 +258,12 @@ GROUP BY S.sid, S.name;
 
 ### 2.4 Relational Calculus
 
-**Tuple relational calculus.** A query has the form $\\{t \mid P(t)\\}$ where $t$ is a tuple
+**Tuple relational calculus.** A query has the form ${t \mid P(t)}$ where $t$ is a tuple
 variable And $P$ is a well-formed formula. The formula is built from:
 
 - Atoms: $t \in R$ (tuple $t$ is in relation $R$), $t[A] \mathbin{\mathrm{op} s[A]}$ (comparison),
   $t[A] \mathbin{\mathrm{op} c}$ (comparison with constant), where
-  $\mathrm{op} \in \\{=, \neq, \lt, \gt, \le, \ge\\}$.
+  $\mathrm{op} \in {=, \neq, \lt, \gt, \le, \ge}$.
 - Logical connectives: $\land$ (and), $\lor$ (or), $\lnot$ (not).
 - Quantifiers: $\exists t$ (there exists), $\forall t$ (for all).
 
@@ -272,14 +272,14 @@ $$
 $$
 
 **Domain relational calculus.** Variables range over individual attribute domains (not entire
-tuples). A query has the form $\\{\langle x_1, \ldots, x_k \rangle \mid P(x_1, \ldots, x_k)\\}$.
+tuples). A query has the form ${\langle x_1, \ldots, x_k \rangle \mid P(x_1, \ldots, x_k)}$.
 
 $$
 \{ \langle n \rangle \mid \exists s, g \;(\mathrm{Takes}(s, \mathrm{'CS101'}, g) \land \mathrm{Student}(s, n, \ldots) \land g = \mathrm{'A'})\}
 $$
 
 **Safety.** A calculus expression is **safe** if it yields a finite relation. The expression
-$\\{t \mid \lnot(t \in R)\\}$ is unsafe (it includes every tuple not in $R$ An infinite set). We
+${t \mid \lnot(t \in R)}$ is unsafe (it includes every tuple not in $R$ An infinite set). We
 Restrict variables to domains of the relations appearing in the query.
 
 **Theorem 2.2 (Codd).** Relational algebra and relational calculus (both tuple and domain) are
@@ -777,7 +777,7 @@ A **prime attribute** is an attribute that belongs to some candidate key.
 _Proof._ BCNF requires $X$ to be a superkey for every non-trivial FD $X \to A$. 3NF allows $X$ to be
 A superkey **or** $A$ to be prime. Since the BCNF condition is stricter, every BCNF relation is in
 3NF. For the converse, consider $R(A, B, C)$ with FDs $AB \to C$ and $C \to B$. Candidate keys:
-$\\{AB\\}$, $\\{AC\\}$. $C \to B$ does not violate 3NF ($B$ is prime) but violates BCNF ($C$ is not
+${AB}$, ${AC}$. $C \to B$ does not violate 3NF ($B$ is prime) but violates BCNF ($C$ is not
 a Superkey). $\blacksquare$
 
 ### 4.3 Decomposition
@@ -863,36 +863,36 @@ Is the strongest normal form guaranteeing dependency-preserving, lossless-join d
 <details>
 <summary>Worked Example 4.1: BCNF Decomposition Algorithm</summary>
 
-**Relation:** $R(A, B, C, D, E)$ with FDs $F = \\{A \to B, BC \to E, ED \to A\\}$.
+**Relation:** $R(A, B, C, D, E)$ with FDs $F = {A \to B, BC \to E, ED \to A}$.
 
-**Step 1.** Find candidate keys. Compute $A^+ = \\{A, B\\}$.
-$BC^+ = \\{B, C, E, D, A\\} = \\{A, B, C, D, E\\}$. So $BC$ is a candidate key. Check $ED$:
-$ED^+ = \\{E, D, A, B, C\\} = \\{A, B, C, D, E\\}$. So $ED$ is Also a candidate key. Prime
+**Step 1.** Find candidate keys. Compute $A^+ = {A, B}$.
+$BC^+ = {B, C, E, D, A} = {A, B, C, D, E}$. So $BC$ is a candidate key. Check $ED$:
+$ED^+ = {E, D, A, B, C} = {A, B, C, D, E}$. So $ED$ is Also a candidate key. Prime
 attributes: $B, C, D, E$.
 
 **Step 2.** Check BCNF. $A \to B$: $A$ is not a superkey (since $A^+ \neq R$). Violates BCNF.
-Decompose on $A \to B$: $R_1 = \\{A, B\\}$ and $R_2 = \\{A, C, D, E\\}$.
+Decompose on $A \to B$: $R_1 = {A, B}$ and $R_2 = {A, C, D, E}$.
 
-**Step 3.** $R_1 = \\{A, B\\}$ is in BCNF (FD $A \to B$ with $A$ as superkey).
+**Step 3.** $R_1 = {A, B}$ is in BCNF (FD $A \to B$ with $A$ as superkey).
 
-For $R_2 = \\{A, C, D, E\\}$ with FDs restricted to $R_2$: $BC \to E$ involves $B$ which is not in
+For $R_2 = {A, C, D, E}$ with FDs restricted to $R_2$: $BC \to E$ involves $B$ which is not in
 $R_2$ So it is dropped. $ED \to A$ holds. Also, $A \to B$ involves $B$ not in $R_2$ So it is dropped.
 Check for implied FDs: $A \to B$ in $R$ implies $AC \to BC$ (augmentation), so $AC \to E$ in $R$
 (since $BC \to E$). But $AC$ is not a superkey of $R_2$... Wait, let us recheck.
 
 Actually, from $BC \to E$ and the fact that $B$ is not in $R_2$ We cannot directly use $BC \to E$ In
 $R_2$. We should compute the projection of $F$ onto $R_2$:
-$F_2 = \\{ED \to A, A \to \varnothing\\}$. So the only non-trivial FD in $R_2$ is $ED \to A$. Is
+$F_2 = {ED \to A, A \to \varnothing}$. So the only non-trivial FD in $R_2$ is $ED \to A$. Is
 $ED$ a superkey of $R_2$? $ED^+ = \\{E, D, A\\} \neq
 \\{A, C, D, E\\}$ (missing $C$). So $ED$ is not
 a superkey of $R_2$.
 
 Hmm, we need to be more careful. Let us check if $C$ is determined by $ED$ in the original $R$.
-$ED^+$ in $R = \\{E, D, A, B\\}$ Which does not include $C$. So $C$ is not determined.
+$ED^+$ in $R = {E, D, A, B}$ Which does not include $C$. So $C$ is not determined.
 
-This means $R_2 = \\{A, C, D, E\\}$ has no non-trivial FDs that hold (other than keys determining
+This means $R_2 = {A, C, D, E}$ has no non-trivial FDs that hold (other than keys determining
 all Attributes). Check: candidate keys of $R_2$ must be superkeys. Since $ED \to A$ holds but $ED$
-does Not determine $C$ We need $EDC$ as a key: $EDC^+ = \\{E, D, C, A, B\\} = R$ (all of $R$). So in
+does Not determine $C$ We need $EDC$ as a key: $EDC^+ = {E, D, C, A, B} = R$ (all of $R$). So in
 $R_2$, $EDC$ is a candidate key (since it determines all attributes of $R_2$: $EDC \to A$ and
 $A \to
 \varnothing$ in $R_2$, so $EDC^+ = \\{A, C, D, E\\}$). $R_2$ is in BCNF since the only
@@ -901,23 +901,23 @@ $ED^+ \cap R_2 = \\{A, D, E\\}
 \neq R_2$, $ED$ is not a superkey.
 
 But wait -- there are no other non-trivial FDs in $R_2$. The only one is $ED \to A$ Which violates
-BCNF. Decompose: $R_{2a} = \\{E, D, A\\}$ and
+BCNF. Decompose: $R_{2a} = {E, D, A}$ and
 $R_{2b} = \\{A, C, D, E\\} \setminus \\{E, D, A\\} =
 \\{C\\}$.
 
-Hmm, $\\{C\\}$ alone is a relation with no non-trivial FDs, so it is in BCNF.
-$R_{2a} = \\{E, D, A\\}$ With $ED \to A$: $ED$ is a superkey (it determines all three attributes).
+Hmm, ${C}$ alone is a relation with no non-trivial FDs, so it is in BCNF.
+$R_{2a} = {E, D, A}$ With $ED \to A$: $ED$ is a superkey (it determines all three attributes).
 BCNF.
 
-**Final decomposition:** $R_1 = \\{A, B\\}$, $R_{2a} = \\{A, D, E\\}$, $R_{2b} = \\{C\\}$.
+**Final decomposition:** $R_1 = {A, B}$, $R_{2a} = {A, D, E}$, $R_{2b} = {C}$.
 
-**Lossless check:** $R_1 \cap R_{2a} = \\{A\\}$, $A \to B$ (from $F$), so $R_1 \bowtie R_{2a}$ is
-lossless. $R_{2a} \cap R_{2b} = \varnothing$... This is problematic. $R_{2b} = \\{C\\}$ shares no
+**Lossless check:** $R_1 \cap R_{2a} = {A}$, $A \to B$ (from $F$), so $R_1 \bowtie R_{2a}$ is
+lossless. $R_{2a} \cap R_{2b} = \varnothing$... This is problematic. $R_{2b} = {C}$ shares no
 attributes with The others.
 
 The issue is that $C$ is a "dangling" attribute. This is correct -- $C$ appears only in the key $BC$
 of the original relation but is not functionally determined by anything except the full key. The
-Decomposition is technically correct but $R_{2b} = \\{C\\}$ by itself cannot be joined losslessly
+Decomposition is technically correct but $R_{2b} = {C}$ by itself cannot be joined losslessly
 with The others.
 
 This illustrates a limitation of BCNF decomposition: it may produce a relation with no common
@@ -1130,7 +1130,7 @@ me retrace. The point is that deletion can trigger cascading merges up the tree.
 
 ### 5.2 Hash Indexes
 
-**Static hashing.** A hash function $h : K \to \\{0, \ldots, B - 1\\}$ maps keys to $B$ buckets.
+**Static hashing.** A hash function $h : K \to {0, \ldots, B - 1}$ maps keys to $B$ buckets.
 Average lookup: $O(1)$ under uniform hashing. No support for range queries.
 
 **Collision handling.** When two keys hash to the same bucket, the DBMS must resolve the collision:
@@ -1174,7 +1174,7 @@ split. Simpler than extendible hashing but may have slightly higher overflow pro
 ### 5.3 Bitmap Indexes
 
 A **bitmap index** creates one bitmap per distinct value of an attribute. For a table with $n$ rows
-and attribute $A$ with values $\\{v_1, \ldots, v_k\\}$ Store $k$ bitmaps of $n$ bits each, where
+and attribute $A$ with values ${v_1, \ldots, v_k}$ Store $k$ bitmaps of $n$ bits each, where
 Bitmap $i$ has a 1 in position $j$ if row $j$ has $A = v_i$.
 
 **Use case:** Low-cardinality columns (gender, status, country). Bitmap indexes support fast bitwise
@@ -1866,12 +1866,12 @@ reader returns the most recent version among the 3 responses.
 
 **Problems 4--7:** Relational Model and Algebra
 
-1. Given relation `R(A, B, C, D, E)` with FDs $F = \\{AB \to C, C \to D, D \to E\\}$: (a) Find all
-   candidate keys. (b) Compute the attribute closure $\\{A, B\\}^+$. (c) Compute $\\{C\\}^+$ and
-   $\\{D\\}^+$.
+1. Given relation `R(A, B, C, D, E)` with FDs $F = {AB \to C, C \to D, D \to E}$: (a) Find all
+   candidate keys. (b) Compute the attribute closure ${A, B}^+$. (c) Compute ${C}^+$ and
+   ${D}^+$.
 
-2. Given `R(A, B, C)` with tuples $\\{(1,2,3), (1,2,4), (1,3,5), (2,2,3), (2,3,4)\\}$ and `S(B, C)`
-   with tuples $\\{(2,3), (3,5)\\}$: (a) Compute $\sigma_{B=2}(R)$. (b) Compute $R \bowtie S$. (c)
+2. Given `R(A, B, C)` with tuples ${(1,2,3), (1,2,4), (1,3,5), (2,2,3), (2,3,4)}$ and `S(B, C)`
+   with tuples ${(2,3), (3,5)}$: (a) Compute $\sigma_{B=2}(R)$. (b) Compute $R \bowtie S$. (c)
    Compute $R \div S$.
 
 3. Express the following query in relational algebra: "Find the names of students who have enrolled in at least two courses taught by the same instructor."
@@ -1899,11 +1899,11 @@ reader returns the most recent version among the 3 responses.
 
 **Problems 11--14:** Normalisation
 
-1. Given `R(A, B, C, D, E)` with FDs $F = \\{A \to BC, CD \to E, B \to D, E \to A\\}$: (a) Find all
+1. Given `R(A, B, C, D, E)` with FDs $F = {A \to BC, CD \to E, B \to D, E \to A}$: (a) Find all
     candidate keys. (b) Determine the highest normal form of $R$. Justify your answer. (c) If $R$ is
     not in BCNF, decompose it into BCNF relations. Verify each decomposition is lossless.
 
-2. Given `R(A, B, C, D)` with FDs $F = \\{A \to B, B \to C, C \to D, D \to A\\}$: (a) Find all
+2. Given `R(A, B, C, D)` with FDs $F = {A \to B, B \to C, C \to D, D \to A}$: (a) Find all
     candidate keys. (b) Decompose into BCNF. Is the decomposition dependency-preserving? (c) Show
     that $R$ is actually already in BCNF.
 

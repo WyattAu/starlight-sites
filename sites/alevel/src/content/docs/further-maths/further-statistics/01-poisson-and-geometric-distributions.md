@@ -639,7 +639,7 @@ were observed.
 ### Example 7.5: Fitting a Poisson distribution
 
 **Problem.** The number of email messages received per hour is recorded over 100 hours:
-$\{0: 5, 1: 15, 2: 25, 3: 30, 4: 15, 5: 7, 6: 3\}$. Estimate the parameter $\lambda$ and calculate
+${0: 5, 1: 15, 2: 25, 3: 30, 4: 15, 5: 7, 6: 3}$. Estimate the parameter $\lambda$ and calculate
 Expected frequencies.
 
 **Solution.**

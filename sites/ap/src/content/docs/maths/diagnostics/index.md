@@ -176,7 +176,7 @@ $$
 
 ### Sequences and Series (BC only)
 
-A **sequence** is an ordered list of numbers $\{a_n\}_{n=1}^{\infty}$. A **series** is the sum of a sequence: $\sum_{n=1}^{\infty} a_n$.
+A **sequence** is an ordered list of numbers ${a_n}_{n=1}^{\infty}$. A **series** is the sum of a sequence: $\sum_{n=1}^{\infty} a_n$.
 
 **Key convergence tests:**
 

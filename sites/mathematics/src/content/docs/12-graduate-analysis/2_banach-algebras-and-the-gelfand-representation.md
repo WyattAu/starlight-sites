@@ -120,7 +120,7 @@ $\chi(e) = 1$, $\|\chi\| = 1$.
 For the spectrum: $\lambda \in \sigma(x)$ iff $x - \lambda e$ lies in a proper
 ideal, which; in a commutative algebra with identity; is contained in a
 maximal ideal, whose kernel is a character $\chi$ with $\chi(x) = \lambda$. So
-$\sigma(x) = \{\chi(x) : \chi \in \Sigma\}$; *the spectrum is the range of the
+$\sigma(x) = {\chi(x) : \chi \in \Sigma}$; *the spectrum is the range of the
 function $x$ evaluates to on the character space*. $\blacksquare$
 
 **The Gelfand transform.** Define $\Gamma : \mathcal{A} \to C(\Sigma)$,

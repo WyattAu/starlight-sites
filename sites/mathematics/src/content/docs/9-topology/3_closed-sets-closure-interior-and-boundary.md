@@ -78,7 +78,7 @@ arbitrarily small neighbourhoods of a single point, not by any global property o
 $\overline{\mathbb{Q}} = \mathbb{R}$.
 
 **Example 3.5.** In $\mathbb{R}^2$ with the standard topology, the closure of the open unit disc
-$\{(x, y) : x^2 + y^2 < 1\}$ is the closed unit disc $\{(x, y) : x^2 + y^2 \leq 1\}$.
+${(x, y) : x^2 + y^2 < 1}$ is the closed unit disc ${(x, y) : x^2 + y^2 \leq 1}$.
 
 ### 3.3 Interior
 
@@ -131,7 +131,7 @@ Therefore $\overline{A} \cap \overline{X \setminus A} = \overline{A} \cap (X \se
 The symmetric definition makes $\partial A = \partial(X \setminus A)$ immediate: the boundary
 belongs to the set and its complement equally.
 
-**Example 3.7.** In $\mathbb{R}$: $\partial(0, 1) = \{0, 1\}$, $\partial\mathbb{Q} = \mathbb{R}$,
+**Example 3.7.** In $\mathbb{R}$: $\partial(0, 1) = {0, 1}$, $\partial\mathbb{Q} = \mathbb{R}$,
 $\partial\emptyset = \emptyset$.
 
 ### 3.5 Dense Sets
@@ -207,7 +207,7 @@ which axioms an operator must satisfy to be a closure operator, and the answer i
 
 Conversely, any operator $c : \mathcal{P}(X) \to \mathcal{P}(X)$ satisfying (K1)–(K4) is the
 closure operator of exactly one topology on $X$, namely
-$\tau_c = \{U \subseteq X : c(X \setminus U) = X \setminus U\}$.
+$\tau_c = {U \subseteq X : c(X \setminus U) = X \setminus U}$.
 
 **Proof.** The four axioms for $\overline{\phantom{A}}$: (K3) holds because every set in the family
 whose intersection defines $\overline{A}$ contains $A$. (K4) holds because $\emptyset$ is itself
@@ -231,10 +231,10 @@ satisfies $C = c(C) \supseteq c(A)$ by monotonicity. So $c(A)$ is that smallest 
 operator of $\tau_c$ is exactly $c$, and since the closed sets of $\tau_c$ are the fixed points of
 $c$, the topology is unique. $\blacksquare$
 
-**Example 3.10.** On $X = \{a, b\}$, the operator $c$ with $c(\emptyset) = \emptyset$,
-$c(\{a\}) = \{a, b\}$, $c(\{b\}) = \{b\}$, $c(\{a,b\}) = \{a,b\}$ satisfies (K1)–(K4). The topology
-it generates is $\{\emptyset, \{a\}, \{a, b\}\}$; the Sierpiński space of the next sections (with
-$a$ the open point). Note $c(\{a\}) \neq \{a\}$: the point $a$ is not closed, which is exactly the
+**Example 3.10.** On $X = {a, b}$, the operator $c$ with $c(\emptyset) = \emptyset$,
+$c({a}) = {a, b}$, $c({b}) = {b}$, $c({a,b}) = {a,b}$ satisfies (K1)–(K4). The topology
+it generates is ${\emptyset, {a}, {a, b}}$; the Sierpiński space of the next sections (with
+$a$ the open point). Note $c({a}) \neq {a}$: the point $a$ is not closed, which is exactly the
 failure of $T_1$.
 
 ### Key Relationships
@@ -254,19 +254,19 @@ failure of $T_1$.
 
 1. **Closed is not the opposite of open:** A set can be both open and closed (clopen), or neither. In $\mathbb{R}$ with the standard topology, $\emptyset$ and $\mathbb{R}$ are clopen; $[0,1)$ is neither.
 2. **Closure depends on the ambient space:** $(0,1)$ has closure $[0,1]$ in $\mathbb{R}$, but in $\mathbb{R}$ with the lower-limit topology, the closure includes additional limit points. The closure operation is relative to the topology.
-3. **Boundary points need not belong to the set:** $\partial(0,1) = \{0,1\}$ in $\mathbb{R}$, but neither 0 nor 1 is in $(0,1)$. The boundary of an open set is always contained in its complement.
+3. **Boundary points need not belong to the set:** $\partial(0,1) = {0,1}$ in $\mathbb{R}$, but neither 0 nor 1 is in $(0,1)$. The boundary of an open set is always contained in its complement.
 4. **Dense sets can have empty interior:** $\mathbb{Q}$ is dense in $\mathbb{R}$ yet has empty interior. A dense set has full closure but may be "full of holes" topologically.
 5. **Finite union vs infinite intersection:** Closed sets are only guaranteed closed under finite unions. An infinite union of closed sets (e.g., $\bigcup_{n=1}^\infty [1/n, 1]$) may not be closed.
 
 ### Worked Example: Closure and Boundary in Subspace Topology
 
-**Problem.** Let $A = (0,1] \times \{0\} \subset \mathbb{R}^2$. Find $\overline{A}$, $\operatorname{int}(A)$, and $\partial A$ in $\mathbb{R}^2$ with the standard topology.
+**Problem.** Let $A = (0,1] \times {0} \subset \mathbb{R}^2$. Find $\overline{A}$, $\operatorname{int}(A)$, and $\partial A$ in $\mathbb{R}^2$ with the standard topology.
 
 **Solution.** $A$ is a line segment on the $x$-axis, open at 0 and closed at 1.
 
-- $\overline{A} = [0,1] \times \{0\}$: The point $(0,0)$ is a limit point because every neighbourhood contains points of $A$.
+- $\overline{A} = [0,1] \times {0}$: The point $(0,0)$ is a limit point because every neighbourhood contains points of $A$.
 - $\operatorname{int}(A) = \emptyset$: No open ball in $\mathbb{R}^2$ is contained in a line segment.
-- $\partial A = \overline{A} = [0,1] \times \{0\}$: Every point of $A$ is also a boundary point since every neighbourhood contains points both in $A$ and $A^c$.
+- $\partial A = \overline{A} = [0,1] \times {0}$: Every point of $A$ is also a boundary point since every neighbourhood contains points both in $A$ and $A^c$.
 
 This illustrates that a set with empty interior is entirely contained in its boundary.
 

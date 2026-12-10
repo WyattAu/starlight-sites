@@ -231,7 +231,7 @@ def bst_predecessor(node):
 ## AVL Trees
 
 An AVL tree (Adelson-Velsky and Landis, 1962) is a self-balancing BST where the **balance factor**
-Of every node is in $\{-1, 0, 1\}$. The balance factor is the height of the right subtree minus the
+Of every node is in ${-1, 0, 1}$. The balance factor is the height of the right subtree minus the
 Height of the left subtree.
 
 ### Balance Factor
@@ -241,7 +241,7 @@ $$
 $$
 
 After every insertion or deletion, we walk back up from the modified node to the root, rebalancing
-as needed. The balance factor must be in $\{-1, 0, 1\}$ for every node.
+as needed. The balance factor must be in ${-1, 0, 1}$ for every node.
 
 ### Rotations
 

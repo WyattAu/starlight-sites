@@ -36,7 +36,7 @@ self-adjoint operator on a Hilbert space $H$. Then:
 1. All eigenvalues of $T$ are real.
 2. Eigenvectors corresponding to distinct eigenvalues are orthogonal.
 3. There exists an orthonormal basis of $H$ consisting of eigenvectors of $T$.
-4. If $\{\lambda_n\}$ are the nonzero eigenvalues with orthonormal eigenvectors $\{e_n\}$, then
+4. If ${\lambda_n}$ are the nonzero eigenvalues with orthonormal eigenvectors ${e_n}$, then
    $Tx = \sum_n \lambda_n \langle x, e_n\rangle e_n$.
 
 **Corollary 5.5.** A compact self-adjoint operator on an infinite-dimensional Hilbert space has at
@@ -128,7 +128,7 @@ are countable with $0$ the only accumulation point, and each eigenspace is
 finite-dimensional (an infinite orthonormal set inside one eigenspace would
 violate compactness the same way). $\blacksquare$
 
-*Step 4: the expansion.* Let $\{e_n\}$ be an orthonormal basis of
+*Step 4: the expansion.* Let ${e_n}$ be an orthonormal basis of
 $\overline{\operatorname{ran}}(T)$ of eigenvectors, which exists by
 inductively applying Step 1 to the orthogonal complement of the eigenvectors
 found so far; the complement is invariant under $T$ by self-adjointness, and
@@ -194,7 +194,7 @@ $\lambda \neq 0$. Then exactly one of the following holds:
 | Operator type       | Definition                        | Spectrum                          | Example                   |
 | ------------------- | --------------------------------- | --------------------------------- | ------------------------- |
 | Bounded             | $\|Tx\| \leq C\|x\|$              | Any compact set in $\mathbb{C}$  | Identity on $H$          |
-| Compact             | $T(B_X)$ is relatively compact    | $\{0\} \cup \{\lambda_n\}$, $\lambda_n \to 0$ | Integral operator |
+| Compact             | $T(B_X)$ is relatively compact    | ${0} \cup {\lambda_n}$, $\lambda_n \to 0$ | Integral operator |
 | Finite-rank         | $\dim T(H) < \infty$             | Finite set                        | Matrix                    |
 | Self-adjoint        | $T^* = T$                         | Real                              | Schrodinger operator     |
 | Normal              | $T^*T = TT^*$                     | Any compact set                   | Unitary, self-adjoint    |
@@ -246,7 +246,7 @@ compact in $C([0,1])$. Therefore $V$ is compact. $\blacksquare$
 **Problem 2.** Let $T$ be a compact self-adjoint operator on $H$ with eigenvalues $\lambda_n \to 0$.
 Show that $T$ has a maximum eigenvalue (in absolute value).
 
-**Solution.** Since $\lambda_n \to 0$, the set $\{|\lambda_n|\}$ has a maximum (attained at some
+**Solution.** Since $\lambda_n \to 0$, the set ${|\lambda_n|}$ has a maximum (attained at some
 finite index) if there are finitely many nonzero eigenvalues; otherwise, the maximum of $|\lambda_n|$
 is attained at the first eigenvalue (since they converge to $0$). In either case,
 $\max_n |\lambda_n| = \|T\|$ by the spectral radius formula for self-adjoint operators. $\blacksquare$

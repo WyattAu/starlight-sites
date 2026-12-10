@@ -233,7 +233,7 @@ Attempt the intersection there before reading the theorem.
 <summary>The two answers</summary>
 <div class="wn-spoiler-body">
 
-In $\mathbb{R}$ the intersection is exactly $\{0\}$: nested closed
+In $\mathbb{R}$ the intersection is exactly ${0}$: nested closed
 bounded intervals with lengths tending to zero have one common point.
 In $\mathbb{Q}$ the family around $\sqrt{2}$ has *empty*
 intersection: the one point every interval shares is irrational, and
@@ -268,7 +268,7 @@ distance at most every diameter, hence $0$. $\blacksquare$
 5. (M) Identify the theorem's ancestor in Stage D, and decide what makes this construction a theorem there rather than a definition.
 6. (M) Prove that a Cauchy sequence is bounded, in any metric space.
 7. (H) Trap: two disjoint closed sets in $\mathbb{R}$ can sit at distance zero (the integers, and the shifted reciprocals $n + 1/n$). Reconcile with Cantor's nested-interval theorem, and name the property the sets lack.
-8. (E) Define the diameter of a set, and compute it for $[0, 1] \times \{3\}$ in $\mathbb{R}^2$.
+8. (E) Define the diameter of a set, and compute it for $[0, 1] \times {3}$ in $\mathbb{R}^2$.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 4 and 7)</summary>
@@ -330,7 +330,7 @@ do not nest. The property they lack is nesting, the same property
 whose absence made slot 3's rational intersection possible.
 
 **8.** $\mathrm{diam}(S) := \sup_{x, y \in S} d(x, y)$; for
-$[0, 1] \times \{3\}$ it is $1$ (the second coordinate never varies).
+$[0, 1] \times {3}$ it is $1$ (the second coordinate never varies).
 Verification: the diameter realises the largest coordinate spread, and
 the frozen coordinate contributes zero.
 

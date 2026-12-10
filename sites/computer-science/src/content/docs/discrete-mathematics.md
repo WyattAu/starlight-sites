@@ -320,7 +320,7 @@ Logic.
 $(A \lor B)$ Where $A$ and $B$ are (possibly empty) sets of literals and $x$ is a propositional
 Variable.
 
-**Resolution refutation.** To show that clauses $\{C_1, \ldots, C_k\}$ entail clause $C$:
+**Resolution refutation.** To show that clauses ${C_1, \ldots, C_k}$ entail clause $C$:
 
 1. Add $\neg C$ to the clause set.
 2. Repeatedly apply the resolution rule to derive new clauses.
@@ -329,7 +329,7 @@ Variable.
 **Theorem 1.3 (Refutation completeness).** If a set of clauses is unsatisfiable, the empty clause
 Can be derived by resolution.
 
-**Worked Example.** Show that $\{p \lor q,\; \neg p \lor r,\; \neg q \lor \neg r\}$ entails
+**Worked Example.** Show that ${p \lor q,\; \neg p \lor r,\; \neg q \lor \neg r}$ entails
 $\neg r$.
 
 <details>
@@ -389,7 +389,7 @@ $$
 (A \cup B)^c = A^c \cap B^c, \quad (A \cap B)^c = A^c \cup B^c
 $$
 
-**Power set:** $\mathcal{P}(A) = \\{B : B \subseteq A\\}$. If $|A| = n$ Then
+**Power set:** $\mathcal{P}(A) = {B : B \subseteq A}$. If $|A| = n$ Then
 $|\mathcal{P}(A)| = 2^n$.
 
 ### 2.2 Relations
@@ -433,7 +433,7 @@ exactly 5 equivalence classes, forming the quotient $\mathbb{Z}/5\mathbb{Z}$.
 
 </details>
 
-**Worked Example.** Let $\preceq$ be divisibility on $A = \\{1, 2, 3, 4, 6, 12\\}$: $a \preceq b$
+**Worked Example.** Let $\preceq$ be divisibility on $A = {1, 2, 3, 4, 6, 12}$: $a \preceq b$
 iff $a \mid b$. Verify this is a partial order and identify the cover relations.
 
 <details>
@@ -531,7 +531,7 @@ $\blacksquare$
 
 _Proof (Diagonal argument)._ Suppose for contradiction that $\mathbb{R}$ is countable. Then
 the Interval $[0, 1)$ can be listed as $r_1, r_2, r_3, \ldots$ where each $r_i$ has a unique decimal
-Expansion $r_i = 0.d_{i1}d_{i2}d_{i3}\ldots$ with each $d_{ij} \in \\{0, 1, \ldots, 9\\}$ (choosing
+Expansion $r_i = 0.d_{i1}d_{i2}d_{i3}\ldots$ with each $d_{ij} \in {0, 1, \ldots, 9}$ (choosing
 the expansion that does not end in all 9s to avoid dual representations).
 
 Define $s = 0.s_1 s_2 s_3 \ldots$ by
@@ -541,7 +541,7 @@ s_i = \begin{cases} 5 & \mathrm{if}\; d_{ii} \neq 5 \\ 6 & \mathrm{if}\; d_{ii} 
 $$
 
 Then $s \in [0, 1)$ and $s$ differs from $r_i$ in the $i$-th decimal place for every $i$ So
-$s \notin \\{r_1, r_2, \ldots\\}$ Contradicting the assumption that the list was complete. Therefore
+$s \notin {r_1, r_2, \ldots}$ Contradicting the assumption that the list was complete. Therefore
 $\mathbb{R}$ is uncountable. $\blacksquare$
 
 ## 3. Proof Techniques
@@ -566,7 +566,7 @@ $$
 a + b = \frac{p}{q} + \frac{r}{s} = \frac{ps + rq}{qs}
 $$
 
-Since $ps + rq \in \mathbb{Z}$ and $qs \in \mathbb{Z} \setminus \\{0\\}$ The sum $a + b$
+Since $ps + rq \in \mathbb{Z}$ and $qs \in \mathbb{Z} \setminus {0}$ The sum $a + b$
 is rational. $\blacksquare$
 
 </details>
@@ -641,7 +641,7 @@ $\blacksquare$
 
 _Base case:_ $n = 2$ is prime, so it is a (trivial) product of primes.
 
-_Inductive step:_ Assume every integer in $\\{2, 3, \ldots, k\\}$ factors into primes, where
+_Inductive step:_ Assume every integer in ${2, 3, \ldots, k}$ factors into primes, where
 $k \geq 2$. Consider $n = k + 1$.
 
 If $k + 1$ is prime, it is already a product of primes (itself).
@@ -693,10 +693,10 @@ $m$), And $P(m - 1) \implies P(m)$ by the inductive hypothesis, so $P(m)$ is tru
 $m \in S$. Therefore $S = \emptyset$ and $P(n)$ holds for all $n \geq 0$.
 
 _Proof (induction implies WOP)._ Let $S \subseteq \mathbb{N}$ be nonempty. We prove by
-induction that If $S \cap \\{0, 1, \ldots, n\\} \neq \emptyset$ Then $S$ has a least element. For
+induction that If $S \cap {0, 1, \ldots, n} \neq \emptyset$ Then $S$ has a least element. For
 $n = 0$, $S$ Contains $0$ Which is the least element. Assume the claim for $n = k$. If
-$0 \in S \cap \\{0, \ldots, k+1\\}$ Then $0$ is the least element. Otherwise
-$S \cap \\{0, \ldots, k+1\\} = S \cap \\{1, \ldots, k+1\\}$ And by The induction hypothesis applied
+$0 \in S \cap {0, \ldots, k+1}$ Then $0$ is the least element. Otherwise
+$S \cap {0, \ldots, k+1} = S \cap {1, \ldots, k+1}$ And by The induction hypothesis applied
 to the shifted set, a least element exists. $\blacksquare$
 
 **Worked Example.** Use the WOP to prove that every $n \geq 1$ can be written as a sum of distinct
@@ -742,9 +742,9 @@ $$
 
 **Theorem 4.2 (Pascal's Identity).** $\binom{n}{r} = \binom{n-1}{r} + \binom{n-1}{r-1}$
 
-_Proof._ Every $r$-subset of $\\{1, \ldots, n\\}$ either contains $n$ (giving $\binom{n-1}{r-1}$
+_Proof._ Every $r$-subset of ${1, \ldots, n}$ either contains $n$ (giving $\binom{n-1}{r-1}$
 ways To choose the remaining $r-1$) or does not contain $n$ (giving $\binom{n-1}{r}$ ways to choose
-all $r$ From $\\{1, \ldots, n-1\\}$). $\blacksquare$
+all $r$ From ${1, \ldots, n-1}$). $\blacksquare$
 
 ### 4.3 Inclusion-Exclusion Principle
 
@@ -782,7 +782,7 @@ Not divisible by 2, 3, or 5: $1000 - 734 = 266$. $\blacksquare$
 <summary>Solution</summary>
 
 Let $A_3$ = multiples of 3, $A_7$ = multiples of 7, $A_5$ = multiples of 5 in
-$\\{1, \ldots, 500\\}$.
+${1, \ldots, 500}$.
 
 $|A_3| = \lfloor 500/3 \rfloor = 166$ $|A_7| = \lfloor 500/7 \rfloor = 71$
 $|A_5| = \lfloor 500/5 \rfloor = 100$.
@@ -846,18 +846,18 @@ at least $\lceil 400/12 \rceil = \lceil 33.33\ldots \rceil = 34$ students.
 
 </details>
 
-**Worked Example.** Show that among any $n + 1$ integers from $\\{1, 2, \ldots, 2n\\}$ Two of them
+**Worked Example.** Show that among any $n + 1$ integers from ${1, 2, \ldots, 2n}$ Two of them
 Differ by exactly $n$.
 
 <details>
 <summary>Solution</summary>
 
-Partition $\\{1, 2, \ldots, 2n\\}$ into $n$ pigeonholes: $\\{1, n+1\\}$, $\\{2, n+2\\}$, $\ldots$
-$\\{n, 2n\\}$. Each pair sums to $n + (n+k) = 2n + k$... Let me rephrase.
+Partition ${1, 2, \ldots, 2n}$ into $n$ pigeonholes: ${1, n+1}$, ${2, n+2}$, $\ldots$
+${n, 2n}$. Each pair sums to $n + (n+k) = 2n + k$... Let me rephrase.
 
-Partition into $\\{1, n+1\\}$, $\\{2, n+2\\}$, $\ldots$, $\\{n, 2n\\}$. These are $n$ disjoint sets.
-If we select $n + 1$ integers from $\\{1, \ldots, 2n\\}$ By the pigeonhole principle two must lie in
-the Same set $\\{i, n+i\\}$ And their difference is $(n + i) - i = n$. $\blacksquare$
+Partition into ${1, n+1}$, ${2, n+2}$, $\ldots$, ${n, 2n}$. These are $n$ disjoint sets.
+If we select $n + 1$ integers from ${1, \ldots, 2n}$ By the pigeonhole principle two must lie in
+the Same set ${i, n+i}$ And their difference is $(n + i) - i = n$. $\blacksquare$
 
 </details>
 
@@ -953,7 +953,7 @@ Checking: $C_3 = \frac{1}{4}\binom{6}{3} = \frac{1}{4} \cdot 20 = 5$. ✓
 
 ### 4.7 Generating Functions for Combinatorics
 
-The **ordinary generating function (OGF)** of a sequence $\\{a_n\\}$ is
+The **ordinary generating function (OGF)** of a sequence ${a_n}$ is
 
 $$
 G(x) = \sum_{n=0}^{\infty} a_n x^n
@@ -973,10 +973,10 @@ $$
 
 </div>
 
-**Key operations.** If $A(x)$ generates $\\{a_n\\}$ and $B(x)$ generates $\\{b_n\\}$:
+**Key operations.** If $A(x)$ generates ${a_n}$ and $B(x)$ generates ${b_n}$:
 
-- $A(x) + B(x)$ generates $\\{a_n + b_n\\}$ (choice between types).
-- $A(x) \cdot B(x)$ generates $\\{c_n\\}$ where $c_n = \sum_{i=0}^{n} a_i b_{n-i}$ (combining two
+- $A(x) + B(x)$ generates ${a_n + b_n}$ (choice between types).
+- $A(x) \cdot B(x)$ generates ${c_n}$ where $c_n = \sum_{i=0}^{n} a_i b_{n-i}$ (combining two
   choices).
 
 **Worked Example.** Find the number of ways to select $n$ coins from unlimited supplies of 1p, 2p,
@@ -1218,7 +1218,7 @@ Note that Dirac's theorem is a corollary of Ore’s theorem.
 <summary>Solution</summary>
 
 $K_{2,3}$ has 5 vertices. A Hamilton circuit must visit all 5 vertices and return. Label the
-Partitions as $A = \\{a_1, a_2\\}$ and $B = \\{b_1, b_2, b_3\\}$. Any cycle in a bipartite graph
+Partitions as $A = {a_1, a_2}$ and $B = {b_1, b_2, b_3}$. Any cycle in a bipartite graph
 alternates Between the two partitions. A Hamilton cycle would alternate between $A$ and $B$ Requiring
 $|A| = |B|$. But $|A| = 2 \neq 3 = |B|$ So no Hamilton circuit exists.
 
@@ -1232,7 +1232,7 @@ $b_1, a_1, b_2, a_2, b_3$.
 
 </details>
 
-**Worked Example.** Let $G$ have vertices $\\{1, 2, 3, 4, 5\\}$ and edges
+**Worked Example.** Let $G$ have vertices ${1, 2, 3, 4, 5}$ and edges
 $12, 23, 34, 45, 51, 13, 35$. Does $G$ have an Euler circuit or Euler path?
 
 <details>
@@ -1276,13 +1276,13 @@ _Proof (necessity)._ If a matching covers $X$ Each $x \in S$ is matched to a dis
 $|N(S)| \geq |S|$.
 
 _Proof (sufficiency by induction on $|X|$)._ Base case $|X| = 1$: Hall's condition gives
-$|N(\\{x\\})| \geq 1$ So $x$ has a neighbour, and we can match $x$ to it.
+$|N({x})| \geq 1$ So $x$ has a neighbour, and we can match $x$ to it.
 
 Inductive step. Consider two cases.
 
 _Case 1:_ For every nonempty proper subset $S \subsetneq X$, $|N(S)| \gt |S|$. Pick any edge $xy$.
-In $G' = G - \\{x, y\\}$ Hall’s condition still holds (removing one element from each side preserves
-the Strict inequality). By the induction hypothesis, $X \setminus \\{x\\}$ can be matched in $G'$.
+In $G' = G - {x, y}$ Hall’s condition still holds (removing one element from each side preserves
+the Strict inequality). By the induction hypothesis, $X \setminus {x}$ can be matched in $G'$.
 Adding $xy$ Gives the desired matching.
 
 _Case 2:_ There exists a nonempty proper $T \subsetneq X$ with $|N(T)| = |T|$. Match $T$ to $N(T)$
@@ -1297,7 +1297,7 @@ Where the inequality uses Hall's condition on $S \cup T$ in $G$. By the inductio
 $X \setminus T$ can be matched in $G''$. Combining with the matching on $T$ gives the result.
 $\blacksquare$
 
-**Worked Example.** Let $X = \\{a, b, c, d\\}$ and $Y = \\{1, 2, 3, 4, 5\\}$ with edges $a$--$1,2$;
+**Worked Example.** Let $X = {a, b, c, d}$ and $Y = {1, 2, 3, 4, 5}$ with edges $a$--$1,2$;
 $b$--$1,2$; $c$--$2,3$; $d$--$3,4,5$. Does a matching covering $X$ exist?
 
 <details>
@@ -1306,11 +1306,11 @@ $b$--$1,2$; $c$--$2,3$; $d$--$3,4,5$. Does a matching covering $X$ exist?
 Check Hall's condition for every subset $S \subseteq X$:
 
 - $|S| = 1$: each vertex has at least 1 neighbour. ✓
-- $|S| = 2$: $N(\\{a, b\\}) = \\{1, 2\\}$, $|N| = 2$. $N(\\{a, c\\}) = \\{1, 2, 3\\}$, $|N| = 3$.
+- $|S| = 2$: $N({a, b}) = {1, 2}$, $|N| = 2$. $N({a, c}) = {1, 2, 3}$, $|N| = 3$.
   Similarly all pairs have $|N| \geq 2$. ✓
-- $|S| = 3$: $N(\\{a, b, c\\}) = \\{1, 2, 3\\}$, $|N| = 3$.
-  $N(\\{a, c, d\\}) = \\{1, 2, 3, 4, 5\\}$, $|N| = 5$. All triples have $|N| \geq 3$. ✓
-- $|S| = 4$: $N(X) = \\{1, 2, 3, 4, 5\\}$, $|N| = 5 \geq 4$. ✓
+- $|S| = 3$: $N({a, b, c}) = {1, 2, 3}$, $|N| = 3$.
+  $N({a, c, d}) = {1, 2, 3, 4, 5}$, $|N| = 5$. All triples have $|N| \geq 3$. ✓
+- $|S| = 4$: $N(X) = {1, 2, 3, 4, 5}$, $|N| = 5 \geq 4$. ✓
 
 Hall's condition is satisfied, so a matching exists. One such matching: $a$--$1$, $b$--$2$ $c$--$3$,
 $d$--$4$.
@@ -1324,7 +1324,7 @@ A **flow network** is a directed graph $G = (V, E)$ with a **source** $s$ A **si
 $f : E \to \mathbb{R}_{\geq 0}$ Satisfies:
 
 1. **Capacity constraint:** $0 \leq f(e) \leq c(e)$ for all $e \in E$.
-2. **Flow conservation:** for all $v \in V \setminus \\{s, t\\}$
+2. **Flow conservation:** for all $v \in V \setminus {s, t}$
    $\sum_{e\; \mathrm{into{}\; v} f(e) = \sum_{e\; \mathrm{out\; of{}\; v} f(e)$.
 
 The **value** of a flow is
@@ -1357,7 +1357,7 @@ Guaranteeing termination.
 
 ### 6.1 Definition
 
-A **recurrence relation** defines a sequence $\{a_n\}$ by expressing $a_n$ in terms of previous
+A **recurrence relation** defines a sequence ${a_n}$ by expressing $a_n$ in terms of previous
 terms.
 
 **Example.** Fibonacci: $F_n = F_{n-1} + F_{n-2}$ With $F_0 = 0$, $F_1 = 1$.
@@ -1409,7 +1409,7 @@ So $a_n = (1 + 2n) \cdot 2^n$. $\blacksquare$
 
 ### 6.4 Generating Functions
 
-The **generating function** of a sequence $\{a_n\}$ is
+The **generating function** of a sequence ${a_n}$ is
 
 $$
 G(x) = \sum_{n=0}^{\infty} a_n x^n
@@ -1668,12 +1668,12 @@ If you get this wrong, revise: Section 2.3.
 <summary>Solution</summary>
 
 Suppose the set $S$ of all infinite binary sequences is countable, so
-$S = \\{s_1, s_2, s_3, \ldots\\}$ Where $s_i = (s_{i1}, s_{i2}, s_{i3}, \ldots)$ with each
-$s_{ij} \in \\{0, 1\\}$.
+$S = {s_1, s_2, s_3, \ldots}$ Where $s_i = (s_{i1}, s_{i2}, s_{i3}, \ldots)$ with each
+$s_{ij} \in {0, 1}$.
 
 Define $t = (t_1, t_2, t_3, \ldots)$ by $t_i = 1 - s_{ii}$ (flip the $i$-th bit of the $i$-th
 Sequence). Then $t \in S$ but $t \neq s_i$ for every $i$ (they differ in position $i$). This
-Contradicts $S = \\{s_1, s_2, \ldots\\}$. Therefore $S$ is uncountable. $\blacksquare$
+Contradicts $S = {s_1, s_2, \ldots}$. Therefore $S$ is uncountable. $\blacksquare$
 
 If you get this wrong, revise: Section 2.4.
 
@@ -1742,7 +1742,7 @@ If you get this wrong, revise: Section 3.4.
 
 _Base case:_ $n = 2$ is prime, hence a product of primes.
 
-_Inductive step:_ Assume every integer in $\\{2, \ldots, k\\}$ is a product of primes ($k \geq 2$).
+_Inductive step:_ Assume every integer in ${2, \ldots, k}$ is a product of primes ($k \geq 2$).
 If $k + 1$ is prime, done. If $k + 1$ is composite, then $k + 1 = ab$ where $2 \leq a, b \leq k$. By
 the induction hypothesis, both $a$ and $b$ are products of primes, so $k + 1 = ab$ is too.
 $\blacksquare$
@@ -1838,16 +1838,16 @@ If you get this wrong, revise: Section 5.5.
 
 </details>
 
-**Problem 19.** In the bipartite graph with partitions $X = \\{1, 2, 3\\}$ and
-$Y = \\{a, b, c, d\\}$ And edges $1$--$a,b$; $2$--$b,c$; $3$--$c,d$ Verify Hall's condition and find
+**Problem 19.** In the bipartite graph with partitions $X = {1, 2, 3}$ and
+$Y = {a, b, c, d}$ And edges $1$--$a,b$; $2$--$b,c$; $3$--$c,d$ Verify Hall's condition and find
 a matching covering $X$.
 
 <details>
 <summary>Solution</summary>
 
-Neighbourhoods: $N(\\{1\\}) = \\{a, b\\}$, $N(\\{2\\}) = \\{b, c\\}$, $N(\\{3\\}) = \\{c, d\\}$.
-$N(\\{1, 2\\}) = \\{a, b, c\\}$, $N(\\{1, 3\\}) = \\{a, b, c, d\\}$,
-$N(\\{2, 3\\}) = \\{b, c, d\\}$. $N(\\{1, 2, 3\\}) = \\{a, b, c, d\\}$.
+Neighbourhoods: $N({1}) = {a, b}$, $N({2}) = {b, c}$, $N({3}) = {c, d}$.
+$N({1, 2}) = {a, b, c}$, $N({1, 3}) = {a, b, c, d}$,
+$N({2, 3}) = {b, c, d}$. $N({1, 2, 3}) = {a, b, c, d}$.
 
 All satisfy $|N(S)| \geq |S|$. A matching: $1$--$a$, $2$--$b$, $3$--$c$.
 

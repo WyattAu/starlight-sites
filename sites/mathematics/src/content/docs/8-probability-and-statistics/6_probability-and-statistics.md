@@ -46,7 +46,7 @@ Morgan's laws). The pair $(\Omega, \mathcal{F})$ is called a **measurable space*
 **Example 1.1.** For any set $\Omega$ The **trivial sigma-algebra** is `\\{\emptyset, \Omega\\}`
 and the **power Set** $\mathcal{P}(\Omega)$ is also a sigma-algebra.
 
-**Example 1.2.** If $\Omega = \{1, 2, 3, 4, 5, 6\}$ (a fair die), then
+**Example 1.2.** If $\Omega = {1, 2, 3, 4, 5, 6}$ (a fair die), then
 $\mathcal{F} = \mathcal{P}(\Omega)$ contains all $2^6 = 64$ subsets. This is the sigma-algebra used
 for finite Sample spaces.
 
@@ -255,7 +255,7 @@ $\{X^{-1}(B) : \omega \in \Omega, X(\omega) \in B\} \in \mathcal{F}$.
 - **Continuous random variable**: has a probability density function (PDF).
 
 **Example 2.1 (Discrete).** Roll a fair die. Define $X(\omega) = \omega$. Then $X$ takes values in
-$\{1, 2, 3, 4, 5, 6\}$ With $P(X = k) = 1/6$ for each $k$.
+${1, 2, 3, 4, 5, 6}$ With $P(X = k) = 1/6$ for each $k$.
 
 **Example 2.2 (Discrete, Indicator).** For any event $A$ The **indicator random variable**
 $\mathbf{1}_A$ equals 1 if $A$ occurs and 0 otherwise. Then $E[\mathbf{1}_A] = P(A)$ and
@@ -286,14 +286,14 @@ $$
 6. $F$ has at most countably many points of discontinuity.
 
 _Proof._ (1) By monotonicity of $P$: $F(x) = P(X \leq x) \leq P(\Omega) = 1$ and as $x \to \infty$
-$\{X \leq x\} \uparrow \Omega$ So by continuity from below, $F(x) \to 1$. Similarly as
-$x \to -\infty$ $\{X \leq x\} \downarrow \emptyset$ and $F(x) \to 0$.
+${X \leq x} \uparrow \Omega$ So by continuity from below, $F(x) \to 1$. Similarly as
+$x \to -\infty$ ${X \leq x} \downarrow \emptyset$ and $F(x) \to 0$.
 
-(2) If $a \lt b$ Then $\{X \leq a\} \subseteq \{X \leq b\}$ So by monotonicity of $P$
+(2) If $a \lt b$ Then ${X \leq a} \subseteq {X \leq b}$ So by monotonicity of $P$
 $F(a) \leq F(b)$.
 
-(3) Let $x_n \downarrow a$. Then $\{X \leq x_n\} \downarrow \{X \leq a\}$ (since
-$\{X \leq a\} = \bigcap_n \{X \leq x_n\}$). By continuity from above of $P$, $F(x_n) \to F(a)$.
+(3) Let $x_n \downarrow a$. Then ${X \leq x_n} \downarrow {X \leq a}$ (since
+${X \leq a} = \bigcap_n {X \leq x_n}$). By continuity from above of $P$, $F(x_n) \to F(a)$.
 
 (4) $P(a \lt X \leq b) = P(X \leq b) - P(X \leq a) = F(b) - F(a)$.
 
@@ -304,7 +304,7 @@ all jumps must Be bounded by 1). $\blacksquare$
 
 ### 2.3 Probability Mass Function (Discrete)
 
-For a discrete random variable $X$ with values $\{x_1, x_2, \ldots\}$:
+For a discrete random variable $X$ with values ${x_1, x_2, \ldots}$:
 
 $$
 f_X(x) = P(X = x) = \begin{cases} p_i & \mathrm{if}  x = x_i \\ 0 & \mathrm{otherwise} \end{cases}
@@ -384,7 +384,7 @@ $\mathrm{Gamma}(1/2, 1/2)$. $\blacksquare$
 **Definition.** The **quantile function** (or inverse CDF) of a random variable $X$ with CDF $F$ is
 
 $$
-F^{-1}(p) = \inf\{x : F(x) \geq p\}, \quad 0 \lt p \lt 1
+F^{-1}(p) = \inf{x : F(x) \geq p}, \quad 0 \lt p \lt 1
 $$
 
 _Remark._ If $F$ is strictly increasing, then $F^{-1}(p)$ is the unique $x$ such that $F(x) = p$.

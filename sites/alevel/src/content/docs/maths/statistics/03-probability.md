@@ -225,7 +225,7 @@ independent (since $P(A \cap B) = 0 \neq P(A)P(B)$).
 ### 5.3 Pairwise and mutual independence
 
 **Definition.** Events $A_1, A_2, \ldots, A_n$ are **mutually independent** if for every subset
-$\\{i_1, \ldots, i_k\\} \subseteq \\{1, 2, \ldots, n\\}$ with $k \geq 2$:
+${i_1, \ldots, i_k} \subseteq {1, 2, \ldots, n}$ with $k \geq 2$:
 
 $$
 P(A_{i_1} \cap A_{i_2} \cap \cdots \cap A_{i_k}) = P(A_{i_1}) \cdot P(A_{i_2}) \cdots P(A_{i_k})
@@ -454,10 +454,10 @@ Real number to each outcome in the sample space.
 (i.e. Finite or countably infinite).
 
 **Example.** If a fair die is rolled, define $X$ = "the number shown". Then $X$ takes values in
-$\\{1, 2, 3, 4, 5, 6\\}$ So $X$ is discrete.
+${1, 2, 3, 4, 5, 6}$ So $X$ is discrete.
 
 **Example.** If a coin is tossed until the first head appears, define $X$ = "number of tosses". Then
-$X$ takes values in $\\{1, 2, 3, \ldots\\}$ Which is countably infinite.
+$X$ takes values in ${1, 2, 3, \ldots}$ Which is countably infinite.
 
 ### 10.2 Probability mass function (PMF)
 
@@ -470,7 +470,7 @@ Function $p(x) = P(X = x)$ Defined for all $x \in \mathbb{R}$.
 2. $\displaystyle\sum_{\mathrm{all } x} p(x) = 1$.
 
 **Proof.** Property 1 follows from non-negativity of probability. Property 2 follows because the
-Events $\\{X = x\\}$ for all possible values of $x$ form a partition of $\Omega$ So their
+Events ${X = x}$ for all possible values of $x$ form a partition of $\Omega$ So their
 probabilities sum to 1 by the normalisation axiom. $\blacksquare$
 
 ### 10.3 Cumulative distribution function (CDF)
@@ -651,7 +651,7 @@ Two coins are tossed. Given that at least one is heads, find the probability tha
 
 <details>
 <summary>Solution 6</summary>
-$\Omega = \{HH, HT, TH, TT\}$. $A = \{\mathrm{at least one heads}\} = \{HH, HT, TH\}$. $B = \{\mathrm{both heads}\} = \{HH\}$.
+$\Omega = {HH, HT, TH, TT}$. $A = {\mathrm{at least one heads}} = {HH, HT, TH}$. $B = {\mathrm{both heads}} = {HH}$.
 
 $P(B|A) = P(B \cap A)/P(A) = P(B)/P(A) = (1/4)/(3/4) = 1/3$.
 
@@ -667,7 +667,7 @@ A fair die is rolled. Let $A$ = "even number" and $B$ = "number greater than 3".
 
 <details>
 <summary>Solution 7</summary>
-$A = \{2, 4, 6\}$$B = \{4, 5, 6\}$$A \cap B = \{4, 6\}$.
+$A = {2, 4, 6}$$B = {4, 5, 6}$$A \cap B = {4, 6}$.
 
 $P(A) = 3/6 = 1/2$$P(B) = 3/6 = 1/2$$P(A \cap B) = 2/6 = 1/3$.
 
@@ -763,7 +763,7 @@ $P(\mathrm{flush}) = 5148/2598960 \approx 0.00198 \approx 0.2\%$.
 
 <details>
 <summary>Problem 13</summary>
-A discrete random variable $X$ has PMF $p(x) = kx$ for $x \in \{1, 2, 3, 4, 5\}$ and $p(x) = 0$ otherwise. Find the constant $k$ Then find $E(X)$ and $\mathrm{Var}(X)$.
+A discrete random variable $X$ has PMF $p(x) = kx$ for $x \in {1, 2, 3, 4, 5}$ and $p(x) = 0$ otherwise. Find the constant $k$ Then find $E(X)$ and $\mathrm{Var}(X)$.
 </details>
 
 <details>

@@ -72,7 +72,7 @@ Where $n! = n(n-1)(n-2)\cdots 1$ is the factorial of $n$ And $0! = 1$.
 **Theorem.** $\binom{n}{r}$ counts the number of ways to choose $r$ objects from $n$ distinct
 Objects (order does not matter).
 
-_Proof._ We count the number of ways to form a subset of size $r$ from $\{1, 2, \ldots, n\}$.
+_Proof._ We count the number of ways to form a subset of size $r$ from ${1, 2, \ldots, n}$.
 
 The number of _ordered_ selections of $r$ objects from $n$ is
 $n(n-1)\cdots(n-r+1) = \frac{n!}{(n-r)!}$.

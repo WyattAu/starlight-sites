@@ -26,7 +26,7 @@ $d : M \times M \to [0, \infty)$ satisfies, for all $x, y, z \in M$:
 3. **Triangle inequality:** $d(x, z) \leq d(x, y) + d(y, z)$.
 
 Every metric induces a topology: the open sets are unions of open balls
-$B_r(p) = \{x : d(x, p) < r\}$.
+$B_r(p) = {x : d(x, p) < r}$.
 
 ### 7.2 Standard Metrics
 
@@ -148,7 +148,7 @@ Completeness is the metric-space analogue of the completeness axiom for $\mathbb
 
 **Problem 1.** Show that $\mathbb{R}^n$ with the Euclidean metric is complete.
 
-**Solution.** Let $\{x_k\}$ be a Cauchy sequence in $\mathbb{R}^n$. Then each coordinate sequence
+**Solution.** Let ${x_k}$ be a Cauchy sequence in $\mathbb{R}^n$. Then each coordinate sequence
 $\{x_k^{(i)}\}$ is Cauchy in $\mathbb{R}$ (since $|x_k^{(i)} - x_\ell^{(i)}| \leq d_2(x_k, x_\ell)$).
 $\mathbb{R}$ is complete, so each coordinate converges to $x^{(i)}$. Then $x_k \to x$ componentwise,
 and by the triangle inequality $d_2(x_k, x) \to 0$. $\blacksquare$

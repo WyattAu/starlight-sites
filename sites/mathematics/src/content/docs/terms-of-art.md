@@ -195,7 +195,7 @@ Each phrase means something different, and conflating them is an error.
 to something trivial; a triangle with zero area, a vector space of dimension
 zero, a group of order one. A **nontrivial** case is the opposite.
 
-**Correct use.** "Assume $V$ is a nontrivial vector space" excludes $V = \{0\}$. "The degenerate case $\theta = 0$" is where the formula simplifies to
+**Correct use.** "Assume $V$ is a nontrivial vector space" excludes $V = {0}$. "The degenerate case $\theta = 0$" is where the formula simplifies to
 something vacuous.
 
 **Why they are excluded.** Degenerate cases often require separate arguments

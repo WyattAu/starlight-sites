@@ -232,7 +232,7 @@ Note that Dirac's theorem is a corollary of Ore’s theorem.
 <summary>Solution</summary>
 
 $K_{2,3}$ has 5 vertices. A Hamilton circuit must visit all 5 vertices and return. Label the
-Partitions as $A = \\{a_1, a_2\\}$ and $B = \\{b_1, b_2, b_3\\}$. Any cycle in a bipartite graph
+Partitions as $A = {a_1, a_2}$ and $B = {b_1, b_2, b_3}$. Any cycle in a bipartite graph
 alternates Between the two partitions. A Hamilton cycle would alternate between $A$ and $B$ Requiring
 $|A| = |B|$. But $|A| = 2 \neq 3 = |B|$ So no Hamilton circuit exists.
 
@@ -246,7 +246,7 @@ $b_1, a_1, b_2, a_2, b_3$.
 
 </details>
 
-**Worked Example.** Let $G$ have vertices $\\{1, 2, 3, 4, 5\\}$ and edges
+**Worked Example.** Let $G$ have vertices ${1, 2, 3, 4, 5}$ and edges
 $12, 23, 34, 45, 51, 13, 35$. Does $G$ have an Euler circuit or Euler path?
 
 <details>
@@ -289,13 +289,13 @@ _Proof (necessity)._ If a matching covers $X$ Each $x \in S$ is matched to a dis
 $|N(S)| \geq |S|$.
 
 _Proof (sufficiency by induction on $|X|$)._ Base case $|X| = 1$: Hall's condition gives
-$|N(\\{x\\})| \geq 1$ So $x$ has a neighbour, and we can match $x$ to it.
+$|N({x})| \geq 1$ So $x$ has a neighbour, and we can match $x$ to it.
 
 Inductive step. Consider two cases.
 
 _Case 1:_ For every nonempty proper subset $S \subsetneq X$, $|N(S)| \gt |S|$. Pick any edge $xy$.
-In $G' = G - \\{x, y\\}$ Hall’s condition still holds (removing one element from each side preserves
-the Strict inequality). By the induction hypothesis, $X \setminus \\{x\\}$ can be matched in $G'$.
+In $G' = G - {x, y}$ Hall’s condition still holds (removing one element from each side preserves
+the Strict inequality). By the induction hypothesis, $X \setminus {x}$ can be matched in $G'$.
 Adding $xy$ Gives the desired matching.
 
 _Case 2:_ There exists a nonempty proper $T \subsetneq X$ with $|N(T)| = |T|$. Match $T$ to $N(T)$
@@ -310,7 +310,7 @@ Where the inequality uses Hall's condition on $S \cup T$ in $G$. By the inductio
 $X \setminus T$ can be matched in $G''$. Combining with the matching on $T$ gives the result.
 $\blacksquare$
 
-**Worked Example.** Let $X = \\{a, b, c, d\\}$ and $Y = \\{1, 2, 3, 4, 5\\}$ with edges $a$--$1,2$;
+**Worked Example.** Let $X = {a, b, c, d}$ and $Y = {1, 2, 3, 4, 5}$ with edges $a$--$1,2$;
 $b$--$1,2$; $c$--$2,3$; $d$--$3,4,5$. Does a matching covering $X$ exist?
 
 <details>
@@ -319,11 +319,11 @@ $b$--$1,2$; $c$--$2,3$; $d$--$3,4,5$. Does a matching covering $X$ exist?
 Check Hall's condition for every subset $S \subseteq X$:
 
 - $|S| = 1$: each vertex has at least 1 neighbour. ✓
-- $|S| = 2$: $N(\\{a, b\\}) = \\{1, 2\\}$, $|N| = 2$. $N(\\{a, c\\}) = \\{1, 2, 3\\}$, $|N| = 3$.
+- $|S| = 2$: $N({a, b}) = {1, 2}$, $|N| = 2$. $N({a, c}) = {1, 2, 3}$, $|N| = 3$.
   Similarly all pairs have $|N| \geq 2$. ✓
-- $|S| = 3$: $N(\\{a, b, c\\}) = \\{1, 2, 3\\}$, $|N| = 3$.
-  $N(\\{a, c, d\\}) = \\{1, 2, 3, 4, 5\\}$, $|N| = 5$. All triples have $|N| \geq 3$. ✓
-- $|S| = 4$: $N(X) = \\{1, 2, 3, 4, 5\\}$, $|N| = 5 \geq 4$. ✓
+- $|S| = 3$: $N({a, b, c}) = {1, 2, 3}$, $|N| = 3$.
+  $N({a, c, d}) = {1, 2, 3, 4, 5}$, $|N| = 5$. All triples have $|N| \geq 3$. ✓
+- $|S| = 4$: $N(X) = {1, 2, 3, 4, 5}$, $|N| = 5 \geq 4$. ✓
 
 Hall's condition is satisfied, so a matching exists. One such matching: $a$--$1$, $b$--$2$ $c$--$3$,
 $d$--$4$.
@@ -337,7 +337,7 @@ A **flow network** is a directed graph $G = (V, E)$ with a **source** $s$ A **si
 $f : E \to \mathbb{R}_{\geq 0}$ Satisfies:
 
 1. **Capacity constraint:** $0 \leq f(e) \leq c(e)$ for all $e \in E$.
-2. **Flow conservation:** for all $v \in V \setminus \\{s, t\\}$
+2. **Flow conservation:** for all $v \in V \setminus {s, t}$
    $\sum_{e\; \mathrm{into{}\; v} f(e)} = \sum_{e\; \mathrm{out\; of{}\; v} f(e)}$.
 
 The **value** of a flow is

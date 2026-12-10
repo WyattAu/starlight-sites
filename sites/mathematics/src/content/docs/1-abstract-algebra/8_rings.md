@@ -106,7 +106,7 @@ A ring homomorphism that is bijective is a **ring isomorphism**.
 
 1. $\phi(0_R) = 0_S$.
 2. $\phi(-a) = -\phi(a)$ for all $a \in R$.
-3. $\ker(\phi) = \{r \in R : \phi(r) = 0_S\}$ is an ideal of $R$.
+3. $\ker(\phi) = {r \in R : \phi(r) = 0_S}$ is an ideal of $R$.
 
 _Proof._ (1) $\phi(0) = \phi(0 + 0) = \phi(0) + \phi(0)$ So $\phi(0) = 0$ by cancellation in
 $(S, +)$. (2) $\phi(a) + \phi(-a) = \phi(a + (-a)) = \phi(0) = 0$ So $\phi(-a) = -\phi(a)$. (3)

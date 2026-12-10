@@ -366,10 +366,10 @@ Hands with at least one ace: $2598960 - 1712304 = 886656$.
 
 $\binom{12}{4} = \dfrac{12!}{4!\, 8!} = \dfrac{12 \times 11 \times 10 \times 9}{4 \times 3 \times 2 \times 1} = \dfrac{11880}{24} = 495$.
 
-1. **Question:** How many 3-digit even numbers can be formed from the digits $\{1, 2, 3, 4, 5, 6\}$
+1. **Question:** How many 3-digit even numbers can be formed from the digits ${1, 2, 3, 4, 5, 6}$
    if each digit can be used at most once?
 
-Last digit (units) must be even: choose from $\{2, 4, 6\}$ -- 3 ways.
+Last digit (units) must be even: choose from ${2, 4, 6}$ -- 3 ways.
 
 First digit cannot be zero (not an issue here) and must differ from the last digit: 5 remaining
 Digits.
@@ -518,7 +518,7 @@ $$
 
 **Worked Example 13: Password with digit constraint**
 
-A password consists of 4 distinct characters chosen from $\{A, B, C, D, E, 1, 2, 3\}$. How many
+A password consists of 4 distinct characters chosen from ${A, B, C, D, E, 1, 2, 3}$. How many
 passwords contain at least one digit?
 
 <details>
@@ -640,7 +640,7 @@ $$
 </details>
 
 **Problem 2.** How many 5-digit numbers greater than $40000$ can be formed from
-$\{1, 2, 3, 4, 5, 6, 7\}$ if no digit is repeated?
+${1, 2, 3, 4, 5, 6, 7}$ if no digit is repeated?
 
 <details>
 <summary>Solution</summary>

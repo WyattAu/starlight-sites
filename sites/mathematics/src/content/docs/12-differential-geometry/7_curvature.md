@@ -38,7 +38,7 @@ $R^i_{\,jkl}\, \frac{\partial}{\partial x^i} = R\left(\frac{\partial}{\partial x
 ### 7.2 Sectional Curvature
 
 For linearly independent $u, v \in T_p M$, the **sectional curvature** of the 2-plane
-$\mathrm{span}\{u, v\}$ is:
+$\mathrm{span}{u, v}$ is:
 
 $$
 K(u, v) = \frac{\langle R(u, v)v, u\rangle}{\|u\|^2 \|v\|^2 - \langle u, v\rangle^2}
@@ -139,7 +139,7 @@ from which $R_{\theta\phi\theta\phi} = \sin^2\theta$ and $K = 1$.
 ### 7.9 Practice Problems
 
 **Problem 1.** Compute the Riemann tensor for the Poincaré half-plane
-$\mathbb{H}^2 = \{(x, y) : y > 0\}$ with metric $g = (dx^2 + dy^2)/y^2$.
+$\mathbb{H}^2 = {(x, y) : y > 0}$ with metric $g = (dx^2 + dy^2)/y^2$.
 
 **Problem 2.** Show that the scalar curvature of a product manifold $M \times N$ is the sum of the
 scalar curvatures: $S_{M\times N} = S_M + S_N$.

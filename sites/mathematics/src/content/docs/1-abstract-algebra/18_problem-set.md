@@ -48,7 +48,7 @@ normal.
 <details>
 <summary>Solution</summary>
 
-_Solution._ $D_4 = \{e, r, r^2, r^3, s, rs, r^2s, r^3s\}$ where $r^4 = e$, $s^2 = e$,
+_Solution._ $D_4 = {e, r, r^2, r^3, s, rs, r^2s, r^3s}$ where $r^4 = e$, $s^2 = e$,
 $srs = r^{-1}$.
 
 Elements of order $2$: $r^2$, $s$, $rs$, $r^2s$, $r^3s$. So there are five subgroups of order $2$:
@@ -89,15 +89,15 @@ _If you get this wrong, revise: Section 2.1, Theorem 2.1; Section 2.6, Theorem 2
 _Solution._ By Theorem 2.4, every subgroup of the cyclic group $\mathbb{Z}/12\mathbb{Z}$ is cyclic,
 And there is exactly one subgroup of order $d$ for each divisor $d$ of $12$.
 
-The divisors of $12$ are $1, 2, 3, 4, 6, 12$. The subgroups are: $\langle 0 \rangle = \{0\}$ (order
-$1$), $\langle 6 \rangle = \{0, 6\}$ (order $2$), $\langle 4 \rangle = \{0, 4, 8\}$ (order $3$),
-$\langle 3 \rangle = \{0, 3, 6, 9\}$ (order $4$), $\langle 2 \rangle = \{0, 2, 4, 6, 8, 10\}$ (order
+The divisors of $12$ are $1, 2, 3, 4, 6, 12$. The subgroups are: $\langle 0 \rangle = {0}$ (order
+$1$), $\langle 6 \rangle = {0, 6}$ (order $2$), $\langle 4 \rangle = {0, 4, 8}$ (order $3$),
+$\langle 3 \rangle = {0, 3, 6, 9}$ (order $4$), $\langle 2 \rangle = {0, 2, 4, 6, 8, 10}$ (order
 $6$), $\langle 1 \rangle = \mathbb{Z}/12\mathbb{Z}$ (order $12$).
 
 The subgroup lattice (Hasse diagram): $\mathbb{Z}/12\mathbb{Z}$ connects to $\langle 2 \rangle$,
 $\langle 3 \rangle$, $\langle 4 \rangle$. $\langle 2 \rangle$ connects to $\langle 4 \rangle$ and
 $\langle 6 \rangle$. $\langle 3 \rangle$ connects to $\langle 6 \rangle$. $\langle 4 \rangle$ and
-$\langle 6 \rangle$ connect to $\{0\}$. $\blacksquare$
+$\langle 6 \rangle$ connect to ${0}$. $\blacksquare$
 
 </details>
 
@@ -109,7 +109,7 @@ and verify $H$ is not normal.
 <details>
 <summary>Solution</summary>
 
-_Solution._ $H = \{e, (1\ 2\ 3\ 4), (1\ 3)(2\ 4), (1\ 4\ 3\ 2)\}$ has order $4$ $[S_4 : H] = 6$.
+_Solution._ $H = {e, (1\ 2\ 3\ 4), (1\ 3)(2\ 4), (1\ 4\ 3\ 2)}$ has order $4$ $[S_4 : H] = 6$.
 Choose representatives from $S_4 \setminus H$ E.g., $(1\ 2)$, $(1\ 3)$ $(2\ 3)$, $(1\ 2\ 3)$,
 $(1\ 3\ 2)$. The six cosets are: $H$, $(1\ 2)H$, $(1\ 3)H$, $(2\ 3)H$, $(1\ 2\ 3)H$, $(1\ 3\ 2)H$.
 
@@ -137,14 +137,14 @@ _If you get this wrong, revise: Section 3.5, Corollary 3.7._
 
 ### Normal Subgroups and Homomorphisms
 
-**Problem 7.** Compute $Q_8 / \{1, -1\}$ and identify the quotient group up to isomorphism.
+**Problem 7.** Compute $Q_8 / {1, -1}$ and identify the quotient group up to isomorphism.
 
 <details>
 <summary>Solution</summary>
 
-_Solution._ $Q_8 = \{1, -1, i, -i, j, -j, k, -k\}$ with $|Q_8| = 8$ and $Z(Q_8) = \{1, -1\}$ of
-order $2$. The quotient has order $4$. The cosets are $Z = \{1, -1\}$, $iZ = \{i, -i\}$,
-$jZ = \{j, -j\}$, $kZ = \{k, -k\}$. Every non-identity element satisfies
+_Solution._ $Q_8 = {1, -1, i, -i, j, -j, k, -k}$ with $|Q_8| = 8$ and $Z(Q_8) = {1, -1}$ of
+order $2$. The quotient has order $4$. The cosets are $Z = {1, -1}$, $iZ = {i, -i}$,
+$jZ = {j, -j}$, $kZ = {k, -k}$. Every non-identity element satisfies
 $(iZ)^2 = i^2Z = (-1)Z = Z$ So every element has order $1$ or $2$. The quotient is abelian (since
 $Z(Q_8)$ contains the commutator subgroup). Thus
 $Q_8 / Z(Q_8) \cong V_4 \cong \mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$. $\blacksquare$
@@ -162,7 +162,7 @@ homomorphism.
 
 _Solution._ As a group homomorphism $(\mathbb{Z}, +) \to (\mathbb{Z}, +)$:
 $\phi(m + n) = 3(m+n) = 3m + 3n = \phi(m) + \phi(n)$. ✓
-$\ker(\phi) = \{n \in \mathbb{Z} : 3n = 0\} = \{0\}$.
+$\ker(\phi) = {n \in \mathbb{Z} : 3n = 0} = {0}$.
 $\mathrm{im}(\phi) = 3\mathbb{Z} = \{3k : k \in \mathbb{Z}\}$.
 
 $\phi$ is NOT a ring homomorphism because $\phi(1) = 3 \neq 1$. Ring homomorphisms between rings
@@ -208,7 +208,7 @@ their sizes:
 4. $(a\ b)(c\ d)$. Double transpositions. Count: $\frac{\binom{4}{2}}{2} = 3$.
 5. $(a\ b\ c\ d)$, 4-cycles. Count: $3! = 6$.
 
-Class equation: $|S_4| = 1 + 6 + 8 + 3 + 6 = 24$. ✓ $Z(S_4) = \{e\}$ So $|Z(S_4)| = 1$ And the sum of
+Class equation: $|S_4| = 1 + 6 + 8 + 3 + 6 = 24$. ✓ $Z(S_4) = {e}$ So $|Z(S_4)| = 1$ And the sum of
 $[S_4 : C_G(x_i)]$ over non-central classes is $6 + 8 + 3 + 6 = 23$. $\blacksquare$
 
 </details>
@@ -235,7 +235,7 @@ _If you get this wrong, revise: Section 6.2, Theorem 6.2._
 <summary>Solution</summary>
 
 _Solution._ $|S_3| = 6 = 2 \cdot 3$. Sylow $2$-subgroups have order $2$. $n_2 \equiv 1 \pmod{2}$ and
-$n_2$ divides $3$ So $n_2 \in \{1, 3\}$. The elements of order $2$ in $S_3$ are the three
+$n_2$ divides $3$ So $n_2 \in {1, 3}$. The elements of order $2$ in $S_3$ are the three
 transpositions: $(1\ 2)$, $(1\ 3)$, $(2\ 3)$. Each generates a subgroup of order $2$:
 $\langle (1\ 2) \rangle$, $\langle (1\ 3) \rangle$, $\langle (2\ 3) \rangle$. So $n_2 = 3$ and the
 three Sylow $2$-subgroups are these. $\blacksquare$
@@ -253,7 +253,7 @@ _Solution._ $|G| = 15 = 3 \cdot 5$. By Sylow's third theorem: $n_5 \equiv 1 \pmo
 divides $3$ So $n_5 = 1$. $n_3 \equiv 1 \pmod{3}$ and $n_3$ divides $5$ So $n_3 = 1$.
 
 Both the Sylow $3$-subgroup $P \cong \mathbb{Z}/3\mathbb{Z}$ and the Sylow $5$-subgroup
-$Q \cong \mathbb{Z}/5\mathbb{Z}$ are normal. Since $P \cap Q = \{e\}$ (their orders are coprime) And
+$Q \cong \mathbb{Z}/5\mathbb{Z}$ are normal. Since $P \cap Q = {e}$ (their orders are coprime) And
 $|PQ| = |P||Q|/|P \cap Q| = 15 = |G|$ We have $G = PQ$. Since both are normal with trivial
 intersection,
 $G \cong P \times Q \cong \mathbb{Z}/3\mathbb{Z} \times \mathbb{Z}/5\mathbb{Z} \cong \mathbb{Z}/15\mathbb{Z}$.
@@ -272,7 +272,7 @@ $7$-subgroup. Must $G$ be abelian?
 _Solution._ $n_7 \equiv 1 \pmod{7}$ and $n_7$ divides $3$. Since $7 \nmid (3 - 1)$ We must have
 $n_7 = 1$. So the Sylow $7$-subgroup $Q \cong \mathbb{Z}/7\mathbb{Z}$ is normal.
 
-$n_3 \equiv 1 \pmod{3}$ and $n_3$ divides $7$ So $n_3 \in \{1, 7\}$. If $n_3 = 1$ Both Sylow subgroups
+$n_3 \equiv 1 \pmod{3}$ and $n_3$ divides $7$ So $n_3 \in {1, 7}$. If $n_3 = 1$ Both Sylow subgroups
 are normal and $G \cong \mathbb{Z}/21\mathbb{Z}$ (abelian). If $n_3 = 7$, $G$ is a semidirect
 product $\mathbb{Z}/7\mathbb{Z} \rtimes \mathbb{Z}/3\mathbb{Z}$ Which is non-abelian. This group
 exists: it is the unique non-abelian group of order $21$. So $G$ need not be abelian. $\blacksquare$
@@ -412,10 +412,10 @@ number of orbits equals $\frac{1}{|G|} \sum_{g \in G} |\mathrm{Fix}(g)|$.
 <details>
 <summary>Solution</summary>
 
-_Solution._ Let $S = \{(g, x) \in G \times X : g \cdot x = x\}$. Count $|S|$ in two ways.
+_Solution._ Let $S = {(g, x) \in G \times X : g \cdot x = x}$. Count $|S|$ in two ways.
 
 **Grouping by $g$:**
-$|S| = \sum_{g \in G} |\{x \in X : g \cdot x = x\}| = \sum_{g \in G} |\mathrm{Fix}(g)|$.
+$|S| = \sum_{g \in G} |{x \in X : g \cdot x = x}| = \sum_{g \in G} |\mathrm{Fix}(g)|$.
 
 **Grouping by $x$:** $|S| = \sum_{x \in X} |\mathrm{Stab}(x)|$.
 
@@ -524,10 +524,10 @@ _If you get this wrong, revise: Section 10.1, Theorem 10.1; Section 12.3, Theore
 _Solution._ By Theorem 12.5, for each prime power there is a unique (up to isomorphism) finite
 field.
 
-**$\mathbb{F}_2$** ($2$ elements): $\{0, 1\}$. Arithmetic modulo $2$.
+**$\mathbb{F}_2$** ($2$ elements): ${0, 1}$. Arithmetic modulo $2$.
 
 **$\mathbb{F}_4$** ($4$ elements): $\mathbb{F}_2[x]/(x^2 + x + 1)$. Elements:
-$\{0, 1, \alpha, 1+\alpha\}$ where $\alpha^2 = \alpha + 1$. Multiplicative group is cyclic of order
+${0, 1, \alpha, 1+\alpha}$ where $\alpha^2 = \alpha + 1$. Multiplicative group is cyclic of order
 $3$: $\alpha^3 = 1$.
 
 **$\mathbb{F}_8$** ($8$ elements): $\mathbb{F}_2[x]/(x^3 + x + 1)$. Elements:

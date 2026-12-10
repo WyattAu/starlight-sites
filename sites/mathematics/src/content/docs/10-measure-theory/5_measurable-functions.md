@@ -75,14 +75,14 @@ $m([a, b] \setminus K) < \varepsilon$ such that $f|_K$ is continuous.
 every $\varepsilon > 0$:
 
 $$
-\lim_{n \to \infty} \mu(\{x : |f_n(x) - f(x)| \geq \varepsilon\}) = 0
+\lim_{n \to \infty} \mu({x : |f_n(x) - f(x)| \geq \varepsilon}) = 0
 $$
 
 **Theorem 5.7.** If $f_n \to f$ a.e. on a finite measure space, then $f_n \to f$ in measure.
 
-_Proof._ For any $\varepsilon > 0$, let $E_n = \bigcup_{k \geq n} \{|f_k - f| \geq \varepsilon\}$.
+_Proof._ For any $\varepsilon > 0$, let $E_n = \bigcup_{k \geq n} {|f_k - f| \geq \varepsilon}$.
 Then $E_{n+1} \subseteq E_n$ and $\mu(\bigcap_n E_n) = 0$ by a.e. convergence. By continuity from
-above, $\mu(E_n) \to 0$, hence $\mu(\{|f_n - f| \geq \varepsilon\}) \to 0$. $\blacksquare$
+above, $\mu(E_n) \to 0$, hence $\mu({|f_n - f| \geq \varepsilon}) \to 0$. $\blacksquare$
 
 The converse is false but there is a partial converse:
 
@@ -100,7 +100,7 @@ $$
 **Proposition 5.9.** Convergence in $L^p$ implies convergence in measure.
 
 _Proof._ By Chebyshev's inequality:
-$\mu(\{|f_n - f| \geq \varepsilon\}) \leq \frac{1}{\varepsilon^p} \int |f_n - f|^p \, d\mu \to 0$.
+$\mu({|f_n - f| \geq \varepsilon}) \leq \frac{1}{\varepsilon^p} \int |f_n - f|^p \, d\mu \to 0$.
 $\blacksquare$
 
 **Proposition 5.10.** Convergence a.e. does not imply convergence in $L^p$, and vice versa.
@@ -128,7 +128,7 @@ preimage is in $\mathcal{F}$. $\blacksquare$
 **Problem 2.** Prove that the pointwise limit of measurable functions is measurable.
 
 _Solution._ If $f_n \to f$ pointwise, then
-$\{x : f(x) > a\} = \bigcup_{m=1}^\infty \bigcap_{n=m}^\infty \{x : f_n(x) > a + 1/m\}$.
+${x : f(x) > a} = \bigcup_{m=1}^\infty \bigcap_{n=m}^\infty {x : f_n(x) > a + 1/m}$.
 Each inner set is measurable, so the countable union/intersection is measurable. $\blacksquare$
 
 **Problem 3.** Construct an example of convergence in measure but not a.e.
@@ -136,7 +136,7 @@ Each inner set is measurable, so the countable union/intersection is measurable.
 _Solution._ Let $X = [0, 1]$ with Lebesgue measure. Arrange indicator functions of intervals
 $[0, 1], [0, 1/2], [1/2, 1], [0, 1/3], [1/3, 2/3], [2/3, 1], \ldots$ For each $x$, $f_n(x) = 1$
 infinitely often and $0$ infinitely often, so no pointwise convergence. But
-$\mu(\{f_n = 1\}) \to 0$, so convergence in measure holds. $\blacksquare$
+$\mu({f_n = 1}) \to 0$, so convergence in measure holds. $\blacksquare$
 
 ### 5.8 Monotone Convergence for Sets
 
@@ -166,7 +166,7 @@ Measurable functions are the functions that play nicely with measure theory, the
 **Theorem 5.13 (Layer Cake Representation).** For a non-negative measurable function $f$:
 
 $$
-\int_X f\, d\mu = \int_0^\infty \mu(\{x : f(x) > t\})\, dt
+\int_X f\, d\mu = \int_0^\infty \mu({x : f(x) > t})\, dt
 $$
 
 This formula is useful for computing integrals and for proving inequalities such as Chebyshev's

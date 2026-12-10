@@ -36,7 +36,7 @@ description: "Study notes for Summary | Mathematics - Wyatt's Notes with worked 
 | $T_0$–$T_4$                   | Increasingly strong separation axioms                                                                |
 | Fundamental group $\pi_1$     | Homotopy classes of loops; a topological invariant                                                   |
 | Euler characteristic $\chi$   | $V - E + F$; classifies compact surfaces                                                     |
-| Subspace topology             | $\tau_Y = \{U \cap Y : U \in \tau_X\}$ on $Y \subseteq X$ |
+| Subspace topology             | $\tau_Y = {U \cap Y : U \in \tau_X}$ on $Y \subseteq X$ |
 | Product topology              | Basis of $\prod U_i$ where each $U_i$ is open and $U_i = X_i$ for all but finitely many $i$ |
 | Quotient topology             | $U \subseteq X/{\sim}$ is open iff $q^{-1}(U)$ is open in $X$ |
 
@@ -63,16 +63,16 @@ description: "Study notes for Summary | Mathematics - Wyatt's Notes with worked 
 
 ### Example 1: Determining if a Collection is a Topology
 
-**Problem:** Is the collection $\tau = \{\emptyset, \{a\}, \{b\}, \{a,b,c\}\}$ a topology on
-$X = \{a,b,c\}$? **Solution:** Check axioms: (1) $\emptyset$ and $X$ are in $\tau$. (2) Finite
-unions: $\{a\} \cup \{b\} = \{a,b\}$, which is NOT in $\tau$. Therefore $\tau$ is not a topology. To
-fix it, we would need to include $\{a,b\}$.
+**Problem:** Is the collection $\tau = {\emptyset, {a}, {b}, {a,b,c}}$ a topology on
+$X = {a,b,c}$? **Solution:** Check axioms: (1) $\emptyset$ and $X$ are in $\tau$. (2) Finite
+unions: ${a} \cup {b} = {a,b}$, which is NOT in $\tau$. Therefore $\tau$ is not a topology. To
+fix it, we would need to include ${a,b}$.
 
 ### Example 2: Continuous Function Proof
 
 **Problem:** Show that the function $f: \mathbb{R} \to \mathbb{R}$ defined by $f(x) = x^2$ is
 continuous with respect to the standard topology. **Solution:** Let $U$ be an open set in
-$\mathbb{R}$. $f^{-1}(U) = \{x : x^2 \in U\}$. For any open interval $(a, b)$ with $a \geq 0$, the
+$\mathbb{R}$. $f^{-1}(U) = {x : x^2 \in U}$. For any open interval $(a, b)$ with $a \geq 0$, the
 preimage is $(-\sqrt{b}, -\sqrt{a}) \cup (\sqrt{a}, \sqrt{b})$, which is a union of open intervals
 (open). For negative intervals, the preimage is empty or $\mathbb{R}$. Since the preimage of any
 basis element is open, $f$ is continuous.
@@ -86,7 +86,7 @@ bijective with inverse $f^{-1}(y) = y/(1+y)$, also continuous. Hence $(0, 1) \co
 
 ### Example 4: Compactness and Closedness
 
-**Problem:** Is the set $\{1/n : n \in \mathbb{N}\} \cup \{0\}$ compact in $\mathbb{R}$?
+**Problem:** Is the set ${1/n : n \in \mathbb{N}} \cup {0}$ compact in $\mathbb{R}$?
 
 **Solution:** Yes. The set is closed (its only limit point is $0$, which is included) and bounded
 (contained in $[0, 1]$). By Heine-Borel, it is compact. Alternatively, any open cover contains a
@@ -113,7 +113,7 @@ $\tilde\gamma(1)$ is an integer (the winding number), and this defines the isomo
 
 ## Practice Problems
 
-1. Determine whether the set $C = \{f \in C([0,1]) : \|f\|_\infty \leq 1\}$ is compact in the
+1. Determine whether the set $C = {f \in C([0,1]) : \|f\|_\infty \leq 1}$ is compact in the
    sup-norm topology.
 2. Prove that a continuous bijection from a compact space to a Hausdorff space is a homeomorphism.
 3. Show that $\mathbb{R}^2$ and $\mathbb{R}^3$ are not homeomorphic (hint: consider removing a point).
@@ -163,7 +163,7 @@ Topology is often called "rubber-sheet geometry" because it studies properties t
 In metric spaces, compactness and sequential compactness are equivalent. as a rule topological spaces, they are not: the space $[0, \omega_1)$ with the order topology is sequentially compact but not compact. Students often assume these concepts are interchangeable without checking whether the space is metrizable.
 
 **Mistake 2: Assuming connectedness implies path-connectedness**
-Every path-connected space is connected, but the converse is false. The topologist's sine curve $\{(x, \sin(1/x)) : x > 0\} \cup \{(0, y) : -1 \leq y \leq 1\}$ is connected but not path-connected. Students frequently use these terms interchangeably, which leads to errors when constructing continuous paths between points.
+Every path-connected space is connected, but the converse is false. The topologist's sine curve ${(x, \sin(1/x)) : x > 0} \cup {(0, y) : -1 \leq y \leq 1}$ is connected but not path-connected. Students frequently use these terms interchangeably, which leads to errors when constructing continuous paths between points.
 
 **Mistake 3: Forgetting that the product of Hausdorff spaces is Hausdorff, but the product of normal spaces need not be normal**
 Tychonoff's theorem guarantees that products of compact spaces are compact, and finite products of Hausdorff spaces are Hausdorff. However, the Sorgenfrey plane (product of two Sorgenfrey lines) is a classic example showing that the product of normal spaces need not be normal. Students often assume normality is preserved under products.
@@ -185,7 +185,7 @@ Tychonoff's theorem guarantees that products of compact spaces are compact, and 
 ### Further Practice Problems
 
 1. Determine whether the following subsets of $\mathbb{R}$ are compact, connected, both, or neither:
-   (a) $[0,1] \cup \{2\}$ (b) $\mathbb{Q} \cap [0,1]$ (c) Cantor set (d) $\{1/n : n \in \mathbb{N}\} \cup \{0\}$.
+   (a) $[0,1] \cup {2}$ (b) $\mathbb{Q} \cap [0,1]$ (c) Cantor set (d) ${1/n : n \in \mathbb{N}} \cup {0}$.
 
 2. Prove that every compact subset of a Hausdorff space is closed. Why does this fail in
     non-Hausdorff spaces? Give a counterexample using the cofinite topology.

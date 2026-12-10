@@ -180,7 +180,7 @@ arithmetic.
 
 **8.** Map the generator $1 \in \mathbb{Z}/3$ to a $120^\circ$
 rotation $r \in D_3$: $\varphi(1) = r$, $\varphi(2) = r^2$,
-$\varphi(0) = e$. Image $= \{e, r, r^2\}$, the rotation subgroup of
+$\varphi(0) = e$. Image $= {e, r, r^2}$, the rotation subgroup of
 order $3$; injective, since all three images are distinct (and $3$
 divides $|D_3| = 6$ as Lagrange demands). Verification: the image is
 closed and contains $e$, a genuine subgroup, and the map respects
@@ -532,7 +532,7 @@ results and require full written arguments.
 2. Prove that the units of $\mathbb{Z}/n$ form a group under
    multiplication, and compute its order for $n = 12$.
    *(Hint: closure by Bézout: products of invertible classes are
-   invertible; $\{1, 5, 7, 11\}$, four units.)*
+   invertible; ${1, 5, 7, 11}$, four units.)*
 3. Prove Lagrange's theorem by the coset-counting argument: the
    cosets of a subgroup partition the group, and all have the
    subgroup's size.

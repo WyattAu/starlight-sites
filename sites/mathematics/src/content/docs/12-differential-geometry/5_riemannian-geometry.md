@@ -125,7 +125,7 @@ $$
 \mathrm{Ric}(X, Y) = \sum_{i=1}^n \langle R(X, e_i)Y, e_i\rangle
 $$
 
-where $\{e_i\}$ is an orthonormal basis. In components: $R_{ij} = R^k_{ikj}$.
+where ${e_i}$ is an orthonormal basis. In components: $R_{ij} = R^k_{ikj}$.
 
 The **scalar curvature** is the trace of the Ricci tensor: $S = \sum_i \mathrm{Ric}(e_i, e_i) = g^{ij} R_{ij}$.
 

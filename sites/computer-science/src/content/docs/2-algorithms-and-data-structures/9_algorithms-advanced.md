@@ -39,7 +39,7 @@ A **flow** is a function $f : V \times V \to \mathbb{R}_{\geq 0}$ satisfying:
 
 1. **Capacity constraint:** $0 \leq f(u, v) \leq c(u, v)$ for all $(u, v) \in E$.
 2. **Flow conservation:** $\sum_{v \in V} f(v, u) = \sum_{v \in V} f(u, v)$ for all
-   $u \in V \setminus \{s, t\}$.
+   $u \in V \setminus {s, t}$.
 
 The **value of a flow** is
 $|f| = \sum_{v \in V} f(s, v) - \sum_{v \in V} f(v, s) = \sum_{v \in V} f(v, t) - \sum_{v \in V} f(t, v)$.
@@ -170,7 +170,7 @@ So there is no augmenting path. The algorithm terminates.
 
 **Maximum flow value:** $|f| = f(s,a) + f(s,b) = 10 + 8 = 18$.
 
-**Verify with min-cut:** The set $S = \{s\}$, $T = V \setminus S$. Cut capacity =
+**Verify with min-cut:** The set $S = {s}$, $T = V \setminus S$. Cut capacity =
 $c(s,a) + c(s,b) = 10 + 8 = 18$. Since the flow equals the cut, it is maximum.
 
 But wait, let me verify the flow conservation at each node:
@@ -195,7 +195,7 @@ found in $O(V E^2)$ time using Edmonds-Karp.
 
 **Hall's Theorem via max-flow.** A bipartite graph has a matching covering $L$ if and only if
 $|N(S)| \geq |S|$ for all $S \subseteq L$. This follows from max-flow min-cut: the cut
-$(\{s\} \cup S \cup N(S), \ldots)$ has capacity $|L| - |S| + |N(S)|$. Hall's condition ensures this
+$({s} \cup S \cup N(S), \ldots)$ has capacity $|L| - |S| + |N(S)|$. Hall's condition ensures this
 is at least $|L|$.
 
 **Other applications:**
@@ -280,7 +280,7 @@ maximum-weight subset of non-overlapping intervals.
 $f_i \leq s_j$).
 
 $$
-OPT(j) = \max\{w_j + OPT(p(j)),\ OPT(j-1)\}
+OPT(j) = \max{w_j + OPT(p(j)),\ OPT(j-1)}
 $$
 
 Base case: $OPT(0) = 0$.
@@ -291,9 +291,9 @@ DP itself. Total: $O(n \log n)$.
 **Theorem 2.1.** The weighted interval scheduling DP correctly computes the maximum weight of
 non-overlapping intervals.
 
-_Proof._ By strong induction on $j$. For the optimal solution for intervals $\{1, \ldots, j\}$ Either
-interval $j$ is included (then the remaining solution is optimal for $\{1, \ldots, p(j)\}$ By optimal
-substructure) or it is not (then the solution is optimal for $\{1, \ldots, j-1\}$). The recurrence
+_Proof._ By strong induction on $j$. For the optimal solution for intervals ${1, \ldots, j}$ Either
+interval $j$ is included (then the remaining solution is optimal for ${1, \ldots, p(j)}$ By optimal
+substructure) or it is not (then the solution is optimal for ${1, \ldots, j-1}$). The recurrence
 considers both cases. $\blacksquare$
 
 <details>
@@ -358,7 +358,7 @@ Where $d$ is the depth of the node and $d_j$ is the depth of dummy key $j$.
 **DP formulation:** Let $e[i, j]$ be the expected search cost for keys $k_i, \ldots, k_j$.
 
 $$
-e[i, j] = \begin{cases} q_{i-1} & \text{if}  j = i - 1 \\ \min_{r=i}^{j}\{e[i, r-1] + e[r+1, j] + w(i, j)\} & \text{if}  i \leq j \end{cases}
+e[i, j] = \begin{cases} q_{i-1} & \text{if}  j = i - 1 \\ \min_{r=i}^{j}{e[i, r-1] + e[r+1, j] + w(i, j)} & \text{if}  i \leq j \end{cases}
 $$
 
 Where $w(i, j) = \sum_{l=i}^{j} p_l + \sum_{l=i-1}^{j} q_l$ is the total probability of the subtree.
@@ -411,7 +411,7 @@ Optimal BST: root = $k_2 = 2$ Left child = $k_1 = 1$ Right child = $k_3 = 3$. Ex
 ### 2.3 Bitmask Dynamic Programming
 
 Bitmask DP is used when the state involves a subset of $n$ elements (with $n \leq 20$ ). The bitmask
-$S \subseteq \{0, \ldots, n-1\}$ is represented as an integer where bit $i$ is set iff $i \in S$.
+$S \subseteq {0, \ldots, n-1}$ is represented as an integer where bit $i$ is set iff $i \in S$.
 
 **The Travelling Salesman Problem (TSP).** Find the shortest tour visiting all $n$ cities exactly
 once and returning to the start.
@@ -423,12 +423,12 @@ $$
 **Recurrence:**
 
 $$
-dp[S][i] = \min_{j \in S, j \neq i} \{dp[S \setminus \{i\}][j] + \text{dist}(j, i)\}
+dp[S][i] = \min_{j \in S, j \neq i} {dp[S \setminus {i}][j] + \text{dist}(j, i)}
 $$
 
-**Base case:** $dp[\{0\}][0] = 0$, $dp[S][i] = \infty$ for $i \notin S$.
+**Base case:** $dp[{0}][0] = 0$, $dp[S][i] = \infty$ for $i \notin S$.
 
-**Answer:** $\min_i \{dp[\{0, 1, \ldots, n-1\}][i] + \text{dist}(i, 0)\}$.
+**Answer:** $\min_i {dp[{0, 1, \ldots, n-1}][i] + \text{dist}(i, 0)}$.
 
 **Running time:** $O(2^n \cdot n^2)$.
 
@@ -439,7 +439,7 @@ space.
 
 #### 2.4.1 Divide and Conquer DP
 
-When the recurrence has the form $dp[i][j] = \min_{k < j} \{dp[i-1][k] + C(k, j)\}$ and the optimal
+When the recurrence has the form $dp[i][j] = \min_{k < j} {dp[i-1][k] + C(k, j)}$ and the optimal
 $k$ is monotone in $j$ We can use divide and conquer to compute each row in $O(n \log n)$ instead of
 $O(n^2)$.
 
@@ -449,7 +449,7 @@ point is monotone.
 
 #### 2.4.2 Convex Hull Trick
 
-When the recurrence is $dp[i] = \min_j \{dp[j] + a[i] \cdot b[j] + c[j]\}$ And the lines
+When the recurrence is $dp[i] = \min_j {dp[j] + a[i] \cdot b[j] + c[j]}$ And the lines
 $y = b[j] \cdot x + (dp[j] + c[j])$ are added in order of slope, we can maintain a convex hull of
 lines and query in $O(\log n)$ per step.
 
@@ -558,7 +558,7 @@ $$
 ### 3.4 Aho-Corasick Algorithm
 
 The **Aho-Corasick algorithm** finds all occurrences of a set of patterns
-$\{P_1, P_2, \ldots, P_k\}$ in a text $T$ in $O(n + m + z)$ time, where $m = \sum |P_i|$ and $z$ is
+${P_1, P_2, \ldots, P_k}$ in a text $T$ in $O(n + m + z)$ time, where $m = \sum |P_i|$ and $z$ is
 the number of matches.
 
 **Structure:** A trie of all patterns augmented with **failure links** (similar to KMP's prefix
@@ -708,13 +708,13 @@ $n$ prime) is at most $1/4$ per random witness.
 **Algorithm:**
 
 1. Write $n - 1 = 2^s \cdot d$ with $d$ odd.
-2. Pick random $a \in \{2, \ldots, n-2\}$.
+2. Pick random $a \in {2, \ldots, n-2}$.
 3. Compute $x = a^d \bmod n$. If $x = 1$ or $x = n - 1$ Declare "probably prime."
 4. For $r = 1, \ldots, s - 1$: compute $x = x^2 \bmod n$. If $x = n - 1$ Declare "probably prime." If
    $x = 1$ Declare "composite."
 5. If we reach $r = s$ without $x = n - 1$ Declare "composite."
 
-**Theorem 6.1.** If $n$ is an odd composite number, the Miller-Rabin test declares $n$ "probably prime" for at most $(n-1)/4$ choices of $a \in \{2, \ldots, n-2\}$.
+**Theorem 6.1.** If $n$ is an odd composite number, the Miller-Rabin test declares $n$ "probably prime" for at most $(n-1)/4$ choices of $a \in {2, \ldots, n-2}$.
 
 **Running time:** $O(k \log^3 n)$ for $k$ iterations, using fast modular exponentiation.
 
@@ -776,7 +776,7 @@ edge on $C$. Then $(u, v)$ is not in any minimum spanning tree.
 
 _Proof._ Suppose $(u, v)$ is in some MST $T$. Removing $(u, v)$ from $T$ disconnects it into two
 components. Since $(u, v)$ is on cycle $C$ There exists another edge $(x, y)$ on $C$ connecting the
-two components. Adding $(x, y)$ to $T - \{(u, v)\}$ gives a spanning tree $T'$. Since
+two components. Adding $(x, y)$ to $T - {(u, v)}$ gives a spanning tree $T'$. Since
 $w(x, y) < w(u, v)$ (because $(u, v)$ is the maximum-weight edge on $C$),
 $w(T') < w(T)$ Contradicting minimality. $\blacksquare$
 
@@ -806,7 +806,7 @@ Start at vertex $A$. Key values: $A = 0$, $B = \infty$, $C = \infty$, $D = \inft
 - $C$: $\min(\infty, 1) = 1$ Parent = $A$.
 - $E$: $\min(\infty, 6) = 6$ Parent = $A$.
 
-Keys: $B=4$, $C=1$, $D=\infty$, $E=6$. MST edges: $\{(A,C)\}$.
+Keys: $B=4$, $C=1$, $D=\infty$, $E=6$. MST edges: ${(A,C)}$.
 
 **Step 2:** Extract $C$ (key = 1). Update neighbours:
 
@@ -814,19 +814,19 @@ Keys: $B=4$, $C=1$, $D=\infty$, $E=6$. MST edges: $\{(A,C)\}$.
 - $D$: $\min(\infty, 8) = 8$ Parent = $C$.
 - $E$: $\min(6, 7) = 6$ Parent stays $A$.
 
-Keys: $B=2$, $D=8$, $E=6$. MST edges: $\{(A,C), (C,B)\}$.
+Keys: $B=2$, $D=8$, $E=6$. MST edges: ${(A,C), (C,B)}$.
 
 **Step 3:** Extract $B$ (key = 2). Update neighbours:
 
 - $D$: $\min(8, 5) = 5$ Parent = $B$. (Update!)
 
-Keys: $D=5$, $E=6$. MST edges: $\{(A,C), (C,B), (B,D)\}$.
+Keys: $D=5$, $E=6$. MST edges: ${(A,C), (C,B), (B,D)}$.
 
 **Step 4:** Extract $D$ (key = 5). Update neighbours:
 
 - $E$: $\min(6, 3) = 3$ Parent = $D$. (Update!)
 
-Keys: $E=3$. MST edges: $\{(A,C), (C,B), (B,D), (D,E)\}$.
+Keys: $E=3$. MST edges: ${(A,C), (C,B), (B,D), (D,E)}$.
 
 **Step 5:** Extract $E$ (key = 3). No unvisited neighbours.
 
@@ -911,20 +911,20 @@ DFS from $A$:
 - lowlink[$H$] = 6 $\neq$ 7. Not root.
 - Back to $G$: lowlink[$G$] = min(6, 6) = 6.
 - lowlink[$G$] = 6 = index[$G$] = 6. Root! Pop SCC: $G, H$.
-- SCC 1: $\{G, H\}$.
+- SCC 1: ${G, H}$.
 - Back to $F$: lowlink[$F$] = min(3, 3) = 3. (Not updated by $G$ since $G$ is no longer on stack.)
 - lowlink[$F$] = 3 $\neq$ 5. Not root.
 - Back to $E$: lowlink[$E$] = min(4, 3) = 3. Not root.
 - Back to $D$: lowlink[$D$] = min(3, 3) = 3.
 - lowlink[$D$] = 3 = index[$D$] = 3. Root! Pop SCC: $D, E, F$.
-- SCC 2: $\{D, E, F\}$.
+- SCC 2: ${D, E, F}$.
 - Back to $B$: lowlink[$B$] = min(0, 3)... Wait, $D$ is no longer on stack, so we don't update.
   Lowlink[$B$] = 0. Not root.
 - Back to $A$: lowlink[$A$] = min(0, 0) = 0.
 - lowlink[$A$] = 0 = index[$A$] = 0. Root! Pop SCC: $C, B, A$.
-- SCC 3: $\{A, B, C\}$.
+- SCC 3: ${A, B, C}$.
 
-SCCs: $\{A, B, C\}$, $\{D, E, F\}$, $\{G, H\}$.
+SCCs: ${A, B, C}$, ${D, E, F}$, ${G, H}$.
 
 </details>
 
@@ -1550,7 +1550,7 @@ subset of non-overlapping jobs. Jobs: (1, 3, 50), (2, 5, 10), (4, 6, 40), (6, 9,
 dummy probabilities (0.05, 0.05, 0.0, 0.0, 0.05).
 
 **Problem 8.** Apply the convex hull trick to solve the DP:
-$dp[i] = \min_{j < i} \{dp[j] + (i - j)^2\}$ for $i = 0, \ldots, n$.
+$dp[i] = \min_{j < i} {dp[j] + (i - j)^2}$ for $i = 0, \ldots, n$.
 
 ### 7.3 String Algorithms (Problems 9--11)
 
@@ -1576,8 +1576,8 @@ $d(A,B) = d(B,A) = 3$, $d(A,C) = 7$, $d(A,D) = 5$, $d(A,E) = 2$, $d(B,C) = 4$, $
 $d(B,E) = 8$, $d(C,D) = 3$, $d(C,E) = 6$, $d(D,E) = 5$. Compute the MST, the Eulerian tour, and the
 shortcut tour.
 
-**Problem 15.** Apply the greedy set cover algorithm to: $U = \{1, 2, 3, 4, 5, 6\}$,
-$\mathcal{S} = \{S_1 = \{1, 2, 3\}, S_2 = \{2, 4\}, S_3 = \{3, 5, 6\}, S_4 = \{1, 4, 5\}, S_5 = \{4, 6\}\}$.
+**Problem 15.** Apply the greedy set cover algorithm to: $U = {1, 2, 3, 4, 5, 6}$,
+$\mathcal{S} = {S_1 = {1, 2, 3}, S_2 = {2, 4}, S_3 = {3, 5, 6}, S_4 = {1, 4, 5}, S_5 = {4, 6}}$.
 Compare with the optimal cover.
 
 <details>
@@ -1587,47 +1587,47 @@ TSP with 5 cities (0-indexed), starting and ending at city 0.
 
 $dp[S][i]$ = minimum cost to visit cities in set $S$ Starting at 0, ending at $i$.
 
-Base case: $dp[\{0\}][0] = 0$.
+Base case: $dp[{0}][0] = 0$.
 
-$dp[\{0,1\}][1] = dp[\{0\}][0] + D[0][1] = 0 + 3 = 3$.
-$dp[\{0,2\}][2] = dp[\{0\}][0] + D[0][2] = 0 + 1 = 1$.
-$dp[\{0,3\}][3] = dp[\{0\}][0] + D[0][3] = 0 + 5 = 5$.
-$dp[\{0,4\}][4] = dp[\{0\}][0] + D[0][4] = 0 + 2 = 2$.
+$dp[{0,1}][1] = dp[{0}][0] + D[0][1] = 0 + 3 = 3$.
+$dp[{0,2}][2] = dp[{0}][0] + D[0][2] = 0 + 1 = 1$.
+$dp[{0,3}][3] = dp[{0}][0] + D[0][3] = 0 + 5 = 5$.
+$dp[{0,4}][4] = dp[{0}][0] + D[0][4] = 0 + 2 = 2$.
 
-$dp[\{0,1,2\}][1] = dp[\{0,2\}][2] + D[2][1] = 1 + 6 = 7$.
-$dp[\{0,1,2\}][2] = dp[\{0,1\}][1] + D[1][2] = 3 + 6 = 9$.
+$dp[{0,1,2}][1] = dp[{0,2}][2] + D[2][1] = 1 + 6 = 7$.
+$dp[{0,1,2}][2] = dp[{0,1}][1] + D[1][2] = 3 + 6 = 9$.
 
-$dp[\{0,1,3\}][1] = dp[\{0,3\}][3] + D[3][1] = 5 + 4 = 9$.
-$dp[\{0,1,3\}][3] = dp[\{0,1\}][1] + D[1][3] = 3 + 4 = 7$.
+$dp[{0,1,3}][1] = dp[{0,3}][3] + D[3][1] = 5 + 4 = 9$.
+$dp[{0,1,3}][3] = dp[{0,1}][1] + D[1][3] = 3 + 4 = 7$.
 
-$dp[\{0,1,4\}][1] = dp[\{0,4\}][4] + D[4][1] = 2 + 3 = 5$.
-$dp[\{0,1,4\}][4] = dp[\{0,1\}][1] + D[1][4] = 3 + 3 = 6$.
+$dp[{0,1,4}][1] = dp[{0,4}][4] + D[4][1] = 2 + 3 = 5$.
+$dp[{0,1,4}][4] = dp[{0,1}][1] + D[1][4] = 3 + 3 = 6$.
 
-$dp[\{0,2,3\}][2] = dp[\{0,3\}][3] + D[3][2] = 5 + 2 = 7$.
-$dp[\{0,2,3\}][3] = dp[\{0,2\}][2] + D[2][3] = 1 + 2 = 3$.
+$dp[{0,2,3}][2] = dp[{0,3}][3] + D[3][2] = 5 + 2 = 7$.
+$dp[{0,2,3}][3] = dp[{0,2}][2] + D[2][3] = 1 + 2 = 3$.
 
-$dp[\{0,2,4\}][2] = dp[\{0,4\}][4] + D[4][2] = 2 + 1 = 3$.
-$dp[\{0,2,4\}][4] = dp[\{0,2\}][2] + D[2][4] = 1 + 1 = 2$.
+$dp[{0,2,4}][2] = dp[{0,4}][4] + D[4][2] = 2 + 1 = 3$.
+$dp[{0,2,4}][4] = dp[{0,2}][2] + D[2][4] = 1 + 1 = 2$.
 
-$dp[\{0,3,4\}][3] = dp[\{0,4\}][4] + D[4][3] = 2 + 7 = 9$.
-$dp[\{0,3,4\}][4] = dp[\{0,3\}][3] + D[3][4] = 5 + 7 = 12$.
+$dp[{0,3,4}][3] = dp[{0,4}][4] + D[4][3] = 2 + 7 = 9$.
+$dp[{0,3,4}][4] = dp[{0,3}][3] + D[3][4] = 5 + 7 = 12$.
 
 3-element subsets ending at each city:
-$dp[\{0,1,2\}][2] = \min(dp[\{0,1\}][1]+D[1][2], dp[\{0,2\}][2]+D[2][1])$... Wait, I should compute
+$dp[{0,1,2}][2] = \min(dp[{0,1}][1]+D[1][2], dp[{0,2}][2]+D[2][1])$... Wait, I should compute
 more systematically.
 
 Let me focus on the 4-element subsets:
 
-$dp[\{0,1,2,3\}][3] = \min(dp[\{0,1,2\}][1]+D[1][3], dp[\{0,1,2\}][2]+D[2][3]) = \min(7+4, 9+2) = \min(11, 11) = 11$.
-$dp[\{0,1,2,3\}][1] = \min(dp[\{0,2,3\}][2]+D[2][1], dp[\{0,2,3\}][3]+D[3][1]) = \min(7+6, 3+4) = 7$.
-$dp[\{0,1,2,3\}][2] = \min(dp[\{0,1,3\}][1]+D[1][2], dp[\{0,1,3\}][3]+D[3][2]) = \min(9+6, 7+2) = 9$.
+$dp[{0,1,2,3}][3] = \min(dp[{0,1,2}][1]+D[1][3], dp[{0,1,2}][2]+D[2][3]) = \min(7+4, 9+2) = \min(11, 11) = 11$.
+$dp[{0,1,2,3}][1] = \min(dp[{0,2,3}][2]+D[2][1], dp[{0,2,3}][3]+D[3][1]) = \min(7+6, 3+4) = 7$.
+$dp[{0,1,2,3}][2] = \min(dp[{0,1,3}][1]+D[1][2], dp[{0,1,3}][3]+D[3][2]) = \min(9+6, 7+2) = 9$.
 
-$dp[\{0,1,2,4\}][4] = \min(dp[\{0,1,2\}][1]+D[1][4], dp[\{0,1,2\}][2]+D[2][4]) = \min(7+3, 9+1) = 10$.
-$dp[\{0,1,2,4\}][1] = \min(dp[\{0,2,4\}][2]+D[2][1], dp[\{0,2,4\}][4]+D[4][1]) = \min(3+6, 2+3) = 5$.
-$dp[\{0,1,2,4\}][2] = \min(dp[\{0,1,4\}][1]+D[1][2], dp[\{0,1,4\}][4]+D[4][2]) = \min(5+6, 6+1) = 7$.
+$dp[{0,1,2,4}][4] = \min(dp[{0,1,2}][1]+D[1][4], dp[{0,1,2}][2]+D[2][4]) = \min(7+3, 9+1) = 10$.
+$dp[{0,1,2,4}][1] = \min(dp[{0,2,4}][2]+D[2][1], dp[{0,2,4}][4]+D[4][1]) = \min(3+6, 2+3) = 5$.
+$dp[{0,1,2,4}][2] = \min(dp[{0,1,4}][1]+D[1][2], dp[{0,1,4}][4]+D[4][2]) = \min(5+6, 6+1) = 7$.
 
 Continuing for all 4-element subsets and then the full set would require many more computations. The
-final answer requires computing $dp[\{0,1,2,3,4\}][i]$ for all $i$ and adding $D[i][0]$.
+final answer requires computing $dp[{0,1,2,3,4}][i]$ for all $i$ and adding $D[i][0]$.
 
 Due to space, the key takeaway is that the DP systematically considers all subsets and ending
 cities, and the total number of states is $2^5 \times 5 = 160$.
@@ -1639,31 +1639,31 @@ If you get this wrong, revise: Section 2.3.
 <details>
 <summary>Solution to Problem 15</summary>
 
-$U = \{1, 2, 3, 4, 5, 6\}$.
+$U = {1, 2, 3, 4, 5, 6}$.
 
-Iteration 1: $S_1 = \{1, 2, 3\}$ covers 3 (most uncovered). Select $S_1$. Uncovered: $\{4, 5, 6\}$.
-Iteration 2: $S_3 = \{3, 5, 6\}$ covers 2 uncovered elements. $S_4 = \{1, 4, 5\}$ covers 2.
-$S_5 = \{4, 6\}$ covers 2. Pick $S_4$ (or $S_3$ or $S_5$ All cover 2). Let's pick $S_4$. Uncovered:
-$\{6\}$. Iteration 3: $S_3 = \{3, 5, 6\}$ covers 1. $S_5 = \{4, 6\}$ covers 1. Pick $S_5$.
+Iteration 1: $S_1 = {1, 2, 3}$ covers 3 (most uncovered). Select $S_1$. Uncovered: ${4, 5, 6}$.
+Iteration 2: $S_3 = {3, 5, 6}$ covers 2 uncovered elements. $S_4 = {1, 4, 5}$ covers 2.
+$S_5 = {4, 6}$ covers 2. Pick $S_4$ (or $S_3$ or $S_5$ All cover 2). Let's pick $S_4$. Uncovered:
+${6}$. Iteration 3: $S_3 = {3, 5, 6}$ covers 1. $S_5 = {4, 6}$ covers 1. Pick $S_5$.
 Uncovered: $\emptyset$.
 
-Greedy cover: $\{S_1, S_4, S_5\}$ Size 3.
+Greedy cover: ${S_1, S_4, S_5}$ Size 3.
 
-Optimal cover: $\{S_1, S_3\}$ covers $\{1, 2, 3, 5, 6\}$... No, $4$ is not covered. $\{S_1, S_5\}$
-covers $\{1, 2, 3, 4, 6\}$... $5$ not covered. $\{S_2, S_3\}$ covers $\{2, 3, 4, 5, 6\}$... $1$ not
-covered. $\{S_1, S_2, S_3\}$ covers all, size 3. $\{S_4, S_2\}$ covers $\{1, 2, 4, 5\}$... $3, 6$
+Optimal cover: ${S_1, S_3}$ covers ${1, 2, 3, 5, 6}$... No, $4$ is not covered. ${S_1, S_5}$
+covers ${1, 2, 3, 4, 6}$... $5$ not covered. ${S_2, S_3}$ covers ${2, 3, 4, 5, 6}$... $1$ not
+covered. ${S_1, S_2, S_3}$ covers all, size 3. ${S_4, S_2}$ covers ${1, 2, 4, 5}$... $3, 6$
 not covered.
 
-Actually: $\{S_1, S_5\} = \{1,2,3\} \cup \{4,6\} = \{1,2,3,4,6\}$ Missing 5.
-$\{S_4, S_2\} = \{1,4,5\} \cup \{2,4\} = \{1,2,4,5\}$ Missing 3, 6.
-$\{S_4, S_3\} = \{1,4,5\} \cup \{3,5,6\} = \{1,3,4,5,6\}$ Missing 2.
+Actually: ${S_1, S_5} = {1,2,3} \cup {4,6} = {1,2,3,4,6}$ Missing 5.
+${S_4, S_2} = {1,4,5} \cup {2,4} = {1,2,4,5}$ Missing 3, 6.
+${S_4, S_3} = {1,4,5} \cup {3,5,6} = {1,3,4,5,6}$ Missing 2.
 
-Optimal: $\{S_1, S_4, S_5\}$ = $\{1,2,3,4,5,6\}$ Size 3. Or $\{S_1, S_3, S_2\}$ =
-$\{1,2,3\} \cup \{3,5,6\} \cup \{2,4\} = \{1,2,3,4,5,6\}$ Size 3.
+Optimal: ${S_1, S_4, S_5}$ = ${1,2,3,4,5,6}$ Size 3. Or ${S_1, S_3, S_2}$ =
+${1,2,3} \cup {3,5,6} \cup {2,4} = {1,2,3,4,5,6}$ Size 3.
 
 Is there a cover of size 2? We need two sets covering all 6 elements. Maximum coverage of 2 sets:
-$|S_1 \cup S_4| = |\{1,2,3,4,5\}| = 5$. $|S_1 \cup S_3| = |\{1,2,3,5,6\}| = 5$.
-$|S_4 \cup S_3| = |\{1,3,4,5,6\}| = 5$. $|S_4 \cup S_2| = 4$. No pair covers all 6 elements. So the
+$|S_1 \cup S_4| = |{1,2,3,4,5}| = 5$. $|S_1 \cup S_3| = |{1,2,3,5,6}| = 5$.
+$|S_4 \cup S_3| = |{1,3,4,5,6}| = 5$. $|S_4 \cup S_2| = 4$. No pair covers all 6 elements. So the
 optimal cover has size 3.
 
 The greedy algorithm achieves the optimal in this case.

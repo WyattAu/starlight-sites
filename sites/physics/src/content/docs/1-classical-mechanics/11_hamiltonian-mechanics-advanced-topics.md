@@ -48,7 +48,7 @@ $$
 $$
 
 **Poisson bracket invariance.** Canonical transformations preserve the Poisson bracket:
-$\{F, G\}_{q,p} = \{F, G\}_{Q,P}$.
+${F, G}_{q,p} = {F, G}_{Q,P}$.
 
 **Example.** The point transformation $Q_i = q_i$ (just relabelling coordinates) with
 $P_i = p_i$ is canonical (the transformation is the identity on phase space). A non-trivial example: the rotation
@@ -147,7 +147,7 @@ constant over many periods.
 trajectories:
 
 $$
-\frac{d\rho}{dt} = \frac{\partial\rho}{\partial t} + \{\rho, H\} = 0
+\frac{d\rho}{dt} = \frac{\partial\rho}{\partial t} + {\rho, H} = 0
 $$
 
 This means phase space volume is conserved: a region of phase space evolves like an incompressible

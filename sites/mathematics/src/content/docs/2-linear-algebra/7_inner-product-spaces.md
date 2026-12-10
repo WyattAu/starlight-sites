@@ -146,7 +146,7 @@ Taking square roots gives the result. $\blacksquare$
 Two vectors $\mathbf{u}, \mathbf{v}$ are **orthogonal** if
 $\langle \mathbf{u}, \mathbf{v} \rangle = 0$. We write $\mathbf{u} \perp \mathbf{v}$.
 
-An **orthonormal set** $\{e_1, \ldots, e_k\}$ satisfies $\langle e_i, e_j \rangle = \delta_{ij}$.
+An **orthonormal set** ${e_1, \ldots, e_k}$ satisfies $\langle e_i, e_j \rangle = \delta_{ij}$.
 
 **Theorem 7.3 (Pythagorean Theorem).** If $\mathbf{u} \perp \mathbf{v}$ Then
 
@@ -167,7 +167,7 @@ $j$. $\blacksquare$
 ### 7.4 Gram--Schmidt Process
 
 The **Gram--Schmidt process** converts a linearly independent set
-$\{\mathbf{v}_1, \ldots, \mathbf{v}_n\}$ into an orthonormal set $\{e_1, \ldots, e_n\}$:
+$\{\mathbf{v}_1, \ldots, \mathbf{v}_n\}$ into an orthonormal set ${e_1, \ldots, e_n}$:
 
 $$
 \mathbf{u}_1 = \mathbf{v}_1, \quad e_1 = \frac{\mathbf{u}_1}{\lVert \mathbf{u}_1 \rVert}
@@ -178,7 +178,7 @@ $$
 $$
 
 **Proposition 7.5.** At each step,
-$\mathrm{span}\{e_1, \ldots, e_k\} = \mathrm{span}\{\mathbf{v}_1, \ldots, \mathbf{v}_k\}$.
+$\mathrm{span}{e_1, \ldots, e_k} = \mathrm{span}{\mathbf{v}_1, \ldots, \mathbf{v}_k}$.
 
 _Proof._ By construction, $\mathbf{u}_k$ is $\mathbf{v}_k$ minus its projection onto
 $\mathrm{span}\{e_1, \ldots, e_{k-1}\} = \mathrm{span}\{\mathbf{v}_1, \ldots, \mathbf{v}_{k-1}\}$.
@@ -189,7 +189,7 @@ Since each $e_i$ is a scalar multiple of $\mathbf{u}_i$ The spans coincide. $\bl
 ### 7.5 Orthogonal Projection
 
 The **orthogonal projection** of $\mathbf{v}$ onto a subspace $W$ with orthonormal basis
-$\{e_1, \ldots, e_k\}$ is
+${e_1, \ldots, e_k}$ is
 
 $$
 \mathrm{proj_W}(\mathbf{v}) = \sum_{i=1}^k \langle \mathbf{v}, e_i \rangle e_i
@@ -294,7 +294,7 @@ $= \frac{5}{2}(1, 0, 1) + \frac{-3}{6}(-1, 2, 1) = (\frac{5}{2}, 0, \frac{5}{2})
 
 The residual is $\mathbf{v} - \mathrm{proj_W}(\mathbf{v}) = (0, 0, 0)$ So the distance is 0. This
 means $\mathbf{v} \in W$ itself. Indeed,
-$\mathbf{v} = 3(1, 0, 1) - (0, 1, 1) \in \mathrm{span}\{(1,0,1), (0,1,1)\}$. $\blacksquare$
+$\mathbf{v} = 3(1, 0, 1) - (0, 1, 1) \in \mathrm{span}{(1,0,1), (0,1,1)}$. $\blacksquare$
 
 </details>
 
@@ -306,7 +306,7 @@ That minimises $\int_0^1 (e^x - c)^2\,dx$.
 <details>
 <summary>Solution</summary>
 
-We want the orthogonal projection of $f(x) = e^x$ onto the subspace $W = \mathrm{span}\{1\}$ in the
+We want the orthogonal projection of $f(x) = e^x$ onto the subspace $W = \mathrm{span}{1}$ in the
 $L^2[0,1]$ inner product space. The orthonormal basis for $W$ is $e_1 = 1$ (since
 $\lVert 1 \rVert^2 = \int_0^1 1\,dx = 1$).
 
@@ -408,7 +408,7 @@ Spaces](/11-functional-analysis/2_inner-product-spaces-and-hilbert-spaces/) and
 2. (Norms.) Show that the $\ell^1$ norm on $\mathbb{R}^2$ fails the
    parallelogram law, and conclude that it does not come from an inner
    product.
-3. (Gram-Schmidt.) Apply Gram-Schmidt to $\{(1,1,0), (1,0,1), (0,1,1)\}$ in
+3. (Gram-Schmidt.) Apply Gram-Schmidt to ${(1,1,0), (1,0,1), (0,1,1)}$ in
    $\mathbb{R}^3$, and verify the result is orthonormal. Then explain why the
    third vector changes when the first is rescaled.
 4. (Least squares.) Show that the least-squares solution of $Ax = b$ solves the

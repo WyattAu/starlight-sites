@@ -115,7 +115,7 @@ about Riemann, not about the function.
    demands.
 6. (M) Prove that the intersection of two sigma-algebras on $X$ is
    a sigma-algebra.
-7. (E) Construct a measure on the power set of $\{a, b, c\}$ and
+7. (E) Construct a measure on the power set of ${a, b, c}$ and
    compute its total mass.
 8. (M) Prove that countable additivity implies finite additivity.
 
@@ -239,7 +239,7 @@ sets are closed under countable unions, which the audit's structure
 provides. **4.** Superadditivity from the telescoped test, and
 subadditivity of outer measure. **5.** $\lambda := \lambda^*|_\Sigma$
 satisfies the measure axioms on the sigma-algebra of audited sets.
-**6.** $[0, 1]$ is covered by itself at length $1$ and cannot be covered for less (compactness of honest covers), so $\lambda^* = 1$; a two-point set is covered by intervals of total length under any $\varepsilon$, so $\lambda^* = 0$. **7.** Every cover of $B$ is a cover of $A$, so $A$'s infimum runs over a larger family: $\lambda^*(A) \leq \lambda^*(B)$. **8.** $\lambda^*(E) = 2$; $E \cap (0, 1) = (0, 1)$ has outer measure $1$ and $E \setminus (0, 1) = \{0\} \cup [1, 2]$ has outer measure $1$; $1 + 1 = 2$: the test holds.
+**6.** $[0, 1]$ is covered by itself at length $1$ and cannot be covered for less (compactness of honest covers), so $\lambda^* = 1$; a two-point set is covered by intervals of total length under any $\varepsilon$, so $\lambda^* = 0$. **7.** Every cover of $B$ is a cover of $A$, so $A$'s infimum runs over a larger family: $\lambda^*(A) \leq \lambda^*(B)$. **8.** $\lambda^*(E) = 2$; $E \cap (0, 1) = (0, 1)$ has outer measure $1$ and $E \setminus (0, 1) = {0} \cup [1, 2]$ has outer measure $1$; $1 + 1 = 2$: the test holds.
 
 </div>
 </details>
@@ -287,7 +287,7 @@ makes the tails integrable. $\blacksquare$
 a.e. plus domination implies $L^1$ implies in measure; in measure
 has a subsequence converging a.e. (the Riesz thread, Problem 3).
 Counterexamples flow the other way: $t^k$ converges a.e. but not
-uniformly and not in $L^1$ (each $\int |t^k - \mathbf{1}_{\{1\}}|$
+uniformly and not in $L^1$ (each $\int |t^k - \mathbf{1}_{{1}}|$
 stays $1 - 1/(k+1)$), the ladder's standing specimen.
 
 :::note[Quick check]
@@ -402,7 +402,7 @@ subsequence with $\sum_k \|f_{k+1} - f_k\|_p < \infty$; extracted
 because Cauchy alone does not give a summable tail, and summability
 is what the monotone convergence step consumes. **5.** $(L^p)^*
 \cong L^q$ for $1 < p < \infty$; Stage M.
-**6.** $(\int \mathbf{1}_{[0,1]}^p)^{1/p} = 1^{1/p} = 1$ for every finite $p$: the indicator's norm is independent of $p$. **7.** $\int |f| = 0$ with $|f| \geq 0$ forces $|f| = 0$ off a null set: otherwise the set $\{|f| > 1/n\}$ would have positive measure for some $n$, contributing a positive integral. **8.** $|\int f g| \leq \|f\|_1 \|g\|_\infty$: $|g|$ is bounded by its essential supremum almost everywhere, so it factors out of the integral.
+**6.** $(\int \mathbf{1}_{[0,1]}^p)^{1/p} = 1^{1/p} = 1$ for every finite $p$: the indicator's norm is independent of $p$. **7.** $\int |f| = 0$ with $|f| \geq 0$ forces $|f| = 0$ off a null set: otherwise the set ${|f| > 1/n}$ would have positive measure for some $n$, contributing a positive integral. **8.** $|\int f g| \leq \|f\|_1 \|g\|_\infty$: $|g|$ is bounded by its essential supremum almost everywhere, so it factors out of the integral.
 
 </div>
 </details>
@@ -533,7 +533,7 @@ contradiction (the concentration constants are set against each
 other), so $\rho = 0$ and $\nu = f \mu$: the theorem, proved
 from M2's Riesz representation plus one elementary lemma whose
 own proof is a Borel-Cantelli union argument over the sets
-$\{\rho > n \lambda\}$ (Stage I's machinery; the write-up is
+${\rho > n \lambda}$ (Stage I's machinery; the write-up is
 booked to the next revision pass, no longer to the research
 literature).
 

@@ -402,7 +402,7 @@ Using the product rule: $\frac{d}{dx}(uv) = u\frac{dv}{dx} + v\frac{du}{dx}$. Le
 
 ### Q19, Statistics and Probability
 
-The variance of the data set $\{2, 4, 4, 4, 5, 5, 7, 9\}$ is:
+The variance of the data set ${2, 4, 4, 4, 5, 5, 7, 9}$ is:
 
 | # | Option |
 | --- | --- |

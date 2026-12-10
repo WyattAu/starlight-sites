@@ -110,7 +110,7 @@ Attributes in $Y$. $X$ is called the **determinant** and $Y$ is called the **dep
 **Definition.** A functional dependency $X \rightarrow Y$ is:
 
 - **Trivial** if $Y \subseteq X$. It holds for every relation by definition and carries no
-  informational content. Example: $\{A, B\} \rightarrow \{A\}$.
+  informational content. Example: ${A, B} \rightarrow {A}$.
 - **Non-trivial** if $Y \not\subseteq X$. It carries actual semantic information about the data.
 - **Completely non-trivial** if $X \cap Y = \emptyset$.
 
@@ -246,7 +246,7 @@ To find all candidate keys of a relation $R$ given a set of FDs $F$:
 1. Compute the closure of each attribute and each combination of attributes.
 2. An attribute set $X$ is a superkey if $X^+ = R$.
 3. A superkey $X$ is a candidate key if it is minimal: removing any attribute $A$ from $X$ yields
-   $(X - \{A\})^+ \neq R$.
+   $(X - {A})^+ \neq R$.
 
 ```text
 Relation: R(A, B, C, D)
@@ -285,9 +285,9 @@ Non-prime attributes: B, C.
 1. **Right-side decomposition:** Every FD in $F_{min}$ has exactly one attribute on the right side.
    (Replace $X \rightarrow YZ$ with $X \rightarrow Y$ and $X \rightarrow Z$.)
 2. **No redundant FDs:** Removing any FD from $F_{min}$ changes the closure. For each
-   $f \in F_{min}$, $(F_{min} - \{f\})^+ \neq F_{min}^+$.
+   $f \in F_{min}$, $(F_{min} - {f})^+ \neq F_{min}^+$.
 3. **No redundant attributes on the left side:** For each FD $X \rightarrow A$ in $F_{min}$ and each
-   attribute $B \in X$, $(X - \{B\})^+$ does not contain $A$. In other words, removing any attribute
+   attribute $B \in X$, $(X - {B})^+$ does not contain $A$. In other words, removing any attribute
    from the left side would destroy the dependency.
 
 The minimal cover is not necessarily unique, but all minimal covers of $F$ are equivalent.

@@ -104,7 +104,7 @@ number).
 ### UT-2: Regular Expressions
 
 **Question:** Write regular expressions for: (a) all binary strings that start with `01`(b) all
-binary strings of length exactly 3 that contain at least one `1`(c) all strings over $\{a, b\}$ that
+binary strings of length exactly 3 that contain at least one `1`(c) all strings over ${a, b}$ that
 do NOT contain the substring `aba`. For (c), explain why this cannot be done with a standard regular
 expression without negation.
 
@@ -131,7 +131,7 @@ Compact approach: `(0|1)(0|1)(1|(0(0|1)1))` -- this is getting complex. Simpler:
 
 Even simpler: `1(0|1)(0|1) | 0 1(0|1) | 00 1` $= 1(0\|1)^2 \| 01(0\|1) \| 001$.
 
-(c) Strings over $\{a, b\}$ not containing `aba`:
+(c) Strings over ${a, b}$ not containing `aba`:
 
 This requires specifying all allowed strings, which is possible but complex. The complement (strings
 containing `aba`) has the regular expression: `(a|b)*aba(a|b)*`.
@@ -370,7 +370,7 @@ termination depends on deep mathematical properties like the Collatz conjecture)
 
 **Question:** (a) Design a deterministic finite automaton (DFA) that accepts all binary strings
 ending in `101`. (b) Design a pushdown automaton (PDA) that accepts the language
-$\{a^n b^n : n \geq 0\}$. (c) Explain why the language in (b) cannot be accepted by a DFA. (d) State
+${a^n b^n : n \geq 0}$. (c) Explain why the language in (b) cannot be accepted by a DFA. (d) State
 which complexity class (P, NP) the following belong to: sorting, graph colouring (decision),
 primality testing.
 
@@ -400,7 +400,7 @@ $\xrightarrow{1}$ S3\* (accept).
 Trace with `1010`: S0 $\xrightarrow{1}$ S1 $\xrightarrow{0}$ S2 $\xrightarrow{1}$ S3\*
 $\xrightarrow{0}$ S2 (reject).
 
-(b) **PDA for $\{a^n b^n\}$:**
+(b) **PDA for ${a^n b^n}$:**
 
 States: q0 (start), q1 (reading b's, popping), q_accept.
 
@@ -413,7 +413,7 @@ States: q0 (start), q1 (reading b's, popping), q_accept.
 - Read 'a' in q1: reject (a after b).
 
 (c) **Why no DFA can accept $a^n b^n$:** A DFA has a finite number of states. For the language
-$\{a^n b^n\}$ The DFA would need to "remember" exactly how many $a$'s were read to verify the same
+${a^n b^n}$ The DFA would need to "remember" exactly how many $a$'s were read to verify the same
 number of $b$'s follow. For arbitrary $n$ This requires unbounded memory (counting arbitrarily high).
 A DFA's finite state set cannot store an arbitrarily large count. This is proven by the pumping
 lemma for regular languages: a sufficiently long string in the language can be "pumped" (a substring

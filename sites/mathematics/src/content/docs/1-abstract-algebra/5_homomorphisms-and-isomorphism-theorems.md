@@ -34,9 +34,9 @@ $\phi(a^{-1}) = \phi(a)^{-1}$. $\blacksquare$
 
 ### 5.2 Kernel and Image
 
-The **kernel** of $\phi$ is $\ker(\phi) = \{g \in G : \phi(g) = e_H\}$.
+The **kernel** of $\phi$ is $\ker(\phi) = {g \in G : \phi(g) = e_H}$.
 
-The **image** of $\phi$ is $\mathrm{im}(\phi) = \{\phi(g) : g \in G\}$.
+The **image** of $\phi$ is $\mathrm{im}(\phi) = {\phi(g) : g \in G}$.
 
 **Theorem 5.2.** $\ker(\phi) \trianglelefteq G$ and $\mathrm{im}(\phi) \leq H$.
 
@@ -81,7 +81,7 @@ $$
 
 _Proof._ Define $\phi : H \to HN/N$ by $\phi(h) = hN$. This is a homomorphism (since $N$ is normal).
 It is surjective: any element of $HN/N$ has the form $hnN = hN = \phi(h)$. Its kernel is
-$\{h \in H : hN = N\} = \{h \in H : h \in N\} = H \cap N$. By the first isomorphism theorem,
+${h \in H : hN = N} = {h \in H : h \in N} = H \cap N$. By the first isomorphism theorem,
 $H/(H \cap N) \cong HN/N$. $\blacksquare$
 
 **Theorem 5.5 (Third Isomorphism Theorem).** If $K \trianglelefteq N \trianglelefteq G$ with
@@ -99,7 +99,7 @@ Isomorphism theorem. $\blacksquare$
 
 **Problem.** Show that $\mathbb{R}^* / \mathbb{R}^+ \cong \mathbb{Z}/2\mathbb{Z}$.
 
-_Solution._ Define $\phi : \mathbb{R}^* \to \{1, -1\} \cong \mathbb{Z}/2\mathbb{Z}$ by
+_Solution._ Define $\phi : \mathbb{R}^* \to {1, -1} \cong \mathbb{Z}/2\mathbb{Z}$ by
 $\phi(x) = \mathrm{sgn}(x)$. This is a homomorphism since
 $\mathrm{sgn}(xy) = \mathrm{sgn}(x)\mathrm{sgn}(y)$. It is surjective. Its kernel is
 $\{x \in \mathbb{R}^* : \mathrm{sgn}(x) = 1\} = \mathbb{R}^+$. By the first isomorphism theorem,
@@ -109,9 +109,9 @@ $\mathbb{R}^* / \mathbb{R}^+ \cong \mathbb{Z}/2\mathbb{Z}$. $\blacksquare$
 
 **Example 5.6 (Trivial Homomorphism).** For any groups $G, H$ The map $\phi : G \to H$ defined by
 $\phi(g) = e_H$ for all $g \in G$ is a homomorphism (the **trivial homomorphism**). Its kernel is
-$G$ And its image is $\{e_H\}$.
+$G$ And its image is ${e_H}$.
 
-**Example 5.7 (Sign Homomorphism).** The sign map $\mathrm{sgn} : S_n \to \{1, -1\}$ is a surjective
+**Example 5.7 (Sign Homomorphism).** The sign map $\mathrm{sgn} : S_n \to {1, -1}$ is a surjective
 Homomorphism with kernel $A_n$. By the first isomorphism theorem,
 $S_n / A_n \cong \mathbb{Z}/2\mathbb{Z}$.
 
@@ -155,7 +155,7 @@ Given by $U \mapsto \phi(U)$ with inverse $V \mapsto \phi^{-1}(V)$. This bijecti
 2. $[G : U] = [H : \phi(U)]$ for all $U \supseteq K$.
 3. $G/U \cong H/\phi(U)$ when $U \trianglelefteq G$.
 
-_Proof._ Define $\Phi(U) = \phi(U)$ and $\Psi(V) = \phi^{-1}(V) = \{g \in G : \phi(g) \in V\}$.
+_Proof._ Define $\Phi(U) = \phi(U)$ and $\Psi(V) = \phi^{-1}(V) = {g \in G : \phi(g) \in V}$.
 
 - $\Phi \circ \Psi = \mathrm{id}$: $\Phi(\Psi(V)) = \phi(\phi^{-1}(V)) = V$ (since $\phi$ is
   surjective).
@@ -176,7 +176,7 @@ An **automorphism** of $G$ is an isomorphism $\phi : G \to G$. The set of all au
 Forms a group under composition, denoted $\mathrm{Aut}(G)$.
 
 For each $g \in G$ The **inner automorphism** $c_g : G \to G$ is defined by $c_g(x) = gxg^{-1}$. The
-set of inner automorphisms $\mathrm{Inn}(G) = \{c_g : g \in G\}$ is a normal subgroup of
+set of inner automorphisms $\mathrm{Inn}(G) = {c_g : g \in G}$ is a normal subgroup of
 $\mathrm{Aut}(G)$.
 
 **Proposition 5.7.** $\mathrm{Inn}(G) \cong G/Z(G)$.
@@ -189,7 +189,7 @@ $\{g \in G : c_g = \mathrm{id}\} = \{g \in G : gxg^{-1} = x
 \ \mathrm{for\ all\ x} \in G\} = Z(G)$.
 By the first isomorphism theorem, $\mathrm{Inn}(G) \cong G/Z(G)$. $\blacksquare$
 
-**Example.** $\mathrm{Aut}(S_3) \cong S_3$. Since $Z(S_3) = \{e\}$ We have
+**Example.** $\mathrm{Aut}(S_3) \cong S_3$. Since $Z(S_3) = {e}$ We have
 $\mathrm{Inn}(S_3) \cong S_3$. Since $|\mathrm{Aut}(S_3)| \leq |S_3|! = 6$ (automorphisms permute
 the three elements of order $2$), And $\mathrm{Inn}(S_3)$ already has $6$ elements, we get
 $\mathrm{Aut}(S_3) = \mathrm{Inn}(S_3) \cong S_3$.
@@ -199,7 +199,7 @@ units Modulo $n$. An automorphism of $\mathbb{Z}/n\mathbb{Z}$ is determined by w
 $1$ can map to any generator, i.e., any $[k]$ with $\gcd(k, n) = 1$.
 
 **Example.**
-$\mathrm{Aut}(\mathbb{Z}/8\mathbb{Z}) \cong (\mathbb{Z}/8\mathbb{Z})^* = \{1, 3, 5, 7\} \cong V_4$.
+$\mathrm{Aut}(\mathbb{Z}/8\mathbb{Z}) \cong (\mathbb{Z}/8\mathbb{Z})^* = {1, 3, 5, 7} \cong V_4$.
 The four automorphisms are $x \mapsto x$, $x \mapsto 3x$, $x \mapsto 5x$, $x \mapsto 7x$. Note that
 $3^2 = 9 \equiv 1 \pmod{8}$ So every non-identity automorphism has order $2$.
 
@@ -242,8 +242,8 @@ $$
 
 When $\phi$ is the trivial homomorphism, this reduces to the direct product $H \times K$.
 
-**Proposition 5.8.** In $G = H \rtimes_\phi K$ The subgroup $H' = \{(h, e_K)\}$ is normal in $G$ And
-$K' = \{(e_H, k)\}$ is a subgroup with $H' \cap K' = \{(e_H, e_K)\}$ and $H'K' = G$.
+**Proposition 5.8.** In $G = H \rtimes_\phi K$ The subgroup $H' = {(h, e_K)}$ is normal in $G$ And
+$K' = {(e_H, k)}$ is a subgroup with $H' \cap K' = {(e_H, e_K)}$ and $H'K' = G$.
 
 _Proof._ Conjugation:
 $(e_H, k)(h, e_K)(e_H, k)^{-1} = (e_H \cdot \phi(k)(h), k)(e_H, k^{-1})
@@ -310,7 +310,7 @@ There are exactly two groups of order $21$. $\blacksquare$
 ### 5.10 Common Mistakes
 
 **Mistake 1: Assuming the kernel is always a trivial subgroup**
-The kernel of a homomorphism is always a normal subgroup, but it need not be trivial. A trivial kernel ($\ker(\phi) = \{e\}$) is equivalent to injectivity. The first isomorphism theorem says $G/\ker(\phi) \cong \mathrm{im}(\phi)$, so a large kernel means the quotient is small. Do not assume injectivity without verifying the kernel is trivial.
+The kernel of a homomorphism is always a normal subgroup, but it need not be trivial. A trivial kernel ($\ker(\phi) = {e}$) is equivalent to injectivity. The first isomorphism theorem says $G/\ker(\phi) \cong \mathrm{im}(\phi)$, so a large kernel means the quotient is small. Do not assume injectivity without verifying the kernel is trivial.
 
 **Mistake 2: Confusing the image with the codomain**
 The image $\mathrm{im}(\phi)$ is a subgroup of the codomain $H$, but it need not equal $H$ unless $\phi$ is surjective. The first isomorphism theorem gives $G/\ker(\phi) \cong \mathrm{im}(\phi)$, not $G/\ker(\phi) \cong H$. Only when $\phi$ is surjective does the image equal the codomain.

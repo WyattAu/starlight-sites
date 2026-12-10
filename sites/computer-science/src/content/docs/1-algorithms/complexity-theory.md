@@ -238,7 +238,7 @@ SAT where each clause has **exactly 3 literals**.
 
 ### 4.6 Subset Sum
 
-**Instance:** Set $S = \{s_1, s_2, \ldots, s_n\}$ of integers, target $T$.
+**Instance:** Set $S = {s_1, s_2, \ldots, s_n}$ of integers, target $T$.
 
 **Question:** Is there a subset $S' \subseteq S$ such that $\sum_{s \in S'} s = T$?
 

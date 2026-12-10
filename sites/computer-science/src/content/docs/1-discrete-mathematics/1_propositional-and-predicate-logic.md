@@ -307,7 +307,7 @@ Logic.
 $(A \lor B)$ Where $A$ and $B$ are (possibly empty) sets of literals and $x$ is a propositional
 Variable.
 
-**Resolution refutation.** To show that clauses $\{C_1, \ldots, C_k\}$ entail clause $C$:
+**Resolution refutation.** To show that clauses ${C_1, \ldots, C_k}$ entail clause $C$:
 
 1. Add $\neg C$ to the clause set.
 2. Repeatedly apply the resolution rule to derive new clauses.
@@ -316,7 +316,7 @@ Variable.
 **Theorem 1.3 (Refutation completeness).** If a set of clauses is unsatisfiable, the empty clause
 Can be derived by resolution.
 
-**Worked Example.** Show that $\{p \lor q,\; \neg p \lor r,\; \neg q \lor \neg r\}$ entails
+**Worked Example.** Show that ${p \lor q,\; \neg p \lor r,\; \neg q \lor \neg r}$ entails
 $\neg r$.
 
 <details>

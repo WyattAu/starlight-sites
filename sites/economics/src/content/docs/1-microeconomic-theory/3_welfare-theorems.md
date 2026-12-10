@@ -29,7 +29,7 @@ some $i$.
 
 **Definition.** A **competitive equilibrium** is a price vector $p \in \mathbb{R}^n_+$ and an
 allocation $(x_i^*)$ such that each $x_i^*$ maximises $u_i$ on the budget set
-$\{x : p \cdot x \leq p \cdot \omega_i\}$ and markets clear.
+${x : p \cdot x \leq p \cdot \omega_i}$ and markets clear.
 
 ### 2. The First Welfare Theorem
 
@@ -67,7 +67,7 @@ constraint misprices the good, or prices are not taken as given), not of the pro
 **Theorem 3.1.** If preferences are continuous and **convex**, then every Pareto-efficient
 allocation $(x_i^*)$ can be supported as a competitive equilibrium after redistribution of
 endowments: there exist prices $p^*$ and transfer levels $T_i$ such that each $x_i^*$
-maximises $u_i$ on $\{x : p^* \cdot x \leq p^* \cdot \omega_i + T_i\}$.
+maximises $u_i$ on ${x : p^* \cdot x \leq p^* \cdot \omega_i + T_i}$.
 
 **Proof idea with the key construction.** Separate the consumers: the set
 $A = \{\sum_i y_i : y_i \succ_i x_i^*, \sum_i y_i \leq \bar{\omega}\}$ of allocations that make

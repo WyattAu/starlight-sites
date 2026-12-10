@@ -23,7 +23,7 @@ The Fraunhofer diffraction pattern of an aperture with transmittance function $t
 by a plane wave is proportional to the 2D Fourier transform of the aperture function:
 
 $$
-E(u, v) \propto \iint t(x,y)\, e^{-2\pi i(ux + vy)}\, dx\, dy = \mathcal{F}\{t(x,y)\}(u, v)
+E(u, v) \propto \iint t(x,y)\, e^{-2\pi i(ux + vy)}\, dx\, dy = \mathcal{F}{t(x,y)}(u, v)
 $$
 
 Where $u = \sin\theta_x/\lambda$ and $v = \sin\theta_y/\lambda$ are the spatial frequencies.
@@ -34,7 +34,7 @@ $$
 I(u,v) = I_0\,|\tilde{t}(u,v)|^2
 $$
 
-Where $\tilde{t}(u,v) = \mathcal{F}\{t(x,y)\}(u,v)$ is the Fourier transform of the aperture
+Where $\tilde{t}(u,v) = \mathcal{F}{t(x,y)}(u,v)$ is the Fourier transform of the aperture
 function.
 
 _Proof._ The Huygens-Fresnel principle in the far field gives:
@@ -52,14 +52,14 @@ the Fourier transform. $\blacksquare$
 $t = t_1 * t_2$ The diffraction pattern is the product of the individual diffraction patterns:
 
 $$
-\mathcal{F}\{t_1 * t_2\} = \mathcal{F}\{t_1\} \cdot \mathcal{F}\{t_2\}
+\mathcal{F}{t_1 * t_2} = \mathcal{F}{t_1} \cdot \mathcal{F}{t_2}
 $$
 
 **Corollary.** If an aperture is the product $t = t_1 \cdot t_2$ The diffraction pattern is the
 convolution of the individual patterns:
 
 $$
-\mathcal{F}\{t_1 \cdot t_2\} = \mathcal{F}\{t_1\} * \mathcal{F}\{t_2\}
+\mathcal{F}{t_1 \cdot t_2} = \mathcal{F}{t_1} * \mathcal{F}{t_2}
 $$
 
 ### 10.3 Worked Example: Diffraction Grating via Fourier Transform

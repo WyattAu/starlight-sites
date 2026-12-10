@@ -38,7 +38,7 @@ If the aperture is a product $t(x, y) = t_1(x, y) \cdot t_2(x, y)$ the diffracti
 convolution of their individual transforms:
 
 $$
-\mathcal{F}\{t_1 \cdot t_2\} = \mathcal{F}\{t_1\} * \mathcal{F}\{t_2\}
+\mathcal{F}{t_1 \cdot t_2} = \mathcal{F}{t_1} * \mathcal{F}{t_2}
 $$
 
 Where $*$ denotes convolution. This explains, for example, why the double-slit pattern with finite
@@ -64,7 +64,7 @@ The **optical transfer function (OTF)** characterizes how an imaging system tran
 frequencies. It is the Fourier transform of the point spread function (PSF):
 
 $$
-H(f_x, f_y) = \mathcal{F}\{h(x, y)\}
+H(f_x, f_y) = \mathcal{F}{h(x, y)}
 $$
 
 The **modulation transfer function (MTF)** is the magnitude $|H(f_x, f_y)|$. For a diffraction-limited
@@ -92,7 +92,7 @@ $$
 U_{\mathrm{out}}(x, y) = \mathcal{F}^{-1}\{F(u, v) \cdot \mathcal{F}\{U_{\mathrm{in}}\}\}
 $$
 
-This is a convolution: $U_{\mathrm{out}} = U_{\mathrm{in}} * \mathcal{F}^{-1}\{F\}$.
+This is a convolution: $U_{\mathrm{out}} = U_{\mathrm{in}} * \mathcal{F}^{-1}{F}$.
 
 ### 7.6 Spatial Filtering
 
@@ -121,7 +121,7 @@ $\pi/2$ relative to the diffracted light. This is achieved with a phase ring at 
 that alters the phase of the central spot.
 
 If the input field is $U_{\mathrm{in}}(x) = e^{i\phi(x)} \approx 1 + i\phi(x)$ (for small phase
-$\phi$), the Fourier plane has a DC term $\delta(u)$ and diffracted terms $\mathcal{F}\{\phi\}$.
+$\phi$), the Fourier plane has a DC term $\delta(u)$ and diffracted terms $\mathcal{F}{\phi}$.
 The phase ring multiplies the DC term by $e^{i\pi/2}$, giving:
 
 $$
@@ -157,7 +157,7 @@ $$
 Wiener filtering adds a regularization term to handle noise.
 
 **Application 2: Matched Filtering.** To detect a known pattern $g(x, y)$ in an image, use a filter
-$F(u, v) = \mathcal{F}\{g\}^*$ at the Fourier plane. The output shows correlation peaks at
+$F(u, v) = \mathcal{F}{g}^*$ at the Fourier plane. The output shows correlation peaks at
 locations where the pattern appears.
 
 **Application 3: Optical Pattern Recognition.** VanderLugt filters store complex filter functions
@@ -171,7 +171,7 @@ $t(x) = (1 + m\cos(2\pi f_0 x))/2$.
 *Solution.* The Fourier transform of $t(x)$ is:
 
 $$
-\mathcal{F}\{t\}(u) = \frac{1}{2}\delta(u) + \frac{m}{4}\delta(u - f_0) + \frac{m}{4}\delta(u + f_0)
+\mathcal{F}{t}(u) = \frac{1}{2}\delta(u) + \frac{m}{4}\delta(u - f_0) + \frac{m}{4}\delta(u + f_0)
 $$
 
 The diffraction pattern consists of a central order at $u = 0$ and two side orders at $u = \pm f_0$,
@@ -191,7 +191,7 @@ Fourier optics treats lenses as analog computers that perform Fourier transforms
 ## Common Mistakes
 
 **Mistake 1: Confusing the convolution theorem for products and convolutions**
-If the aperture function is a product $t = t_1 \cdot t_2$, the diffraction pattern is the *convolution* of their Fourier transforms: $\mathcal{F}\{t_1 \cdot t_2\} = \mathcal{F}\{t_1\} * \mathcal{F}\{t_2\}$. Students often apply the theorem backwards, assuming that a product in real space gives a product in Fourier space. The correct statement is that convolution in real space corresponds to multiplication in Fourier space.
+If the aperture function is a product $t = t_1 \cdot t_2$, the diffraction pattern is the *convolution* of their Fourier transforms: $\mathcal{F}{t_1 \cdot t_2} = \mathcal{F}{t_1} * \mathcal{F}{t_2}$. Students often apply the theorem backwards, assuming that a product in real space gives a product in Fourier space. The correct statement is that convolution in real space corresponds to multiplication in Fourier space.
 
 **Mistake 2: Assuming a lens performs an exact Fourier transform without considering the paraxial approximation**
 A thin lens adds a quadratic phase factor $\exp(-ik(x^2+y^2)/(2f))$. The Fourier transform relationship at the back focal plane holds only in the paraxial approximation (small angles). For high-NA lenses or large off-axis distances, aberrations and non-paraxial effects distort the transform. Students sometimes assume the Fourier relationship is exact for all configurations.

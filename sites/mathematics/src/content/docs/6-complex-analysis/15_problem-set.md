@@ -67,7 +67,7 @@ $f'(z)$.
 <summary>Solution</summary>
 
 $f(z) = 1/(z^2 + 1)$ is a rational function with denominator non-zero away from $\pm i$ So $f$ Is
-analytic on $\mathbb{C} \setminus \{i, -i\}$.
+analytic on $\mathbb{C} \setminus {i, -i}$.
 
 By the quotient rule: $f'(z) = \frac{-2z}{(z^2 + 1)^2}$.
 

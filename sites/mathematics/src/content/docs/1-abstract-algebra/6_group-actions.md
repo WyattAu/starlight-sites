@@ -27,9 +27,9 @@ Satisfying:
 
 ### 6.2 Orbits and Stabilizers
 
-The **orbit** of $x \in X$ is $\mathrm{Orb}(x) = \{g \cdot x : g \in G\}$.
+The **orbit** of $x \in X$ is $\mathrm{Orb}(x) = {g \cdot x : g \in G}$.
 
-The **stabilizer** of $x \in X$ is $\mathrm{Stab}(x) = \{g \in G : g \cdot x = x\}$.
+The **stabilizer** of $x \in X$ is $\mathrm{Stab}(x) = {g \in G : g \cdot x = x}$.
 
 **Proposition 6.1.** $\mathrm{Stab}(x)$ is a subgroup of $G$.
 
@@ -54,9 +54,9 @@ $$
 \frac{1}{|G|} \sum_{g \in G} |\mathrm{Fix}(g)|
 $$
 
-Where $\mathrm{Fix}(g) = \{x \in X : g \cdot x = x\}$.
+Where $\mathrm{Fix}(g) = {x \in X : g \cdot x = x}$.
 
-_Proof._ Count the set $S = \{(g, x) \in G \times X : g \cdot x = x\}$ in two ways. Grouping by $g$:
+_Proof._ Count the set $S = {(g, x) \in G \times X : g \cdot x = x}$ in two ways. Grouping by $g$:
 $|S| = \sum_{g \in G} |\mathrm{Fix}(g)|$. Grouping by $x$:
 $|S| = \sum_{x \in X} |\mathrm{Stab}(x)|$. For $x$ in orbit $O$, $|\mathrm{Stab}(x)| = |G|/|O|$. So
 $\sum_{x \in O} |\mathrm{Stab}(x)| = |O| \cdot |G|/|O| = |G|$. Summing over all orbits:
@@ -67,7 +67,7 @@ $|S| = |G| \cdot (\mathrm{number\ of\ orbits})$. $\blacksquare$
 $G$ acts on itself by conjugation: $g \cdot x = gxg^{-1}$.
 
 The orbits are called **conjugacy classes**. The stabilizer of $x$ is the **centralizer**
-$C_G(x) = \{g \in G : gx = xg\}$.
+$C_G(x) = {g \in G : gx = xg}$.
 
 **Theorem 6.4 (Class Equation).** For a finite group $G$
 
@@ -104,7 +104,7 @@ $180°$ rotation about the axis through the midpoints of that edge and its oppos
 **Faces.** The cube has $6$ faces. The action is transitive, so $|\mathrm{Orb}(f)| = 6$ and
 $|\mathrm{Stab}(f)| = 24/6 = 4$. The stabilizer of a face consists of rotations about the axis
 through the center of that face and its opposite:
-$\{0°, 90°, 180°, 270°\} \cong \mathbb{Z}/4\mathbb{Z}$.
+${0°, 90°, 180°, 270°} \cong \mathbb{Z}/4\mathbb{Z}$.
 
 This verifies: $24 = 8 \cdot 3 = 12 \cdot 2 = 6 \cdot 4$. $\blacksquare$
 

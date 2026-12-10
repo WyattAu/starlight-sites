@@ -168,7 +168,7 @@ positives by roughly 100 to 1.
 **Definition.** $A$ and $B$ are **independent** if $P(A \cap B) = P(A)P(B)$.
 
 **Definition.** $A_1, \dots, A_n$ are **mutually independent** if for every
-$J \subseteq \{1, \dots, n\}$, $P\left(\bigcap_{j \in J} A_j\right) =
+$J \subseteq {1, \dots, n}$, $P\left(\bigcap_{j \in J} A_j\right) =
 \prod_{j \in J} P(A_j)$.
 
 ## Worked example: pairwise versus mutual independence

@@ -378,9 +378,9 @@ A minimal cover $F_{\min}$ of a set of FDs $F$ satisfies:
 Algorithm:
 
 1. Split right sides: replace $X \rightarrow YZ$ with $X \rightarrow Y$ and $X \rightarrow Z$
-2. Remove redundant FDs: for each FD $f \in F$ Check if $(F - \{f\})^+ = F^+$. If yes, remove $f$.
+2. Remove redundant FDs: for each FD $f \in F$ Check if $(F - {f})^+ = F^+$. If yes, remove $f$.
 3. Remove redundant attributes from left sides: for each FD $X \rightarrow Y$ and each attribute
-   $A \in X$ Check if $(X - \{A\})^+ \supseteq Y$. If yes, remove $A$ from $X$.
+   $A \in X$ Check if $(X - {A})^+ \supseteq Y$. If yes, remove $A$ from $X$.
 
 ## Normalisation
 

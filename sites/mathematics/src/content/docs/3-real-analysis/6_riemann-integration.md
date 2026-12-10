@@ -53,7 +53,7 @@ explains the counterexamples on this page in one line.
 ### 6.1 Definition
 
 Let $f : [a,b] \to \mathbb{R}$ be bounded. A **partition** of $[a,b]$ is a finite set
-$P = \{x_0, x_1, \ldots, x_n\}$ with $a = x_0 \lt x_1 \lt \cdots \lt x_n = b$.
+$P = {x_0, x_1, \ldots, x_n}$ with $a = x_0 \lt x_1 \lt \cdots \lt x_n = b$.
 
 The **upper sum** and **lower sum** of $f$ with respect to $P$ are:
 
@@ -188,7 +188,7 @@ $$
 \int_a^b f(x)\, dx = F(b) - F(a)
 $$
 
-_Proof._ Let $P = \{x_0, \ldots, x_n\}$ be any partition of $[a,b]$. By the Mean Value Theorem, For
+_Proof._ Let $P = {x_0, \ldots, x_n}$ be any partition of $[a,b]$. By the Mean Value Theorem, For
 each $i$ there exists $\xi_i \in [x_{i-1}, x_i]$ with $F(x_i) - F(x_{i-1}) = f(\xi_i)\Delta x_i$.
 Summing:
 
@@ -203,7 +203,7 @@ Integral. Hence $F(b) - F(a) = \int_a^b f(x)\, dx$. $\blacksquare$
 
 **Problem.** Compute $\int_0^1 x^2\, dx$ from the definition.
 
-_Solution._ Let $P_n = \{0, 1/n, 2/n, \ldots, 1\}$. On $[x_{i-1}, x_i] = [(i-1)/n, i/n]$,
+_Solution._ Let $P_n = {0, 1/n, 2/n, \ldots, 1}$. On $[x_{i-1}, x_i] = [(i-1)/n, i/n]$,
 $f(x) = x^2$ Has $M_i = (i/n)^2$ and $m_i = ((i-1)/n)^2$.
 
 $$
@@ -218,7 +218,7 @@ Similarly, $L(f, P_n) \to 1/3$. So $\int_0^1 x^2\, dx = 1/3$. $\blacksquare$
 <details>
 <summary>Worked Example: Compute $\int_0^1 \sqrt{x}\, dx$ from the definition</summary>
 
-_Solution._ Let $P_n = \{0, 1/n, 2/n, \ldots, 1\}$. On $[(i-1)/n, i/n]$, $f(x) = \sqrt{x}$ has
+_Solution._ Let $P_n = {0, 1/n, 2/n, \ldots, 1}$. On $[(i-1)/n, i/n]$, $f(x) = \sqrt{x}$ has
 $M_i = \sqrt{i/n}$ and $m_i = \sqrt{(i-1)/n}$.
 
 $$

@@ -106,8 +106,8 @@ Harmonic conjugate: $v(x, y) = 3x^2 y - y^3 + C$.
 
 _Note:_ $f(z) = u + iv = x^3 - 3xy^2 + i(3x^2 y - y^3) = (x + iy)^3 = z^3$.
 
-**Problem.** Show that $u(x, y) = \ln(x^2 + y^2)$ is harmonic on $\mathbb{R}^2 \setminus \{0\}$ but
-Has no harmonic conjugate on $\mathbb{R}^2 \setminus \{0\}$.
+**Problem.** Show that $u(x, y) = \ln(x^2 + y^2)$ is harmonic on $\mathbb{R}^2 \setminus {0}$ but
+Has no harmonic conjugate on $\mathbb{R}^2 \setminus {0}$.
 
 $u_x = \frac{2x}{x^2 + y^2}$, $u_{xx} = \frac{2(y^2 - x^2)}{(x^2 + y^2)^2}$.
 $u_y = \frac{2y}{x^2 + y^2}$, $u_{yy} = \frac{2(x^2 - y^2)}{(x^2 + y^2)^2}$. $\Delta u = 0$.
@@ -117,7 +117,7 @@ However,
 $\oint_{|z|=1} (-u_y\, dx + u_x\, dy) = \oint_{|z|=1} \frac{-y\, dx + x\, dy}{x^2 + y^2}
 = \int_0^{2\pi} 1\, d\theta = 2\pi \neq 0$.
 
-Since $\mathbb{R}^2 \setminus \{0\}$ is not connected and this integral is non-zero, no Harmonic
+Since $\mathbb{R}^2 \setminus {0}$ is not connected and this integral is non-zero, no Harmonic
 conjugate exists on this domain.
 
 </details>
@@ -149,7 +149,7 @@ CR: $u_x = \cos x \cosh y = v_y$ $\checkmark$ and $u_y = \sin x \sinh y = -v_x$ 
 
 $f'(z) = u_x + iv_x = \cos x \cosh y - i\sin x \sinh y = \cos z$. $\blacksquare$
 
-**Problem.** Show $f(z) = \frac{1}{z}$ satisfies CR on $\mathbb{C} \setminus \{0\}$.
+**Problem.** Show $f(z) = \frac{1}{z}$ satisfies CR on $\mathbb{C} \setminus {0}$.
 
 $\frac{1}{z} = \frac{\bar{z}}{|z|^2} = \frac{x - iy}{x^2 + y^2}$.
 

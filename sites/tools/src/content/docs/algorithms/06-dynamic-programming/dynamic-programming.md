@@ -520,7 +520,7 @@ Number of elements is small ( $n \le 20$), giving $2^n$ states.
 Find the minimum cost to visit all cities exactly once and return to the start.
 
 $$
-dp[mask][i] = \min_{j \in mask, j \ne i} (dp[mask \setminus \\{i\\}][j] + dist[j][i])
+dp[mask][i] = \min_{j \in mask, j \ne i} (dp[mask \setminus {i}][j] + dist[j][i])
 $$
 
 ```python

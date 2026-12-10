@@ -98,12 +98,12 @@ Therefore $(\mathbb{Z}_n, +)$ is a group. $\blacksquare$
 
 ### Example 2: Lagrange's theorem
 
-**Problem.** $G = S_3$ has order 6. A subgroup $H = \{e, (12)\}$ has order 2. Verify Lagrange's
+**Problem.** $G = S_3$ has order 6. A subgroup $H = {e, (12)}$ has order 2. Verify Lagrange's
 theorem.
 
 **Solution.** $|G| = 6$, $|H| = 2$. $2 \mid 6$, so Lagrange's theorem is satisfied: $|H|$ divides
-$|G|$. The index $[G : H] = |G|/|H| = 3$, and the cosets are $H$, $(13)H = \{(13), (132)\}$,
-$(23)H = \{(23), (123)\}$.
+$|G|$. The index $[G : H] = |G|/|H| = 3$, and the cosets are $H$, $(13)H = {(13), (132)}$,
+$(23)H = {(23), (123)}$.
 
 $\blacksquare$
 
@@ -147,10 +147,10 @@ $\blacksquare$
 | Normal subgroup | $gHg^{-1} = H$ for all $g \in G$ | $\langle (123) \rangle \trianglelefteq S_3$ |
 | Quotient group | $G/N$ with coset multiplication | $\mathbb{Z}/n\mathbb{Z}$ |
 | Homomorphism | $\phi(ab) = \phi(a)\phi(b)$ | $\det: GL(n,\mathbb{R}) \to \mathbb{R}^\times$ |
-| Kernel | $\{g \in G : \phi(g) = e\}$ | $SL(n,\mathbb{R}) \trianglelefteq GL(n,\mathbb{R})$ |
-| Group action | $G \times X \to X$ compatible with group op | $S_n$ acting on $\{1,\ldots,n\}$ |
-| Orbit | $G \cdot x = \{gx : g \in G\}$ | Size divides $ \| G \| $ |
-| Stabilizer | $G_x = \{g \in G : gx = x\}$ | Subgroup of $G$ |
+| Kernel | ${g \in G : \phi(g) = e}$ | $SL(n,\mathbb{R}) \trianglelefteq GL(n,\mathbb{R})$ |
+| Group action | $G \times X \to X$ compatible with group op | $S_n$ acting on ${1,\ldots,n}$ |
+| Orbit | $G \cdot x = {gx : g \in G}$ | Size divides $ \| G \| $ |
+| Stabilizer | $G_x = {g \in G : gx = x}$ | Subgroup of $G$ |
 
 </div>
 

@@ -104,7 +104,7 @@ space Over $\mathbb{R}$.
 
 **Example 2.** The set $\mathcal{P}_n$ of all polynomials of degree at most $n$ with real
 coefficients, With the usual polynomial addition and scalar multiplication, is a vector space over
-$\mathbb{R}$. Its dimension is $n + 1$ With standard basis $\{1, x, x^2, \ldots, x^n\}$.
+$\mathbb{R}$. Its dimension is $n + 1$ With standard basis ${1, x, x^2, \ldots, x^n}$.
 
 **Example 3.** The set $C[a,b]$ of all continuous real-valued functions on $[a,b]$ With point-wise
 Addition and scalar multiplication, is a vector space over $\mathbb{R}$. This space is
@@ -214,13 +214,13 @@ verify the dimension formula.
 <details>
 <summary>Solution</summary>
 
-$U$ has basis $\{(1, 0, 0), (0, 1, 0)\}$ and $\dim(U) = 2$. $W$ has basis $\{(0, 1, 0), (0, 0, 1)\}$
+$U$ has basis ${(1, 0, 0), (0, 1, 0)}$ and $\dim(U) = 2$. $W$ has basis ${(0, 1, 0), (0, 0, 1)}$
 and $\dim(W) = 2$.
 
 $U \cap W = \{(x, y, z) : z = 0 \mathrm{~and~} x = 0\} = \{(0, y, 0) : y \in \mathbb{R}\}$ Which has
-basis $\{(0, 1, 0)\}$ and dimension 1.
+basis ${(0, 1, 0)}$ and dimension 1.
 
-$U + W = \mathrm{span}\{(1,0,0), (0,1,0), (0,1,0), (0,0,1)\} = \mathrm{span}\{(1,0,0), (0,1,0), (0,0,1)\} = \mathbb{R}^3$
+$U + W = \mathrm{span}{(1,0,0), (0,1,0), (0,1,0), (0,0,1)} = \mathrm{span}{(1,0,0), (0,1,0), (0,0,1)} = \mathbb{R}^3$
 so $\dim(U + W) = 3$.
 
 Verify: $\dim(U + W) = \dim(U) + \dim(W) - \dim(U \cap W) = 2 + 2 - 1 = 3$. $\checkmark$
@@ -265,7 +265,7 @@ that linear combinations of state vectors are again valid states.
 ### 1.7 Worked Example: Infinite-Dimensional Vector Space
 
 **Problem.** Let $V = C[0,1]$ be the vector space of continuous functions on $[0,1]$. Show that the
-subset $W = \{f \in C[0,1] : f(0) = 0\}$ is a subspace of $V$.
+subset $W = {f \in C[0,1] : f(0) = 0}$ is a subspace of $V$.
 
 <details>
 <summary>Solution</summary>
@@ -312,7 +312,7 @@ $$
 \mathrm{null}(A) = \left\{ s\begin{pmatrix} -2 \\ 1 \\ 0 \end{pmatrix} + t\begin{pmatrix} 1 \\ 0 \\ 1 \end{pmatrix} : s, t \in \mathbb{R} \right\}
 $$
 
-A basis is $\{(-2, 1, 0)^T, (1, 0, 1)^T\}$ and $\dim(\mathrm{null}(A)) = 2$.
+A basis is ${(-2, 1, 0)^T, (1, 0, 1)^T}$ and $\dim(\mathrm{null}(A)) = 2$.
 
 **Verification that null(A) is a subspace:** This follows from the general theorem that the null
 space of any matrix is a subspace. Geometrically, $\mathrm{null}(A)$ is the set of all vectors
@@ -333,11 +333,11 @@ $\blacksquare$
   non-empty. The trivial subspace $\{\mathbf{0}\}$ is the smallest subspace of any vector space.
 - **Non-homogeneous conditions do not define subspaces.** The set of solutions to
   $A\mathbf{x} = \mathbf{b}$ with $\mathbf{b} \neq \mathbf{0}$ is not a subspace (it is an affine
-  subspace, or coset of the null space). For example, $\{(x, y) : x + y = 1\}$ is a line in
+  subspace, or coset of the null space). For example, ${(x, y) : x + y = 1}$ is a line in
   $\mathbb{R}^2$ that does not pass through the origin.
 - **Closure must hold for _all_ scalars.** A set that is closed under addition and multiplication by
   positive scalars is not necessarily a subspace; it must also be closed under multiplication by
-  $-1$. For example, the first quadrant $\{(x, y) : x \geq 0, y \geq 0\}$ is closed under addition
+  $-1$. For example, the first quadrant ${(x, y) : x \geq 0, y \geq 0}$ is closed under addition
   and positive scalar multiplication, but $(-1) \cdot (1, 1) = (-1, -1)$ is not in the first
   quadrant.
 - **Do not confuse the field with the vector space.** $\mathbb{R}$ is a field, but it is also a

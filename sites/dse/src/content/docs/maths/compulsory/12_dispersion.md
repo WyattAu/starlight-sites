@@ -31,7 +31,7 @@ A measure of central tendency identifies a single value that is representative o
 
 ### Mean
 
-The **mean** (arithmetic average) of a dataset $\{x_1, x_2, \ldots, x_n\}$ is defined as:
+The **mean** (arithmetic average) of a dataset ${x_1, x_2, \ldots, x_n}$ is defined as:
 
 $$
 \begin{aligned}
@@ -60,9 +60,9 @@ The median is robust to outliers since only on the position of data points, not 
 
 </details>
 <summary>Examples</summary>
-- Dataset: $\{3, 7, 1, 9, 5\}$. Sorted: $\{1, 3, 5, 7, 9\}$. Median = $5$ (position $3$ of $5$).
-- Dataset: $\{2, 4, 6, 8, 10, 12\}$. Median = $\frac{6+8}{2} = 7$ (average of positions $3$ and $4$).
-- Salaries: $\{18000, 20000, 22000, 25000, 150000\}$. Median = $22000$ Which is far more representative than the mean of $47000$.
+- Dataset: ${3, 7, 1, 9, 5}$. Sorted: ${1, 3, 5, 7, 9}$. Median = $5$ (position $3$ of $5$).
+- Dataset: ${2, 4, 6, 8, 10, 12}$. Median = $\frac{6+8}{2} = 7$ (average of positions $3$ and $4$).
+- Salaries: ${18000, 20000, 22000, 25000, 150000}$. Median = $22000$ Which is far more representative than the mean of $47000$.
 
 ### Mode
 
@@ -73,9 +73,9 @@ The mode is the only measure of central tendency applicable to nominal (categori
 
 <details>
 <summary>Examples</summary>
-- $\{4, 2, 7, 4, 3, 4, 8\}$: mode = $4$ (appears $3$ times).
-- $\{5, 5, 8, 8, 10\}$: bimodal, modes are $5$ and $8$.
-- $\{1, 2, 3, 4, 5\}$: no mode.
+- ${4, 2, 7, 4, 3, 4, 8}$: mode = $4$ (appears $3$ times).
+- ${5, 5, 8, 8, 10}$: bimodal, modes are $5$ and $8$.
+- ${1, 2, 3, 4, 5}$: no mode.
 
 ### Comparison of the Three Measures
 
@@ -107,8 +107,8 @@ outliers.
 
 </details>
 <summary>Examples</summary>
-- $\{12, 15, 18, 22, 25\}$: range $= 25 - 12 = 13$.
-- $\{5, 10, 10, 10, 10, 100\}$: range $= 95$ Heavily distorted by the single outlier.
+- ${12, 15, 18, 22, 25}$: range $= 25 - 12 = 13$.
+- ${5, 10, 10, 10, 10, 100}$: range $= 95$ Heavily distorted by the single outlier.
 
 ### Interquartile Range (IQR)
 
@@ -128,10 +128,10 @@ The IQR is resistant to outliers since it ignores the most extreme $50\%$ of dat
 
 <details>
 <summary>Examples</summary>
-- Dataset: $\{3, 5, 7, 8, 12, 14, 18, 20, 25\}$ ($n=9$ Odd).
- - Lower half: $\{3, 5, 7, 8\}$, $Q_1 = \frac{5+7}{2} = 6$.
+- Dataset: ${3, 5, 7, 8, 12, 14, 18, 20, 25}$ ($n=9$ Odd).
+ - Lower half: ${3, 5, 7, 8}$, $Q_1 = \frac{5+7}{2} = 6$.
  - $Q_2 = 12$.
- - Upper half: $\{14, 18, 20, 25\}$, $Q_3 = \frac{18+20}{2} = 19$.
+ - Upper half: ${14, 18, 20, 25}$, $Q_3 = \frac{18+20}{2} = 19$.
  - IQR $= 19 - 6 = 13$.
 
 ### Variance
@@ -173,7 +173,7 @@ $n$) is expected.
 
 </details>
 <summary>Examples</summary>
-- Dataset: $\{2, 4, 4, 4, 5, 5, 7, 9\}$ ($n=8$).
+- Dataset: ${2, 4, 4, 4, 5, 5, 7, 9}$ ($n=8$).
  - $\bar{x} = \frac{40}{8} = 5$.
  - $\sum(x_i - \bar{x})^2 = 9 + 1 + 1 + 1 + 0 + 0 + 4 + 16 = 32$.
  - Population variance: $\sigma^2 = \frac{32}{8} = 4$.
@@ -388,10 +388,10 @@ $Q_1 - 1.5 \times \mathrm{IQR}$ or above $Q_3 + 1.5 \times \mathrm{IQR}$.
 
 </details>
 <summary>Examples</summary>
-- Dataset: $\{5, 8, 12, 15, 18, 20, 24, 28, 35, 42, 58\}$ ($n=11$).
+- Dataset: ${5, 8, 12, 15, 18, 20, 24, 28, 35, 42, 58}$ ($n=11$).
  - $Q_2 = 18$.
- - Lower half: $\{5, 8, 12, 15, 18\}$$Q_1 = 12$.
- - Upper half: $\{18, 20, 24, 28, 35, 42, 58\}$$Q_3 = 28$.
+ - Lower half: ${5, 8, 12, 15, 18}$$Q_1 = 12$.
+ - Upper half: ${18, 20, 24, 28, 35, 42, 58}$$Q_3 = 28$.
  - IQR $= 28 - 12 = 16$.
  - Lower fence: $12 - 1.5(16) = -12$.
  - Upper fence: $28 + 1.5(16) = 52$.
@@ -421,7 +421,7 @@ While not computed algebraically in the compulsory syllabus, students should rec
 1. **Question:** The marks of $7$ students are $56, 62, 45, 78, 83, 71, 65$. Find the mean, median, and mode.
 ### Details
 <summary>Answer</summary>
-- Sorted: $\{45, 56, 62, 65, 71, 78, 83\}$.
+- Sorted: ${45, 56, 62, 65, 71, 78, 83}$.
 - Mean: $\bar{x} = \frac{460}{7} \approx 65.7$.
 - Median (position $4$ of $7$): $65$.
 - Mode: none (all values are distinct).
@@ -488,11 +488,11 @@ Outliers.
 <details>
 <summary>Answer</summary>
 
-- Sorted: $\{780, 790, 795, 800, 805, 810, 815, 820, 830, 855\}$.
+- Sorted: ${780, 790, 795, 800, 805, 810, 815, 820, 830, 855}$.
 - Range $= 855 - 780 = 75$.
 - $Q_2 = \frac{805+810}{2} = 807.5$.
-- Lower half: $\{780, 790, 795, 800, 805\}$$Q_1 = 795$.
-- Upper half: $\{810, 815, 820, 830, 855\}$$Q_3 = 820$.
+- Lower half: ${780, 790, 795, 800, 805}$$Q_1 = 795$.
+- Upper half: ${810, 815, 820, 830, 855}$$Q_3 = 820$.
 - IQR $= 820 - 795 = 25$.
 - Lower fence: $795 - 1.5(25) = 757.5$. Upper fence: $820 + 1.5(25) = 857.5$.
 - No outliers (all values lie within $[757.5, 857.5]$).
@@ -508,7 +508,7 @@ Which variety has more consistent yield?
 - CV$_B = \frac{9}{60} \times 100\% = 15.0\%$.
 - Since CV$_A <$ CV$_B$Variety A has more consistent (less variable) yield relative to its mean.
 
-1. **Question:** Given the dataset $\{a, b, c\}$ with mean $10$ and variance $8$ Find the value of
+1. **Question:** Given the dataset ${a, b, c}$ with mean $10$ and variance $8$ Find the value of
 $a^2 + b^2 + c^2$.
 
 <details>
@@ -561,7 +561,7 @@ Estimate the median weight from the cumulative frequency distribution.
   $,
   $
 
-1. **Question:** For the dataset $\{3, 7, 7, 2, 9, 5, 1, 8, 6, 4\}$ Find $\sum x_i$$\sum x_i^2$ The
+1. **Question:** For the dataset ${3, 7, 7, 2, 9, 5, 1, 8, 6, 4}$ Find $\sum x_i$$\sum x_i^2$ The
 mean, and the population variance. Verify your variance using both the definition formula and The
 computational formula.
 
@@ -595,7 +595,7 @@ dispersion.
 <summary>Answer</summary>
 
 - Mean: $\bar{x} = \frac{41200}{8} = 5150$. The owner's figure is arithmetically correct.
-- Sorted: $\{3200, 3500, 3800, 4200, 4500, 4800, 5200, 12000\}$.
+- Sorted: ${3200, 3500, 3800, 4200, 4500, 4800, 5200, 12000}$.
 - Median: $\frac{4200+4500}{2} = 4350$.
 - The median ($4350$) is a far more representative measure here. The single extreme value of
   `USD 12000` (likely the owner's own salary or a manager's) inflates the mean by `USD 800`. The
@@ -689,7 +689,7 @@ otherwise. Exact fractions are preferred when they arise .
 
 **Worked Example 13: Effect of adding a data point**
 
-A dataset $\{2, 5, 8, 11, 14\}$ has mean $\bar{x} = 8$ and variance $\sigma^2 = 20$. Find the new
+A dataset ${2, 5, 8, 11, 14}$ has mean $\bar{x} = 8$ and variance $\sigma^2 = 20$. Find the new
 mean and variance if the value $20$ is added.
 
 <details>
@@ -735,31 +735,31 @@ $\sum x_i = 30$ and $\dfrac{\sum x_i^2}{5} - 36 = 4 \implies \sum x_i^2 = 200$.
 
 We need five positive integers summing to 30 with squares summing to 200.
 
-If the data is symmetric around 6: try $\{4, 5, 6, 7, 8\}$.
+If the data is symmetric around 6: try ${4, 5, 6, 7, 8}$.
 
 Sum $= 30$. $\sum x_i^2 = 16 + 25 + 36 + 49 + 64 = 190 \neq 200$.
 
-Try $\{2, 6, 6, 6, 10\}$: sum $= 30$$\sum x_i^2 = 4 + 36 + 36 + 36 + 100 = 212 \neq 200$.
+Try ${2, 6, 6, 6, 10}$: sum $= 30$$\sum x_i^2 = 4 + 36 + 36 + 36 + 100 = 212 \neq 200$.
 
-Try $\{4, 4, 6, 8, 8\}$: sum $= 30$$\sum x_i^2 = 16 + 16 + 36 + 64 + 64 = 196 \neq 200$.
+Try ${4, 4, 6, 8, 8}$: sum $= 30$$\sum x_i^2 = 16 + 16 + 36 + 64 + 64 = 196 \neq 200$.
 
-Try $\{3, 5, 7, 7, 8\}$: sum $= 30$$\sum x_i^2 = 9 + 25 + 49 + 49 + 64 = 196 \neq 200$.
+Try ${3, 5, 7, 7, 8}$: sum $= 30$$\sum x_i^2 = 9 + 25 + 49 + 49 + 64 = 196 \neq 200$.
 
-Try $\{4, 4, 8, 6, 8\}$: sum $= 30$$\sum x_i^2 = 16 + 16 + 64 + 36 + 64 = 196$.
+Try ${4, 4, 8, 6, 8}$: sum $= 30$$\sum x_i^2 = 16 + 16 + 64 + 36 + 64 = 196$.
 
-Try $\{2, 6, 6, 8, 8\}$: sum $= 30$$\sum x_i^2 = 4 + 36 + 36 + 64 + 64 = 204$.
+Try ${2, 6, 6, 8, 8}$: sum $= 30$$\sum x_i^2 = 4 + 36 + 36 + 64 + 64 = 204$.
 
-Try $\{4, 6, 6, 6, 8\}$: sum $= 30$$\sum x_i^2 = 16 + 36 + 36 + 36 + 64 = 188$.
+Try ${4, 6, 6, 6, 8}$: sum $= 30$$\sum x_i^2 = 16 + 36 + 36 + 36 + 64 = 188$.
 
-There may be no solution with 5 positive integers. Let me try $\{2, 5, 7, 7, 9\}$: sum
+There may be no solution with 5 positive integers. Let me try ${2, 5, 7, 7, 9}$: sum
 $= 30$$\sum x_i^2 = 4 + 25 + 49 + 49 + 81 = 208$.
 
-$\{3, 5, 6, 8, 8\}$: sum $= 30$$\sum x_i^2 = 9 + 25 + 36 + 64 + 64 = 198$.
+${3, 5, 6, 8, 8}$: sum $= 30$$\sum x_i^2 = 9 + 25 + 36 + 64 + 64 = 198$.
 
-$\{4, 5, 6, 7, 8\}$: $\sum x_i^2 = 190$. Need 200. The deficit is 10. If we change 5 to 6 and 6 to
-5: $\{4, 6, 5, 7, 8\}$: same sum of squares.
+${4, 5, 6, 7, 8}$: $\sum x_i^2 = 190$. Need 200. The deficit is 10. If we change 5 to 6 and 6 to
+5: ${4, 6, 5, 7, 8}$: same sum of squares.
 
-If we change 4 to 5 and 8 to 7: $\{5, 5, 6, 7, 7\}$: $\sum x_i^2 = 25 + 25 + 36 + 49 + 49 = 184$.
+If we change 4 to 5 and 8 to 7: ${5, 5, 6, 7, 7}$: $\sum x_i^2 = 25 + 25 + 36 + 49 + 49 = 184$.
 
 The minimum $\sum x_i^2$ for sum 30 with 5 positive integers is achieved by values closest to 6.
 
@@ -880,7 +880,7 @@ $\sigma_Y = 0.03281 \times 6.647 \approx 0.2181$ ft.
 
 </details>
 
-**DSE Practice 3.** For the dataset $\{1, 3, 5, 7, 9, 11, 13\}$ Find the mean deviation (mean
+**DSE Practice 3.** For the dataset ${1, 3, 5, 7, 9, 11, 13}$ Find the mean deviation (mean
 absolute deviation) and compare it with the standard deviation.
 
 <details>

@@ -165,7 +165,7 @@ difference $y - y' \in M$ is orthogonal to every element of $M$; including itsel
 $\|y - y'\|^2 = \langle y - y', y - y' \rangle = 0$. $\blacksquare$
 
 **Theorem 2.6 (Orthogonal Decomposition).** If $M$ is a closed subspace of $H$, then
-$H = M \oplus M^\perp$, where $M^\perp = \{x \in H : x \perp M\}$.
+$H = M \oplus M^\perp$, where $M^\perp = {x \in H : x \perp M}$.
 
 **Proof.** Let $x \in H$. Set $y = P_M(x) \in M$ and $z = x - y$. Then $z \perp M$ by Theorem 2.5,
 so $z \in M^\perp$ and $x = y + z$: the sum $M + M^\perp$ is all of $H$. For the directness, if
@@ -180,10 +180,10 @@ spectral theory developed later in this track.
 
 ### 2.4 Orthonormal Bases
 
-A set $\{e_i\}_{i \in I} \subseteq H$ is an **orthonormal system** if
+A set ${e_i}_{i \in I} \subseteq H$ is an **orthonormal system** if
 $\langle e_i, e_j\rangle = \delta_{ij}$.
 
-**Theorem 2.7 (Bessel's Inequality).** If $\{e_i\}_{i=1}^n$ is an orthonormal set, then
+**Theorem 2.7 (Bessel's Inequality).** If ${e_i}_{i=1}^n$ is an orthonormal set, then
 $\sum_{i=1}^n |\langle x, e_i\rangle|^2 \leq \|x\|^2$.
 
 **Proof.** Let $s = \sum_{i=1}^n \langle x, e_i \rangle e_i$ and set $w = x - s \perp s$; indeed
@@ -200,17 +200,17 @@ by orthonormality. $\blacksquare$
 **Theorem 2.8.** A Hilbert space is separable if and only if it admits a countable orthonormal
 basis.
 
-**Proof.** *($\Leftarrow$)* If $\{e_n\}$ is a countable orthonormal basis in the sense that
-$\overline{\operatorname{span}}\{e_n\} = H$, then the set of finite linear combinations with
+**Proof.** *($\Leftarrow$)* If ${e_n}$ is a countable orthonormal basis in the sense that
+$\overline{\operatorname{span}}{e_n} = H$, then the set of finite linear combinations with
 rational-complex coefficients (rational real and imaginary parts) is countable and dense in the
 span, hence in $H$.
 
-*($\Rightarrow$)* Let $\{e_i\}_{i \in I}$ be an orthonormal basis. For distinct $i, j$ the open
+*($\Rightarrow$)* Let ${e_i}_{i \in I}$ be an orthonormal basis. For distinct $i, j$ the open
 balls $B(e_i, 1/2)$ and $B(e_j, 1/2)$ are disjoint; $\|e_i - e_j\| = \sqrt{2} > 1$ by Pythagoras.
 A dense set must meet every one of these disjoint balls, so it has at least as many points as $I$;
 separability forces $I$ countable. $\blacksquare$
 
-**Theorem 2.9 (Parseval's Identity).** If $\{e_n\}$ is an orthonormal basis for $H$, then for every
+**Theorem 2.9 (Parseval's Identity).** If ${e_n}$ is an orthonormal basis for $H$, then for every
 $x \in H$:
 
 $$
@@ -229,10 +229,10 @@ sums of squared coefficients are bounded and converge to some $\ell \leq \|x\|^2
 
 It remains to show $\|x - s_N\| \to 0$; then $(*)$ with $N \to \infty$ gives Parseval's identity
 $\|x\|^2 = \ell$ and convergence of $s_N$ to $x$ at once. Suppose not; then some $\varepsilon > 0$
-and a subsequence have $\|x - s_{N_k}\| \geq \varepsilon$. But $\{e_n\}$ is an orthonormal
-*basis*: $\overline{\operatorname{span}}\{e_n\} = H$, so there is $v \in \operatorname{span}\{e_1, \dots, e_M\}$
+and a subsequence have $\|x - s_{N_k}\| \geq \varepsilon$. But ${e_n}$ is an orthonormal
+*basis*: $\overline{\operatorname{span}}{e_n} = H$, so there is $v \in \operatorname{span}{e_1, \dots, e_M}$
 with $\|x - v\| < \varepsilon/2$. Choose $N_k > M$. The key property of the Fourier partial sum:
-$s_N$ is the *best approximation* to $x$ in $\operatorname{span}\{e_1, \dots, e_N\}$; indeed
+$s_N$ is the *best approximation* to $x$ in $\operatorname{span}{e_1, \dots, e_N}$; indeed
 $x - s_N$ is orthogonal to that span, so for any $u$ in it, Pythagoras on $x - u = (x - s_N) + (s_N - u)$
 gives $\|x - u\|^2 = \|x - s_N\|^2 + \|s_N - u\|^2 \geq \|x - s_N\|^2$. Applying this with
 $u = v$ (valid since $N_k > M$):
@@ -252,7 +252,7 @@ $\varphi(x) = \langle x, y\rangle$ for all $x \in H$. Moreover, $\|\varphi\|_{H^
 **Proof.** If $\varphi = 0$, take $y = 0$ (and uniqueness below forces it). Otherwise let
 $M = \ker(\varphi)$; a closed subspace, being the kernel of a continuous map, and proper since
 $\varphi \neq 0$. Pick $z \in M^\perp$ with $\|z\| = 1$: it exists because $M \subsetneq H$, so
-$M^\perp \neq \{0\}$ (else $H = M \oplus \{0\} = M$ by Theorem 2.6), and normalise.
+$M^\perp \neq {0}$ (else $H = M \oplus {0} = M$ by Theorem 2.6), and normalise.
 
 Every $x \in H$ decomposes as $x = x_0 + \alpha z$ with $x_0 \in M$ and
 $\alpha = \langle x, z \rangle$ (Theorem 2.6), so
@@ -346,7 +346,7 @@ Show that $\{e^{2\pi i n x}\}_{n\in\mathbb{Z}}$ is an orthonormal system.
 by orthogonality of complex exponentials. So the system is orthonormal. Completeness (that it forms
 a basis) is the statement of the Fourier series convergence theorem. $\blacksquare$
 
-**Problem 2.** Let $M = \{f \in L^2([0,1]) : \int_0^1 f(x)\,dx = 0\}$. Find $M^\perp$.
+**Problem 2.** Let $M = {f \in L^2([0,1]) : \int_0^1 f(x)\,dx = 0}$. Find $M^\perp$.
 
 **Solution.** $M^\perp = \{g \in L^2([0,1]) : \langle f,g\rangle = 0 \text{ for all } f \in M\}$.
 The constant function $h(x) = c$ satisfies $\langle f, h\rangle = c\int_0^1 f = 0$ for all $f \in M$.

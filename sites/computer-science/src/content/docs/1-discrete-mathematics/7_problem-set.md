@@ -124,12 +124,12 @@ If you get this wrong, revise: Section 2.3.
 <summary>Solution</summary>
 
 Suppose the set $S$ of all infinite binary sequences is countable, so
-$S = \\{s_1, s_2, s_3, \ldots\\}$ Where $s_i = (s_{i1}, s_{i2}, s_{i3}, \ldots)$ with each
-$s_{ij} \in \\{0, 1\\}$.
+$S = {s_1, s_2, s_3, \ldots}$ Where $s_i = (s_{i1}, s_{i2}, s_{i3}, \ldots)$ with each
+$s_{ij} \in {0, 1}$.
 
 Define $t = (t_1, t_2, t_3, \ldots)$ by $t_i = 1 - s_{ii}$ (flip the $i$-th bit of the $i$-th
 Sequence). Then $t \in S$ but $t \neq s_i$ for every $i$ (they differ in position $i$). This
-Contradicts $S = \\{s_1, s_2, \ldots\\}$. Therefore $S$ is uncountable. $\blacksquare$
+Contradicts $S = {s_1, s_2, \ldots}$. Therefore $S$ is uncountable. $\blacksquare$
 
 If you get this wrong, revise: Section 2.4.
 
@@ -198,7 +198,7 @@ If you get this wrong, revise: Section 3.4.
 
 _Base case:_ $n = 2$ is prime, hence a product of primes.
 
-_Inductive step:_ Assume every integer in $\\{2, \ldots, k\\}$ is a product of primes ($k \geq 2$).
+_Inductive step:_ Assume every integer in ${2, \ldots, k}$ is a product of primes ($k \geq 2$).
 If $k + 1$ is prime, done. If $k + 1$ is composite, then $k + 1 = ab$ where $2 \leq a, b \leq k$. By
 the induction hypothesis, both $a$ and $b$ are products of primes, so $k + 1 = ab$ is too.
 $\blacksquare$
@@ -294,16 +294,16 @@ If you get this wrong, revise: Section 5.5.
 
 </details>
 
-**Problem 19.** In the bipartite graph with partitions $X = \\{1, 2, 3\\}$ and
-$Y = \\{a, b, c, d\\}$ And edges $1$--$a,b$; $2$--$b,c$; $3$--$c,d$ Verify Hall's condition and find
+**Problem 19.** In the bipartite graph with partitions $X = {1, 2, 3}$ and
+$Y = {a, b, c, d}$ And edges $1$--$a,b$; $2$--$b,c$; $3$--$c,d$ Verify Hall's condition and find
 a matching covering $X$.
 
 <details>
 <summary>Solution</summary>
 
-Neighbourhoods: $N(\\{1\\}) = \\{a, b\\}$, $N(\\{2\\}) = \\{b, c\\}$, $N(\\{3\\}) = \\{c, d\\}$.
-$N(\\{1, 2\\}) = \\{a, b, c\\}$, $N(\\{1, 3\\}) = \\{a, b, c, d\\}$,
-$N(\\{2, 3\\}) = \\{b, c, d\\}$. $N(\\{1, 2, 3\\}) = \\{a, b, c, d\\}$.
+Neighbourhoods: $N({1}) = {a, b}$, $N({2}) = {b, c}$, $N({3}) = {c, d}$.
+$N({1, 2}) = {a, b, c}$, $N({1, 3}) = {a, b, c, d}$,
+$N({2, 3}) = {b, c, d}$. $N({1, 2, 3}) = {a, b, c, d}$.
 
 All satisfy $|N(S)| \geq |S|$. A matching: $1$--$a$, $2$--$b$, $3$--$c$.
 

@@ -348,7 +348,7 @@ Solve $y'' - y = e^t$, $y(0) = 0$, $y'(0) = 0$ using Laplace transforms.
 <details>
 <summary>Solution</summary>
 
-_Solution._ ${\mathcal{L}\{y'} - \mathcal{L}\{y\} = \mathcal{L}\{e^t\}$:
+_Solution._ ${\mathcal{L}{y'} - \mathcal{L}{y} = \mathcal{L}{e^t}$:
 
 $s^2 Y - Y = \frac{1}{s - 1}$
 

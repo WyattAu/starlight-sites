@@ -139,7 +139,7 @@ tableOfContents: false
 }
 </script>
 
-**Question 7.** The median of the data set $\\{2, 5, 8, 3, 7\\}$ is:
+**Question 7.** The median of the data set ${2, 5, 8, 3, 7}$ is:
 
 (A) 5
 (B) 7

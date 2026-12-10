@@ -18,7 +18,7 @@ description: "A hash function maps an input from a large domain to a smaller, fi
 ## Hash Function Fundamentals
 
 A hash function maps an input from a large domain to a smaller, fixed-size range. Formally,
-$h: U \to \{0, 1, \ldots, m-1\}$ where $U$ is the universe of possible keys and $m$ is the table
+$h: U \to {0, 1, \ldots, m-1}$ where $U$ is the universe of possible keys and $m$ is the table
 Size. The quality of a hash function determines the performance of every data structure built on top
 of it.
 

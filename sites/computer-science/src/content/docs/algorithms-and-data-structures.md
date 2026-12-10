@@ -387,7 +387,7 @@ $n$ Giving $O(1)$ amortised per dequeue.
 
 ### 2.3 Hash Tables
 
-A **hash table** maps keys to values using a hash function $h : K \to \\{0, 1, \ldots, m - 1\\}$.
+A **hash table** maps keys to values using a hash function $h : K \to {0, 1, \ldots, m - 1}$.
 
 **Collision resolution:**
 
@@ -452,7 +452,7 @@ inequality. $\blacksquare$
 
 **Definition.** An AVL tree is a BST where for every node, the heights of its left and right
 subtrees differ by at most 1. The **balance factor** of a node is the height of its left subtree
-minus the height of its right subtree; valid balance factors are $\\{-1, 0, 1\\}$.
+minus the height of its right subtree; valid balance factors are ${-1, 0, 1}$.
 
 **Rotations.** After insertion or deletion, the balance factor may become $\pm 2$. This is fixed by
 rotations:
@@ -778,7 +778,7 @@ This is a valid max-heap. Total operations: 3 swaps = $O(n)$.
 
 The **Union-Find** data structure maintains a partition of a set into disjoint subsets, supporting:
 
-- **MakeSet**($x$): Create a singleton set $\\{x\\}$.
+- **MakeSet**($x$): Create a singleton set ${x}$.
 - **Find**($x$): Return the representative of the set containing $x$.
 - **Union**($x, y$): Merge the sets containing $x$ and $y$.
 
@@ -1305,13 +1305,13 @@ Find shortest paths from $A$ in the graph:
 
 Initial: $d[A]=0$, $d[B]=d[C]=d[D]=d[E]=\infty$
 
-Extract $A$: relax $B \to 4$, $C \to 2$. $Q = \\{C(2), B(4), D(\infty), E(\infty)\\}$
+Extract $A$: relax $B \to 4$, $C \to 2$. $Q = {C(2), B(4), D(\infty), E(\infty)}$
 
-Extract $C$: relax $B \to \min(4, 2+1)=3$, $D \to 2+5=7$. $Q = \\{B(3), D(7), E(\infty)\\}$
+Extract $C$: relax $B \to \min(4, 2+1)=3$, $D \to 2+5=7$. $Q = {B(3), D(7), E(\infty)}$
 
-Extract $B$: relax $D \to \min(7, 3+3)=6$, $E \to 3+1=4$. $Q = \\{E(4), D(6)\\}$
+Extract $B$: relax $D \to \min(7, 3+3)=6$, $E \to 3+1=4$. $Q = {E(4), D(6)}$
 
-Extract $E$: relax $D \to \min(6, 4+2)=6$. $Q = \\{D(6)\\}$
+Extract $E$: relax $D \to \min(6, 4+2)=6$. $Q = {D(6)}$
 
 Extract $D$: no improvements.
 
@@ -1428,10 +1428,10 @@ d_{ij}^{(k)} = \min(d_{ij}^{(k-1)}, d_{ik}^{(k-1)} + d_{kj}^{(k-1)})
 $$
 
 **Derivation.** Define $d_{ij}^{(k)}$ as the shortest-path distance from $i$ to $j$ using only
-intermediate vertices from $\\{1, 2, \ldots, k\\}$. Then:
+intermediate vertices from ${1, 2, \ldots, k}$. Then:
 
 - $d_{ij}^{(0)} = w(i,j)$ (the weight of edge $(i,j)$ Or $\infty$ if no edge).
-- For $k \geq 1$: The shortest path from $i$ to $j$ through vertices $\\{1, \ldots, k\\}$ either
+- For $k \geq 1$: The shortest path from $i$ to $j$ through vertices ${1, \ldots, k}$ either
   does not use vertex $k$ (giving $d_{ij}^{(k-1)}$) or uses vertex $k$ (giving
   $d_{ik}^{(k-1)} + d_{kj}^{(k-1)}$).
 
@@ -1446,7 +1446,7 @@ negative cycle). $\blacksquare$
 <details>
 <summary>Worked Example: Floyd-Warshall on 4 Vertices</summary>
 
-Find all-pairs shortest paths for the graph with vertices $\\{1, 2, 3, 4\\}$ and edges:
+Find all-pairs shortest paths for the graph with vertices ${1, 2, 3, 4}$ and edges:
 $w(1,2) = 3$, $w(1,3) = 8$, $w(1,4) = -4$ $w(2,1) = 5$, $w(2,3) = 7$, $w(2,4) = 2$ $w(3,1) = 2$,
 $w(3,4) = -1$ $w(4,1) = 6$, $w(4,3) = 9$.
 
@@ -1540,17 +1540,17 @@ the cut property, the minimum-weight crossing edge belongs to some MST. $\blacks
 Find the MST of the graph with edges (sorted by weight): $(D, E, 2)$, $(C, E, 3)$, $(A, B, 4)$,
 $(B, C, 5)$, $(B, E, 6)$, $(A, E, 7)$, $(A, D, 8)$, $(C, D, 9)$.
 
-Vertices: $\\{A, B, C, D, E\\}$.
+Vertices: ${A, B, C, D, E}$.
 
 Sorted edges: $(D,E,2)$, $(C,E,3)$, $(A,B,4)$, $(B,C,5)$, $(B,E,6)$, $(A,E,7)$, $(A,D,8)$,
 $(C,D,9)$.
 
 Process each edge:
 
-1. $(D, E, 2)$: Add. Forest: $\\{D-E\\}$. Cost: 2.
-2. $(C, E, 3)$: Add. Forest: $\\{C-D-E\\}$. Cost: 5.
-3. $(A, B, 4)$: Add. Forest: $\\{A-B\\}$, $\\{C-D-E\\}$. Cost: 9.
-4. $(B, C, 5)$: Add (connects two components). Forest: $\\{A-B-C-D-E\\}$. Cost: 14.
+1. $(D, E, 2)$: Add. Forest: ${D-E}$. Cost: 2.
+2. $(C, E, 3)$: Add. Forest: ${C-D-E}$. Cost: 5.
+3. $(A, B, 4)$: Add. Forest: ${A-B}$, ${C-D-E}$. Cost: 9.
+4. $(B, C, 5)$: Add (connects two components). Forest: ${A-B-C-D-E}$. Cost: 14.
 5. $(B, E, 6)$: Skip (creates cycle $B-C-D-E-B$).
 6. $(A, E, 7)$: Skip (creates cycle).
 7. $(A, D, 8)$: Skip (creates cycle).
@@ -1565,16 +1565,16 @@ Process each edge:
 
 Find the MST of the same graph starting from vertex $A$.
 
-Edges from $A$: $(A,B,4)$, $(A,E,7)$, $(A,D,8)$. Minimum: $(A,B,4)$. Tree: $\\{A, B\\}$. Cost: 4.
+Edges from $A$: $(A,B,4)$, $(A,E,7)$, $(A,D,8)$. Minimum: $(A,B,4)$. Tree: ${A, B}$. Cost: 4.
 
 Edges crossing cut: $(B,C,5)$, $(B,E,6)$, $(A,E,7)$, $(A,D,8)$. Minimum: $(B,C,5)$. Tree:
-$\\{A, B, C\\}$. Cost: 9.
+${A, B, C}$. Cost: 9.
 
 Edges crossing cut: $(C,E,3)$, $(C,D,9)$, $(B,E,6)$, $(A,E,7)$, $(A,D,8)$. Minimum: $(C,E,3)$. Tree:
-$\\{A, B, C, E\\}$. Cost: 12.
+${A, B, C, E}$. Cost: 12.
 
 Edges crossing cut: $(D,E,2)$, $(C,D,9)$, $(A,D,8)$. Minimum: $(D,E,2)$. Tree:
-$\\{A, B, C, D, E\\}$. Cost: 14.
+${A, B, C, D, E}$. Cost: 14.
 
 **MST:** $(A,B,4)$, $(B,C,5)$, $(C,E,3)$, $(D,E,2)$. Total weight: 14 (same as Kruskal's).
 
@@ -1668,7 +1668,7 @@ correct. $\blacksquare$
 <details>
 <summary>Worked Example: 0/1 Knapsack</summary>
 
-Items: $\\{(w=1, v=1), (w=3, v=4), (w=4, v=5), (w=5, v=7)\\}$ Capacity $W = 7$.
+Items: ${(w=1, v=1), (w=3, v=4), (w=4, v=5), (w=5, v=7)}$ Capacity $W = 7$.
 
 Building the DP table (items as rows, capacities 0-7 as columns):
 
@@ -1804,7 +1804,7 @@ $\blacksquare$
 <details>
 <summary>Worked Example: Coin Change</summary>
 
-Denominations: $\\{1, 5, 10, 25\\}$. Target: $M = 63$.
+Denominations: ${1, 5, 10, 25}$. Target: $M = 63$.
 
 Bottom-up computation:
 
@@ -2010,18 +2010,18 @@ $\blacksquare$
 <details>
 <summary>Worked Example: Greedy Set Cover</summary>
 
-Universe $U = \\{1, 2, 3, 4, 5, 6\\}$. Sets: $S_1 = \\{1, 2, 3\\}$, $S_2 = \\{2, 4\\}$,
-$S_3 = \\{3, 5, 6\\}$, $S_4 = \\{4, 5\\}$, $S_5 = \\{1, 4, 6\\}$. All sets have equal cost 1.
+Universe $U = {1, 2, 3, 4, 5, 6}$. Sets: $S_1 = {1, 2, 3}$, $S_2 = {2, 4}$,
+$S_3 = {3, 5, 6}$, $S_4 = {4, 5}$, $S_5 = {1, 4, 6}$. All sets have equal cost 1.
 
 **Greedy:**
 
-1. Pick $S_1$ (covers 3 elements, tied with $S_3$). Covered: $\\{1, 2, 3\\}$.
-2. Remaining: $\\{4, 5, 6\\}$. $S_3$ covers $\\{5, 6\\}$ (2 new), $S_4$ covers $\\{4, 5\\}$ (2 new),
-   $S_5$ covers $\\{4, 6\\}$ (2 new). Pick $S_3$. Covered: $\\{1, 2, 3, 5, 6\\}$.
-3. Remaining: $\\{4\\}$. Pick $S_2$ (or $S_4$ or $S_5$). Covered: $\\{1, 2, 3, 4, 5, 6\\}$.
+1. Pick $S_1$ (covers 3 elements, tied with $S_3$). Covered: ${1, 2, 3}$.
+2. Remaining: ${4, 5, 6}$. $S_3$ covers ${5, 6}$ (2 new), $S_4$ covers ${4, 5}$ (2 new),
+   $S_5$ covers ${4, 6}$ (2 new). Pick $S_3$. Covered: ${1, 2, 3, 5, 6}$.
+3. Remaining: ${4}$. Pick $S_2$ (or $S_4$ or $S_5$). Covered: ${1, 2, 3, 4, 5, 6}$.
 
-**Greedy solution:** $\\{S_1, S_3, S_2\\}$ Size 3. **Optimal:** $\\{S_1, S_5, S_4\\}$ or
-$\\{S_3, S_5, S_2\\}$ Size 3. Here greedy is optimal, but it is a $\ln n$-approximation.
+**Greedy solution:** ${S_1, S_3, S_2}$ Size 3. **Optimal:** ${S_1, S_5, S_4}$ or
+${S_3, S_5, S_2}$ Size 3. Here greedy is optimal, but it is a $\ln n$-approximation.
 
 </details>
 
@@ -2123,7 +2123,7 @@ $\leq 4^{-k}$.
 
 #### 6.3.3 Hashing with Universal Hash Functions
 
-**Definition.** A family $\mathcal{H}$ of hash functions from $U$ to $\\{0, \ldots, m - 1\\}$ is
+**Definition.** A family $\mathcal{H}$ of hash functions from $U$ to ${0, \ldots, m - 1}$ is
 **universal** if for any distinct $x, y \in U$, $\Pr_{h \in \mathcal{H}}[h(x) = h(y)] \leq 1/m$.
 
 **Theorem 6.8.** With a universal hash family and chaining, the expected number of collisions for

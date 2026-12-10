@@ -201,20 +201,20 @@ theorem), assuming neither quantity depends explicitly on time.
 <details>
 <summary>Solution</summary>
 
-Let $f$ and $g$ be conserved, so $\{f, H\} = 0$ and $\{g, H\} = 0$. Using the Jacobi identity:
+Let $f$ and $g$ be conserved, so ${f, H} = 0$ and ${g, H} = 0$. Using the Jacobi identity:
 
 $$
-\{f, \{g, H\}\} + \{g, \{H, f\}\} + \{H, \{f, g\}\} = 0
+{f, {g, H}} + {g, {H, f}} + {H, {f, g}} = 0
 $$
 
-The first term vanishes since $\{g, H\} = 0$. The second term:
-$\{g, \{H, f\}\} = \{g, -\{f, H\}\} = -\{g, 0\} = 0$. Therefore:
+The first term vanishes since ${g, H} = 0$. The second term:
+${g, {H, f}} = {g, -{f, H}} = -{g, 0} = 0$. Therefore:
 
 $$
-\{H, \{f, g\}\} = 0 \implies \frac{d}{dt}\{f, g\} = \{f, g\} = 0
+{H, {f, g}} = 0 \implies \frac{d}{dt}{f, g} = {f, g} = 0
 $$
 
-(since neither depends explicitly on time). So $\{f, g\}$ is conserved. $\blacksquare$
+(since neither depends explicitly on time). So ${f, g}$ is conserved. $\blacksquare$
 
 **If you get this wrong, revise:** Section 4.8 (Poisson brackets, properties, and Jacobi identity).
 
@@ -423,7 +423,7 @@ mass).
 
 ### Problem 12
 
-Show that the Poisson brackets $\{L_x, L_y\} = L_z$ and its cyclic permutations hold, where
+Show that the Poisson brackets ${L_x, L_y} = L_z$ and its cyclic permutations hold, where
 $\mathbf{L} = \mathbf{r} \times \mathbf{p}$ is the angular momentum.
 
 <details>
@@ -432,7 +432,7 @@ $\mathbf{L} = \mathbf{r} \times \mathbf{p}$ is the angular momentum.
 $L_x = yp_z - zp_y$, $L_y = zp_x - xp_z$, $L_z = xp_y - yp_x$.
 
 $$
-\{L_x, L_y\} = \frac{\partial L_x}{\partial x}\frac{\partial L_y}{\partial p_x} - \frac{\partial L_x}{\partial p_x}\frac{\partial L_y}{\partial x} + \frac{\partial L_x}{\partial y}\frac{\partial L_y}{\partial p_y} - \frac{\partial L_x}{\partial p_y}\frac{\partial L_y}{\partial y} + \frac{\partial L_x}{\partial z}\frac{\partial L_y}{\partial p_z} - \frac{\partial L_x}{\partial p_z}\frac{\partial L_y}{\partial z}
+{L_x, L_y} = \frac{\partial L_x}{\partial x}\frac{\partial L_y}{\partial p_x} - \frac{\partial L_x}{\partial p_x}\frac{\partial L_y}{\partial x} + \frac{\partial L_x}{\partial y}\frac{\partial L_y}{\partial p_y} - \frac{\partial L_x}{\partial p_y}\frac{\partial L_y}{\partial y} + \frac{\partial L_x}{\partial z}\frac{\partial L_y}{\partial p_z} - \frac{\partial L_x}{\partial p_z}\frac{\partial L_y}{\partial z}
 $$
 
 Computing each term:
@@ -445,7 +445,7 @@ Computing each term:
 - $\partial L_x/\partial p_z = y$, $\partial L_y/\partial z = p_x$: contributes $-y p_x$
 
 $$
-\{L_x, L_y\} = xp_y - yp_x = L_z \quad \blacksquare
+{L_x, L_y} = xp_y - yp_x = L_z \quad \blacksquare
 $$
 
 The cyclic permutations follow by the same method.
@@ -644,25 +644,25 @@ diverges (without damping).
 
 ### Problem 17
 
-Compute $\{H, H\}$ and $\{q_j, p_k\}$ directly from the definition of the Poisson bracket. Show that
-$\{q_j, p_k\} = \delta_{jk}$.
+Compute ${H, H}$ and ${q_j, p_k}$ directly from the definition of the Poisson bracket. Show that
+${q_j, p_k} = \delta_{jk}$.
 
 <details>
 <summary>Solution</summary>
 
-For $\{H, H\}$:
+For ${H, H}$:
 
 $$
-\{H, H\} = \sum_j \left(\frac{\partial H}{\partial q_j}\frac{\partial H}{\partial p_j} - \frac{\partial H}{\partial p_j}\frac{\partial H}{\partial q_j}\right) = 0
+{H, H} = \sum_j \left(\frac{\partial H}{\partial q_j}\frac{\partial H}{\partial p_j} - \frac{\partial H}{\partial p_j}\frac{\partial H}{\partial q_j}\right) = 0
 $$
 
 By antisymmetry of the Poisson bracket. (Also follows from Theorem 4.5 since $H$ is conserved when
 $\partial H/\partial t = 0$.)
 
-For $\{q_j, p_k\}$:
+For ${q_j, p_k}$:
 
 $$
-\{q_j, p_k\} = \sum_l \left(\frac{\partial q_j}{\partial q_l}\frac{\partial p_k}{\partial p_l} - \frac{\partial q_j}{\partial p_l}\frac{\partial p_k}{\partial q_l}\right)
+{q_j, p_k} = \sum_l \left(\frac{\partial q_j}{\partial q_l}\frac{\partial p_k}{\partial p_l} - \frac{\partial q_j}{\partial p_l}\frac{\partial p_k}{\partial q_l}\right)
 $$
 
 $$

@@ -161,7 +161,7 @@ in $\mathbb{R}$ converges; to its supremum if increasing, its infimum if
 decreasing.
 
 *Proof.* Let $(a_n)$ be bounded and increasing. By completeness,
-$s = \sup\{a_n\}$ exists. Given $\varepsilon > 0$, the approximation property
+$s = \sup{a_n}$ exists. Given $\varepsilon > 0$, the approximation property
 gives $N$ with $s - \varepsilon < a_N \le s$. Since $(a_n)$ increases,
 $a_n \ge a_N > s - \varepsilon$ for $n \ge N$, while $a_n \le s$ throughout.
 So $|a_n - s| < \varepsilon$. $\blacksquare$

@@ -35,14 +35,14 @@ $a^k = (a^d)^q a^r \equiv a^r \equiv 1$; minimality of $d$ forces $r = 0$. $\bla
 the powers of $g$ run through *all* units:
 
 $$
-\{g^1, g^2, \ldots, g^{\varphi(n)}\} = \{1 \leq a < n : \gcd(a, n) = 1\}.
+{g^1, g^2, \ldots, g^{\varphi(n)}} = {1 \leq a < n : \gcd(a, n) = 1}.
 $$
 
 Equivalently $g$ generates the group of units, and every unit is $g^k$ for exactly one
-$k \in \{1, \ldots, \varphi(n)\}$.
+$k \in {1, \ldots, \varphi(n)}$.
 
 **Theorem (Gauss).** $n$ possesses a primitive root if and only if
-$n \in \{1, 2, 4, p^k, 2p^k\}$ for odd primes $p$.
+$n \in {1, 2, 4, p^k, 2p^k}$ for odd primes $p$.
 
 So primitive roots exist for every odd prime power (and 2, 4), but **not** for $n = 8$ (squares
 of odd units are $\equiv 1 \pmod 8$) nor for most even moduli.
@@ -90,7 +90,7 @@ $\gcd(k, p-1) = 1$.
 
 - Checking only $g^{(p-1)/2} \not\equiv 1$ does **not** prove $g$ is primitive; all prime factors
   of $p - 1$ must be excluded.
-- Primitive roots exist only for $n \in \{1, 2, 4, p^k, 2p^k\}$: there is no primitive root mod 8
+- Primitive roots exist only for $n \in {1, 2, 4, p^k, 2p^k}$: there is no primitive root mod 8
   or mod 15; "find a primitive root mod 15" is a trick question.
 - $\operatorname{ind}$ values live modulo $\varphi(n)$, and the discrete log of a sum is not the
   sum of discrete logs.

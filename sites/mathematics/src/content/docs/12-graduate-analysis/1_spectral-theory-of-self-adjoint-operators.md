@@ -95,7 +95,7 @@ The consequences are drastic. A symmetric operator need not have real spectrum,
 need not admit a spectral decomposition, and need not generate a unitary group.
 Adding a boundary condition makes $T$ self-adjoint, and then all of those return.
 
-> **Exercise.** Show that $i\,d/dx$ on $D(T) = \{f \in H^1[0,1] : f(0) = f(1)\}$
+> **Exercise.** Show that $i\,d/dx$ on $D(T) = {f \in H^1[0,1] : f(0) = f(1)}$
 > (periodic boundary conditions) has eigenfunctions $e^{2\pi i n x}$, $n \in
 > \mathbb{Z}$, with eigenvalues $2\pi n$. Conclude the spectrum is
 > $2\pi\mathbb{Z}$.
@@ -148,7 +148,7 @@ The point of a projection-valued measure is that $E(\Delta)$ is an orthogonal
 projection for each Borel $\Delta$, with $E(\emptyset) = 0$,
 $E(\sigma(T)) = I$, and $E(\Delta_1 \cap \Delta_2) = E(\Delta_1)E(\Delta_2)$.
 
-**The idea, as opposed to the proof.** For a matrix, $E(\{\lambda_i\}) = P_i$ is
+**The idea, as opposed to the proof.** For a matrix, $E({\lambda_i}) = P_i$ is
 the projection onto the eigenspace, and the integral is the finite sum. For
 $M$ on $L^2[0,1]$, $E(\Delta)$ is multiplication by $\mathbf{1}_\Delta$, and
 
@@ -187,7 +187,7 @@ $$
 is the projection onto $L^2[0,\tfrac12]$, and it is a spectral projection even
 though $M$ has no eigenvalues. The spectral projections *replace* eigenspaces.
 
-> **Exercise.** Show $\|T\| = \sup\{|\lambda| : \lambda \in \sigma(T)\}$ for
+> **Exercise.** Show $\|T\| = \sup{|\lambda| : \lambda \in \sigma(T)}$ for
 > self-adjoint $T$. Show also that $\sigma(T)$ is non-empty, using the fact
 > that $T$ has a bounded resolvent only off a closed set.
 
@@ -203,7 +203,7 @@ $\mathbb{R}$ such that
 
 $$
 T = \int_{\mathbb{R}} \lambda\, dE(\lambda), \qquad
-D(T) = \left\{x \in H : \int \lambda^2\, d\mu_x(\lambda) < \infty\right\},
+D(T) = \left{x \in H : \int \lambda^2\, d\mu_x(\lambda) < \infty\right},
 $$
 
 where $\mu_x(\Delta) = \langle E(\Delta)x, x\rangle$.
@@ -248,7 +248,7 @@ $\langle (T-u)x, x\rangle \in \mathbb{R}$ -- which is exactly where
 self-adjointness enters, since $\langle Tx, x \rangle$ is real for self-adjoint
 $T$. So $T - z$ is bounded below by $|v| > 0$, hence injective with closed range.
 
-The range is dense: $\ker(T - z)^* = \ker(T - \bar z) = \{0\}$ by the same
+The range is dense: $\ker(T - z)^* = \ker(T - \bar z) = {0}$ by the same
 estimate applied to $\bar z$, and $\operatorname{ran}(T-z)^\perp = \ker(T - \bar z)$.
 
 It remains to show the range is *all* of $H$, and here the estimate does the real
@@ -270,7 +270,7 @@ symmetric operator that is not self-adjoint.
 
 *Proof.* Residual spectrum means $\operatorname{ran}(T - \lambda)$ is not dense.
 Its orthogonal complement is $\ker(T - \lambda)^* = \ker(T - \bar\lambda)$, which
-is $\{0\}$ by the estimate in Theorem 1 applied to $\bar\lambda$ with
+is ${0}$ by the estimate in Theorem 1 applied to $\bar\lambda$ with
 $\operatorname{Im}\lambda \neq 0$; and for $\lambda \in \mathbb{R}$,
 $\ker(T-\lambda) = \operatorname{ran}(T-\lambda)^\perp$ means the range is dense
 exactly when $\lambda \notin \sigma_p$, and $\lambda \in \sigma_p$ puts it in the
@@ -326,7 +326,7 @@ functions gives $E(\Delta) = F(\Delta)$ on every Borel $\Delta$. $\blacksquare$
 $T$, the integral defining $\varphi(T)$ has domain
 
 $$
-D(\varphi(T)) = \left\{x : \int |\varphi(\lambda)|^2 \, d\langle E(\lambda)x, x\rangle < \infty\right\},
+D(\varphi(T)) = \left{x : \int |\varphi(\lambda)|^2 \, d\langle E(\lambda)x, x\rangle < \infty\right},
 $$
 
 and $D(T) = D(\iota)$ is a *proper* subspace whenever $T$ is unbounded. Every
@@ -357,8 +357,8 @@ rather than assuming them, is the standard error in the subject; always compute
 $D(T^*)$ from scratch.
 
 **A spectral projection that is not a Riesz projection.** For
-$\sigma(T) = \{0\} \cup [1,2]$, the Riesz projection for the spectral set
-$\{0\}$ agrees with $E(\{0\})$. But for a spectral set $\Delta$ meeting the
+$\sigma(T) = {0} \cup [1,2]$, the Riesz projection for the spectral set
+${0}$ agrees with $E({0})$. But for a spectral set $\Delta$ meeting the
 spectrum in a Cantor set, $E(\Delta)$ has no Riesz-projection analogue, and the
 holomorphic functional calculus cannot see it. The Borel functional calculus is
 strictly larger, and that is the point.

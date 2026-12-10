@@ -88,7 +88,7 @@ affect $Q_1$ or $Q_3$ at all, so the IQR is completely unchanged.
 This is the fundamental advantage of the IQR over the standard deviation for skewed data or data
 with outliers: it is resistant (robust) to extreme values.
 
-**(d)** Consider the dataset: $\{1, 1, 1, 1, 100\}$.
+**(d)** Consider the dataset: ${1, 1, 1, 1, 100}$.
 
 - Mean $= \frac{104}{5} = 20.8$
 - Median $= 1$

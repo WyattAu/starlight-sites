@@ -30,7 +30,7 @@ Type, stored in **contiguous memory locations**. Each element is accessed by an 
 Formally, an array $A$ of type $T$ with $n$ elements maps indices to memory:
 
 $$
-A: \{0, 1, \ldots, n-1\} \to \mathrm{Memory addresses}
+A: {0, 1, \ldots, n-1} \to \mathrm{Memory addresses}
 $$
 
 Where $A[i]$ is stored at base address $b + i \times s$ And $s$ is the size (in bytes) of one Element
@@ -121,7 +121,7 @@ A **two-dimensional array** is an array of arrays, a matrix with $m$ rows and $n
 Formally:
 
 $$
-A: \{0,\ldots,m-1\} \times \{0,\ldots,n-1\} \to \mathrm{Memory}
+A: {0,\ldots,m-1} \times {0,\ldots,n-1} \to \mathrm{Memory}
 $$
 
 ### Memory Layouts

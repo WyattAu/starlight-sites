@@ -409,7 +409,7 @@ every $x \in E_\lambda$, it holds for every vector of their span, which
 is $E_\lambda$: so $T y \in E_\lambda^\perp$.
 
 (i) requires the complexification, defined without tensor products: set
-$V_\mathbb{C} := \{u + i v\}$ (formal pairs), with complex-scalar
+$V_\mathbb{C} := {u + i v}$ (formal pairs), with complex-scalar
 multiplication and the **Hermitian form** $\langle u + i v, u' + i v'
 \rangle := \langle u, u' \rangle + \langle v, v' \rangle + i(\langle
 v, u' \rangle - \langle u, v' \rangle)$, which is linear in the first

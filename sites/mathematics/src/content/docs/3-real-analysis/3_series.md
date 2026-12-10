@@ -179,7 +179,7 @@ converges iff $1 - p \lt 0$ I.e., $p > 1$.
 $L \in \mathbb{R}$ (or $\pm\infty$), there exists a rearrangement
 $\sigma : \mathbb{N} \to \mathbb{N}$ such That $\sum_{n=1}^{\infty} a_{\sigma(n)} = L$.
 
-_Proof (outline)._ Let $P = \{n : a_n > 0\}$ and $N = \{n : a_n \lt 0\}$. Since $\sum a_n$ converges
+_Proof (outline)._ Let $P = {n : a_n > 0}$ and $N = {n : a_n \lt 0}$. Since $\sum a_n$ converges
 Conditionally, both $\sum_{n \in P} a_n = +\infty$ and $\sum_{n \in N} a_n = -\infty$.
 
 To achieve sum $L \in \mathbb{R}$: take positive terms in order until the partial sum exceeds $L$

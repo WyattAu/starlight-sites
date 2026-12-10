@@ -139,7 +139,7 @@ by definition.
 
 **1.** Nonempty, proper, downward closed, and without a greatest element:
 the four clauses together rule out $\emptyset$, all of $\mathbb{Q}$,
-and any set that would fake a bound from above. **2.** The cut $q^* = \{r : r < q\}$; because each rational law translates into an identity between the corresponding cuts, the copy is faithful. **3.** Any nonempty family of cuts with an upper bound has a supremum, given by the union of its members. **4.** Dedekind's move turned the supremum into a set operation: uniting downward-closed proper sets that lack a greatest member yields another such set, so completeness becomes closure under unions. **5.** The tempting reading is that the reals' completeness was inherited from $\mathbb{Q}$, and that is the mistake: the least-upper-bound property of $\mathbb{Q}$ does not exist to be borrowed, and the construction's point is building completeness rather than assuming it. **6.** $1.4 \times 1.4 = 1.96 < 2$, so $1.4 \in \alpha$; $1.5 \times 1.5 = 2.25 > 2$, so $1.5 \notin \alpha$. **7.** The union collapses to $\{r \in \mathbb{Q} : r < 1/2\}$: membership below $1/2$ is downward closed inside any $q^*$ having $q < 1/2$, while density guarantees each rational under $1/2$ appears in one of them. The result is the cut $(1/2)^*$, the real named one half. **8.** $\sigma \supseteq \alpha$ for each $\alpha \in T$ holds by how unions work, not by a check: containing all members is the meaning of the union, so the upper-bound property arrives free with the construction.
+and any set that would fake a bound from above. **2.** The cut $q^* = {r : r < q}$; because each rational law translates into an identity between the corresponding cuts, the copy is faithful. **3.** Any nonempty family of cuts with an upper bound has a supremum, given by the union of its members. **4.** Dedekind's move turned the supremum into a set operation: uniting downward-closed proper sets that lack a greatest member yields another such set, so completeness becomes closure under unions. **5.** The tempting reading is that the reals' completeness was inherited from $\mathbb{Q}$, and that is the mistake: the least-upper-bound property of $\mathbb{Q}$ does not exist to be borrowed, and the construction's point is building completeness rather than assuming it. **6.** $1.4 \times 1.4 = 1.96 < 2$, so $1.4 \in \alpha$; $1.5 \times 1.5 = 2.25 > 2$, so $1.5 \notin \alpha$. **7.** The union collapses to $\{r \in \mathbb{Q} : r < 1/2\}$: membership below $1/2$ is downward closed inside any $q^*$ having $q < 1/2$, while density guarantees each rational under $1/2$ appears in one of them. The result is the cut $(1/2)^*$, the real named one half. **8.** $\sigma \supseteq \alpha$ for each $\alpha \in T$ holds by how unions work, not by a check: containing all members is the meaning of the union, so the upper-bound property arrives free with the construction.
 
 </div></div>
 </details>
@@ -184,7 +184,7 @@ $\beta$), so every element is below a rational bound outside), closed
 downward (smaller sums come from smaller summands), no greatest element
 (increase $s$ by density, keeping $r$ fixed). Commutativity is
 commutativity of rational addition; associativity likewise. Identity:
-$\alpha + 0^* = \{r + 0 : r \in \alpha\} = \alpha$ since every element
+$\alpha + 0^* = {r + 0 : r \in \alpha} = \alpha$ since every element
 of a cut can be increased within it. Inverse: the negative cut is a
 genuine cut, and $r + s = 0$ with $r \in \alpha$, $s \notin \alpha$
 defines exactly the pairing $0^*$ requires; the no-greatest-element
@@ -290,7 +290,7 @@ next stage's raw material.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 1. Nonempty, proper, downward closed, no greatest element.
-2. The cut $\{r : r < q\}$; every rational law holds in its cut, so the embedding is faithful.
+2. The cut ${r : r < q}$; every rational law holds in its cut, so the embedding is faithful.
 3. Every nonempty bounded-above set of cuts has a least upper bound; the supremum is the union of the set.
 4. Dedekind's definition made "least upper bound" mean "the union of the cuts", and unions of downward-closed proper sets are themselves cuts.
 5. The crisis theorem: the diagonal now has a real measure.
@@ -470,7 +470,7 @@ names. $\blacksquare$
 *In words:* assume the list is complete, then walk down the diagonal
 taking, at each row, a digit that row failed to use. The walk
 manufactures a number every row missed, and choosing digits only from
-$\{5, 6\}$ guarantees the miss is genuine rather than a naming
+${5, 6}$ guarantees the miss is genuine rather than a naming
 accident of the two-expansion phenomenon.
 
 **Theorem.** The interval $[0, 1]$ is uncountable; so is
@@ -508,7 +508,7 @@ manufactured points, no listing survives.
 1. Define countable and uncountable.
 2. Which theorem lets an injection plus an injection become a
    bijection?
-3. Why does the diagonal construction choose digits from $\{5, 6\}$?
+3. Why does the diagonal construction choose digits from ${5, 6}$?
 4. Is the set of irrationals countable? Justify in one sentence.
 5. Which is bigger, $\mathbb{Q}$ or $\mathbb{N}$? Justify with a
    theorem.
@@ -523,7 +523,7 @@ manufactured points, no listing survives.
 <div class="wn-spoiler-body">
 1. Countable: in bijection with some $[n]$ or with $\mathbb{N}$; uncountable: not.
 2. Schröder-Bernstein.
-3. To dodge the dual-decimal expansion trap: a digit change outside $\{0, 9\}$ forces a genuinely different number.
+3. To dodge the dual-decimal expansion trap: a digit change outside ${0, 9}$ forces a genuinely different number.
 4. No: if the irrationals in $[0, 1]$ were countable, their union with the countable rationals would count $[0, 1]$, contradicting Cantor.
 5. Equal in size: $\mathbb{Q} \cong \mathbb{N}$ by the injection-and-Schröder-Bernstein argument.
 6. Send $0$ to $0$; send the odd counting numbers to the positives ($1 \mapsto 1$, $3 \mapsto 2$, and so on); send the even positives to the negatives ($2 \mapsto -1$, $4 \mapsto -2$, and so on). Every integer is hit exactly once.
@@ -770,7 +770,7 @@ Sections 4 and 5; 5: Section 6).
 <div class="wn-spoiler-body">
 1. A cut is a nonempty proper downward-closed set of rationals with no greatest element; without no-greatest-element, each boundary would produce two cuts for one number.
 2. Every nonempty bounded-above set of cuts has a least upper bound; the proof constructs the union of the set, which is itself a cut and is the least upper bound.
-3. The diagonal digits are chosen from $\{5, 6\}$, never $0$ or $9$, so the manufactured number differs from every listed number regardless of which of its two expansions is compared.
+3. The diagonal digits are chosen from ${5, 6}$, never $0$ or $9$, so the manufactured number differs from every listed number regardless of which of its two expansions is compared.
 4. Base at the least member; truth on all smaller members gives truth at each member; the discharged debt is Stage B's recursion principle, whose general form is transfinite recursion.
 5. Choice: every family of nonempty sets has a choice function; Zorn: every chain-bounded poset has a maximal element; the proof shows choice (with transfinite machinery) implies Zorn, and Zorn implies well-ordering, which implies choice.
 </div>
@@ -805,7 +805,7 @@ results and require full written arguments.
    3's repeating-means-rational theorem in reverse.)*
 4. Prove: the set of all subsets of $\mathbb{N}$ is uncountable, using
    the bijection between subsets and their characteristic functions
-   into $\{0, 1\}^{\mathbb{N}}$, by a diagonal argument on the
+   into ${0, 1}^{\mathbb{N}}$, by a diagonal argument on the
    functions.
    *(Hint: given any list $f_0, f_1, \ldots$ of functions $\mathbb{N}
    \to \{0, 1\}$, define $g(n) := 1 - f_n(n)$ and check $g$ differs

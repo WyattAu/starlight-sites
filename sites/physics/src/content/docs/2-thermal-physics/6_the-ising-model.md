@@ -33,7 +33,7 @@ description: 'The is the simplest model of a phase transition. On a lattice of s
 ### 6.1 Definition
 
 The **Ising model** is the simplest model of a phase transition. On a lattice of $N$ sites, each
-site $i$ has a spin variable $s_i \in \{+1, -1\}$. The Hamiltonian is
+site $i$ has a spin variable $s_i \in {+1, -1}$. The Hamiltonian is
 
 $$
 H = -J\sum_{\langle i,j\rangle} s_i s_j - h\sum_i s_i
@@ -53,7 +53,7 @@ _Proof (Transfer matrix method)._ Consider a chain of $N$ spins with periodic bo
 ($s_{N+1} = s_1$). The partition function is:
 
 $$
-Z = \sum_{\{s_i\}} \prod_{i=1}^{N} e^{\beta J s_i s_{i+1}}
+Z = \sum_{{s_i}} \prod_{i=1}^{N} e^{\beta J s_i s_{i+1}}
 $$
 
 Define the **transfer matrix** $\mathbf{T}$ with elements

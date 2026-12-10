@@ -846,7 +846,7 @@ Entries, ARP inspection, and dynamic ARP protection (DAI).
 **Distance Vector Routing.** Each router maintains a vector of distances to all destinations.
 Routers exchange vectors with neighbours periodically.
 
-- **Bellman-Ford equation:** $d_x(y) = \min_v \{c(x,v) + d_v(y)\}$ where $c(x,v)$ is the link cost
+- **Bellman-Ford equation:** $d_x(y) = \min_v {c(x,v) + d_v(y)}$ where $c(x,v)$ is the link cost
   to neighbour $v$.
 - **RIP:** Uses hop count (max 15 hops); updates every 30 seconds. Slow convergence; susceptible to
   count-to-infinity.
@@ -952,7 +952,7 @@ D ---6--- E ---3--- F
 **Goal:** Construct the routing table at router A using Dijkstra's algorithm.
 
 **Initialisation.** Set $d(A) = 0$, $d(\mathrm{all}\;others) = \infty$. Unvisited =
-$\{A, B, C, D, E, F\}$.
+${A, B, C, D, E, F}$.
 
 **Visit A** ($d = 0$). Neighbours: B (cost 3), D (cost 4). Update: $d(B) = 3$ Prev$(B) = A$.
 $d(D) = 4$ Prev$(D) = A$.

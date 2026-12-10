@@ -122,7 +122,7 @@ For a subset $A \subseteq X$ of a topological space:
 
 - $\overline{(0, 1)} = [0, 1]$, $\mathrm{int}([0, 1]) = (0, 1)$.
 - $\overline{\mathbb{Q}} = \mathbb{R}$ (the rationals are dense), $\mathrm{int}(\mathbb{Q}) = \varnothing$.
-- $\partial((0, 1]) = \{0, 1\}$.
+- $\partial((0, 1]) = {0, 1}$.
 
 ### 1.8 Subspace and Product Topologies
 
@@ -150,7 +150,7 @@ The usual metric on $\mathbb{R}^n$ induces the standard topology.
 
 ### 1.10 Worked Examples
 
-**Problem 1.** Show that the collection $\mathcal{B} = \{[a, b) : a < b\}$ forms a basis for a
+**Problem 1.** Show that the collection $\mathcal{B} = {[a, b) : a < b}$ forms a basis for a
 topology on $\mathbb{R}$ (the lower-limit topology, or Sorgenfrey line).
 
 *Solution.* Every $x \in \mathbb{R}$ belongs to $[x, x+1) \in \mathcal{B}$. If $x \in [a, b) \cap [c, d)$,
@@ -180,7 +180,7 @@ A set is not directly "open" or "closed" in an absolute sense. A set can be both
 Not every topological space arises from a metric. The cofinite topology on an infinite set is not Hausdorff and cannot be induced by any metric. When working with general topological spaces, do not assume metric-space intuitions (like unique shortest distances) apply.
 
 **Mistake 3: Forgetting that arbitrary unions of open sets are open, but only finite intersections.**
-The topology axioms require that arbitrary unions of open sets remain open, but only finite intersections of open sets are guaranteed to be open. The intersection of infinitely many open sets can be closed, such as $\bigcap_{n=1}^\infty (-1/n, 1/n) = \{0\}$.
+The topology axioms require that arbitrary unions of open sets remain open, but only finite intersections of open sets are guaranteed to be open. The intersection of infinitely many open sets can be closed, such as $\bigcap_{n=1}^\infty (-1/n, 1/n) = {0}$.
 
 **Mistake 4: Confusing the preimage with the image when checking continuity.**
 A function $f: X \to Y$ is continuous if the preimage $f^{-1}(V)$ is open for every open $V \subseteq Y$. It is not required that the image $f(U)$ be open for open $U$. The image of an open set under a continuous function need not be open.
@@ -195,7 +195,7 @@ Homeomorphism preserves topological properties but not geometric ones. A coffee 
    then $f(K)$ is compact.
 3. Show that every closed subset of a compact space is compact.
 4. Find the closure, interior, and boundary of $\mathbb{Q} \subseteq \mathbb{R}$.
-5. Prove that $X$ is Hausdorff iff the diagonal $\Delta = \{(x, x) : x \in X\} \subseteq X \times X$ is closed.
+5. Prove that $X$ is Hausdorff iff the diagonal $\Delta = {(x, x) : x \in X} \subseteq X \times X$ is closed.
 
 ## Cross-References
 

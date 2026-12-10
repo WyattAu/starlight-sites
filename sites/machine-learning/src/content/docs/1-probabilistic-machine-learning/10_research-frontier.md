@@ -121,14 +121,14 @@ one assumption: the data are exchangeable.
 
 **The theorem-level statement.** Given a calibration set of exchangeable pairs
 and any scoring function; however arbitrary, however fitted; define the
-prediction set at level $\alpha$ as $\{y : s(x, y) \leq \hat q_\alpha\}$ where
+prediction set at level $\alpha$ as ${y : s(x, y) \leq \hat q_\alpha}$ where
 $\hat q_\alpha$ is the $1 - \alpha$ quantile of the calibration scores. Then
 $P(y_{\text{new}} \in \text{set}) \geq 1 - \alpha$, *exactly*, for any
 underlying distribution and any fitted scorer.
 
 *Why it works (the exchangeability argument).* Under exchangeability, the rank
 of the new point's score among the calibration-plus-new scores is uniform on
-$\{1, \dots, n+1\}$; the same argument as a permutation test, whose null
+${1, \dots, n+1}$; the same argument as a permutation test, whose null
 distribution is exact by symmetry rather than by asymptotics. No model, no
 asymptotics, no smoothness: the validity is combinatorial.
 

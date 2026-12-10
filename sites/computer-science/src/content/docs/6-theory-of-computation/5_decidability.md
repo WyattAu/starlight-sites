@@ -53,7 +53,7 @@ $\blacksquare$
 
 - $A_{\mathrm{REX}} = \{\langle R, w \rangle : R \mathrm{ is a regex and  w \in L(R)\}}$, convert $R$
   to a DFA, then decide $A_{\mathrm{DFA}}$.
-- $E_{\mathrm{CFG}} = \{\langle G \rangle : L(G) = \emptyset\}$, test all derivations up to length
+- $E_{\mathrm{CFG}} = {\langle G \rangle : L(G) = \emptyset}$, test all derivations up to length
   $2^{|V|}$.
 - $\mathrm{INF_{\mathrm{CFL}}} = \{\langle G \rangle : L(G) \mathrm{ is infinite\}}$, check if any
   variable has a self-embedding derivation.
@@ -108,9 +108,9 @@ Computable, $A$ is decidable. $\blacksquare$
 | Language                       | Description                         | Reduction from   |
 | ------------------------------ | ----------------------------------- | ---------------- |
 | $\mathrm{HALT_{\mathrm{TM}}}$    | $\{M, w : M \mathrm{ halts on  w\}}$ | $A_{\mathrm{TM}}$ |
-| $E_{\mathrm{TM}}$               | $\{M : L(M) = \emptyset\}$          | $A_{\mathrm{TM}}$ |
+| $E_{\mathrm{TM}}$               | ${M : L(M) = \emptyset}$          | $A_{\mathrm{TM}}$ |
 | $\mathrm{REGULAR_{\mathrm{TM}}}$ | $\{M : L(M) \mathrm{ is regular\}}$  | $A_{\mathrm{TM}}$ |
-| $\mathrm{EQ_{\mathrm{TM}}}$      | $\{M_1, M_2 : L(M_1) = L(M_2)\}$    | $E_{\mathrm{TM}}$ |
+| $\mathrm{EQ_{\mathrm{TM}}}$      | ${M_1, M_2 : L(M_1) = L(M_2)}$    | $E_{\mathrm{TM}}$ |
 
 </div>
 

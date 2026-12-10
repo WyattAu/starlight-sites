@@ -66,7 +66,7 @@ Therefore $e^\pi$ is larger.
 
 $\ln(x^2) = 4 \implies 2\ln\lvert x \rvert = 4 \implies \ln\lvert x \rvert = 2 \implies \lvert x \rvert = e^2 \implies x = \pm e^2$.
 
-Correct solution set: $\{e^2, -e^2\}$.
+Correct solution set: ${e^2, -e^2}$.
 
 The student's incorrect equation $(\ln x)^2 = 4$ gives $\ln x = \pm 2$ So $x = e^2$ or $x = e^{-2}$.
 
@@ -182,7 +182,7 @@ consequences for function properties like evenness.]
 
 **Solution:**
 
-**(a)** $f(x) = \ln(x^2)$: we need $x^2 \gt 0$ I.e. $x \neq 0$. Domain: $\mathbb{R} \setminus \{0\}$.
+**(a)** $f(x) = \ln(x^2)$: we need $x^2 \gt 0$ I.e. $x \neq 0$. Domain: $\mathbb{R} \setminus {0}$.
 
 $g(x) = 2\ln x$: we need $x \gt 0$. Domain: $(0, \infty)$.
 

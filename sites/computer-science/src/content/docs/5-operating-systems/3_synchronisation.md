@@ -93,7 +93,7 @@ A **semaphore** is an integer variable $S$ accessed only through two atomic oper
 **Counting semaphore:** $S$ takes any non-negative integer. Controls access to a resource with
 Multiple instances.
 
-**Binary semaphore:** $S \in \{0, 1\}$. Functionally similar to a mutex, but can be signalled by any
+**Binary semaphore:** $S \in {0, 1}$. Functionally similar to a mutex, but can be signalled by any
 Process (not just the owner).
 
 ```c

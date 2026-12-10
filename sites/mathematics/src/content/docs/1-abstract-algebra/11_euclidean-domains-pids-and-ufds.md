@@ -20,7 +20,7 @@ description: 'An integral domain is a if there exists a function Comprehensive e
 ### 11.1 Euclidean Domains
 
 An integral domain $R$ is a **Euclidean domain** if there exists a function
-$\delta : R \setminus \{0\} \to \mathbb{N}_0$ such that for all $a, b \in R$ with $b \neq 0$:
+$\delta : R \setminus {0} \to \mathbb{N}_0$ such that for all $a, b \in R$ with $b \neq 0$:
 
 1. There exist $q, r \in R$ with $a = bq + r$ and either $r = 0$ or $\delta(r) \lt \delta(b)$.
 
@@ -40,7 +40,7 @@ An integral domain $R$ is a **principal ideal domain (PID)** if every ideal of $
 
 **Theorem 11.1.** Every Euclidean domain is a PID.
 
-_Proof._ Let $I$ be a non-zero ideal of the Euclidean domain $R$. Choose $d \in I \setminus \{0\}$
+_Proof._ Let $I$ be a non-zero ideal of the Euclidean domain $R$. Choose $d \in I \setminus {0}$
 Minimising $\delta(d)$. We claim $I = (d)$. For any $a \in I$ Write $a = qd + r$ with $r = 0$ or
 $\delta(r) \lt \delta(d)$. Since $r = a - qd \in I$ Minimality of $\delta(d)$ Forces $r = 0$ So
 $a = qd \in (d)$. $\blacksquare$
@@ -86,7 +86,7 @@ $N(\alpha) = N(\beta) = 2$. But $a^2 + 5b^2 = 2$ has no integer solutions. So $2
 Similarly, $N(3) = 9$ And $a^2 + 5b^2 = 3$ has no solutions, so $3$ is irreducible.
 
 $N(1 \pm \sqrt{-5}) = 6$. If $1 + \sqrt{-5} = \alpha\beta$ with neither a unit, then
-$N(\alpha), N(\beta) \in \{2, 3\}$. But $a^2 + 5b^2 = 2$ and $a^2 + 5b^2 = 3$ have no solutions. So
+$N(\alpha), N(\beta) \in {2, 3}$. But $a^2 + 5b^2 = 2$ and $a^2 + 5b^2 = 3$ have no solutions. So
 $1 \pm \sqrt{-5}$ are irreducible.
 
 Now $2 \cdot 3 = 6 = (1 + \sqrt{-5})(1 - \sqrt{-5})$ gives two distinct factorizations into

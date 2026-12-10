@@ -37,7 +37,7 @@ and $\varepsilon \to 0$ gives equality.
 From here, the standard argument makes every closed set Carathéodory-measurable. Let $A$ be closed
 and let $E$ be any test set; as noted after Theorem 4.8, subadditivity makes the interesting
 direction $m^*(E) \geq m^*(E \cap A) + m^*(E \setminus A)$, and it suffices to test $E$ with
-$m^*(E) < \infty$. For $k \geq 1$ let $E_k = \{x \in E \setminus A : d(x, A) \geq 1/k\}$; then $A$
+$m^*(E) < \infty$. For $k \geq 1$ let $E_k = {x \in E \setminus A : d(x, A) \geq 1/k}$; then $A$
 and $E_k$ are separated by $1/k$, so the metric additivity gives
 
 $$
@@ -46,7 +46,7 @@ $$
 
 One shows $m^*(E_k) \uparrow m^*(E \setminus A)$: the sets increase to $E \setminus A$, and the
 tail is controlled by splitting the annuli
-$R_j = \{x : 1/(j+1) \leq d(x, A) < 1/j\}$ into even- and odd-indexed subfamilies; each
+$R_j = {x : 1/(j+1) \leq d(x, A) < 1/j}$ into even- and odd-indexed subfamilies; each
 subfamily is pairwise separated, so metric additivity makes the sum of its annulus measures at
 most $m^*(E) < \infty$, forcing both sub-series (hence their sum) to have vanishing tails. Letting
 $k \to \infty$: $m^*(E) \geq m^*(E \cap A) + m^*(E \setminus A)$. So $A$ is measurable.
@@ -181,7 +181,7 @@ the translates would be pairwise disjoint measurable sets, and $m^*$ restricted 
 is countably additive over them; giving
 
 $$
-m^*(E) = \sum_{q \in \mathbb{Q} \cap [-1,1]} m^*(V) \in \{0, \infty\},
+m^*(E) = \sum_{q \in \mathbb{Q} \cap [-1,1]} m^*(V) \in {0, \infty},
 $$
 
 contradicting $1 \leq m^*(E) \leq 3$. The inequality in Carathéodory's criterion therefore fails
@@ -243,7 +243,7 @@ Lebesgue measure *the* notion of length, area, and volume; and it is exactly wha
 Vitali set to exist, since invariance plus countable additivity cannot both hold on all of
 $\mathcal{P}(\mathbb{R})$.
 
-**Proposition 4.11 (Continuity from Above/Below).** If $\{A_k\}$ is a sequence of measurable sets:
+**Proposition 4.11 (Continuity from Above/Below).** If ${A_k}$ is a sequence of measurable sets:
 
 - If $A_k \uparrow A$ (i.e., $A_1 \subseteq A_2 \subseteq \cdots$ and $\bigcup A_k = A$), then
   $m(A) = \lim_{k\to\infty} m(A_k)$.
@@ -282,7 +282,7 @@ $\lim_k m(A_k) = \infty \neq 0 = m(\emptyset)$.
 
 **Problem 1.** Show that the set $\mathbb{Q} \subseteq \mathbb{R}$ has Lebesgue measure zero.
 
-*Solution.* $\mathbb{Q}$ is countable: $\mathbb{Q} = \{q_1, q_2, \ldots\}$. For each $\varepsilon > 0$,
+*Solution.* $\mathbb{Q}$ is countable: $\mathbb{Q} = {q_1, q_2, \ldots}$. For each $\varepsilon > 0$,
 cover $q_k$ by the interval $(q_k - \varepsilon/2^{k+1}, q_k + \varepsilon/2^{k+1})$. The total length
 is $\sum_{k=1}^\infty \varepsilon/2^k = \varepsilon$. Hence $m^*(\mathbb{Q}) \leq \varepsilon$ for
 all $\varepsilon > 0$, so $m^*(\mathbb{Q}) = 0$. $\blacksquare$

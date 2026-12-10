@@ -248,7 +248,7 @@ $v$. Finally,
 
 $$
 \chi_T(T) v = (T - \lambda_1 \operatorname{id})\, \chi_{\bar{T}}(T) v
-\in (T - \lambda_1 \operatorname{id})(L) = \{0\},
+\in (T - \lambda_1 \operatorname{id})(L) = {0},
 $$
 
 because $L$ is $T$-invariant with $T|_L = \lambda_1 \operatorname{id}$.
@@ -270,7 +270,7 @@ exactly invertibility (1B, Corollary 4.9). $\blacksquare$
 :::note[Quick check]
 
 1. (E) Compute the characteristic polynomial of $A = \begin{pmatrix} 3 & 0 \\ 0 & 3 \end{pmatrix}$, list its eigenvalues with multiplicities, and exhibit a basis of eigenvectors.
-2. (E) Show that $E_{\lambda_1} \cap E_{\lambda_2} = \{0\}$ whenever $\lambda_1 \neq \lambda_2$, by comparing the two eigenvalue equations on a common vector.
+2. (E) Show that $E_{\lambda_1} \cap E_{\lambda_2} = {0}$ whenever $\lambda_1 \neq \lambda_2$, by comparing the two eigenvalue equations on a common vector.
 3. (M) Prove that similar matrices have the same characteristic polynomial, and conclude that $ST$ and $TS$ share eigenvalues whenever $S$ is invertible.
 4. (M) For the quarter-turn $R = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ over $\mathbb{R}$: compute $\chi_R$, decide whether the diagonalisability criterion 4.3 applies, and find $R$'s eigenvalues over $\mathbb{C}$.
 5. (H) Prove or disprove: every matrix with a repeated eigenvalue is non-diagonalisable. (After the classical diag-versus-shear contrast.)
@@ -339,7 +339,7 @@ nudge (rule 9).
    $S$ is invertible; handle general $S$ by a density or continuity argument,
    or restrict to invertible $S$ as the classical statement assumes.)
 4. (M) Prove that an idempotent endomorphism ($T^2 = T$) is diagonalisable with
-   eigenvalues contained in $\{0, 1\}$. (Route: every $v$ splits as $T v +
+   eigenvalues contained in ${0, 1}$. (Route: every $v$ splits as $T v +
    (v - T v)$ with the first part in $E_1$ and the second in $E_0 = \ker
    T$; the splitting is direct because a vector in both is killed and fixed
    at once.)

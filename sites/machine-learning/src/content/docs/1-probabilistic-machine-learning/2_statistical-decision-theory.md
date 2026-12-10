@@ -222,7 +222,7 @@ using that the law of $T$ has density proportional to $g(t,\theta)\eta(t)$ where
 $\eta(t) = \int_{T = t} h$ is $\theta$-free. The $\theta$-dependence cancels, so
 the conditional law does not involve $\theta$: $T$ is sufficient. (For discrete
 $X$ this is exact; for continuous $X$ the same argument runs with the co-area
-measure on the level set $\{T = t\}$.)
+measure on the level set ${T = t}$.)
 
 ($\Rightarrow$) If $T$ is sufficient, $p_\theta(x) = p_\theta(T(x))\, p(x \mid T(x))$ by the definition of conditional density, which is the
 factorisation with $g = p_\theta(T(x))$ and $h = p(x \mid T(x))$, the latter

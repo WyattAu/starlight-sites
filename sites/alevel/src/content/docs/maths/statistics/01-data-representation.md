@@ -479,12 +479,12 @@ the class.
 
 <details>
 <summary>Problem 1</summary>
-For the dataset $\{3, 5, 7, 2, 8, 4, 6, 5\}$ Find the mean, median, and mode.
+For the dataset ${3, 5, 7, 2, 8, 4, 6, 5}$ Find the mean, median, and mode.
 </details>
 
 <details>
 <summary>Solution 1</summary>
-Ordered: $\{2, 3, 4, 5, 5, 6, 7, 8\}$. $n = 8$.
+Ordered: ${2, 3, 4, 5, 5, 6, 7, 8}$. $n = 8$.
 
 Mean: $\bar{x} = (3+5+7+2+8+4+6+5)/8 = 40/8 = 5$.
 
@@ -499,7 +499,7 @@ Section 1.
 
 <details>
 <summary>Problem 2</summary>
-Find the variance and standard deviation of $\{4, 8, 6, 5, 3, 7, 9, 2\}$ using the computational formula.
+Find the variance and standard deviation of ${4, 8, 6, 5, 3, 7, 9, 2}$ using the computational formula.
 </details>
 
 <details>
@@ -533,14 +533,14 @@ $\sigma_y = \sigma_x/5 = 3 \implies \sigma_x = 15$.
 
 <details>
 <summary>Problem 4</summary>
-For the ordered dataset $\{2, 3, 5, 7, 8, 11, 14, 18, 23\}$ Find $Q_1$, $Q_2$, $Q_3$ And the IQR. Identify any outliers.
+For the ordered dataset ${2, 3, 5, 7, 8, 11, 14, 18, 23}$ Find $Q_1$, $Q_2$, $Q_3$ And the IQR. Identify any outliers.
 </details>
 
 <details>
 <summary>Solution 4</summary>
 $n = 9$ (odd). $Q_2 = 5$ Th value $= 8$.
 
-Lower half: $\{2, 3, 5, 7\}$. $Q_1 = (3+5)/2 = 4$. Upper half: $\{11, 14, 18, 23\}$.
+Lower half: ${2, 3, 5, 7}$. $Q_1 = (3+5)/2 = 4$. Upper half: ${11, 14, 18, 23}$.
 $Q_3 = (14+18)/2 = 16$.
 
 $\mathrm{IQR} = 16 - 4 = 12$.
@@ -632,7 +632,7 @@ $s^2 = 360/9 = 40$.
 
 <details>
 <summary>Problem 9</summary>
-A dataset $\{x_i\}$ has mean 10 and standard deviation 4. A new dataset is formed by adding 5 to each value and then multiplying by 3. Find the new mean and standard deviation.
+A dataset ${x_i}$ has mean 10 and standard deviation 4. A new dataset is formed by adding 5 to each value and then multiplying by 3. Find the new mean and standard deviation.
 </details>
 
 <details>
@@ -661,16 +661,16 @@ Income distributions are right-skewed, a small number of very high earners pull 
 
 <details>
 <summary>Problem 11</summary>
-For the dataset $\{2, 4, 5, 6, 7, 8, 12, 15, 28\}$ Find $Q_1$, $Q_2$, $Q_3$, $\bar{x}$ And $\sigma$. Hence calculate Pearson's first coefficient of skewness and interpret the result.
+For the dataset ${2, 4, 5, 6, 7, 8, 12, 15, 28}$ Find $Q_1$, $Q_2$, $Q_3$, $\bar{x}$ And $\sigma$. Hence calculate Pearson's first coefficient of skewness and interpret the result.
 </details>
 
 <details>
 <summary>Solution 11</summary>
-$n = 9$. Ordered data: $\{2, 4, 5, 6, 7, 8, 12, 15, 28\}$.
+$n = 9$. Ordered data: ${2, 4, 5, 6, 7, 8, 12, 15, 28}$.
 
 $Q_2 = 5$ Th value $= 7$.
 
-Lower half: $\{2, 4, 5, 6\}$. $Q_1 = (4+5)/2 = 4.5$. Upper half: $\{8, 12, 15, 28\}$.
+Lower half: ${2, 4, 5, 6}$. $Q_1 = (4+5)/2 = 4.5$. Upper half: ${8, 12, 15, 28}$.
 $Q_3 = (12+15)/2 = 13.5$.
 
 $\bar{x} = (2+4+5+6+7+8+12+15+28)/9 = 87/9 = 9.67$.
@@ -732,10 +732,10 @@ Compare the distributions of the two classes.
 
 <details>
 <summary>Solution 13</summary>
-Class A: $\{43, 47, 49, 54, 55, 58, 60, 62, 66, 74\}$. $n = 10$.
+Class A: ${43, 47, 49, 54, 55, 58, 60, 62, 66, 74}$. $n = 10$.
 Median $= (55 + 58)/2 = 56.5$. Range $= 74 - 43 = 31$.
 
-Class B: $\{41, 42, 45, 50, 53, 56, 58, 61, 64, 67, 72, 75, 79, 83, 86\}$. $n = 15$. Median $= 8$ Th
+Class B: ${41, 42, 45, 50, 53, 56, 58, 61, 64, 67, 72, 75, 79, 83, 86}$. $n = 15$. Median $= 8$ Th
 Value $= 61$. Range $= 86 - 41 = 45$.
 
 Comparison:
@@ -801,7 +801,7 @@ $\mathrm{IQR} = Q_3 - Q_1 = 40 - 24.67 = 15.33$.
 
 <details>
 <summary>Problem 15</summary>
-The ordered dataset $\{4, 6, 8, 10, 12, 13, 15, 16, 48\}$ has median 12 and MAD = 4. Use the
+The ordered dataset ${4, 6, 8, 10, 12, 13, 15, 16, 48}$ has median 12 and MAD = 4. Use the
 modified z-score method to determine whether the value 48 is an outlier.
 </details>
 
@@ -846,7 +846,7 @@ $$
 
 <details>
 <summary>Problem 17</summary>
-For the dataset $\{3, 5, 6, 7, 8, 9, 10, 12, 45\}$ Compute both Pearson's first and second
+For the dataset ${3, 5, 6, 7, 8, 9, 10, 12, 45}$ Compute both Pearson's first and second
 coefficients of skewness. Do they agree on the direction of skewness?
 </details>
 
@@ -854,7 +854,7 @@ coefficients of skewness. Do they agree on the direction of skewness?
 <summary>Solution 17</summary>
 $n = 9$. $Q_2 = 5$ Th value $= 8$.
 
-Lower half: $\{3, 5, 6, 7\}$. $Q_1 = (5+6)/2 = 5.5$. Upper half: $\{9, 10, 12, 45\}$.
+Lower half: ${3, 5, 6, 7}$. $Q_1 = (5+6)/2 = 5.5$. Upper half: ${9, 10, 12, 45}$.
 $Q_3 = (10+12)/2 = 11$.
 
 $\bar{x} = (3+5+6+7+8+9+10+12+45)/9 = 105/9 = 11.67$.

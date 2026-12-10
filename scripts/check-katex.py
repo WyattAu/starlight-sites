@@ -165,22 +165,22 @@ def findings_for(path: Path) -> list[str]:
             out.append(("hard", f"{rel}: \\begin{{{env}}} x{n} vs \\end{{{env}}} x{m}"))
 
     # 4. \left without \right (and vice versa) inside math delimiters --
-    #    REPORT-ONLY until the maths-page repair campaign runs (189-class).
+    #    HARD since 2026-12-10 (repair campaign cleared the backlog).
     for para in re.split(r"\n\s*\n", text):
         segs = re.findall(r"\$[^$]+\$", para)
         for seg in segs:
             nl = len(re.findall(r"\\left(?![a-zA-Z])", seg))
             nr = len(re.findall(r"\\right(?![a-zA-Z])", seg))
             if nl != nr:
-                out.append(("soft", f"{rel}: \\left x{nl} vs \\right x{nr} in: {' '.join(seg.split())[:70]!r}"))
+                out.append(("hard", f"{rel}: \\left x{nl} vs \\right x{nr} in: {' '.join(seg.split())[:70]!r}"))
 
     # 5. escaped-brace math corruption: `\{` used as a grouping brace in
-    #    math after ^/_ -- REPORT-ONLY (same campaign).
+    #    math after ^/_ -- HARD since 2026-12-10 (campaign cleared).
     for para in re.split(r"\n\s*\n", text):
         if para.count("$") % 2 == 1:
             continue
         for m in re.finditer(r"[\^_]\\\{", para):
-            out.append(("soft", f"{rel}: literal-brace grouping after ^/_ : {para[max(0, m.start()-25):m.start()+30]!r}"))
+            out.append(("hard", f"{rel}: literal-brace grouping after ^/_ : {para[max(0, m.start()-25):m.start()+30]!r}"))
             break
     return out
 
@@ -209,7 +209,7 @@ def main() -> int:
     for f in hard:
         print(f)
     print(f"\nscanned {files_scanned} files, hard findings: {len(hard)}, soft (report-only worklist): {len(soft)}")
-    for f in soft[:50]:
+    for f in soft:
         print(f"[soft] {f}")
     return 1 if hard else 0
 

@@ -32,7 +32,7 @@ $$
 (A \cup B)^c = A^c \cap B^c, \quad (A \cap B)^c = A^c \cup B^c
 $$
 
-**Power set:** $\mathcal{P}(A) = \\{B : B \subseteq A\\}$. If $|A| = n$ Then
+**Power set:** $\mathcal{P}(A) = {B : B \subseteq A}$. If $|A| = n$ Then
 $|\mathcal{P}(A)| = 2^n$.
 
 ### 2.2 Relations
@@ -76,7 +76,7 @@ exactly 5 equivalence classes, forming the quotient $\mathbb{Z}/5\mathbb{Z}$.
 
 </details>
 
-**Worked Example.** Let $\preceq$ be divisibility on $A = \\{1, 2, 3, 4, 6, 12\\}$: $a \preceq b$
+**Worked Example.** Let $\preceq$ be divisibility on $A = {1, 2, 3, 4, 6, 12}$: $a \preceq b$
 iff $a \mid b$. Verify this is a partial order and identify the cover relations.
 
 <details>
@@ -174,7 +174,7 @@ $\blacksquare$
 
 _Proof (Diagonal argument)._ Suppose for contradiction that $\mathbb{R}$ is countable. Then
 the Interval $[0, 1)$ can be listed as $r_1, r_2, r_3, \ldots$ where each $r_i$ has a unique decimal
-Expansion $r_i = 0.d_{i1}d_{i2}d_{i3}\ldots$ with each $d_{ij} \in \\{0, 1, \ldots, 9\\}$ (choosing
+Expansion $r_i = 0.d_{i1}d_{i2}d_{i3}\ldots$ with each $d_{ij} \in {0, 1, \ldots, 9}$ (choosing
 the expansion that does not end in all 9s to avoid dual representations).
 
 Define $s = 0.s_1 s_2 s_3 \ldots$ by
@@ -184,7 +184,7 @@ s_i = \begin{cases} 5 & \mathrm{if}\; d_{ii} \neq 5 \\ 6 & \mathrm{if}\; d_{ii} 
 $$
 
 Then $s \in [0, 1)$ and $s$ differs from $r_i$ in the $i$-th decimal place for every $i$ So
-$s \notin \\{r_1, r_2, \ldots\\}$ Contradicting the assumption that the list was complete. Therefore
+$s \notin {r_1, r_2, \ldots}$ Contradicting the assumption that the list was complete. Therefore
 $\mathbb{R}$ is uncountable. $\blacksquare$
 
 ## Intuition

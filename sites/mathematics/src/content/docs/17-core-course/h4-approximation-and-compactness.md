@@ -90,10 +90,10 @@ The trap is assuming the naive reading suffices: the mistake is treating a surfa
    members.
 3. (M) Is a single continuous function, as a one-element family,
    equicontinuous?
-4. (M) Show $\{t^k\}$ is not equicontinuous by computing at which pair
+4. (M) Show ${t^k}$ is not equicontinuous by computing at which pair
    the common $\delta$ fails.
 5. (M) Which Stage G theorem does the failure chain consume?
-6. (H) Prove the family $\{\sin(t + k)\}$ is equicontinuous.
+6. (H) Prove the family ${\sin(t + k)}$ is equicontinuous.
 7. (M) State Lipschitz's relation to equicontinuity.
 8. (H) Show a uniformly convergent family of continuous functions is
    equicontinuous.
@@ -398,12 +398,12 @@ proof-on-polynomials-then-transport strategy.
 **Problems.** The quick checks tested recall. These chain several
 results and require full written arguments.
 
-1. Prove that $\{f_k\}$ with $f_k(t) = \sin(kt)$ is uniformly
+1. Prove that ${f_k}$ with $f_k(t) = \sin(kt)$ is uniformly
    bounded but not equicontinuous at any scale, by showing the
    common-$\delta$ contract fails uniformly in $k$.
    *(Hint: at $x, y$ separated by roughly $\pi/(2k)$, $f_k$ swings
    its full range; one $\delta$ cannot serve all $k$.)*
-2. Prove: the family $\{t^k : k \geq 1\} \cup \{0\}$ on $[0, 1]$,
+2. Prove: the family ${t^k : k \geq 1} \cup {0}$ on $[0, 1]$,
    with the constant zero function adjoined, is compact in the
    sup-norm's sequential sense, and identify where each member of
    the family lives relative to the pointwise limit.

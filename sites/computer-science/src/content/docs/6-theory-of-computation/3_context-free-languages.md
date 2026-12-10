@@ -36,7 +36,7 @@ A **context-free grammar (CFG)** is a 4-tuple $G = (V, \Sigma, R, S)$ where:
 
 A production $A \to \alpha$ means variable $A$ can be replaced by string $\alpha$.
 
-**Example.** CFG for $L = \{a^n b^n : n \geq 0\}$:
+**Example.** CFG for $L = {a^n b^n : n \geq 0}$:
 
 $$
 S \to aSb \mid \varepsilon
@@ -48,13 +48,13 @@ $$
 S \to (S) \mid SS \mid \varepsilon
 $$
 
-**Example.** CFG for $\{w \in \{0,1\}^* : w = w^R\}$ (palindromes):
+**Example.** CFG for ${w \in {0,1}^* : w = w^R}$ (palindromes):
 
 $$
 S \to 0S0 \mid 1S1 \mid 0 \mid 1 \mid \varepsilon
 $$
 
-**Example.** CFG for $L = \{a^i b^j c^k : i = j + k\}$:
+**Example.** CFG for $L = {a^i b^j c^k : i = j + k}$:
 
 $$
 S \to aSb \mid T, \quad T \to aTc \mid \varepsilon
@@ -73,7 +73,7 @@ $$
 The first two rules add a matched pair (in either order); the third concatenates two balanced
 Strings; the fourth handles the empty string.
 
-**Example.** CFG for the language of all strings over $\{a, b\}$ that are **not** palindromes:
+**Example.** CFG for the language of all strings over ${a, b}$ that are **not** palindromes:
 
 $$
 S \to aAb \mid bAa \mid aSa \mid bSb \mid a \mid b, \quad A \to aAa \mid aAb \mid bAa \mid bAb \mid a \mid b
@@ -214,7 +214,7 @@ A **pushdown automaton (PDA)** is a 6-tuple $M = (Q, \Sigma, \Gamma, \delta, q_0
 - $Q$ is a finite set of states.
 - $\Sigma$ is the input alphabet.
 - $\Gamma$ is the stack alphabet.
-- $\delta : Q \times (\Sigma \cup \{\varepsilon\}) \times (\Gamma \cup \{\varepsilon\}) \to \mathcal{P}(Q \times (\Gamma \cup \{\varepsilon\}))$
+- $\delta : Q \times (\Sigma \cup {\varepsilon}) \times (\Gamma \cup {\varepsilon}) \to \mathcal{P}(Q \times (\Gamma \cup {\varepsilon}))$
   is the transition function.
 - $q_0 \in Q$ is the start state.
 - $F \subseteq Q$ is the set of accepting states.
@@ -222,7 +222,7 @@ A **pushdown automaton (PDA)** is a 6-tuple $M = (Q, \Sigma, \Gamma, \delta, q_0
 A PDA can read input, push symbols onto the stack, pop symbols from the stack, and make
 $\varepsilon$-moves (without consuming input or changing the stack).
 
-**Example.** PDA for $L = \{a^n b^n : n \geq 0\}$:
+**Example.** PDA for $L = {a^n b^n : n \geq 0}$:
 
 1. Push a marker $\text{\$}$ onto the stack.
 2. For each `a`Push `X` onto the stack.
@@ -232,9 +232,9 @@ $\varepsilon$-moves (without consuming input or changing the stack).
 Formally: states $q_0$ (start), $q_1$ (pushing), $q_2$ (popping), $q_3$ (accept).
 
 <details>
-<summary>Worked Example: PDA for palindromes $\{ww^R : w \in \{0,1\}^*\}$</summary>
+<summary>Worked Example: PDA for palindromes ${ww^R : w \in {0,1}^*}$</summary>
 
-Design a PDA for $L = \{ww^R : w \in \{0,1\}^*\}$.
+Design a PDA for $L = {ww^R : w \in {0,1}^*}$.
 
 **Idea:** Push the first half of the input onto the stack. Nondeterministically guess when the
 Middle is reached, then pop and compare with the remaining input.
@@ -254,7 +254,7 @@ Middle is reached, then pop and compare with the remaining input.
 - $(q_1, \varepsilon, \varepsilon) \to (q_2, \varepsilon)$, accept if stack empty and input
   consumed.
 
-**Accept:** $\{q_2\}$.
+**Accept:** ${q_2}$.
 
 _Correctness._ If $w = uu^R$ The PDA pushes $u$ Guesses the midpoint, then pops and matches $u^R$. If
 $w \neq uu^R$ No sequence of guesses leads to acceptance. $\blacksquare$
@@ -279,7 +279,7 @@ productions simulate the PDA's transitions. $\blacksquare$
 a PDA $M$ with $L(M) = L(G)$.
 
 _Proof._ Construct
-$M = (\{q_0, q_1, q_2\}, \Sigma, V \cup \Sigma \cup \{\$\}, \delta, q_0, \{q_2\})$:
+$M = ({q_0, q_1, q_2}, \Sigma, V \cup \Sigma \cup {\$\}, \delta, q_0, \{q_2\})$:
 
 1. $(q_0, \varepsilon, \varepsilon) \to (q_1, S\$)$. Push the start variable and bottom marker.
 2. For each $A \to \alpha \in R$: $(q_1, \varepsilon, A) \to (q_1, \alpha)$. Replace a variable
@@ -305,7 +305,7 @@ of length at most $2^{h-1}$. Set $p = 2^k$. For $|w| \geq p$ The parse tree has 
 some path repeats a variable. The substring generated between the two occurrences can be pumped.
 $\blacksquare$
 
-**Example.** $L = \{a^n b^n c^n : n \geq 0\}$ is not context-free.
+**Example.** $L = {a^n b^n c^n : n \geq 0}$ is not context-free.
 
 _Proof._ Assume pumping length $p$. Let $w = a^p b^p c^p$. Since $|vxy| \leq p$ The substring $vxy$
 cannot span all three letter types. Case analysis:
@@ -317,7 +317,7 @@ cannot span all three letter types. Case analysis:
 
 In all cases, $uv^2xy^2z \notin L$. $\blacksquare$
 
-**Example.** $L = \{a^i b^j c^k : i \lt j \lt k\}$ is not context-free.
+**Example.** $L = {a^i b^j c^k : i \lt j \lt k}$ is not context-free.
 
 _Proof._ Assume pumping length $p$. Let $w = a^p b^{p+1} c^{p+2}$. Since $|vxy| \leq p$:
 
@@ -331,7 +331,7 @@ _Proof._ Assume pumping length $p$. Let $w = a^p b^{p+1} c^{p+2}$. Since $|vxy| 
 In all cases, $uv^2xy^2z \notin L$. $\blacksquare$
 
 <details>
-<summary>Worked Example: $\{a^n b^n a^n : n \geq 0\}$ is not context-free</summary>
+<summary>Worked Example: ${a^n b^n a^n : n \geq 0}$ is not context-free</summary>
 
 _Proof._ Assume pumping length $p$. Let $w = a^p b^p a^p$. Since $|vxy| \leq p$ The substring $vxy$
 cannot span all three blocks. Case analysis:
@@ -362,7 +362,7 @@ variables that can derive the substring $w_i w_{i+1} \cdots w_j$.
 1. **Base case** ($j = 1$): $T[i, i] = \{A : A \to w_i \mathrm{ is a rule in  G\}$.
 2. **Recursive case** ($j \gt 1$): For each split $k$ with $i \leq k \lt j$:
    $$
-   T[i, j] \mathrel{{:}{=}} T[i, j] \cup \{A : A \to BC \in R, B \in T[i, k], C \in T[k+1, j]\}
+   T[i, j] \mathrel{{:}{=}} T[i, j] \cup {A : A \to BC \in R, B \in T[i, k], C \in T[k+1, j]}
    $$
 3. **Answer:** $w \in L(G)$ iff $S \in T[1, n]$.
 
@@ -384,15 +384,15 @@ String: $w = ba$.
 
 **Length 1:**
 
-- $T[1,1]$: $w_1 = b$ So $T[1,1] = \{B\}$ (since $B \to b$).
-- $T[2,2]$: $w_2 = a$ So $T[2,2] = \{A, C\}$ (since $A \to a$ and $C \to a$).
+- $T[1,1]$: $w_1 = b$ So $T[1,1] = {B}$ (since $B \to b$).
+- $T[2,2]$: $w_2 = a$ So $T[2,2] = {A, C}$ (since $A \to a$ and $C \to a$).
 
 **Length 2:**
 
 - $T[1,2]$: split at $k = 1$. Check all pairs $(X \in T[1,1], Y \in T[2,2])$:
 - $X = B, Y = A$: $S \to BA$? No. $B \to BA$? No. $A \to BA$? No. $C \to BA$? No.
 - $X = B, Y = C$: $S \to BC$? Yes, add $S$.
-- $X = B, Y = A$: already checked. So $T[1,2] = \{S\}$.
+- $X = B, Y = A$: already checked. So $T[1,2] = {S}$.
 
 Since $S \in T[1,2]$ The string $ba$ is **in** $L(G)$. The parse tree is $S \to BC$ Where $B \to b$
 and $C \to a$.
@@ -410,11 +410,11 @@ and $C \to a$.
 
 2. **Applying the CFL pumping lemma incorrectly.** The pumping lemma for CFLs states that any sufficiently long string can be decomposed as $uvxyz$ where $v$ and $y$ are not both empty, $|vxy| \leq p$, and $uv^ixy^iz \in L$ for all $i \geq 0$. Students often forget the constraint $|vxy| \leq p$, which limits which substrings can be pumped.
 
-3. **Assuming CFLs are closed under intersection.** Context-free languages are not closed under intersection. The classic counterexample is $\{a^n b^n c^m\} \cap \{a^m b^n c^n\} = \{a^n b^n c^n\}$, which is not context-free. This is a key difference from regular languages, which are closed under intersection.
+3. **Assuming CFLs are closed under intersection.** Context-free languages are not closed under intersection. The classic counterexample is ${a^n b^n c^m} \cap {a^m b^n c^n} = {a^n b^n c^n}$, which is not context-free. This is a key difference from regular languages, which are closed under intersection.
 
 4. **Treating ambiguity as a mere inconvenience.** An ambiguous grammar can generate the same string via two different parse trees, leading to different interpretations. This is not just a cosmetic problem, it means the grammar does not uniquely determine the structure of inputs, which causes real issues in parsers and compilers.
 
-5. **Forgetting that CFLs cannot express "matching" across three or more positions.** A CFL can match pairs (e.g., $\{a^n b^n\}$) but not triples (e.g., $\{a^n b^n c^n\}$). This limitation arises because pushdown automata have only one stack, which can track one counter but not two independent counters simultaneously.
+5. **Forgetting that CFLs cannot express "matching" across three or more positions.** A CFL can match pairs (e.g., ${a^n b^n}$) but not triples (e.g., ${a^n b^n c^n}$). This limitation arises because pushdown automata have only one stack, which can track one counter but not two independent counters simultaneously.
 
 ## Related in this track
 

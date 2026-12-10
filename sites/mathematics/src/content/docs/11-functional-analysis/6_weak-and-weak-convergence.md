@@ -19,7 +19,7 @@ description: "A sequence in a normed space to (written Comprehensive educational
 
 ### 6.1 Weak Convergence
 
-A sequence $\{x_n\}$ in a normed space $X$ **converges weakly** to $x$ (written
+A sequence ${x_n}$ in a normed space $X$ **converges weakly** to $x$ (written
 $x_n \rightharpoonup x$) if $\varphi(x_n) \to \varphi(x)$ for every $\varphi \in X^*$.
 
 **Proposition 6.1.** If $x_n \to x$ in norm, then $x_n \rightharpoonup x$ (strong convergence
@@ -33,7 +33,7 @@ $\langle x_n, y\rangle \to \langle x, y\rangle$ for every $y \in H$.
 
 ### 6.2 Weak\* Convergence
 
-A sequence $\{\varphi_n\} \subseteq X^*$ **converges weak\*** to $\varphi$ (written
+A sequence ${\varphi_n} \subseteq X^*$ **converges weak\*** to $\varphi$ (written
 $\varphi_n \overset{w^*}{\to} \varphi$) if $\varphi_n(x) \to \varphi(x)$ for every $x \in X$.
 
 **Theorem 6.4 (Banach-Alaoglu).** The closed unit ball of $X^*$ is weak\*-compact.
@@ -115,7 +115,7 @@ $x_n \rightharpoonup x$, then $\sup_n \|x_n\| < \infty$.
 
 *Proof.* For each $n$, $\varphi(x_n) \to \varphi(x)$ for every
 $\varphi \in X^*$, so $\sup_n |\varphi(x_n)| < \infty$ for each *fixed*
-$\varphi$. The family $\{x_n\} \subseteq X \subseteq X^{**}$ is therefore
+$\varphi$. The family ${x_n} \subseteq X \subseteq X^{**}$ is therefore
 pointwise bounded as a family of functionals on $X^*$, and
 [the uniform boundedness principle](/11-functional-analysis/4_the-fundamental-theorems/): page 4's Theorem 4.11, with $X^*$ in the role of the complete space – gives
 $\sup_n \|x_n\| = \sup_n \|(x_n)^{**}\| < \infty$. $\blacksquare$
@@ -150,7 +150,7 @@ $1$ while the weak limit has norm $0$.
 **Lemma 6.9 (Mazur).** If $x_n \rightharpoonup x$, then some sequence of convex
 combinations of the $x_n$ converges to $x$ in norm.
 
-*Proof.* For each $N$, let $C_N = \overline{\operatorname{conv}}\{x_m : m \geq N\}$: closed, convex, non-empty. *Claim:* $x \in C_N$ for every $N$.
+*Proof.* For each $N$, let $C_N = \overline{\operatorname{conv}}{x_m : m \geq N}$: closed, convex, non-empty. *Claim:* $x \in C_N$ for every $N$.
 
 Suppose not: $x \notin C_N$ for some $N$. Since $C_N$ is closed, convex and $x$
 is a positive distance outside it, the geometric form of Hahn–Banach; the
@@ -168,7 +168,7 @@ $\operatorname{Re}\varphi(y) > c$ too. That contradicts
 $\operatorname{Re}\varphi(y) \leq c$ on $C_N$. So $x \in C_N$ for every $N$.
 
 Now choose $y_N \in C_N$ with $\|y_N - x\| < 1/N$. Each $y_N$ is a convex
-combination of $\{x_m : m \geq N\}$; finitely many of them, with non-negative
+combination of ${x_m : m \geq N}$; finitely many of them, with non-negative
 coefficients summing to one; and $y_N \to x$ in norm. $\blacksquare$
 
 **Corollary 6.10 (norm-closed convex implies weakly closed).** A convex subset
@@ -218,7 +218,7 @@ supported sequences.
 **Theorem 6.4 (Banach–Alaoglu).** The closed unit ball of $X^*$ is weak*
 compact.
 
-*Proof structure.* Map $\varphi \in \{ \varphi : \|\varphi\| \leq 1\}$ to the
+*Proof structure.* Map $\varphi \in { \varphi : \|\varphi\| \leq 1}$ to the
 tuple $\big(\varphi(x)\big)_{x \in X}$ in the product
 $\prod_{x \in X} \bar D_x$, where $\bar D_x = \{z \in \mathbb{C} : |z| \leq \|x\|\}$ is a closed disc. Each disc is compact; Tychonoff makes the product
 compact; and the unit ball's image is closed in the product topology because

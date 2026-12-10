@@ -254,7 +254,7 @@ choose $k$ vertices (the cover), verification gadgets that check every edge is c
 Connecting gadgets that string the selections together into a single cycle. The construction is
 Polynomial. $\blacksquare$
 
-**Subset Sum.** Given integers $S = \{s_1, \ldots, s_n\}$ and target $T$ Is there a subset summing To
+**Subset Sum.** Given integers $S = {s_1, \ldots, s_n}$ and target $T$ Is there a subset summing To
 $T$?
 
 **Theorem 6.5d.** 3-SAT $\leq_p$ Subset Sum.
@@ -271,7 +271,7 @@ is `1` iff $x_i$ (resp. $\bar{x}_i$) appears in $C_j$. The target $T$ has `1` in
 Choosing $v_i$ or $\bar{v}_i$ contributes to satisfying the clauses that contain That literal.
 $\blacksquare$
 
-**Partition.** Given integers $S = \{s_1, \ldots, s_n\}$ Can $S$ be partitioned into two subsets of
+**Partition.** Given integers $S = {s_1, \ldots, s_n}$ Can $S$ be partitioned into two subsets of
 Equal sum?
 
 **Reduction chain:**
@@ -349,7 +349,7 @@ Reduces to it. Key PSPACE-complete problems:
 
 - **TQBF (True Quantified Boolean Formula):** Given a fully quantified Boolean formula
   $\phi = Q_1 x_1 Q_2 x_2 \cdots Q_n x_n \, \psi(x_1, \ldots, x_n)$ where
-  $Q_i \in \{\forall, \exists\}$ and $\psi$ is a CNF formula, is $\phi$ true?
+  $Q_i \in {\forall, \exists}$ and $\psi$ is a CNF formula, is $\phi$ true?
 
 **Theorem 6.9.** TQBF is PSPACE-complete.
 
@@ -394,7 +394,7 @@ Quantifiers.
 Computable relations $R$ and polynomials $p$ such that:
 
 $$
-L = \{x : \exists y_1 \forall y_2 \exists y_3 \cdots Q_k y_k \, R(x, y_1, \ldots, y_k)\}
+L = {x : \exists y_1 \forall y_2 \exists y_3 \cdots Q_k y_k \, R(x, y_1, \ldots, y_k)}
 $$
 
 Where each $|y_i| \leq p(|x|)$ and the quantifiers alternate, starting with $\exists$.
@@ -552,10 +552,10 @@ bound, at a multiplicative cost of $O(k)$ in running time.
 
 **Proof.** Let $L \in \mathrm{BPP}$. Amplify the machine to error $\leq 2^{-2n}$ by running it
 $O(n)$ times. For each input $x$ of length $n$, the machine uses $m(n)$ random bits. Call a
-random string $r \in \{0,1\}^{m(n)}$ **bad** if it causes a wrong answer on some input $x$ of
+random string $r \in {0,1}^{m(n)}$ **bad** if it causes a wrong answer on some input $x$ of
 length $n$. By the union bound, the number of bad strings is $\leq 2^n \cdot 2^{-2n} \cdot
 2^{m(n)} = 2^{m(n) - n}$. So if $m(n) \geq n + 2$, the bad strings are at most a $2^{-2}$
-fraction of $\{0,1\}^{m(n)}$; most strings are good. Fix a good $r^*$: the deterministic
+fraction of ${0,1}^{m(n)}$; most strings are good. Fix a good $r^*$: the deterministic
 machine that runs the randomised machine with $r^*$ hardwired is correct on *every* input of
 length $n$. The circuit family hardwires $r^*$ for each length. $\blacksquare$
 

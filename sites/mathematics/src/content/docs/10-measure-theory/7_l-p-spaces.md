@@ -70,7 +70,7 @@ Divide both sides by $\|f + g\|_p^{p/q}$. $\blacksquare$
 
 **Theorem 7.3.** $(L^p(\mu), \|\cdot\|_p)$ is a Banach space for every $1 \leq p \leq \infty$.
 
-_Proof sketch._ Let $\{f_n\}$ be a Cauchy sequence in $L^p$. Extract a subsequence $f_{n_k}$ with
+_Proof sketch._ Let ${f_n}$ be a Cauchy sequence in $L^p$. Extract a subsequence $f_{n_k}$ with
 $\|f_{n_{k+1}} - f_{n_k}\|_p < 2^{-k}$. Define
 $g = |f_{n_1}| + \sum_{k=1}^{\infty} |f_{n_{k+1}} - f_{n_k}|$. By the triangle inequality,
 $\|g\|_p \leq \|f_{n_1}\|_p + 1$. So $g \in L^p$, hence $g < \infty$ a.e., meaning $f_{n_k}$
@@ -162,7 +162,7 @@ $L^p$ spaces are complete (Banach spaces) for all $1 \leq p \leq \infty$, but th
 **Definition.** The **weak $L^p$ space** $L^{p,\infty}(\mu)$ consists of measurable functions for which
 
 $$
-[f]_{p,\infty} = \sup_{t > 0} t\, \mu(\{x : |f(x)| > t\})^{1/p} < \infty
+[f]_{p,\infty} = \sup_{t > 0} t\, \mu({x : |f(x)| > t})^{1/p} < \infty
 $$
 
 Weak $L^p$ spaces are larger than $L^p$: $L^p \subseteq L^{p,\infty}$ with $\|f\|_{p,\infty} \leq \|f\|_p$.
@@ -196,7 +196,7 @@ $L^p$ spaces formalise the idea of "how big" a function is by integrating its $p
 <details>
 <summary>Solution</summary>
 
-Let $M = \|f\|_\infty$. For any $\varepsilon > 0$, the set $A = \{x : |f(x)| > M - \varepsilon\}$ has $\mu(A) > 0$. Then:
+Let $M = \|f\|_\infty$. For any $\varepsilon > 0$, the set $A = {x : |f(x)| > M - \varepsilon}$ has $\mu(A) > 0$. Then:
 
 $$
 \|f\|_p \geq \left(\int_A (M - \varepsilon)^p d\mu\right)^{1/p} = (M - \varepsilon)\,\mu(A)^{1/p}

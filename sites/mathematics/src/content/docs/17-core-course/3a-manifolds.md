@@ -253,7 +253,7 @@ and the identity map is a chart. $\blacksquare$
 **Example (a non-manifold: the line with two origins).** Let $M = (\mathbb{R}
 \setminus \{0\}) \cup \{p, q\}$, where $p \neq q$ are two extra points, and
 declare the following collection $\mathcal{B}$ of subsets to be a base: all
-sets $N(t, \varepsilon) = (t - \varepsilon, t + \varepsilon) \setminus \{0\}$
+sets $N(t, \varepsilon) = (t - \varepsilon, t + \varepsilon) \setminus {0}$
 for $t \neq 0$; the sets $P(\varepsilon) = \{p\} \cup \big((-\varepsilon, 0)
 \cup (0, \varepsilon)\big)$; and the sets $Q(\varepsilon)$ defined likewise
 with $q$. (Base check: pairwise intersections of members are unions of
@@ -411,7 +411,7 @@ contains $\mathcal{A}$), so $\mathcal{A}_1 \subseteq
 take $\varphi \in \operatorname{Max}(\mathcal{A})$ and any
 $\theta \in \mathcal{A}_1$: both are compatible with every chart of
 $\mathcal{A}$, so Proposition 3.1 (common atlas $\mathcal{A}$) makes them
-compatible with each other. Hence $\mathcal{A}_1 \cup \{\varphi\}$ is a
+compatible with each other. Hence $\mathcal{A}_1 \cup {\varphi}$ is a
 smooth atlas, and maximality of $\mathcal{A}_1$ forces $\varphi \in
 \mathcal{A}_1$. So $\operatorname{Max}(\mathcal{A}) \subseteq
 \mathcal{A}_1$, and the two are equal. $\blacksquare$
@@ -460,12 +460,12 @@ topology of [Level 2, Section 4](/17-core-course/2a-topology/). Let $N =
 **stereographic projections**
 
 $$
-\varphi_N: S^n \setminus \{N\} \to \mathbb{R}^n, \qquad
+\varphi_N: S^n \setminus {N} \to \mathbb{R}^n, \qquad
 \varphi_N(u) = \frac{(u_1, \dots, u_n)}{1 - u_{n+1}},
 $$
 
 $$
-\varphi_S: S^n \setminus \{S\} \to \mathbb{R}^n, \qquad
+\varphi_S: S^n \setminus {S} \to \mathbb{R}^n, \qquad
 \varphi_S(u) = \frac{(u_1, \dots, u_n)}{1 + u_{n+1}}.
 $$
 
@@ -479,7 +479,7 @@ $$
 1}\right),
 $$
 
-and the verification is pure algebra. For $u \in S^n \setminus \{N\}$ put
+and the verification is pure algebra. For $u \in S^n \setminus {N}$ put
 $y = \varphi_N(u) = u'/(1 - u_{n+1})$ with $u' = (u_1, \dots, u_n)$. On the
 sphere $\|u'\|^2 = 1 - u_{n+1}^2 = (1 - u_{n+1})(1 + u_{n+1})$, so
 
@@ -498,7 +498,7 @@ directions are continuous (Corollary 1.3: rational functions, with
 denominators bounded away from $0$), and continuous mutual inverses are
 homeomorphisms. *$S^n$ is a topological manifold:* it is Hausdorff and
 second countable as a subspace of $\mathbb{R}^{n+1}$ (Proposition 2.1), and
-the two chart domains $S^n \setminus \{N\}$, $S^n \setminus \{S\}$ cover it.
+the two chart domains $S^n \setminus {N}$, $S^n \setminus {S}$ cover it.
 *It is a smooth manifold:* the transition map
 
 $$
@@ -507,7 +507,7 @@ $$
 $$
 
 (using $1 + u_{n+1} = 2\|y\|^2/(\|y\|^2 + 1)$ for $u = \psi_N(y)$) is smooth
-on $\mathbb{R}^n \setminus \{0\}$, which is exactly
+on $\mathbb{R}^n \setminus {0}$, which is exactly
 $\varphi_N(U_N \cap U_S)$, and it is its own inverse, so the inverse
 transition is the same smooth map. The atlas
 $\{(\,S^n \setminus \{N\}, \varphi_N),\, (S^n \setminus \{S\},
@@ -523,7 +523,7 @@ dimension $m + n$, with product charts $(U \times V, \varphi \times \psi)$.
 y')$, one coordinate differs, say $x \neq x'$, and disjoint neighbourhoods
 $U \ni x$, $U' \ni x'$ separate the points as boxes $U \times N$,
 $U' \times N$. Second countable: if $\mathcal{B}_M, \mathcal{B}_N$ are
-countable bases, the boxes $\{B \times C\}$ over them are countable and base
+countable bases, the boxes ${B \times C}$ over them are countable and base
 the product (Level 2, Section 4: product opens are unions of boxes, and each
 box's factors are unions of base members).
 *Charts.* For charts $(U, \varphi)$ of $M$ and $(V, \psi)$ of $N$, the
@@ -558,7 +558,7 @@ $\blacksquare$
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $\psi_N(y) = (2y/(\|y\|^2+1),\ (\|y\|^2-1)/(\|y\|^2+1))$. **2.** $y \mapsto y/\|y\|^2$ on $\mathbb{R}^n \setminus \{0\}$. **3.** It is a subspace of $\mathbb{R}^{n+1}$ (Proposition 2.1). **4.** Product charts form a smooth atlas (Theorem 4.1); dimension $m + n$. **5.** No trigonometry: only rational functions and algebra.
+**1.** $\psi_N(y) = (2y/(\|y\|^2+1),\ (\|y\|^2-1)/(\|y\|^2+1))$. **2.** $y \mapsto y/\|y\|^2$ on $\mathbb{R}^n \setminus {0}$. **3.** It is a subspace of $\mathbb{R}^{n+1}$ (Proposition 2.1). **4.** Product charts form a smooth atlas (Theorem 4.1); dimension $m + n$. **5.** No trigonometry: only rational functions and algebra.
 
 </div>
 </details>
@@ -720,7 +720,7 @@ rank–nullity make the dimension unforgeable.
    all three chart domains. (§3 – the composition of the two transition
    maps, by the chain rule.)
 6. Show that the atlas $\{\operatorname{id}_{\mathbb{R}}\}$ and the atlas
-   $\{t \mapsto t^3\}$ on $\mathbb{R}$ generate different maximal atlases.
+   ${t \mapsto t^3}$ on $\mathbb{R}$ generate different maximal atlases.
    (§3 – the transition between the two charts is $t \mapsto t^3$ with
    inverse $t \mapsto t^{1/3}$, not differentiable at $0$; Proposition 3.1
    does not force compatibility because... check: does it? Apply the
@@ -735,7 +735,7 @@ full written arguments; hints are included where the jump is large.
 8. Prove that every chart is a diffeomorphism onto its open image, viewed as
    an open submanifold of $\mathbb{R}^n$. (Its chart representation is the
    identity; Propositions 2.2 and 5.3 finish.)
-9. Prove that $\gamma: (0, 2\pi) \to S^1 \setminus \{(1, 0)\}$,
+9. Prove that $\gamma: (0, 2\pi) \to S^1 \setminus {(1, 0)}$,
    $\gamma(t) = (\cos t, \sin t)$, is a diffeomorphism onto its image.
    (Bijective by trigonometry; smooth by Proposition 4.2; the inverse has
    nonzero derivative, so the inverse function theorem smooths it.)

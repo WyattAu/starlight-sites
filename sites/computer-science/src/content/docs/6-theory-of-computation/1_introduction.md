@@ -25,7 +25,7 @@ Design of algorithms, programming languages, compilers, and hardware.
 
 ### 1.2 Alphabets, Strings, and Languages
 
-An **alphabet** $\Sigma$ is a finite, non-empty set of symbols (e.g., $\Sigma = \{0, 1\}$).
+An **alphabet** $\Sigma$ is a finite, non-empty set of symbols (e.g., $\Sigma = {0, 1}$).
 
 A **string** (or word) over $\Sigma$ is a finite sequence of symbols from $\Sigma$. The empty string
 is denoted $\varepsilon$.
@@ -39,14 +39,14 @@ is denoted $\varepsilon$.
 - $\Sigma^n$: Strings of length $n$ over $\Sigma$.
 
 A **language** $L$ over $\Sigma$ is any subset of $\Sigma^*$. The empty language is $\emptyset$
-(distinct from $\{\varepsilon\}$ Which contains one string).
+(distinct from ${\varepsilon}$ Which contains one string).
 
 **Operations on languages:**
 
 - Union: $L_1 \cup L_2 = \{w : w \in L_1 \mathrm{ or}  w \in L_2\}$.
 - Intersection: $L_1 \cap L_2 = \{w : w \in L_1 \mathrm{ and}  w \in L_2\}$.
-- Concatenation: $L_1 \cdot L_2 = \{w_1 w_2 : w_1 \in L_1, w_2 \in L_2\}$.
-- Kleene star: $L^* = \{\varepsilon\} \cup L \cup L^2 \cup \cdots$.
+- Concatenation: $L_1 \cdot L_2 = {w_1 w_2 : w_1 \in L_1, w_2 \in L_2}$.
+- Kleene star: $L^* = {\varepsilon} \cup L \cup L^2 \cup \cdots$.
 - Complement: $\overline{L} = \Sigma^* \setminus L$.
 
 ### 1.3 Examples of Formal Languages
@@ -57,23 +57,23 @@ complexity class.
 **Finite languages** (always regular):
 
 - $L_1 = \{\mathrm{true}, \mathrm{false}\}$, the set of Boolean literals.
-- $L_2 = \{w \in \{0,1\}^* : |w| \leq 3\}$, all binary strings of length at most 3.
+- $L_2 = {w \in {0,1}^* : |w| \leq 3}$, all binary strings of length at most 3.
 
 **Regular languages** (decidable by finite automata):
 
-- $L_3 = \{w \in \{0,1\}^* : w \mathrm{ contains} the substring  101\}$.
-- $L_4 = \{w \in \{0,1\}^* : w \mathrm{ has} an even number of  1\mathrm{s}\}$.
-- $L_5 = \{w \in \{0,1\}^* : w \mathrm{ interpreted} in binary is divisible by  3\}$.
+- $L_3 = {w \in {0,1}^* : w \mathrm{ contains} the substring  101}$.
+- $L_4 = {w \in {0,1}^* : w \mathrm{ has} an even number of  1\mathrm{s}}$.
+- $L_5 = {w \in {0,1}^* : w \mathrm{ interpreted} in binary is divisible by  3}$.
 
 **Context-free but not regular:**
 
-- $L_6 = \{a^n b^n : n \geq 0\}$, matching counts of two symbols.
-- $L_7 = \{w w^R : w \in \{0,1\}^*\}$, even-length palindromes.
-- $L_8 = \{w \in \{a,b,c\}^* : n_a(w) = n_b(w)\}$, equal numbers of `a`s and `b`s.
+- $L_6 = {a^n b^n : n \geq 0}$, matching counts of two symbols.
+- $L_7 = {w w^R : w \in {0,1}^*}$, even-length palindromes.
+- $L_8 = {w \in {a,b,c}^* : n_a(w) = n_b(w)}$, equal numbers of `a`s and `b`s.
 
 **Decidable but not context-free:**
 
-- $L_9 = \{a^n b^n c^n : n \geq 0\}$.
+- $L_9 = {a^n b^n c^n : n \geq 0}$.
 - $L_{10} = \{\langle G \rangle : G \mathrm{ is} a connected undirected graph\}$.
 
 **Undecidable (Turing-recognisable):**
@@ -120,7 +120,7 @@ string. Then $D$ is not in the list, contradiction. This technique reappears in 
 
 ### 1.5 Common Pitfalls
 
-- **Confusing $\emptyset$ and $\{\varepsilon\}$.** The empty language has no strings; $\{\varepsilon\}$ contains one string (the empty string).
+- **Confusing $\emptyset$ and ${\varepsilon}$.** The empty language has no strings; ${\varepsilon}$ contains one string (the empty string).
 - **Assuming every infinite language is non-regular.** $\Sigma^*$ is regular yet infinite.
 - **Confusing recognisability with decidability.** A language can be Turing-recognisable but not decidable (e.g., $A_{\mathrm{TM}}$).
 - **Assuming closure properties carry over.** Regular languages are closed under complement; Turing-recognisable languages are not.

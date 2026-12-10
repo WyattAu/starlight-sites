@@ -166,7 +166,7 @@ circular array.
 
 ### 3.1 Hash Functions
 
-A **hash function** $h: U \to \{0, 1, \ldots, m-1\}$ maps keys from universe $U$ to table indices.
+A **hash function** $h: U \to {0, 1, \ldots, m-1}$ maps keys from universe $U$ to table indices.
 
 **Division method:** $h(k) = k \mod m$. Choose $m$ prime, not near a power of 2.
 
@@ -293,7 +293,7 @@ POSTORDER(x):
 An **AVL tree** is a self-balancing BST where for every node, the heights of left and right subtrees
 differ by at most 1.
 
-**Balance factor:** $\text{bf}(v) = h(v.\text{left}) - h(v.\text{right}) \in \{-1, 0, 1\}$.
+**Balance factor:** $\text{bf}(v) = h(v.\text{left}) - h(v.\text{right}) \in {-1, 0, 1}$.
 
 **Rotations:**
 

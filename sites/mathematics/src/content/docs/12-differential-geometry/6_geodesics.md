@@ -45,7 +45,7 @@ $\dot{\gamma}_v(0) = v$.
 
 **Proposition 6.2.** The exponential map is a local diffeomorphism near the origin: there exists
 $\varepsilon > 0$ such that $\exp_p$ is a diffeomorphism from
-$\{v \in T_p M : \|v\| < \varepsilon\}$ onto an open neighborhood of $p$.
+${v \in T_p M : \|v\| < \varepsilon}$ onto an open neighborhood of $p$.
 
 **Proof.** Compute the differential at the origin: for $w \in T_pM$,
 $d(\exp_p)_0(w) = \left.\frac{d}{ds}\right|_{s=0} \exp_p(sw) = \left.\frac{d}{ds}\right|_{s=0} \gamma_w(s) = \dot{\gamma}_w(0) = w$,
@@ -368,7 +368,7 @@ This theorem connects the calculus of variations to the topology of the loop spa
 
 _Proof sketch._ The index form $I$ is a symmetric bilinear form on the infinite-dimensional space
 of endpoint-vanishing fields. Expand each such field in a basis of Jacobi fields
-$\{J_1, \dots, J_n\}$ along $\gamma$ (via the data $(J_i(0), DJ_i/dt(0))$): for
+${J_1, \dots, J_n}$ along $\gamma$ (via the data $(J_i(0), DJ_i/dt(0))$): for
 $V = \sum_i f_i J_i$ with smooth scalar $f_i$ vanishing at both endpoints, two integrations by
 parts reduce the index form to
 

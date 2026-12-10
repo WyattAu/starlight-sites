@@ -125,7 +125,7 @@ pieces' densities agree on overlaps by the uniqueness below, which is where
 a.e.-uniqueness is consumed. $\blacksquare$
 
 *Step 2: uniqueness.* If $f$ and $g$ both represent $\nu$, then
-$\int_A (f - g)\,d\mu = 0$ for every $A$; taking $A = \{f > g\}$ and $A = \{f < g\}$ in turn forces $f = g$ $\mu$-a.e. $\blacksquare$
+$\int_A (f - g)\,d\mu = 0$ for every $A$; taking $A = {f > g}$ and $A = {f < g}$ in turn forces $f = g$ $\mu$-a.e. $\blacksquare$
 
 *Step 3: $\sigma$-finite $\nu$.* Decompose $\nu$ into finite pieces by the
 $\sigma$-finiteness of $\mu$, apply Step 1 on each piece, and paste; the
@@ -139,7 +139,7 @@ reason the [Radon–Nikodym property](#96-the-radon-nikodym-property-in-banach-s
 below is a *property of the space* rather than a universal truth.
 
 **Proof sketch.** For the finite case, consider the set of functions $g$ with $\int_A g\, d\mu \leq \nu(A)$
-for all $A$. Let $\alpha = \sup\{\int_X g\, d\mu\}$ and choose a maximizing sequence $g_n$. The
+for all $A$. Let $\alpha = \sup{\int_X g\, d\mu}$ and choose a maximizing sequence $g_n$. The
 pointwise supremum $f = \sup_n g_n$ gives the desired derivative. Extend to $\sigma$-finite case
 by partitioning $X$ into sets of finite measure.
 
@@ -168,8 +168,8 @@ $\mathbb{R}$, then $d\nu/dm$ is the Radon-Nikodym derivative. For a probability 
 density $p(x)$, we have $\nu(A) = \int_A p(x)\, dx$, so $d\nu/dm = p$.
 
 **Example 9.2.** The Dirac measure $\delta_0$ is not absolutely continuous with respect to Lebesgue
-measure: $\delta_0 \ll m$ would require $\delta_0(\{0\}) = 1 = \int_{\{0\}} f\, dm = 0$, a
-contradiction. In fact, $\delta_0 \perp m$ (take $A = \{0\}$, then $m(A) = 0$, $\delta_0(A^c) = 0$).
+measure: $\delta_0 \ll m$ would require $\delta_0({0}) = 1 = \int_{{0}} f\, dm = 0$, a
+contradiction. In fact, $\delta_0 \perp m$ (take $A = {0}$, then $m(A) = 0$, $\delta_0(A^c) = 0$).
 
 ### 9.4 Lebesgue Decomposition
 

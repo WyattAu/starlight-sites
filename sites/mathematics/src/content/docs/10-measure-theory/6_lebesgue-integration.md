@@ -20,7 +20,7 @@ description: "For a non-negative measurable simple function with and disjoint, d
 ### 6.1 Integral of Non-Negative Functions
 
 For a non-negative measurable simple function $s = \sum_{i=1}^n a_i \chi_{A_i}$ with $a_i \geq 0$
-and $\{A_i\}$ disjoint, define:
+and ${A_i}$ disjoint, define:
 
 $$
 \int_X s\, d\mu = \sum_{i=1}^n a_i \mu(A_i)
@@ -62,13 +62,13 @@ $af + bg \in L^1(\mu)$ and $\int(af + bg)\, d\mu = a\int f\, d\mu + b\int g\, d\
 **Proposition 6.3 (Markov's Inequality).** If $f \geq 0$ is measurable, then for any $a > 0$:
 
 $$
-\mu(\{x : |f(x)| \geq a\}) \leq \frac{1}{a}\int |f|\, d\mu
+\mu({x : |f(x)| \geq a}) \leq \frac{1}{a}\int |f|\, d\mu
 $$
 
 **Theorem 6.4 (Chebyshev's Inequality).** If $f \in L^2(\mu)$, then for any $a > 0$:
 
 $$
-\mu(\{|f - \int f\, d\mu| \geq a\}) \leq \frac{1}{a^2}\mathrm{Var}(f)
+\mu({|f - \int f\, d\mu| \geq a}) \leq \frac{1}{a^2}\mathrm{Var}(f)
 $$
 
 ### 6.4 Convergence Theorems
@@ -81,7 +81,7 @@ $$
 $$
 
 _Proof sketch._ Let $s$ be a simple function with $s \leq f$. Define
-$E_n = \{x : f_n(x) \geq (1 - \varepsilon)s(x)\}$. Then $E_n \nearrow X$ and
+$E_n = {x : f_n(x) \geq (1 - \varepsilon)s(x)}$. Then $E_n \nearrow X$ and
 $\int f_n\, d\mu \geq (1 - \varepsilon)\int s\, d\mu$ for large $n$. Take $\sup$ over $s$ and let
 $\varepsilon \to 0$. $\blacksquare$
 
@@ -138,7 +138,7 @@ $\blacksquare$
 | MCT (Levi)         | $f_n \nearrow f$ pointwise, $f_n \geq 0$        | $\int f_n \to \int f$                                          | Foundation for all limit theorems   |
 | Fatou's lemma      | $f_n \geq 0$ measurable                         | $\int \liminf f_n \leq \liminf \int f_n$                       | Works without convergence           |
 | DCT                | $f_n \to f$ a.e., $\|f_n\| \leq g \in L^1$       | $\int f_n \to \int f$                                          | Most widely used limit theorem      |
-| Markov's inequality| $f \geq 0$ meas., $a > 0$                       | $\mu(\{f \geq a\}) \leq \frac{1}{a}\int f$                    | Bounds tail probabilities           |
+| Markov's inequality| $f \geq 0$ meas., $a > 0$                       | $\mu({f \geq a}) \leq \frac{1}{a}\int f$                    | Bounds tail probabilities           |
 
 </div>
 
@@ -170,7 +170,7 @@ The key advantage is that the Lebesgue integral can handle functions with wild d
 
 | Integral type        | Definition                                                              | Key property                     |
 | -------------------- | ----------------------------------------------------------------------- | -------------------------------- |
-| Simple function      | $\sum a_i \chi_{A_i}$ with $a_i \geq 0$, $\{A_i\}$ disjoint             | $\int = \sum a_i \mu(A_i)$       |
+| Simple function      | $\sum a_i \chi_{A_i}$ with $a_i \geq 0$, ${A_i}$ disjoint             | $\int = \sum a_i \mu(A_i)$       |
 | Non-negative meas.   | $\sup\{\int s : 0 \leq s \leq f,\ s\text{ simple}\}$                    | MCT applies                      |
 | General measurable   | $\int f = \int f^+ - \int f^-$                                          | $f \in L^1$ iff $\int\|f\| < \infty$ |
 

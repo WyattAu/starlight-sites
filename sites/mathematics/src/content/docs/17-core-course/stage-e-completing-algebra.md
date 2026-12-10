@@ -52,7 +52,7 @@ proportionality test. The prose proofs stand alone.
 **The naive conjecture.** A polynomial *is* its function: the object
 and the rule that evaluates it are the same thing. Stage C built
 $\mathbb{Z}/2$ (Section 5), and it refutes this in a two-element world:
-on $\{[0], [1]\}$, the polynomial $x \times x + x$ evaluates to $[0]$
+on ${[0], [1]}$, the polynomial $x \times x + x$ evaluates to $[0]$
 at both elements ($0 \times 0 + 0 = [0]$ and $1 \times 1 + 1 = [1] +
 [1] = [0]$ in $\mathbb{Z}/2$): the *same function* as the zero
 polynomial. Yet one has degree 2 and the other degree 0: they are

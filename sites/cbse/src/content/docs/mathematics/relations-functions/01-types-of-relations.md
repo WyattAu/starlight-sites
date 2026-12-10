@@ -24,9 +24,9 @@ A relation $R$ from a set $A$ to a set $B$ is a subset of the Cartesian product 
 
 Given sets $A$ and $B$, a relation $R \subseteq A \times B$ is a rule that assigns to each element $a \in A$ zero or more elements $b \in B$.
 
-**Example:** Let $A = \{1, 2, 3\}$ and $B = \{2, 4, 6\}$. The relation "$a$ divides $b$" is:
+**Example:** Let $A = {1, 2, 3}$ and $B = {2, 4, 6}$. The relation "$a$ divides $b$" is:
 $$
-R = \{(1,2), (1,4), (1,6), (2,2), (2,4), (2,6), (3,6)\}
+R = {(1,2), (1,4), (1,6), (2,2), (2,4), (2,6), (3,6)}
 $$
 
 ### Types of Relations on a Set
@@ -52,17 +52,17 @@ $$
 
 A relation that is reflexive, symmetric, and transitive is called an **equivalence relation**. Equivalence relations partition a set into disjoint equivalence classes.
 
-**Equivalence class of $a$:** $[a] = \{x \in A \mid xRa\}$
+**Equivalence class of $a$:** $[a] = {x \in A \mid xRa}$
 
 ### Important Properties
 
-- The identity relation $\{(a,a) \mid a \in A\}$ is reflexive, symmetric, and transitive.
+- The identity relation ${(a,a) \mid a \in A}$ is reflexive, symmetric, and transitive.
 - The empty relation $\emptyset$ is symmetric and transitive, but not reflexive (unless $A = \emptyset$).
 - The universal relation $A \times A$ is reflexive, symmetric, and transitive.
 
 ## Worked Example 1, Checking Properties
 
-**Problem:** Let $A = \{1, 2, 3, 4\}$ and $R = \{(1,1), (2,2), (3,3), (4,4), (1,2), (2,1)\}$. Determine whether $R$ is reflexive, symmetric, and transitive.
+**Problem:** Let $A = {1, 2, 3, 4}$ and $R = {(1,1), (2,2), (3,3), (4,4), (1,2), (2,1)}$. Determine whether $R$ is reflexive, symmetric, and transitive.
 
 **Solution:**
 
@@ -106,9 +106,9 @@ so $3 \mid (a - c)$, giving $aRc$.
 
 **Equivalence classes:**
 
-- $[0] = \{\ldots, -6, -3, 0, 3, 6, \ldots\}$ (multiples of 3)
-- $[1] = \{\ldots, -5, -2, 1, 4, 7, \ldots\}$ (numbers with remainder 1)
-- $[2] = \{\ldots, -4, -1, 2, 5, 8, \ldots\}$ (numbers with remainder 2)
+- $[0] = {\ldots, -6, -3, 0, 3, 6, \ldots}$ (multiples of 3)
+- $[1] = {\ldots, -5, -2, 1, 4, 7, \ldots}$ (numbers with remainder 1)
+- $[2] = {\ldots, -4, -1, 2, 5, 8, \ldots}$ (numbers with remainder 2)
 
 **Answer:** $R$ is an equivalence relation with three equivalence classes.
 
@@ -116,7 +116,7 @@ so $3 \mid (a - c)$, giving $aRc$.
 
 ## Worked Example 3, Relation That Is Not an Equivalence Relation
 
-**Problem:** Let $A = \{1, 2, 3\}$ and $R = \{(1,1), (2,2), (1,3), (3,1)\}$. Determine which properties $R$ satisfies.
+**Problem:** Let $A = {1, 2, 3}$ and $R = {(1,1), (2,2), (1,3), (3,1)}$. Determine which properties $R$ satisfies.
 
 **Solution:**
 
@@ -132,11 +132,11 @@ so $3 \mid (a - c)$, giving $aRc$.
 
 ## Practice Problems
 
-1. Let $A = \{1, 2, 3, 4, 5, 6\}$. Define $R$ by $aRb$ if $a - b$ is even. Prove $R$ is an equivalence relation and find the equivalence classes.
+1. Let $A = {1, 2, 3, 4, 5, 6}$. Define $R$ by $aRb$ if $a - b$ is even. Prove $R$ is an equivalence relation and find the equivalence classes.
 
 2. Let $R$ be the relation on $\mathbb{R}$ defined by $xRy$ if $x \leq y$. Is $R$ reflexive? Symmetric? Transitive? Is it an equivalence relation?
 
-3. Let $A = \{1, 2, 3, 4\}$ and $R = \{(1,2), (2,3), (1,3), (2,2), (3,3)\}$. Is $R$ transitive? Is it reflexive?
+3. Let $A = {1, 2, 3, 4}$ and $R = {(1,2), (2,3), (1,3), (2,2), (3,3)}$. Is $R$ transitive? Is it reflexive?
 
 4. Define $R$ on the set of integers by $aRb$ if $a^2 = b^2$. Show that $R$ is an equivalence relation and find $[2]$.
 
@@ -156,7 +156,7 @@ so $3 \mid (a - c)$, giving $aRc$.
 2. To disprove a property, a single counterexample suffices.
 3. Equivalence relations partition the set; use this to verify your answer by checking that equivalence classes are disjoint and their union is $A$.
 4. The relation "$a$ divides $b$" on $\mathbb{Z}^+$ is reflexive and transitive, but not symmetric (since $2 \mid 4$ but $4 \nmid 2$).
-5. The relation defined by $a^2 = b^2$ on $\mathbb{Z}$ is an equivalence class because $a^2 = b^2$ implies $|a| = |b|$, so $[2] = \{2, -2\}$.
+5. The relation defined by $a^2 = b^2$ on $\mathbb{Z}$ is an equivalence class because $a^2 = b^2$ implies $|a| = |b|$, so $[2] = {2, -2}$.
 
 ## Intuition
 

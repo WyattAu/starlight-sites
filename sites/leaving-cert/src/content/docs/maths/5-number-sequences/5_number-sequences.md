@@ -33,8 +33,8 @@ concepts underpin much of the algebra and calculus in the Leaving Certificate co
 
 | Symbol       | Name             | Description                                                                  |
 | ------------ | ---------------- | ---------------------------------------------------------------------------- |
-| $\mathbb{N}$ | Natural numbers  | $\{1, 2, 3, \ldots\}$ (some definitions include 0)                           |
-| $\mathbb{Z}$ | Integers         | $\{\ldots, -2, -1, 0, 1, 2, \ldots\}$                                        |
+| $\mathbb{N}$ | Natural numbers  | ${1, 2, 3, \ldots}$ (some definitions include 0)                           |
+| $\mathbb{Z}$ | Integers         | ${\ldots, -2, -1, 0, 1, 2, \ldots}$                                        |
 | $\mathbb{Q}$ | Rational numbers | Numbers expressible as $\frac{p}{q}$ where $p, q \in \mathbb{Z}$, $q \neq 0$ |
 | $\mathbb{R}$ | Real numbers     | All rational and irrational numbers                                          |
 | $\mathbb{C}$ | Complex numbers  | Numbers of the form $a + bi$ where $a, b \in \mathbb{R}$                     |
@@ -675,7 +675,7 @@ See the examples integrated throughout the sections above.
 
 1. Find the 15th term of the arithmetic sequence 5, 9, 13, 17, ...
 2. Find the sum of the first 25 terms of 2, 6, 18, 54, ...
-3. A set $A = \{1, 2, 3, 4, 5, 6, 7, 8\}$ and $B = \{2, 4, 6, 8, 10\}$. Find $A \cup B$ and
+3. A set $A = {1, 2, 3, 4, 5, 6, 7, 8}$ and $B = {2, 4, 6, 8, 10}$. Find $A \cup B$ and
    $A \cap B$.
 4. Show that $\frac{22}{7}$ is rational.
 5. The 5th term of an arithmetic sequence is 17 and the 12th term is 38. Find $a$ and $d$.

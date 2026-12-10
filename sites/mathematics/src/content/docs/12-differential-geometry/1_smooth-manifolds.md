@@ -32,7 +32,7 @@ A homeomorphism $\varphi : U \to V \subseteq \mathbb{R}^n$ is called a **coordin
 ### 1.2 Smooth Manifolds and Atlases
 
 A **smooth atlas** on a topological $n$-manifold $M$ is a collection of charts
-$\{(U_\alpha, \varphi_\alpha)\}$ such that:
+${(U_\alpha, \varphi_\alpha)}$ such that:
 
 1. The $U_\alpha$ cover $M$.
 2. For every pair of overlapping charts, the **transition map**
@@ -83,7 +83,7 @@ $\gamma : (-\varepsilon, \varepsilon) \to M$ with $\gamma(0) = p$, where $\gamma
 if they have the same derivative in any chart.
 
 In local coordinates $(x^1, \ldots, x^n)$, a basis for $T_p M$ is given by the partial derivative
-operators $\{\partial/\partial x^i|_p\}$.
+operators ${\partial/\partial x^i|_p}$.
 
 **The differential.** For a smooth map $f : M \to N$, the **pushforward** or **differential**
 $df_p : T_p M \to T_{f(p)} N$ is defined by:
@@ -99,7 +99,7 @@ for $g \in C^\infty(N)$. In coordinates, $df_p$ is represented by the Jacobian m
 The **cotangent space** $T_p^* M$ is the dual vector space to $T_p M$. Elements are called
 **covectors** or **differential 1-forms** at $p$.
 
-In coordinates, the basis dual to $\{\partial/\partial x^i\}$ is $\{dx^i\}$, defined by
+In coordinates, the basis dual to ${\partial/\partial x^i}$ is ${dx^i}$, defined by
 $dx^i(\partial/\partial x^j) = \delta^i_j$.
 
 The **differential** of a function $f \in C^\infty(M)$ at $p$ is the covector:
@@ -138,9 +138,9 @@ In coordinates: $[X, Y]^i = X^j \partial_j Y^i - Y^j \partial_j X^i$.
 **Problem 1.** Show that $S^1$ is a smooth manifold by constructing an atlas with two charts.
 
 _Solution._ Use stereographic projection from the north and south poles. For
-$U_1 = S^1 \setminus \{(0, 1)\}$, $\varphi_1(x, y) = x/(1 - y)$. For
-$U_2 = S^1 \setminus \{(0, -1)\}$, $\varphi_2(x, y) = x/(1 + y)$. The transition map
-$\varphi_2 \circ \varphi_1^{-1}(t) = 1/t$ is smooth on $\mathbb{R} \setminus \{0\}$.
+$U_1 = S^1 \setminus {(0, 1)}$, $\varphi_1(x, y) = x/(1 - y)$. For
+$U_2 = S^1 \setminus {(0, -1)}$, $\varphi_2(x, y) = x/(1 + y)$. The transition map
+$\varphi_2 \circ \varphi_1^{-1}(t) = 1/t$ is smooth on $\mathbb{R} \setminus {0}$.
 $\blacksquare$
 
 **Problem 2.** Show that $T^2 = S^1 \times S^1$ is a smooth manifold.
@@ -158,7 +158,7 @@ A smooth structure on a manifold is the collection of charts that make all trans
 
 **Definition.** A subset $N \subseteq M$ is an **embedded submanifold** of dimension $k \leq n$ if
 for every $p \in N$, there exists a chart $(U, \varphi)$ of $M$ such that
-$\varphi(U \cap N) = \varphi(U) \cap (\mathbb{R}^k \times \{0\})$.
+$\varphi(U \cap N) = \varphi(U) \cap (\mathbb{R}^k \times {0})$.
 
 **Example.** $S^{n-1} \subseteq \mathbb{R}^n$ is an embedded submanifold of dimension $n-1$.
 
@@ -167,7 +167,7 @@ $\varphi(U \cap N) = \varphi(U) \cap (\mathbb{R}^k \times \{0\})$.
 ### 1.9 Partitions of Unity
 
 **Theorem 1.2.** Every smooth manifold admits a **partition of unity**: a collection of smooth
-functions $\{\rho_\alpha\}$ such that $\mathrm{supp}(\rho_\alpha)$ is locally finite, each
+functions ${\rho_\alpha}$ such that $\mathrm{supp}(\rho_\alpha)$ is locally finite, each
 $\rho_\alpha \geq 0$, and $\sum_\alpha \rho_\alpha = 1$.
 
 Partitions of unity are used to construct global objects (Riemannian metrics, connections) from

@@ -37,7 +37,7 @@ $$
 a + b = \frac{p}{q} + \frac{r}{s} = \frac{ps + rq}{qs}
 $$
 
-Since $ps + rq \in \mathbb{Z}$ and $qs \in \mathbb{Z} \setminus \\{0\\}$ The sum $a + b$
+Since $ps + rq \in \mathbb{Z}$ and $qs \in \mathbb{Z} \setminus {0}$ The sum $a + b$
 is rational. $\blacksquare$
 
 </details>
@@ -112,7 +112,7 @@ $\blacksquare$
 
 _Base case:_ $n = 2$ is prime, so it is a (trivial) product of primes.
 
-_Inductive step:_ Assume every integer in $\\{2, 3, \ldots, k\\}$ factors into primes, where
+_Inductive step:_ Assume every integer in ${2, 3, \ldots, k}$ factors into primes, where
 $k \geq 2$. Consider $n = k + 1$.
 
 If $k + 1$ is prime, it is already a product of primes (itself).
@@ -164,10 +164,10 @@ $m$), And $P(m - 1) \implies P(m)$ by the inductive hypothesis, so $P(m)$ is tru
 $m \in S$. Therefore $S = \emptyset$ and $P(n)$ holds for all $n \geq 0$.
 
 _Proof (induction implies WOP)._ Let $S \subseteq \mathbb{N}$ be nonempty. We prove by
-induction that If $S \cap \\{0, 1, \ldots, n\\} \neq \emptyset$ Then $S$ has a least element. For
+induction that If $S \cap {0, 1, \ldots, n} \neq \emptyset$ Then $S$ has a least element. For
 $n = 0$, $S$ Contains $0$ Which is the least element. Assume the claim for $n = k$. If
-$0 \in S \cap \\{0, \ldots, k+1\\}$ Then $0$ is the least element. Otherwise
-$S \cap \\{0, \ldots, k+1\\} = S \cap \\{1, \ldots, k+1\\}$ And by The induction hypothesis applied
+$0 \in S \cap {0, \ldots, k+1}$ Then $0$ is the least element. Otherwise
+$S \cap {0, \ldots, k+1} = S \cap {1, \ldots, k+1}$ And by The induction hypothesis applied
 to the shifted set, a least element exists. $\blacksquare$
 
 **Worked Example.** Use the WOP to prove that every $n \geq 1$ can be written as a sum of distinct

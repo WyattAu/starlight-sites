@@ -298,7 +298,7 @@ _If you get this wrong, revise:_ Section 5.4 (Taylor's Theorem), Section 5.7 (Wo
 <details>
 <summary>Solution</summary>
 
-_Solution._ Let $P_n = \{0, 1/n, 2/n, \ldots, 1\}$. On $[(i-1)/n, i/n]$, $f(x) = x^3$ has
+_Solution._ Let $P_n = {0, 1/n, 2/n, \ldots, 1}$. On $[(i-1)/n, i/n]$, $f(x) = x^3$ has
 $M_i = (i/n)^3$ and $m_i = ((i-1)/n)^3$.
 
 $$

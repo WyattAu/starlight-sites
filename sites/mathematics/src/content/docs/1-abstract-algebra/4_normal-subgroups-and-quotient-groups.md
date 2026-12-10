@@ -41,7 +41,7 @@ $\blacksquare$
 
 ### 4.2 The Quotient Group
 
-When $N \trianglelefteq G$ The set $G/N = \{gN : g \in G\}$ of cosets forms a group under
+When $N \trianglelefteq G$ The set $G/N = {gN : g \in G}$ of cosets forms a group under
 
 $$
 (aN)(bN) = (ab)N
@@ -57,8 +57,8 @@ Called the **quotient group** of $G$ by $N$.
 
 ### 4.3 Worked Examples: Computing Quotient Groups
 
-**Problem.** The quaternion group $Q_8 = \{1, -1, i, -i, j, -j, k, -k\}$ has center
-$Z(Q_8) = \{1, -1\}$. Compute $Q_8 / Z(Q_8)$.
+**Problem.** The quaternion group $Q_8 = {1, -1, i, -i, j, -j, k, -k}$ has center
+$Z(Q_8) = {1, -1}$. Compute $Q_8 / Z(Q_8)$.
 
 <details>
 <summary>Solution</summary>
@@ -66,7 +66,7 @@ $Z(Q_8) = \{1, -1\}$. Compute $Q_8 / Z(Q_8)$.
 _Solution._ Since $|Q_8| = 8$ and $|Z(Q_8)| = 2$ We have $|Q_8/Z(Q_8)| = 4$. The cosets are:
 
 $$
-Z(Q_8) = \{1, -1\}, \quad iZ(Q_8) = \{i, -i\}, \quad jZ(Q_8) = \{j, -j\}, \quad kZ(Q_8) = \{k, -k\}
+Z(Q_8) = {1, -1}, \quad iZ(Q_8) = {i, -i}, \quad jZ(Q_8) = {j, -j}, \quad kZ(Q_8) = {k, -k}
 $$
 
 Multiplication in the quotient: $(iZ)(iZ) = i^2 Z = (-1)Z = Z$ (the identity coset). Similarly
@@ -82,7 +82,7 @@ $N \trianglelefteq S_4$ and identify $S_4/N$.
 <details>
 <summary>Solution</summary>
 
-_Solution._ $N = \{e, (1\ 2)(3\ 4), (1\ 3)(2\ 4), (1\ 4)(2\ 3)\}$ is the Klein four-group $V_4$ With
+_Solution._ $N = {e, (1\ 2)(3\ 4), (1\ 3)(2\ 4), (1\ 4)(2\ 3)}$ is the Klein four-group $V_4$ With
 $|N| = 4$. To verify $N \trianglelefteq S_4$ Note that conjugation preserves cycle type. Each
 non-identity element of $N$ is a product of two disjoint transpositions. Since $S_4$ acts
 Transitively on such elements (any pair of disjoint transpositions can be mapped to any other by

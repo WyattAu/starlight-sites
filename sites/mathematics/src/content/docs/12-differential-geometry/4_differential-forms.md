@@ -191,10 +191,10 @@ $\int_M d\omega = \int_{\partial M}\omega$, with $\partial M$ carrying the
 induced (boundary-first) orientation.
 
 *Proof.* Choose an oriented atlas and a subordinate partition of unity
-$\{\psi_i\}$ with each $\psi_i$ supported in a chart; both sides of the identity
+${\psi_i}$ with each $\psi_i$ supported in a chart; both sides of the identity
 are linear in $\omega$, so it suffices to prove the case
 $\omega = \psi_i\,\omega_0$ for one chart, i.e. to work on $\mathbb{R}^n$ or on
-the half-space $\mathbb{H}^n = \{x^n \geq 0\}$; the two model cases.
+the half-space $\mathbb{H}^n = {x^n \geq 0}$; the two model cases.
 
 *The $\mathbb{R}^n$ case, no boundary.* By linearity and the support, reduce to
 a monomial missing one differential. If $\omega$ contains all $n$ of the
@@ -223,7 +223,7 @@ $$
 
 since $\partial\mathbb{R}^n = \emptyset$.
 
-*The half-space case.* $\mathbb{H}^n = \{x^n \geq 0\}$ has boundary the
+*The half-space case.* $\mathbb{H}^n = {x^n \geq 0}$ has boundary the
 hyperplane $x^n = 0$. If the monomial $\omega$ is missing $dx^n$; the boundary
 direction; write
 $\omega = a\,dx^1\wedge\cdots\wedge dx^{n-1}$; then

@@ -20,7 +20,7 @@ is for.
 
 - **Best response**; a strategy maximising a player's payoff given the others' strategies. The
   fixed points of the joint best-response correspondence are Nash equilibria.
-- **Budget set**; the bundles a consumer can afford: $\{x : p \cdot x \leq w\}$. Compact when
+- **Budget set**; the bundles a consumer can afford: ${x : p \cdot x \leq w}$. Compact when
   $p \gg 0$, which is what makes demand existence go through.
 - **Expenditure function**; the minimum cost of reaching utility level $u$ at prices $p$. Its
   convexity in prices is what makes compensated demands well behaved (Shephard's lemma).

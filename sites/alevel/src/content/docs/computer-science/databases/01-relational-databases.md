@@ -586,10 +586,10 @@ is not in BCNF.
 - $R_1(C, B)$ with FD: $C \to B$. Key: $C$. BCNF: ✓ ($C$ is a superkey of $R_1$).
 - $R_2(A, C)$ with FD: $AC \to C$ (trivial). Key: $AC$. BCNF: ✓ ($AC$ is a superkey of $R_2$).
 
-**Step 4: Verify lossless join.** $R_1 \cap R_2 = \\{C\\}$ And $C \to B$ holds in $R_1$ So the Join is
+**Step 4: Verify lossless join.** $R_1 \cap R_2 = {C}$ And $C \to B$ holds in $R_1$ So the Join is
 lossless (by the chase test / BCNF decomposition theorem). ✓
 
-**Step 5: Dependency preservation.** The original FDs are $\\{AB \to C,\; C \to B\\}$.
+**Step 5: Dependency preservation.** The original FDs are ${AB \to C,\; C \to B}$.
 
 - $C \to B$ is preserved in $R_1(C, B)$. ✓
 - $AB \to C$: to check this, we need to compute $C$ from $A$ and $B$. In $R_2(A, C)$ Given $A$ we
@@ -1102,33 +1102,33 @@ E). Try computing the closure of potential keys starting with individual attribu
 
 **Step 1: Compute closures of single attributes.**
 
-$A^+ = \{A\}$, A does not appear on the left side of any FD. Not a key. $B^+ = \{B\} \to \{B, E\}$
+$A^+ = {A}$, A does not appear on the left side of any FD. Not a key. $B^+ = {B} \to {B, E}$
 (B → E) $\to$ cannot go further (E alone doesn't determine anything). Not a key.
-$C^+ = \{C\} \to \{C, D\}$ (C → D) $\to \{C, D, E, A\}$ (DE → A) $\to$ cannot determine B. Not a
-Key. $D^+ = \{D\}$, D alone doesn't determine anything. Not a key. $E^+ = \{E\}$, E alone doesn't
+$C^+ = {C} \to {C, D}$ (C → D) $\to {C, D, E, A}$ (DE → A) $\to$ cannot determine B. Not a
+Key. $D^+ = {D}$, D alone doesn't determine anything. Not a key. $E^+ = {E}$, E alone doesn't
 Determine anything. Not a key.
 
 No single attribute is a candidate key.
 
 **Step 2: Compute closures of pairs.**
 
-$AB^+ = \{A, B\} \to \{A, B, C\}$ (AB → C) $\to \{A, B, C, D\}$ (C → D) $\to \{A, B, C, D, E\}$ (B →
+$AB^+ = {A, B} \to {A, B, C}$ (AB → C) $\to {A, B, C, D}$ (C → D) $\to {A, B, C, D, E}$ (B →
 E, or DE → A). **All attributes! AB is a candidate key.**
 
-$BC^+ = \{B, C\} \to \{B, C, D, E\}$ (C → D, B → E) $\to \{B, C, D, E, A\}$ (DE → A). **All
+$BC^+ = {B, C} \to {B, C, D, E}$ (C → D, B → E) $\to {B, C, D, E, A}$ (DE → A). **All
 Attributes! BC is a candidate key.**
 
-$BE^+ = \{B, E\} \to$ already have E, no new FD applies. $\{B, E\}$. Not a key.
-$BD^+ = \{B, D\} \to \{B, D, E\}$ (B → E) $\to \{A, B, D, E\}$ (DE → A) $\to \{A, B, C, D, E\}$ (AB
+$BE^+ = {B, E} \to$ already have E, no new FD applies. ${B, E}$. Not a key.
+$BD^+ = {B, D} \to {B, D, E}$ (B → E) $\to {A, B, D, E}$ (DE → A) $\to {A, B, C, D, E}$ (AB
 → C). **All attributes! BD is a candidate key.**
 
 **Step 3: Check minimality.**
 
-- AB: Can we remove A? $B^+ = \{B, E\} \neq$ all. Can we remove B? $A^+ = \{A\} \neq$ all. Both
+- AB: Can we remove A? $B^+ = {B, E} \neq$ all. Can we remove B? $A^+ = {A} \neq$ all. Both
   needed. ✓
-- BC: Can we remove B? $C^+ = \{C, D, E, A\} \neq$ all (missing B). Can we remove C?
-  $B^+ = \{B, E\} \neq$ all. Both needed. ✓
-- BD: Can we remove B? $D^+ = \{D\} \neq$ all. Can we remove D? $B^+ = \{B, E\} \neq$ all. Both
+- BC: Can we remove B? $C^+ = {C, D, E, A} \neq$ all (missing B). Can we remove C?
+  $B^+ = {B, E} \neq$ all. Both needed. ✓
+- BD: Can we remove B? $D^+ = {D} \neq$ all. Can we remove D? $B^+ = {B, E} \neq$ all. Both
   needed. ✓
 
 **Candidate keys:** AB, BC, and BD

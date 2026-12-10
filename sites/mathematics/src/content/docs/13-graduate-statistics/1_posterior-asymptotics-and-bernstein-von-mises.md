@@ -65,7 +65,7 @@ The substantive result is Schwartz's.
 **Theorem (A, Schwartz 1965).** If the true $\theta_0$ is in the support of the
 prior and the model satisfies an entropy condition; for every $\varepsilon > 0$ there is a sieve of tests separating $\theta_0$ from the $\varepsilon$-ball
 around it, with exponentially small type-II error; then the posterior
-probability of $\{\theta : d(\theta, \theta_0) > \varepsilon\}$ tends to $0$.
+probability of ${\theta : d(\theta, \theta_0) > \varepsilon}$ tends to $0$.
 
 The entropy condition is the substantive hypothesis. It is checkable, it fails
 in interesting cases, and its failure is what drives most of the modern
@@ -115,8 +115,8 @@ $$
 \mathbb{E}[\mathbf{1}(\theta \in B) \mid \text{tail}]
 =
 \begin{cases}
-1 & \text{on } \{\theta \in B\},\\
-0 & \text{on } \{\theta \notin B\},
+1 & \text{on } {\theta \in B},\\
+0 & \text{on } {\theta \notin B},
 \end{cases}
 $$
 

@@ -74,7 +74,7 @@ A plane with Miller indices $(hkl)$ intersects the crystallographic axes at $a/h
 (3) Reduce to smallest integers.
 
 Negative indices are written with a bar: $(\bar{h}kl)$. Families of equivalent planes are denoted
-$\{hkl\}$.
+${hkl}$.
 
 Directions are written as $[hkl]$; families of equivalent directions as $\langle hkl \rangle$.
 

@@ -178,7 +178,7 @@ of all matrix coefficients is not dense. Then some $f \in L^2(G)$, $f \neq 0$, i
 orthogonal to $\mathcal{C}$, and since $\mathcal{C}$ is an algebra of continuous
 functions that separates points and contains constants, the two-variable Stone–
 Weierstrass theorem makes $\mathcal{C}$ dense in $C(G \times G)$ on
-$\{(x,y) : x = y\}$, hence; by applying it to $f$'s_translate; dense in
+${(x,y) : x = y}$, hence; by applying it to $f$'s_translate; dense in
 $C(G)$ in the uniform norm.
 
 Since $L^2$ convergence implies convergence in measure, $f$ orthogonal to a

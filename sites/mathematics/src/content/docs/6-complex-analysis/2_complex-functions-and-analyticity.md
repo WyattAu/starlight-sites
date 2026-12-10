@@ -157,7 +157,7 @@ $z^2 + 1 \notin (-\infty, 0]$.
 $z^2 + 1 \leq 0$ when $z^2 \leq -1$ I.e., $z \in [-i, 0] \cup [0, i]$ (the imaginary axis Segment
 from $-i$ to $i$). Also $z^2 + 1 = 0$ at $z = \pm i$.
 
-Domain: $\mathbb{C} \setminus \{z : z = iy,\, y \in [-1, 1]\}$.
+Domain: $\mathbb{C} \setminus {z : z = iy,\, y \in [-1, 1]}$.
 
 </details>
 

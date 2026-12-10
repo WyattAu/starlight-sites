@@ -62,7 +62,7 @@ inequality) that is complete in the distance $d(x, y) :=
 **Ponder 1 (attempt the operator maximum).** On the space
 $\mathcal{C}[0, 1]$ with the sup-norm, define $T(f) := \int_0^1
 f$. Attempt to decide: does $T$ attain its maximum on the unit
-ball $\{\|f\| \leq 1\}$? Compare with the unit ball of
+ball ${\|f\| \leq 1}$? Compare with the unit ball of
 $\mathbb{R}^2$, where Stage F's world guarantees maxima of
 continuous linear maps. What is structurally different here?
 
@@ -107,8 +107,8 @@ $x_0$ one dimension outside. An extension to $M \oplus
 \mathbb{R} x_0$ must have the form $f'(m + t x_0) := f(m) + t a$;
 the norm bound holds for every $m$ and $t$ exactly when $a$ sits
 in the interval between
-$\sup_m \{f(m) - \|f\| \|m - x_0\|\}$ and
-$\inf_m \{-f(m) + \|f\| \|m + x_0\|\}$, and that interval is
+$\sup_m {f(m) - \|f\| \|m - x_0\|}$ and
+$\inf_m {-f(m) + \|f\| \|m + x_0\|}$, and that interval is
 nonempty: for any $m_1, m_2 \in M$, the definition of $\|f\|$
 gives $f(m_1) + f(m_2) \leq \|f\| \|m_1 + m_2\| \leq \|f\|
 (\|m_1 - x_0\| + \|m_2 + x_0\|)$, which rearranges to every lower

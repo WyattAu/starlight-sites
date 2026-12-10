@@ -29,7 +29,7 @@ their sum is in $W$. Similarly, $\alpha(x - y + z) = 0$ for any scalar $\alpha$.
 subspace.
 
 $W$ is defined by one linear equation, so $\dim(W) = 3 - 1 = 2$. A basis is
-$\{(1, 1, 0), (-1, 0, 1)\}$.
+${(1, 1, 0), (-1, 0, 1)}$.
 
 _If you get this wrong, revise: Section 1.3 (Subspace Criterion)._
 
@@ -47,7 +47,7 @@ _If you get this wrong, revise: Section 1.3 (Subspace Criterion)._
 
 </details>
 
-**Problem 3.** Determine whether the set $\{1 - x, 1 + x, x^2\}$ is linearly independent in
+**Problem 3.** Determine whether the set ${1 - x, 1 + x, x^2}$ is linearly independent in
 $\mathcal{P}_2(\mathbb{R})$.
 
 <details>
@@ -76,14 +76,14 @@ $$
 \begin{pmatrix} 1 & 2 & 1 & 4 \\ 2 & 4 & 0 & 6 \\ 3 & 6 & 1 & 10 \end{pmatrix} \xrightarrow{R_2 - 2R_1, R_3 - 3R_1} \begin{pmatrix} 1 & 2 & 1 & 4 \\ 0 & 0 & -2 & -2 \\ 0 & 0 & -2 & -2 \end{pmatrix} \xrightarrow{R_3 - R_2} \begin{pmatrix} 1 & 2 & 1 & 4 \\ 0 & 0 & -2 & -2 \\ 0 & 0 & 0 & 0 \end{pmatrix}
 $$
 
-Pivots are in columns 1 and 3. A basis for $\mathrm{col}(A)$ is $\{(1, 2, 3), (1, 0, 1)\}$ (the
+Pivots are in columns 1 and 3. A basis for $\mathrm{col}(A)$ is ${(1, 2, 3), (1, 0, 1)}$ (the
 pivot columns of the original $A$). $\dim(\mathrm{col}(A)) = 2$.
 
 _If you get this wrong, revise: Section 2.7 (Worked Examples)._
 
 </details>
 
-**Problem 5.** Let $U = \mathrm{span}\{(1, 0, 1), (0, 1, 1)\}$ and $W = \mathrm{span}\{(1, 1, 0)\}$
+**Problem 5.** Let $U = \mathrm{span}{(1, 0, 1), (0, 1, 1)}$ and $W = \mathrm{span}{(1, 1, 0)}$
 in $\mathbb{R}^3$. Verify the dimension formula $\dim(U + W) = \dim(U) + \dim(W) - \dim(U \cap W)$.
 
 <details>
@@ -295,11 +295,11 @@ Eigenvalues: $\lambda_1 = 2$ (algebraic multiplicity 2), $\lambda_2 = 4$ (algebr
 
 For $\lambda_1 = 2$:
 $A - 2I = \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & -1 \\ 0 & -1 & 1 \end{pmatrix} \to \begin{pmatrix} 0 & 1 & -1 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}$.
-Eigenspace basis: $\{(1, 0, 0), (0, 1, 1)\}$. Geometric multiplicity = 2.
+Eigenspace basis: ${(1, 0, 0), (0, 1, 1)}$. Geometric multiplicity = 2.
 
 For $\lambda_2 = 4$:
 $A - 4I = \begin{pmatrix} -2 & 0 & 0 \\ 0 & -1 & -1 \\ 0 & -1 & -1 \end{pmatrix} \to \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 0 & 0 \end{pmatrix}$.
-Eigenspace basis: $\{(0, -1, 1)\}$. Geometric multiplicity = 1.
+Eigenspace basis: ${(0, -1, 1)}$. Geometric multiplicity = 1.
 
 Since $2 + 1 = 3 = n$, $A$ is diagonalisable:
 
@@ -339,10 +339,10 @@ $T(1, 0, 0) = (1, 0)$, $T(0, 1, 0) = (1, 1)$, $T(0, 0, 1) = (0, 1)$.
 
 $[T]_{\mathcal{E}} = \begin{pmatrix} 1 & 1 & 0 \\ 0 & 1 & 1 \end{pmatrix}$.
 
-$\ker(T) = \{(x, y, z) : x + y = 0, y + z = 0\} = \{(t, -t, t) : t \in \mathbb{R}\}$ So
+$\ker(T) = {(x, y, z) : x + y = 0, y + z = 0} = {(t, -t, t) : t \in \mathbb{R}}$ So
 $\dim(\ker(T)) = 1$.
 
-$\mathrm{im}(T) = \mathrm{span}\{(1, 0), (1, 1)\} = \mathbb{R}^2$ So $\dim(\mathrm{im}(T)) = 2$.
+$\mathrm{im}(T) = \mathrm{span}{(1, 0), (1, 1)} = \mathbb{R}^2$ So $\dim(\mathrm{im}(T)) = 2$.
 
 Verify: $\dim(\ker(T)) + \dim(\mathrm{im}(T)) = 1 + 2 = 3 = \dim(\mathbb{R}^3)$. $\blacksquare$
 
@@ -356,7 +356,7 @@ projection Of $\mathbf{v} = (1, 2, 3)$ onto the plane $W$ defined by $x + y + z 
 <details>
 <summary>Solution</summary>
 
-A basis for $W$: $\{(1, -1, 0), (1, 0, -1)\}$. Apply Gram--Schmidt:
+A basis for $W$: ${(1, -1, 0), (1, 0, -1)}$. Apply Gram--Schmidt:
 
 $e_1 = \frac{1}{\sqrt{2}}(1, -1, 0)$.
 
@@ -437,7 +437,7 @@ _If you get this wrong, revise: Section 5.4 (Cayley--Hamilton Theorem)._
 
 **Problem 20.** Let $T : \mathcal{P}_2(\mathbb{R}) \to \mathcal{P}_2(\mathbb{R})$ be defined by
 $T(p) = p"$ (the derivative). Find the matrix of $T$ with respect to the basis
-$\mathcal{B} = \{1, x, x^2\}$ And determine $\ker(T)$ and $\mathrm{im}(T)$.
+$\mathcal{B} = {1, x, x^2}$ And determine $\ker(T)$ and $\mathrm{im}(T)$.
 
 <details>
 <summary>Solution</summary>
@@ -455,9 +455,9 @@ $$
 [T]_{\mathcal{B}} = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 2 \\ 0 & 0 & 0 \end{pmatrix}
 $$
 
-$\ker(T) = \{p : p' = 0\} = \mathrm{span}\{1\}$ So $\dim(\ker(T)) = 1$.
+$\ker(T) = {p : p' = 0} = \mathrm{span}{1}$ So $\dim(\ker(T)) = 1$.
 
-$\mathrm{im}(T) = \{p' : p \in \mathcal{P}_2\} = \mathrm{span}\{1, x\}$ So
+$\mathrm{im}(T) = {p' : p \in \mathcal{P}_2} = \mathrm{span}{1, x}$ So
 $\dim(\mathrm{im}(T)) = 2$.
 
 Verify: $\dim(\ker(T)) + \dim(\mathrm{im}(T)) = 1 + 2 = 3 = \dim(\mathcal{P}_2)$. $\blacksquare$
@@ -474,7 +474,7 @@ Linear algebra is the mathematics of linearity: systems where superposition hold
 
 - **Confusing linear independence and span.** Linear independence means no non-trivial linear
   combination equals zero; span is the set of all linear combinations. **Fix:**
-  $\{v_1, \ldots, v_n\}$ is linearly independent iff the equation $\sum c_i v_i = 0$ implies all
+  ${v_1, \ldots, v_n}$ is linearly independent iff the equation $\sum c_i v_i = 0$ implies all
   $c_i = 0$.
 - **Wrong determinant interpretation.** $\det(A) = 0$ means $A$ is singular (non-invertible);
   $\det(A) \neq 0$ means $A$ is invertible. **Fix:** A matrix is invertible iff its determinant is

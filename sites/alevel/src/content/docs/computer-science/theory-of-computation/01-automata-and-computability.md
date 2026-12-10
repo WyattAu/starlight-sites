@@ -40,9 +40,9 @@ Where $\hat{\delta}$ is the extended transition function (processes entire strin
 
 $M = (Q, \Sigma, \delta, q_0, F)$ where:
 
-- $Q = \{S, A, B\}$ (S = start, A = saw 0, B = saw 01)
-- $\Sigma = \{0, 1\}$
-- $F = \{B\}$
+- $Q = {S, A, B}$ (S = start, A = saw 0, B = saw 01)
+- $\Sigma = {0, 1}$
+- $F = {B}$
 
 <div class="table-wrap">
 
@@ -75,7 +75,7 @@ accepting state.
 An ε-NFA additionally allows transitions on the empty string ε (changing state without consuming
 Input).
 
-$\delta: Q \times (\Sigma \cup \{\varepsilon\}) \to \mathcal{P}(Q)$
+$\delta: Q \times (\Sigma \cup {\varepsilon}) \to \mathcal{P}(Q)$
 
 <hr />
 
@@ -88,10 +88,10 @@ NFAs accept exactly the same class of languages (the **regular languages**).
 $D = (Q_D, \Sigma, \delta_D, q_0", F_D)$:
 
 1. $Q_D = \mathcal{P}(Q_N)$ (states are subsets of $Q_N$)
-2. $q_0' = \varepsilon\mathrm{-closure}(\{q_0\})$
+2. $q_0' = \varepsilon\mathrm{-closure}({q_0})$
 3. $\delta_D(S, a) = \varepsilon\mathrm{-closure}\left(\bigcup_{q \in S} \delta_N(q, a)\right)$ for
    $S \subseteq Q_N$
-4. $F_D = \{S \subseteq Q_N \mid S \cap F_N \neq \emptyset\}$
+4. $F_D = {S \subseteq Q_N \mid S \cap F_N \neq \emptyset}$
 
 The DFA tracks the set of all states the NFA could be in. Since $Q_N$ is finite, $Q_D$ is finite (at
 most $2^{|Q_N|}$ states). The DFA accepts exactly the same strings as the NFA. $\square$
@@ -148,7 +148,7 @@ Expression.
 
 ### Limitations of Regular Languages
 
-**Theorem.** The language $L = \{a^n b^n \mid n \geq 0\}$ is **not** regular.
+**Theorem.** The language $L = {a^n b^n \mid n \geq 0}$ is **not** regular.
 
 **Proof (Pumping Lemma).** The Pumping Lemma for regular languages states: if $L$ is regular, then
 There exists a pumping length $p$ such that any string $s \in L$ with $|s| \geq p$ can be split into
@@ -174,7 +174,7 @@ $M = (Q, \Sigma, \Gamma, \delta, q_0, q_{accept}, q_{reject})$ where:
 - $Q$ is a finite set of states
 - $\Sigma$ is the input alphabet (does not include the blank symbol)
 - $\Gamma$ is the tape alphabet ($\Sigma \subseteq \Gamma$ Includes blank symbol $\sqcup$)
-- $\delta: Q \times \Gamma \to Q \times \Gamma \times \{L, R\}$ is the transition function
+- $\delta: Q \times \Gamma \to Q \times \Gamma \times {L, R}$ is the transition function
 - $q_0$ is the start state
 - $q_{accept}$ is the accept state
 - $q_{reject}$ is the reject state ($q_{reject} \neq q_{accept}$)
@@ -186,7 +186,7 @@ $M = (Q, \Sigma, \Gamma, \delta, q_0, q_{accept}, q_{reject})$ where:
 3. At each step: read the current symbol, consult $\delta$ Write a symbol, move head left or right
 4. Accept if $q_{accept}$ is reached; reject if $q_{reject}$ is reached; may loop forever
 
-### Example: TM that accepts $L = \{a^n b^n \mid n \geq 0\}$
+### Example: TM that accepts $L = {a^n b^n \mid n \geq 0}$
 
 **Algorithm:**
 
@@ -360,10 +360,10 @@ The formal definition and draw the transition table.
 
 $M = (Q, \Sigma, \delta, q_0, F)$ where:
 
-- $Q = \{q_0, q_1\}$ ($q_0$ = even 0s seen, $q_1$ = odd 0s seen)
-- $\Sigma = \{0, 1\}$
+- $Q = {q_0, q_1}$ ($q_0$ = even 0s seen, $q_1$ = odd 0s seen)
+- $\Sigma = {0, 1}$
 - $q_0$ is start state
-- $F = \{q_0\}$ (accept when even number of 0s)
+- $F = {q_0}$ (accept when even number of 0s)
 
 <div class="table-wrap">
 
@@ -381,7 +381,7 @@ $q_0 \to q_0 \to q_1 \to q_1$. Reject (1 zero, odd). ✓
 
 **Problem 2.** Convert the following NFA to a DFA using the subset construction.
 
-NFA: States $\{0, 1, 2\}$ Alphabet $\{a, b\}$ Start state 0, accepting state 2.
+NFA: States ${0, 1, 2}$ Alphabet ${a, b}$ Start state 0, accepting state 2.
 
 <div class="table-wrap">
 
@@ -401,21 +401,21 @@ NFA: States $\{0, 1, 2\}$ Alphabet $\{a, b\}$ Start state 0, accepting state 2.
 
 DFA states (subsets of {0, 1, 2}):
 
-Start: $\{0\}$
+Start: ${0}$
 
-From $\{0\}$: a → {0, 1}, b → {0} From $\{0, 1\}$: a → δ(0,a) ∪ δ(1,a) = {0,1} ∪ ∅ = {0,1}; b →
-δ(0,b) ∪ δ(1,b) = {0} ∪ {2} = {0,2} From $\{0, 2\}$: a → δ(0,a) ∪ δ(2,a) = {0,1} ∪ ∅ = {0,1}; b →
+From ${0}$: a → {0, 1}, b → {0} From ${0, 1}$: a → δ(0,a) ∪ δ(1,a) = {0,1} ∪ ∅ = {0,1}; b →
+δ(0,b) ∪ δ(1,b) = {0} ∪ {2} = {0,2} From ${0, 2}$: a → δ(0,a) ∪ δ(2,a) = {0,1} ∪ ∅ = {0,1}; b →
 δ(0,b) ∪ δ(2,b) = {0} ∪ ∅ = {0} From ∅: a → ∅, b → ∅
 
-Accepting states: any subset containing 2 → $\{0, 2\}$.
+Accepting states: any subset containing 2 → ${0, 2}$.
 
 <div class="table-wrap">
 
 | DFA State   | a           | b           | Accept? |
 | ----------- | ----------- | ----------- | ------- |
-| → $\{0\}$   | $\{0,1\}$   | $\{0\}$     | No      |
-| $\{0,1\}$   | $\{0,1\}$   | $\{0,2\}$   | No      |
-| $\{0,2\}$   | $\{0,1\}$   | $\{0\}$     | Yes     |
+| → ${0}$   | ${0,1}$   | ${0}$     | No      |
+| ${0,1}$   | ${0,1}$   | ${0,2}$   | No      |
+| ${0,2}$   | ${0,1}$   | ${0}$     | Yes     |
 | $\emptyset$ | $\emptyset$ | $\emptyset$ | No      |
 
 </div>
@@ -449,7 +449,7 @@ Verification:
 
 </details>
 
-**Problem 4.** Use the Pumping Lemma to prove that $L = \{ww \mid w \in \{0,1\}^*\}$ is not regular.
+**Problem 4.** Use the Pumping Lemma to prove that $L = {ww \mid w \in {0,1}^*}$ is not regular.
 
 <details>
 <summary>Answer</summary>
@@ -466,7 +466,7 @@ Pump with $i = 0$: $xz = 0^{p-k}10^p1$.
 
 Is this in $L$? It would need to be $ww$ for some $w$. The length is $2p - k + 2$ Which is odd when
 $k$ is odd, so it cannot be $ww$ (which always has even length). But even when $k$ is even, the
-First half is $0^{(p-k/2)+1}$... Actually, for $xz = 0^{p-k}10^p1$ to be in $L = \{ww\}$ We need The
+First half is $0^{(p-k/2)+1}$... Actually, for $xz = 0^{p-k}10^p1$ to be in $L = {ww}$ We need The
 first half to equal the second half. The total length is $2p + 2 - k$. The first half is the First
 $p + 1 - k/2$ characters: $0^{p-k}1$. The second half is: $0^{k/2}0^p1 = 0^{p+k/2}1$. For These to
 be equal, $p-k = p+k/2$ Giving $k = -k/2$ So $k = 0$. But $k \geq 1$. Contradiction. ✓

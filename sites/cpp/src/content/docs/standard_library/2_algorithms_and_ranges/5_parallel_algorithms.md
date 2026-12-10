@@ -344,7 +344,7 @@ Left-to-right evaluation. This is possible for all partitionings only if `op` is
 does not change the result).
 
 ($\Leftarrow$) If `op` is associative and commutative, then any binary tree of `op` applications
-over the multiset $\{init, a_1, \ldots, a_n\}$ produces the same result. Since `reduce` may apply
+over the multiset ${init, a_1, \ldots, a_n}$ produces the same result. Since `reduce` may apply
 `op` in any tree structure and `accumulate` applies it in one specific left-associative tree, and
 both operate on the same multiset, they must produce the same result. QED.
 

@@ -152,7 +152,7 @@ A function $f: A \to B$ assigns to each element of a set $A$ (the domain) exactl
 
 ### Sequences and Series
 
-A sequence is an ordered list of numbers $\{a_n\}_{n=1}^{\infty}$. A series is the sum of a sequence: $\sum_{n=1}^{\infty} a_n = \lim_{N \to \infty} \sum_{n=1}^{N} a_n$.
+A sequence is an ordered list of numbers ${a_n}_{n=1}^{\infty}$. A series is the sum of a sequence: $\sum_{n=1}^{\infty} a_n = \lim_{N \to \infty} \sum_{n=1}^{N} a_n$.
 
 Key convergence tests include:
 - **Geometric series**, $\sum_{n=0}^{\infty} r^n$ converges if $|r| < 1$, with sum $\frac{1}{1-r}$

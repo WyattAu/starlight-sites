@@ -23,7 +23,7 @@ The following table summarizes the classification of groups of small order:
 
 | Order | Groups                                                                                                                                                   |
 | ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1     | $\{e\}$                                                                                                                                                  |
+| 1     | ${e}$                                                                                                                                                  |
 | 2     | $\mathbb{Z}/2\mathbb{Z}$                                                                                                                                 |
 | 3     | $\mathbb{Z}/3\mathbb{Z}$                                                                                                                                 |
 | 4     | $\mathbb{Z}/4\mathbb{Z}$, $V_4$                                                                                                                          |
@@ -105,7 +105,7 @@ Classifying small groups is like cataloguing all possible symmetries of objects 
 ## Key Relationships
 
 - **Prime order implies cyclic:** By Lagrange's theorem, a group of prime order $p$ has no proper subgroups, so every non-identity element generates the entire group.
-- **Order $p^2$ is always abelian:** If $|G| = p^2$ for prime $p$, then $Z(G) \neq \{e\}$ by Theorem 6.5, and $G/Z(G)$ is cyclic, forcing $G$ to be abelian.
+- **Order $p^2$ is always abelian:** If $|G| = p^2$ for prime $p$, then $Z(G) \neq {e}$ by Theorem 6.5, and $G/Z(G)$ is cyclic, forcing $G$ to be abelian.
 - **Sylow theorems constrain group structure:** The number of Sylow $p$-subgroups $n_p$ must divide the group order and satisfy $n_p \equiv 1 \pmod{p}$, severely limiting possible group structures.
 - **Non-abelian groups of order $pq$ require $p \mid (q-1)$:** For $|G| = pq$ with $p < q$ primes, $G$ is cyclic unless $p$ divides $q-1$, in which case a non-abelian semidirect product exists.
 - **The classification table grows rapidly:** While there are only 5 groups of order 8 and 5 of order 12, the number jumps to 14 groups of order 16 and 51 groups of order 32.
@@ -120,7 +120,7 @@ Classifying small groups is like cataloguing all possible symmetries of objects 
 
 ### Example 2: Identifying $Q_8$ by Properties
 
-**Problem:** Show that the quaternion group $Q_8 = \{\pm 1, \pm i, \pm j, \pm k\}$ is the unique non-abelian group of order 8 in which every element has order dividing 4.
+**Problem:** Show that the quaternion group $Q_8 = {\pm 1, \pm i, \pm j, \pm k}$ is the unique non-abelian group of order 8 in which every element has order dividing 4.
 
 **Solution:** In $Q_8$, we have $i^2 = j^2 = k^2 = -1$ and $(-1)^2 = 1$, so every non-identity element has order 2 or 4. The element $-1$ is central, so $|Z(Q_8)| = 2$. Since $Q_8$ is non-abelian, by Proposition 16.2 it must be either $D_4$ or $Q_8$. In $D_4$, there are elements of order 2 outside the centre (reflections), but $Q_8$ has no such elements. Thus $Q_8$ is uniquely determined by this property.
 

@@ -605,7 +605,7 @@ $\mathrm{P}(A) \cdot \mathrm{P}(B) = \frac{1}{36} \times \frac{3}{4} = \frac{0.7
 $\mathrm{P}(A \cap B) \lt \mathrm{P}(A) \cdot \mathrm{P}(B)$.
 
 The inequality $\mathrm{P}(A \cap B) \lt \mathrm{P}(A) \cdot \mathrm{P}(B)$ holds for
-$k \in \{6, 7, 8, 9, 11\}$ but not for $k = 10$. This inconsistency reflects the discrete nature of
+$k \in {6, 7, 8, 9, 11}$ but not for $k = 10$. This inconsistency reflects the discrete nature of
 the problem.
 
 When this inequality holds, the events are **negatively dependent**: knowing that at least one die

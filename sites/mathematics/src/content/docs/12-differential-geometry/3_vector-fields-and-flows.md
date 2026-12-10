@@ -30,7 +30,7 @@ $I_p \subseteq \mathbb{R}$ containing $0$.
 $\dot{\gamma}^i(t) = X^i(\gamma(t))$ with smooth right-hand side. The Picard--Lindelöf theorem
 gives a unique local solution through $p$, and smooth dependence on initial data. If $\gamma_1$ and
 $\gamma_2$ are integral curves through $p$ on overlapping intervals, they agree on the connected
-component of the overlap containing $0$; the set $\{t : \gamma_1(t) = \gamma_2(t)\}$ is closed by
+component of the overlap containing $0$; the set ${t : \gamma_1(t) = \gamma_2(t)}$ is closed by
 continuity and open because both curves solve the same ODE with the same value at any common point
 (local uniqueness). So they glue to a single integral curve on the union of their intervals. Take
 the union over *all* integral curves through $p$: maximality is built in. $\blacksquare$

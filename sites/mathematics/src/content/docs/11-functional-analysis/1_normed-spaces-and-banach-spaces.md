@@ -33,10 +33,10 @@ A norm induces a metric $d(x, y) = \|x - y\|$, making $X$ a metric space.
 **Example 2.** $(C[a, b], \|\cdot\|_1)$ with $\|f\|_1 = \int_a^b |f(x)|\, dx$. This norm is weaker:
 convergence in $\|\cdot\|_1$ does not imply pointwise convergence.
 
-**Example 3.** $\ell^p = \{(x_n) : \sum |x_n|^p < \infty\}$ with $\|x\|_p = (\sum |x_n|^p)^{1/p}$
+**Example 3.** $\ell^p = {(x_n) : \sum |x_n|^p < \infty}$ with $\|x\|_p = (\sum |x_n|^p)^{1/p}$
 for $1 \leq p < \infty$.
 
-**Example 4.** $\ell^\infty = \{(x_n) : \sup_n |x_n| < \infty\}$ with $\|x\|_\infty = \sup_n |x_n|$.
+**Example 4.** $\ell^\infty = {(x_n) : \sup_n |x_n| < \infty}$ with $\|x\|_\infty = \sup_n |x_n|$.
 
 ### 1.2 Banach Spaces
 
@@ -91,7 +91,7 @@ $$
 \|h\|_p \leq \sum_{k=1}^{\infty} \|g_{k+1} - g_k\|_p < \sum_{k=1}^{\infty} 2^{-k} = 1,
 $$
 
-so $h$ is finite almost everywhere. On the full-measure set $\{h < \infty\}$, the telescoping series
+so $h$ is finite almost everywhere. On the full-measure set ${h < \infty}$, the telescoping series
 $\sum_k (g_{k+1}(x) - g_k(x))$ converges absolutely, hence converges; define
 
 $$
@@ -149,7 +149,7 @@ $$
 
 *Lower bound.* By the upper bound, $\bigl| \|x\| - \|y\| \bigr| \leq \|x - y\| \leq C\|x - y\|_\bullet$,
 so $a \mapsto \bigl\|\sum_i a_i e_i\bigr\|$ is continuous as a function on $\mathbb{F}^n$ with the
-$\|\cdot\|_\bullet$ metric. The set $S = \{a : \|a\|_\bullet = 1\}$ is compact (closed and bounded
+$\|\cdot\|_\bullet$ metric. The set $S = {a : \|a\|_\bullet = 1}$ is compact (closed and bounded
 in finite dimensions; Heine--Borel), and the function is strictly positive on $S$: if
 $\bigl\|\sum a_i e_i\bigr\| = 0$ then $\sum a_i e_i = 0$ (positive definiteness), so all $a_i = 0$
 (basis), contradicting $\|a\|_\bullet = 1$. A continuous function on a compact set attains its
@@ -204,7 +204,7 @@ $\mathbb{F}^n$; hence compact by Heine--Borel.
 
 *($\Rightarrow$)* Contrapositive. Suppose $X$ is infinite-dimensional and build a sequence in the
 unit ball with no Cauchy subsequence. Pick $x_1$ with $\|x_1\| = 1$. Inductively, having chosen
-$x_1, \dots, x_n$, let $Y_n = \operatorname{span}\{x_1, \dots, x_n\}$; a finite-dimensional
+$x_1, \dots, x_n$, let $Y_n = \operatorname{span}{x_1, \dots, x_n}$; a finite-dimensional
 subspace, hence closed (Corollary 1.5), and proper (as $X$ is infinite-dimensional). Riesz's lemma
 with $\theta = 1/2$ produces $x_{n+1}$ with $\|x_{n+1}\| = 1$ and $d(x_{n+1}, Y_n) \geq 1/2$.
 
@@ -479,7 +479,7 @@ making all evaluation maps $x \mapsto f(x)$ continuous.
 **Theorem 1.14 (Banach-Alaoglu).** The closed unit ball of $X^*$ is compact in the weak-*
 topology.
 
-**Proof.** Let $B = \{f \in X^* : \|f\| \leq 1\}$. For each $x \in X$ let
+**Proof.** Let $B = {f \in X^* : \|f\| \leq 1}$. For each $x \in X$ let
 $D_x = \{z \in \mathbb{F} : |z| \leq \|x\|\}$, a closed disc; compact by Heine--Borel in
 $\mathbb{F} \cong \mathbb{R}$ or $\mathbb{R}^2$. Consider the product
 $P = \prod_{x \in X} D_x$ and the map
@@ -501,7 +501,7 @@ $$
 
 and each of these conditions is closed; the map $(z_\bullet) \mapsto z_{x+y} - z_x - z_y$ is a
 finite combination of coordinate projections, hence continuous, and the condition is the preimage
-of $\{0\}$. (Positivity of the norm needs no separate condition: $|z_x| \leq \|x\|$ is built into
+of ${0}$. (Positivity of the norm needs no separate condition: $|z_x| \leq \|x\|$ is built into
 $D_x$, and it reproduces $\|f\| \leq 1$ by taking suprema.) A closed subset of a compact space is
 compact, so $\Phi(B)$; hence $B$; is compact. $\blacksquare$
 
@@ -515,18 +515,18 @@ $C[a, b]$ is separable (polynomials with rational coefficients are dense).
 **Theorem 1.15.** If $X^*$ is separable, then $X$ is separable. The converse does not hold:
 $\ell^1$ is separable but $(\ell^1)^* \cong \ell^\infty$ is not.
 
-**Proof.** Let $\{f_n\}$ be a countable dense subset of the unit sphere
-$\{f \in X^* : \|f\| = 1\}$; separability of $X^*$ gives a countable dense set in all of $X^*$,
+**Proof.** Let ${f_n}$ be a countable dense subset of the unit sphere
+${f \in X^* : \|f\| = 1}$; separability of $X^*$ gives a countable dense set in all of $X^*$,
 and intersecting with spheres (or normalising) yields one in the sphere. For each $n$ pick
 $x_n$ with $\|x_n\| = 1$ and $|f_n(x_n)| \geq 1/2$ (the unit norm is a supremum, so values
 arbitrarily close to $1$ are attained).
 
-Claim: the rational span $D$ of $\{x_n\}$ is dense in $X$. $D$ is countable. Suppose not dense;
-then some $y \in X$ and $\delta > 0$ have $d(y, \operatorname{span}\{x_n\}) \geq \delta$. The
+Claim: the rational span $D$ of ${x_n}$ is dense in $X$. $D$ is countable. Suppose not dense;
+then some $y \in X$ and $\delta > 0$ have $d(y, \operatorname{span}{x_n}) \geq \delta$. The
 distance functional extends: by Hahn--Banach (Theorem 1.3 of the fundamental-theorems page) there
-is $f \in X^*$ with $\|f\| = 1$, $f|_{\operatorname{span}\{x_n\}} = 0$, and $f(y) = \delta$.
+is $f \in X^*$ with $\|f\| = 1$, $f|_{\operatorname{span}{x_n}} = 0$, and $f(y) = \delta$.
 
-Density of $\{f_n\}$ in the sphere gives a subsequence $f_{n_k} \to f$ in operator norm. But for
+Density of ${f_n}$ in the sphere gives a subsequence $f_{n_k} \to f$ in operator norm. But for
 every $k$,
 
 $$
@@ -551,7 +551,7 @@ compact.
 $J : X \to X^{**}$ is weak-to-weak-\* continuous: for each $f \in X^*$, the composition
 $J(\cdot)(f) = f(\cdot)$ is weakly continuous by definition of $\sigma(X, X^*)$. Moreover the
 weak-\* topology of $X^{**}$ restricted to $J(X)$ *is* the weak topology of $X$ transported by
-$J$; both are initial topologies for the same set of functionals, $\{f : f \in X^*\}$.
+$J$; both are initial topologies for the same set of functionals, ${f : f \in X^*}$.
 
 By Goldstine's theorem (a consequence of Hahn--Banach; see the fundamental-theorems page),
 $J(B_X)$ is weak-\* dense in $B_{X^{**}}$. As a weakly compact set, $J(B_X)$ is compact in the

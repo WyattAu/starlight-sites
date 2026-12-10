@@ -51,7 +51,7 @@ probability distributions.
 **Event**: a subset of the sample space. Events that consist of exactly one outcome are called
 **elementary events** (or simple events).
 
-**Exhaustive events**: a collection of events $\{E_1, E_2, \ldots, E_n\}$ is exhaustive if
+**Exhaustive events**: a collection of events ${E_1, E_2, \ldots, E_n}$ is exhaustive if
 $E_1 \cup E_2 \cup \cdots \cup E_n = S$. Every possible outcome is covered.
 
 **Partition**: a collection of events is a partition of $S$ if they are pairwise mutually exclusive
@@ -73,11 +73,11 @@ This definition reduces probability to a counting problem and directly connects 
 <details>
 <summary>Example</summary>
 
-A fair six-sided die is rolled. The sample space is $S = \\{1, 2, 3, 4, 5, 6\\}$.
+A fair six-sided die is rolled. The sample space is $S = {1, 2, 3, 4, 5, 6}$.
 
-- $P(\mathrm{even}) = \frac{|\\{2, 4, 6\\}|}{|S|} = \frac{3}{6} = \frac{1}{2}$.
-- $P(\mathrm{prime}) = \frac{|\\{2, 3, 5\\}|}{|S|} = \frac{3}{6} = \frac{1}{2}$.
-- $P(\mathrm{even AND prime}) = \frac{|\\{2\\}|}{|S|} = \frac{1}{6}$.
+- $P(\mathrm{even}) = \frac{|{2, 4, 6}|}{|S|} = \frac{3}{6} = \frac{1}{2}$.
+- $P(\mathrm{prime}) = \frac{|{2, 3, 5}|}{|S|} = \frac{3}{6} = \frac{1}{2}$.
+- $P(\mathrm{even AND prime}) = \frac{|{2}|}{|S|} = \frac{1}{6}$.
 
 ### Frequentist Interpretation
 
@@ -159,8 +159,8 @@ $P(\emptyset) \leq P(A) \leq P(S)$ I.e., $0 \leq P(A) \leq 1$. $\square$
 </details>
 <summary>Example</summary>
 
-Let $S = \\{1, 2, 3, 4, 5, 6\\}$ with uniform probability. Let $A = \\{1, 2\\}$ and
-$B = \\{1, 2, 3, 4\\}$.
+Let $S = {1, 2, 3, 4, 5, 6}$ with uniform probability. Let $A = {1, 2}$ and
+$B = {1, 2, 3, 4}$.
 
 - $A \subseteq B$: confirmed since every element of $A$ is in $B$.
 - $P(A) = \frac{2}{6} = \frac{1}{3}$, $P(B) = \frac{4}{6} = \frac{2}{3}$.
@@ -328,12 +328,12 @@ This is equivalent to $\frac{P(A \cap B)}{P(B)}$ when all outcomes are equally l
 
 A fair die is rolled. Given that the result is even, find the probability that it is greater than 4.
 
-- $B$ = "even" = $\\{2, 4, 6\\}$ So $P(B) = \frac{3}{6} = \frac{1}{2}$.
-- $A$ = "greater than 4" = $\\{5, 6\\}$.
-- $A \cap B = \\{6\\}$ So $P(A \cap B) = \frac{1}{6}$.
+- $B$ = "even" = ${2, 4, 6}$ So $P(B) = \frac{3}{6} = \frac{1}{2}$.
+- $A$ = "greater than 4" = ${5, 6}$.
+- $A \cap B = {6}$ So $P(A \cap B) = \frac{1}{6}$.
 - $P(A \mid B) = \frac{1/6}{1/2} = \frac{1}{3}$.
 
-Verification by shrinking: within $\\{2, 4, 6\\}$ Only $6$ is greater than $4$ So $\frac{1}{3}$.
+Verification by shrinking: within ${2, 4, 6}$ Only $6$ is greater than $4$ So $\frac{1}{3}$.
 $\checkmark$
 
 ### Fundamental Properties
@@ -606,7 +606,7 @@ A factory has three machines producing items. Machine $M_1$ produces 50% of item
 Machine $M_2$ produces 30% with 3% defective. Machine $M_3$ produces 20% with 5% defective. An item
 is randomly selected and found to be defective. What is the probability it came from $M_3$?
 
-Let $D$ = defective. The partition is $\{M_1, M_2, M_3\}$.
+Let $D$ = defective. The partition is ${M_1, M_2, M_3}$.
 
 $$
 \begin{aligned}
@@ -732,8 +732,8 @@ Sample space has $2^3 = 8$ equally likely outcomes.
 
 At least two heads means 2 or 3 heads:
 
-- 2 heads: $\\{HHT, HTH, THH\\}$3 outcomes.
-- 3 heads: $\\{HHH\\}$1 outcome.
+- 2 heads: ${HHT, HTH, THH}$3 outcomes.
+- 3 heads: ${HHH}$1 outcome.
 
 $$
 \begin{aligned}
@@ -906,7 +906,7 @@ Bayes' theorem to find the probability it was produced by Machine $X$.
 <details>
 <summary>Answer</summary>
 
-Let $D$ = defective. The partition is $\{X, Y\}$.
+Let $D$ = defective. The partition is ${X, Y}$.
 
 $$
 \begin{aligned}
@@ -931,7 +931,7 @@ Sample space: $6 \times 6 = 36$ equally likely outcomes.
 
 $|B| = 4 \times 6 = 24$ (first die shows 3, 4, 5, or 6).
 
-$A \cap B$ = outcomes with first $\geq$ 3 and sum 8: $\\{(3,5), (4,4), (5,3), (6,2)\\}$ So
+$A \cap B$ = outcomes with first $\geq$ 3 and sum 8: ${(3,5), (4,4), (5,3), (6,2)}$ So
 $|A \cap B| = 4$.
 
 $$

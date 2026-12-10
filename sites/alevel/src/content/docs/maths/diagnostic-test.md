@@ -272,7 +272,7 @@ $x_1 = 1.5-(-0.125/5.75) = 1.5+0.0217 = 1.5217$.
 ### Data Representation
 
 <details>
-<summary>Q23. Find the mean and standard deviation of $\{4, 8, 6, 2, 10\}$.</summary>
+<summary>Q23. Find the mean and standard deviation of ${4, 8, 6, 2, 10}$.</summary>
 $\bar{x} = 30/5 = 6$. $\sum x^2 = 16+64+36+4+100 = 220$. $\sigma^2 = 220/5 - 36 = 44-36 = 8$. $\sigma = 2\sqrt{2} \approx 2.83$.
 
 **If you get this wrong, revise:**

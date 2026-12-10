@@ -133,14 +133,14 @@ an element of $B$.
 **Definition.** For sets $A, B$ in a universe $U$:
 
 $$
-A \cup B = \{x : x \in A \text{ or } x \in B\}, \quad
-A \cap B = \{x : x \in A \text{ and } x \in B\}, \quad
-A^c = \{x \in U : x \notin A\},
+A \cup B = {x : x \in A \text{ or } x \in B}, \quad
+A \cap B = {x : x \in A \text{ and } x \in B}, \quad
+A^c = {x \in U : x \notin A},
 $$
 
 $$
-A \times B = \{(a, b) : a \in A, b \in B\}, \quad
-A \setminus B = \{x \in A : x \notin B\}.
+A \times B = {(a, b) : a \in A, b \in B}, \quad
+A \setminus B = {x \in A : x \notin B}.
 $$
 
 **Proposition (De Morgan).** $(A \cup B)^c = A^c \cap B^c$.
@@ -149,7 +149,7 @@ $$
 $x \notin B$ iff $x \in A^c$ and $x \in B^c$. $\blacksquare$
 
 **Definition (function).** See Section 3; but note the notation for images and
-preimages: $f(A) = \{f(a) : a \in A\}$ and $f^{-1}(B) = \{x : f(x) \in B\}$.
+preimages: $f(A) = {f(a) : a \in A}$ and $f^{-1}(B) = {x : f(x) \in B}$.
 The preimage *always* exists for any $B$; the inverse function may not.
 
 **Definition (cardinality, finite and countable).** Two sets are
@@ -469,7 +469,7 @@ Some school notation is discarded, and using it flags your work:
 | school | university | why |
 | ------ | ---------- | ----- |
 | $\sin^2 x$ meaning $(\sin x)^2$ | kept, but $\sin^{-1}x$ means *arcsine*, never $1/\sin x$ | the $^{-1}$ collision |
-| "solving for $x$" | "determining the preimage $f^{-1}(\{y\})$" | functions, not puzzles |
+| "solving for $x$" | "determining the preimage $f^{-1}({y})$" | functions, not puzzles |
 | $=$ used loosely | $=$ only for genuine equality; $\approx$, $\to$, $\propto$ as needed | each symbol is a claim |
 | implicit domains | domains stated with every function | $f(x) = \sqrt{x}$ has domain, and it matters |
 | "can't divide by zero" | "$f$ is defined where its denominator is nonzero" | the domain is part of the function |

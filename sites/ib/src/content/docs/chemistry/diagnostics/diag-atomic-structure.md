@@ -61,7 +61,7 @@ minimises electron-electron repulsion. In Cr, promoting one $4s$ electron to $3d
 configuration. How many electrons maximum can occupy the $n = 3$ shell, and why?
 
 **Solution:** The $2p$ subshell has
-$n = 2$$\ell = 1$$m_\ell \in \{-1, 0, +1\}$$m_s = \pm \tfrac{1}{2}$. With four electrons, applying
+$n = 2$$\ell = 1$$m_\ell \in {-1, 0, +1}$$m_s = \pm \tfrac{1}{2}$. With four electrons, applying
 Hund's rule (maximum multiplicity first):
 
 <div class="table-wrap">

@@ -102,7 +102,7 @@ correct. $\blacksquare$
 <details>
 <summary>Worked Example: 0/1 Knapsack</summary>
 
-Items: $\\{(w=1, v=1), (w=3, v=4), (w=4, v=5), (w=5, v=7)\\}$ Capacity $W = 7$.
+Items: ${(w=1, v=1), (w=3, v=4), (w=4, v=5), (w=5, v=7)}$ Capacity $W = 7$.
 
 Building the DP table (items as rows, capacities 0-7 as columns):
 
@@ -238,7 +238,7 @@ $\blacksquare$
 <details>
 <summary>Worked Example: Coin Change</summary>
 
-Denominations: $\\{1, 5, 10, 25\\}$. Target: $M = 63$.
+Denominations: ${1, 5, 10, 25}$. Target: $M = 63$.
 
 Bottom-up computation:
 

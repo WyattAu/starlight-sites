@@ -457,7 +457,7 @@ Small $n$ ( $n \le 20$).
 Find the shortest Hamiltonian cycle visiting all cities exactly once.
 
 $$
-dp[mask][i] = \min_{j \in mask, j \ne i} (dp[mask \setminus \{i\}][j] + dist[j][i])
+dp[mask][i] = \min_{j \in mask, j \ne i} (dp[mask \setminus {i}][j] + dist[j][i])
 $$
 
 ```python

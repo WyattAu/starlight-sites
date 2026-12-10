@@ -88,7 +88,7 @@ Define the propagation function $P(T, S)$ where $T$ is a target and $S$ is a sco
 
 The `INTERFACE_LINK_LIBRARIES` of a target $T$ is the transitive closure of all `PUBLIC` and
 `INTERFACE` edges reachable from $T$. When consumer $C$ links against $T$ with scope `S`CMake Merges
-`T`'s `INTERFACE_LINK_LIBRARIES` into $C$'s link list if $S \in \{PUBLIC, INTERFACE\}$.
+`T`'s `INTERFACE_LINK_LIBRARIES` into $C$'s link list if $S \in {PUBLIC, INTERFACE}$.
 
 $\therefore$ A `PRIVATE` dependency creates a dead end in the propagation graph. Only `PUBLIC` and
 `INTERFACE` edges allow information flow to downstream consumers. $\blacksquare$

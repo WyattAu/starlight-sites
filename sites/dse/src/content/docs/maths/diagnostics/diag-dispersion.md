@@ -283,12 +283,12 @@ Chebyshev gives the guaranteed minimum of $75\%$.
 
 **Question:**
 
-All possible samples of size 2 are drawn with replacement from the population $\\{2, 4, 6\\}$. Find
+All possible samples of size 2 are drawn with replacement from the population ${2, 4, 6}$. Find
 the mean and variance of the sampling distribution of the sample mean.
 
 **Solution:**
 
-Population: $\\{2, 4, 6\\}$$\mu = 4$$\sigma^2 = \dfrac{(4+0+4)}{3} = \dfrac{8}{3}$.
+Population: ${2, 4, 6}$$\mu = 4$$\sigma^2 = \dfrac{(4+0+4)}{3} = \dfrac{8}{3}$.
 
 All samples of size 2 with replacement (9 samples):
 
@@ -509,7 +509,7 @@ consistency.
 
 **Question:**
 
-A data set is $\{5, 8, 10, 12, 15, 18, 45\}$. The value $45$ is suspected to be an outlier.
+A data set is ${5, 8, 10, 12, 15, 18, 45}$. The value $45$ is suspected to be an outlier.
 
 (a) Calculate the mean and standard deviation of all 7 values. (b) Calculate the mean and standard
 deviation after removing $45$. (c) Comment on the effect of the outlier.

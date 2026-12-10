@@ -1460,7 +1460,7 @@ Cuts are used to define single-valued branches (principal values).
 
 ### 18.2 The complex plane and stereographic projection
 
-The extended complex plane $\hat{\mathbb{C}} = \mathbb{C} \cup \{\infty\}$ is topologically a sphere
+The extended complex plane $\hat{\mathbb{C}} = \mathbb{C} \cup {\infty}$ is topologically a sphere
 (the Riemann sphere). Stereographic projection maps each point on the sphere (except the north pole)
 To a unique point in the complex plane.
 

@@ -51,7 +51,7 @@ to the limit. The $\sigma$-finiteness condition ensures the iterated integrals a
 $X \times Y$:
 
 $$
-\int_{X \times Y} f\, d(\mu \times \nu) = \int_0^\infty (\mu \times \nu)(\{f > t\})\, dt
+\int_{X \times Y} f\, d(\mu \times \nu) = \int_0^\infty (\mu \times \nu)({f > t})\, dt
 $$
 
 ### 8.3 Fubini's Theorem

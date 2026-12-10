@@ -892,19 +892,19 @@ Create two binomial heaps and merge them.
 
 Heap $H_1$: insert 3, 7, 1.
 
-- Insert 3: $H_1 = \{B_0: 3\}$
-- Insert 7: $H_1 = \{B_0: 3\} \cup \{B_0: 7\}$. Link:
+- Insert 3: $H_1 = {B_0: 3}$
+- Insert 7: $H_1 = {B_0: 3} \cup {B_0: 7}$. Link:
   $H_1 = \{B_1: \text{root}  3, \text{child}  7\}$
-- Insert 1: $H_1 = \{B_1: (3,7)\} \cup \{B_0: 1\}$. No linking (different degrees).
-  $H_1 = \{B_0: 1, B_1: (3,7)\}$
+- Insert 1: $H_1 = {B_1: (3,7)} \cup {B_0: 1}$. No linking (different degrees).
+  $H_1 = {B_0: 1, B_1: (3,7)}$
 
 Heap $H_2$: insert 5, 2.
 
-- Insert 5: $H_2 = \{B_0: 5\}$
-- Insert 2: $H_2 = \{B_0: 5\} \cup \{B_0: 2\}$. Link:
+- Insert 5: $H_2 = {B_0: 5}$
+- Insert 2: $H_2 = {B_0: 5} \cup {B_0: 2}$. Link:
   $H_2 = \{B_1: \text{root}  2, \text{child}  5\}$
 
-Merge $H_1$ and $H_2$: $\{B_0: 1, B_1: (3,7)\} \cup \{B_1: (2,5)\}$.
+Merge $H_1$ and $H_2$: ${B_0: 1, B_1: (3,7)} \cup {B_1: (2,5)}$.
 
 Both have $B_1$ trees. Link them (root 2 < root 3, so 3 becomes child of 2): $B_2$: root 2,
 children: 3 (with child 7), 5.
@@ -913,7 +913,7 @@ Final merged heap: $\{B_0: 1, B_2: \text{root}  2, \text{children}  [3, 5], \tex
 
 Minimum element: 1 (root of $B_0$).
 
-Extract-min: remove $B_0: 1$. Remaining: $\{B_2: 2, \ldots\}$. Minimum is now 2.
+Extract-min: remove $B_0: 1$. Remaining: ${B_2: 2, \ldots}$. Minimum is now 2.
 
 </details>
 
@@ -1061,7 +1061,7 @@ A_k(j) = \begin{cases} 2j & \text{if}  k = 0 \\ 0 & \text{if}  j = 0 \text{ and}
 $$
 
 $$
-\alpha(n) = \min\{k : A_k(1) \geq n\}
+\alpha(n) = \min{k : A_k(1) \geq n}
 $$
 
 **Key values:** $\alpha(1) = 0$, $\alpha(2) = 1$, $\alpha(4) = 2$, $\alpha(16) = 3$,
@@ -1249,7 +1249,7 @@ Update $A[3] += 5$: Update BIT[3] += 5 (BIT[3] = 9). Then BIT[4] += 5 (BIT[4] = 
 ### 6.1 Suffix Arrays
 
 A **suffix array** $\mathrm{SA}$ of a string $S$ of length $n$ is a permutation of
-$\{0, 1, \ldots, n-1\}$ such that
+${0, 1, \ldots, n-1}$ such that
 $S[\mathrm{SA}[0]..] < S[\mathrm{SA}[1]..] < \cdots < S[\mathrm{SA}[n-1]..]$ (lexicographic order of
 suffixes).
 

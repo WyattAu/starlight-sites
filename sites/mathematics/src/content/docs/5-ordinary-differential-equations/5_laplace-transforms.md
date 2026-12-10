@@ -22,7 +22,7 @@ description: "Laplace Transforms: comprehensive educational content notes with p
 The **Laplace transform** of $f(t)$ (defined for $t \geq 0$) is
 
 $$
-\mathcal{L}\{f(t)\} = F(s) = \int_0^{\infty} e^{-st} f(t)\, dt
+\mathcal{L}{f(t)} = F(s) = \int_0^{\infty} e^{-st} f(t)\, dt
 $$
 
 The transform exists when $f$ is piecewise continuous on $[0, \infty)$ and of **exponential order**:
@@ -30,28 +30,28 @@ $|f(t)| \leq Me^{at}$ for some $M, a > 0$.
 
 ### 5.2 Basic Properties
 
-**Theorem 5.1 (Linearity).** $\mathcal{L}\{af + bg\} = a\mathcal{L}\{f\} + b\mathcal{L}\{g\}$.
+**Theorem 5.1 (Linearity).** $\mathcal{L}{af + bg} = a\mathcal{L}{f} + b\mathcal{L}{g}$.
 
 **Theorem 5.2 (First Shifting).** $\mathcal{L}\{e^{at}f(t)\} = F(s - a)$.
 
-**Theorem 5.3 (Second Shifting).** $\mathcal{L}\{u_c(t)f(t - c)\} = e^{-cs}F(s)$ Where $u_c(t)$ is
+**Theorem 5.3 (Second Shifting).** $\mathcal{L}{u_c(t)f(t - c)} = e^{-cs}F(s)$ Where $u_c(t)$ is
 The unit step function.
 
-**Theorem 5.4 (Derivative).** $\mathcal{L}\{f"(t)\} = sF(s) - f(0)$.
+**Theorem 5.4 (Derivative).** $\mathcal{L}{f"(t)} = sF(s) - f(0)$.
 
 **Theorem 5.5 (n-th Derivative).**
 $\mathcal{L}\{f^{(n)}(t)\} = s^n F(s) - s^{n-1}f(0) - \cdots - f^{(n-1)}(0)$.
 
 **Theorem 5.6 (Integration).**
-$\mathcal{L}\left\{\int_0^t f(\tau)\, d\tau\right\} = \frac{F(s)}{s}$.
+$\mathcal{L}\left{\int_0^t f(\tau)\, d\tau\right} = \frac{F(s)}{s}$.
 
-**Theorem 5.7 (Convolution).** $\mathcal{L}\{f * g\} = F(s)G(s)$ Where
+**Theorem 5.7 (Convolution).** $\mathcal{L}{f * g} = F(s)G(s)$ Where
 $(f * g)(t) = \int_0^t f(\tau)g(t - \tau)\, d\tau$.
 
 ### 5.3 Proofs of Key Properties
 
 _Proof of Linearity._
-$\mathcal{L}\{af + bg\} = \int_0^{\infty} e^{-st}[af(t) + bg(t)]\, dt = a\int_0^{\infty} e^{-st}f(t)\, dt + b\int_0^{\infty} e^{-st}g(t)\, dt = aF(s) + bG(s)$.
+$\mathcal{L}{af + bg} = \int_0^{\infty} e^{-st}[af(t) + bg(t)]\, dt = a\int_0^{\infty} e^{-st}f(t)\, dt + b\int_0^{\infty} e^{-st}g(t)\, dt = aF(s) + bG(s)$.
 $\blacksquare$
 
 _Proof of First Shifting Theorem._
@@ -60,20 +60,20 @@ $\blacksquare$
 
 _Proof of Derivative Property._ Integrating by parts with $u = e^{-st}$, $dv = f'(t)\, dt$:
 
-$\mathcal{L}\{f'(t)\} = \left[e^{-st}f(t)\right]_0^{\infty} + s\int_0^{\infty} e^{-st}f(t)\, dt = -f(0) + sF(s) = sF(s) - f(0)$.
+$\mathcal{L}{f'(t)} = \left[e^{-st}f(t)\right]_0^{\infty} + s\int_0^{\infty} e^{-st}f(t)\, dt = -f(0) + sF(s) = sF(s) - f(0)$.
 
 The boundary term vanishes at $\infty$ because $f$ is of exponential order. $\blacksquare$
 
 _Proof of Integration Property._ Let $g(t) = \int_0^t f(\tau)\, d\tau$. Then $g'(t) = f(t)$ and
 $g(0) = 0$.
-$\mathcal{L}\{f(t)\} = \mathcal{L}\{g'(t)\} = s\mathcal{L}\{g(t)\} - g(0) = s\mathcal{L}\{g(t)\}$.
-Therefore $\mathcal{L}\{g(t)\} = F(s)/s$. $\blacksquare$
+$\mathcal{L}{f(t)} = \mathcal{L}{g'(t)} = s\mathcal{L}{g(t)} - g(0) = s\mathcal{L}{g(t)}$.
+Therefore $\mathcal{L}{g(t)} = F(s)/s$. $\blacksquare$
 
 ### 5.4 Common Laplace Transforms
 
 <div class="table-wrap">
 
-| $f(t)$           | $F(s) = \mathcal{L}\{f(t)\}$ |
+| $f(t)$           | $F(s) = \mathcal{L}{f(t)}$ |
 | ---------------- | ---------------------------- |
 | $1$              | $1/s$                        |
 | $t^n$            | $n!/s^{n+1}$                 |
@@ -93,7 +93,7 @@ Therefore $\mathcal{L}\{g(t)\} = F(s)/s$. $\blacksquare$
 **Procedure:**
 
 1. Take the Laplace transform of both sides of the ODE.
-2. Solve the resulting algebraic equation for $Y(s) = \mathcal{L}\{y(t)\}$.
+2. Solve the resulting algebraic equation for $Y(s) = \mathcal{L}{y(t)}$.
 3. Find the inverse Laplace transform to obtain $y(t)$.
 
 ### 5.6 Worked Example: Solving an IVP
@@ -123,8 +123,7 @@ $y(t) = \frac{\sin(2t) - 2t\cos(2t)}{16}$. $\blacksquare$
 
 ### 5.6b Worked Example: Partial Fractions for Inverse Laplace
 
-**Problem.** Find $\mathcal{L}^{-1}\left\{\frac{1}{s(s^2 + 4)}
-Ight\}$.
+**Problem.** Find $\mathcal{L}^{-1}\left\{\frac{1}{s(s^2 + 4)} \right\}$.
 
 <details>
 <summary>Solution</summary>
@@ -142,10 +141,10 @@ $f(t) = \frac{1}{4} - \frac{1}{4}\cos 2t$. $\blacksquare$
 </details>
 ### 5.7 Convolution Theorem
 
-**Theorem 5.8 (Convolution).** If $F(s) = \mathcal{L}\{f(t)\}$ and $G(s) = \mathcal{L}\{g(t)\}$ Then
+**Theorem 5.8 (Convolution).** If $F(s) = \mathcal{L}{f(t)}$ and $G(s) = \mathcal{L}{g(t)}$ Then
 
 $$
-\mathcal{L}\{f * g\} = F(s)G(s)
+\mathcal{L}{f * g} = F(s)G(s)
 $$
 
 Where $(f * g)(t) = \int_0^t f(\tau)g(t - \tau)\, d\tau$.
@@ -162,7 +161,7 @@ $= \int_0^{\infty} f(\tau)\left[\int_{\tau}^{\infty} e^{-st} g(t - \tau)\, dt\ri
 
 Swap the order of integration (Fubini):
 
-$= \int_0^{\infty} e^{-st}\left[\int_0^t f(\tau) g(t - \tau)\, d\tau\right] dt = \mathcal{L}\{(f * g)(t)\}$.
+$= \int_0^{\infty} e^{-st}\left[\int_0^t f(\tau) g(t - \tau)\, d\tau\right] dt = \mathcal{L}{(f * g)(t)}$.
 $\blacksquare$
 
 ### 5.8 Worked Example: Inverse Laplace Transform
@@ -232,11 +231,11 @@ $$
 It models a sudden switch being turned on at time $t = c$. The second shifting theorem states:
 
 $$
-\mathcal{L}\{u_c(t)f(t - c)\} = e^{-cs}F(s)
+\mathcal{L}{u_c(t)f(t - c)} = e^{-cs}F(s)
 $$
 
 Conversely, if $Y(s) = e^{-cs}G(s)$ Then $y(t) = u_c(t) \cdot g(t - c)$ where
-$g = \mathcal{L}^{-1}\{G\}$.
+$g = \mathcal{L}^{-1}{G}$.
 
 ### 5.11 The Dirac Delta Function
 
@@ -244,7 +243,7 @@ The **Dirac delta function** $\delta(t - c)$ satisfies
 $\int_0^{\infty} \delta(t - c)f(t)\, dt = f(c)$ for continuous $f$. It models an instantaneous
 Impulse.
 
-$\mathcal{L}\{\delta(t - c)\} = e^{-cs}$.
+$\mathcal{L}{\delta(t - c)} = e^{-cs}$.
 
 **Properties:**
 
@@ -311,13 +310,13 @@ a second-order ODE (which requires finding homogeneous and particular solutions,
 conditions, etc.), you transform the ODE into a polynomial equation for $Y(s)$, solve for $Y(s)$,
 and then invert.
 
-**The key insight:** The derivative property $\mathcal{L}\{f'(t)\} = sF(s) - f(0)$ converts
+**The key insight:** The derivative property $\mathcal{L}{f'(t)} = sF(s) - f(0)$ converts
 differentiation into multiplication by $s$. This means a differential equation like
 $y'' + 3y' + 2y = e^t$ becomes $(s^2 + 3s + 2)Y(s) = \frac{1}{s-1} + \text{initial condition
 terms}$, which is just algebra.
 
 **Why the convolution theorem matters:** The convolution $(f * g)(t) = \int_0^t f(\tau)g(t - \tau)\,d\tau$
-is hard to compute directly. But $\mathcal{L}\{f * g\} = F(s)G(s)$ means that convolution in the
+is hard to compute directly. But $\mathcal{L}{f * g} = F(s)G(s)$ means that convolution in the
 time domain becomes multiplication in the frequency domain. This is the same principle behind
 Fourier transforms and signal processing.
 

@@ -353,7 +353,7 @@ This contradicts the assumption that $p_1, \ldots, p_n$ are all primes of the fo
 > Show that among any $n + 1$ integers, there exist two whose difference is divisible by $n$.
 
 **Solution.** Consider the residues of the $n + 1$ integers modulo $n$. The residues are in
-$\{0, 1, 2, \ldots, n - 1\}$ Giving $n$ residue classes.
+${0, 1, 2, \ldots, n - 1}$ Giving $n$ residue classes.
 
 By the pigeonhole principle, since we have $n + 1$ integers and $n$ residue classes, at least two
 Integers share the same residue. If these are $a$ and $b$ Then $n \mid (a - b)$.

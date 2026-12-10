@@ -509,7 +509,7 @@ A **semaphore** is an integer variable $S$ accessed only through two atomic oper
 **Counting semaphore:** $S$ takes any non-negative integer. Controls access to a resource with
 Multiple instances.
 
-**Binary semaphore:** $S \in \{0, 1\}$. Functionally similar to a mutex, but can be signalled by any
+**Binary semaphore:** $S \in {0, 1}$. Functionally similar to a mutex, but can be signalled by any
 Process (not just the owner).
 
 ```c
@@ -853,7 +853,7 @@ _Detection:_
 1. Work = 1. No process has $\mathrm{Request} \leq 1$.
 2. No process can proceed. All three are deadlocked.
 
-The system is in an **unsafe state** with a deadlock involving $\{P_0, P_1, P_2\}$.
+The system is in an **unsafe state** with a deadlock involving ${P_0, P_1, P_2}$.
 
 _Recovery:_ Preempt 3 units from $P_0$ (reducing its allocation to 2). Now Available = 4. $P_1$ can
 proceed ($\mathrm{Request_1} = 2 \leq 4$). After $P_1$ finishes, Available = $4 + 2 = 6$. $P_0$:
@@ -2027,7 +2027,7 @@ Yes. If $P_0$ holds $R_0$ and requests $R_1$; $P_1$ holds $R_1$ and requests $R_
 $R_2$ and requests $R_0$ We have circular wait: $P_0 \to R_1 \to P_1 \to R_2 \to P_2 \to R_0
 \to P_0$.
 All four Coffman conditions hold (mutual exclusion, hold-and-wait, no preemption, Circular wait), so
-deadlock exists. The deadlocked set is $\{P_0, P_1, P_2\}$.
+deadlock exists. The deadlocked set is ${P_0, P_1, P_2}$.
 
 If instead $P_0$ holds $R_0$ and requests $R_2$; $P_1$ holds $R_1$ and requests $R_0$; $P_2$ holds
 $R_2$ and requests $R_1$ The same circular wait exists.

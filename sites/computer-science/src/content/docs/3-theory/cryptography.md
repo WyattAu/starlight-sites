@@ -281,7 +281,7 @@ ECDSA_VERIFY(msg, sig (r,s), public_key Q):
 
 ### 4.1 Properties
 
-A cryptographic hash function $H: \{0,1\}^* \to \{0,1\}^n$ should have:
+A cryptographic hash function $H: {0,1}^* \to {0,1}^n$ should have:
 
 1. **Preimage resistance:** Given $h$, hard to find $m$ such that $H(m) = h$.
 2. **Second preimage resistance:** Given $m_1$, hard to find $m_2 \neq m_1$ with $H(m_1) = H(m_2)$.

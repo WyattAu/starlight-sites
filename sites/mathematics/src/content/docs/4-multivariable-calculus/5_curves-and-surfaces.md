@@ -324,7 +324,7 @@ Parametrise the surface. Solve for $z = 4 - 2x - 2y$ where $x \geq 0$, $y \geq 0
 $2x + 2y \leq 4$ or $x + y \leq 2$.
 
 $\mathbf{r}(x,y) = (x,\, y,\, 4 - 2x - 2y)$,
-$D = \\{(x,y) : x \geq 0,\, y \geq 0,\, x + y \leq 2\\}$.
+$D = {(x,y) : x \geq 0,\, y \geq 0,\, x + y \leq 2}$.
 
 $\mathbf{r}_x = (1,\, 0,\, -2)$, $\mathbf{r}_y = (0,\, 1,\, -2)$.
 

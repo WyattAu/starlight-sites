@@ -308,7 +308,7 @@ Since the geometric multiplicity (1) is less than the algebraic multiplicity (2)
 
 ### P11, Inner Product Spaces
 
-Let $V = P_2(\mathbb{R})$ with inner product $\langle f, g \rangle = \int_0^1 f(x)g(x) \, dx$. Apply the Gram-Schmidt process to the basis $\{1, x, x^2\}$.
+Let $V = P_2(\mathbb{R})$ with inner product $\langle f, g \rangle = \int_0^1 f(x)g(x) \, dx$. Apply the Gram-Schmidt process to the basis ${1, x, x^2}$.
 
 **Solution:**
 
@@ -607,7 +607,7 @@ By Sylow's theorems:
 - The number $n_5$ of Sylow 5-subgroups satisfies $n_5 \equiv 1 \pmod{5}$ and $n_5 \mid 3$. So $n_5 = 1$.
 - The number $n_3$ of Sylow 3-subgroups satisfies $n_3 \equiv 1 \pmod{3}$ and $n_3 \mid 5$. So $n_3 = 1$.
 
-Since both Sylow subgroups are unique, they are normal. Let $P \cong \mathbb{Z}_5$ and $Q \cong \mathbb{Z}_3$. Since $P \cap Q = \{e\}$ and $PQ = G$, we have $G \cong P \times Q \cong \mathbb{Z}_5 \times \mathbb{Z}_3 \cong \mathbb{Z}_{15}$ (since $\gcd(3,5) = 1$). Therefore $G$ is cyclic.
+Since both Sylow subgroups are unique, they are normal. Let $P \cong \mathbb{Z}_5$ and $Q \cong \mathbb{Z}_3$. Since $P \cap Q = {e}$ and $PQ = G$, we have $G \cong P \times Q \cong \mathbb{Z}_5 \times \mathbb{Z}_3 \cong \mathbb{Z}_{15}$ (since $\gcd(3,5) = 1$). Therefore $G$ is cyclic.
 
 `medium`1 mark
 
@@ -731,7 +731,7 @@ Prove that if $f$ is Riemann integrable on $[a,b]$ and $f(x) \geq 0$ for all $x$
 
 **Solution:**
 
-For any partition $P = \{x_0, x_1, \ldots, x_n\}$ of $[a,b]$, the lower Darboux sum is:
+For any partition $P = {x_0, x_1, \ldots, x_n}$ of $[a,b]$, the lower Darboux sum is:
 
 $$
 L(f, P) = \sum_{i=1}^n m_i \Delta x_i
@@ -753,9 +753,9 @@ Prove that a closed and bounded subset of $\mathbb{R}$ is compact (Heine-Borel t
 
 **Theorem:** A subset $K \subseteq \mathbb{R}$ is compact if and only if it is closed and bounded.
 
-**Proof ($\Rightarrow$):** If $K$ is compact, consider the open cover $\{(-n, n) : n \in \mathbb{N}\}$. This has a finite subcover $\{(-n_1, n_1), \ldots, (-n_k, n_k)\}$, so $K \subseteq (-N, N)$ where $N = \max(n_i)$. Thus $K$ is bounded.
+**Proof ($\Rightarrow$):** If $K$ is compact, consider the open cover $\{(-n, n) : n \in \mathbb{N}\}$. This has a finite subcover ${(-n_1, n_1), \ldots, (-n_k, n_k)}$, so $K \subseteq (-N, N)$ where $N = \max(n_i)$. Thus $K$ is bounded.
 
-To show $K$ is closed, suppose $x$ is a limit point of $K$ but $x \notin K$. For each $k \in \mathbb{N}$, the set $U_k = \mathbb{R} \setminus [x - 1/k, x + 1/k]$ is open. The family $\{U_k\}$ covers $K$ (since $x \notin K$, each point of $K$ is at positive distance from $x$). By compactness, $K \subseteq U_{k_1} \cup \cdots \cup U_{k_m} = \mathbb{R} \setminus [x - 1/N, x + 1/N]$ where $N = \max(k_i)$. But $x$ is a limit point, so $K \cap (x - 1/N, x + 1/N) \neq \emptyset$, contradiction.
+To show $K$ is closed, suppose $x$ is a limit point of $K$ but $x \notin K$. For each $k \in \mathbb{N}$, the set $U_k = \mathbb{R} \setminus [x - 1/k, x + 1/k]$ is open. The family ${U_k}$ covers $K$ (since $x \notin K$, each point of $K$ is at positive distance from $x$). By compactness, $K \subseteq U_{k_1} \cup \cdots \cup U_{k_m} = \mathbb{R} \setminus [x - 1/N, x + 1/N]$ where $N = \max(k_i)$. But $x$ is a limit point, so $K \cap (x - 1/N, x + 1/N) \neq \emptyset$, contradiction.
 
 `hard`1 mark
 

@@ -277,7 +277,7 @@ SIGNAL(S):        // V(S), up
 
 **Types:**
 
-- **Binary semaphore:** $S \in \{0, 1\}$, acts like a mutex.
+- **Binary semaphore:** $S \in {0, 1}$, acts like a mutex.
 - **Counting semaphore:** $S \geq 0$, controls access to a resource with multiple instances.
 
 ### 3.5 Classic Synchronization Problems

@@ -36,7 +36,7 @@ finite intersections ($A \cap B = (A^c \cup B^c)^c$), and under set difference
 ### 1.2 Sigma-Algebras
 
 An algebra $\mathcal{F}$ is called a **$\sigma$-algebra** (or sigma-algebra) if it is also closed
-under **countable unions**: if $\{A_n\}_{n=1}^{\infty} \subseteq \mathcal{F}$, then
+under **countable unions**: if ${A_n}_{n=1}^{\infty} \subseteq \mathcal{F}$, then
 $\bigcup_{n=1}^{\infty} A_n \in \mathcal{F}$.
 
 The pair $(X, \mathcal{F})$ is called a **measurable space**.
@@ -69,11 +69,11 @@ $\mathcal{O}$ is the collection of open sets, $\mathcal{C}$ is the collection of
 $\mathcal{K}$ is the collection of compact sets.
 
 **Proposition 1.3.** $\mathcal{B}(\mathbb{R})$ contains all intervals: $(a, b)$, $[a, b]$, $(a, b]$,
-$[a, b)$ for $a, b \in \mathbb{R} \cup \{-\infty, +\infty\}$.
+$[a, b)$ for $a, b \in \mathbb{R} \cup {-\infty, +\infty}$.
 
 ### 1.4 Examples
 
-**Example 1.** For any set $X$, $\{\varnothing, X\}$ and $\mathcal{P}(X)$ are $\sigma$-algebras (the
+**Example 1.** For any set $X$, ${\varnothing, X}$ and $\mathcal{P}(X)$ are $\sigma$-algebras (the
 trivial and discrete $\sigma$-algebras).
 
 **Example 2.** The countable-cocountable $\sigma$-algebra on $X$:
@@ -125,7 +125,7 @@ the $\sigma$-algebra it generates is at most the size of the continuum, while th
 $\sigma$-algebra on an uncountable $X$ contains uncountably many cocountable sets (each
 complement of a singleton). Contradiction. $\blacksquare$
 
-**Problem 2.** Prove that if $\mathcal{F}$ is a $\sigma$-algebra and $\{A_n\} \subseteq \mathcal{F}$,
+**Problem 2.** Prove that if $\mathcal{F}$ is a $\sigma$-algebra and ${A_n} \subseteq \mathcal{F}$,
 then $\limsup_{n\to\infty} A_n = \bigcap_{n=1}^\infty \bigcup_{k=n}^\infty A_k \in \mathcal{F}$.
 
 **Solution.** For each $n$, $\bigcup_{k=n}^\infty A_k \in \mathcal{F}$ (countable union). The

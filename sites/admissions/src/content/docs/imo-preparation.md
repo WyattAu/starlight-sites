@@ -84,7 +84,7 @@ BMO level. Key features include:
 
 ### 2.1 Euler's Theorem and the Totient Function
 
-Euler's totient function $\phi(n)$ counts the integers in $\{1, 2, \ldots, n\}$ that are coprime to
+Euler's totient function $\phi(n)$ counts the integers in ${1, 2, \ldots, n}$ that are coprime to
 $n$. For prime $p$: $\phi(p) = p - 1$. For $n = p_1^{a_1} \cdots p_k^{a_k}$:
 
 \phi(n) = n \prod_{p \mid n}\left(1 - \frac{1}{p}\right)

@@ -129,7 +129,7 @@ at $0$, even though it satisfies the intermediate value property on every neighb
 
 **Definition.** A function $f : X \to Y$ is **open** if the image of every open set is open; it is
 **closed** if the image of every closed set is closed. Continuity does not imply openness: the
-constant function $f(x) = c$ is continuous but not open (the image $\{c\}$ is not open in
+constant function $f(x) = c$ is continuous but not open (the image ${c}$ is not open in
 $\mathbb{R}$). The projection $\pi : X \times Y \to X$ is open but not necessarily closed.
 
 **Proposition 4.4.** A bijective continuous function is a homeomorphism iff it is open (equivalently,
@@ -201,7 +201,7 @@ $\sim$ is an equivalence relation on $X$, then $X/{\sim}$ with the quotient topo
 equivalence classes with the finest topology making the projection continuous.
 
 **Example 4.9.** The unit interval $[0, 1]$ with endpoints identified yields the circle $S^1$:
-$[0, 1] / \{0 \sim 1\} \cong S^1$. The unit square with opposite edges identified yields the torus.
+$[0, 1] / {0 \sim 1} \cong S^1$. The unit square with opposite edges identified yields the torus.
 
 ### 4.6 Worked Example: Proving Two Spaces are Not Homeomorphic
 
@@ -211,8 +211,8 @@ $[0, 1] / \{0 \sim 1\} \cong S^1$. The unit square with opposite edges identifie
 <summary>Solution</summary>
 
 Suppose $f : [0, 1] \to (0, 1)$ is a homeomorphism. Then removing the point $0$ from $[0, 1]$ leaves
-$[0, 1] \setminus \{0\} = (0, 1]$, which is connected. Removing $f(0)$ from $(0, 1)$ leaves
-$(0, 1) \setminus \{f(0)\} = (0, f(0)) \cup (f(0), 1)$, which is disconnected. Since connectedness is
+$[0, 1] \setminus {0} = (0, 1]$, which is connected. Removing $f(0)$ from $(0, 1)$ leaves
+$(0, 1) \setminus {f(0)} = (0, f(0)) \cup (f(0), 1)$, which is disconnected. Since connectedness is
 preserved by homeomorphisms, this is a contradiction.
 
 $\blacksquare$
@@ -248,7 +248,7 @@ $\blacksquare$
 A continuous bijection is not necessarily a homeomorphism. The inverse function must also be continuous. For example, the map $f: [0, 2\pi) \to S^1$ defined by $f(t) = (\cos t, \sin t)$ is a continuous bijection, but its inverse is not continuous at $(1, 0)$. A bijective continuous map is a homeomorphism if and only if it is open (or equivalently, closed).
 
 **Mistake 2: Confusing open maps with continuous maps.**
-A function can be continuous without being open, and vice versa. The constant function $f(x) = c$ is continuous but not open (the image of any open set is $\{c\}$, which is not open). The projection $\pi: \mathbb{R}^2 \to \mathbb{R}$ is open but not closed (the image of the closed hyperbola $\{(x, y) : xy = 1\}$ is $\mathbb{R} \setminus \{0\}$, which is not closed).
+A function can be continuous without being open, and vice versa. The constant function $f(x) = c$ is continuous but not open (the image of any open set is ${c}$, which is not open). The projection $\pi: \mathbb{R}^2 \to \mathbb{R}$ is open but not closed (the image of the closed hyperbola ${(x, y) : xy = 1}$ is $\mathbb{R} \setminus {0}$, which is not closed).
 
 **Mistake 3: Forgetting that homeomorphism is an equivalence relation.**
 Homeomorphism is reflexive (the identity map is a homeomorphism), symmetric (the inverse of a homeomorphism is a homeomorphism), and transitive (the composition of homeomorphisms is a homeomorphism). Failing to check any of these can lead to errors when classifying spaces up to homeomorphism.

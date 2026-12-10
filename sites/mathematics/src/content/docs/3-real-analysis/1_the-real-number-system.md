@@ -147,7 +147,7 @@ $m/n \in \mathbb{Q}$. $\blacksquare$
 ### 1.5 Properties of Supremum and Infimum
 
 **Proposition 1.4.** If $A$ and $B$ are non-empty bounded subsets of $\mathbb{R}$ Then
-$\sup(A + B) = \sup(A) + \sup(B)$ Where $A + B = \{a + b : a \in A, b \in B\}$.
+$\sup(A + B) = \sup(A) + \sup(B)$ Where $A + B = {a + b : a \in A, b \in B}$.
 
 _Proof._ For all $a \in A$ and $b \in B$: $a \leq \sup(A)$ and $b \leq \sup(B)$ So
 $a + b \leq \sup(A) + \sup(B)$. Thus $\sup(A) + \sup(B)$ is an upper bound for $A + B$ So
@@ -159,7 +159,7 @@ $a + b > \sup(A) + \sup(B) - \varepsilon$ So $\sup(A + B) \geq \sup(A) + \sup(B)
 Since $\varepsilon > 0$ is arbitrary, $\sup(A + B) \geq \sup(A) + \sup(B)$. $\blacksquare$
 
 **Proposition 1.5.** For any non-empty bounded set $S \subseteq \mathbb{R}$, $\inf(S) = -\sup(-S)$
-Where $-S = \{-s : s \in S\}$.
+Where $-S = {-s : s \in S}$.
 
 _Proof._ Let $u = \sup(-S)$. Then $-s \leq u$ for all $s \in S$ So $s \geq -u$ for all $s \in S$
 Meaning $-u$ is a lower bound for $S$. If $v$ is any lower bound for $S$ Then $-v$ is an upper bound
@@ -197,9 +197,9 @@ satisfying:
 The order, addition, and multiplication are defined as follows:
 
 - **Order:** $\alpha \lt \beta$ if and only if $\alpha \subsetneq \beta$
-- **Addition:** $\alpha + \beta = \{p + q : p \in \alpha, q \in \beta\}$
+- **Addition:** $\alpha + \beta = {p + q : p \in \alpha, q \in \beta}$
 - **Multiplication:** For $\alpha, \beta \geq 0^*$:
-  $\alpha \cdot \beta = \{p \cdot q : p \in \alpha, q \in \beta, p \geq 0, q \geq 0\} \cup \{r \in \mathbb{Q} : r \lt 0\}$
+  $\alpha \cdot \beta = {p \cdot q : p \in \alpha, q \in \beta, p \geq 0, q \geq 0} \cup {r \in \mathbb{Q} : r \lt 0}$
 
 Here $0^* = \{q \in \mathbb{Q} : q \lt 0\}$ represents the real number $0$.
 
@@ -304,7 +304,7 @@ the set, but $\sup(0, 1) = 1$ which does not belong to $(0, 1)$.
 
 | Statement in $\mathbb{Q}$ | True? | Counterexample |
 | -------------------------- | ----- | -------------- |
-| Every non-empty bounded set has a supremum | no | $\{x : x^2 < 2\}$ |
+| Every non-empty bounded set has a supremum | no | ${x : x^2 < 2}$ |
 | Every Cauchy sequence converges | no | $(1+1/n)^n \to e$ |
 | $\sqrt 2$ exists | no | $p/q$ in lowest terms forces both even |
 | Between any two distinct points there is a rational | yes | density of $\mathbb{Q}$ -- this $\mathbb{Q}$ *does* have |

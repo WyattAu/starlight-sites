@@ -19,7 +19,7 @@ description: "A defines a sequence by expressing in terms of previous terms. Com
 
 ### 6.1 Definition
 
-A **recurrence relation** defines a sequence $\{a_n\}$ by expressing $a_n$ in terms of previous
+A **recurrence relation** defines a sequence ${a_n}$ by expressing $a_n$ in terms of previous
 terms.
 
 **Example.** Fibonacci: $F_n = F_{n-1} + F_{n-2}$ With $F_0 = 0$, $F_1 = 1$.
@@ -71,7 +71,7 @@ So $a_n = (1 + 2n) \cdot 2^n$. $\blacksquare$
 
 ### 6.4 Generating Functions
 
-The **generating function** of a sequence $\{a_n\}$ is
+The **generating function** of a sequence ${a_n}$ is
 
 $$
 G(x) = \sum_{n=0}^{\infty} a_n x^n

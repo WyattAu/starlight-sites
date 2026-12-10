@@ -275,7 +275,7 @@ The remainder is $R_3(x) = \frac{e^\xi}{24} x^4$ for some $\xi$ between $0$ and 
 <details>
 <summary>Worked Example: Approximate $\sin(0.1)$ with error less than $10^{-10}$</summary>
 
-_Solution._ For $f(x) = \sin x$ about $a = 0$: $f^{(k)}(0) \in \{0, 1, -1\}$ and the Taylor
+_Solution._ For $f(x) = \sin x$ about $a = 0$: $f^{(k)}(0) \in {0, 1, -1}$ and the Taylor
 Polynomial of degree $n$ has the form $T_n(x) = x - x^3/3! + x^5/5! - \cdots$ (odd terms only).
 
 The Lagrange remainder is

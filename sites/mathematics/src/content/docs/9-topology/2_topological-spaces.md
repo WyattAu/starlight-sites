@@ -30,10 +30,10 @@ The collection $\tau$ is called a **topology** on $X$.
 
 ### 2.2 Examples of Topologies
 
-**Example 2.1.** Let $X = \{a, b, c\}$. The collection
+**Example 2.1.** Let $X = {a, b, c}$. The collection
 
 $$
-\tau = \{\emptyset, \{a\}, \{a, b\}, \{a, b, c\}\}
+\tau = {\emptyset, {a}, {a, b}, {a, b, c}}
 $$
 
 is a topology on $X$.
@@ -41,7 +41,7 @@ is a topology on $X$.
 **Example 2.2 (Discrete topology).** For any set $X$, let $\tau_d = \mathcal{P}(X)$ (all subsets of
 $X$). This is the **discrete topology**, every subset is open.
 
-**Example 2.3 (Indiscrete topology).** For any set $X$, let $\tau_i = \{\emptyset, X\}$. This is the
+**Example 2.3 (Indiscrete topology).** For any set $X$, let $\tau_i = {\emptyset, X}$. This is the
 **indiscrete topology** (or trivial topology).
 
 **Example 2.4 (Cofinite topology).** For any infinite set $X$, let $\tau_c$ consist of $\emptyset$
@@ -76,7 +76,7 @@ forms a basis for the standard topology on $\mathbb{R}^n$.
 topology** on $Y$ is
 
 $$
-\tau_Y = \{U \cap Y : U \in \tau\}.
+\tau_Y = {U \cap Y : U \in \tau}.
 $$
 
 **Proposition 2.1.** If $\mathcal{B}$ is a basis for $\tau$, then $\{B \cap Y : B \in \mathcal{B}\}$
@@ -104,7 +104,7 @@ basis criterion used everywhere afterwards.
 
 **Proposition (the standard topology on $\mathbb{R}$ is a topology).**
 
-*Proof.* Let $\{U_\alpha\}_{\alpha \in A}$ be any collection of open sets and
+*Proof.* Let ${U_\alpha}_{\alpha \in A}$ be any collection of open sets and
 $x \in \bigcup_\alpha U_\alpha$. Then $x \in U_{\alpha_0}$ for some
 $\alpha_0$, so some $\varepsilon > 0$ has $(x - \varepsilon, x + \varepsilon) \subseteq U_{\alpha_0} \subseteq \bigcup_\alpha U_\alpha$; the union is open.
 Arbitrariness of the collection was used nowhere: any sub-collection, however
@@ -122,12 +122,12 @@ minimum. $\blacksquare$
 intersection
 
 $$
-\bigcap_{n=1}^{\infty} \left(-\tfrac{1}{n}, \tfrac{1}{n}\right) = \{0\}
+\bigcap_{n=1}^{\infty} \left(-\tfrac{1}{n}, \tfrac{1}{n}\right) = {0}
 $$
 
 is *not* open: no $\varepsilon$-ball about $0$ fits inside the singleton. The
 mechanism of the finite proof fails at exactly this point; an infinite set of
-positive numbers $\{\varepsilon_n\}$ can have infimum zero, so the "minimum"
+positive numbers ${\varepsilon_n}$ can have infimum zero, so the "minimum"
 step has nothing to take. Every equivalent definition of openness inherits the
 restriction, and the failure is not pathological: singletons being open would
 make *every* set open (any set is a union of singletons), collapsing the
@@ -137,9 +137,9 @@ interesting.
 
 **Proposition (the cofinite topology is a topology, on any set $X$).**
 
-*Proof.* Let $\tau_c = \{\emptyset\} \cup \{U : X \setminus U \text{ is finite}\}$.
+*Proof.* Let $\tau_c = {\emptyset} \cup {U : X \setminus U \text{ is finite}}$.
 
-*Arbitrary unions.* Let $\{U_\alpha\}$ be cofinite-or-empty and form
+*Arbitrary unions.* Let ${U_\alpha}$ be cofinite-or-empty and form
 $U = \bigcup_\alpha U_\alpha$. If every $U_\alpha = \emptyset$ then $U = \emptyset \in \tau_c$. Otherwise some $U_{\alpha_0}$ is cofinite, so
 $X \setminus U \subseteq X \setminus U_{\alpha_0}$ is finite (a subset of a
 finite set), and $U \in \tau_c$. Note the union's complement only *shrinks*.
@@ -154,7 +154,7 @@ a finite union of finite sets, hence finite; so the intersection is cofinite.
 $\blacksquare$
 
 The proof shows precisely where infinitude breaks: an *arbitrary* union of
-complements would be an arbitrary union of finite sets, which can be infinite: $\bigcup_n (\mathbb{N} \setminus \{n\}) = \mathbb{N}$, and $\mathbb{N}$
+complements would be an arbitrary union of finite sets, which can be infinite: $\bigcup_n (\mathbb{N} \setminus {n}) = \mathbb{N}$, and $\mathbb{N}$
 itself is not cofinite-complement. The finite-intersections axiom is what the
 cofinite topology can satisfy; the arbitrary-union complement behaviour is what
 it cannot exceed.
@@ -224,10 +224,10 @@ triangle-inequality geometry the metric-space chapter uses.
 
 | Topology       | Basis                              | Separation        | Properties                                |
 | -------------- | ---------------------------------- | ----------------- | ----------------------------------------- |
-| Discrete       | $\{\{x\} : x \in X\}$              | Completely normal | Every function from $X$ is continuous     |
-| Indiscrete     | $\{X\}$                            | Not $T_0$         | Every function to $X$ is continuous       |
+| Discrete       | ${{x} : x \in X}$              | Completely normal | Every function from $X$ is continuous     |
+| Indiscrete     | ${X}$                            | Not $T_0$         | Every function to $X$ is continuous       |
 | Cofinite       | $\{X \setminus F : F\text{ finite}\}$ | $T_1$ but not $T_2$ | Compact (any $X$)                         |
-| Standard ($\mathbb{R}$) | $\{(a,b) : a<b\}$        | $T_4$ (normal)    | Connected, separable, Lindelöf            |
+| Standard ($\mathbb{R}$) | ${(a,b) : a<b}$        | $T_4$ (normal)    | Connected, separable, Lindelöf            |
 | Subspace       | $\{B \cap Y : B \in \mathcal{B}_X\}$ | Inherits $T_0,T_1,T_2$ | Open sets = intersections with $Y$        |
 
 </div>
@@ -237,7 +237,7 @@ These examples span the spectrum from finest (discrete, many open sets) to coars
 ### 2.7 Common Pitfalls
 
 - **Assuming all topologies are metric.** The cofinite topology on an infinite set is not Hausdorff ($T_2$) and cannot arise from a metric. **Fix:** Metric spaces are a proper subclass of topological spaces; many useful topologies are non-metrisable.
-- **Thinking arbitrary intersections of open sets are open.** Only finite intersections are guaranteed. **Fix:** Counterexample: in $\mathbb{R}$, $\bigcap_{n=1}^\infty (-1/n, 1/n) = \{0\}$, which is not open.
+- **Thinking arbitrary intersections of open sets are open.** Only finite intersections are guaranteed. **Fix:** Counterexample: in $\mathbb{R}$, $\bigcap_{n=1}^\infty (-1/n, 1/n) = {0}$, which is not open.
 - **Confusing open and closed sets.** A set can be both (clopen: $\emptyset$ and $X$), neither, or one without the other. **Fix:** Topology defines open sets; closed sets are complements. Check the definition, not intuition from $\mathbb{R}$.
 - **Assuming the subspace topology is intuitive.** A set can be open in $Y \subseteq X$ without being open in $X$. **Fix:** $[0, 1/2)$ is open in $[0,1]$ with subspace topology because $[0,1/2) = (-1/2, 1/2) \cap [0,1]$.
 
@@ -251,15 +251,15 @@ These examples span the spectrum from finest (discrete, many open sets) to coars
 
 ### 2.9 Worked Example: Comparing Topologies on a Finite Set
 
-**Problem.** Let $X = \{1,2,3\}$. List all possible topologies on $X$ that are strictly finer than $\tau_1 = \{\emptyset, X\}$ and strictly coarser than $\tau_2 = \mathcal{P}(X)$. How many are there?
+**Problem.** Let $X = {1,2,3}$. List all possible topologies on $X$ that are strictly finer than $\tau_1 = {\emptyset, X}$ and strictly coarser than $\tau_2 = \mathcal{P}(X)$. How many are there?
 
 **Solution.** $\tau_1$ is the indiscrete topology (2 open sets). $\tau_2$ is the discrete topology (8 open sets). Any topology strictly between them must have at least 3 and at most 7 open sets.
 
 We need $\tau$ such that $\tau_1 \subsetneq \tau \subsetneq \tau_2$. By checking all collections that satisfy the three axioms, we find three such topologies:
 
-- $\tau_a = \{\emptyset, \{1\}, X\}$ (coarsest refinement)
-- $\tau_b = \{\emptyset, \{1,2\}, X\}$
-- $\tau_c = \{\emptyset, \{1\}, \{2\}, \{1,2\}, X\}$ (contains two singletons)
+- $\tau_a = {\emptyset, {1}, X}$ (coarsest refinement)
+- $\tau_b = {\emptyset, {1,2}, X}$
+- $\tau_c = {\emptyset, {1}, {2}, {1,2}, X}$ (contains two singletons)
 
 Each is strictly finer than the indiscrete topology (adds at least one non-trivial open set) and strictly coarser than the discrete topology (omits at least one singleton). There are three distinct intermediate topologies up to relabelling of points.
 

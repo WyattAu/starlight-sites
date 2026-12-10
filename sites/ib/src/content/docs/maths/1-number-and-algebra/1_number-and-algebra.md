@@ -37,7 +37,7 @@ specifying a property that its members satisfy.
 A set can be defined by a property:
 
 $$
-\{x \in \mathbb{R} \mid x^2 - 4 = 0\} = \{-2, 2\}
+{x \in \mathbb{R} \mid x^2 - 4 = 0} = {-2, 2}
 $$
 
 The vertical bar is read "such that."
@@ -48,8 +48,8 @@ Let $A$ and $B$ be subsets of a universal set $U$.
 
 - **Union:** $A \cup B = \{x \in U \mid x \in A \mathrm{ or } x \in B\}$
 - **Intersection:** $A \cap B = \{x \in U \mid x \in A \mathrm{ and } x \in B\}$
-- **Complement:** $A" = \{x \in U \mid x \notin A\}$
-- **Set difference:** $A \setminus B = \{x \in A \mid x \notin B\}$
+- **Complement:** $A" = {x \in U \mid x \notin A}$
+- **Set difference:** $A \setminus B = {x \in A \mid x \notin B}$
 
 These operations are conveniently visualised with Venn diagrams. In a Venn diagram, the universal
 Set $U$ is drawn as a rectangle, and subsets are drawn as overlapping circles. The union $A \cup B$
@@ -88,8 +88,8 @@ If $|A| = n$ Then $|\mathcal{P}(A)| = 2^n$.
 <details>
 <summary>Worked example: Power set</summary>
 
-Let $A = \{1, 2, 3\}$. Then
-$\mathcal{P}(A) = \big\{\emptyset,\, \{1\},\, \{2\},\, \{3\},\, \{1,2\},\, \{1,3\},\, \{2,3\},\, \{1,2,3\}\big\}$.
+Let $A = {1, 2, 3}$. Then
+$\mathcal{P}(A) = \big{\emptyset,\, {1},\, {2},\, {3},\, {1,2},\, {1,3},\, {2,3},\, {1,2,3}\big}$.
 
 There are $2^3 = 8$ subsets, as expected.
 
@@ -147,7 +147,7 @@ $$
   not a function.
 - $f_2: \mathbb{R} \to \mathbb{R},\; f_2(x) = \frac{1}{x}$, At $x = 0$, $f_2(0)$ is undefined, so
   not every element of the domain is mapped. Redefine as
-  $f_2: \mathbb{R} \setminus \{0\} \to \mathbb{R}$.
+  $f_2: \mathbb{R} \setminus {0} \to \mathbb{R}$.
 - $f_3: \emptyset \to Y$, Since no elements are in the domain, uniqueness is vacuously satisfied.
   This is a valid (empty) function.
 
@@ -158,7 +158,7 @@ $$
 The **range** ($A$) of a function $f: X \to Y$ is the set of all values actually produced:
 
 $$
-A = \{f(x) \mid x \in X\}, \quad A \subseteq Y
+A = {f(x) \mid x \in X}, \quad A \subseteq Y
 $$
 
 ### Classes of Functions
@@ -219,12 +219,12 @@ It is bijective.
 <summary>Example: Finding an inverse function</summary>
 
 Let $f: \mathbb{R} \to \mathbb{R},\; f(x) = \frac{2x + 1}{x - 3}$ With domain
-$\mathbb{R} \setminus \{3\}$.
+$\mathbb{R} \setminus {3}$.
 
 Set $y = \frac{2x+1}{x-3}$. Then $y(x-3) = 2x+1$ So $yx - 3y = 2x + 1$ Hence $x(y-2) = 3y+1$ Giving
 $x = \frac{3y+1}{y-2}$.
 
-Therefore $f^{-1}(x) = \frac{3x+1}{x-2}$ with domain $\mathbb{R} \setminus \{2\}$.
+Therefore $f^{-1}(x) = \frac{3x+1}{x-2}$ with domain $\mathbb{R} \setminus {2}$.
 
 </details>
 
@@ -232,7 +232,7 @@ Therefore $f^{-1}(x) = \frac{3x+1}{x-2}$ with domain $\mathbb{R} \setminus \{2\}
 
 A function $f$ is **self-inverse** if $f(f(x)) = x$ for all $x$ in the domain, i.e. $f^{-1} = f$.
 
-Common examples: $f(x) = \frac{1}{x}$ on $\mathbb{R} \setminus \{0\}$; $f(x) = a - x$ on
+Common examples: $f(x) = \frac{1}{x}$ on $\mathbb{R} \setminus {0}$; $f(x) = a - x$ on
 $\mathbb{R}$.
 
 ### Domain Restriction to Achieve Injectivity
@@ -826,8 +826,8 @@ Sets are collections that define membership -- like a guest list for a party whe
 
 ### Confusing Subset and Element
 
-$1 \in \{1, 2, 3\}$ but $1 \notin \{\{1\}, 2, 3\}$. In the second set, $\{1\}$ is an element, not
-$1$. Meanwhile, $\{1\} \subseteq \{1, 2, 3\}$ is true, but $\{1\} \in \{1, 2, 3\}$ is false.
+$1 \in {1, 2, 3}$ but $1 \notin {{1}, 2, 3}$. In the second set, ${1}$ is an element, not
+$1$. Meanwhile, ${1} \subseteq {1, 2, 3}$ is true, but ${1} \in {1, 2, 3}$ is false.
 
 ### Domain and Range Errors
 

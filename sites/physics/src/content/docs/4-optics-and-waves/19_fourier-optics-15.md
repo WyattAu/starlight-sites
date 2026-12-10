@@ -31,7 +31,7 @@ Where $(x', y')$ are coordinates in the observation plane at distance $z$ from t
 Defining spatial frequencies $f_x = x'/(\lambda z)$, $f_y = y'/(\lambda z)$:
 
 $$
-U(f_x, f_y) \propto \mathcal{F}\{t(x,y)\}(f_x, f_y)
+U(f_x, f_y) \propto \mathcal{F}{t(x,y)}(f_x, f_y)
 $$
 
 This correspondence between diffraction and Fourier transforms is the foundation of Fourier optics
@@ -76,7 +76,7 @@ mask (spatial filter) in this plane modifies the image:
 | Optical concept        | Fourier correspondence                    | Application              |
 | ---------------------- | ----------------------------------------- | ------------------------ |
 | Aperture function      | Input signal $t(x,y)$                    | Diffraction pattern      |
-| Fraunhofer pattern     | Fourier transform $\mathcal{F}\{t\}$      | Far-field imaging        |
+| Fraunhofer pattern     | Fourier transform $\mathcal{F}{t}$      | Far-field imaging        |
 | Lens back focal plane  | Fourier plane                             | Spatial filtering        |
 | Image plane            | Inverse Fourier transform                 | 4f imaging system        |
 | Optical transfer func  | Normalised FT of PSF                      | Resolution characterisation |

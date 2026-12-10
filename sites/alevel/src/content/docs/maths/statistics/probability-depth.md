@@ -69,7 +69,7 @@ $$
 
 ### 1.4 The Law of Total Probability
 
-If $\{B_1, B_2, \ldots, B_n\}$ is a partition of the sample space (mutually exclusive and
+If ${B_1, B_2, \ldots, B_n}$ is a partition of the sample space (mutually exclusive and
 exhaustive), Then for any event $A$:
 
 $$
@@ -112,7 +112,7 @@ $$
 \boxed{P(A \mid B) = \frac{P(B \mid A)\,P(A)}{P(B)}}
 $$
 
-Using the law of total probability in the denominator, for a partition $\{A_1, \ldots, A_n\}$:
+Using the law of total probability in the denominator, for a partition ${A_1, \ldots, A_n}$:
 
 $$
 P(A_i \mid B) = \frac{P(B \mid A_i)\,P(A_i)}{\sum_{j=1}^{n} P(B \mid A_j)\,P(A_j)}

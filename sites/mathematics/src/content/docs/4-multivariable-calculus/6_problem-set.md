@@ -133,7 +133,7 @@ Evaluate $\iint_D (x + y)\, dA$ where $D$ is bounded by $y = x$ and $y = x^2$.
 <summary>Solution</summary>
 
 The curves intersect when $x = x^2$ I.e., $x(x-1) = 0$ So $x = 0$ and $x = 1$. For $x \in (0,1)$
-$x^2 \lt x$ So $D = \\{(x,y) : 0 \leq x \leq 1,\, x^2 \leq y \leq x\\}$.
+$x^2 \lt x$ So $D = {(x,y) : 0 \leq x \leq 1,\, x^2 \leq y \leq x}$.
 
 $$
 \iint_D (x + y)\, dA = \int_0^1 \int_{x^2}^x (x + y)\, dy\, dx = \int_0^1 \left[xy + \frac{y^2}{2}\right]_{x^2}^x\, dx
@@ -159,7 +159,7 @@ $x + y + z = 1$.
 <details>
 <summary>Solution</summary>
 
-$E = \\{(x,y,z) : 0 \leq x \leq 1,\, 0 \leq y \leq 1-x,\, 0 \leq z \leq 1-x-y\\}$.
+$E = {(x,y,z) : 0 \leq x \leq 1,\, 0 \leq y \leq 1-x,\, 0 \leq z \leq 1-x-y}$.
 
 $$
 \iiint_E x\, dV = \int_0^1 \int_0^{1-x} \int_0^{1-x-y} x\, dz\, dy\, dx = \int_0^1 \int_0^{1-x} x(1-x-y)\, dy\, dx
@@ -183,7 +183,7 @@ If you get this wrong, revise: Section 2.3 Triple Integrals.
 
 ### Problem 8
 
-Evaluate $\iint_D e^{x^2+y^2}\, dA$ where $D = \\{(x,y) : 1 \leq x^2 + y^2 \leq 4\\}$.
+Evaluate $\iint_D e^{x^2+y^2}\, dA$ where $D = {(x,y) : 1 \leq x^2 + y^2 \leq 4}$.
 
 <details>
 <summary>Solution</summary>
@@ -212,7 +212,7 @@ Evaluate $\iiint_E z\, dV$ where $E$ is the solid cone $z \leq \sqrt{x^2 + y^2}$
 <summary>Solution</summary>
 
 Use cylindrical coordinates. The cone $z = r$ intersects $z = 1$ at $r = 1$.
-$E' = \\{(r, \theta, z) : 0 \leq r \leq 1,\, 0 \leq \theta \leq 2\pi,\, r \leq z \leq 1\\}$.
+$E' = {(r, \theta, z) : 0 \leq r \leq 1,\, 0 \leq \theta \leq 2\pi,\, r \leq z \leq 1}$.
 
 $$
 \iiint_E z\, dV = \int_0^{2\pi} \int_0^1 \int_r^1 z\, r\, dz\, dr\, d\theta = 2\pi \int_0^1 r\left[\frac{z^2}{2}\right]_r^1\, dr

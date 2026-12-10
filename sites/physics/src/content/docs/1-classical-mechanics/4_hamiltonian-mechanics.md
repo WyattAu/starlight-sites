@@ -278,19 +278,19 @@ space. This underlies the ergodic hypothesis of statistical mechanics.
 **Definition.** The **Poisson bracket** of two functions $f(q, p, t)$ and $g(q, p, t)$ is:
 
 $$
-\{f, g\} = \sum_{j=1}^n \left(\frac{\partial f}{\partial q_j}\frac{\partial g}{\partial p_j} - \frac{\partial f}{\partial p_j}\frac{\partial g}{\partial q_j}\right)
+{f, g} = \sum_{j=1}^n \left(\frac{\partial f}{\partial q_j}\frac{\partial g}{\partial p_j} - \frac{\partial f}{\partial p_j}\frac{\partial g}{\partial q_j}\right)
 $$
 
 **Theorem 4.3 (Equations of Motion via Poisson Brackets).** For any function $f(q, p, t)$:
 
 $$
-\frac{df}{dt} = \frac{\partial f}{\partial t} + \{f, H\}
+\frac{df}{dt} = \frac{\partial f}{\partial t} + {f, H}
 $$
 
 In particular, Hamilton's equations become:
 
 $$
-\dot{q}_j = \{q_j, H\}, \quad \dot{p}_j = \{p_j, H\}
+\dot{q}_j = {q_j, H}, \quad \dot{p}_j = {p_j, H}
 $$
 
 _Proof._ Using the chain rule:
@@ -302,7 +302,7 @@ $$
 Substituting Hamilton's equations:
 
 $$
-\frac{df}{dt} = \frac{\partial f}{\partial t} + \sum_j \left(\frac{\partial f}{\partial q_j}\frac{\partial H}{\partial p_j} - \frac{\partial f}{\partial p_j}\frac{\partial H}{\partial q_j}\right) = \frac{\partial f}{\partial t} + \{f, H\}
+\frac{df}{dt} = \frac{\partial f}{\partial t} + \sum_j \left(\frac{\partial f}{\partial q_j}\frac{\partial H}{\partial p_j} - \frac{\partial f}{\partial p_j}\frac{\partial H}{\partial q_j}\right) = \frac{\partial f}{\partial t} + {f, H}
 $$
 
 $\blacksquare$
@@ -311,31 +311,31 @@ $\blacksquare$
 
 **Theorem 4.4.** The Poisson bracket satisfies:
 
-1. **Antisymmetry:** $\{f, g\} = -\{g, f\}$
-2. **Linearity:** $\{af + bg, h\} = a\{f, h\} + b\{g, h\}$ for constants $a, b$
-3. **Leibniz rule:** $\{fg, h\} = f\{g, h\} + \{f, h\}g$
-4. **Jacobi identity:** $\{f, \{g, h\}\} + \{g, \{h, f\}\} + \{h, \{f, g\}\} = 0$
+1. **Antisymmetry:** ${f, g} = -{g, f}$
+2. **Linearity:** ${af + bg, h} = a{f, h} + b{g, h}$ for constants $a, b$
+3. **Leibniz rule:** ${fg, h} = f{g, h} + {f, h}g$
+4. **Jacobi identity:** ${f, {g, h}} + {g, {h, f}} + {h, {f, g}} = 0$
 
 _Proof._ Properties (1)--(3) follow directly from the definition. For the Jacobi identity, write out
 the terms explicitly:
 
 $$
-\{f, \{g, h\}\} = \sum_j \frac{\partial f}{\partial q_j}\frac{\partial}{\partial p_j}\sum_k \left(\frac{\partial g}{\partial q_k}\frac{\partial h}{\partial p_k} - \frac{\partial g}{\partial p_k}\frac{\partial h}{\partial q_k}\right) - \sum_j \frac{\partial f}{\partial p_j}\frac{\partial}{\partial q_j}\sum_k \left(\frac{\partial g}{\partial q_k}\frac{\partial h}{\partial p_k} - \frac{\partial g}{\partial p_k}\frac{\partial h}{\partial q_k}\right)
+{f, {g, h}} = \sum_j \frac{\partial f}{\partial q_j}\frac{\partial}{\partial p_j}\sum_k \left(\frac{\partial g}{\partial q_k}\frac{\partial h}{\partial p_k} - \frac{\partial g}{\partial p_k}\frac{\partial h}{\partial q_k}\right) - \sum_j \frac{\partial f}{\partial p_j}\frac{\partial}{\partial q_j}\sum_k \left(\frac{\partial g}{\partial q_k}\frac{\partial h}{\partial p_k} - \frac{\partial g}{\partial p_k}\frac{\partial h}{\partial q_k}\right)
 $$
 
 Expanding and collecting terms, the second-order mixed partial derivatives cancel in groups of three
 (by equality of mixed partials), yielding the Jacobi identity. $\blacksquare$
 
 **Theorem 4.5.** A quantity $f$ is a constant of motion if and only if
-$\partial f/\partial t + \{f, H\} = 0$. If $f$ does not depend explicitly on time, $f$ is conserved
-if and only if $\{f, H\} = 0$.
+$\partial f/\partial t + {f, H} = 0$. If $f$ does not depend explicitly on time, $f$ is conserved
+if and only if ${f, H} = 0$.
 
 _Proof._ Immediate from Theorem 4.3 with $df/dt = 0$. $\blacksquare$
 
 **Fundamental Poisson Brackets:**
 
 $$
-\{q_j, q_k\} = 0, \quad \{p_j, p_k\} = 0, \quad \{q_j, p_k\} = \delta_{jk}
+{q_j, q_k} = 0, \quad {p_j, p_k} = 0, \quad {q_j, p_k} = \delta_{jk}
 $$
 
 ## Counterexamples worth knowing by name
@@ -364,11 +364,11 @@ statistical mechanics module.
 1. (Lagrangian.) Show that the Legendre transform is an involution: applying it
    twice returns the original Lagrangian. Where is convexity used?
 2. (Noether.) For a particle in a central potential, show that rotational
-   symmetry gives $\{L_z, H\} = 0$ and hence $L_z$ is conserved.
+   symmetry gives ${L_z, H} = 0$ and hence $L_z$ is conserved.
 3. (Statistical mechanics.) Show that the microcanonical measure on the energy
    surface $H = E$ is invariant under the flow, using Liouville's theorem.
 4. (Symplectic structure.) Show that the Poisson bracket can be written
-   $\{f, g\} = \omega(X_f, X_g)$ where $\omega$ is the symplectic form.
+   ${f, g} = \omega(X_f, X_g)$ where $\omega$ is the symplectic form.
 5. (Hamilton-Jacobi.) Show that if $S(q, \alpha, t)$ is a complete integral
    depending on constants $\alpha$, then the $p = \partial S/\partial q$ and
    $\beta = \partial S/\partial \alpha$ are constant along solutions.
@@ -483,7 +483,7 @@ The trap is assuming the naive reading suffices: the mistake is treating a surfa
 4. (M) Prove Liouville's theorem's consequence for phase-space volume, and sketch the picture it supports.
 5. (M) Derive $dH/dt = 0$ when the Lagrangian has no explicit time dependence, and decide whether the converse holds.
 6. (M) Derive Hamilton's equations for the harmonic oscillator, and name the phase-space curves.
-7. (H) Compute the Poisson bracket $\{F, G\}$ of two quantities, and derive what it computes: the rate of change of $F$ under $G$'s generated flow.
+7. (H) Compute the Poisson bracket ${F, G}$ of two quantities, and derive what it computes: the rate of change of $F$ under $G$'s generated flow.
 8. (H) Contrast the Lagrangian and Hamiltonian pictures: derive which variables each uses, and decide which formulation makes conserved quantities visible.
 
 <details class="wn-spoiler">
@@ -532,7 +532,7 @@ The Hamiltonian equals the total energy $H = T + V$ only when the potential is v
 Canonical momentum $p_j = \partial L/\partial \dot{q}_j$ is not always equal to mechanical momentum $m\dot{q}_j$. For a charged particle in a magnetic field, the canonical momentum includes the vector potential: $\mathbf{p} = m\mathbf{v} + q\mathbf{A}$. Always derive canonical momentum from the Lagrangian, not from $m\mathbf{v}$.
 
 **Mistake 3: Misapplying Poisson brackets**
-The Poisson bracket $\{f, g\}$ is antisymmetric: $\{f, g\} = -\{g, f\}$. A common error is forgetting this sign when computing brackets of position and momentum. The fundamental brackets are $\{q_j, p_k\} = \delta_{jk}$, $\{q_j, q_k\} = 0$, and $\{p_j, p_k\} = 0$. Mixing up the order changes the sign.
+The Poisson bracket ${f, g}$ is antisymmetric: ${f, g} = -{g, f}$. A common error is forgetting this sign when computing brackets of position and momentum. The fundamental brackets are ${q_j, p_k} = \delta_{jk}$, ${q_j, q_k} = 0$, and ${p_j, p_k} = 0$. Mixing up the order changes the sign.
 
 ## Related in this track
 

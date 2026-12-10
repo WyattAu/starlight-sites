@@ -316,8 +316,8 @@ $$
 $R^3 = I$ (the identity matrix), since rotating by $2\pi$ returns to the original position.
 
 The connection: $\omega = e^{2\pi i/3}$ corresponds to $R$, $\omega^2 = e^{4\pi i/3}$ corresponds to
-$R^2$ And $\omega^3 = 1$ corresponds to $R^3 = I$. The cube roots of unity $\{1, \omega, \omega^2\}$
-correspond to the matrices $\{I, R, R^2\}$.
+$R^2$ And $\omega^3 = 1$ corresponds to $R^3 = I$. The cube roots of unity ${1, \omega, \omega^2}$
+correspond to the matrices ${I, R, R^2}$.
 
 ## Common Mistakes
 

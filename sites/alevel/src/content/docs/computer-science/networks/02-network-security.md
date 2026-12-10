@@ -193,7 +193,7 @@ The message was altered, $H(M)$ would differ, and verification would fail.
 
 ### Definition
 
-A **cryptographic hash function** $H: \{0,1\}^* \to \{0,1\}^n$ maps arbitrary-length input to a
+A **cryptographic hash function** $H: {0,1}^* \to {0,1}^n$ maps arbitrary-length input to a
 fixed-length output (hash/digest).
 
 ### Properties

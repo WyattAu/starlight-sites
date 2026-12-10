@@ -39,7 +39,7 @@ F(x) = \int_c^d f(x,y)\, dy
 $$
 
 Since $f$ is continuous, $F$ is continuous on $[a,b]$. For each partition
-$P = \\{(x_0, \ldots, x_m)\\}$ of $[a,b]$ Define Riemann sums for the outer integral:
+$P = {(x_0, \ldots, x_m)}$ of $[a,b]$ Define Riemann sums for the outer integral:
 
 $$
 S(P) = \sum_{i=1}^m F(x_i^*)\, \Delta x_i = \sum_{i=1}^m \int_c^d f(x_i^*, y)\, dy\, \Delta x_i
@@ -53,13 +53,13 @@ $\int_a^b F(x)\, dx$. The Reversal of integration order follows by symmetry. $\b
 
 For a general region $D$ in $\mathbb{R}^2$:
 
-- **Type I region**: $D = \\{(x,y) : a \leq x \leq b,\, g_1(x) \leq y \leq g_2(x)\\}$
+- **Type I region**: $D = {(x,y) : a \leq x \leq b,\, g_1(x) \leq y \leq g_2(x)}$
 
 $$
 \iint_D f\, dA = \int_a^b \int_{g_1(x)}^{g_2(x)} f(x,y)\, dy\, dx
 $$
 
-- **Type II region**: $D = \\{(x,y) : c \leq y \leq d,\, h_1(y) \leq x \leq h_2(y)\\}$
+- **Type II region**: $D = {(x,y) : c \leq y \leq d,\, h_1(y) \leq x \leq h_2(y)}$
 
 $$
 \iint_D f\, dA = \int_c^d \int_{h_1(y)}^{h_2(y)} f(x,y)\, dx\, dy
@@ -72,7 +72,7 @@ $y = x + 2$.
 <summary>Solution</summary>
 
 The curves intersect when $x^2 = x + 2$ I.e., $x^2 - x - 2 = 0$ So $(x-2)(x+1) = 0$ Giving $x = -1$ and
-$x = 2$. As a Type I region, $D = \\{(x,y) : -1 \leq x \leq 2,\, x^2 \leq y \leq x+2\\}$.
+$x = 2$. As a Type I region, $D = {(x,y) : -1 \leq x \leq 2,\, x^2 \leq y \leq x+2}$.
 
 $$
 \iint_D xy\, dA = \int_{-1}^{2} \int_{x^2}^{x+2} xy\, dy\, dx = \int_{-1}^{2} x \left[\frac{y^2}{2}\right]_{x^2}^{x+2}\, dx
@@ -157,7 +157,7 @@ The coordinate planes and $x + y + z = 1$.
 <summary>Solution</summary>
 
 The region $E$ can be described as
-$\\{(x,y,z) : 0 \leq x \leq 1,\, 0 \leq y \leq 1-x,\, 0 \leq z \leq 1-x-y\\}$.
+${(x,y,z) : 0 \leq x \leq 1,\, 0 \leq y \leq 1-x,\, 0 \leq z \leq 1-x-y}$.
 
 $$
 \iiint_E z\, dV = \int_0^1 \int_0^{1-x} \int_0^{1-x-y} z\, dz\, dy\, dx
@@ -330,7 +330,7 @@ $x = 1$.
 <details>
 <summary>Solution</summary>
 
-The region $D = \\{(x,y) : 0 \leq x \leq 1,\, x \leq y \leq 2x\\}$.
+The region $D = {(x,y) : 0 \leq x \leq 1,\, x \leq y \leq 2x}$.
 
 $$
 \iint_D \frac{y}{x}\, dA = \int_0^1 \int_x^{2x} \frac{y}{x}\, dy\, dx = \int_0^1 \frac{1}{x}\left[\frac{y^2}{2}\right]_x^{2x}\, dx

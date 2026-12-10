@@ -115,7 +115,7 @@ Thus $f$ has no factor of degree $1$ or $2$ So $f$ is irreducible in $\mathbb{Q}
 - For a field $F$, the polynomial ring $F[x]$ is a Euclidean domain, hence a PID and a UFD.
 - If $R$ is a UFD, then $R[x]$ is a UFD (Gauss's lemma extends unique factorisation).
 - If $R$ is a PID, then $R[x]$ is a UFD but generally not a PID.
-- The degree map $\deg : F[x] \setminus \{0\} \to \mathbb{N}$ is a Euclidean valuation.
+- The degree map $\deg : F[x] \setminus {0} \to \mathbb{N}$ is a Euclidean valuation.
 
 ## Intuition
 

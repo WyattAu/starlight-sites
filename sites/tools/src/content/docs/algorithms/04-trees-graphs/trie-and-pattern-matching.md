@@ -411,7 +411,7 @@ class SuffixTree:
 
 ## Suffix Array
 
-A suffix array `SA` of a string $S$ of length $n$ is a permutation of $\{0, 1, \ldots, n-1\}$ such
+A suffix array `SA` of a string $S$ of length $n$ is a permutation of ${0, 1, \ldots, n-1}$ such
 that $S[SA[0]:] \lt S[SA[1]:] \lt \cdots \lt S[SA[n-1]:]$.
 
 ### Construction

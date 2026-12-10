@@ -55,7 +55,7 @@ class ProductCard extends StatelessWidget \{
                 Text(title, style: Theme.of(context).textTheme.titleMedium),
                 const SizedBox(height: 4),
                 Text(
-                  '\$$\{price.toStringAsFixed(2)\}',
+                  '\$${price.toStringAsFixed(2)}',
                   style: Theme.of(context).textTheme.titleLarge?.copyWith(
                     color: Colors.green,
                     fontWeight: FontWeight.bold,
@@ -75,8 +75,8 @@ class ProductCard extends StatelessWidget \{
         ],
       ),
     );
-  \}
-\}
+  }
+}
 ```
 
 **Solution:** The widget uses `const` constructor with `required` named parameters for all external data. `Column` and `Expanded` create a flex layout. `ClipRRect` rounds the image corners. `FilledButton` triggers the callback. The widget is stateless and purely declarative.
@@ -90,92 +90,92 @@ class ProductCard extends StatelessWidget \{
 ```dart
 import 'package:flutter/material.dart';
 
-class CartItem \{
+class CartItem {
   final String name;
   final double price;
   final int quantity;
 
-  const CartItem(\{
+  const CartItem({
     required this.name,
     required this.price,
     this.quantity = 1,
-  \});
+  });
 
-  CartItem copyWith(\{int? quantity\}) \{
+  CartItem copyWith({int? quantity}) {
     return CartItem(name: name, price: price, quantity: quantity ?? this.quantity);
-  \}
+  }
 
   double get total => price * quantity;
-\}
+}
 
-class ShoppingCart extends ChangeNotifier \{
+class ShoppingCart extends ChangeNotifier {
   final List<CartItem> _items = [];
 
   List<CartItem> get items => List.unmodifiable(_items);
   int get itemCount => _items.fold(0, (sum, item) => sum + item.quantity);
   double get totalPrice => _items.fold(0, (sum, item) => sum + item.total);
 
-  void addItem(String name, double price) \{
+  void addItem(String name, double price) {
     final index = _items.indexWhere((item) => item.name == name);
-    if (index >= 0) \{
+    if (index >= 0) {
       _items[index] = _items[index].copyWith(quantity: _items[index].quantity + 1);
-    \} else \{
+    } else {
       _items.add(CartItem(name: name, price: price));
-    \}
+    }
     notifyListeners();
-  \}
+  }
 
-  void removeItem(String name) \{
+  void removeItem(String name) {
     _items.removeWhere((item) => item.name == name);
     notifyListeners();
-  \}
+  }
 
-  void clear() \{
+  void clear() {
     _items.clear();
     notifyListeners();
-  \}
-\}
+  }
+}
 
-class CartPage extends StatefulWidget \{
-  const CartPage(\{super.key\});
+class CartPage extends StatefulWidget {
+  const CartPage({super.key});
 
   @override
   State<CartPage> createState() => _CartPageState();
-\}
+}
 
-class _CartPageState extends State<CartPage> \{
+class _CartPageState extends State<CartPage> {
   final cart = ShoppingCart();
 
   @override
-  void dispose() \{
+  void dispose() {
     cart.dispose();
     super.dispose();
-  \}
+  }
 
   @override
-  Widget build(BuildContext context) \{
+  Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text('Shopping Cart')),
       body: ListenableBuilder(
         listenable: cart,
-        builder: (context, _) \{
+        builder: (context, _) {
           return Column(
             children: [
               Expanded(
                 child: ListView.builder(
                   itemCount: cart.items.length,
-                  itemBuilder: (context, index) \{
+                  itemBuilder: (context, index) {
                     final item = cart.items[index];
                     return ListTile(
                       title: Text(item.name),
                       subtitle: Text('\$${item.price.toStringAsFixed(2)} x $\{item.quantity\}'),
-                      trailing: Text('\$$\{item.total.toStringAsFixed(2)\}'),
+                      trailing: Text('\$${item.total.toStringAsFixed(2)}'),
                       trailing: IconButton(
                         icon: const Icon(Icons.delete),
                         onPressed: () => cart.removeItem(item.name),
                       ),
                     );
-                  \},
+                  },
                 ),
               ),
               const Divider(),

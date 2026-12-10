@@ -47,7 +47,7 @@ starting from $n = 1$.
 Start from $n = 2$ instead:
 $b_2 = \dfrac{1}{\sqrt{2} + 1} \approx 0.414$$b_3 = \dfrac{1}{\sqrt{3} - 1} \approx 1.366$$b_4 = \dfrac{1}{2 + 1} \approx 0.333$.
 
-Since $b_3 > b_2$ The sequence $\{b_n\}$ is **not decreasing**, so the alternating series test does
+Since $b_3 > b_2$ The sequence ${b_n}$ is **not decreasing**, so the alternating series test does
 not apply.
 
 To determine convergence, rewrite:

@@ -55,7 +55,7 @@ restore the input tape.
 
 ### 20.3 Information-Theoretic Formulation
 
-The Shannon entropy of a probability distribution $\{p_i\}$ over microstates is:
+The Shannon entropy of a probability distribution ${p_i}$ over microstates is:
 
 $$
 H = -\sum_i p_i \log_2 p_i

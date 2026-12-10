@@ -1245,7 +1245,7 @@ Where $\Delta f(r) = f(r+1) - f(r)$ is the forward difference operator.
 
 ### 14.3 Generating functions
 
-A generating function for a sequence $\{a_n\}$ is $G(x) = \displaystyle\sum_{n=0}^{\infty} a_n x^n$.
+A generating function for a sequence ${a_n}$ is $G(x) = \displaystyle\sum_{n=0}^{\infty} a_n x^n$.
 
 Examples:
 

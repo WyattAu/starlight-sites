@@ -273,7 +273,7 @@ Solution: $(-\infty, -4] \cup [3, \infty)$.
 
 3x - 6 \neq 0 \implies x \neq 2
 
-Solution: $\mathbb{R} \setminus \{2\}$.
+Solution: $\mathbb{R} \setminus {2}$.
 
 - Solve $|x^2 - 4| < 5$:
 

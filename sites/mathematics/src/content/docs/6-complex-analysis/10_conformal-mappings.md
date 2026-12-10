@@ -194,7 +194,7 @@ of $T(z) = z$).
 2. **Elliptic:** Two fixed points, $|T'(z_0)| = 1$. Conjugate to a rotation $w = e^{i\theta} z$.
 3. **Hyperbolic:** Two fixed points, $T'(z_0) \in \mathbb{R}^+$, $T'(z_0) \neq 1$. Conjugate to
    $w = kz$.
-4. **Loxodromic:** Two fixed points, $T'(z_0) \notin \mathbb{R} \cup \{z : |z| = 1\}$. Conjugate to
+4. **Loxodromic:** Two fixed points, $T'(z_0) \notin \mathbb{R} \cup {z : |z| = 1}$. Conjugate to
    $w = ke^{i\theta}z$.
 
 <details>
@@ -229,7 +229,7 @@ Both multipliers are real and positive (not equal to $1$), so $T$ is hyperbolic.
 
 **Theorem 10.5 (Riemann Mapping Theorem).** Let $U$ be a connected open proper subset of
 $\mathbb{C}$. Then there exists a bijective conformal map from $U$ onto the unit disk
-$\mathbb{D} = \{z : |z| \lt 1\}$.
+$\mathbb{D} = {z : |z| \lt 1}$.
 
 This is one of the most profound results in complex analysis, establishing that all connected
 Domains (other than $\mathbb{C}$ itself) are conformally equivalent.
@@ -305,7 +305,7 @@ Conformal mappings are angle-preserving transformations of the complex plane. A 
 An analytic function is conformal only where its derivative is non-zero. At points where $f'(z_0) = 0$, the mapping is not conformal (angles are not preserved). For example, $f(z) = z^2$ is conformal everywhere except at $z = 0$, where it doubles angles.
 
 **Mistake 2: Confusing conformal with bijective.**
-A conformal map need not be bijective. For example, $f(z) = z^2$ is conformal on $\mathbb{C} \setminus \{0\}$ but not injective (both $z$ and $-z$ map to the same point). A conformal bijection is called a biholomorphism or conformal equivalence.
+A conformal map need not be bijective. For example, $f(z) = z^2$ is conformal on $\mathbb{C} \setminus {0}$ but not injective (both $z$ and $-z$ map to the same point). A conformal bijection is called a biholomorphism or conformal equivalence.
 
 **Mistake 3: Forgetting that Möbius transformations map circles and lines to circles and lines.**
 Möbius transformations map circles and lines to circles and lines, but they do not necessarily map a circle to a circle and a line to a line. A circle can be mapped to a line (if the circle passes through the pole of the transformation) and vice versa.

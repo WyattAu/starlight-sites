@@ -326,7 +326,7 @@ the symplectic structure page.
 1. (Lagrangian.) Show that for a central potential $V(r)$ the Lagrangian is
    invariant under rotations, and recover conservation of $L_z$ from Noether's
    theorem.
-2. (Hamiltonian.) Show that if $G$ generates a symmetry then $\{G, H\} = 0$,
+2. (Hamiltonian.) Show that if $G$ generates a symmetry then ${G, H} = 0$,
    connecting the Poisson-bracket statement of conservation to Noether's.
 3. (Relativity.) Show that the Lagrangian of a free relativistic particle,
    $L = -mc^2\sqrt{1 - v^2/c^2}$, is invariant under Lorentz boosts up to a

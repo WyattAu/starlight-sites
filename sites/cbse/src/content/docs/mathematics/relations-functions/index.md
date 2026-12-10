@@ -57,7 +57,7 @@ Relations and functions form the foundation of higher mathematics. This topic co
 
 ## Worked Example 1, Types of Relations
 
-**Problem:** Let $A = \{1, 2, 3, 4\}$ and $R = \{(1, 1), (2, 2), (3, 3), (4, 4), (1, 2), (2, 1), (2, 3), (3, 2)\}$. Determine if $R$ is reflexive, symmetric, and transitive.
+**Problem:** Let $A = {1, 2, 3, 4}$ and $R = {(1, 1), (2, 2), (3, 3), (4, 4), (1, 2), (2, 1), (2, 3), (3, 2)}$. Determine if $R$ is reflexive, symmetric, and transitive.
 
 **Solution:**
 
@@ -111,7 +111,7 @@ Note that $f \circ g \neq g \circ f$ as a rule.
 
 ## Practice Problems
 
-1. Let $A = \{1, 2, 3\}$ and $R = \{(1, 2), (2, 3), (1, 3)\}$. Is $R$ transitive?
+1. Let $A = {1, 2, 3}$ and $R = {(1, 2), (2, 3), (1, 3)}$. Is $R$ transitive?
 2. Show that $f: \mathbb{R} \to \mathbb{R}$ defined by $f(x) = 2x - 5$ is bijective.
 3. Find $(f \circ f)(x)$ if $f(x) = 3x - 1$.
 
@@ -137,7 +137,7 @@ Relations and functions are the language of mathematics. Every equation, mapping
 
 ## Worked Example 4, Equivalence Relation from Partition
 
-**Problem:** Let $A = \{1, 2, 3, 4, 5, 6\}$. Define $R$ on $A$ by $aRb$ if $a$ and $b$ leave the same remainder when divided by 3. Show that $R$ is an equivalence relation and find the equivalence classes.
+**Problem:** Let $A = {1, 2, 3, 4, 5, 6}$. Define $R$ on $A$ by $aRb$ if $a$ and $b$ leave the same remainder when divided by 3. Show that $R$ is an equivalence relation and find the equivalence classes.
 
 **Solution:**
 
@@ -151,9 +151,9 @@ Remainders when divided by 3: $1 \equiv 1$, $2 \equiv 2$, $3 \equiv 0$, $4 \equi
 
 Equivalence classes:
 
-- Remainder 0: $\{3, 6\}$
-- Remainder 1: $\{1, 4\}$
-- Remainder 2: $\{2, 5\}$
+- Remainder 0: ${3, 6}$
+- Remainder 1: ${1, 4}$
+- Remainder 2: ${2, 5}$
 
 **Common mistake:** Forgetting that equivalence classes partition the set. Each element belongs to exactly one class.
 
@@ -169,7 +169,7 @@ $$
 $$
 Yes, $f$ is injective.
 
-**Surjective:** Is every positive integer in the range? For $f(n) = 2n + 1$, the range is $\{3, 5, 7, 9, ...\}$ (odd numbers greater than or equal to 3). So $1$ and $2$ are not in the range. No, $f$ is not surjective.
+**Surjective:** Is every positive integer in the range? For $f(n) = 2n + 1$, the range is ${3, 5, 7, 9, ...}$ (odd numbers greater than or equal to 3). So $1$ and $2$ are not in the range. No, $f$ is not surjective.
 
 Since $f$ is injective but not surjective, it is not bijective.
 
@@ -205,7 +205,7 @@ $$
 f^{-1}(x) = \frac{x + 3}{x - 2}, \quad x \neq 2
 $$
 
-**Common mistake:** Forgetting to specify the domain of the inverse function. The domain of $f^{-1}$ is $\mathbb{R} \setminus \{2\}$.
+**Common mistake:** Forgetting to specify the domain of the inverse function. The domain of $f^{-1}$ is $\mathbb{R} \setminus {2}$.
 
 ## Exam Tips
 
@@ -231,7 +231,7 @@ Function composition is not commutative: $(f \circ g)(x) = f(g(x))$ is generally
 
 ### Mistake 2: Assuming a relation that is reflexive and symmetric must be transitive
 
-A relation can be reflexive and symmetric without being transitive. For example, on $\{1, 2, 3\}$, the relation $\{(1,1), (2,2), (3,3), (1,2), (2,1), (2,3), (3,2)\}$ is reflexive and symmetric but not transitive because $(1,2)$ and $(2,3)$ are in $R$ while $(1,3)$ is not. Always check all three properties independently.
+A relation can be reflexive and symmetric without being transitive. For example, on ${1, 2, 3}$, the relation ${(1,1), (2,2), (3,3), (1,2), (2,1), (2,3), (3,2)}$ is reflexive and symmetric but not transitive because $(1,2)$ and $(2,3)$ are in $R$ while $(1,3)$ is not. Always check all three properties independently.
 
 ### Mistake 3: Forgetting that composition is not the same as multiplication
 

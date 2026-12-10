@@ -52,7 +52,7 @@ where the infimum is taken over all countable coverings of $A$ by open intervals
 get $m^*(I) \leq b - a + 2\varepsilon$, so $m^*(I) \leq b - a$.
 
 For the reverse inequality, suppose for contradiction that some countable cover
-$\{(a_n, b_n)\}$ of $[a,b]$ satisfies $S = \sum_n (b_n - a_n) < b - a$. Write
+${(a_n, b_n)}$ of $[a,b]$ satisfies $S = \sum_n (b_n - a_n) < b - a$. Write
 $S_N = \sum_{n \leq N}(b_n - a_n)$ and choose $N$ with $S - S_N < (b-a)/3$, so
 $S_N < 2(b-a)/3$.
 
@@ -178,7 +178,7 @@ exists and equals $1$ for almost every $x \in A$ and $0$ for almost every $x \no
 *Solution.* Subadditivity gives
 $m^*((0,1) \cup (2,3)) \leq m^*((0,1)) + m^*((2,3)) = 2$.
 
-For the reverse inequality, let $\{(a_n, b_n)\}$ be any countable cover of
+For the reverse inequality, let ${(a_n, b_n)}$ be any countable cover of
 $(0,1) \cup (2,3)$ and let $N$ be chosen so that the tail has small total length,
 $\sum_{n > N}(b_n - a_n) < 1/2$. The set
 $K = ((0,1) \cup (2,3)) \setminus \bigcup_{n \leq N}(a_n, b_n)$ has
@@ -222,11 +222,11 @@ tends to $0$, and the definition of $m^*$ is an infimum over covers.
 
 **Example 3.13.** Prove that $m^*(A \cup B) = m^*(A) + m^*(B)$ when $d(A, B) > 0$.
 
-*Solution.* When $d(A, B) = \inf\{|a - b| : a \in A, b \in B\} > 0$, there exist open sets $U \supseteq A$ and $V \supseteq B$ with $U \cap V = \varnothing$ (separation by open sets). Then $m^*(A \cup B) \leq m^*(U) + m^*(V)$ by subadditivity. For the reverse, any covering of $A \cup B$ can be split into coverings of $A$ and $B$ (using the separation), giving $m^*(A \cup B) \geq m^*(A) + m^*(B)$.
+*Solution.* When $d(A, B) = \inf{|a - b| : a \in A, b \in B} > 0$, there exist open sets $U \supseteq A$ and $V \supseteq B$ with $U \cap V = \varnothing$ (separation by open sets). Then $m^*(A \cup B) \leq m^*(U) + m^*(V)$ by subadditivity. For the reverse, any covering of $A \cup B$ can be split into coverings of $A$ and $B$ (using the separation), giving $m^*(A \cup B) \geq m^*(A) + m^*(B)$.
 
 **Example 3.14.** The Lebesgue measure is translation invariant.
 
-*Proof.* For any $A \subseteq \mathbb{R}$ and $t \in \mathbb{R}$, we have $m^*(A + t) = \inf\{\sum(b_n - a_n) : A + t \subseteq \bigcup(a_n, b_n)\}$. Substituting $u_n = a_n - t$, $v_n = b_n - t$, we get $m^*(A + t) = \inf\{\sum(v_n - u_n) : A \subseteq \bigcup(u_n, v_n)\} = m^*(A)$.
+*Proof.* For any $A \subseteq \mathbb{R}$ and $t \in \mathbb{R}$, we have $m^*(A + t) = \inf{\sum(b_n - a_n) : A + t \subseteq \bigcup(a_n, b_n)}$. Substituting $u_n = a_n - t$, $v_n = b_n - t$, we get $m^*(A + t) = \inf{\sum(v_n - u_n) : A \subseteq \bigcup(u_n, v_n)} = m^*(A)$.
 
 ### Connections to Integration
 
@@ -260,13 +260,13 @@ The Caratheodory construction can be applied to any outer measure on any set:
 
 *Proof.* Any covering of $B$ is also a covering of $A$, so the infimum over coverings of $A$ is at most the infimum over coverings of $B$.
 
-**Lemma 3.16.** For any sequence $\{A_n\}$ of sets, $m^*\left(\bigcup_{n=1}^{\infty} A_n\right) \leq \sum_{n=1}^{\infty} m^*(A_n)$.
+**Lemma 3.16.** For any sequence ${A_n}$ of sets, $m^*\left(\bigcup_{n=1}^{\infty} A_n\right) \leq \sum_{n=1}^{\infty} m^*(A_n)$.
 
 *Proof.* For each $n$ and each $\varepsilon > 0$, choose a covering $\{(a_{n,k}, b_{n,k})\}_{k=1}^{\infty}$ of $A_n$ with $\sum_{k}(b_{n,k} - a_{n,k}) < m^*(A_n) + \varepsilon/2^n$. Then $\{(a_{n,k}, b_{n,k})\}_{n,k}$ is a covering of $\bigcup A_n$ with total length less than $\sum m^*(A_n) + \varepsilon$. Since $\varepsilon$ is arbitrary, the result follows.
 
 **Proposition 3.17.** The Lebesgue outer measure of a countable set is zero.
 
-*Proof.* Let $A = \{x_1, x_2, \ldots\}$. For each $\varepsilon > 0$, cover $x_n$ by $(x_n - \varepsilon/2^{n+1}, x_n + \varepsilon/2^{n+1})$. Then $m^*(A) \leq \sum_{n=1}^{\infty} \varepsilon/2^n = \varepsilon$. Since $\varepsilon$ is arbitrary, $m^*(A) = 0$.
+*Proof.* Let $A = {x_1, x_2, \ldots}$. For each $\varepsilon > 0$, cover $x_n$ by $(x_n - \varepsilon/2^{n+1}, x_n + \varepsilon/2^{n+1})$. Then $m^*(A) \leq \sum_{n=1}^{\infty} \varepsilon/2^n = \varepsilon$. Since $\varepsilon$ is arbitrary, $m^*(A) = 0$.
 
 **Corollary 3.18.** The rationals $\mathbb{Q} \cap [0, 1]$ have Lebesgue measure zero. More generally, any countable subset of $\mathbb{R}$ has measure zero.
 
@@ -278,7 +278,7 @@ intervals, $U = \bigsqcup_{n=1}^{\infty}(a_n, b_n)$; countability of the compone
 follows from the fact that each contains a rational. Subadditivity gives
 $m^*(U) \leq \sum_n (b_n - a_n)$.
 
-For the reverse, let $\{(c_k, d_k)\}$ be any countable cover of $U$. Fix $n$. The
+For the reverse, let ${(c_k, d_k)}$ be any countable cover of $U$. Fix $n$. The
 tail $\sum_{k > K}(d_k - c_k)$ can be made smaller than any $\varepsilon$, so
 $(a_n, b_n) \setminus \bigcup_{k \leq K}(c_k, d_k)$ has outer measure at most
 $\varepsilon$ and is covered, in the limit, by an interval of length $\leq

@@ -117,7 +117,7 @@ $$
 x_4 = 3.2 \times 0.513 \times 0.487 = 0.799
 $$
 
-The system settles into the cycle $\{0.513, 0.799\}$. The period-2 orbit has
+The system settles into the cycle ${0.513, 0.799}$. The period-2 orbit has
 $f(x^*) = f(f(x^*)) = x^*$ with $f(x) = rx(1-x)$.
 
 To find the period-2 points analytically: solve $f(f(x)) = x$ while excluding the fixed points of
@@ -144,7 +144,7 @@ At $r = 3.2$: the solutions are $x^* = 0.5130$ and $x^* = 0.7995$ Matching our n
 2. **Canonical transformations are not coordinate transformations:** A canonical transformation
    changes both coordinates and momenta in a way that preserves Hamilton's equations. Not every
    coordinate transformation $(q, p) \to (Q, P)$ is canonical. The test is whether the Poisson
-   brackets $\{Q_i, Q_j\} = \{P_i, P_j\} = 0$ and $\{Q_i, P_j\} = \delta_{ij}$ are preserved.
+   brackets ${Q_i, Q_j} = {P_i, P_j} = 0$ and ${Q_i, P_j} = \delta_{ij}$ are preserved.
 
 3. **The adiabatic theorem requires slowness:** The adiabatic invariant $E/\omega$ is conserved only
    when $\dot{\omega}/\omega^2 \ll 1$ (the parameter changes slowly compared to the period). For

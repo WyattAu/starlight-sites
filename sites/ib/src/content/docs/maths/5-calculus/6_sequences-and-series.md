@@ -21,7 +21,7 @@ tags:
 ### Definition
 
 A **sequence** is an ordered list of numbers $a_1, a_2, a_3, \ldots$ written
-$\{a_n\}_{n=1}^{\infty}$ Or $\{a_n\}$. Each $a_n$ is called a **term** of the sequence. A **series**
+${a_n}_{n=1}^{\infty}$ Or ${a_n}$. Each $a_n$ is called a **term** of the sequence. A **series**
 is the sum of The terms of a sequence: $\displaystyle\sum_{n=1}^{\infty} a_n$.
 
 A sequence **converges** to a limit $L$ if $\displaystyle\lim_{n \to \infty} a_n = L$. Otherwise it

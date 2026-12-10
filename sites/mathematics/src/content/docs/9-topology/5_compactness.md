@@ -19,9 +19,9 @@ description: "Let be a topological space. An of is a collection Comprehensive ed
 ### 5.1 Open Covers
 
 **Definition.** Let $X$ be a topological space. An **open cover** of $X$ is a collection
-$\{U_\alpha\}_{\alpha \in I}$ of open sets such that $\bigcup_{\alpha \in I} U_\alpha = X$.
+${U_\alpha}_{\alpha \in I}$ of open sets such that $\bigcup_{\alpha \in I} U_\alpha = X$.
 
-A **subcover** is a subcollection $\{U_\alpha\}_{\alpha \in J}$ ($J \subseteq I$) that still covers
+A **subcover** is a subcollection ${U_\alpha}_{\alpha \in J}$ ($J \subseteq I$) that still covers
 $X$. A **finite subcover** has $|J| < \infty$.
 
 ### 5.2 Compact Spaces
@@ -33,7 +33,7 @@ subcover.
 and only if it is closed and bounded.
 
 **Example 5.1.** $[0, 1]$ is compact in $\mathbb{R}$. $(0, 1)$ is not compact: the open cover
-$\{(1/n, 1)\}_{n=2}^\infty$ has no finite subcover.
+${(1/n, 1)}_{n=2}^\infty$ has no finite subcover.
 
 **Example 5.2.** $\mathbb{R}$ is not compact (it is not bounded). Any finite set is compact.
 
@@ -46,7 +46,7 @@ $\{(1/n, 1)\}_{n=2}^\infty$ has no finite subcover.
 **Theorem 5.2.** The closed interval $[a, b]$ is compact (with the standard topology on
 $\mathbb{R}$).
 
-**Proof.** Let $\mathcal{U} = \{U_\alpha\}$ be an open cover of $[a, b]$. Let
+**Proof.** Let $\mathcal{U} = {U_\alpha}$ be an open cover of $[a, b]$. Let
 
 $$
 S = \{x \in [a, b] : [a, x] \text{ has a finite subcover from } \mathcal{U}\}.
@@ -84,7 +84,7 @@ closed bounded subset of $\mathbb{R}$ contains its supremum and infimum. $\squar
 
 ### 5.7 The Tube Lemma
 
-**Lemma 5.5 (Tube Lemma).** Let $X$ be compact and $Y$ any space. If $N \subseteq X \times Y$ is an open set containing the slice $\{x_0\} \times Y$, then there exists a neighbourhood $U$ of $x_0$ in $X$ such that $U \times Y \subseteq N$.
+**Lemma 5.5 (Tube Lemma).** Let $X$ be compact and $Y$ any space. If $N \subseteq X \times Y$ is an open set containing the slice ${x_0} \times Y$, then there exists a neighbourhood $U$ of $x_0$ in $X$ such that $U \times Y \subseteq N$.
 
 The tube lemma is the key ingredient in proving Tychonoff's theorem for finite products and shows how compactness of the first factor allows local control to be extended globally.
 
@@ -100,16 +100,16 @@ In metric spaces, compactness admits several equivalent characterisations:
 
 **Definition.** A space is **locally compact** if every point has a compact neighbourhood. $\mathbb{R}^n$ is locally compact but not compact. Locally compact Hausdorff spaces admit a one-point compactification (the Alexandroff compactification).
 
-**Example 5.3 (Cantor Set).** The Cantor set $C$ is a compact subset of $[0, 1]$ that is uncountable, nowhere dense, and has Lebesgue measure zero. It is homeomorphic to $\{0, 1\}^{\mathbb{N}}$ with the product topology.
+**Example 5.3 (Cantor Set).** The Cantor set $C$ is a compact subset of $[0, 1]$ that is uncountable, nowhere dense, and has Lebesgue measure zero. It is homeomorphic to ${0, 1}^{\mathbb{N}}$ with the product topology.
 
 ### 5.9 Worked Example: Compactness of a Function Space
 
-**Problem.** Show that the set of continuous functions $F = \{f \in C([0, 1]) : \|f\|_\infty \leq 1\}$ is not compact in the sup-norm topology.
+**Problem.** Show that the set of continuous functions $F = {f \in C([0, 1]) : \|f\|_\infty \leq 1}$ is not compact in the sup-norm topology.
 
 <details>
 <summary>Solution</summary>
 
-Consider the sequence $f_n(x) = x^n$ on $[0, 1]$. Each $f_n$ satisfies $\|f_n\|_\infty \leq 1$, so $f_n \in F$. The pointwise limit is $f(x) = 0$ for $x < 1$ and $f(1) = 1$, which is discontinuous. No subsequence of $\{f_n\}$ converges uniformly to a continuous function, so $F$ is not sequentially compact. Since we are in a metric space, $F$ is not compact.
+Consider the sequence $f_n(x) = x^n$ on $[0, 1]$. Each $f_n$ satisfies $\|f_n\|_\infty \leq 1$, so $f_n \in F$. The pointwise limit is $f(x) = 0$ for $x < 1$ and $f(1) = 1$, which is discontinuous. No subsequence of ${f_n}$ converges uniformly to a continuous function, so $F$ is not sequentially compact. Since we are in a metric space, $F$ is not compact.
 
 This illustrates that the closed unit ball in an infinite-dimensional normed space is never compact (Riesz's lemma). Compactness of the unit ball characterises finite-dimensional spaces.
 
@@ -123,20 +123,20 @@ $\blacksquare$
 
 ### 5.11 Finite Intersection Property
 
-**Definition.** A collection $\{A_\alpha\}$ of subsets of $X$ has the **finite intersection property (FIP)** if every finite subcollection has nonempty intersection.
+**Definition.** A collection ${A_\alpha}$ of subsets of $X$ has the **finite intersection property (FIP)** if every finite subcollection has nonempty intersection.
 
-**Theorem 5.7 (FIP Characterisation).** $X$ is compact iff for every collection $\{F_\alpha\}$ of closed subsets of $X$ with the FIP, $\bigcap_\alpha F_\alpha \neq \emptyset$.
+**Theorem 5.7 (FIP Characterisation).** $X$ is compact iff for every collection ${F_\alpha}$ of closed subsets of $X$ with the FIP, $\bigcap_\alpha F_\alpha \neq \emptyset$.
 
 This characterisation is often more convenient for proofs. For example, it immediately shows that the continuous image of a compact space is compact, and that a compact Hausdorff space is normal.
 
 ### 5.12 Worked Example: The One-Point Compactification
 
-**Problem.** Show that $\mathbb{R}^n$ is homeomorphic to $S^n \setminus \{p\}$ (the sphere minus a point), and describe the one-point compactification of $\mathbb{R}^n$.
+**Problem.** Show that $\mathbb{R}^n$ is homeomorphic to $S^n \setminus {p}$ (the sphere minus a point), and describe the one-point compactification of $\mathbb{R}^n$.
 
 <details>
 <summary>Solution</summary>
 
-**Stereographic projection** maps $S^n \setminus \{N\}$ (sphere minus north pole) to $\mathbb{R}^n$. For $S^1$, the map is:
+**Stereographic projection** maps $S^n \setminus {N}$ (sphere minus north pole) to $\mathbb{R}^n$. For $S^1$, the map is:
 
 $$
 f(x, y) = \frac{x}{1 - y}
@@ -144,7 +144,7 @@ $$
 
 with inverse $f^{-1}(t) = \left(\frac{2t}{t^2 + 1}, \frac{t^2 - 1}{t^2 + 1}\right)$.
 
-The **one-point compactification** $X^* = X \cup \{\infty\}$ of a locally compact Hausdorff space $X$ adds a single point $\infty$ with neighbourhoods defined as complements of compact sets in $X$. For $\mathbb{R}^n$, the one-point compactification is $S^n$: $\mathbb{R}^n \cup \{\infty\} \cong S^n$.
+The **one-point compactification** $X^* = X \cup {\infty}$ of a locally compact Hausdorff space $X$ adds a single point $\infty$ with neighbourhoods defined as complements of compact sets in $X$. For $\mathbb{R}^n$, the one-point compactification is $S^n$: $\mathbb{R}^n \cup {\infty} \cong S^n$.
 
 $\blacksquare$
 
@@ -152,14 +152,14 @@ $\blacksquare$
 
 ### 5.13 Worked Example: Non-Compactness of the Unit Ball in $C([0,1])$
 
-**Problem.** Prove that the closed unit ball $B = \{f \in C([0,1]) : \|f\|_\infty \leq 1\}$ is not compact using the finite intersection property.
+**Problem.** Prove that the closed unit ball $B = {f \in C([0,1]) : \|f\|_\infty \leq 1}$ is not compact using the finite intersection property.
 
 <details>
 <summary>Solution</summary>
 
-Define closed sets $F_n = \{f \in B : f(1/k) = 0 \text{ for } k \geq n\}$. Each $F_n$ is nonempty (contains the zero function). Any finite intersection $\bigcap_{k=1}^m F_{n_k}$ is nonempty (contains at least continuous functions vanishing at specified points). So $\{F_n\}$ has the FIP.
+Define closed sets $F_n = \{f \in B : f(1/k) = 0 \text{ for } k \geq n\}$. Each $F_n$ is nonempty (contains the zero function). Any finite intersection $\bigcap_{k=1}^m F_{n_k}$ is nonempty (contains at least continuous functions vanishing at specified points). So ${F_n}$ has the FIP.
 
-But $\bigcap_{n=1}^\infty F_n = \{f \in B : f(1/k) = 0 \text{ for all } k \in \mathbb{N}\}$. This contains only functions vanishing on $\{1, 1/2, 1/3, \ldots\}$, which by continuity must also vanish at $0$. The only function in $B$ with this property is $f \equiv 0$, which is indeed in the intersection. Wait, this seems to suggest compactness! The subtlety is that in an infinite-dimensional space, closed bounded sets need not be compact. By Riesz's lemma, the unit ball is not compact. The FIP argument fails because the closed sets $F_n$ must be checked for FIP in the subspace topology of $B$, and in an infinite-dimensional space, closed bounded sets need not be compact.
+But $\bigcap_{n=1}^\infty F_n = \{f \in B : f(1/k) = 0 \text{ for all } k \in \mathbb{N}\}$. This contains only functions vanishing on ${1, 1/2, 1/3, \ldots}$, which by continuity must also vanish at $0$. The only function in $B$ with this property is $f \equiv 0$, which is indeed in the intersection. Wait, this seems to suggest compactness! The subtlety is that in an infinite-dimensional space, closed bounded sets need not be compact. By Riesz's lemma, the unit ball is not compact. The FIP argument fails because the closed sets $F_n$ must be checked for FIP in the subspace topology of $B$, and in an infinite-dimensional space, closed bounded sets need not be compact.
 
 $\blacksquare$
 
@@ -177,7 +177,7 @@ The power of compactness is that it turns qualitative statements into quantitati
 The Heine-Borel theorem states that closed and bounded subsets of $\mathbb{R}^n$ are compact, but this does not hold as a rule topological spaces. For example, the closed unit ball in an infinite-dimensional normed space is closed and bounded but not compact. Compactness must be verified using the definition or appropriate theorems for the specific space.
 
 **Mistake 2: Confusing compactness with sequential compactness.**
-In metric spaces, compactness and sequential compactness are equivalent, but as a rule topological spaces they are not. The first uncountable ordinal $\omega_1$ with the order topology is sequentially compact but not compact, while $\{0, 1\}^{\mathbb{R}}$ with the product topology is compact but not sequentially compact.
+In metric spaces, compactness and sequential compactness are equivalent, but as a rule topological spaces they are not. The first uncountable ordinal $\omega_1$ with the order topology is sequentially compact but not compact, while ${0, 1}^{\mathbb{R}}$ with the product topology is compact but not sequentially compact.
 
 **Mistake 3: Forgetting that compactness is preserved by continuous maps.**
 The image of a compact space under a continuous map is compact. This is a key property that is often overlooked. If $f: X \to Y$ is continuous and $X$ is compact, then $f(X)$ is compact in $Y$. This fact is used to prove the extreme value theorem.

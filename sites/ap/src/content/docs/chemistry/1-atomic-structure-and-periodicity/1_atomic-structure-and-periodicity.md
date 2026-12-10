@@ -134,7 +134,7 @@ Wave function (orbital) and spin state.
 
 For $n = 3$, $\ell = 2$ (d orbital):
 
-$m_\ell \in \{-2, -1, 0, 1, 2\}$ (5 orbitals, 10 electrons maximum)
+$m_\ell \in {-2, -1, 0, 1, 2}$ (5 orbitals, 10 electrons maximum)
 
 Each electron also has $m_s = \pm\frac{1}{2}$.
 

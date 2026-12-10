@@ -30,7 +30,7 @@ Machine learning algorithms identify patterns in data and use those patterns to 
 
 ### The Learning Problem
 
-Given a dataset $\mathcal{D} = \{(x_i, y_i)\}_{i=1}^{n}$ where $x_i \in \mathbb{R}^d$ are features and $y_i$ are labels, find a function $h: \mathbb{R}^d \rightarrow \mathcal{Y}$ that generalizes to unseen data.
+Given a dataset $\mathcal{D} = {(x_i, y_i)}_{i=1}^{n}$ where $x_i \in \mathbb{R}^d$ are features and $y_i$ are labels, find a function $h: \mathbb{R}^d \rightarrow \mathcal{Y}$ that generalizes to unseen data.
 
 The fundamental trade-off is between:
 

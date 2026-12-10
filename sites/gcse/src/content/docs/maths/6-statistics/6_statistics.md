@@ -675,7 +675,7 @@ Outliers:
 - The **standard deviation** is inflated by outliers.
 - The **IQR** is resistant to outliers.
 
-**Example.** Consider the data set $\{2, 3, 4, 5, 100\}$. The mean is $114/5 = 22.8$ Heavily pulled
+**Example.** Consider the data set ${2, 3, 4, 5, 100}$. The mean is $114/5 = 22.8$ Heavily pulled
 Up by the outlier 100. The median is 4, which better represents the "typical" value. The standard
 Deviation is very large due to the outlier. The IQR is $5 - 3 = 2$ Unaffected by the outlier.
 

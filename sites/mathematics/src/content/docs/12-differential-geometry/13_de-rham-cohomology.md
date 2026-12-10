@@ -42,7 +42,7 @@ Stokes its integral over any closed region is zero.
 Every exact form is closed, because $d^2 = 0$. The interesting question is the
 converse: is every closed form exact? Locally yes; the Poincaré lemma below.
 Globally, sometimes no, and *when it fails, the manifold has a hole*. On
-$\mathbb{R}^2 \setminus \{0\}$, the form
+$\mathbb{R}^2 \setminus {0}$, the form
 $\omega = \frac{-y\,dx + x\,dy}{x^2+y^2}$ is closed but not exact, and the
 obstruction is the puncture: integrating $\omega$ around a circle enclosing the
 origin gives $2\pi$, while Stokes would force $0$ if $\omega$ were $d\eta$. The
@@ -132,7 +132,7 @@ exactly the failure of the Poincaré lemma.
 
 ## 3. The standard example, computed
 
-**Proposition.** On $M = \mathbb{R}^2 \setminus \{0\}$, the form
+**Proposition.** On $M = \mathbb{R}^2 \setminus {0}$, the form
 
 $$
 \omega = \frac{-y\,dx + x\,dy}{x^2 + y^2}
@@ -236,7 +236,7 @@ in the language of differential forms.
 
 - **Concluding "closed hence exact" from the Poincaré lemma.** The lemma is
   local, and on star-shaped domains. Applying it to
-  $\mathbb{R}^2\setminus\{0\}$ is the canonical error, and the angle form is the
+  $\mathbb{R}^2\setminus{0}$ is the canonical error, and the angle form is the
   canonical counterexample.
 - **Verifying $d\omega = 0$ sloppily.** Two of the four terms of $d\omega$ for a
   1-form in two variables vanish because $dx\wedge dx = 0$; forgetting the signs
@@ -246,7 +246,7 @@ in the language of differential forms.
   Stokes on the *punctured* disc, which is not compact; the correct statement
   applies to the unit disc, with the circle as boundary, and needs $\eta$ to be
   defined on all of $D$. Since $M$ excludes the origin, $\eta$ would be, and the
-  argument is valid; but writing Stokes on $M \setminus \{0\}$ directly would be
+  argument is valid; but writing Stokes on $M \setminus {0}$ directly would be
   wrong.
 - **Confusing $H^0$ with functions.** $H^0$ is locally constant functions, not
   all smooth functions. On a connected manifold it is $\mathbb{R}$, on a

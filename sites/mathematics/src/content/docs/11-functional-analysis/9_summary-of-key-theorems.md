@@ -73,7 +73,7 @@ but its domain $C^2[0,1]$ is not complete under the sup norm. The theorem does n
 
 ### Uniform Boundedness Principle
 
-**Statement (Banach-Steinhaus).** Let $\{T_\alpha\}_{\alpha \in A}$ be a family of bounded
+**Statement (Banach-Steinhaus).** Let ${T_\alpha}_{\alpha \in A}$ be a family of bounded
 linear operators from a Banach space $X$ to a normed space $Y$. If $\sup_\alpha \|T_\alpha x\|
 < \infty$ for each $x \in X$, then $\sup_\alpha \|T_\alpha\| < \infty$.
 
@@ -149,7 +149,7 @@ to recover compactness lost in infinite dimensions.
    functional on $L^\infty[0,1]$ with the same norm.
 2. Suppose $T : X \to Y$ is a linear operator between Banach spaces with closed graph.
    Show that $T$ is bounded. Why is the converse trivial?
-3. Give an example of a family of operators $\{T_n\}$ such that $\|T_n x\|$ is bounded
+3. Give an example of a family of operators ${T_n}$ such that $\|T_n x\|$ is bounded
    for each $x$ but $\|T_n\| \to \infty$.
 4. Verify that the operator $(Tf)(x) = \int_0^1 \sin(xy) f(y)\,dy$ on $L^2[0,1]$ is
    compact and self-adjoint. What does the spectral theorem tell you about its eigenfunctions?

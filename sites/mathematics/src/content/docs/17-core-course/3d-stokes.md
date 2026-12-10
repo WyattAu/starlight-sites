@@ -39,7 +39,7 @@ compute as iterated integrals), the **change-of-variables formula**
 (replacement of variables in a multiple integral contributes the absolute
 value of the Jacobian determinant), and the **existence of smooth partitions
 of unity** on second-countable smooth manifolds subordinate to any open
-cover (a countable family $\{\rho_i\}$ of smooth functions, $0 \leq \rho_i
+cover (a countable family ${\rho_i}$ of smooth functions, $0 \leq \rho_i
 \leq 1$, each with support inside one member of the cover, locally finitely
 many nonzero, with $\sum_i \rho_i = 1$; construction via the standard
 smooth bump $t \mapsto e^{-1/t}$, proved in Tu's book). The one-variable
@@ -51,8 +51,8 @@ proved.
 ## 1. Manifolds with Boundary
 
 **Definition.** Let $\mathbb{H}^n = \{x \in \mathbb{R}^n : x_n \geq 0\}$,
-the **upper half-space**, whose **interior** is $\{x_n > 0\}$ and whose
-**boundary** is $\{x_n = 0\}$. A smooth map on a subset of $\mathbb{H}^n$
+the **upper half-space**, whose **interior** is ${x_n > 0}$ and whose
+**boundary** is ${x_n = 0}$. A smooth map on a subset of $\mathbb{H}^n$
 means a map that extends to a smooth map on an open subset of
 $\mathbb{R}^n$ containing it. A **manifold with boundary** of dimension $n$
 is a second countable Hausdorff space $M$ with an atlas of homeomorphisms
@@ -60,7 +60,7 @@ $\varphi: U \to \varphi(U)$ from open sets of $M$ onto open subsets of
 $\mathbb{H}^n$, with smoothly compatible transitions: each transition
 $\psi \circ \varphi^{-1}$ extends to a smooth map on an open subset of
 $\mathbb{R}^n$, with smoothly extendable inverse, that carries the boundary
-hyperplane $\{x_n = 0\}$ into itself.
+hyperplane ${x_n = 0}$ into itself.
 
 **Remark (why the boundary clause is in the definition).** For the
 boundary of $M$ to be a well-defined subset, independent of the chart used
@@ -74,7 +74,7 @@ course. Building the clause into the compatibility definition keeps every
 statement below proved. $\blacksquare$
 
 **Definition.** The **boundary** $\partial M$ is the set of points $p$ whose
-charts map $p$ into $\{x_n = 0\}$; the clause above makes this independent
+charts map $p$ into ${x_n = 0}$; the clause above makes this independent
 of the chart (if one chart sends $p$ to the boundary hyperplane, the
 transition to any other chart keeps it there). $\partial M$ carries an
 $(n-1)$-dimensional manifold structure (without boundary): the restrictions
@@ -111,7 +111,7 @@ positive by hypothesis, so the two transports carry the same orientation
 
 **Lemma 2.1 (transitions map outward vectors to outward vectors).** Let
 $T$ be a transition of a manifold-with-boundary's charts, defined (with
-its smooth extension, also written $T$) near $q \in \{x_n = 0\}$, with
+its smooth extension, also written $T$) near $q \in {x_n = 0}$, with
 smooth extension $S = T^{-1}$ near $T(q)$. If $v \in \mathbb{R}^n$ has
 $v_n < 0$, then $(dT_q v)_n < 0$.
 
@@ -127,16 +127,16 @@ $T_n(c(t)) < 0$, and the one-sided derivative satisfies
 $(dT_q v)_n = \frac{d}{dt} T_n(c(t))\big|_{t=0} = \lim_{t \to 0^+}
 T_n(c(t))/t \leq 0$.
 
-Next, $dT_q$ carries the boundary tangent hyperplane $H_0 = \{v_n = 0\}$
-into $\{w_n = 0\}$: for $\xi$ with $\xi_n = 0$, the curve $q + t\xi$ stays
-in $\{x_n = 0\}$, so $T(q + t\xi)$ stays in $\{y_n = 0\}$, and
+Next, $dT_q$ carries the boundary tangent hyperplane $H_0 = {v_n = 0}$
+into ${w_n = 0}$: for $\xi$ with $\xi_n = 0$, the curve $q + t\xi$ stays
+in ${x_n = 0}$, so $T(q + t\xi)$ stays in ${y_n = 0}$, and
 differentiating at $t = 0$ gives $(dT_q \xi)_n = 0$. The differential
 $dT_q$ is invertible ($S \circ T = \operatorname{id}$, so
 $dS_{T(q)} \circ dT_q = I$ by the chain rule), and an invertible linear
 map carrying an $(n-1)$-dimensional subspace *into* an $(n-1)$-dimensional
 subspace carries it *onto* (the image is a subspace of dimension $n-1$
 inside an $(n-1)$-dimensional subspace). Hence $v \notin H_0$ maps outside
-$\{w_n = 0\}$: $(dT_q v)_n \neq 0$. Combined with the inequality:
+${w_n = 0}$: $(dT_q v)_n \neq 0$. Combined with the inequality:
 $(dT_q v)_n < 0$. $\blacksquare$
 
 **Definition (boundary orientation).** At $p \in \partial M$, a tangent
@@ -144,7 +144,7 @@ vector $v \in T_pM$ is **outward** if in some (by Lemma 2.1, any) chart
 $d\varphi_p(v)$ has negative last coordinate; **inward** if positive.
 Since $d\varphi_p$ is an isomorphism and outward vectors exist (any vector
 mapping to a negative multiple of $e_n$), the outward vectors form an open
-half of $T_pM \setminus \{0\}$. A basis $(w_1, \dots, w_{n-1})$ of
+half of $T_pM \setminus {0}$. A basis $(w_1, \dots, w_{n-1})$ of
 $T_p\partial M$ is **positively oriented** (in the boundary orientation)
 if, for any outward vector $n_p$, the basis $(n_p, w_1, \dots, w_{n-1})$ of
 $T_pM$ is positively oriented in the ambient orientation of $T_pM$.
@@ -184,7 +184,7 @@ The trap is assuming the naive reading suffices: the mistake is treating a surfa
 Slot 3: "away from the interior" presumes you already know which side
 is the interior; ask what chart-independent fact defines it.
 
-Slot 5: the half-line's boundary is $\{0\}$, a single point; the
+Slot 5: the half-line's boundary is ${0}$, a single point; the
 outward direction in $\mathbb{R}$ is negative, and the convention
 combines it with the boundary basis.
 
@@ -213,7 +213,7 @@ determinant (Lemma 2.2), so the boundary orientation is independent
 of which outward vector was chosen. The independence is what makes
 the boundary orientation a property of the boundary itself rather
 than of the construction.
-**5.** The half-line's boundary is $\{0\}$: the outward direction in
+**5.** The half-line's boundary is ${0}$: the outward direction in
 $\mathbb{R}$ is negative, and the convention combines it with the
 boundary basis (one-dimensional by construction). The empty set's
 orientation is a convention: no basis exists, so no orientation is
@@ -286,8 +286,8 @@ preserving. $\blacksquare$
 
 **Definition (global integral).** Let $\omega$ be a compactly supported
 smooth $n$-form on the oriented $M$. Choose a partition of unity
-$\{\rho_i\}$ (declared input) subordinate to positively oriented chart
-domains $\{U_i\}$, and define
+${\rho_i}$ (declared input) subordinate to positively oriented chart
+domains ${U_i}$, and define
 
 $$
 \int_M \omega := \sum_i \int_M \rho_i\, \omega,
@@ -300,7 +300,7 @@ of $\omega$ (local finiteness of the partition).
 **Proposition 3.2 (independence of the partition).** The value does not
 depend on the partition of unity chosen.
 
-**Proof.** Let $\{\rho_i\}$ and $\{\sigma_j\}$ be two partitions. Then
+**Proof.** Let ${\rho_i}$ and ${\sigma_j}$ be two partitions. Then
 $\omega = \sum_i \rho_i \omega = \sum_j \sigma_j \omega$, and each $\rho_i
 \omega = \sum_j \rho_i \sigma_j \omega$ with $\rho_i \sigma_j \omega$
 supported in $U_i \cap U_j$. Summing over $j$ and using Proposition 3.1 to
@@ -366,7 +366,7 @@ $$
 
 By Fubini (declared input), this multiple integral is the iterated integral
 integrating over $x_{j_0}$ first, where $j_0$ is the unique index in
-$\{1, \dots, n\} \setminus I$:
+${1, \dots, n} \setminus I$:
 
 $$
 \operatorname{sgn}(\sigma) \int_{\mathbb{R}^{n-1}} \int_{I_{j_0}}
@@ -376,8 +376,8 @@ $$
 where $I_{j_0} = [0, \infty)$ if $j_0 = n$ and $(-\infty, \infty)$
 otherwise, and the sign $\operatorname{sgn}(\sigma)$ is the insertion sign
 of $j_0$ into $I$: moving $j_0$ from the front to its sorted slot crosses
-exactly $\#\{i \in I : i < j_0\}$ elements, so
-$\operatorname{sgn}(\sigma) = (-1)^{\#\{i \in I: i < j_0\}}$. If $j_0 \neq
+exactly $\#{i \in I : i < j_0}$ elements, so
+$\operatorname{sgn}(\sigma) = (-1)^{\#{i \in I: i < j_0}}$. If $j_0 \neq
 n$, the inner integral runs over all of $\mathbb{R}$ and the fundamental
 theorem of calculus evaluates it at two endpoints, both killed by the
 compact support of $a$: the term contributes nothing. Only $j_0 = n$
@@ -394,11 +394,11 @@ So
 
 $$
 \int_{\mathbb{H}^n} d(a\, dx^I) = (-1)^{n-1} (-1) \int_{\mathbb{R}^{n-1}}
-a(x', 0)\, dx' = (-1)^n \int_{\{x_n = 0\}} a(x', 0)\, dx'.
+a(x', 0)\, dx' = (-1)^n \int_{{x_n = 0}} a(x', 0)\, dx'.
 $$
 
 Now the right side of the theorem for this summand. The boundary
-restriction of $a\, dx^I$ to $\{x_n = 0\}$: for boundary tangent vectors
+restriction of $a\, dx^I$ to ${x_n = 0}$: for boundary tangent vectors
 $w_1, \dots, w_{n-1}$ (last coordinate zero), $dx^I(w_1, \dots, w_{n-1}) =
 \det\big(\delta\big)$ is the minor of their first $n-1$ coordinates, i.e.
 the $(n-1)$-dimensional volume sign detector $dx'$. Which multiple of the
@@ -411,7 +411,7 @@ dx^I(w)$. So positivity on the boundary means $(-1)^n dx^I(w) > 0$: the
 boundary's oriented volume form is $(-1)^n dx'$. Therefore
 
 $$
-\int_{\partial \mathbb{H}^n} a\, dx^I = (-1)^n \int_{\{x_n = 0\}} a(x',
+\int_{\partial \mathbb{H}^n} a\, dx^I = (-1)^n \int_{{x_n = 0}} a(x',
 0)\, dx',
 $$
 
@@ -445,13 +445,13 @@ $$
 \int_M d\omega = \int_{\partial M} \omega.
 $$
 
-**Proof.** Choose a partition of unity $\{\rho_i\}$ subordinate to
-positively oriented charts $\{(U_i, \varphi_i)\}$, where the $U_i$ are
+**Proof.** Choose a partition of unity ${\rho_i}$ subordinate to
+positively oriented charts ${(U_i, \varphi_i)}$, where the $U_i$ are
 chosen as in Section 1: each $\varphi_i(U_i)$ lies in $\mathbb{H}^n$, and
 for charts meeting $\partial M$ the boundary hyperplane part corresponds
 to $\partial M$ (charts not meeting the boundary can use
 $\mathbb{R}^n$-modelled domains, which are $\mathbb{H}^n$ with the
-boundary hyperplane avoided; we take them modelled in $\{x_n > 0\}$'s
+boundary hyperplane avoided; we take them modelled in ${x_n > 0}$'s
 opens, so no boundary face survives locally). Since $\omega = \sum_i \rho_i
 \omega$ and $d$ is linear,
 
@@ -468,13 +468,13 @@ supported $(n-1)$-form on $\mathbb{H}^n$):
 
 $$
 \int_{\varphi_i(U_i)} d\big((\rho_i\omega)_{\varphi_i}\big) =
-\int_{\partial\mathbb{H}^n} (\rho_i\omega)_{\varphi_i}\big|_{\{x_n = 0\}}.
+\int_{\partial\mathbb{H}^n} (\rho_i\omega)_{\varphi_i}\big|_{{x_n = 0}}.
 $$
 
 For a chart $U_i$ not meeting $\partial M$, the support of $\rho_i \omega$
-is compact *inside the interior* $\{x_n > 0\}$, so its trace on $\{x_n =
+is compact *inside the interior* ${x_n > 0}$, so its trace on $\{x_n =
 0\}$ is identically zero and the boundary integral vanishes. For a chart
-meeting $\partial M$, the trace on $\{x_n = 0\}$ is exactly the chart
+meeting $\partial M$, the trace on ${x_n = 0}$ is exactly the chart
 representation of $\rho_i \omega|_{\partial M}$, and the two orientation
 conventions agree point for point: Section 2's outward-first boundary
 orientation is *defined* as the transport of the half-space convention of
@@ -514,8 +514,8 @@ definition. $\blacksquare$
 **The fundamental theorem of calculus (one dimension).** For $M = [a, b]$,
 oriented by increasing $t$, and a smooth function $f$: Stokes with $\omega =
 f$ (a 0-form) gives $\int_{[a,b]} df = \int_{\{b\}} f - \int_{\{a\}} f$;
-the right side is $f(b) - f(a)$ (the point orientation of $\{b\}$ is
-positive: outward is $+1$; of $\{a\}$ negative: outward is $-1$), and $df =
+the right side is $f(b) - f(a)$ (the point orientation of ${b}$ is
+positive: outward is $+1$; of ${a}$ negative: outward is $-1$), and $df =
 f'\,dt$, so $\int_a^b f'(t)\, dt = f(b) - f(a)$. $\blacksquare$
 
 **Green's theorem (two dimensions).** For a compact oriented planar region
@@ -570,7 +570,7 @@ One theorem, four costumes.
 1. Prove that a transition of a manifold-with-boundary restricts to a
    transition of the boundary atlases, and conclude $\partial M$ is an
    $(n-1)$-manifold. (§1 – the boundary clause makes the restricted
-   transitions land in $\{x_n = 0\} \cong \mathbb{R}^{n-1}$; smooth
+   transitions land in ${x_n = 0} \cong \mathbb{R}^{n-1}$; smooth
    extendability survives restriction.)
 2. Prove that the outward vectors at $p \in \partial M$ are exactly the
    vectors $v$ with $(d\varphi_p v)_n < 0$, independently of the chart,

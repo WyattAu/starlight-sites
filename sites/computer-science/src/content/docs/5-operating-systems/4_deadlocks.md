@@ -220,7 +220,7 @@ $\mathrm{Request_0} = 4$, $\mathrm{Request_1} = 2$, $\mathrm{Request_2} = 5$.
 1. Work = 1. No process has $\mathrm{Request} \leq 1$.
 2. No process can proceed. All three are deadlocked.
 
-The system is in an **unsafe state** with a deadlock involving $\{P_0, P_1, P_2\}$.
+The system is in an **unsafe state** with a deadlock involving ${P_0, P_1, P_2}$.
 
 *Recovery:* Preempt 3 units from $P_0$ (reducing its allocation to 2). Now Available = 4. $P_1$ can
 proceed ($\mathrm{Request_1} = 2 \leq 4$). After $P_1$ finishes, Available = $4 + 2 = 6$. $P_0$:

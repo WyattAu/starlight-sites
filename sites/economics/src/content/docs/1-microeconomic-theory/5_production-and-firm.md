@@ -17,10 +17,10 @@ description: "The firm's problem solved: cost minimisation by Lagrangian, condit
 
 **Definition.** The firm's production function $f: \mathbb{R}^n_+ \to \mathbb{R}_+$ maps input
 quantities $x = (x_1, \dots, x_n)$ to output $y = f(x)$. The **production set**
-$Y = \{(y, -x) : y \leq f(x)\}$ collects feasible input–output pairs.
+$Y = {(y, -x) : y \leq f(x)}$ collects feasible input–output pairs.
 
 **Assumptions.** $f$ is continuous, strictly increasing, and **quasi-concave** (the upper
-contour sets $\{x : f(x) \geq y\}$ are convex; mirroring convex preferences on the consumer
+contour sets ${x : f(x) \geq y}$ are convex; mirroring convex preferences on the consumer
 side). If $f$ is additionally **homogeneous of degree one** (constant returns to scale:
 $f(tx) = t\,f(x)$), the cost function derived below inherits a convenient homogeneity.
 
@@ -36,7 +36,7 @@ The solution $x(w, y)$ is the **conditional factor demand**; "conditional" becau
 on the output target, not on prices beyond $w$. The value function $c(w, y)$ is the **cost
 function**.
 
-**Theorem 2.1 (Existence and the Lagrangian).** If $f$ is continuous and $\{x : f(x) \geq y\}$
+**Theorem 2.1 (Existence and the Lagrangian).** If $f$ is continuous and ${x : f(x) \geq y}$
 is bounded for every $y$ reachable (which holds when $f$ is strictly increasing in every
 argument), then $x(w, y)$ exists. When $f$ is differentiable and the constraint binds with an
 interior solution, the Lagrangian first-order conditions are
@@ -47,7 +47,7 @@ w_j = \lambda\, \frac{\partial f}{\partial x_j}(x) \quad \text{for every } j,
 \lambda = \frac{1}{\mathrm{MP}_j} \cdot w_j = \frac{w_j}{\mathrm{MP}_j}.
 $$
 
-**Proof.** Existence: the feasible set $\{x \geq 0 : f(x) \geq y\}$ is closed (continuity) and
+**Proof.** Existence: the feasible set ${x \geq 0 : f(x) \geq y}$ is closed (continuity) and
 bounded (strict increase in every argument forces $x_j \geq$ some positive floor when $y > 0$;
 if any $x_j \to 0$ the output collapses below $y$); compact by Heine--Borel; Weierstrass
 delivers the minimum. Boundedness of the factor demands is what makes this a constrained
@@ -133,7 +133,7 @@ continuously differentiable in $w$, increasing, homogeneous of degree one, conca
 recovered from $c$:
 
 $$
-f(x) = \max_y \; \{y : c(w, y) \leq w \cdot x\} \quad \text{for any fixed } w \gg 0.
+f(x) = \max_y \; {y : c(w, y) \leq w \cdot x} \quad \text{for any fixed } w \gg 0.
 $$
 
 **Proof.** The properties of $c$: increasing (Shephard), homogeneous of degree one

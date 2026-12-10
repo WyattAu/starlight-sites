@@ -512,7 +512,7 @@ Sign chart:
 
 The expression is non-positive when $x \leq -1$ or $x = 1$.
 
-Solution: $x \in (-\infty,\; -1] \cup \{1\}$.
+Solution: $x \in (-\infty,\; -1] \cup {1}$.
 
 ---
 

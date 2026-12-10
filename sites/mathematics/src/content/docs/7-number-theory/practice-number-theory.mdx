@@ -39,7 +39,7 @@ the explanation.
 
 **Applying Fermat's little theorem without checking the primality condition:** Fermat's little theorem $a^{p-1} \equiv 1 \pmod{p}$ requires $p$ to be prime and $\gcd(a, p) = 1$. If $p$ is composite (e.g., $2^{340} \equiv 1 \pmod{341}$ even though 341 = 11 × 31), the theorem does not apply. Use Euler's theorem $a^{\phi(n)} \equiv 1 \pmod{n}$ for composite moduli.
 
-**Confusing complete and reduced residue systems:** A complete residue system modulo $m$ contains one representative from each equivalence class (e.g., $\{0, 1, 2, 3, 4\}$ mod 5). A reduced residue system contains only those coprime to $m$ (e.g., $\{1, 2, 3, 4\}$ mod 5). The size of a reduced system is $\phi(m)$, not $m$.
+**Confusing complete and reduced residue systems:** A complete residue system modulo $m$ contains one representative from each equivalence class (e.g., ${0, 1, 2, 3, 4}$ mod 5). A reduced residue system contains only those coprime to $m$ (e.g., ${1, 2, 3, 4}$ mod 5). The size of a reduced system is $\phi(m)$, not $m$.
 
 **Misapplying the Chinese Remainder Theorem to non-coprime moduli:** CRT requires the moduli to be pairwise coprime. For $x \equiv 2 \pmod{4}$ and $x \equiv 1 \pmod{6}$, you cannot directly combine them because $\gcd(4, 6) = 2 \neq 1$. Check consistency first: $2 \equiv 1 \pmod{2}$ must hold, which it does not, so no solution exists.
 

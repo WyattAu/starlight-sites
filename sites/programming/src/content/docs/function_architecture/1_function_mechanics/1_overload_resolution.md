@@ -177,7 +177,7 @@ and only if all of the following hold:
 ### Formal Statement of the Best Viable Function
 
 Let $V \subseteq C$ be the set of viable functions. A function $f \in V$ is the **best viable
-Function** if and only if for every other $g \in V \setminus \{f\}$:
+Function** if and only if for every other $g \in V \setminus {f}$:
 
 - $\mathrm{ICS_f(i) \preceq \mathrm{ICS_g(i)}}$ for all argument positions $i$ (not worse).
 - $\mathrm{ICS_f(j) \prec \mathrm{ICS_g(j)}}$ for at least one argument position $j$ (strictly
@@ -689,7 +689,7 @@ Argument and no worse for any argument, then $f_1$ is selected.
 
 **Proof:**
 
-1. Let $k$ be the number of arguments. For each argument $i \in \{1, \ldots, k\}$ Let
+1. Let $k$ be the number of arguments. For each argument $i \in {1, \ldots, k}$ Let
    $\mathrm{ICS_{f_1}(i)}$ and $\mathrm{ICS_{f_2}(i)}$ be the implicit conversion sequences for $f_1$
    and $f_2$ respectively.
 

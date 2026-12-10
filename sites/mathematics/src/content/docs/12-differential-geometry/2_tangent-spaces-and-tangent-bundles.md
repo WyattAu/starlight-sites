@@ -40,7 +40,7 @@ $\gamma_1 \sim \gamma_2$ if $(\varphi \circ \gamma_1)'(0) = (\varphi \circ \gamm
 The **tangent bundle** of $M$ is
 
 $$
-TM = \bigsqcup_{p \in M} T_p M = \{(p, v) : p \in M,\ v \in T_p M\}
+TM = \bigsqcup_{p \in M} T_p M = {(p, v) : p \in M,\ v \in T_p M}
 $$
 
 It is a smooth manifold of dimension $2n$ with projection $\pi : TM \to M$ given by $\pi(p, v) = p$.
@@ -114,8 +114,8 @@ $$
 ### 2.6 The Cotangent Space
 
 The dual space $T_p^* M = (T_p M)^*$ is called the **cotangent space** at $p$. Its elements are
-**covectors** (linear functionals on $T_p M$). The basis dual to $\{\partial/\partial x^i\}$ is
-denoted $\{dx^i|_p\}$, where:
+**covectors** (linear functionals on $T_p M$). The basis dual to ${\partial/\partial x^i}$ is
+denoted ${dx^i|_p}$, where:
 
 $$
 dx^i\left(\frac{\partial}{\partial x^j}\right) = \delta^i_j
@@ -137,7 +137,7 @@ local trivializations exist.
 **Definition.** A **vector bundle** of rank $k$ over $M$ is a smooth manifold $E$ with a smooth map
 $\pi : E \to M$ such that for every $p \in M$ there exists a neighborhood $U$ and a diffeomorphism
 $\Phi : \pi^{-1}(U) \to U \times \mathbb{R}^k$ with $\pi = \mathrm{pr}_1 \circ \Phi$ and each fiber
-$\pi^{-1}(p)$ maps linearly to $\{p\} \times \mathbb{R}^k$.
+$\pi^{-1}(p)$ maps linearly to ${p} \times \mathbb{R}^k$.
 
 **Example 2.4.** The tangent bundle $TM$ is a rank $n$ vector bundle over $M$. The cotangent bundle
 $T^*M$ is also a rank $n$ vector bundle, dual to $TM$.

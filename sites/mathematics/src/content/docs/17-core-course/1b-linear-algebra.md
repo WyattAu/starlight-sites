@@ -92,16 +92,16 @@ minimal spanning list is independent, hence a basis. $\blacksquare$
 $w_1, \dots, w_m$ span $V$, then $k \leq m$.
 
 **Proof.** We show by induction on $j$ that for each $j \leq \min(k, m)$ there
-is a subset $S_j \subseteq \{1, \dots, m\}$ with $|S_j| = m - j$ such that the
-list $v_1, \dots, v_j$ together with $\{w_i : i \in S_j\}$ spans $V$.
-For $j = 0$, take $S_0 = \{1, \dots, m\}$.
+is a subset $S_j \subseteq {1, \dots, m}$ with $|S_j| = m - j$ such that the
+list $v_1, \dots, v_j$ together with ${w_i : i \in S_j}$ spans $V$.
+For $j = 0$, take $S_0 = {1, \dots, m}$.
 Assume the claim for $j$, with $j < k$. Since $v_{j+1}$ lies in the span of
 the list, $v_{j+1} = \sum_{i \leq j} c_i v_i + \sum_{i \in S_j} d_i w_i$. If
 all $d_i$ were zero, then $\sum_{i \leq j} c_i v_i - v_{j+1} = 0$ would be a
 nontrivial dependence among $v_1, \dots, v_{j+1}$ (its $v_{j+1}$ coefficient
 is $-1$), contradicting independence. So some $d_p \neq 0$ with $p \in S_j$;
 solving for $w_p$ shows the list with $w_p$ replaced by $v_{j+1}$ still
-spans, which is the claim for $j + 1$ with $S_{j+1} = S_j \setminus \{p\}$.
+spans, which is the claim for $j + 1$ with $S_{j+1} = S_j \setminus {p}$.
 If $k > m$, the induction runs to $j = m$, giving $S_m = \emptyset$: the list
 $v_1, \dots, v_m$ alone spans $V$. Applying the induction step once more would
 express $v_{m+1}$ as a combination of $v_1, \dots, v_m$ (there are no $w$'s
@@ -118,10 +118,10 @@ and basis two the spanning list, and vice versa. $\blacksquare$
 in $V$ and $w_1, \dots, w_m$ span $V$, then the $u$'s can be extended, using
 some of the $w$'s, to a basis of $V$.
 
-**Proof.** Choose $S \subseteq \{1, \dots, m\}$ maximal such that
-$u_1, \dots, u_r$ together with $\{w_i : i \in S\}$ remains independent. Such
+**Proof.** Choose $S \subseteq {1, \dots, m}$ maximal such that
+$u_1, \dots, u_r$ together with ${w_i : i \in S}$ remains independent. Such
 an $S$ exists (the empty set works) and there are finitely many subsets, so a
-maximal one can be chosen. We claim $u_1, \dots, u_r$ and $\{w_i : i \in S\}$
+maximal one can be chosen. We claim $u_1, \dots, u_r$ and ${w_i : i \in S}$
 together span $V$. If not, some $w_l$ lies outside their span; then adjoining
 $w_l$ keeps the list independent. Indeed, suppose
 $\sum_i a_i u_i + \sum_{i \in S} b_i w_i + c\, w_l = 0$ with some coefficient
@@ -155,7 +155,7 @@ $$
 
 **Proof.** The kernel $\ker T$ is a subspace of the finitely spanned $V$, so
 by Theorem 1.6 it is finitely spanned and by Theorem 1.2 it has a basis
-$u_1, \dots, u_r$ (empty, with $r = 0$, if $\ker T = \{0\}$). Extend it to a
+$u_1, \dots, u_r$ (empty, with $r = 0$, if $\ker T = {0}$). Extend it to a
 basis $u_1, \dots, u_r, v_1, \dots, v_s$ of $V$ by Lemma 1.5. The images
 $T(v_1), \dots, T(v_s)$ span $\operatorname{im} T$: any $v$ decomposes as
 $\sum_i b_i u_i + \sum_j c_j v_j$, and $T(v) = \sum_j c_j T(v_j)$ because the
@@ -163,7 +163,7 @@ $u$-terms map to zero. They are independent: if $\sum_j a_j T(v_j) = 0$, then
 $T(\sum_j a_j v_j) = 0$, so $\sum_j a_j v_j \in \ker T$ equals some
 $\sum_i b_i u_i$; moving everything to one side gives a vanishing combination
 of the full basis $u_1, \dots, u_r, v_1, \dots, v_s$, so every coefficient is
-zero, in particular every $a_j$. Hence $\{T(v_1), \dots, T(v_s)\}$ is a basis
+zero, in particular every $a_j$. Hence ${T(v_1), \dots, T(v_s)}$ is a basis
 of $\operatorname{im} T$, so $\dim \operatorname{im} T = s$, while
 $\dim V = r + s$ because $u_1, \dots, u_r, v_1, \dots, v_s$ is a basis of
 $V$. $\blacksquare$
@@ -224,7 +224,7 @@ space of all linear functionals on $V$: linear maps $V \to k$.
 
 **Theorem 2.1.** $\dim V^* = \dim V$.
 
-**Proof.** Let $\{e_1, \dots, e_n\}$ be a basis of $V$. Define $e^j \in V^*$
+**Proof.** Let ${e_1, \dots, e_n}$ be a basis of $V$. Define $e^j \in V^*$
 (the **dual basis**) by $e^j(e_i) = \delta_{ij}$ (Kronecker delta). These are
 linearly independent: if $\sum_j a_j e^j = 0$, evaluate on $e_i$ to get
 $a_i e^i(e_i) = a_i = 0$. They span: for any $\varphi \in V^*$ and any
@@ -237,7 +237,7 @@ $$
 $$
 
 So $\varphi = \sum_i \varphi(e_i)\, e^i$, and the dual basis spans $V^*$.
-Hence $\{e^1, \dots, e^n\}$ is a basis of $V^*$ and $\dim V^* = n = \dim V$.
+Hence ${e^1, \dots, e^n}$ is a basis of $V^*$ and $\dim V^* = n = \dim V$.
 $\blacksquare$
 
 **The One-Line Reveal.** The dual basis is defined by where it *sends* the
@@ -380,8 +380,8 @@ permutation, which is proved from scratch.
 
 ### Permutations and their sign
 
-**Definition.** A **permutation** of $\{1, \dots, n\}$ is a bijection
-$\sigma: \{1, \dots, n\} \to \{1, \dots, n\}$. A **transposition** is a
+**Definition.** A **permutation** of ${1, \dots, n}$ is a bijection
+$\sigma: {1, \dots, n} \to {1, \dots, n}$. A **transposition** is a
 permutation that swaps two elements and fixes all others.
 
 **Lemma 4.1 (cycle decomposition).** Every permutation is a product of
@@ -410,7 +410,7 @@ $x_1, \dots, x_n$. Swapping the variables $x_p$ and $x_q$ (with $p < q$)
 carries $P$ to $-P$.
 
 **Proof.** Inspect the factors of $P$ in three groups. Factors
-$(x_i - x_j)$ with $\{i, j\} \cap \{p, q\} = \emptyset$ are unchanged. The
+$(x_i - x_j)$ with ${i, j} \cap {p, q} = \emptyset$ are unchanged. The
 factor $(x_p - x_q)$ becomes $(x_q - x_p) = -(x_p - x_q)$. Each remaining
 factor involves exactly one of $p, q$ and some third index $a$, and the *two*
 factors involving $a$ multiply to the same value before and after the
@@ -431,7 +431,7 @@ substitute $x_{\tau^{-1}(\sigma^{-1}(i))} = x_{(\sigma\tau)^{-1}(i)}$ for
 $x_i$.
 
 **Proposition 4.3 (the sign).** For every $\sigma \in S_n$ there is a sign
-$\operatorname{sgn}(\sigma) \in \{+1, -1\}$ with $\sigma P =
+$\operatorname{sgn}(\sigma) \in {+1, -1}$ with $\sigma P =
 \operatorname{sgn}(\sigma)\, P$. Moreover: (i) if $\sigma$ is a product of
 $m$ transpositions, then $\operatorname{sgn}(\sigma) = (-1)^m$, so the parity
 of $m$ is the same for every factorisation; (ii) $\operatorname{sgn}(\sigma\tau)
@@ -743,7 +743,7 @@ the reordering permutation), so the sign is well defined, and the wedge
 equals $\pm\, e_{i_1} \wedge \cdots \wedge e_{i_k}$ with $i_1 < \cdots <
 i_k$. Hence the *increasing wedges* $e_I := e_{i_1} \wedge \cdots \wedge
 e_{i_k}$, one for each $k$-element subset $\{i_1 < \cdots < i_k\}$ of
-$\{1, \dots, n\}$, span $\bigwedge^k V$. For $k > n$ there are no such
+${1, \dots, n}$, span $\bigwedge^k V$. For $k > n$ there are no such
 subsets, and $\bigwedge^k V = 0$.
 
 *Independence.* For each increasing tuple $J = (j_1 < \cdots < j_k)$ we build
@@ -851,7 +851,7 @@ intervening levels use.
    factors as the two determinant evaluations.)
 6. Prove that $v \wedge w = 0$ in $\bigwedge^2 V$ if and only if $v, w$ are
    linearly dependent. (§5 – Corollary 5.2 gives one direction; for the
-   other, extend the independent pair $\{v, w\}$ to a basis (Lemma 1.5) and
+   other, extend the independent pair ${v, w}$ to a basis (Lemma 1.5) and
    evaluate the functional $\lambda_{(1, 2)}$ from Theorem 5.4, which sends
    $v \wedge w$ to $1$.)
 

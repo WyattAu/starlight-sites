@@ -109,7 +109,7 @@ A function $f: A \to B$ maps each element of $A$ to exactly one element of $B$.
 
 - **Domain:** the set of all valid inputs
 - **Codomain:** the set $B$ into which $f$ maps
-- **Range:** the set of actual outputs $\{f(a) : a \in A\}$
+- **Range:** the set of actual outputs ${f(a) : a \in A}$
 
 **Types of functions:**
 

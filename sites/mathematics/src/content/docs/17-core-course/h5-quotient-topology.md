@@ -58,10 +58,10 @@ stops being two points?
 <div class="wn-spoiler-body">
 
 The glued set contains: one point for each $t \in (0, 1)$ (the
-singleton $\{t\}$ survives), and *one* point for the pair $\{0,
+singleton ${t}$ survives), and *one* point for the pair $\{0,
 1\}$. So the glued set is the set of equivalence classes of the
 relation $0 \sim 1$, everything else alone: exactly Stage A's
-quotient construction, $(X / {\sim}) = \{[x] : x \in X\}$. What the
+quotient construction, $(X / {\sim}) = {[x] : x \in X}$. What the
 gluing adds beyond algebra is topology: which subsets of the glued
 set count as open. That choice is the whole content of the
 definition in Section 2, and there are wrong choices, which is why
@@ -96,7 +96,7 @@ begins.
 
 Slot 5: a subset $U$ of the glued interval is open exactly when
 $q^{-1}(U)$ is open in $[0, 1]$; find a set containing the glued point
-$\{0, 1\}$ whose preimage contains a neighbourhood of $0$ but not of
+${0, 1}$ whose preimage contains a neighbourhood of $0$ but not of
 $1$.
 
 Slot 8: build the map on classes, then prove continuity of the
@@ -110,8 +110,8 @@ each direction.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Classes: $\{t\}$ for each $0 < t < 1$ (uncountably many
-singletons) and the single glued class $\{0, 1\}$. Verification: the
+**1.** Classes: ${t}$ for each $0 < t < 1$ (uncountably many
+singletons) and the single glued class ${0, 1}$. Verification: the
 relation $0 \sim 1$ glues exactly the endpoints, so every interior
 point is its own class.
 
@@ -124,20 +124,20 @@ $y \in [0, 1]$, leaving the horizontal edges free. The result is the
 cylinder; gluing *both* pairs would instead give the torus.
 
 **4.** Suppose $q(x) = q(x')$ with $x, x' \in (0, 1)$. The only
-non-singleton class is $\{0, 1\}$, both endpoints, so $x = x'$: $q$
+non-singleton class is ${0, 1}$, both endpoints, so $x = x'$: $q$
 is injective on the interior. Verification: the glued point is the
 unique double point, everything else is its own class.
 
 **5.** The wrong path: transferring $[0, 1]$'s open sets directly.
 The quotient topology is the *finest* making $q$ continuous: $U$ is
 open iff $q^{-1}(U)$ is open. Construct the failure: let $U$ contain
-the glued class $\{0, 1\}$ but its preimage $q^{-1}(U)$ include a
+the glued class ${0, 1}$ but its preimage $q^{-1}(U)$ include a
 neighbourhood of $0$ and not of $1$; then $q^{-1}(U)$ is not open, so
 $U$ is not open in the quotient, however natural the set looks. The
 "expected" inheritance is exactly what the definition refuses.
 
 **6.** $f$ descends iff it is constant on each equivalence class; the
-only non-singleton class is $\{0, 1\}$, so the criterion is $f(0) =
+only non-singleton class is ${0, 1}$, so the criterion is $f(0) =
 f(1)$. Proof: if $f(0) = f(1)$, define $\bar{f}([x]) = f(x)$, well
 defined because equal classes have equal $f$-values; conversely a
 descended map forces the endpoint equality. General form: $f$ descends
@@ -150,7 +150,7 @@ e^{2\pi i x}$ descends to the circle factor (period one in $x$,
 constant in $y$), the torus's coordinate function.
 
 **8.** Define $\phi([t]_{[0,1]}) = [t]_{\mathbb{R}/\mathbb{Z}}$. Well
-defined: if $t \sim t'$ in $[0,1]$ (so $\{t, t'\} = \{0, 1\}$), then
+defined: if $t \sim t'$ in $[0,1]$ (so ${t, t'} = {0, 1}$), then
 $t - t' = \pm 1 \in \mathbb{Z}$, so the classes in
 $\mathbb{R}/\mathbb{Z}$ agree. Bijective: both sides are the circle's
 points. Continuity both ways: the quotient maps $q_{[0,1]}$ and
@@ -253,7 +253,7 @@ The trap is assuming the naive reading suffices: the mistake is treating the for
 
 **Ponder (attempt the separation).** Build the **line with two
 origins**: start with two copies of $\mathbb{R}$, $A$ and $B$, and
-glue each $a \in A \setminus \{0_A\}$ to the matching $b \in B
+glue each $a \in A \setminus {0_A}$ to the matching $b \in B
 \setminus \{0_B\}$. The two origins $0_A, 0_B$ stay unglued. Attempt
 to separate them: can you find disjoint open sets, one around each
 origin? Try before reading the dissection.
@@ -320,7 +320,7 @@ quotient sets, Stage A Section 3. **5.** When gluing, check the
 saturation of neighbourhoods around the glued seam: separation
 failures announce themselves as neighbourhoods forced to share
 points.
-**6.** Every neighbourhood of either origin contains a punctured interval from the shared line; any two such neighbourhoods intersect there, whatever their size. **7.** The class $\{0, 1\}$: its two members have disjoint preimage-neighbourhoods $[0, \varepsilon)$ and $(1 - \varepsilon, 1]$, so the class separates cleanly from every other point, and the space stays Hausdorff. **8.** It shares the local structure (every point has interval neighbourhoods); it lacks Hausdorff separation between the two origins.
+**6.** Every neighbourhood of either origin contains a punctured interval from the shared line; any two such neighbourhoods intersect there, whatever their size. **7.** The class ${0, 1}$: its two members have disjoint preimage-neighbourhoods $[0, \varepsilon)$ and $(1 - \varepsilon, 1]$, so the class separates cleanly from every other point, and the space stays Hausdorff. **8.** It shares the local structure (every point has interval neighbourhoods); it lacks Hausdorff separation between the two origins.
 
 </div>
 </details>
@@ -404,8 +404,8 @@ Course Map.
 <summary>Gate answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $[0, 1]/(0 \sim 1)$; all singletons except $\{0\}$ and
-$\{1\}$, which merge into $\{0, 1\}$. **2.** Opens are the sets
+**1.** $[0, 1]/(0 \sim 1)$; all singletons except ${0}$ and
+${1}$, which merge into ${0, 1}$. **2.** Opens are the sets
 whose preimages under $q$ are open; $g$ out of the quotient is
 continuous iff $g \circ q$ is. **3.** Glue two copies of
 $\mathbb{R}$ away from their origins; any two neighbourhoods of the

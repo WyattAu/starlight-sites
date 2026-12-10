@@ -27,7 +27,7 @@ description: "Construct a DFA over that accepts exactly those strings whose Leng
 
 ### 7.1 Regular Languages
 
-**Problem 1.** Construct a DFA over $\Sigma = \{0, 1\}$ that accepts exactly those strings whose
+**Problem 1.** Construct a DFA over $\Sigma = {0, 1}$ that accepts exactly those strings whose
 Length is a multiple of 3. Prove your DFA is correct.
 
 **Problem 2.** Let
@@ -43,16 +43,16 @@ regular.
 
 ### 7.2 Context-Free Languages
 
-**Problem 5.** Give a CFG for $L = \{a^i b^j c^k : i + j = k\}$. Prove your grammar generates
+**Problem 5.** Give a CFG for $L = {a^i b^j c^k : i + j = k}$. Prove your grammar generates
 Exactly this language.
 
 **Problem 6.** Convert the following grammar to CNF: $S \to aSbS \mid \varepsilon$. Show all steps
 of the conversion.
 
-**Problem 7.** Use the CFL pumping lemma to prove that $L = \{a^i b^j a^i b^j : i, j \geq 1\}$ is
+**Problem 7.** Use the CFL pumping lemma to prove that $L = {a^i b^j a^i b^j : i, j \geq 1}$ is
 not context-free.
 
-**Problem 8.** Construct a PDA for $L = \{a^n b^m : n \leq 2m\}$. Give the formal definition Of the
+**Problem 8.** Construct a PDA for $L = {a^n b^m : n \leq 2m}$. Give the formal definition Of the
 PDA and explain why it is correct.
 
 ### 7.3 Turing Machines and Decidability
@@ -61,7 +61,7 @@ PDA and explain why it is correct.
 algorithm and prove it always halts.
 
 **Problem 10.** Prove that the language
-$L = \{\langle M_1, M_2 \rangle : L(M_1) \cap L(M_2) \neq \emptyset\}$ is undecidable.
+$L = {\langle M_1, M_2 \rangle : L(M_1) \cap L(M_2) \neq \emptyset}$ is undecidable.
 
 **Problem 11.** Use Rice's theorem to prove that
 $L = \{\langle M \rangle : L(M) \mathrm{ contains} at least two strings\}$ is undecidable. Explain
@@ -74,7 +74,7 @@ a solution by finding one, or prove it has no solution.
 
 **Problem 13.** Show that if $\mathrm{P} = \mathrm{NP}$ Then $\mathrm{NP} = \mathrm{coNP}$.
 
-**Problem 14.** A **3-colouring** of a graph $G = (V, E)$ is a function $c : V \to \{1, 2, 3\}$ Such
+**Problem 14.** A **3-colouring** of a graph $G = (V, E)$ is a function $c : V \to {1, 2, 3}$ Such
 that $c(u) \neq c(v)$ for every edge $(u, v) \in E$. Show that 3-SAT $\leq_p$ 3-Colouring By
 describing the reduction construction.
 
@@ -97,7 +97,7 @@ is in DP. Is DP contained in $\Sigma_2^P$? Justify.
 
 ### 7.5 Comprehensive
 
-**Problem 19.** Consider the language $L = \{w \# w : w \in \{0,1\}^*\}$. (a) Prove $L$ is not
+**Problem 19.** Consider the language $L = {w \# w : w \in {0,1}^*}$. (a) Prove $L$ is not
 regular using the pumping lemma. (b) Give a CFG for $L$ and prove it is correct. (c) Is $L$
 decidable? Justify.
 
@@ -105,7 +105,7 @@ decidable? Justify.
 $\mathrm{Regular}$, $\mathrm{CFL}$, $\mathrm{Decidable}$, $\mathrm{NP}$ $\mathrm{PSPACE}$,
 $\mathrm{EXPTIME}$ Or "undecidable") that is known to contain it. Justify each answer briefly.
 
-(a) $\{0^n 1^n 0^n : n \geq 0\}$ (b) $\{\langle G \rangle : G \mathrm{ has} a Hamiltonian cycle\}$
+(a) ${0^n 1^n 0^n : n \geq 0}$ (b) $\{\langle G \rangle : G \mathrm{ has} a Hamiltonian cycle\}$
 (c) $\{\langle G, k \rangle : G \mathrm{ has} a vertex cover of size  \leq k\}$ (d)
 $\{\langle M \rangle : M \mathrm{ runs} for at most  100 \mathrm{ steps} on  \varepsilon\}$ (e)
 $\{\langle \phi \rangle : \phi \mathrm{ is} a true quantified Boolean formula\}$
@@ -113,13 +113,13 @@ $\{\langle \phi \rangle : \phi \mathrm{ is} a true quantified Boolean formula\}$
 ### 7.6 Selected Solutions and Hints
 
 **Problem 1.** States $q_0, q_1, q_2$ with transitions $\delta(q_i, a) = q_{(i+1) \bmod 3}$ for All
-$a \in \{0, 1\}$. Accept state: $q_0$. Proof by induction on the number of symbols read.
+$a \in {0, 1}$. Accept state: $q_0$. Proof by induction on the number of symbols read.
 
 **Problem 3.** The strings $0^1, 0^2, 0^3, \ldots$ are pairwise distinguishable: for $i \lt j$ The
 suffix $1^{2i}$ distinguishes $0^i$ from $0^j$ since $0^i 1^{2i} \in L$ but $0^j 1^{2i} \notin L$
 (because $2i \neq 2j$).
 
-**Problem 4.** Dis.../1-number-and-algebra/3_proof-and-logic: let $L_1 = \{0^n 1^n : n \geq 0\}$
+**Problem 4.** Dis.../1-number-and-algebra/3_proof-and-logic: let $L_1 = {0^n 1^n : n \geq 0}$
 (not regular) and $L_2 = \emptyset$ (regular). Then $L_1 \cdot L_2 = \emptyset$ is regular, but
 $L_1$ is not.
 
@@ -152,7 +152,7 @@ simulate for 100 steps). (e) PSPACE-complete (TQBF is PSPACE-complete).
 
 - **Confusing regular and context-free languages.** Regular: recognised by finite automata (no
   memory). Context-free: recognised by pushdown automata (stack memory). **Fix:**
-  $\{a^n b^n : n \geq 0\}$ is context-free but not regular. $\{a^n b^n c^n\}$ is neither.
+  ${a^n b^n : n \geq 0}$ is context-free but not regular. ${a^n b^n c^n}$ is neither.
 - **Wrong halting problem understanding.** The halting problem is undecidable, no algorithm can
   determine for all programs whether they halt. **Fix:** This is a fundamental limitation; specific
   cases may be decidable, but the general problem is not.
@@ -174,7 +174,7 @@ $\blacksquare$
 
 ### Example 2: Pumping lemma
 
-**Problem.** Prove that $L = \{a^n b^n : n \geq 0\}$ is not regular.
+**Problem.** Prove that $L = {a^n b^n : n \geq 0}$ is not regular.
 
 **Solution.** Suppose $L$ is regular with pumping length $p$. Choose $s = a^p b^p$. By the pumping
 lemma, $s = xyz$ with $|xy| \leq p$, $|y| \geq 1$, $xy^iz \in L$ for all $i \geq 0$. Since

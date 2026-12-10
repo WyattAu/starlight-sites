@@ -38,10 +38,10 @@ A **deterministic finite automaton (DFA)** is a 5-tuple $M = (Q, \Sigma, \delta,
 $M$ accepts a string $w = w_1 w_2 \cdots w_n$ if the sequence of states
 $q_0, \delta(q_0, w_1), \delta(\delta(q_0, w_1), w_2), \ldots$ ends in a state in $F$.
 
-**Example.** DFA for strings over $\{0, 1\}$ containing the substring `01`:
+**Example.** DFA for strings over ${0, 1}$ containing the substring `01`:
 
 $$
-M = (\{q_0, q_1, q_2\}, \{0, 1\}, \delta, q_0, \{q_2\})
+M = ({q_0, q_1, q_2}, {0, 1}, \delta, q_0, {q_2})
 $$
 
 <div class="table-wrap">
@@ -56,14 +56,14 @@ $$
 
 A **nondeterministic finite automaton (NFA)** allows multiple transitions from a state on the same
 Symbol, and $\varepsilon$-transitions (transitions without consuming input). Formally,
-$\delta : Q \times (\Sigma \cup \{\varepsilon\}) \to \mathcal{P}(Q)$.
+$\delta : Q \times (\Sigma \cup {\varepsilon}) \to \mathcal{P}(Q)$.
 
 $M$ accepts $w$ if there exists some path of transitions consuming $w$ that ends in a state in $F$.
 
 <details>
 <summary>Worked Example: DFA for binary numbers divisible by 3</summary>
 
-Design a DFA over $\Sigma = \{0, 1\}$ that accepts exactly those strings (interpreted as binary
+Design a DFA over $\Sigma = {0, 1}$ that accepts exactly those strings (interpreted as binary
 Numbers, most significant bit first) that are divisible by 3.
 
 We track the value of the number read so far, modulo 3. After reading prefix $x$ Let $r = x \bmod 3$.
@@ -73,7 +73,7 @@ States: $q_0$ (remainder 0), $q_1$ (remainder 1), $q_2$ (remainder 2). Start sta
 prefix has value 0). Accept state: $q_0$.
 
 $$
-M = (\{q_0, q_1, q_2\}, \{0, 1\}, \delta, q_0, \{q_0\})
+M = ({q_0, q_1, q_2}, {0, 1}, \delta, q_0, {q_0})
 $$
 
 <div class="table-wrap">
@@ -96,7 +96,7 @@ $q_{\mathrm{val}(xb) \bmod 3}$. $\blacksquare$
 <details>
 <summary>Worked Example: NFA for strings ending in `01`</summary>
 
-Construct an NFA over $\{0, 1\}$ that accepts strings ending in the substring `01`.
+Construct an NFA over ${0, 1}$ that accepts strings ending in the substring `01`.
 
 States: $q_0$ (start), $q_1$ (have seen a `0`), $q_2$ (accept, have seen `01`).
 
@@ -104,13 +104,13 @@ States: $q_0$ (start), $q_1$ (have seen a `0`), $q_2$ (accept, have seen `01`).
 
 | State | $\delta(\cdot, 0)$ | $\delta(\cdot, 1)$ |
 | ----- | ------------------ | ------------------ |
-| $q_0$ | $\{q_0, q_1\}$     | $\{q_0\}$          |
-| $q_1$ | $\emptyset$        | $\{q_2\}$          |
-| $q_2$ | $\{q_1\}$          | $\emptyset$        |
+| $q_0$ | ${q_0, q_1}$     | ${q_0}$          |
+| $q_1$ | $\emptyset$        | ${q_2}$          |
+| $q_2$ | ${q_1}$          | $\emptyset$        |
 
 </div>
 
-Accept: $\{q_2\}$. The NFA is nondeterministic because from $q_0$ on input `0`. It can either stay In
+Accept: ${q_2}$. The NFA is nondeterministic because from $q_0$ on input `0`. It can either stay In
 $q_0$ or move to $q_1$.
 
 </details>
@@ -123,10 +123,10 @@ _Proof (subset construction)._ Given NFA $N = (Q, \Sigma, \delta, q_0, F)$ Const
 $D = (Q", \Sigma, \delta', q_0', F')$ where:
 
 - $Q' = \mathcal{P}(Q)$ (each state of $D$ is a subset of states of $N$).
-- $q_0' = \varepsilon\mathrm{-closure(\{q_0\})}$.
+- $q_0' = \varepsilon\mathrm{-closure({q_0})}$.
 - $\delta'(S, a) = \varepsilon\mathrm{-closure(\bigcup_{q \in S} \delta(q, a))}$ for $S \subseteq Q$
   $a \in \Sigma$.
-- $F' = \{S \subseteq Q : S \cap F \neq \emptyset\}$.
+- $F' = {S \subseteq Q : S \cap F \neq \emptyset}$.
 
 Every string accepted by $N$ has some path through $N$'s states. The subset construction tracks
 **all** Possible states $N$ could be in after reading each symbol. $D$ accepts exactly when at least
@@ -140,21 +140,21 @@ of Regular languages.
 
 Convert the NFA from the "strings ending in `01`" example to a DFA via the subset construction.
 
-NFA states: $\{q_0, q_1, q_2\}$, $\Sigma = \{0, 1\}$, $F = \{q_2\}$ No $\varepsilon$-transitions.
+NFA states: ${q_0, q_1, q_2}$, $\Sigma = {0, 1}$, $F = {q_2}$ No $\varepsilon$-transitions.
 
-Start state: $\{q_0\}$.
+Start state: ${q_0}$.
 
 <div class="table-wrap">
 
 | DFA State      | $\delta'(\cdot, 0)$ | $\delta'(\cdot, 1)$ | Accept? |
 | -------------- | ------------------- | ------------------- | ------- |
-| $\{q_0\}$      | $\{q_0, q_1\}$      | $\{q_0\}$           | No      |
-| $\{q_0, q_1\}$ | $\{q_0, q_1\}$      | $\{q_0, q_2\}$      | No      |
-| $\{q_0, q_2\}$ | $\{q_0, q_1\}$      | $\{q_0\}$           | Yes     |
+| ${q_0}$      | ${q_0, q_1}$      | ${q_0}$           | No      |
+| ${q_0, q_1}$ | ${q_0, q_1}$      | ${q_0, q_2}$      | No      |
+| ${q_0, q_2}$ | ${q_0, q_1}$      | ${q_0}$           | Yes     |
 
 </div>
 
-The DFA has 3 reachable states. $\{q_1\}$, $\{q_2\}$ And $\{q_1, q_2\}$ are unreachable.
+The DFA has 3 reachable states. ${q_1}$, ${q_2}$ And ${q_1, q_2}$ are unreachable.
 
 </details>
 
@@ -172,7 +172,7 @@ The DFA has 3 reachable states. $\{q_1\}$, $\{q_2\}$ And $\{q_1, q_2\}$ are unre
 
 - $(0 \cup 1)^* 00 (0 \cup 1)^*$: strings containing `00`.
 - $1^* 01^* 01^*$: strings with exactly two `0`s.
-- $(0 \cup 1)^*$: all strings over $\{0, 1\}$.
+- $(0 \cup 1)^*$: all strings over ${0, 1}$.
 - $\emptyset$: the empty language.
 
 **Regex identities.** The following algebraic laws hold for regular expressions and can be used To
@@ -235,9 +235,9 @@ _Proof._ By structural induction on $R$.
 - $R = \emptyset$: $N_R$ has a start state and an accept state with no transitions.
   $L(N_R) = \emptyset = L(\emptyset)$.
 - $R = \varepsilon$: $N_R$ has a start state, an accept state, and an $\varepsilon$-transition
-  between them. $L(N_R) = \{\varepsilon\} = L(\varepsilon)$.
+  between them. $L(N_R) = {\varepsilon} = L(\varepsilon)$.
 - $R = a$ for $a \in \Sigma$: $N_R$ has a start state, an accept state, and a transition on $a$.
-  $L(N_R) = \{a\} = L(a)$.
+  $L(N_R) = {a} = L(a)$.
 
 - **Inductive cases:**
 - $R = R_1 \cup R_2$: By IH, $L(N_{R_1}) = L(R_1)$ and $L(N_{R_2}) = L(R_2)$. Thompson adds a new
@@ -286,7 +286,7 @@ classes contained in $L$. This DFA is Well-defined because $\equiv_L$ is a right
 $x \equiv_L y$ Then $xa \equiv_L ya$ for all $a \in \Sigma$. $\blacksquare$
 
 <details>
-<summary>Worked Example: Myhill-Nerode classes for $L = \{0^n 1^n : n \geq 0\}$</summary>
+<summary>Worked Example: Myhill-Nerode classes for $L = {0^n 1^n : n \geq 0}$</summary>
 
 We show $L$ is not regular by exhibiting infinitely many pairwise distinguishable strings.
 
@@ -341,30 +341,30 @@ repeated Or removed ($xy^iz$) without affecting acceptance. $\blacksquare$
 $p$ Be the pumping length, and exhibit a string $w \in L$ with $|w| \geq p$ such that **every**
 Decomposition $w = xyz$ satisfying (1) and (2) has some $i$ with $xy^iz \notin L$.
 
-**Example.** $L = \{0^n 1^n : n \geq 0\}$ is not regular.
+**Example.** $L = {0^n 1^n : n \geq 0}$ is not regular.
 
 _Proof._ Assume $L$ is regular with pumping length $p$. Let $w = 0^p 1^p \in L$. By (2),
 $|xy| \leq p$ So $y$ consists only of `0`s. Let $|y| = k \gt 0$. Then $xy^0 z = 0^{p-k} 1^p \notin L$
 (since $p - k \neq p$). Contradiction. $\blacksquare$
 
-**Example.** $L = \{ww : w \in \{0,1\}^*\}$ is not regular.
+**Example.** $L = {ww : w \in {0,1}^*}$ is not regular.
 
 _Proof._ Assume pumping length $p$. Let $w = 0^p 1 0^p 1 \in L$. Since $|xy| \leq p$, $y = 0^k$ for
 some $k \gt 0$. Then $xy^0 z = 0^{p-k} 1 0^p 1 \notin L$ (the two halves have different lengths).
 $\blacksquare$
 
-**Example.** $L = \{0^n 1^m : n \neq m\}$ is not regular.
+**Example.** $L = {0^n 1^m : n \neq m}$ is not regular.
 
 _Proof._ Assume $L$ is regular with pumping length $p$. Since regular languages are closed under
-Complement, $\overline{L} = \{0^n 1^m : n = m\} \cup \{w : w \notin 0^* 1^*\}$ would also be
-regular. Then $\overline{L} \cap 0^* 1^* = \{0^n 1^n : n \geq 0\}$ would be regular (since $0^* 1^*$
-is regular And regular languages are closed under intersection). But $\{0^n 1^n : n \geq 0\}$ is not
+Complement, $\overline{L} = {0^n 1^m : n = m} \cup {w : w \notin 0^* 1^*}$ would also be
+regular. Then $\overline{L} \cap 0^* 1^* = {0^n 1^n : n \geq 0}$ would be regular (since $0^* 1^*$
+is regular And regular languages are closed under intersection). But ${0^n 1^n : n \geq 0}$ is not
 regular, Contradiction. $\blacksquare$
 
 <details>
-<summary>Worked Example: Proving $\{w : n_0(w) = n_1(w)\}$ is not regular</summary>
+<summary>Worked Example: Proving ${w : n_0(w) = n_1(w)}$ is not regular</summary>
 
-Let $L = \{w \in \{0,1\}^* : n_0(w) = n_1(w)\}$.
+Let $L = {w \in {0,1}^* : n_0(w) = n_1(w)}$.
 
 _Proof._ Assume $L$ is regular with pumping length $p$. Let $w = 0^p 1^p \in L$. By (2),
 $|xy| \leq p$ So $y = 0^k$ for some $k \geq 1$. Then $xy^0z = 0^{p-k}1^p$ Which has $p - k$ zeros and

@@ -40,9 +40,9 @@ $$
 
 **Theorem 4.2 (Pascal's Identity).** $\binom{n}{r} = \binom{n-1}{r} + \binom{n-1}{r-1}$
 
-_Proof._ Every $r$-subset of $\\{1, \ldots, n\\}$ either contains $n$ (giving $\binom{n-1}{r-1}$
+_Proof._ Every $r$-subset of ${1, \ldots, n}$ either contains $n$ (giving $\binom{n-1}{r-1}$
 ways To choose the remaining $r-1$) or does not contain $n$ (giving $\binom{n-1}{r}$ ways to choose
-all $r$ From $\\{1, \ldots, n-1\\}$). $\blacksquare$
+all $r$ From ${1, \ldots, n-1}$). $\blacksquare$
 
 ### 4.3 Inclusion-Exclusion Principle
 
@@ -80,7 +80,7 @@ Not divisible by 2, 3, or 5: $1000 - 734 = 266$. $\blacksquare$
 <summary>Solution</summary>
 
 Let $A_3$ = multiples of 3, $A_7$ = multiples of 7, $A_5$ = multiples of 5 in
-$\\{1, \ldots, 500\\}$.
+${1, \ldots, 500}$.
 
 $|A_3| = \lfloor 500/3 \rfloor = 166$ $|A_7| = \lfloor 500/7 \rfloor = 71$
 $|A_5| = \lfloor 500/5 \rfloor = 100$.
@@ -144,18 +144,18 @@ at least $\lceil 400/12 \rceil = \lceil 33.33\ldots \rceil = 34$ students.
 
 </details>
 
-**Worked Example.** Show that among any $n + 1$ integers from $\\{1, 2, \ldots, 2n\\}$ Two of them
+**Worked Example.** Show that among any $n + 1$ integers from ${1, 2, \ldots, 2n}$ Two of them
 Differ by exactly $n$.
 
 <details>
 <summary>Solution</summary>
 
-Partition $\\{1, 2, \ldots, 2n\\}$ into $n$ pigeonholes: $\\{1, n+1\\}$, $\\{2, n+2\\}$, $\ldots$
-$\\{n, 2n\\}$. Each pair sums to $n + (n+k) = 2n + k$... Let me rephrase.
+Partition ${1, 2, \ldots, 2n}$ into $n$ pigeonholes: ${1, n+1}$, ${2, n+2}$, $\ldots$
+${n, 2n}$. Each pair sums to $n + (n+k) = 2n + k$... Let me rephrase.
 
-Partition into $\\{1, n+1\\}$, $\\{2, n+2\\}$, $\ldots$, $\\{n, 2n\\}$. These are $n$ disjoint sets.
-If we select $n + 1$ integers from $\\{1, \ldots, 2n\\}$ By the pigeonhole principle two must lie in
-the Same set $\\{i, n+i\\}$ And their difference is $(n + i) - i = n$. $\blacksquare$
+Partition into ${1, n+1}$, ${2, n+2}$, $\ldots$, ${n, 2n}$. These are $n$ disjoint sets.
+If we select $n + 1$ integers from ${1, \ldots, 2n}$ By the pigeonhole principle two must lie in
+the Same set ${i, n+i}$ And their difference is $(n + i) - i = n$. $\blacksquare$
 
 </details>
 
@@ -251,7 +251,7 @@ Checking: $C_3 = \frac{1}{4}\binom{6}{3} = \frac{1}{4} \cdot 20 = 5$. ✓
 
 ### 4.7 Generating Functions for Combinatorics
 
-The **ordinary generating function (OGF)** of a sequence $\\{a_n\\}$ is
+The **ordinary generating function (OGF)** of a sequence ${a_n}$ is
 
 $$
 G(x) = \sum_{n=0}^{\infty} a_n x^n
@@ -271,10 +271,10 @@ $$
 
 </div>
 
-**Key operations.** If $A(x)$ generates $\\{a_n\\}$ and $B(x)$ generates $\\{b_n\\}$:
+**Key operations.** If $A(x)$ generates ${a_n}$ and $B(x)$ generates ${b_n}$:
 
-- $A(x) + B(x)$ generates $\\{a_n + b_n\\}$ (choice between types).
-- $A(x) \cdot B(x)$ generates $\\{c_n\\}$ where $c_n = \sum_{i=0}^{n} a_i b_{n-i}$ (combining two
+- $A(x) + B(x)$ generates ${a_n + b_n}$ (choice between types).
+- $A(x) \cdot B(x)$ generates ${c_n}$ where $c_n = \sum_{i=0}^{n} a_i b_{n-i}$ (combining two
   choices).
 
 **Worked Example.** Find the number of ways to select $n$ coins from unlimited supplies of 1p, 2p,

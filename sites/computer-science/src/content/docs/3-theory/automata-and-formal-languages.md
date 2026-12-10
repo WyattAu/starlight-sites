@@ -33,7 +33,7 @@ A DFA is a 5-tuple $M = (Q, \Sigma, \delta, q_0, F)$ where:
 
 **Language of $M$:** $L(M) = \{w \in \Sigma^* : M \text{ accepts } w\}$
 
-**Example:** DFA for strings ending in "ab" over $\Sigma = \{a, b\}$:
+**Example:** DFA for strings ending in "ab" over $\Sigma = {a, b}$:
 
 ```
 States: {q0, q1, q2}
@@ -56,11 +56,11 @@ $$
 
 An NFA is a 5-tuple $M = (Q, \Sigma, \delta, q_0, F)$ where:
 
-- $\delta: Q \times (\Sigma \cup \{\epsilon\}) \to 2^Q$ = transition function (returns a set of states)
+- $\delta: Q \times (\Sigma \cup {\epsilon}) \to 2^Q$ = transition function (returns a set of states)
 
 **Key difference from DFA:** Multiple transitions per symbol, $\epsilon$-transitions allowed.
 
-**Example:** NFA for strings containing "aba" over $\Sigma = \{a, b\}$:
+**Example:** NFA for strings containing "aba" over $\Sigma = {a, b}$:
 
 ```
 States: {q0, q1, q2, q3}
@@ -145,7 +145,7 @@ construction preserves the language.
 *Correctness of subset construction.* Let $N$ be an NFA and $D$ its subset-constructed DFA. Claim:
 after $D$ reads $w$, its current state is exactly $E(w)$; the $\epsilon$-closure of the set of
 states $N$ could occupy after reading $w$. Induction on $|w|$. Base: $E(\epsilon)$ equals
-$\epsilon\text{-closure}(\{q_0\})$, which is $D$'s start state by construction. Step: assume the
+$\epsilon\text{-closure}({q_0})$, which is $D$'s start state by construction. Step: assume the
 claim for $w$; on reading $a$, $D$ transitions from $E(w)$ to the $\epsilon$-closure of the union
 of $\delta(q, a)$ over $q \in E(w)$; which is precisely $E(wa)$, since $N$'s possible states
 after $wa$ are the $\epsilon$-closures of the $a$-successors of its possible states after $w$.
@@ -166,11 +166,11 @@ enumerates all accepting paths). $\blacksquare$
 Regular expressions over alphabet $\Sigma$:
 
 - $\emptyset$: Empty language.
-- $\epsilon$: Language $\{\epsilon\}$.
-- $a$ (for $a \in \Sigma$): Language $\{a\}$.
-- $R_1 \cdot R_2$ (concatenation): $\{uv : u \in L(R_1), v \in L(R_2)\}$.
+- $\epsilon$: Language ${\epsilon}$.
+- $a$ (for $a \in \Sigma$): Language ${a}$.
+- $R_1 \cdot R_2$ (concatenation): ${uv : u \in L(R_1), v \in L(R_2)}$.
 - $R_1 \cup R_2$ (union/alternation): $L(R_1) \cup L(R_2)$.
-- $R^*$ (Kleene star): $\{w_1 w_2 \cdots w_k : k \geq 0, w_i \in L(R)\}$.
+- $R^*$ (Kleene star): ${w_1 w_2 \cdots w_k : k \geq 0, w_i \in L(R)}$.
 - $R^+ = R \cdot R^*$: One or more repetitions.
 
 ### 2.2 RE to NFA Conversion (Thompson's Construction)
@@ -263,15 +263,15 @@ To prove $L$ is **not regular**:
 3. Show that for **any** division $s = xyz$ with $|xy| \leq p$, $|y| > 0$, some $xy^iz \notin L$.
 4. Contradiction → $L$ is not regular.
 
-**Example: $L = \{a^n b^n : n \geq 0\}$**
+**Example: $L = {a^n b^n : n \geq 0}$**
 
 Let $s = a^p b^p$. Since $|xy| \leq p$, $y = a^k$ for some $k \geq 1$. Then $xy^0z = a^{p-k}b^p \notin L$. Therefore $L$ is not regular.
 
-**Example: $L = \{0^n 1^n : n \geq 0\}$**
+**Example: $L = {0^n 1^n : n \geq 0}$**
 
 Same approach. Not regular.
 
-**Example: $L = \{ww^R : w \in \{0,1\}^*\}$**
+**Example: $L = {ww^R : w \in {0,1}^*}$**
 
 Choose $s = 0^p 1 1^p 0^p$. Pumping $y$ (within first $p$ symbols) breaks the palindrome structure.
 
@@ -281,11 +281,11 @@ Choose $s = 0^p 1 1^p 0^p$. Pumping $y$ (within first $p$ symbols) breaks the pa
 
 | Language | Not Regular Because |
 | ----------------------------------------------- | ----------------------- |
-| $\{a^n b^n : n \geq 0\}$ | Need to count $a$'s vs $b$'s |
-| $\{a^n b^n c^n : n \geq 0\}$ | Need to match three counts |
-| $\{ww : w \in \Sigma^*\}$ | Need unbounded memory |
+| ${a^n b^n : n \geq 0}$ | Need to count $a$'s vs $b$'s |
+| ${a^n b^n c^n : n \geq 0}$ | Need to match three counts |
+| ${ww : w \in \Sigma^*}$ | Need unbounded memory |
 | $\{a^p : p \text{ is prime}\}$ | Primes are non-regular |
-| $\{w \in \{a,b\}^* : \#_a(w) = \#_b(w)\}$ | Need to count |
+| ${w \in {a,b}^* : \#_a(w) = \#_b(w)}$ | Need to count |
 
 </div>
 
@@ -300,7 +300,7 @@ A CFG is a 4-tuple $G = (V, \Sigma, R, S)$ where:
 - $R$ = finite set of production rules of form $A \to \alpha$ where $A \in V$, $\alpha \in (V \cup \Sigma)^*$
 - $S \in V$ = start variable
 
-**Language of $G$:** $L(G) = \{w \in \Sigma^* : S \Rightarrow^* w\}$
+**Language of $G$:** $L(G) = {w \in \Sigma^* : S \Rightarrow^* w}$
 
 ### 4.2 Examples
 
@@ -312,14 +312,14 @@ S → SS
 S → ε
 ```
 
-**$\{a^n b^n : n \geq 0\}$:**
+**${a^n b^n : n \geq 0}$:**
 
 ```
 S → aSb
 S → ε
 ```
 
-**$\{a^n b^n c^n : n \geq 0\}$ is NOT context-free** (proven by pumping lemma for CFLs).
+**${a^n b^n c^n : n \geq 0}$ is NOT context-free** (proven by pumping lemma for CFLs).
 
 ### 4.3 Chomsky Normal Form (CNF)
 
@@ -377,13 +377,13 @@ F → (E) | a
 A PDA is a 6-tuple $M = (Q, \Sigma, \Gamma, \delta, q_0, F)$ where:
 
 - $\Gamma$ = stack alphabet
-- $\delta: Q \times (\Sigma \cup \{\epsilon\}) \times (\Gamma \cup \{\epsilon\}) \to 2^{Q \times (\Gamma \cup \{\epsilon\})}$
+- $\delta: Q \times (\Sigma \cup {\epsilon}) \times (\Gamma \cup {\epsilon}) \to 2^{Q \times (\Gamma \cup {\epsilon})}$
 
 Each transition: read input symbol (or $\epsilon$), pop stack symbol (or $\epsilon$), push symbol(s) (or $\epsilon$), change state.
 
 **Deterministic PDA (DPDA):** For every configuration, at most one move is possible.
 
-### 5.2 PDA for $\{a^n b^n : n \geq 0\}$
+### 5.2 PDA for ${a^n b^n : n \geq 0}$
 
 ```
 Q = {q0, q1, q2}, F = {q2}, Σ = {a,b}, Γ = {S, $}
@@ -483,7 +483,7 @@ outer ring. Then:
 
 ### 6.3 Application
 
-**Example: $L = \{a^n b^n c^n : n \geq 0\}$ is not context-free.**
+**Example: $L = {a^n b^n c^n : n \geq 0}$ is not context-free.**
 
 Let $s = a^p b^p c^p$. Since $|vxy| \leq p$, the substring $vxy$ cannot span all three letter types.
 
@@ -499,9 +499,9 @@ Let $s = a^p b^p c^p$. Since $|vxy| \leq p$, the substring $vxy$ cannot span all
 
 | Language                          | Why Not CFL              |
 | --------------------------------- | ------------------------ |
-| $\{a^n b^n c^n : n \geq 0\}$     | Three matching counts    |
-| $\{a^i b^j c^k : i > j > k\}$    | Three ordered counts     |
-| $\{ww : w \in \{a,b\}^*\}$      | Copy language (non-CFL)  |
+| ${a^n b^n c^n : n \geq 0}$     | Three matching counts    |
+| ${a^i b^j c^k : i > j > k}$    | Three ordered counts     |
+| ${ww : w \in {a,b}^*}$      | Copy language (non-CFL)  |
 
 </div>
 
@@ -513,8 +513,8 @@ A Turing machine is a 7-tuple $M = (Q, \Sigma, \Gamma, \delta, q_0, q_{\text{acc
 
 - $Q$ = states
 - $\Sigma$ = input alphabet ($\sqcup \notin \Sigma$, blank symbol)
-- $\Gamma = \Sigma \cup \{\sqcup\}$ = tape alphabet
-- $\delta: Q \times \Gamma \to Q \times \Gamma \times \{L, R\}$
+- $\Gamma = \Sigma \cup {\sqcup}$ = tape alphabet
+- $\delta: Q \times \Gamma \to Q \times \Gamma \times {L, R}$
 - $q_0$ = start, $q_{\text{accept}}, q_{\text{reject}}$ = halting states
 
 **Operation:** Read symbol under head, write symbol, move left/right, change state. Computation halts on accept or reject.
@@ -587,8 +587,8 @@ This is a **thesis** (not a theorem), it cannot be proven because "algorithmic p
 | --------------------------------------------- | ---------- | ------------------------------------- |
 | $A_{\text{DFA}} = \{(B, w) : B \text{ accepts } w\}$ | Yes | Simulate DFA on $w$ |
 | $A_{\text{CFG}} = \{(G, w) : G \text{ generates } w\}$ | Yes | CYK algorithm, $O(n^3 \| G \| )$ |
-| $E_{\text{DFA}} = \{A : L(A) = \emptyset\}$ | Yes | Check reachable accepting states |
-| $EQ_{\text{DFA}} = \{A, B : L(A) = L(B)\}$ | Yes | Check $\overline{L(A \Delta B)}$ for non-emptiness |
+| $E_{\text{DFA}} = {A : L(A) = \emptyset}$ | Yes | Check reachable accepting states |
+| $EQ_{\text{DFA}} = {A, B : L(A) = L(B)}$ | Yes | Check $\overline{L(A \Delta B)}$ for non-emptiness |
 | $A_{\text{TM}} = \{(M, w) : M \text{ accepts } w\}$ | **No** | Diagonalization proof |
 
 </div>
@@ -619,9 +619,9 @@ To prove $L$ is undecidable, reduce a known undecidable language to $L$.
 
 | Problem | Reduction From |
 | ---------------------------------------------- | ----------------- |
-| $E_{\text{TM}} = \{M : L(M) = \emptyset\}$ | $A_{\text{TM}}$ |
+| $E_{\text{TM}} = {M : L(M) = \emptyset}$ | $A_{\text{TM}}$ |
 | $REG_{\text{TM}} = \{M : L(M) \text{ is regular}\}$ | $A_{\text{TM}}$ |
-| $EQ_{\text{TM}} = \{M_1, M_2 : L(M_1) = L(M_2)\}$ | $E_{\text{TM}}$ |
+| $EQ_{\text{TM}} = {M_1, M_2 : L(M_1) = L(M_2)}$ | $E_{\text{TM}}$ |
 | PCP (Post Correspondence Problem) | $A_{\text{TM}}$ |
 | Hilbert's 10th Problem (Diophantine equations) | $A_{\text{TM}}$ |
 

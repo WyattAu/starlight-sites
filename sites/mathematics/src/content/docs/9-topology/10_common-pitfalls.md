@@ -17,7 +17,7 @@ description: "1. False. Only finite intersections are guaranteed. Counterexample
 </script>
 
 1. **"Arbitrary intersections of open sets are open."** False. Only finite intersections are
-   guaranteed. Counterexample: in $\mathbb{R}$, $\bigcap_{n=1}^\infty (-1/n, 1/n) = \{0\}$, which is
+   guaranteed. Counterexample: in $\mathbb{R}$, $\bigcap_{n=1}^\infty (-1/n, 1/n) = {0}$, which is
    not open.
 
 2. **"Closed = not open."** False. A set can be both (clopen), neither, or exactly one. In
@@ -65,7 +65,7 @@ $[0, 2\pi)$ is not compact but $S^1$ is.
 
 6. **"Every limit point is a boundary point."** False. Interior points can also be limit points.
     In $\mathbb{R}$, $0$ is a limit point of $(-1, 1)$ but is not a boundary point
-    ($\partial(-1,1) = \{-1, 1\}$).
+    ($\partial(-1,1) = {-1, 1}$).
 
 7. **"If a space is separable, it is second countable."** False. $\mathbb{R}$ with the lower-limit
     topology (Sorgenfrey line) is separable ($\mathbb{Q}$ is dense) but not second countable.
@@ -82,7 +82,7 @@ $[0, 2\pi)$ is not compact but $S^1$ is.
 | Hausdorff $\Rightarrow$ regular | $K$-topology on $\mathbb{R}$ | Hausdorff but not regular, the set $K = \{1/n : n \in \mathbb{N}\}$ cannot be separated from $0$ |
 | Regular $\Rightarrow$ normal | Sorgenfrey plane | Regular but not normal (product of Sorgenfrey lines) |
 | First countable $\Rightarrow$ second countable | $\mathbb{R}$ with discrete topology | Singletons form a countable neighborhood basis at each point, but the space is uncountable |
-| Sequentially compact $\Rightarrow$ compact | Ordinal space $[0, \omega_1)$ | Every sequence converges but the open cover $\{[0,\alpha) : \alpha < \omega_1\}$ has no finite subcover |
+| Sequentially compact $\Rightarrow$ compact | Ordinal space $[0, \omega_1)$ | Every sequence converges but the open cover ${[0,\alpha) : \alpha < \omega_1}$ has no finite subcover |
 
 </div>
 
@@ -94,28 +94,28 @@ Cover $K$ by finitely many $V_{y_i}$; let $U = \bigcap U_{y_i}$. Then $U$ is an 
 of $x$ disjoint from $K$, so $X \setminus K$ is open. $\blacksquare$
 
 **"Closed subset of a compact space is compact."** Let $K \subseteq X$ be closed, $X$ compact,
-and $\{U_\alpha\}$ an open cover of $K$. Add $X \setminus K$ to get an open cover of $X$, extract
+and ${U_\alpha}$ an open cover of $K$. Add $X \setminus K$ to get an open cover of $X$, extract
 a finite subcover, and remove $X \setminus K$ if included. $\blacksquare$
 
 **"Continuous image of a compact set is compact."** Let $f : X \to Y$ be continuous, $K \subseteq X$
-compact. For any open cover $\{V_\alpha\}$ of $f(K)$, $\{f^{-1}(V_\alpha)\}$ is an open cover of $K$.
+compact. For any open cover ${V_\alpha}$ of $f(K)$, $\{f^{-1}(V_\alpha)\}$ is an open cover of $K$.
 Extract a finite subcover; the corresponding $V_\alpha$ cover $f(K)$. $\blacksquare$
 
 ### Worked Examples
 
 **Problem 1.** Show that $X = \mathbb{N}$ with the cofinite topology is compact but not Hausdorff.
 
-*Solution.* For compactness: let $\{U_\alpha\}$ be any open cover. Pick any non-empty $U_{\alpha_0}$.
+*Solution.* For compactness: let ${U_\alpha}$ be any open cover. Pick any non-empty $U_{\alpha_0}$.
 Since only finitely many points are missing from $U_{\alpha_0}$, pick one $U_\alpha$ for each
 missing point. This gives a finite subcover. For Hausdorff: any two non-empty open sets in the
 cofinite topology intersect (since their complements are finite), so $X$ is not Hausdorff. $\blacksquare$
 
 **Problem 2.** Prove that the topologist's sine curve is connected but not path-connected.
 
-*Solution.* Let $S = \{(x, \sin(1/x)) : x > 0\} \cup \{(0, y) : |y| \leq 1\}$. $S$ is connected because
-the graph of $\sin(1/x)$ is connected and its closure adds $\{0\} \times [-1,1]$. For
+*Solution.* Let $S = {(x, \sin(1/x)) : x > 0} \cup {(0, y) : |y| \leq 1}$. $S$ is connected because
+the graph of $\sin(1/x)$ is connected and its closure adds ${0} \times [-1,1]$. For
 path-connectedness: suppose a path $\gamma(t) = (\gamma_1(t), \gamma_2(t))$ connects $(0,0)$ to
-$(1/\pi, 0)$. Let $t_0 = \inf\{t : \gamma_1(t) > 0\}$. By continuity, $\gamma_1(t_0) = 0$.
+$(1/\pi, 0)$. Let $t_0 = \inf{t : \gamma_1(t) > 0}$. By continuity, $\gamma_1(t_0) = 0$.
 For any $\delta > 0$, the image of $(t_0, t_0 + \delta)$ is connected but the graph oscillates
 infinitely often, contradicting continuity. $\blacksquare$
 
@@ -157,7 +157,7 @@ infinitely often, contradicting continuity. $\blacksquare$
     Hausdorff space is a homeomorphism.
 
 6. **"The one-point compactification of a space is always Hausdorff."** False. The one-point
-    compactification $X^* = X \cup \{\infty\}$ is Hausdorff if and only if $X$ is locally compact
+    compactification $X^* = X \cup {\infty}$ is Hausdorff if and only if $X$ is locally compact
     and Hausdorff. For example, the one-point compactification of $\mathbb{Q}$ is not Hausdorff
     because $\mathbb{Q}$ is not locally compact.
 

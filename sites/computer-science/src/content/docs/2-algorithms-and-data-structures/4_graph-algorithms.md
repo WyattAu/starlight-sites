@@ -227,13 +227,13 @@ Find shortest paths from $A$ in the graph:
 
 Initial: $d[A]=0$, $d[B]=d[C]=d[D]=d[E]=\infty$
 
-Extract $A$: relax $B \to 4$, $C \to 2$. $Q = \\{C(2), B(4), D(\infty), E(\infty)\\}$
+Extract $A$: relax $B \to 4$, $C \to 2$. $Q = {C(2), B(4), D(\infty), E(\infty)}$
 
-Extract $C$: relax $B \to \min(4, 2+1)=3$, $D \to 2+5=7$. $Q = \\{B(3), D(7), E(\infty)\\}$
+Extract $C$: relax $B \to \min(4, 2+1)=3$, $D \to 2+5=7$. $Q = {B(3), D(7), E(\infty)}$
 
-Extract $B$: relax $D \to \min(7, 3+3)=6$, $E \to 3+1=4$. $Q = \\{E(4), D(6)\\}$
+Extract $B$: relax $D \to \min(7, 3+3)=6$, $E \to 3+1=4$. $Q = {E(4), D(6)}$
 
-Extract $E$: relax $D \to \min(6, 4+2)=6$. $Q = \\{D(6)\\}$
+Extract $E$: relax $D \to \min(6, 4+2)=6$. $Q = {D(6)}$
 
 Extract $D$: no improvements.
 
@@ -350,10 +350,10 @@ d_{ij}^{(k)} = \min(d_{ij}^{(k-1)}, d_{ik}^{(k-1)} + d_{kj}^{(k-1)})
 $$
 
 **Derivation.** Define $d_{ij}^{(k)}$ as the shortest-path distance from $i$ to $j$ using only
-intermediate vertices from $\\{1, 2, \ldots, k\\}$. Then:
+intermediate vertices from ${1, 2, \ldots, k}$. Then:
 
 - $d_{ij}^{(0)} = w(i,j)$ (the weight of edge $(i,j)$ Or $\infty$ if no edge).
-- For $k \geq 1$: The shortest path from $i$ to $j$ through vertices $\\{1, \ldots, k\\}$ either
+- For $k \geq 1$: The shortest path from $i$ to $j$ through vertices ${1, \ldots, k}$ either
   does not use vertex $k$ (giving $d_{ij}^{(k-1)}$) or uses vertex $k$ (giving
   $d_{ik}^{(k-1)} + d_{kj}^{(k-1)}$).
 
@@ -368,7 +368,7 @@ negative cycle). $\blacksquare$
 <details>
 <summary>Worked Example: Floyd-Warshall on 4 Vertices</summary>
 
-Find all-pairs shortest paths for the graph with vertices $\\{1, 2, 3, 4\\}$ and edges:
+Find all-pairs shortest paths for the graph with vertices ${1, 2, 3, 4}$ and edges:
 $w(1,2) = 3$, $w(1,3) = 8$, $w(1,4) = -4$ $w(2,1) = 5$, $w(2,3) = 7$, $w(2,4) = 2$ $w(3,1) = 2$,
 $w(3,4) = -1$ $w(4,1) = 6$, $w(4,3) = 9$.
 
@@ -462,17 +462,17 @@ the cut property, the minimum-weight crossing edge belongs to some MST. $\blacks
 Find the MST of the graph with edges (sorted by weight): $(D, E, 2)$, $(C, E, 3)$, $(A, B, 4)$,
 $(B, C, 5)$, $(B, E, 6)$, $(A, E, 7)$, $(A, D, 8)$, $(C, D, 9)$.
 
-Vertices: $\\{A, B, C, D, E\\}$.
+Vertices: ${A, B, C, D, E}$.
 
 Sorted edges: $(D,E,2)$, $(C,E,3)$, $(A,B,4)$, $(B,C,5)$, $(B,E,6)$, $(A,E,7)$, $(A,D,8)$,
 $(C,D,9)$.
 
 Process each edge:
 
-1. $(D, E, 2)$: Add. Forest: $\\{D-E\\}$. Cost: 2.
-2. $(C, E, 3)$: Add. Forest: $\\{C-D-E\\}$. Cost: 5.
-3. $(A, B, 4)$: Add. Forest: $\\{A-B\\}$, $\\{C-D-E\\}$. Cost: 9.
-4. $(B, C, 5)$: Add (connects two components). Forest: $\\{A-B-C-D-E\\}$. Cost: 14.
+1. $(D, E, 2)$: Add. Forest: ${D-E}$. Cost: 2.
+2. $(C, E, 3)$: Add. Forest: ${C-D-E}$. Cost: 5.
+3. $(A, B, 4)$: Add. Forest: ${A-B}$, ${C-D-E}$. Cost: 9.
+4. $(B, C, 5)$: Add (connects two components). Forest: ${A-B-C-D-E}$. Cost: 14.
 5. $(B, E, 6)$: Skip (creates cycle $B-C-D-E-B$).
 6. $(A, E, 7)$: Skip (creates cycle).
 7. $(A, D, 8)$: Skip (creates cycle).
@@ -487,16 +487,16 @@ Process each edge:
 
 Find the MST of the same graph starting from vertex $A$.
 
-Edges from $A$: $(A,B,4)$, $(A,E,7)$, $(A,D,8)$. Minimum: $(A,B,4)$. Tree: $\\{A, B\\}$. Cost: 4.
+Edges from $A$: $(A,B,4)$, $(A,E,7)$, $(A,D,8)$. Minimum: $(A,B,4)$. Tree: ${A, B}$. Cost: 4.
 
 Edges crossing cut: $(B,C,5)$, $(B,E,6)$, $(A,E,7)$, $(A,D,8)$. Minimum: $(B,C,5)$. Tree:
-$\\{A, B, C\\}$. Cost: 9.
+${A, B, C}$. Cost: 9.
 
 Edges crossing cut: $(C,E,3)$, $(C,D,9)$, $(B,E,6)$, $(A,E,7)$, $(A,D,8)$. Minimum: $(C,E,3)$. Tree:
-$\\{A, B, C, E\\}$. Cost: 12.
+${A, B, C, E}$. Cost: 12.
 
 Edges crossing cut: $(D,E,2)$, $(C,D,9)$, $(A,D,8)$. Minimum: $(D,E,2)$. Tree:
-$\\{A, B, C, D, E\\}$. Cost: 14.
+${A, B, C, D, E}$. Cost: 14.
 
 **MST:** $(A,B,4)$, $(B,C,5)$, $(C,E,3)$, $(D,E,2)$. Total weight: 14 (same as Kruskal's).
 

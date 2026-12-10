@@ -24,9 +24,9 @@ categories:
 
 A **sequence** is an ordered list of numbers: $a_1, a_2, a_3, \ldots$. Formally, a sequence is a
 function from the positive integers (or a subset thereof) to the real numbers:
-$a \colon \mathbb{N} \to \mathbb{R}$ Written as $\{a_n\}_{n=1}^{\infty}$ or $\{a_n\}$.
+$a \colon \mathbb{N} \to \mathbb{R}$ Written as ${a_n}_{n=1}^{\infty}$ or ${a_n}$.
 
-A sequence $\{a_n\}$ **converges** to a limit $L$ if:
+A sequence ${a_n}$ **converges** to a limit $L$ if:
 
 $$
 \lim_{n \to \infty} a_n = L
@@ -104,13 +104,13 @@ $$
 ### Partial Sums
 
 The $n$ Th partial sum is $S_n = \sum_{k=1}^{n} a_k$. The series converges if and only if the
-sequence of partial sums $\{S_n\}$ converges:
+sequence of partial sums ${S_n}$ converges:
 
 $$
 \sum_{n=1}^{\infty} a_n = L \iff \lim_{n \to \infty} S_n = L
 $$
 
-If $\{S_n\}$ diverges, the series diverges.
+If ${S_n}$ diverges, the series diverges.
 
 ### The $n$ Th-Term Test (Divergence Test)
 
@@ -375,7 +375,7 @@ Since $L = 0 \lt 1$ The series converges absolutely.
 
 ## The Alternating Series Test (Leibniz Test)
 
-If $\{a_n\}$ is a sequence that satisfies:
+If ${a_n}$ is a sequence that satisfies:
 
 1. $a_n \gt 0$ for all $n$ (eventually),
 2. $a_{n+1} \le a_n$ for all $n$ (eventually) -- the terms decrease, and
@@ -461,7 +461,7 @@ convergence**:
 
 | Case                 | Interval of Convergence             |
 | -------------------- | ----------------------------------- |
-| $R = 0$              | Single point $\{a\}$                |
+| $R = 0$              | Single point ${a}$                |
 | $R = \infty$         | $(-\infty, \infty)$                 |
 | $0 \lt R \lt \infty$ | Check endpoints of $(a - R, a + R)$ |
 

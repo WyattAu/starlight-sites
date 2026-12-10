@@ -559,7 +559,7 @@ State.
 
 </details>
 
-**Q42.** Is the language $L = \{a^n b^n \mid n \geq 0\}$ regular? Justify.
+**Q42.** Is the language $L = {a^n b^n \mid n \geq 0}$ regular? Justify.
 
 <details>
 <summary>Answer</summary>

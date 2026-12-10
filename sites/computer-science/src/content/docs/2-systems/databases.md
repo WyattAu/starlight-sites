@@ -59,7 +59,7 @@ $$
 **Projection** ($\pi$): Select columns.
 
 $$
-\pi_{A_1, A_2, \ldots}(R) = \{t[A_1, A_2, \ldots] : t \in R\}
+\pi_{A_1, A_2, \ldots}(R) = {t[A_1, A_2, \ldots] : t \in R}
 $$
 
 **Join** ($\bowtie$): Combine relations.

@@ -232,7 +232,7 @@ number, not just in the final answer, is the discipline. **5.** The
 method proves the form $T = C\sqrt{L/g}$ and the absence of mass; it
 cannot reach the constant $C = 2\pi$, cannot tell you that amplitude
 dependence exists (the small-angle domain of A1), and cannot guarantee
-the input list $\{m, L, g\}$ was complete. **6.** Two quantities
+the input list ${m, L, g}$ was complete. **6.** Two quantities
 $(m, k)$, two dimensions $(M, T)$: one group, zero in fact, so the form
 is forced up to a constant: $\omega = C\sqrt{k/m}$, and $C = 2\pi/T$
 by experiment. **7.** A dimensionless number is written in nature's own

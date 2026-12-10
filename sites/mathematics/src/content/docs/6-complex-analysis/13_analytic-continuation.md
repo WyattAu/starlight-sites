@@ -69,7 +69,7 @@ $$
 $$
 
 This series diverges for $\mathrm{Re}(s) \leq 1$. However, $\zeta(s)$ admits an analytic
-continuation to $\mathbb{C} \setminus \{1\}$ with a simple pole at $s = 1$.
+continuation to $\mathbb{C} \setminus {1}$ with a simple pole at $s = 1$.
 
 **Continuation via the functional equation.** The Riemann zeta function satisfies the
 functional equation
@@ -148,7 +148,7 @@ $f$ near $z_0$, and is analytic; near any $z$, the final disc of any
 continuation provides a neighbourhood where $F$ equals an analytic function.
 So $F$ is the single-valued analytic extension. $\blacksquare$
 
-The theorem's failure on $\mathbb{C}\setminus\{0\}$ is exactly Step 3 failing:
+The theorem's failure on $\mathbb{C}\setminus{0}$ is exactly Step 3 failing:
 a loop around the origin is not homotopic to a point, so the chain of equalities
 in Step 2 never closes, and $\sqrt z$'s continuation around the loop returns
 $-\sqrt z$. Simple connectivity is not a technical convenience; it is the
@@ -156,7 +156,7 @@ hypothesis that makes Step 2's chaining terminate in a consistent value.
 
 **Branch points.** The function $\sqrt{z}$ has a branch point at $z = 0$. Continuing along a
 loop encircling the origin changes the sign of the function. The monodromy theorem fails
-because $\mathbb{C}\setminus\{0\}$ is not simply connected.
+because $\mathbb{C}\setminus{0}$ is not simply connected.
 
 ### 13.7 Schwarz Reflection Principle
 
@@ -170,10 +170,10 @@ method of continuation for many special functions.
 ### Worked Example 13.1
 
 Show that $f(z) = \sum_{n=0}^\infty z^n$ defined on $|z| < 1$ has an analytic continuation
-to $\mathbb{C} \setminus \{1\}$.
+to $\mathbb{C} \setminus {1}$.
 
 _Solution._ On $|z| < 1$, $f(z) = 1/(1-z)$. The function $F(z) = 1/(1-z)$ is analytic on
-$\mathbb{C} \setminus \{1\}$ and agrees with $f$ on $|z| < 1$. Therefore $F$ is the analytic
+$\mathbb{C} \setminus {1}$ and agrees with $f$ on $|z| < 1$. Therefore $F$ is the analytic
 continuation of $f$. The function $f$ can only be defined on $|z| < 1$ by its power series,
 but the continued function exists almost everywhere in the complex plane.
 

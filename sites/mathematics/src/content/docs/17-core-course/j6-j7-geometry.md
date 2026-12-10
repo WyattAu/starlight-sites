@@ -74,7 +74,7 @@ self-intersection.
 
 **Definition (regular level set, submanifold).** For $g: \mathbb{R}^n
 \to \mathbb{R}^m$ smooth and $c \in \mathbb{R}^m$, the level set
-$M_c := \{x : g(x) = c\}$ is **regular** at $x$ when $Dg(x)$ is
+$M_c := {x : g(x) = c}$ is **regular** at $x$ when $Dg(x)$ is
 surjective. If $M_c$ is regular at every point, $M_c$ is a
 submanifold of dimension $n - m$.
 
@@ -87,7 +87,7 @@ tangent space is $\ker Dg(x_0)$.
 function theorem run on the extended map $\Phi(x) := (g(x), x')$
 (with $x'$ the $n - m$ complementary coordinates): its derivative
 is invertible, so $\Phi$ is locally invertible with smooth inverse.
-In the new coordinates, $M_c$ is exactly the set $\{y = c\}$: a
+In the new coordinates, $M_c$ is exactly the set ${y = c}$: a
 coordinate plane, whose graph form and tangent space $T_{x_0} M_c
 = \ker Dg(x_0)$ are read off directly. $\blacksquare$
 
@@ -105,7 +105,7 @@ The trap is assuming the naive reading suffices: the mistake is treating a surfa
 4. (M) State the implicit function theorem's role in one sentence, and what it licenses you to do with a regular level set locally.
 5. (M) Give the tangent plane of the unit sphere at the north pole via the kernel, and decide which vectors lie in it.
 6. (M) Decide whether the hyperbola $xy = 1$ is a regular level set, and give the tangent line at $(1, 1)$.
-7. (M) Prove the level set $\{x = c\}$ of the coordinate function is a flat submanifold of dimension $n - 1$.
+7. (M) Prove the level set ${x = c}$ of the coordinate function is a flat submanifold of dimension $n - 1$.
 8. (H) Derive the dimension of the sphere $S^2$ in $\mathbb{R}^3$ by the formula, and construct the tangent plane at a general point $(a, b, c)$.
 
 <details class="wn-spoiler">
@@ -130,13 +130,13 @@ orthogonal to it.
 **1.** $Dg(x)$ surjective on the level set; dimension $n - m$. The tempting shortcut is trusting the picture of two smooth curves crossing cleanly; the error is that self-intersections are properties of the parametrisation, not the image, so regularity must be checked at the differential.
 **2.** $g = x^2 + y^2$, level $1$: $Dg = (2x, 2y) = (2, 0) \neq 0$
 at $(1, 0)$; tangent space $\ker (2, 0) = $ the vertical direction
-$\\{v : v_x = 0\\}$. **3.** The derivative of the defining map
+${v : v_x = 0}$. **3.** The derivative of the defining map
 vanishes at the crossing, so regularity fails exactly where the
 branches meet. **4.** It flattens a regular level set into a
 coordinate plane by locally inverting an extended map. **5.** $Dg
 = (0, 0, 2)$ at the north pole; the kernel is $\{(v_1, v_2, 0)\}$:
 the horizontal plane.
-**6.** $g = xy$: $\nabla g = (y, x) = (1, 1)$ at $(1, 1)$, nonzero, so regular; the tangent line is $\ker (1, 1)$, the line through $(1, 1)$ in direction $(1, -1)$. **7.** $g := x_1$ has $\nabla g$ the first unit vector, never zero, so every level $\{x_1 = c\}$ is regular of dimension $n - 1$: a hyperplane. **8.** $n = 3$, $m = 1$: dimension $2$; the tangent plane at $(a, b, c)$ is $\ker (a, b, c)$, the set of $(h_1, h_2, h_3)$ with $a h_1 + b h_2 + c h_3 = 0$.
+**6.** $g = xy$: $\nabla g = (y, x) = (1, 1)$ at $(1, 1)$, nonzero, so regular; the tangent line is $\ker (1, 1)$, the line through $(1, 1)$ in direction $(1, -1)$. **7.** $g := x_1$ has $\nabla g$ the first unit vector, never zero, so every level ${x_1 = c}$ is regular of dimension $n - 1$: a hyperplane. **8.** $n = 3$, $m = 1$: dimension $2$; the tangent plane at $(a, b, c)$ is $\ker (a, b, c)$, the set of $(h_1, h_2, h_3)$ with $a h_1 + b h_2 + c h_3 = 0$.
 
 </div>
 </details>
@@ -165,7 +165,7 @@ to touch itself.
 1. Define immersion and embedding.
 2. Why is the figure eight the image of an immersion but not an
    embedding?
-3. Give the tautological embedding of a graph $\{ (x, f(x)) \}$.
+3. Give the tautological embedding of a graph ${ (x, f(x)) }$.
 4. What does the immersion condition say about $dF$ at each point?
 5. Which theorem certifies that embedded images inherit manifold
    structure?
@@ -306,7 +306,7 @@ Section 5).
 <summary>Gate answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $Dg$ surjective on $\{g = c\}$; dimension $n - m$. **2.**
+**1.** $Dg$ surjective on ${g = c}$; dimension $n - m$. **2.**
 Regular level sets are locally graphs over $n - m$ coordinates
 (flattened by inverting the extended map); $T_x M = \ker Dg(x)$.
 **3.** Immersion: $dF$ injective; embedding: immersion plus
@@ -353,7 +353,7 @@ results and require full written arguments.
    f(x, y)$), and compute its tangent plane at $(x_0, y_0,
    f(x_0, y_0))$ from the kernel.
    *(Hint: $\nabla g = (-f_x, -f_y, 1)$ never vanishes; the kernel
-   is $\{(h_1, h_2, f_x h_1 + f_y h_2)\}$, the plane spanned by
+   is ${(h_1, h_2, f_x h_1 + f_y h_2)}$, the plane spanned by
    $(1, 0, f_x)$ and $(0, 1, f_y)$.)*
 5. Prove that an isometry between surfaces preserves Gaussian
    curvature at corresponding points, in the rolling-paper

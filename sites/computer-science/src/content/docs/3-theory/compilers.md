@@ -192,11 +192,11 @@ For each production A → α:
 **FIRST and FOLLOW sets:**
 
 $$
-\text{FIRST}(\alpha) = \{a : \alpha \Rightarrow^* a\beta\} \cup \{\epsilon\} \text{ if } \alpha \Rightarrow^* \epsilon
+\text{FIRST}(\alpha) = {a : \alpha \Rightarrow^* a\beta} \cup {\epsilon} \text{ if } \alpha \Rightarrow^* \epsilon
 $$
 
 $$
-\text{FOLLOW}(A) = \{a : S \Rightarrow^* \alpha Aa\beta\} \cup \{\$ \text{ if } S \Rightarrow^* \alpha A\}
+\text{FOLLOW}(A) = {a : S \Rightarrow^* \alpha Aa\beta} \cup {\$ \text{ if } S \Rightarrow^* \alpha A}
 $$
 
 **LL(1) condition:** No multiple entries in the parsing table.

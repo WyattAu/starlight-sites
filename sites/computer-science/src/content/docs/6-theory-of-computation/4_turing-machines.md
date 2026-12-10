@@ -34,7 +34,7 @@ Q_{\mathrm{reject})}}$ where:
 - $Q$ is a finite set of states.
 - $\Sigma$ is the input alphabet (does not contain the blank symbol $\sqcup$).
 - $\Gamma$ is the tape alphabet, $\sqcup \in \Gamma$, $\Sigma \subseteq \Gamma$.
-- $\delta : Q \times \Gamma \to Q \times \Gamma \times \{L, R\}$ is the transition function.
+- $\delta : Q \times \Gamma \to Q \times \Gamma \times {L, R}$ is the transition function.
 - $q_0 \in Q$ is the start state.
 - $q_{\mathrm{accept} \in Q}$ is the accept state.
 - $q_{\mathrm{reject} \in Q}$ is the reject state ($q_{\mathrm{accept} \neq q_{\mathrm{reject}}}$).
@@ -63,7 +63,7 @@ Delimiters). Simulating one step of the multitape TM requires scanning the singl
 $k$ heads and update them, costing $O(k \cdot n)$ steps per simulated step. $\blacksquare$
 
 **Nondeterministic TMs.**
-$\delta : Q \times \Gamma \to \mathcal{P}(Q \times \Gamma \times \{L, R\})$. The TM accepts if
+$\delta : Q \times \Gamma \to \mathcal{P}(Q \times \Gamma \times {L, R})$. The TM accepts if
 **some** computation path accepts.
 
 **Theorem 4.2.** Every nondeterministic TM has an equivalent deterministic TM.
@@ -120,13 +120,13 @@ Specific problems but remain within the Turing-computable class.
 ### 4.4 TM Construction Examples
 
 <details>
-<summary>Worked Example: TM for $L = \{0^n 1^n : n \geq 0\}$</summary>
+<summary>Worked Example: TM for $L = {0^n 1^n : n \geq 0}$</summary>
 
-Design a single-tape TM that decides $L = \{0^n 1^n : n \geq 0\}$.
+Design a single-tape TM that decides $L = {0^n 1^n : n \geq 0}$.
 
 **Idea:** Repeatedly cross off one `0` and one `1`. If all symbols are crossed off, accept.
 
-$M = (Q, \{0, 1\}, \{0, 1, \mathrm{x, \sqcup\}, \delta, q_0, q_{\mathrm{accept}, q_{\mathrm{reject})}}}$.
+$M = (Q, {0, 1}, {0, 1, \mathrm{x, \sqcup}, \delta, q_0, q_{\mathrm{accept}, q_{\mathrm{reject})}}}$.
 
 **Key transitions:**
 
@@ -187,9 +187,9 @@ correctly simulates $M$. $\blacksquare$
 $O(t(n) \cdot |M|)$ Where $|M|$ is the size of $M$'s description.
 
 <details>
-<summary>Worked Example: TM for $L = \{w\#w^R : w \in \{0,1\}^*\}$</summary>
+<summary>Worked Example: TM for $L = {w\#w^R : w \in {0,1}^*}$</summary>
 
-Design a TM that decides $L = \{w\#w^R : w \in \{0,1\}^*\}$.
+Design a TM that decides $L = {w\#w^R : w \in {0,1}^*}$.
 
 **Idea:** Repeatedly check the first and last non-$\#$ symbols, then cross them off. When only $\#$
 remains, accept.

@@ -28,12 +28,12 @@ confusion on terminology.
 ### Power Set
 
 A power set $\mathcal{P}(S)$ of set $S$ is the set of all subsets of $S$.
-For example, let $S = \{1,2,3\}$. The power set of $S$ will be
-$\mathcal{P}(S) = \{\emptyset, \{1\}, \{2\}, \{3\}, \{1,2\}, \{1,3\}, \{2,3\}, \{1,2,3\}\}$
+For example, let $S = {1,2,3}$. The power set of $S$ will be
+$\mathcal{P}(S) = {\emptyset, {1}, {2}, {3}, {1,2}, {1,3}, {2,3}, {1,2,3}}$
 
 ### Disjoint Sets
 
-A collection of sets $\{A_i\}_{i \in I}$ is pairwise disjoint if $A_i \cap A_j = \emptyset$
+A collection of sets ${A_i}_{i \in I}$ is pairwise disjoint if $A_i \cap A_j = \emptyset$
 for all $i \neq j$.
 
 ### Equivalence Relation
@@ -49,7 +49,7 @@ The set of all equivalence classes is denoted $S / \sim$ (the quotient set).
 ### Quotient Space
 
 Given a set $S$ and an equivalence relation $\sim$, the quotient space $S / \sim$ is the set of
-equivalence classes $\{ [x] : x \in S \}$, where $[x] = \{ y \in S : x \sim y \}$.
+equivalence classes ${ [x] : x \in S }$, where $[x] = { y \in S : x \sim y }$.
 
 _Context in Probability:_ $L^p$ is the quotient space of $\mathcal{L}^p$
 (the space of measurable functions with finite $p$-**semi-norm**) under the equivalence relation
@@ -75,7 +75,7 @@ $\tau \subseteq \mathcal{P}(S)$), called open sets, satisfying:
 2. Finite intersection:
    $U_1, \dots, U_n \in \tau \implies \bigcap^n_{i=1} U_i \in \tau, n\in \mathbb{N}$
 
-3. Arbitrary union: If $\left\{U_\alpha\right\}_{\alpha \in A}$ is a collection of sets such
+3. Arbitrary union: If $\left{U_\alpha\right}_{\alpha \in A}$ is a collection of sets such
    that $U_\alpha \in \tau$ for all $\alpha \in A$, then
    $\bigcup_{\alpha \in A} U_\alpha \in \tau$.
 
@@ -258,7 +258,7 @@ intersection of all $\sigma$-algebras containing $\mathcal{C}$. Hence the
 smallest $\sigma$-algebra containing $\mathcal{C}$. This is denoted:
 
 \begin{equation}
- \sigma(\mathcal{C}) = \bigcap \left\{\mathcal{G}:\mathcal{C} \subseteq \mathcal{G}, \mathcal{G} \mathrm{ is} a $\sigma$-algebra on {}S \right\}
+ \sigma(\mathcal{C}) = \bigcap \left{\mathcal{G}:\mathcal{C} \subseteq \mathcal{G}, \mathcal{G} \mathrm{ is} a $\sigma$-algebra on {}S \right}
 \end{equation}
 
 ### Measurable Function
@@ -269,7 +269,7 @@ $f: \Omega_1 \to \Omega_2$ is **measurable** (or
 $\mathcal{F}_1/\mathcal{F}_2$-measurable) if the
 pre-image of every measurable set in the target is a measurable set in the source:
 
-\forall B \in \mathcal{F}_2, \quad f^{-1}(B) \triangleq \{\omega \in \Omega_1 : f(\omega) \in B\} \in \mathcal{F}_1
+\forall B \in \mathcal{F}_2, \quad f^{-1}(B) \triangleq {\omega \in \Omega_1 : f(\omega) \in B} \in \mathcal{F}_1
 
 _Note:_ This is the foundational definition before introducing Random Elements.
 
@@ -280,7 +280,7 @@ $\mu : \mathcal{F} \rightarrow [0,\infty]$, satisfying:
 
 1. Null set: $\mu(\emptyset) = 0$
 2. Countable additivity: For any countable collection of pairwise disjoint sets
-   $\{A_i\}^\infty_{i=1} \subseteq \mathcal{F}$:
+   ${A_i}^\infty_{i=1} \subseteq \mathcal{F}$:
 
 \mu \left(\bigcup^\infty_{i=1} A_i\right) = \sum^\infty_{i=1} \mu (A_i)
 
@@ -288,15 +288,15 @@ $\mu : \mathcal{F} \rightarrow [0,\infty]$, satisfying:
 
 Two functions $f, g$ are equivalent ($f \sim g$) if they are equal almost everywhere, meaning:
 
-\mu(\left\{ x\in \Omega: f(x) \neq g(x)\right\}) = 0
+\mu(\left{ x\in \Omega: f(x) \neq g(x)\right}) = 0
 
-Assuming the set $\{x \in \Omega : f(x) \neq g(x)\}$ is measurable.
+Assuming the set ${x \in \Omega : f(x) \neq g(x)}$ is measurable.
 
 :::caution
-**Rigor Note:** In pure measure theory, the set $\{x \in \Omega : f(x) \neq g(x)\}$ need
+**Rigor Note:** In pure measure theory, the set ${x \in \Omega : f(x) \neq g(x)}$ need
 not be measurable if the measure space is not complete. The fully rigorous formulation is: There
 exists a measurable null set $N \in \mathcal{F}$ such that $\mu(N) = 0$ and
-$\{x \in \Omega : f(x) \neq g(x)\} \subseteq N$. This bypasses the need to assume the inner set is
+${x \in \Omega : f(x) \neq g(x)} \subseteq N$. This bypasses the need to assume the inner set is
 measurable and introduces the concept of measure space completeness (see _Completeness of a Measure
 Space_ below).
 :::
@@ -405,7 +405,7 @@ point. The Dirac measure $\delta_x$ is defined as:
 Let $(S, \mathcal{F})$ be a measurable space and $x_1, \dots, x_n \in S$ be
 fixed observations. The empirical measure $\hat{P}_n$ is defined as:
 
-\hat{P}_n(A) = \frac{1}{n} \sum_{i=1}^n \delta_{x_i}(A) = \frac{ | \{i : x_i \in A\} | }{n}, \quad \forall A \in \mathcal{F}
+\hat{P}_n(A) = \frac{1}{n} \sum_{i=1}^n \delta_{x_i}(A) = \frac{ | {i : x_i \in A} | }{n}, \quad \forall A \in \mathcal{F}
 
 Where $| \cdot |$ denotes the **cardinality** (number of elements) of the set, not absolute value.
 
@@ -421,13 +421,13 @@ $\mu$, denoted $\mathrm{supp}(\mu)$, is the set of all points $x \in S$ for whic
 open neighborhood of $x$ has positive measure. Equivalently, it is the intersection of all closed
 sets with full measure:
 
-\mathrm{supp}(\mu) = \bigcap \{ C \subseteq S : C \mathrm{ is} closed and {} \mu(C) = 1 \}
+\mathrm{supp}(\mu) = \bigcap { C \subseteq S : C \mathrm{ is} closed and {} \mu(C) = 1 }
 
 ### Probability Measure
 
 A probability measure $P$ is a measure on $(\Omega, \mathcal{F})$ such that
 $P(\Omega) = 1$. It must satisfy Countable Additivity: For any countable sequence of pairwise
-disjoint events $\{A_i\}_{i=1}^\infty \subseteq \mathcal{F}$:
+disjoint events ${A_i}_{i=1}^\infty \subseteq \mathcal{F}$:
 
 P\left(\bigcup_{i=1}^\infty A_i\right) = \sum_{i=1}^\infty P(A_i)
 
@@ -473,16 +473,16 @@ Borel $\sigma$-algebra.
 
 Let $T$ be an index set ( $T = \mathbb{R}$ or
 $T = \mathbb{N}$ for time). For each finite subset
-$J = \{t_1, \dots, t_n\} \subset T$. Let $\mu_J$ be a probability measure on
+$J = {t_1, \dots, t_n} \subset T$. Let $\mu_J$ be a probability measure on
 $(\mathbb{R}^J, \mathcal{B}(\mathbb{R}^J))$
 (a **finite-dimensional distribution** or FDD).
 
-**Consistency Condition:** The family $\{\mu_J\}$ is **consistent** if for any finite subsets
+**Consistency Condition:** The family ${\mu_J}$ is **consistent** if for any finite subsets
 $J \subseteq K \subset T$. The marginal of $\mu_K$ onto coordinates $J$ equals $\mu_J$:
 
 \mu_J(A) = \mu_K(A \times \mathbb{R}^{K \setminus J}), \quad \forall A \in \mathcal{B}(\mathbb{R}^J)
 
-**Theorem:** If $\{\mu_J\}$ is a consistent family of finite-dimensional distributions, there exists
+**Theorem:** If ${\mu_J}$ is a consistent family of finite-dimensional distributions, there exists
 a unique probability measure $P$ on the product space
 $(\mathbb{R}^T, \mathcal{B}(\mathbb{R}^T))$
 such that for every finite $J \subset T$. The marginal distribution of $P$ on
@@ -501,14 +501,14 @@ $A \in \mathcal{F}$ to which a probability $P(A)$ can be assigned.
 
 ### Elementary Event
 
-An elementary event is a set containing a single outcome, $\{\omega\} \subset \Omega$. For
+An elementary event is a set containing a single outcome, ${\omega} \subset \Omega$. For
 singletons in $\Omega$ to be measurable, we must assume the $\sigma$-algebra
 $\mathcal{F}$ contains all singletons, or equivalently, that $\Omega$ is
 equipped with a topology making it a Standard Borel space (e.g., $\Omega$ is itself a Polish space).
 
 _Note:_ This is distinct from singletons in the target space $S$. When $S$ is a Polish space
 equipped with its Borel $\sigma$-algebra $\mathcal{B}(S)$. All singletons
-$\{s\} \subset S$ are indeed measurable because Polish spaces are $T_1$ (singletons are closed,
+${s} \subset S$ are indeed measurable because Polish spaces are $T_1$ (singletons are closed,
 hence Borel-measurable).
 
 ### Complementary Event
@@ -540,7 +540,7 @@ P(A|B) \triangleq \frac{P(A\cap B)}{P(B)}, \quad P(B) \in (0, 1]
 
 A finite collection of events $A_1, \dots, A_n \in \mathcal{F}$ is
 **mutually independent** (or independent) if for every subset of indices
-$I \subseteq \{1, \dots, n\}$:
+$I \subseteq {1, \dots, n}$:
 
 P\left(\bigcap_{i\in I} A_i\right) = \prod_{i\in I}P(A_i)
 
@@ -570,7 +570,7 @@ space (the source of randomness), and $(S, \mathcal{B}(S))$ be a measurable
 space (the target). A function $X:\Omega \rightarrow S$ is a random element if it is measurable,
 i.e., the pre-image of every measurable set in the target is a measurable set in the source:
 
-\forall B \in \mathcal{B}(S), X^{-1}(B) \triangleq \{\omega \in \Omega : X(\omega) \in B\} \in \mathcal{F}
+\forall B \in \mathcal{B}(S), X^{-1}(B) \triangleq {\omega \in \Omega : X(\omega) \in B} \in \mathcal{F}
 
 ### Random Variable
 
@@ -599,7 +599,7 @@ $H \in \mathcal{H}$, $P(G \cap H) = P(G)P(H)$.
 
 Random elements $X, Y$ on $(\Omega, \mathcal{F}, P)$ are independent if
 their generated $\sigma$-algebras
-$\sigma(X) = \{X^{-1}(B) : B \in \mathcal{B}(S)\}$ and $\sigma(Y)$ are
+$\sigma(X) = {X^{-1}(B) : B \in \mathcal{B}(S)}$ and $\sigma(Y)$ are
 independent.
 
 ### The Law/Induced Distribution
@@ -662,7 +662,7 @@ which is why it is placed here rather than in the Probability Properties section
 
 ### Indicator Function ($1_A$)
 
-Indicator function $1_A:\Omega \rightarrow \{1,0\}$ satisfies:
+Indicator function $1_A:\Omega \rightarrow {1,0}$ satisfies:
 
 1_A(\omega) =
 \begin{cases}
@@ -696,7 +696,7 @@ This is an integral constructed from $3$ steps:
    $\int s d\mu = \sum^n_{i=1} \alpha_i \mu (A_i)$.
 2. Non-negative Measurable Functions: For any $f: \Omega \rightarrow [0, \infty]$, defined as the
    supremum of integrals of simple functions bounded by f:
-   \int f d\mu = \sup \left\{\int s d\mu : 0\leq s \leq f, s \mathrm{ is} simple{}\right\}
+   \int f d\mu = \sup \left{\int s d\mu : 0\leq s \leq f, s \mathrm{ is} simple{}\right}
 3. General Measurable Functions: For a **measurable** function
    $f: \Omega \rightarrow \mathbb{R}$. Decompose into positive and negative
    parts $f = f^+ - f^-$ (where $f^+ = \max(f, 0)$ and $f^- = \max(-f, 0)$). The integral is defined
@@ -1027,7 +1027,7 @@ $\int_\Omega \lVert X(\omega) \rVert dP(\omega) < \infty$ and is denoted as:
 A sequence of random variables $X_n$ converges almost surely to $X$ if the event where they differ
 has a probability $0$:
 
-P\left(\left\{\omega \in \Omega: \lim_{n\rightarrow \infty} X_n (\omega) = X(\omega)\right\}\right)= 1
+P\left(\left{\omega \in \Omega: \lim_{n\rightarrow \infty} X_n (\omega) = X(\omega)\right}\right)= 1
 
 ### Convergence In Probability
 
@@ -1055,7 +1055,7 @@ $f: S \rightarrow \mathbb{R}$:
 
 ### Monotone Convergence Theorem (MCT)
 
-If $\{f_n\}$ is a sequence of non-negative measurable functions such that $f_n \uparrow f$
+If ${f_n}$ is a sequence of non-negative measurable functions such that $f_n \uparrow f$
 pointwise, then:
 
 \lim_{n \to \infty} \int f_n \, d\mu = \int f \, d\mu
@@ -1064,7 +1064,7 @@ pointwise, then:
 
 ### Fatou's Lemma
 
-Let $\{f_n\}$ be a sequence of non-negative measurable functions. Then:
+Let ${f_n}$ be a sequence of non-negative measurable functions. Then:
 
 \int \liminf_{n \to \infty} f_n \, d\mu \leq \liminf_{n \to \infty} \int f_n \, d\mu
 
@@ -1225,7 +1225,7 @@ bounds for arbitrary learning algorithms.
 ### Rademacher Complexity
 
 Let $\mathcal{F}$ be a class of functions
-$f: \mathcal{X} \to \mathbb{R}$ and let $S = \{x_1, \dots, x_n\}$ be a fixed
+$f: \mathcal{X} \to \mathbb{R}$ and let $S = {x_1, \dots, x_n}$ be a fixed
 sample. The **empirical Rademacher complexity** of $\mathcal{F}$ with respect to $S$ is:
 
 \hat{\mathfrak{R}}*S(\mathcal{F}) =
@@ -1249,8 +1249,8 @@ via Rademacher complexity of their weight matrices.
 
 The **Vapnik-Chervonenkis (VC) dimension** of a hypothesis class $\mathcal{H}$ is the
 largest number of points that can be shattered by $\mathcal{H}$. A set
-$\{x_1, \dots, x_d\}$ is shattered by $\mathcal{H}$ if for every binary labeling
-$(y_1, \dots, y_d) \in \{0, 1\}^d$. There exists $h \in \mathcal{H}$ such that
+${x_1, \dots, x_d}$ is shattered by $\mathcal{H}$ if for every binary labeling
+$(y_1, \dots, y_d) \in {0, 1}^d$. There exists $h \in \mathcal{H}$ such that
 $h(x_i) = y_i$ for all $i$.
 
 _Relevance:_ A finite VC dimension implies the class is Glivenko-Cantelli. VC theory provides the
@@ -1260,14 +1260,14 @@ classical foundation for structural risk minimization.
 
 ### Stochastic Process
 
-A **stochastic process** is a collection of random elements $\{X_t\}_{t \in T}$ indexed by a set $T$
+A **stochastic process** is a collection of random elements ${X_t}_{t \in T}$ indexed by a set $T$
 ( time, discrete or continuous), all defined on the same probability space
 $(\Omega, \mathcal{F}, P)$ and taking values in a measurable space
 $(S, \mathcal{S})$.
 
 ### Wiener Process (Brownian Motion)
 
-A stochastic process $\{W_t\}_{t \geq 0}$ is a **Wiener process** (or standard Brownian motion) if:
+A stochastic process ${W_t}_{t \geq 0}$ is a **Wiener process** (or standard Brownian motion) if:
 
 1. $W_0 = 0$ almost surely
 2. $W_t$ has independent increments: $W_t - W_s \perp W_u - W_v$ for disjoint intervals
@@ -1287,7 +1287,7 @@ Stein score $\nabla_x \log p_t(x)$ appears in the reverse-time SDE.
 
 ### Filtration
 
-A **filtration** $\{\mathcal{F}_t\}_{t \geq 0}$ is an increasing family of
+A **filtration** ${\mathcal{F}_t}_{t \geq 0}$ is an increasing family of
 $\sigma$-algebras indexed by time (discrete or continuous):
 
 \mathcal{F}_s \subseteq \mathcal{F}_t \subseteq
@@ -1301,8 +1301,8 @@ Markov decision processes), and sequential decision making.
 
 ### Adapted Process
 
-A stochastic process $\{X_t\}_{t \geq 0}$ is **adapted** to a filtration
-$\{\mathcal{F}_t\}$ if $X_t$ is $\mathcal{F}_t$-measurable for every $t$.
+A stochastic process ${X_t}_{t \geq 0}$ is **adapted** to a filtration
+${\mathcal{F}_t}$ if $X_t$ is $\mathcal{F}_t$-measurable for every $t$.
 Equivalently, the value of $X_t$ is fully determined by the information available at time $t$.
 
 _Intuition:_ An adapted process cannot "see into the future." At each time $t$, $X_t$ depends only on
@@ -1310,7 +1310,7 @@ information in $\mathcal{F}_t$.
 
 ### Martingale
 
-A stochastic process $\{X_t\}_{t \geq 0}$ adapted to a filtration $\{\mathcal{F}_t\}$ is a
+A stochastic process ${X_t}_{t \geq 0}$ adapted to a filtration ${\mathcal{F}_t}$ is a
 **martingale** if:
 
 \mathbb{E}[X_t | \mathcal{F}_s] = X_s \quad
@@ -1377,7 +1377,7 @@ Let $(S, \mathcal{B}(S))$ and $(T, \mathcal{B}(T))$ be Standard Borel spaces.
 Let $\mu$ be a probability measure on the product space $S \times T$, and let $\nu$ be the marginal
 distribution of $\mu$ on $S$ (defined by $\nu(A) = \mu(A \times T)$).
 
-There exists a family of probability measures $\{\mu_x\}_{x \in S}$ on $T$, unique $\nu$-almost
+There exists a family of probability measures ${\mu_x}_{x \in S}$ on $T$, unique $\nu$-almost
 everywhere, such that for every bounded measurable function
 $f: S \times T \to \mathbb{R}$:
 
@@ -1475,7 +1475,7 @@ $\mathcal{Q}= \{P_\theta \in \mathcal{M}_1(S, \mathcal{B}(S)) : P_\theta = \psi(
 
 ### Exponential Family
 
-A parametric family of distributions $\{P_\theta : \theta \in \Theta\}$ with densities $p(x|\theta)$
+A parametric family of distributions ${P_\theta : \theta \in \Theta}$ with densities $p(x|\theta)$
 belongs to the **exponential family** if it can be written in the form:
 
 P(x|\theta) = h(x) \exp\left(\langle \eta(\theta), T(x) \rangle - A(\theta)\right)
@@ -1540,7 +1540,7 @@ parameter spaces uniformly.
 
 ### Score Function (Fisher Score)
 
-Let $\{P_\theta : \theta \in \Theta\}$ be a parametric model with densities $f(x; \theta)$. The
+Let ${P_\theta : \theta \in \Theta}$ be a parametric model with densities $f(x; \theta)$. The
 **Fisher score function** is the gradient of the log-likelihood with respect to parameters:
 
 S(x; \theta) = \nabla\_\theta \log f(x; \theta)
@@ -1583,7 +1583,7 @@ If measures possess densities $p$ and $q$ w.r.t a reference measure $\mu$:
 
 ### Fisher Information (Matrix)
 
-Let $\{P_\theta : \theta \in \Theta\}$ be a parametric model with densities $f(x; \theta)$. Under
+Let ${P_\theta : \theta \in \Theta}$ be a parametric model with densities $f(x; \theta)$. Under
 regularity conditions (twice differentiability), the Fisher Information Matrix
 $\mathcal{I}(\theta)$ is:
 

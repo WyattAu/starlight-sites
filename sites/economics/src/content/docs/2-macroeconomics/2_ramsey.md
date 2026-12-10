@@ -26,7 +26,7 @@ optimisation's first-order condition is the model's engine.
 **Definition.** The representative household with population $L_t = L_0 e^{nt}$ solves
 
 $$
-\max_{\{c_t, k_t\}} \; \int_0^\infty e^{-\rho t}\, \frac{c_t^{1 - \theta} - 1}{1 - \theta}\, L_t \, dt
+\max_{{c_t, k_t}} \; \int_0^\infty e^{-\rho t}\, \frac{c_t^{1 - \theta} - 1}{1 - \theta}\, L_t \, dt
 \quad \text{s.t.} \quad
 \dot{k}_t = f(k_t) - c_t - (n + \delta) k_t, \quad k_0 \text{ given},
 $$

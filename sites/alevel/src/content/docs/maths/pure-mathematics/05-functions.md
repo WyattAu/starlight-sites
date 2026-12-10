@@ -41,7 +41,7 @@ categories:
 **Definition.** A _function_ $f$ from a set $A$ (the _domain_) to a set $B$ (the _codomain_) is a
 Rule that assigns to each element $a \in A$ exactly one element $f(a) \in B$. We write $f: A \to B$.
 
-**Definition.** The _range_ (or _image_) of $f$ is the set $\{f(a) : a \in A\} \subseteq B$, the
+**Definition.** The _range_ (or _image_) of $f$ is the set ${f(a) : a \in A} \subseteq B$, the
 Set of all values actually attained.
 
 **Definition.** The _natural domain_ of a real-valued function defined by an algebraic expression is
@@ -162,7 +162,7 @@ So $f^{-1}(x) = \frac{x + 3}{x - 2}$ With domain $x \neq 2$.
 
 The range of $f$ is all real numbers except $f(x) = 2$:
 $\frac{2x + 3}{x - 1} = 2 \implies 2x + 3 = 2x - 2 \implies 3 = -2$ Impossible. So the range is
-$\mathbb{R} \setminus \{2\}$ Which equals the domain of $f^{-1}$. ✓
+$\mathbb{R} \setminus {2}$ Which equals the domain of $f^{-1}$. ✓
 
 </details>
 
@@ -369,7 +369,7 @@ So $\mathrm{dom}(g \circ f) = \mathbb{R}$.
 
 <details>
 <summary>Example</summary>
-Given $f(x) = \frac{1}{x - 1}$ with domain $\mathbb{R} \setminus \{1\}$ and $g(x) = \ln x$ with domain $(0, \infty)$ Find the domain of $g \circ f$.
+Given $f(x) = \frac{1}{x - 1}$ with domain $\mathbb{R} \setminus {1}$ and $g(x) = \ln x$ with domain $(0, \infty)$ Find the domain of $g \circ f$.
 
 We need $\frac{1}{x-1} > 0$ So $x - 1 > 0$ Giving $x > 1$.
 
@@ -491,12 +491,12 @@ Note: the horizontal shift is 2 (not 4), because $2x - 4 = 2(x - 2)$.
 
 <details>
 <summary>Solution</summary>
-Domain: $x \neq 3$ I.e., $\mathbb{R} \setminus \{3\}$.
+Domain: $x \neq 3$ I.e., $\mathbb{R} \setminus {3}$.
 
 Range: As $x \to 3^+$$f(x) \to +\infty$; as $x \to 3^-$$f(x) \to -\infty$. As $x \to \pm\infty$
 $f(x) \to 2$. So $f(x) \neq 2$.
 
-Range: $\mathbb{R} \setminus \{2\}$.
+Range: $\mathbb{R} \setminus {2}$.
 
 Inverse:
 $y = \frac{1}{x - 3} + 2 \implies y - 2 = \frac{1}{x - 3} \implies x - 3 = \frac{1}{y - 2} \implies x = \frac{1}{y - 2} + 3$.
@@ -733,7 +733,7 @@ $[1, \infty)$ Find the domain of $f \circ g$ and $g \circ f$.
 $f \circ g$: domain is $\{x \geq 1 : g(x) \in \mathbb{R}\} = [1, \infty)$ (since $f$ accepts all reals).
 
 $g \circ f$: domain is
-$\{x \in \mathbb{R} : f(x) \geq 1\} = \{x : 2x + 3 \geq 1\} = \{x : x \geq -1\} = [-1, \infty)$.
+${x \in \mathbb{R} : f(x) \geq 1} = {x : 2x + 3 \geq 1} = {x : x \geq -1} = [-1, \infty)$.
 
 </details>
 <b>If you get this wrong, revise:</b> [Composite function domain](#7-composite-function-domain-and-range)

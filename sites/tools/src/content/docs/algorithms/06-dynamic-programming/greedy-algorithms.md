@@ -82,7 +82,7 @@ def activity_selection(activities):
 
 **Exchange argument proof:**
 
-Let $G = \{g_1, g_2, \ldots\}$ be the greedy solution and $O = \{o_1, o_2, \ldots\}$ be an optimal
+Let $G = {g_1, g_2, \ldots}$ be the greedy solution and $O = {o_1, o_2, \ldots}$ be an optimal
 Solution, both sorted by finish time. $g_1$ has the earliest finish time of all activities. Since
 $o_1$ also finishes before $o_2, o_3, \ldots$ We have $f(g_1) \le f(o_1)$. Replacing $o_1$ with $g_1$
 in $O$ gives a valid solution (since $g_1$ finishes no later than $o_1$ It does not overlap With
@@ -404,7 +404,7 @@ Independent subsets of $S$ satisfying:
 
 1. **Hereditary property**: if $A \in \mathcal{I}$ and $B \subseteq A$ Then $B \in \mathcal{I}$
 2. **Exchange property**: if $A, B \in \mathcal{I}$ and $|A| \lt |B|$ Then there exists
-   $x \in B \setminus A$ such that $A \cup \{x\} \in \mathcal{I}$
+   $x \in B \setminus A$ such that $A \cup {x} \in \mathcal{I}$
 
 ### Matroid Greedy Theorem
 

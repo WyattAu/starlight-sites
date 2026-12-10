@@ -125,7 +125,7 @@ $$
 $$
 
 _Proof (for a Type I region)._ Assume $D$ is a Type I region:
-$D = \\{(x,y) : a \leq x \leq b,\, g_1(x) \leq y \leq g_2(x)\\}$. The boundary $C$ consists of Four
+$D = {(x,y) : a \leq x \leq b,\, g_1(x) \leq y \leq g_2(x)}$. The boundary $C$ consists of Four
 pieces: bottom $C_1$ Right $C_2$ Top $C_3$ And left $C_4$.
 
 We first prove $\oint_C P\, dx = -\iint_D \frac{\partial P}{\partial y}\, dA$.
@@ -323,7 +323,7 @@ $\nabla \cdot \mathbf{F} = \frac{\partial P}{\partial x} + \frac{\partial Q}{\pa
 is the divergence of $\mathbf{F}$.
 
 _Proof (sketch for a Type I region)._ Assume $E$ is a Type I region:
-$E = \\{(x,y,z) : (x,y) \in D,\, g_1(x,y) \leq z \leq g_2(x,y)\\}$. The boundary consists of Bottom
+$E = {(x,y,z) : (x,y) \in D,\, g_1(x,y) \leq z \leq g_2(x,y)}$. The boundary consists of Bottom
 surface $S_1$ (normal pointing downward), top surface $S_2$ (normal pointing upward), And the
 lateral surface $S_3$ (where the normal is horizontal).
 
@@ -475,7 +475,7 @@ Therefore $\phi(x,y,z) = x^2 y + xz^2 + y^2 z + C$. $\blacksquare$
   handled separately.
 - **connected domains.** The condition $\nabla \times \mathbf{F} = \mathbf{0}$ guarantees that
   $\mathbf{F}$ is conservative only on a connected domain. For example,
-  $\mathbf{F} = \frac{(-y, x)}{x^2 + y^2}$ has zero curl on $\mathbb{R}^2 \setminus \\{(0,0)\\}$ but
+  $\mathbf{F} = \frac{(-y, x)}{x^2 + y^2}$ has zero curl on $\mathbb{R}^2 \setminus {(0,0)}$ but
   is not conservative there (the domain is not connected).
 - **Orientation.** Green's and Stokes' theorems require positive orientation (counterclockwise for
   planar curves, right-hand rule for surfaces). The divergence theorem requires the outward normal.

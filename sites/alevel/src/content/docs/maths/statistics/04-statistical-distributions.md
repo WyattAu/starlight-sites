@@ -379,9 +379,9 @@ $$
 \begin{aligned}
 \mathrm{Var}(Y) &= E(Y^2) - [E(Y)]^2 \\
 &= E[(aX + b)^2] - [aE(X) + b]^2 \\
-&= E[a^2X^2 + 2abX + b^2] - \\{a^2[E(X)]^2 + 2abE(X) + b^2\\} \\
+&= E[a^2X^2 + 2abX + b^2] - {a^2[E(X)]^2 + 2abE(X) + b^2} \\
 &= a^2E(X^2) + 2abE(X) + b^2 - a^2[E(X)]^2 - 2abE(X) - b^2 \\
-&= a^2\\{E(X^2) - [E(X)]^2\\} \\
+&= a^2{E(X^2) - [E(X)]^2} \\
 &= a^2\mathrm{Var}(X) \quad \blacksquare
 \end{aligned}
 $$

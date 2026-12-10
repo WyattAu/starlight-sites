@@ -25,7 +25,7 @@ that fixes $F$ pointwise (i.e., $\sigma(c) = c$ for all $c \in F$).
 The set of all $F$-automorphisms of $E$ forms a group under composition, called the **Galois group**
 Of $E/F$ Denoted $\mathrm{Gal}(E/F)$.
 
-**Example.** $\mathrm{Gal}(\mathbb{C}/\mathbb{R}) = \{id, \sigma\}$ where $\sigma(a + bi) = a - bi$.
+**Example.** $\mathrm{Gal}(\mathbb{C}/\mathbb{R}) = {id, \sigma}$ where $\sigma(a + bi) = a - bi$.
 This is isomorphic to $\mathbb{Z}/2\mathbb{Z}$.
 
 ### 13.2 The Fundamental Theorem of Galois Theory
@@ -61,7 +61,7 @@ $\mathrm{Gal}(E/\mathbb{Q}) \cong S_3$.
 
 The subgroup lattice of $S_3$ corresponds to the lattice of intermediate fields:
 
-- $\{e\} \leftrightarrow E$
+- ${e} \leftrightarrow E$
 - $A_3 = \langle (1\ 2\ 3) \rangle \leftrightarrow \mathbb{Q}(\omega)$
 - $\langle (1\ 2) \rangle \leftrightarrow \mathbb{Q}(\omega^2 \sqrt[3]{2})$
 - $\langle (1\ 3) \rangle \leftrightarrow \mathbb{Q}(\omega \sqrt[3]{2})$
@@ -80,7 +80,7 @@ Galois Group is a solvable group.
 Radicals.
 
 _Proof._ The symmetric group $S_5$ is not solvable (its only normal series is
-$S_5 \triangleright A_5 \triangleright \{e\}$ And $A_5 / \{e\} \cong A_5$ is non-abelian). The
+$S_5 \triangleright A_5 \triangleright {e}$ And $A_5 / {e} \cong A_5$ is non-abelian). The
 Galois group of $x^5 - x - 1$ (and many other quintics) Over $\mathbb{Q}$ is $S_5$. $\blacksquare$
 
 ### 13.5 The Discriminant and Galois Groups

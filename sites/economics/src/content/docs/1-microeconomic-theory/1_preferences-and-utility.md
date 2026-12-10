@@ -35,8 +35,8 @@ represents the same preferences; so statements that depend on utility *levels* (
 
 1. **Complete**: for all $x, y \in X$, $x \succsim y$ or $y \succsim x$.
 2. **Transitive**: $x \succsim y$ and $y \succsim z$ imply $x \succsim z$.
-3. **Continuous**: for all $y$, the upper contour set $\{x : x \succsim y\}$ and the lower
-   contour set $\{x : y \succsim x\}$ are closed.
+3. **Continuous**: for all $y$, the upper contour set ${x : x \succsim y}$ and the lower
+   contour set ${x : y \succsim x}$ are closed.
 4. **Locally nonsatiated**: for every $x$ and every $\varepsilon > 0$ there is $x'$ within
    $\varepsilon$ of $x$ with $x' \succ x$.
 5. **Convex**: if $x \succsim y$ then $tx + (1-t)y \succsim y$ for $t \in [0, 1]$ (weakly
@@ -73,7 +73,7 @@ contour sets. Three claims:
    defining $u(y)$: $u(x) \geq u(y)$. The reverse inequality is symmetric, with equality iff
    $x \sim y$.
 3. *Continuity*: continuity of $\succsim$ makes the contour sets closed, so
-   $\{x : u(x) \geq a\}$ and $\{x : u(x) \leq a\}$ are closed for every rational $a$; subbasis
+   ${x : u(x) \geq a}$ and ${x : u(x) \leq a}$ are closed for every rational $a$; subbasis
    closedness, hence continuity of $u$. $\blacksquare$
 
 The rational reference bundles matter: a *countable* dense family is what makes the infimum a

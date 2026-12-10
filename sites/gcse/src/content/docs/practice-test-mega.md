@@ -750,7 +750,7 @@ If the sale price is 80% of the original: $0.8x = 80$, so $x = 80 \div 0.8 = £1
 
 ### Q37, Statistics
 
-The median of the data set $\{3, 7, 1, 9, 5\}$ is:
+The median of the data set ${3, 7, 1, 9, 5}$ is:
 
 | # | Option |
 | - | ------ |

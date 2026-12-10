@@ -34,7 +34,7 @@ description: "Study notes for Summary of Key Results | Mathematics with worked e
 
 ### Monotone Convergence Theorem
 
-**Statement.** If $\{f_n\}$ is a sequence of measurable functions such that
+**Statement.** If ${f_n}$ is a sequence of measurable functions such that
 $0 \leq f_1 \leq f_2 \leq \cdots$ and $f_n \to f$ pointwise, then
 $\int f\,d\mu = \lim_{n\to\infty} \int f_n\,d\mu$.
 
@@ -48,7 +48,7 @@ MCT.
 
 ### Fatou's Lemma
 
-**Statement.** If $\{f_n\}$ is a sequence of non-negative measurable functions, then
+**Statement.** If ${f_n}$ is a sequence of non-negative measurable functions, then
 $\int \liminf_{n\to\infty} f_n\,d\mu \leq \liminf_{n\to\infty} \int f_n\,d\mu$.
 
 **Intuition.** Fatou's lemma gives a one-sided inequality that holds without any convergence
@@ -154,7 +154,7 @@ the Radon-Nikodym theorem connects measures via densities.
 | Measure | Countably additive set function | Lebesgue measure, counting measure |
 | Measurable function | Preimage of Borel set is measurable | Continuous functions, indicator functions |
 | Almost everywhere | Property holds except on a null set | $f = g$ a.e. |
-| $L^p$ space | $\{f : \int \| f \| ^p < \infty\}$ modulo a.e. equality | $L^1$, $L^2$, $L^\infty$ |
+| $L^p$ space | ${f : \int \| f \| ^p < \infty}$ modulo a.e. equality | $L^1$, $L^2$, $L^\infty$ |
 
 </div>
 
@@ -167,7 +167,7 @@ the Radon-Nikodym theorem connects measures via densities.
 | Pointwise a.e. | $f_n(x) \to f(x)$ for almost every $x$ | Weakest |
 | Uniform | $\sup_x \| f_n(x) - f(x) \| \to 0$ | Implies pointwise |
 | $L^p$ | $\|f_n - f\|_p \to 0$ | Implies convergence in measure |
-| In measure | $\mu\{ \| f_n - f \| > \varepsilon\} \to 0$ | Has a subsequence converging a.e. |
+| In measure | $\mu{ \| f_n - f \| > \varepsilon} \to 0$ | Has a subsequence converging a.e. |
 | Weak $L^p$ | $\int f_n g \to \int f g$ for all $g \in L^q$ | Weakest of the $L^p$ modes |
 
 </div>

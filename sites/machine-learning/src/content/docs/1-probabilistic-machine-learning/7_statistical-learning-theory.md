@@ -45,7 +45,7 @@ fitting noise, and the bound will say so.
 
 ## 1. The learning setting
 
-**Definition.** Let $\mathcal{X}$ be an input space, $\mathcal{Y} = \{-1, +1\}$
+**Definition.** Let $\mathcal{X}$ be an input space, $\mathcal{Y} = {-1, +1}$
 for classification, and let $(X, Y) \sim P$ be drawn i.i.d. from an unknown
 distribution $P$. A hypothesis is a function $h : \mathcal{X} \to \mathcal{Y}$;
 a hypothesis class $\mathcal{H}$ is the set of candidates. The **true risk** of
@@ -124,7 +124,7 @@ VC theory's contribution.
 
 ## 3. VC dimension and Sauer's lemma
 
-**Definition.** A set of points $\{x_1, \dots, x_m\}$ is **shattered** by
+**Definition.** A set of points ${x_1, \dots, x_m}$ is **shattered** by
 $\mathcal{H}$ if $\mathcal{H}$ realises all $2^m$ labellings of them. The **VC
 dimension** $\mathrm{VC}(\mathcal{H})$ is the largest $m$ for which some
 $m$-point set is shattered.
@@ -149,7 +149,7 @@ $\Pi(1) = 1 = (em/0)^0$ interpreted as 1.
 
 For the step, fix a set $S$ of $m$ points shattered to the maximum and let
 $\Pi(m)$ count dichotomies on it. Call a dichotomy's restriction to
-$S' = S \setminus \{x_m\}$ *ambiguous* if both extensions to $x_m$ occur among
+$S' = S \setminus {x_m}$ *ambiguous* if both extensions to $x_m$ occur among
 the dichotomies of $S$. The dichotomies on $S$ are: ambiguous ones (each
 counting twice) plus unambiguous ones. The ambiguous restrictions are shattered
 by $\mathcal{H}$ *on $S'$* in the strong sense; both labels achievable on

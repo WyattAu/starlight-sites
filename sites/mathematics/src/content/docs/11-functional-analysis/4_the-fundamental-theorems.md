@@ -58,7 +58,7 @@ closure has empty interior. A space is **meagre** (or of first category) if it i
 a countable union of nowhere dense sets.
 
 **Theorem 4.1 (Baire Category Theorem).** A complete metric space is not meagre
-in itself. Equivalently, if $\{F_n\}_{n \geq 1}$ are closed subsets of a
+in itself. Equivalently, if ${F_n}_{n \geq 1}$ are closed subsets of a
 complete metric space and their interiors are dense, then
 $\bigcap_n F_n$ is dense -- and in particular nonempty.
 
@@ -155,7 +155,7 @@ $\varphi \in X^*$ with $\|\varphi\| = 1$ and $\varphi(x_0) = \|x_0\|$.
 *Proof.* Let $M = \mathbb{R}x_0$ and $f(\lambda x_0) = \lambda\|x_0\|$. Then
 $f \leq \|\cdot\|$ on $M$ and $\|f\| = 1$; extend. $\blacksquare$
 
-**Consequence.** $X^*$ separates points, so $\{0\}$ is the only vector annihilated
+**Consequence.** $X^*$ separates points, so ${0}$ is the only vector annihilated
 by every $\varphi \in X^*$. Equivalently, the canonical embedding
 $J : X \to X^{**}$, $Jx(\varphi) = \varphi(x)$, is injective. Recall from
 [Bounded Linear Operators](/11-functional-analysis/3_bounded-linear-operators/)
@@ -264,7 +264,7 @@ produces the second one.
 
 **Theorem 4.9 (Closed Graph).** Let $X, Y$ be Banach spaces and $T : X \to Y$
 linear (no boundedness assumed). Then $T$ is bounded if and only if its graph
-$\Gamma(T) = \{(x, Tx)\}$ is closed in $X \times Y$.
+$\Gamma(T) = {(x, Tx)}$ is closed in $X \times Y$.
 
 *Proof ($\Rightarrow$).* A continuous map has closed graph when the codomain is
 Hausdorff: if $(x_n, Tx_n) \to (x, y)$ then $Tx_n \to Tx$ by continuity and also
@@ -308,11 +308,11 @@ between $X^*$ and $R(T^*)^\perp$ and use $\overline{R(T^*)} = (T(X))^\perp$. $\b
 ## 4.5 The Uniform Boundedness Principle
 
 **Theorem 4.11 (Banach-Steinhaus).** Let $X$ be a Banach space, $Y$ a normed
-space, and $\{T_\alpha\}_{\alpha \in A} \subseteq \mathcal{B}(X, Y)$ with
+space, and ${T_\alpha}_{\alpha \in A} \subseteq \mathcal{B}(X, Y)$ with
 $\sup_\alpha \|T_\alpha x\| < \infty$ for each $x \in X$. Then
 $\sup_\alpha \|T_\alpha\| < \infty$.
 
-*Proof.* Let $E_n = \{x \in X : \sup_\alpha \|T_\alpha x\| \leq n\}$. By hypothesis
+*Proof.* Let $E_n = {x \in X : \sup_\alpha \|T_\alpha x\| \leq n}$. By hypothesis
 $X = \bigcup_{n\geq1} E_n$. Each $E_n$ is closed: if $x_k \to x$ with $x_k \in E_n$
 then $T_\alpha x_k \to T_\alpha x$ for each $\alpha$, so $\|T_\alpha x\| \leq n$.
 
@@ -332,7 +332,7 @@ $X = \bigcup_n E_n$; linearity makes each $E_n$ closed; completeness gives Baire
 Baire gives an interior point; and the interior is what turns a bound that may
 depend on $x$ into one that does not.
 
-**Corollary 4.12 (Resonance Theorem).** If $\{T_n\} \subseteq \mathcal{B}(X, Y)$
+**Corollary 4.12 (Resonance Theorem).** If ${T_n} \subseteq \mathcal{B}(X, Y)$
 and $\lim_n T_n x$ exists for every $x \in X$, then $T x = \lim_n T_n x$ defines
 $T \in \mathcal{B}(X, Y)$.
 
@@ -449,7 +449,7 @@ evaluation functionals.
 
 **Problem 1.** Let $M$ be a closed subspace of a Hilbert space $H$. Show that
 $H = M \oplus M^\perp$ and that $P x = x - P_{M^\perp} x$ is the orthogonal
-projection, with $\|P\| = 1$ if $M \neq \{0\}$.
+projection, with $\|P\| = 1$ if $M \neq {0}$.
 
 **Problem 2.** Show that $T^{-1}$ is bounded whenever $T$ is a bijective bounded
 operator between Banach spaces. Do not cite the open mapping theorem; prove it,

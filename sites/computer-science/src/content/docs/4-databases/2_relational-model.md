@@ -182,12 +182,12 @@ GROUP BY S.sid, S.name;
 
 ### 2.4 Relational Calculus
 
-**Tuple relational calculus.** A query has the form $\\{t \mid P(t)\\}$ where $t$ is a tuple
+**Tuple relational calculus.** A query has the form ${t \mid P(t)}$ where $t$ is a tuple
 variable And $P$ is a well-formed formula. The formula is built from:
 
 - Atoms: $t \in R$ (tuple $t$ is in relation $R$), $t[A] \mathbin{\mathrm{op} s[A]}$ (comparison),
   $t[A] \mathbin{\mathrm{op} c}$ (comparison with constant), where
-  $\mathrm{op} \in \\{=, \neq, \lt, \gt, \le, \ge\\}$.
+  $\mathrm{op} \in {=, \neq, \lt, \gt, \le, \ge}$.
 - Logical connectives: $\land$ (and), $\lor$ (or), $\lnot$ (not).
 - Quantifiers: $\exists t$ (there exists), $\forall t$ (for all).
 
@@ -196,14 +196,14 @@ $$
 $$
 
 **Domain relational calculus.** Variables range over individual attribute domains (not entire
-tuples). A query has the form $\\{\langle x_1, \ldots, x_k \rangle \mid P(x_1, \ldots, x_k)\\}$.
+tuples). A query has the form ${\langle x_1, \ldots, x_k \rangle \mid P(x_1, \ldots, x_k)}$.
 
 $$
 \{ \langle n \rangle \mid \exists s, g \;(\mathrm{Takes}(s, \mathrm{'CS101'}, g) \land \mathrm{Student}(s, n, \ldots) \land g = \mathrm{'A'})\}
 $$
 
 **Safety.** A calculus expression is **safe** if it yields a finite relation. The expression
-$\\{t \mid \lnot(t \in R)\\}$ is unsafe (it includes every tuple not in $R$ An infinite set). We
+${t \mid \lnot(t \in R)}$ is unsafe (it includes every tuple not in $R$ An infinite set). We
 Restrict variables to domains of the relations appearing in the query.
 
 **Theorem 2.2 (Codd).** Relational algebra and relational calculus (both tuple and domain) are

@@ -57,10 +57,10 @@ axiom that makes limits work; finiteness of total mass is what allows
 complementation $P(A^c) = 1 - P(A)$, which the infinite-measure theory cannot
 do.
 
-**Example.** For $n$ independent coin flips, $\Omega = \{0,1\}^n$,
+**Example.** For $n$ independent coin flips, $\Omega = {0,1}^n$,
 $\mathcal{F} = 2^\Omega$, $P(A) = 2^{-n}|A|$. For infinitely many flips,
-$\Omega = \{0,1\}^{\mathbb{N}}$ and $\mathcal{F}$ must be *generated* by the
-cylinder events; the product σ-algebra; because $2^{\{0,1\}^{\mathbb{N}}}$ is
+$\Omega = {0,1}^{\mathbb{N}}$ and $\mathcal{F}$ must be *generated* by the
+cylinder events; the product σ-algebra; because $2^{{0,1}^{\mathbb{N}}}$ is
 too large to support a countably additive extension consistently. That is
 Carathéodory's theorem in action, and it is why the infinite case is not merely
 $n \to \infty$.
@@ -138,7 +138,7 @@ and independently $X_n \xrightarrow{L^p} X \Rightarrow X_n \xrightarrow{P} X$.
 
 **Definitions.**
 
-- **Almost sure:** $P(\{\omega : X_n(\omega) \to X(\omega)\}) = 1$; a
+- **Almost sure:** $P({\omega : X_n(\omega) \to X(\omega)}) = 1$; a
   statement about one probability measure on the *sequence* space.
 - **In probability:** $\forall \varepsilon > 0$, $P(|X_n - X| > \varepsilon) \to 0$: a statement about each $n$ separately.
 - **In $L^p$:** $\mathbb{E}|X_n - X|^p \to 0$; the strongest, and the one that
@@ -152,9 +152,9 @@ almost surely, then $X_n \to X$ in probability.
 *Proof.* For $L^p$: Markov's inequality gives
 $P(|X_n - X| > \varepsilon) \leq \varepsilon^{-p}\,\mathbb{E}|X_n - X|^p \to 0$.
 For a.s.: fix $\varepsilon > 0$ and let
-$A_n = \{|X_n - X| > \varepsilon\}$, $A = \limsup_n A_n$. On
+$A_n = {|X_n - X| > \varepsilon}$, $A = \limsup_n A_n$. On
 $A^c = \liminf A_n^c$, $X_n \to X$ eventually within $\varepsilon$, so
-$A \subseteq \{X_n \not\to X\}$, which has measure zero; hence $P(A) = 0$. By
+$A \subseteq {X_n \not\to X}$, which has measure zero; hence $P(A) = 0$. By
 continuity from above (total mass finite; the axiom that makes this work),
 $P(\limsup A_n) = \lim_{m} P(\bigcup_{n \geq m} A_n)$, so
 $\lim_m P(\bigcup_{n\geq m} A_n) = 0$. Since $A_n \subseteq \bigcup_{k \geq n}A_k$,

@@ -66,7 +66,7 @@ $\Lambda(x) = \frac{p_{\theta_1}(x)}{p_{\theta_0}(x)} > k$; with randomisation
 on the boundary $\Lambda = k$ to hit the level exactly; is most powerful among
 all level-$\alpha$ tests.
 
-*Proof.* Let $R^* = \{\Lambda > k\}$ be the likelihood-ratio region, with
+*Proof.* Let $R^* = {\Lambda > k}$ be the likelihood-ratio region, with
 $P_{\theta_0}(R^*) = \alpha$ (choosing $k$ and the boundary randomisation to make
 this hold). Let $R$ be any other region with $P_{\theta_0}(R) \leq \alpha$. Then
 
@@ -188,7 +188,7 @@ $R(\theta_0)$ be the acceptance region of a level-$\alpha$ test of
 $H_0: \theta = \theta_0$. Then
 
 $$
-C(X) = \{\theta_0 : X \notin R(\theta_0)\}
+C(X) = {\theta_0 : X \notin R(\theta_0)}
 $$
 
 is a $1 - \alpha$ **confidence set**: $P_\theta(\theta \in C(X)) \geq 1 - \alpha$ for every $\theta$.

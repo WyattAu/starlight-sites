@@ -67,7 +67,7 @@ Unions of open intervals are open (every point keeps an interval from one consti
 [0, \infty)$ with $d(x, y) = 0$ iff $x = y$, $d(x, y) = d(y, x)$, and the
 **triangle inequality** $d(x, z) \leq d(x, y) + d(y, z)$. The pair $(X, d)$
 is a **metric space**. The **open ball** of radius $r > 0$ around $x$ is
-$B(x, r) = \{y \in X : d(x, y) < r\}$. Euclidean space $\mathbb{R}^n$ carries
+$B(x, r) = {y \in X : d(x, y) < r}$. Euclidean space $\mathbb{R}^n$ carries
 $d(u, v) = \sqrt{\sum_i (u_i - v_i)^2}$; the triangle inequality for this $d$
 is proved in the Real Analysis track and used freely here.
 
@@ -95,7 +95,7 @@ $B(x, \min_i r_i)$ is contained in every $U_i$, hence in the intersection.
 *Failure for infinite intersections:* $\bigcap_{n \geq 1} (-1/n, 1/n) =
 \{0\}$ in $\mathbb{R}$ (a real number in every $(-1/n, 1/n)$ satisfies
 $|t| < 1/n$ for all $n$, forcing $t = 0$ by the Archimedean property, proved
-in the Scope), and $\{0\}$ is not open: no ball around $0$ fits inside a
+in the Scope), and ${0}$ is not open: no ball around $0$ fits inside a
 single point. $\blacksquare$
 
 The two properties just proved are the ones the theorems of analysis
@@ -177,7 +177,7 @@ continuity runs on. **2.** Unions: a point in the union lies in one
 member, whose openness gives a ball inside the union. Finite
 intersections: intersect finitely many balls and take the minimum
 radius. The countable case is where it can fail. **3.**
-$\bigcap_n (-1/n, 1/n) = \{0\}$, not open (no ball around $0$ fits
+$\bigcap_n (-1/n, 1/n) = {0}$, not open (no ball around $0$ fits
 inside a point): the standard witness that infinite intersections
 need not be open. **4.** Opens are the empty set and complements of
 finite sets; two distinct points cannot be separated by disjoint
@@ -187,7 +187,7 @@ every point in their intersection, a base element inside the
 intersection and around the point. Second countable adds that the
 base itself is countable, the property that separates metric spaces
 from general topologies. **6.** Nested intervals
-$(-1/n, 1/n)$ shrinking to $\{0\}$ separate countable-intersection
+$(-1/n, 1/n)$ shrinking to ${0}$ separate countable-intersection
 failure from finite-intersection safety, and the failure is what
 makes nets and filters necessary for general topology: the structure
 the failure enables is the theory of convergence beyond sequences.
@@ -200,7 +200,7 @@ the failure enables is the theory of convergence beyond sequences.
 ## 2. Continuity and Homeomorphism
 
 **Definition.** For a function $f: X \to Y$ and a subset $B \subseteq Y$, the
-**preimage** is $f^{-1}(B) = \{x \in X : f(x) \in B\}$ (no inverse function
+**preimage** is $f^{-1}(B) = {x \in X : f(x) \in B}$ (no inverse function
 is required; $f^{-1}$ here is set-valued bookkeeping). The function $f$
 between topological spaces is **continuous** if $f^{-1}(U)$ is open in $X$
 for every open $U \subseteq Y$.
@@ -383,7 +383,7 @@ product is the categorical product in $\mathbf{Top}$.
 $x \neq y$ there are disjoint open sets $U \ni x$ and $V \ni y$.
 
 **Proposition 5.1.** Every metric space is Hausdorff, and in a Hausdorff
-space every singleton $\{x\}$ is closed and limits of sequences are unique.
+space every singleton ${x}$ is closed and limits of sequences are unique.
 
 **Proof.** *Hausdorff:* for $x \neq y$ put $r = d(x, y) / 2 > 0$. If $z$ lay
 in $B(x, r) \cap B(y, r)$, the triangle inequality would give
@@ -424,7 +424,7 @@ $A'$ is open and contains $a$, some $\varepsilon' > 0$ has
 $[a, a + \varepsilon') \subseteq A$, so the set
 
 $$
-C = \{t \in [a, b] : [a, t] \subseteq A\}
+C = {t \in [a, b] : [a, t] \subseteq A}
 $$
 
 contains points greater than $a$. $C$ is bounded above by $b$; let $s = \sup
@@ -515,7 +515,7 @@ finite subcover.
 **Proof.** Let $\mathcal{U}$ be an open cover of $[a, b]$. Say $t \in [a,b]$
 is *good* if $[a, t]$ admits a finite subcover from $\mathcal{U}$, and let
 $C$ be the set of good points. $C$ contains $a$ (a member of $\mathcal{U}$
-covers $a$, and $\{U\}$ covers $[a, a]$), and is bounded above by $b$; let
+covers $a$, and ${U}$ covers $[a, a]$), and is bounded above by $b$; let
 $s = \sup C$ (completeness axiom), so $a \leq s \leq b$.
 
 First, $s \in C$. Choose $U \in \mathcal{U}$ with $s \in U$; openness gives
@@ -549,7 +549,7 @@ $V_1, \dots, V_n$ cover $f(X)$ (surjectivity onto the image).
 
 (iii) Let $K \subseteq X$ be compact, $X$ Hausdorff, $y \notin K$. For each
 $x \in K$, the Hausdorff property supplies disjoint open $U_x \ni y$ and
-$V_x \ni x$. The sets $\{V_x\}_{x \in K}$ cover $K$; compactness gives a
+$V_x \ni x$. The sets ${V_x}_{x \in K}$ cover $K$; compactness gives a
 finite sublist $V_{x_1}, \dots, V_{x_n}$. Then $U = U_{x_1} \cap \cdots \cap
 U_{x_n}$ is an open neighbourhood of $y$ disjoint from every $V_{x_i}$, hence
 from their union, which contains $K$. So every $y \notin K$ has a
@@ -595,7 +595,7 @@ continuous (same formula, restricted) and surjective, so $S^1$ is compact
 (Theorems 7.1 and 7.2 ii). If the inverse of $w$ were continuous, then
 $[0, 2\pi)$ would be the continuous image of the compact $S^1$, hence
 compact (Theorem 7.2 ii). But $[0, 2\pi)$ is not compact: the collection
-$\{(-1,\, 2\pi - 1/n) \cap [0, 2\pi)\}_{n \in \mathbb{N}}$ covers it (for
+${(-1,\, 2\pi - 1/n) \cap [0, 2\pi)}_{n \in \mathbb{N}}$ covers it (for
 $t < 2\pi$ the number $2\pi - t$ is positive, so the Archimedean property
 gives $n > 1/(2\pi - t)$, i.e. $t > 2\pi - 1/n$), each member is open in the
 subspace, and no finite subcollection covers: its largest member is
@@ -618,7 +618,7 @@ separates $[0, 2\pi]$ from $[0, 2\pi)$.
 5. What mechanism proves the extreme value theorem?
 6. Why is $[0, 2\pi)$ not compact?
 
-*Answers:* **1.** Every open cover has a finite subcover. **2.** Add the complement to the cover; a finite subcover minus the complement covers the subset (Theorem 7.2 i). **3.** Pull the cover back, take a finite subcover, push it forward (Theorem 7.2 ii). **4.** Each outside point separates finitely from the set (Theorem 7.2 iii). **5.** The image is compact, hence closed and bounded; the supremum is then attained (Corollary 7.3). **6.** The cover $\{(-1, 2\pi - 1/n)\}$ has no finite subcover (wrap-map example).
+*Answers:* **1.** Every open cover has a finite subcover. **2.** Add the complement to the cover; a finite subcover minus the complement covers the subset (Theorem 7.2 i). **3.** Pull the cover back, take a finite subcover, push it forward (Theorem 7.2 ii). **4.** Each outside point separates finitely from the set (Theorem 7.2 iii). **5.** The image is compact, hence closed and bounded; the supremum is then attained (Corollary 7.3). **6.** The cover ${(-1, 2\pi - 1/n)}$ has no finite subcover (wrap-map example).
 
 :::
 ## 8. Problems
@@ -628,17 +628,17 @@ separates $[0, 2\pi]$ from $[0, 2\pi)$.
    is all of $\mathbb{R}$, making $\mathbb{R}$ finite.)
 2. Give an infinite family of open subsets of $\mathbb{R}$ whose
    intersection is not open, and prove your claim. (§1 –
-   $\bigcap_n (-1/n, 1/n) = \{0\}$, using the Archimedean property.)
+   $\bigcap_n (-1/n, 1/n) = {0}$, using the Archimedean property.)
 3. Prove the $(ii) \implies (i)$ direction of Theorem 2.2 without looking.
    (§2 – the $\delta$-ball provided at each point of $f^{-1}(U)$ shows it is
    open.)
 4. Prove that the product of two discrete spaces is discrete. (§4 –
-   singletons $\{x\} \times \{z\}$ are boxes, and every subset is a union of
+   singletons ${x} \times {z}$ are boxes, and every subset is a union of
    singletons.)
-5. Prove that $\mathbb{R}$ is not compact. (§7 – the cover $\{(-n, n)\}$ has
+5. Prove that $\mathbb{R}$ is not compact. (§7 – the cover ${(-n, n)}$ has
    no finite subcover: a finite subcollection has a largest $N$, and the
    point $N + 1$ escapes.)
-6. Prove that $\{1/n : n \in \mathbb{N}\} \cup \{0\}$ is compact. (§7 –
+6. Prove that ${1/n : n \in \mathbb{N}} \cup {0}$ is compact. (§7 –
    prove it is closed (for $y > 0$ off the set, the Archimedean property
    leaves only finitely many $1/n$ above $y/2$, so the nearest member of the
    set to $y$ exists, and the ball of half that distance, capped at $y/2$ to
@@ -658,7 +658,7 @@ full written arguments; hints are included where the jump is large.
    is constant. (The image is connected and discrete, hence a single point.)
 10. Prove that $[0, 1]$ and $(0, 1)$ are not homeomorphic. (Compactness is a
     topological invariant; $[0,1]$ is compact and $(0,1)$ is not, by the
-    cover $\{(1/n, 1)\}$.)
+    cover ${(1/n, 1)}$.)
 
 ### The One-Line Reveal (for this page)
 

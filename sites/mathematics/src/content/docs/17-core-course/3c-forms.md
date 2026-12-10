@@ -422,7 +422,7 @@ $$
 
 by Theorem 3.1. So the $d$ of the $\psi$-representation equals the pullback
 of the $d$ of the $\varphi$-representation, which is precisely the
-compatibility condition for the family $\{d(\omega_\varphi)\}$ to be a
+compatibility condition for the family ${d(\omega_\varphi)}$ to be a
 $(k{+}1)$-form field on $M$. *Existence:* on a chart domain, set
 $(d_M\omega)_\varphi := d(\omega_\varphi)$; the computation just shown says
 the pieces agree on overlaps, so they assemble into a globally defined
@@ -464,7 +464,7 @@ dx^n$, a computation included as a self-test.
 
 1. Prove that $dx^I = 0$ as an alternating map whenever $I$ has a repeated
    index. (§1 – two rows of the determinant matrix coincide.)
-2. Prove that the increasing families $\{dx^I\}$ are linearly independent
+2. Prove that the increasing families ${dx^I}$ are linearly independent
    as alternating maps, citing the exact theorem of Level 1B you use. (§1
    – 1B, Theorem 5.4: the exterior power has basis the increasing wedges;
    the $dx^I$ are that basis read through the duality of alternating maps

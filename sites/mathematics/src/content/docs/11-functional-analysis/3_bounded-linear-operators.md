@@ -23,7 +23,7 @@ A linear operator $T : X \to Y$ between normed spaces is **bounded** if there ex
 that $\|Tx\|_Y \leq C\|x\|_X$ for all $x \in X$. The **operator norm** is
 
 $$
-\|T\| = \sup\{\|Tx\|_Y : \|x\|_X \leq 1\} = \sup\{\|Tx\|_Y : \|x\|_X = 1\}
+\|T\| = \sup{\|Tx\|_Y : \|x\|_X \leq 1} = \sup{\|Tx\|_Y : \|x\|_X = 1}
 $$
 
 **Proposition 3.1.** A linear operator is bounded if and only if it is continuous.
@@ -57,7 +57,7 @@ $y \in \ell^\infty$.
 
 **Theorem 3.5.** $(\ell^p)^* \cong \ell^q$ for $1 \leq p < \infty$ where $1/p + 1/q = 1$.
 
-**Theorem 3.6.** $(c_0)^* \cong \ell^1$ where $c_0 = \{(x_n) : x_n \to 0\}$.
+**Theorem 3.6.** $(c_0)^* \cong \ell^1$ where $c_0 = {(x_n) : x_n \to 0}$.
 
 ### 3.4 Annihilators and the Double Dual
 
@@ -271,7 +271,7 @@ $(1, 1, 1, \ldots)$), $J$ is not surjective, so $c_0$ is not reflexive.
 
 **Corollary 3.14 (Bounded Inverse Theorem).** If $T : X \to Y$ is a bijective bounded linear operator between Banach spaces, then $T^{-1}$ is also bounded.
 
-**Theorem 3.15 (Closed Graph Theorem).** A linear operator $T : X \to Y$ between Banach spaces is bounded if and only if its graph $\{(x, Tx) : x \in X\}$ is closed in $X \times Y$.
+**Theorem 3.15 (Closed Graph Theorem).** A linear operator $T : X \to Y$ between Banach spaces is bounded if and only if its graph ${(x, Tx) : x \in X}$ is closed in $X \times Y$.
 
 ### 3.9 Worked Example: Unbounded Operator
 

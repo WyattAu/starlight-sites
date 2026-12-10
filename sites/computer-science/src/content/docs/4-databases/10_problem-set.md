@@ -31,12 +31,12 @@ description: "UNIVERSITY Computing notes: Problem Set. Comprehensive study mater
 
 **Problems 4--7:** Relational Model and Algebra
 
-1. Given relation `R(A, B, C, D, E)` with FDs $F = \\{AB \to C, C \to D, D \to E\\}$: (a) Find all
-   candidate keys. (b) Compute the attribute closure $\\{A, B\\}^+$. (c) Compute $\\{C\\}^+$ and
-   $\\{D\\}^+$.
+1. Given relation `R(A, B, C, D, E)` with FDs $F = {AB \to C, C \to D, D \to E}$: (a) Find all
+   candidate keys. (b) Compute the attribute closure ${A, B}^+$. (c) Compute ${C}^+$ and
+   ${D}^+$.
 
-2. Given `R(A, B, C)` with tuples $\\{(1,2,3), (1,2,4), (1,3,5), (2,2,3), (2,3,4)\\}$ and `S(B, C)`
-   with tuples $\\{(2,3), (3,5)\\}$: (a) Compute $\sigma_{B=2}(R)$. (b) Compute $R \bowtie S$. (c)
+2. Given `R(A, B, C)` with tuples ${(1,2,3), (1,2,4), (1,3,5), (2,2,3), (2,3,4)}$ and `S(B, C)`
+   with tuples ${(2,3), (3,5)}$: (a) Compute $\sigma_{B=2}(R)$. (b) Compute $R \bowtie S$. (c)
    Compute $R \div S$.
 
 3. Express the following query in relational algebra: "Find the names of students who have enrolled in at least two courses taught by the same instructor."
@@ -64,11 +64,11 @@ description: "UNIVERSITY Computing notes: Problem Set. Comprehensive study mater
 
 **Problems 11--14:** Normalisation
 
-1. Given `R(A, B, C, D, E)` with FDs $F = \\{A \to BC, CD \to E, B \to D, E \to A\\}$: (a) Find all
+1. Given `R(A, B, C, D, E)` with FDs $F = {A \to BC, CD \to E, B \to D, E \to A}$: (a) Find all
     candidate keys. (b) Determine the highest normal form of $R$. Justify your answer. (c) If $R$ is
     not in BCNF, decompose it into BCNF relations. Verify each decomposition is lossless.
 
-2. Given `R(A, B, C, D)` with FDs $F = \\{A \to B, B \to C, C \to D, D \to A\\}$: (a) Find all
+2. Given `R(A, B, C, D)` with FDs $F = {A \to B, B \to C, C \to D, D \to A}$: (a) Find all
     candidate keys. (b) Decompose into BCNF. Is the decomposition dependency-preserving? (c) Show
     that $R$ is actually already in BCNF.
 

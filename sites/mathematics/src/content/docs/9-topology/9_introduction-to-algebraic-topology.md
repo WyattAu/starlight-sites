@@ -64,10 +64,10 @@ $H(x, 0) = f(x)$ and $H(x, 1) = g(x)$ for all $x$.
 $f : X \to Y$ and $g : Y \to X$ satisfy $g \circ f \simeq \operatorname{id}_X$ and
 $f \circ g \simeq \operatorname{id}_Y$.
 
-**Example.** $D^2 = \{(x,y) : x^2 + y^2 \leq 1\}$ is homotopy equivalent to a
+**Example.** $D^2 = {(x,y) : x^2 + y^2 \leq 1}$ is homotopy equivalent to a
 point -- it is **contractible**, via $H(x, t) = (1-t)x$.
 
-Homotopy equivalence is much weaker than homeomorphism: $\mathbb{R}^n \simeq \{*\}$
+Homotopy equivalence is much weaker than homeomorphism: $\mathbb{R}^n \simeq {*}$
 but the two are not homeomorphic. It is still an equivalence relation, and
 concordance classes of maps between two fixed spaces are exactly the homotopy
 classes of maps -- which is what makes $\pi_1$ well defined.
@@ -95,7 +95,7 @@ and $n$ is the winding number. Homotopic loops have the same $n$ because a
 homotopy lifts to a homotopy in $\mathbb{R}$, which keeps the endpoint
 difference fixed.
 
-**Example.** $\pi_1(\mathbb{R}^n) = \{e\}$ for all $n \geq 1$, since
+**Example.** $\pi_1(\mathbb{R}^n) = {e}$ for all $n \geq 1$, since
 $\mathbb{R}^n$ is convex: for a loop $\gamma$ use $H(x, t) = \gamma(tx)$, which
 contracts any path to its basepoint.
 
@@ -110,7 +110,7 @@ non-abelian invariant, unlike $H_1$ below.
 ## 9.3 Simply Connected Spaces
 
 **Definition.** A path-connected space $X$ is **simply connected** if
-$\pi_1(X) \cong \{e\}$, that is, if every loop contracts to a point.
+$\pi_1(X) \cong {e}$, that is, if every loop contracts to a point.
 
 **Proposition.** $\mathbb{R}^n$, $S^n$ for $n \geq 2$, and every convex subset of
 $\mathbb{R}^n$ are simply connected.
@@ -163,7 +163,7 @@ set. If $U \cap V$ has two or more components, add generators for those
 components and no relations.
 
 **Worked Example.** Let $X = S^1 \vee S^1$ (the figure eight). Take
-$U = S^1 \vee \{*\}$ and $V = \{*\} \cup S^1$, each a full copy of $S^1$, and
+$U = S^1 \vee {*}$ and $V = {*} \cup S^1$, each a full copy of $S^1$, and
 $U \cap V$ contractible. Then
 
 $$
@@ -437,7 +437,7 @@ of surfaces is indexed by a single integer.
 
 ## Key Relationships
 
-- **Homotopy equivalence is weaker than homeomorphism.** $\mathbb{R}^n \simeq \{*\}$, yet the two are not homeomorphic.
+- **Homotopy equivalence is weaker than homeomorphism.** $\mathbb{R}^n \simeq {*}$, yet the two are not homeomorphic.
 - **$\pi_1$ detects one-dimensional holes only.** $\Sigma_2$ and $S^1 \vee S^1$
   have the same fundamental group $F_2$ but are not homeomorphic, because
   $\Sigma_2$ has a 2-dimensional hole and $H_2(\Sigma_2) = 0$ records its absence.

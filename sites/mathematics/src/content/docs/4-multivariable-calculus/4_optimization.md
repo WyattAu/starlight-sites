@@ -85,7 +85,7 @@ $$
 \nabla f = \lambda_1 \nabla g_1 + \cdots + \lambda_k \nabla g_k
 $$
 
-_Proof (single constraint, geometric justification)._ Let $M = \\{(x,y,z) : g(x,y,z) = 0\\}$ be the
+_Proof (single constraint, geometric justification)._ Let $M = {(x,y,z) : g(x,y,z) = 0}$ be the
 constraint surface. If $f$ has a local extremum on $M$ at $\mathbf{p}$ Then the directional
 derivative $D_{\mathbf{v}} f(\mathbf{p}) = 0$ for every tangent Vector $\mathbf{v}$ to $M$ at
 $\mathbf{p}$. Since $\nabla f(\mathbf{p}) \cdot \mathbf{v} = 0$ for all Such $\mathbf{v}$ The

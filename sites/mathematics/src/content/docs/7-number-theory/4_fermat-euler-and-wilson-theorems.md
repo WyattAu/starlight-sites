@@ -45,7 +45,7 @@ Carmichael numbers satisfy Fermat for *every* base $a$ coprime to $n$; 561 is th
 
 ### 4.2 Euler's Totient Function and Euler's Theorem
 
-**Definition.** $\varphi(n)$ counts the integers in $\{1, \ldots, n\}$ that are coprime to $n$.
+**Definition.** $\varphi(n)$ counts the integers in ${1, \ldots, n}$ that are coprime to $n$.
 
 Key values and formulas:
 
@@ -81,7 +81,7 @@ $$
 (p-1)! \equiv -1 \pmod p \iff p \text{ is prime.}
 $$
 
-*Proof ($\Rightarrow$).* Pair each $k \in \{1, \ldots, p-1\}$ with its inverse modulo $p$. Only 1
+*Proof ($\Rightarrow$).* Pair each $k \in {1, \ldots, p-1}$ with its inverse modulo $p$. Only 1
 and $p-1$ are their own inverses ($k^2 \equiv 1$ means $p \mid (k-1)(k+1)$, so $k \equiv \pm 1$).
 The remaining $p - 3$ elements pair off into inverse pairs with product 1, leaving
 $(p-1)! \equiv 1 \cdot (p-1) \equiv -1$. $\blacksquare$
@@ -104,8 +104,8 @@ $\varphi(13) = 12$ and $500 = 12 \cdot 41 + 8$, so $2^{500} \equiv 2^8 = 256 \eq
 **Problem 2.** Show $30 \mid n^5 - n$ for every integer $n$.
 
 $n^5 - n = n(n^4 - 1)$. Fermat for 2, 3 and 5: $n^5 \equiv n \pmod p$ for $p = 2, 3, 5$ (directly
-or by $n^5 - n = n(n^4-1)$ and $p - 1 \mid 4$ for $p \in \{2,3,5\}$... more precisely
-$p - 1 \in \{1, 2, 4\}$ all divide 4). Since 2, 3, 5 are pairwise coprime, their product 30 divides
+or by $n^5 - n = n(n^4-1)$ and $p - 1 \mid 4$ for $p \in {2,3,5}$... more precisely
+$p - 1 \in {1, 2, 4}$ all divide 4). Since 2, 3, 5 are pairwise coprime, their product 30 divides
 $n^5 - n$.
 
 **Problem 3.** Solve $4^{340} \pmod{341}$ where $341 = 11 \cdot 31$.

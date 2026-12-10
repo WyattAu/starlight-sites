@@ -270,7 +270,7 @@ When a collision is detected:
 ### Binary Exponential Backoff
 
 After the $n$-th collision ($n = 1, 2, 3, \ldots$), the station picks a random integer $r$ uniformly
-from the range $\{0, 1, \ldots, 2^k - 1\}$ where:
+from the range ${0, 1, \ldots, 2^k - 1}$ where:
 
 $$
 K = \min(n, 10)
@@ -291,7 +291,7 @@ Frame. Calculate the backoff range.
 
 $k = \min(4, 10) = 4$
 
-Backoff range: $\{0, 1, 2, \ldots, 2^4 - 1\} = \{0, 1, 2, \ldots, 15\}$
+Backoff range: ${0, 1, 2, \ldots, 2^4 - 1} = {0, 1, 2, \ldots, 15}$
 
 Slot time = 512 bit times = 51.2 microseconds
 
@@ -872,7 +872,7 @@ Retransmission attempt. C) The slot time in microseconds.
 <details>
 <summary>Answer</summary>
 
-A) $k = \min(6, 10) = 6$. Range: $\{0, 1, 2, \ldots, 2^6 - 1\} = \{0, 1, 2, \ldots, 63\}$. That is
+A) $k = \min(6, 10) = 6$. Range: ${0, 1, 2, \ldots, 2^6 - 1} = {0, 1, 2, \ldots, 63}$. That is
 64 possible values.
 
 B) Maximum wait: $63 \times \mathrm{slot time}$.

@@ -720,7 +720,7 @@ $$
 
 (b) $\mathrm{dom}(f^{-1}) = \mathrm{ran}(f)$. Since
 $f(x) = \dfrac{3x - 1}{x + 2} = 3 - \dfrac{7}{x + 2}$ and $\dfrac{7}{x+2}$ takes all non-zero real
-values, $\mathrm{ran}(f) = \mathbb{R} \setminus \{3\}$.
+values, $\mathrm{ran}(f) = \mathbb{R} \setminus {3}$.
 
 $\mathrm{dom}(f^{-1}) = \{x \in \mathbb{R} : x \neq 3\}$.
 

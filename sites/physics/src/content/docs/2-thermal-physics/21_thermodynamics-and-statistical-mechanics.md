@@ -1681,7 +1681,7 @@ This matches the measured solar luminosity to within a few percent, validating b
 
 ### 14.1 Definition
 
-The **Ising model** is a lattice of $N$ spin-1/2 variables $s_i \in \\{+1, -1\\}$ with Hamiltonian:
+The **Ising model** is a lattice of $N$ spin-1/2 variables $s_i \in {+1, -1}$ with Hamiltonian:
 
 $$
 H = -J \sum_{\langle i,j \rangle} s_i s_j - h \sum_i s_i
@@ -2802,7 +2802,7 @@ This is the basis for isotope separation by gaseous diffusion.
 
 ### 15.1 Shannon Entropy
 
-The **Shannon entropy** of a probability distribution $\{p_i\}$:
+The **Shannon entropy** of a probability distribution ${p_i}$:
 
 $$
 S_{\text{Shannon} = -\sum_i p_i\ln p_i}
@@ -2843,7 +2843,7 @@ the gas. The second law is upheld: $dS_{\text{gas} + dS_{\text{demon} \geq 0}}$.
 <details>
 <summary>Worked Example 15.1: Maximum Entropy Distribution</summary>
 
-Find the probability distribution on $\{1, 2, 3, \ldots\}$ that maximises $S = -\sum_n p_n\ln p_n$
+Find the probability distribution on ${1, 2, 3, \ldots}$ that maximises $S = -\sum_n p_n\ln p_n$
 subject to the constraint $\sum_n n\,p_n = \mu$ (fixed mean).
 
 Using Lagrange multipliers:
@@ -3048,7 +3048,7 @@ points.
 
 **RG flow diagram:**
 
-1. Start with a Hamiltonian $H_0$ with coupling constants $\{K_i\}$.
+1. Start with a Hamiltonian $H_0$ with coupling constants ${K_i}$.
 2. Integrate out short-wavelength modes (thin out the lattice).
 3. Rescale lengths: $x' = x/b$ ($b > 1$).
 4. Rescale spins: $\sigma' = b^{(d-2+\eta)/2}\sigma$.

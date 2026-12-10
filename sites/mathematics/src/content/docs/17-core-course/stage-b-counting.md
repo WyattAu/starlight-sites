@@ -168,8 +168,8 @@ herds, and false for which? Find the boundary.
 <div class="wn-spoiler-body">
 
 The inductive step was never proved for $n = 1$. With two horses $A$
-and $B$: removing $A$ leaves $\{B\}$ (colour $C_1$ = B's colour);
-removing $B$ leaves $\{A\}$ (colour $C_2$ = A's colour). The herds do
+and $B$: removing $A$ leaves ${B}$ (colour $C_1$ = B's colour);
+removing $B$ leaves ${A}$ (colour $C_2$ = A's colour). The herds do
 not overlap at all, so "$C_1 = C_2$ because the overlap carries the
 colour" has nothing to stand on. The step is true for every $n \geq
 2$ and false at $n = 1$, and induction needs it for *every* $n$. The

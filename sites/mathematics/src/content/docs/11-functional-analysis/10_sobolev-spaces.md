@@ -206,7 +206,7 @@ $$
 \|u * \rho_\delta - u\|_{L^2} \leq \delta\,\|\nabla u\|_{L^2},
 $$
 
-uniformly for $u$ in a bounded set, while $\{u * \rho_\delta\}$ is bounded and
+uniformly for $u$ in a bounded set, while ${u * \rho_\delta}$ is bounded and
 equi-uniformly-continuous in $L^\infty$ for fixed $\delta$. The Arzelà–Ascoli
 theorem then gives a uniformly convergent subsequence of the mollified family,
 and letting $\delta \to 0$ along a diagonal subsequence extracts an $L^2$-

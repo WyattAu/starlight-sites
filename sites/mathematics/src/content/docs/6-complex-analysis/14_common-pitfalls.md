@@ -102,7 +102,7 @@ on semicircular contours.
 :::
 
 :::caution
-not exist globally on multiply connected domains. For example, $\log r$ is harmonic on $\mathbb{C}\setminus\{0\}$ but has no single-valued harmonic conjugate there.
+not exist globally on multiply connected domains. For example, $\log r$ is harmonic on $\mathbb{C}\setminus{0}$ but has no single-valued harmonic conjugate there.
 :::
 
 :::caution
@@ -150,7 +150,7 @@ singularity (which is actually removable).
 
 :::caution
 an antiderivative, but this does **not** mean the integral along any closed contour is zero.
-The antiderivative must be single-valued. For $1/z$ on $\mathbb{C}\setminus\{0\}$, the
+The antiderivative must be single-valued. For $1/z$ on $\mathbb{C}\setminus{0}$, the
 "antiderivative" $\log z$ is multi-valued, so $\oint dz/z = 2\pi i$ despite $1/z$ being
 analytic on the punctured plane.
 :::

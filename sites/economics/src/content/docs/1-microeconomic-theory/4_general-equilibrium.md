@@ -35,7 +35,7 @@ $\omega_i \gg 0$. Aggregate endowment $\bar{\omega} = \sum_i \omega_i \gg 0$.
 **Definition.** A **competitive equilibrium** is $(p^*, (x_i^*))$ with $p^* \geq 0$,
 $p^* \neq 0$, such that:
 
-1. Each $x_i^*$ maximises $u_i$ on $\{x : p^* \cdot x \leq p^* \cdot \omega_i\}$ (utility
+1. Each $x_i^*$ maximises $u_i$ on ${x : p^* \cdot x \leq p^* \cdot \omega_i}$ (utility
    maximisation on the budget).
 2. Markets clear: $\sum_i x_i^* = \bar{\omega}$.
 
@@ -70,7 +70,7 @@ and why one price can be normalised to 1 throughout.
 **Theorem 4.1 (Arrow--Debreu, 1954).** Under the hypotheses above (continuous, locally
 nonsatiated, convex preferences; $\bar{\omega} \gg 0$), a competitive equilibrium exists.
 
-**Proof.** Normalise $p$ to live in the unit simplex $\Delta = \{p \geq 0 : \sum p_i = 1\}$ -
+**Proof.** Normalise $p$ to live in the unit simplex $\Delta = {p \geq 0 : \sum p_i = 1}$ -
 compact and convex, the same arena as the [Nash proof](/4-game-theory/1_nash-equilibrium/).
 Define the **excess-demand correspondence**:
 

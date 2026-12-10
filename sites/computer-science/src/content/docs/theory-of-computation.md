@@ -38,7 +38,7 @@ Design of algorithms, programming languages, compilers, and hardware.
 
 ### 1.2 Alphabets, Strings, and Languages
 
-An **alphabet** $\Sigma$ is a finite, non-empty set of symbols (e.g., $\Sigma = \{0, 1\}$).
+An **alphabet** $\Sigma$ is a finite, non-empty set of symbols (e.g., $\Sigma = {0, 1}$).
 
 A **string** (or word) over $\Sigma$ is a finite sequence of symbols from $\Sigma$. The empty string
 is denoted $\varepsilon$.
@@ -52,14 +52,14 @@ is denoted $\varepsilon$.
 - $\Sigma^n$: Strings of length $n$ over $\Sigma$.
 
 A **language** $L$ over $\Sigma$ is any subset of $\Sigma^*$. The empty language is $\emptyset$
-(distinct from $\{\varepsilon\}$ Which contains one string).
+(distinct from ${\varepsilon}$ Which contains one string).
 
 **Operations on languages:**
 
 - Union: $L_1 \cup L_2 = \{w : w \in L_1 \mathrm{ or}  w \in L_2\}$.
 - Intersection: $L_1 \cap L_2 = \{w : w \in L_1 \mathrm{ and}  w \in L_2\}$.
-- Concatenation: $L_1 \cdot L_2 = \{w_1 w_2 : w_1 \in L_1, w_2 \in L_2\}$.
-- Kleene star: $L^* = \{\varepsilon\} \cup L \cup L^2 \cup \cdots$.
+- Concatenation: $L_1 \cdot L_2 = {w_1 w_2 : w_1 \in L_1, w_2 \in L_2}$.
+- Kleene star: $L^* = {\varepsilon} \cup L \cup L^2 \cup \cdots$.
 - Complement: $\overline{L} = \Sigma^* \setminus L$.
 
 ### 1.3 Examples of Formal Languages
@@ -70,23 +70,23 @@ complexity class.
 **Finite languages** (always regular):
 
 - $L_1 = \{\mathrm{true}, \mathrm{false}\}$, the set of Boolean literals.
-- $L_2 = \{w \in \{0,1\}^* : |w| \leq 3\}$, all binary strings of length at most 3.
+- $L_2 = {w \in {0,1}^* : |w| \leq 3}$, all binary strings of length at most 3.
 
 **Regular languages** (decidable by finite automata):
 
-- $L_3 = \{w \in \{0,1\}^* : w \mathrm{ contains} the substring  101\}$.
-- $L_4 = \{w \in \{0,1\}^* : w \mathrm{ has} an even number of  1\mathrm{s}\}$.
-- $L_5 = \{w \in \{0,1\}^* : w \mathrm{ interpreted} in binary is divisible by  3\}$.
+- $L_3 = {w \in {0,1}^* : w \mathrm{ contains} the substring  101}$.
+- $L_4 = {w \in {0,1}^* : w \mathrm{ has} an even number of  1\mathrm{s}}$.
+- $L_5 = {w \in {0,1}^* : w \mathrm{ interpreted} in binary is divisible by  3}$.
 
 **Context-free but not regular:**
 
-- $L_6 = \{a^n b^n : n \geq 0\}$, matching counts of two symbols.
-- $L_7 = \{w w^R : w \in \{0,1\}^*\}$, even-length palindromes.
-- $L_8 = \{w \in \{a,b,c\}^* : n_a(w) = n_b(w)\}$, equal numbers of `a`s and `b`s.
+- $L_6 = {a^n b^n : n \geq 0}$, matching counts of two symbols.
+- $L_7 = {w w^R : w \in {0,1}^*}$, even-length palindromes.
+- $L_8 = {w \in {a,b,c}^* : n_a(w) = n_b(w)}$, equal numbers of `a`s and `b`s.
 
 **Decidable but not context-free:**
 
-- $L_9 = \{a^n b^n c^n : n \geq 0\}$.
+- $L_9 = {a^n b^n c^n : n \geq 0}$.
 - $L_{10} = \{\langle G \rangle : G \mathrm{ is} a connected undirected graph\}$.
 
 **Undecidable (Turing-recognisable):**
@@ -145,10 +145,10 @@ A **deterministic finite automaton (DFA)** is a 5-tuple $M = (Q, \Sigma, \delta,
 $M$ accepts a string $w = w_1 w_2 \cdots w_n$ if the sequence of states
 $q_0, \delta(q_0, w_1), \delta(\delta(q_0, w_1), w_2), \ldots$ ends in a state in $F$.
 
-**Example.** DFA for strings over $\{0, 1\}$ containing the substring `01`:
+**Example.** DFA for strings over ${0, 1}$ containing the substring `01`:
 
 $$
-M = (\{q_0, q_1, q_2\}, \{0, 1\}, \delta, q_0, \{q_2\})
+M = ({q_0, q_1, q_2}, {0, 1}, \delta, q_0, {q_2})
 $$
 
 <div class="table-wrap">
@@ -163,14 +163,14 @@ $$
 
 A **nondeterministic finite automaton (NFA)** allows multiple transitions from a state on the same
 Symbol, and $\varepsilon$-transitions (transitions without consuming input). Formally,
-$\delta : Q \times (\Sigma \cup \{\varepsilon\}) \to \mathcal{P}(Q)$.
+$\delta : Q \times (\Sigma \cup {\varepsilon}) \to \mathcal{P}(Q)$.
 
 $M$ accepts $w$ if there exists some path of transitions consuming $w$ that ends in a state in $F$.
 
 <details>
 <summary>Worked Example: DFA for binary numbers divisible by 3</summary>
 
-Design a DFA over $\Sigma = \{0, 1\}$ that accepts exactly those strings (interpreted as binary
+Design a DFA over $\Sigma = {0, 1}$ that accepts exactly those strings (interpreted as binary
 Numbers, most significant bit first) that are divisible by 3.
 
 We track the value of the number read so far, modulo 3. After reading prefix $x$ Let $r = x \bmod 3$.
@@ -180,7 +180,7 @@ States: $q_0$ (remainder 0), $q_1$ (remainder 1), $q_2$ (remainder 2). Start sta
 prefix has value 0). Accept state: $q_0$.
 
 $$
-M = (\{q_0, q_1, q_2\}, \{0, 1\}, \delta, q_0, \{q_0\})
+M = ({q_0, q_1, q_2}, {0, 1}, \delta, q_0, {q_0})
 $$
 
 <div class="table-wrap">
@@ -203,7 +203,7 @@ $q_{\mathrm{val}(xb) \bmod 3}$. $\blacksquare$
 <details>
 <summary>Worked Example: NFA for strings ending in `01`</summary>
 
-Construct an NFA over $\{0, 1\}$ that accepts strings ending in the substring `01`.
+Construct an NFA over ${0, 1}$ that accepts strings ending in the substring `01`.
 
 States: $q_0$ (start), $q_1$ (have seen a `0`), $q_2$ (accept, have seen `01`).
 
@@ -211,13 +211,13 @@ States: $q_0$ (start), $q_1$ (have seen a `0`), $q_2$ (accept, have seen `01`).
 
 | State | $\delta(\cdot, 0)$ | $\delta(\cdot, 1)$ |
 | ----- | ------------------ | ------------------ |
-| $q_0$ | $\{q_0, q_1\}$     | $\{q_0\}$          |
-| $q_1$ | $\emptyset$        | $\{q_2\}$          |
-| $q_2$ | $\{q_1\}$          | $\emptyset$        |
+| $q_0$ | ${q_0, q_1}$     | ${q_0}$          |
+| $q_1$ | $\emptyset$        | ${q_2}$          |
+| $q_2$ | ${q_1}$          | $\emptyset$        |
 
 </div>
 
-Accept: $\{q_2\}$. The NFA is nondeterministic because from $q_0$ on input `0`. It can either stay In
+Accept: ${q_2}$. The NFA is nondeterministic because from $q_0$ on input `0`. It can either stay In
 $q_0$ or move to $q_1$.
 
 </details>
@@ -230,10 +230,10 @@ _Proof (subset construction)._ Given NFA $N = (Q, \Sigma, \delta, q_0, F)$ Const
 $D = (Q', \Sigma, \delta', q_0', F')$ where:
 
 - $Q' = \mathcal{P}(Q)$ (each state of $D$ is a subset of states of $N$).
-- $q_0' = \varepsilon\mathrm{-closure(\{q_0\})}$.
+- $q_0' = \varepsilon\mathrm{-closure({q_0})}$.
 - $\delta'(S, a) = \varepsilon\mathrm{-closure(\bigcup_{q \in S} \delta(q, a))}$ for $S \subseteq Q$
   $a \in \Sigma$.
-- $F' = \{S \subseteq Q : S \cap F \neq \emptyset\}$.
+- $F' = {S \subseteq Q : S \cap F \neq \emptyset}$.
 
 Every string accepted by $N$ has some path through $N$'s states. The subset construction tracks
 **all** Possible states $N$ could be in after reading each symbol. $D$ accepts exactly when at least
@@ -247,21 +247,21 @@ of Regular languages.
 
 Convert the NFA from the "strings ending in `01`" example to a DFA via the subset construction.
 
-NFA states: $\{q_0, q_1, q_2\}$, $\Sigma = \{0, 1\}$, $F = \{q_2\}$ No $\varepsilon$-transitions.
+NFA states: ${q_0, q_1, q_2}$, $\Sigma = {0, 1}$, $F = {q_2}$ No $\varepsilon$-transitions.
 
-Start state: $\{q_0\}$.
+Start state: ${q_0}$.
 
 <div class="table-wrap">
 
 | DFA State      | $\delta'(\cdot, 0)$ | $\delta'(\cdot, 1)$ | Accept? |
 | -------------- | ------------------- | ------------------- | ------- |
-| $\{q_0\}$      | $\{q_0, q_1\}$      | $\{q_0\}$           | No      |
-| $\{q_0, q_1\}$ | $\{q_0, q_1\}$      | $\{q_0, q_2\}$      | No      |
-| $\{q_0, q_2\}$ | $\{q_0, q_1\}$      | $\{q_0\}$           | Yes     |
+| ${q_0}$      | ${q_0, q_1}$      | ${q_0}$           | No      |
+| ${q_0, q_1}$ | ${q_0, q_1}$      | ${q_0, q_2}$      | No      |
+| ${q_0, q_2}$ | ${q_0, q_1}$      | ${q_0}$           | Yes     |
 
 </div>
 
-The DFA has 3 reachable states. $\{q_1\}$, $\{q_2\}$ And $\{q_1, q_2\}$ are unreachable.
+The DFA has 3 reachable states. ${q_1}$, ${q_2}$ And ${q_1, q_2}$ are unreachable.
 
 </details>
 
@@ -279,7 +279,7 @@ The DFA has 3 reachable states. $\{q_1\}$, $\{q_2\}$ And $\{q_1, q_2\}$ are unre
 
 - $(0 \cup 1)^* 00 (0 \cup 1)^*$: strings containing `00`.
 - $1^* 01^* 01^*$: strings with exactly two `0`s.
-- $(0 \cup 1)^*$: all strings over $\{0, 1\}$.
+- $(0 \cup 1)^*$: all strings over ${0, 1}$.
 - $\emptyset$: the empty language.
 
 **Regex identities.** The following algebraic laws hold for regular expressions and can be used To
@@ -342,9 +342,9 @@ _Proof._ By structural induction on $R$.
 - $R = \emptyset$: $N_R$ has a start state and an accept state with no transitions.
   $L(N_R) = \emptyset = L(\emptyset)$.
 - $R = \varepsilon$: $N_R$ has a start state, an accept state, and an $\varepsilon$-transition
-  between them. $L(N_R) = \{\varepsilon\} = L(\varepsilon)$.
+  between them. $L(N_R) = {\varepsilon} = L(\varepsilon)$.
 - $R = a$ for $a \in \Sigma$: $N_R$ has a start state, an accept state, and a transition on $a$.
-  $L(N_R) = \{a\} = L(a)$.
+  $L(N_R) = {a} = L(a)$.
 
 - **Inductive cases:**
 - $R = R_1 \cup R_2$: By IH, $L(N_{R_1}) = L(R_1)$ and $L(N_{R_2}) = L(R_2)$. Thompson adds a new
@@ -393,7 +393,7 @@ classes contained in $L$. This DFA is Well-defined because $\equiv_L$ is a right
 $x \equiv_L y$ Then $xa \equiv_L ya$ for all $a \in \Sigma$. $\blacksquare$
 
 <details>
-<summary>Worked Example: Myhill-Nerode classes for $L = \{0^n 1^n : n \geq 0\}$</summary>
+<summary>Worked Example: Myhill-Nerode classes for $L = {0^n 1^n : n \geq 0}$</summary>
 
 We show $L$ is not regular by exhibiting infinitely many pairwise distinguishable strings.
 
@@ -448,30 +448,30 @@ repeated Or removed ($xy^iz$) without affecting acceptance. $\blacksquare$
 $p$ Be the pumping length, and exhibit a string $w \in L$ with $|w| \geq p$ such that **every**
 Decomposition $w = xyz$ satisfying (1) and (2) has some $i$ with $xy^iz \notin L$.
 
-**Example.** $L = \{0^n 1^n : n \geq 0\}$ is not regular.
+**Example.** $L = {0^n 1^n : n \geq 0}$ is not regular.
 
 _Proof._ Assume $L$ is regular with pumping length $p$. Let $w = 0^p 1^p \in L$. By (2),
 $|xy| \leq p$ So $y$ consists only of `0`s. Let $|y| = k \gt 0$. Then $xy^0 z = 0^{p-k} 1^p \notin L$
 (since $p - k \neq p$). Contradiction. $\blacksquare$
 
-**Example.** $L = \{ww : w \in \{0,1\}^*\}$ is not regular.
+**Example.** $L = {ww : w \in {0,1}^*}$ is not regular.
 
 _Proof._ Assume pumping length $p$. Let $w = 0^p 1 0^p 1 \in L$. Since $|xy| \leq p$, $y = 0^k$ for
 some $k \gt 0$. Then $xy^0 z = 0^{p-k} 1 0^p 1 \notin L$ (the two halves have different lengths).
 $\blacksquare$
 
-**Example.** $L = \{0^n 1^m : n \neq m\}$ is not regular.
+**Example.** $L = {0^n 1^m : n \neq m}$ is not regular.
 
 _Proof._ Assume $L$ is regular with pumping length $p$. Since regular languages are closed under
-Complement, $\overline{L} = \{0^n 1^m : n = m\} \cup \{w : w \notin 0^* 1^*\}$ would also be
-regular. Then $\overline{L} \cap 0^* 1^* = \{0^n 1^n : n \geq 0\}$ would be regular (since $0^* 1^*$
-is regular And regular languages are closed under intersection). But $\{0^n 1^n : n \geq 0\}$ is not
+Complement, $\overline{L} = {0^n 1^m : n = m} \cup {w : w \notin 0^* 1^*}$ would also be
+regular. Then $\overline{L} \cap 0^* 1^* = {0^n 1^n : n \geq 0}$ would be regular (since $0^* 1^*$
+is regular And regular languages are closed under intersection). But ${0^n 1^n : n \geq 0}$ is not
 regular, Contradiction. $\blacksquare$
 
 <details>
-<summary>Worked Example: Proving $\{w : n_0(w) = n_1(w)\}$ is not regular</summary>
+<summary>Worked Example: Proving ${w : n_0(w) = n_1(w)}$ is not regular</summary>
 
-Let $L = \{w \in \{0,1\}^* : n_0(w) = n_1(w)\}$.
+Let $L = {w \in {0,1}^* : n_0(w) = n_1(w)}$.
 
 _Proof._ Assume $L$ is regular with pumping length $p$. Let $w = 0^p 1^p \in L$. By (2),
 $|xy| \leq p$ So $y = 0^k$ for some $k \geq 1$. Then $xy^0z = 0^{p-k}1^p$ Which has $p - k$ zeros and
@@ -542,7 +542,7 @@ A **context-free grammar (CFG)** is a 4-tuple $G = (V, \Sigma, R, S)$ where:
 
 A production $A \to \alpha$ means variable $A$ can be replaced by string $\alpha$.
 
-**Example.** CFG for $L = \{a^n b^n : n \geq 0\}$:
+**Example.** CFG for $L = {a^n b^n : n \geq 0}$:
 
 $$
 S \to aSb \mid \varepsilon
@@ -554,13 +554,13 @@ $$
 S \to (S) \mid SS \mid \varepsilon
 $$
 
-**Example.** CFG for $\{w \in \{0,1\}^* : w = w^R\}$ (palindromes):
+**Example.** CFG for ${w \in {0,1}^* : w = w^R}$ (palindromes):
 
 $$
 S \to 0S0 \mid 1S1 \mid 0 \mid 1 \mid \varepsilon
 $$
 
-**Example.** CFG for $L = \{a^i b^j c^k : i = j + k\}$:
+**Example.** CFG for $L = {a^i b^j c^k : i = j + k}$:
 
 $$
 S \to aSb \mid T, \quad T \to aTc \mid \varepsilon
@@ -579,7 +579,7 @@ $$
 The first two rules add a matched pair (in either order); the third concatenates two balanced
 Strings; the fourth handles the empty string.
 
-**Example.** CFG for the language of all strings over $\{a, b\}$ that are **not** palindromes:
+**Example.** CFG for the language of all strings over ${a, b}$ that are **not** palindromes:
 
 $$
 S \to aAb \mid bAa \mid aSa \mid bSb \mid a \mid b, \quad A \to aAa \mid aAb \mid bAa \mid bAb \mid a \mid b
@@ -720,7 +720,7 @@ A **pushdown automaton (PDA)** is a 6-tuple $M = (Q, \Sigma, \Gamma, \delta, q_0
 - $Q$ is a finite set of states.
 - $\Sigma$ is the input alphabet.
 - $\Gamma$ is the stack alphabet.
-- $\delta : Q \times (\Sigma \cup \{\varepsilon\}) \times (\Gamma \cup \{\varepsilon\}) \to \mathcal{P}(Q \times (\Gamma \cup \{\varepsilon\}))$
+- $\delta : Q \times (\Sigma \cup {\varepsilon}) \times (\Gamma \cup {\varepsilon}) \to \mathcal{P}(Q \times (\Gamma \cup {\varepsilon}))$
   is the transition function.
 - $q_0 \in Q$ is the start state.
 - $F \subseteq Q$ is the set of accepting states.
@@ -728,7 +728,7 @@ A **pushdown automaton (PDA)** is a 6-tuple $M = (Q, \Sigma, \Gamma, \delta, q_0
 A PDA can read input, push symbols onto the stack, pop symbols from the stack, and make
 $\varepsilon$-moves (without consuming input or changing the stack).
 
-**Example.** PDA for $L = \{a^n b^n : n \geq 0\}$:
+**Example.** PDA for $L = {a^n b^n : n \geq 0}$:
 
 1. Push a marker $\text{\$}$ onto the stack.
 2. For each `a`Push `X` onto the stack.
@@ -738,9 +738,9 @@ $\varepsilon$-moves (without consuming input or changing the stack).
 Formally: states $q_0$ (start), $q_1$ (pushing), $q_2$ (popping), $q_3$ (accept).
 
 <details>
-<summary>Worked Example: PDA for palindromes $\{ww^R : w \in \{0,1\}^*\}$</summary>
+<summary>Worked Example: PDA for palindromes ${ww^R : w \in {0,1}^*}$</summary>
 
-Design a PDA for $L = \{ww^R : w \in \{0,1\}^*\}$.
+Design a PDA for $L = {ww^R : w \in {0,1}^*}$.
 
 **Idea:** Push the first half of the input onto the stack. Nondeterministically guess when the
 Middle is reached, then pop and compare with the remaining input.
@@ -760,7 +760,7 @@ Middle is reached, then pop and compare with the remaining input.
 - $(q_1, \varepsilon, \varepsilon) \to (q_2, \varepsilon)$, accept if stack empty and input
   consumed.
 
-**Accept:** $\{q_2\}$.
+**Accept:** ${q_2}$.
 
 _Correctness._ If $w = uu^R$ The PDA pushes $u$ Guesses the midpoint, then pops and matches $u^R$. If
 $w \neq uu^R$ No sequence of guesses leads to acceptance. $\blacksquare$
@@ -785,7 +785,7 @@ productions simulate the PDA's transitions. $\blacksquare$
 a PDA $M$ with $L(M) = L(G)$.
 
 _Proof._ Construct
-$M = (\{q_0, q_1, q_2\}, \Sigma, V \cup \Sigma \cup \{\$\}, \delta, q_0, \{q_2\})$:
+$M = ({q_0, q_1, q_2}, \Sigma, V \cup \Sigma \cup {\$\}, \delta, q_0, \{q_2\})$:
 
 1. $(q_0, \varepsilon, \varepsilon) \to (q_1, S\$)$. Push the start variable and bottom marker.
 2. For each $A \to \alpha \in R$: $(q_1, \varepsilon, A) \to (q_1, \alpha)$. Replace a variable
@@ -811,7 +811,7 @@ of length at most $2^{h-1}$. Set $p = 2^k$. For $|w| \geq p$ The parse tree has 
 some path repeats a variable. The substring generated between the two occurrences can be pumped.
 $\blacksquare$
 
-**Example.** $L = \{a^n b^n c^n : n \geq 0\}$ is not context-free.
+**Example.** $L = {a^n b^n c^n : n \geq 0}$ is not context-free.
 
 _Proof._ Assume pumping length $p$. Let $w = a^p b^p c^p$. Since $|vxy| \leq p$ The substring $vxy$
 cannot span all three letter types. Case analysis:
@@ -823,7 +823,7 @@ cannot span all three letter types. Case analysis:
 
 In all cases, $uv^2xy^2z \notin L$. $\blacksquare$
 
-**Example.** $L = \{a^i b^j c^k : i \lt j \lt k\}$ is not context-free.
+**Example.** $L = {a^i b^j c^k : i \lt j \lt k}$ is not context-free.
 
 _Proof._ Assume pumping length $p$. Let $w = a^p b^{p+1} c^{p+2}$. Since $|vxy| \leq p$:
 
@@ -837,7 +837,7 @@ _Proof._ Assume pumping length $p$. Let $w = a^p b^{p+1} c^{p+2}$. Since $|vxy| 
 In all cases, $uv^2xy^2z \notin L$. $\blacksquare$
 
 <details>
-<summary>Worked Example: $\{a^n b^n a^n : n \geq 0\}$ is not context-free</summary>
+<summary>Worked Example: ${a^n b^n a^n : n \geq 0}$ is not context-free</summary>
 
 _Proof._ Assume pumping length $p$. Let $w = a^p b^p a^p$. Since $|vxy| \leq p$ The substring $vxy$
 cannot span all three blocks. Case analysis:
@@ -868,7 +868,7 @@ variables that can derive the substring $w_i w_{i+1} \cdots w_j$.
 1. **Base case** ($j = 1$): $T[i, i] = \{A : A \to w_i \mathrm{ is a rule in  G\}$.
 2. **Recursive case** ($j \gt 1$): For each split $k$ with $i \leq k \lt j$:
    $$
-   T[i, j] \mathrel{{:}{=}} T[i, j] \cup \{A : A \to BC \in R, B \in T[i, k], C \in T[k+1, j]\}
+   T[i, j] \mathrel{{:}{=}} T[i, j] \cup {A : A \to BC \in R, B \in T[i, k], C \in T[k+1, j]}
    $$
 3. **Answer:** $w \in L(G)$ iff $S \in T[1, n]$.
 
@@ -890,15 +890,15 @@ String: $w = ba$.
 
 **Length 1:**
 
-- $T[1,1]$: $w_1 = b$ So $T[1,1] = \{B\}$ (since $B \to b$).
-- $T[2,2]$: $w_2 = a$ So $T[2,2] = \{A, C\}$ (since $A \to a$ and $C \to a$).
+- $T[1,1]$: $w_1 = b$ So $T[1,1] = {B}$ (since $B \to b$).
+- $T[2,2]$: $w_2 = a$ So $T[2,2] = {A, C}$ (since $A \to a$ and $C \to a$).
 
 **Length 2:**
 
 - $T[1,2]$: split at $k = 1$. Check all pairs $(X \in T[1,1], Y \in T[2,2])$:
 - $X = B, Y = A$: $S \to BA$? No. $B \to BA$? No. $A \to BA$? No. $C \to BA$? No.
 - $X = B, Y = C$: $S \to BC$? Yes, add $S$.
-- $X = B, Y = A$: already checked. So $T[1,2] = \{S\}$.
+- $X = B, Y = A$: already checked. So $T[1,2] = {S}$.
 
 Since $S \in T[1,2]$ The string $ba$ is **in** $L(G)$. The parse tree is $S \to BC$ Where $B \to b$
 and $C \to a$.
@@ -916,7 +916,7 @@ Q_{\mathrm{reject})}}$ where:
 - $Q$ is a finite set of states.
 - $\Sigma$ is the input alphabet (does not contain the blank symbol $\sqcup$).
 - $\Gamma$ is the tape alphabet, $\sqcup \in \Gamma$, $\Sigma \subseteq \Gamma$.
-- $\delta : Q \times \Gamma \to Q \times \Gamma \times \{L, R\}$ is the transition function.
+- $\delta : Q \times \Gamma \to Q \times \Gamma \times {L, R}$ is the transition function.
 - $q_0 \in Q$ is the start state.
 - $q_{\mathrm{accept} \in Q}$ is the accept state.
 - $q_{\mathrm{reject} \in Q}$ is the reject state ($q_{\mathrm{accept} \neq q_{\mathrm{reject}}}$).
@@ -945,7 +945,7 @@ Delimiters). Simulating one step of the multitape TM requires scanning the singl
 $k$ heads and update them, costing $O(k \cdot n)$ steps per simulated step. $\blacksquare$
 
 **Nondeterministic TMs.**
-$\delta : Q \times \Gamma \to \mathcal{P}(Q \times \Gamma \times \{L, R\})$. The TM accepts if
+$\delta : Q \times \Gamma \to \mathcal{P}(Q \times \Gamma \times {L, R})$. The TM accepts if
 **some** computation path accepts.
 
 **Theorem 4.2.** Every nondeterministic TM has an equivalent deterministic TM.
@@ -1002,13 +1002,13 @@ Specific problems but remain within the Turing-computable class.
 ### 4.4 TM Construction Examples
 
 <details>
-<summary>Worked Example: TM for $L = \{0^n 1^n : n \geq 0\}$</summary>
+<summary>Worked Example: TM for $L = {0^n 1^n : n \geq 0}$</summary>
 
-Design a single-tape TM that decides $L = \{0^n 1^n : n \geq 0\}$.
+Design a single-tape TM that decides $L = {0^n 1^n : n \geq 0}$.
 
 **Idea:** Repeatedly cross off one `0` and one `1`. If all symbols are crossed off, accept.
 
-$M = (Q, \{0, 1\}, \{0, 1, \mathrm{x, \sqcup\}, \delta, q_0, q_{\mathrm{accept}, q_{\mathrm{reject})}}}$.
+$M = (Q, {0, 1}, {0, 1, \mathrm{x, \sqcup}, \delta, q_0, q_{\mathrm{accept}, q_{\mathrm{reject})}}}$.
 
 **Key transitions:**
 
@@ -1069,9 +1069,9 @@ correctly simulates $M$. $\blacksquare$
 $O(t(n) \cdot |M|)$ Where $|M|$ is the size of $M$'s description.
 
 <details>
-<summary>Worked Example: TM for $L = \{w\#w^R : w \in \{0,1\}^*\}$</summary>
+<summary>Worked Example: TM for $L = {w\#w^R : w \in {0,1}^*}$</summary>
 
-Design a TM that decides $L = \{w\#w^R : w \in \{0,1\}^*\}$.
+Design a TM that decides $L = {w\#w^R : w \in {0,1}^*}$.
 
 **Idea:** Repeatedly check the first and last non-$\#$ symbols, then cross them off. When only $\#$
 remains, accept.
@@ -1121,7 +1121,7 @@ $\blacksquare$
 
 - $A_{\mathrm{REX}} = \{\langle R, w \rangle : R \mathrm{ is a regex and  w \in L(R)\}}$, convert $R$
   to a DFA, then decide $A_{\mathrm{DFA}}$.
-- $E_{\mathrm{CFG}} = \{\langle G \rangle : L(G) = \emptyset\}$, test all derivations up to length
+- $E_{\mathrm{CFG}} = {\langle G \rangle : L(G) = \emptyset}$, test all derivations up to length
   $2^{|V|}$.
 - $\mathrm{INF_{\mathrm{CFL}}} = \{\langle G \rangle : L(G) \mathrm{ is infinite\}}$, check if any
   variable has a self-embedding derivation.
@@ -1176,9 +1176,9 @@ Computable, $A$ is decidable. $\blacksquare$
 | Language                       | Description                         | Reduction from   |
 | ------------------------------ | ----------------------------------- | ---------------- |
 | $\mathrm{HALT_{\mathrm{TM}}}$    | $\{M, w : M \mathrm{ halts on  w\}}$ | $A_{\mathrm{TM}}$ |
-| $E_{\mathrm{TM}}$               | $\{M : L(M) = \emptyset\}$          | $A_{\mathrm{TM}}$ |
+| $E_{\mathrm{TM}}$               | ${M : L(M) = \emptyset}$          | $A_{\mathrm{TM}}$ |
 | $\mathrm{REGULAR_{\mathrm{TM}}}$ | $\{M : L(M) \mathrm{ is regular\}}$  | $A_{\mathrm{TM}}$ |
-| $\mathrm{EQ_{\mathrm{TM}}}$      | $\{M_1, M_2 : L(M_1) = L(M_2)\}$    | $E_{\mathrm{TM}}$ |
+| $\mathrm{EQ_{\mathrm{TM}}}$      | ${M_1, M_2 : L(M_1) = L(M_2)}$    | $E_{\mathrm{TM}}$ |
 
 </div>
 
@@ -1567,7 +1567,7 @@ choose $k$ vertices (the cover), verification gadgets that check every edge is c
 Connecting gadgets that string the selections together into a single cycle. The construction is
 Polynomial. $\blacksquare$
 
-**Subset Sum.** Given integers $S = \{s_1, \ldots, s_n\}$ and target $T$ Is there a subset summing To
+**Subset Sum.** Given integers $S = {s_1, \ldots, s_n}$ and target $T$ Is there a subset summing To
 $T$?
 
 **Theorem 6.5d.** 3-SAT $\leq_p$ Subset Sum.
@@ -1584,7 +1584,7 @@ is `1` iff $x_i$ (resp. $\bar{x}_i$) appears in $C_j$. The target $T$ has `1` in
 Choosing $v_i$ or $\bar{v}_i$ contributes to satisfying the clauses that contain That literal.
 $\blacksquare$
 
-**Partition.** Given integers $S = \{s_1, \ldots, s_n\}$ Can $S$ be partitioned into two subsets of
+**Partition.** Given integers $S = {s_1, \ldots, s_n}$ Can $S$ be partitioned into two subsets of
 Equal sum?
 
 **Reduction chain:**
@@ -1662,7 +1662,7 @@ Reduces to it. Key PSPACE-complete problems:
 
 - **TQBF (True Quantified Boolean Formula):** Given a fully quantified Boolean formula
   $\phi = Q_1 x_1 Q_2 x_2 \cdots Q_n x_n \, \psi(x_1, \ldots, x_n)$ where
-  $Q_i \in \{\forall, \exists\}$ and $\psi$ is a CNF formula, is $\phi$ true?
+  $Q_i \in {\forall, \exists}$ and $\psi$ is a CNF formula, is $\phi$ true?
 
 **Theorem 6.9.** TQBF is PSPACE-complete.
 
@@ -1707,7 +1707,7 @@ Quantifiers.
 Computable relations $R$ and polynomials $p$ such that:
 
 $$
-L = \{x : \exists y_1 \forall y_2 \exists y_3 \cdots Q_k y_k \, R(x, y_1, \ldots, y_k)\}
+L = {x : \exists y_1 \forall y_2 \exists y_3 \cdots Q_k y_k \, R(x, y_1, \ldots, y_k)}
 $$
 
 Where each $|y_i| \leq p(|x|)$ and the quantifiers alternate, starting with $\exists$.
@@ -1819,7 +1819,7 @@ undecidable).
 
 ### 7.1 Regular Languages
 
-**Problem 1.** Construct a DFA over $\Sigma = \{0, 1\}$ that accepts exactly those strings whose
+**Problem 1.** Construct a DFA over $\Sigma = {0, 1}$ that accepts exactly those strings whose
 Length is a multiple of 3. Prove your DFA is correct.
 
 **Problem 2.** Let
@@ -1835,16 +1835,16 @@ regular.
 
 ### 7.2 Context-Free Languages
 
-**Problem 5.** Give a CFG for $L = \{a^i b^j c^k : i + j = k\}$. Prove your grammar generates
+**Problem 5.** Give a CFG for $L = {a^i b^j c^k : i + j = k}$. Prove your grammar generates
 Exactly this language.
 
 **Problem 6.** Convert the following grammar to CNF: $S \to aSbS \mid \varepsilon$. Show all steps
 of the conversion.
 
-**Problem 7.** Use the CFL pumping lemma to prove that $L = \{a^i b^j a^i b^j : i, j \geq 1\}$ is
+**Problem 7.** Use the CFL pumping lemma to prove that $L = {a^i b^j a^i b^j : i, j \geq 1}$ is
 not context-free.
 
-**Problem 8.** Construct a PDA for $L = \{a^n b^m : n \leq 2m\}$. Give the formal definition Of the
+**Problem 8.** Construct a PDA for $L = {a^n b^m : n \leq 2m}$. Give the formal definition Of the
 PDA and explain why it is correct.
 
 ### 7.3 Turing Machines and Decidability
@@ -1853,7 +1853,7 @@ PDA and explain why it is correct.
 algorithm and prove it always halts.
 
 **Problem 10.** Prove that the language
-$L = \{\langle M_1, M_2 \rangle : L(M_1) \cap L(M_2) \neq \emptyset\}$ is undecidable.
+$L = {\langle M_1, M_2 \rangle : L(M_1) \cap L(M_2) \neq \emptyset}$ is undecidable.
 
 **Problem 11.** Use Rice's theorem to prove that
 $L = \{\langle M \rangle : L(M) \mathrm{ contains} at least two strings\}$ is undecidable. Explain
@@ -1866,7 +1866,7 @@ a solution by finding one, or prove it has no solution.
 
 **Problem 13.** Show that if $\mathrm{P} = \mathrm{NP}$ Then $\mathrm{NP} = \mathrm{coNP}$.
 
-**Problem 14.** A **3-colouring** of a graph $G = (V, E)$ is a function $c : V \to \{1, 2, 3\}$ Such
+**Problem 14.** A **3-colouring** of a graph $G = (V, E)$ is a function $c : V \to {1, 2, 3}$ Such
 that $c(u) \neq c(v)$ for every edge $(u, v) \in E$. Show that 3-SAT $\leq_p$ 3-Colouring By
 describing the reduction construction.
 
@@ -1889,7 +1889,7 @@ is in DP. Is DP contained in $\Sigma_2^P$? Justify.
 
 ### 7.5 Comprehensive
 
-**Problem 19.** Consider the language $L = \{w \# w : w \in \{0,1\}^*\}$. (a) Prove $L$ is not
+**Problem 19.** Consider the language $L = {w \# w : w \in {0,1}^*}$. (a) Prove $L$ is not
 regular using the pumping lemma. (b) Give a CFG for $L$ and prove it is correct. (c) Is $L$
 decidable? Justify.
 
@@ -1897,7 +1897,7 @@ decidable? Justify.
 $\mathrm{Regular}$, $\mathrm{CFL}$, $\mathrm{Decidable}$, $\mathrm{NP}$ $\mathrm{PSPACE}$,
 $\mathrm{EXPTIME}$ Or "undecidable") that is known to contain it. Justify each answer briefly.
 
-(a) $\{0^n 1^n 0^n : n \geq 0\}$ (b) $\{\langle G \rangle : G \mathrm{ has} a Hamiltonian cycle\}$
+(a) ${0^n 1^n 0^n : n \geq 0}$ (b) $\{\langle G \rangle : G \mathrm{ has} a Hamiltonian cycle\}$
 (c) $\{\langle G, k \rangle : G \mathrm{ has} a vertex cover of size  \leq k\}$ (d)
 $\{\langle M \rangle : M \mathrm{ runs} for at most  100 \mathrm{ steps} on  \varepsilon\}$ (e)
 $\{\langle \phi \rangle : \phi \mathrm{ is} a true quantified Boolean formula\}$
@@ -1905,13 +1905,13 @@ $\{\langle \phi \rangle : \phi \mathrm{ is} a true quantified Boolean formula\}$
 ### 7.6 Selected Solutions and Hints
 
 **Problem 1.** States $q_0, q_1, q_2$ with transitions $\delta(q_i, a) = q_{(i+1) \bmod 3}$ for All
-$a \in \{0, 1\}$. Accept state: $q_0$. Proof by induction on the number of symbols read.
+$a \in {0, 1}$. Accept state: $q_0$. Proof by induction on the number of symbols read.
 
 **Problem 3.** The strings $0^1, 0^2, 0^3, \ldots$ are pairwise distinguishable: for $i \lt j$ The
 suffix $1^{2i}$ distinguishes $0^i$ from $0^j$ since $0^i 1^{2i} \in L$ but $0^j 1^{2i} \notin L$
 (because $2i \neq 2j$).
 
-**Problem 4.** Disproof: let $L_1 = \{0^n 1^n : n \geq 0\}$ (not regular) and $L_2 = \emptyset$
+**Problem 4.** Disproof: let $L_1 = {0^n 1^n : n \geq 0}$ (not regular) and $L_2 = \emptyset$
 (regular). Then $L_1 \cdot L_2 = \emptyset$ is regular, but $L_1$ is not.
 
 **Problem 7.** Let $w = a^p b^p a^p b^p$ with pumping length $p$. Since $|vxy| \leq p$ The Substring
@@ -1956,7 +1956,7 @@ simulate for 100 steps). (e) PSPACE-complete (TQBF is PSPACE-complete).
 
 ### Example 1: DFA Construction
 
-**Problem.** Design a DFA that accepts all binary strings over $\{0, 1\}$ where the number of 1s is
+**Problem.** Design a DFA that accepts all binary strings over ${0, 1}$ where the number of 1s is
 divisible by 3.
 
 **Solution.** Three states: $q_0$ (0 mod 3, accept), $q_1$ (1 mod 3), $q_2$ (2 mod 3).
@@ -1965,7 +1965,7 @@ divisible by 3.
 - $\delta(q_1, 0) = q_1$, $\delta(q_1, 1) = q_2$
 - $\delta(q_2, 0) = q_2$, $\delta(q_2, 1) = q_0$
 
-Accept state: $\{q_0\}$. Strings like $\epsilon$, $111$, $01110$ are accepted.
+Accept state: ${q_0}$. Strings like $\epsilon$, $111$, $01110$ are accepted.
 
 $\blacksquare$
 
@@ -2008,7 +2008,7 @@ flowchart TD
 - Finite automata: DFA (deterministic, $O(n)$ recognition) and NFA (non-deterministic); equivalent
   in power via subset construction ($2^n$ states worst case).
 - Regular expressions: describe regular languages; pumping lemma proves non-regularity for languages
-  like $\{a^n b^n : n \geq 0\}$.
+  like ${a^n b^n : n \geq 0}$.
 - Context-free grammars: pushdown automata add a stack; CFLs are closed under union but not
   intersection or complement.
 - Turing machines: model general computation; Church-Turing thesis, any "effectively computable"

@@ -212,7 +212,7 @@ Strategy is like a game plan in sports. You would not enter a basketball game wi
 
 ### Example 1: Cross-Disciplinary Problem -- Algebra and Probability
 
-**题目：** 从集合 $\{1, 2, 3, 4, 5, 6\}$ 中随机抽取两个不同的数字 $a$ 和 $b$，求 $a + b$ 为偶数的概率。
+**题目：** 从集合 ${1, 2, 3, 4, 5, 6}$ 中随机抽取两个不同的数字 $a$ 和 $b$，求 $a + b$ 为偶数的概率。
 
 **解答：**
 
@@ -220,8 +220,8 @@ Strategy is like a game plan in sports. You would not enter a basketball game wi
 
 步骤2：$a + b$ 为偶数当且仅当 $a$ 和 $b$ 同奇或同偶。
 
-- 奇数集合：$\{1, 3, 5\}$，取法数 $\binom{3}{2} = 3$
-- 偶数集合：$\{2, 4, 6\}$，取法数 $\binom{3}{2} = 3$
+- 奇数集合：${1, 3, 5}$，取法数 $\binom{3}{2} = 3$
+- 偶数集合：${2, 4, 6}$，取法数 $\binom{3}{2} = 3$
 
 步骤3：有利取法数 $= 3 + 3 = 6$。
 

@@ -90,7 +90,7 @@ $n$ Giving $O(1)$ amortised per dequeue.
 
 ### 2.3 Hash Tables
 
-A **hash table** maps keys to values using a hash function $h : K \to \\{0, 1, \ldots, m - 1\\}$.
+A **hash table** maps keys to values using a hash function $h : K \to {0, 1, \ldots, m - 1}$.
 
 **Collision resolution:**
 
@@ -155,7 +155,7 @@ inequality. $\blacksquare$
 
 **Definition.** An AVL tree is a BST where for every node, the heights of its left and right
 subtrees differ by at most 1. The **balance factor** of a node is the height of its left subtree
-minus the height of its right subtree; valid balance factors are $\\{-1, 0, 1\\}$.
+minus the height of its right subtree; valid balance factors are ${-1, 0, 1}$.
 
 **Rotations.** After insertion or deletion, the balance factor may become $\pm 2$. This is fixed by
 rotations:
@@ -481,7 +481,7 @@ This is a valid max-heap. Total operations: 3 swaps = $O(n)$.
 
 The **Union-Find** data structure maintains a partition of a set into disjoint subsets, supporting:
 
-- **MakeSet**($x$): Create a singleton set $\\{x\\}$.
+- **MakeSet**($x$): Create a singleton set ${x}$.
 - **Find**($x$): Return the representative of the set containing $x$.
 - **Union**($x, y$): Merge the sets containing $x$ and $y$.
 

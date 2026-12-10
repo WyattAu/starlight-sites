@@ -119,7 +119,7 @@ Converging to $c$ whose image does not converge to $f(c)$.
 **Theorem 4.3 (IVT).** If $f : [a,b] \to \mathbb{R}$ is continuous and $f(a) \lt y \lt f(b)$ (or
 $f(b) \lt y \lt f(a)$), then there exists $c \in (a,b)$ such that $f(c) = y$.
 
-_Proof._ Assume $f(a) \lt y \lt f(b)$. Let $S = \{x \in [a,b] : f(x) \lt y\}$. Since $a \in S$ $S$
+_Proof._ Assume $f(a) \lt y \lt f(b)$. Let $S = {x \in [a,b] : f(x) \lt y}$. Since $a \in S$ $S$
 is non-empty and bounded above by $b$. Let $c = \sup(S)$. We show $f(c) = y$.
 
 If $f(c) \lt y$ Then by continuity at $c$ There exists $\delta > 0$ such that $f(x) \lt y$ for
@@ -149,7 +149,7 @@ $x_n \in [a,b]$ with $|f(x_n)| > n$. By Bolzano-Weierstrass, $(x_n)$ has a conve
 $x_{n_k} \to c \in [a,b]$. By continuity, $f(x_{n_k}) \to f(c)$ So $(f(x_{n_k}))$ is bounded. But
 $|f(x_{n_k})| > n_k \to \infty$ A contradiction.
 
-Now we show $f$ attains its supremum. Let $M = \sup\{f(x) : x \in [a,b]\}$. For each $n$ Choose
+Now we show $f$ attains its supremum. Let $M = \sup{f(x) : x \in [a,b]}$. For each $n$ Choose
 $x_n \in [a,b]$ with $f(x_n) > M - 1/n$. By Bolzano-Weierstrass, $(x_n)$ has a subsequence
 $x_{n_k} \to c \in [a,b]$. By continuity, $f(c) = \lim f(x_{n_k})$. Since
 $M - 1/n_k \lt f(x_{n_k}) \leq M$ for all $k$ The squeeze theorem gives $f(c) = M$. The argument for

@@ -23,7 +23,7 @@ A **measure** on a measurable space $(X, \mathcal{F})$ is a function
 $\mu : \mathcal{F} \to [0, \infty]$ satisfying:
 
 1. $\mu(\varnothing) = 0$.
-2. **Countable additivity**: if $\{A_n\}_{n=1}^{\infty}$ are pairwise disjoint sets in
+2. **Countable additivity**: if ${A_n}_{n=1}^{\infty}$ are pairwise disjoint sets in
    $\mathcal{F}$, then
 
 $$
@@ -37,14 +37,14 @@ The triple $(X, \mathcal{F}, \mu)$ is called a **measure space**.
 _Proof._ $B = A \cup (B \setminus A)$ is a disjoint union, so
 $\mu(B) = \mu(A) + \mu(B \setminus A) \geq \mu(A)$. $\blacksquare$
 
-**Proposition 2.2 (Countable Subadditivity).** For any sequence $\{A_n\} \subseteq \mathcal{F}$:
+**Proposition 2.2 (Countable Subadditivity).** For any sequence ${A_n} \subseteq \mathcal{F}$:
 
 $$
 \mu\left(\bigcup_{n=1}^{\infty} A_n\right) \leq \sum_{n=1}^{\infty} \mu(A_n)
 $$
 
 _Proof._ Define $B_1 = A_1$ and $B_n = A_n \setminus \bigcup_{k=1}^{n-1} A_k$ for $n \geq 2$. Then
-$\{B_n\}$ are pairwise disjoint with $\bigcup B_n = \bigcup A_n$. By countable additivity and
+${B_n}$ are pairwise disjoint with $\bigcup B_n = \bigcup A_n$. By countable additivity and
 monotonicity, $\mu(\bigcup A_n) = \sum \mu(B_n) \leq \sum \mu(A_n)$. $\blacksquare$
 
 **Proposition 2.3 (Continuity from Below).** If $A_1 \subseteq A_2 \subseteq \cdots$, then

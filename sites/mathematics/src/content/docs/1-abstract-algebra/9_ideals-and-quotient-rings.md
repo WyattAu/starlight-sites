@@ -35,7 +35,7 @@ If only $ra \in I$ for all $r \in R$ and $a \in I$ Then $I$ is a **left ideal**.
 
 ### 9.2 Quotient Rings
 
-If $I$ is an ideal of $R$ The **quotient ring** $R/I$ has elements $\{a + I : a \in R\}$ (cosets)
+If $I$ is an ideal of $R$ The **quotient ring** $R/I$ has elements ${a + I : a \in R}$ (cosets)
 With operations $(a + I) + (b + I) = (a + b) + I$ and $(a + I)(b + I) = ab + I$.
 
 **Theorem 9.2 (Ring Isomorphism Theorem).** If $\phi : R \to S$ is a surjective ring homomorphism,
@@ -147,7 +147,7 @@ Prime ideals are the ring-theoretic analogue of prime numbers: $I$ is prime if $
 | Prime ideal | Commutative $R$ | $ab \in I \Rightarrow a \in I$ or $b \in I$ | $R/I$ is an integral domain |
 | Maximal ideal | Commutative $R$ | No ideal strictly between $I$ and $R$ | $R/I$ is a field |
 | Kernel of hom. | Any ring $R$ | $\ker(\phi) = \phi^{-1}(0)$ | $R/\ker(\phi) \cong \operatorname{im}(\phi)$ |
-| Principal ideal | $\mathbb{Z}$, $F[x]$ | $(a) = \{ra : r \in R\}$ | $\mathbb{Z}/(n) \cong \mathbb{Z}/n\mathbb{Z}$ |
+| Principal ideal | $\mathbb{Z}$, $F[x]$ | $(a) = {ra : r \in R}$ | $\mathbb{Z}/(n) \cong \mathbb{Z}/n\mathbb{Z}$ |
 
 </div>
 

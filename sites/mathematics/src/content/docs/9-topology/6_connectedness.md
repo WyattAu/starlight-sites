@@ -19,7 +19,7 @@ description: "Connectedness and path-connectedness, with the fundamental theorem
 ### 6.1 Connected and Disconnected Spaces
 
 **Definition.** A topological space $X$ is **disconnected** if there exist nonempty disjoint open
-sets $U, V$ with $X = U \cup V$. Such a pair $\{U, V\}$ is called a **separation** of $X$.
+sets $U, V$ with $X = U \cup V$. Such a pair ${U, V}$ is called a **separation** of $X$.
 
 $X$ is **connected** if it is not disconnected.
 
@@ -28,11 +28,11 @@ $X$.
 
 **Proof of the equivalence.** If $X = U \cup V$ is a separation, then $U = X \setminus V$ is both
 open and closed, and neither $\emptyset$ nor $X$. Conversely, if $C \subseteq X$ is clopen with
-$C \notin \{\emptyset, X\}$, then $U = C$ and $V = X \setminus C$ are nonempty disjoint open sets
+$C \notin {\emptyset, X}$, then $U = C$ and $V = X \setminus C$ are nonempty disjoint open sets
 with $U \cup V = X$; a separation. $\blacksquare$
 
-Equivalently again, $X$ is connected if and only if every continuous map $h : X \to \{0, 1\}$ into
-the two-point space *with the discrete topology* is constant: preimages of $\{0\}$ and $\{1\}$ are
+Equivalently again, $X$ is connected if and only if every continuous map $h : X \to {0, 1}$ into
+the two-point space *with the discrete topology* is constant: preimages of ${0}$ and ${1}$ are
 clopen in $X$, so a non-constant $h$ is a nontrivial clopen set, and conversely. This formulation -
 connectedness as the statement that there are no non-constant maps into the discrete two-point
 space; is the one that makes the proofs below short.
@@ -61,7 +61,7 @@ $I = U \cup V$ with $U, V$ nonempty, disjoint, and open in $I$. Pick $a \in U$ a
 swap the names if necessary so that $a < b$. Since $[a, b] \subseteq I$ (interval property), define
 
 $$
-c = \sup \{ x \in [a, b] : [a, x] \subseteq U \}.
+c = \sup { x \in [a, b] : [a, x] \subseteq U }.
 $$
 
 The set is nonempty: $U$ is open in $I$ and contains $a$, so $[a, a + \delta) \subseteq U$ for some
@@ -111,11 +111,11 @@ $$
 is a union of connected sets with a common point; connected by the pencil lemma (Proposition 6.1.1
 below). $\blacksquare$
 
-**Proposition 6.1.1 (Pencil lemma).** If $\{C_\alpha\}$ is a family of connected subsets of $X$
+**Proposition 6.1.1 (Pencil lemma).** If ${C_\alpha}$ is a family of connected subsets of $X$
 with $\bigcap_\alpha C_\alpha \neq \emptyset$, then $\bigcup_\alpha C_\alpha$ is connected.
 
 **Proof.** Let $C = \bigcup_\alpha C_\alpha$ and pick $p \in \bigcap_\alpha C_\alpha$. Let
-$h : C \to \{0, 1\}$ be continuous into the discrete two-point space. For each $\alpha$, the sets
+$h : C \to {0, 1}$ be continuous into the discrete two-point space. For each $\alpha$, the sets
 $h^{-1}(0) \cap C_\alpha$ and $h^{-1}(1) \cap C_\alpha$ are disjoint clopen subsets of $C_\alpha$
 covering it; connectedness of $C_\alpha$ forces one of them empty, so $h$ is constant on each
 $C_\alpha$. The constants all agree; each equals $h(p)$. So $h$ is constant on $C$, and $C$ is
@@ -124,7 +124,7 @@ connected by the two-point characterisation. $\blacksquare$
 **Example 6.3 (Topologist's sine curve).** Let
 
 $$
-S = \{(x, \sin(1/x)) : 0 < x \leq 1\} \cup \{(0, y) : -1 \leq y \leq 1\} \subseteq \mathbb{R}^2.
+S = {(x, \sin(1/x)) : 0 < x \leq 1} \cup {(0, y) : -1 \leq y \leq 1} \subseteq \mathbb{R}^2.
 $$
 
 $S$ is connected but not path-connected.
@@ -151,7 +151,7 @@ $\gamma(0) \in V$ and $\gamma(1) \in A$; write $\pi_x, \pi_y$ for the coordinate
 are continuous. The set
 
 $$
-C = \gamma^{-1}(V) = (\pi_x \circ \gamma)^{-1}(\{0\})
+C = \gamma^{-1}(V) = (\pi_x \circ \gamma)^{-1}({0})
 $$
 
 is closed (as $V$ is closed and $\gamma$ continuous) and nonempty ($0 \in C$). Let
@@ -229,7 +229,7 @@ neighbourhood $N = B(p, \varepsilon) \cap S$ with $\varepsilon < 1$. The set of 
 graph points in the ball,
 
 $$
-E = \{ x \in (0, 1] : x^2 + (\sin(1/x) - y)^2 < \varepsilon^2 \},
+E = { x \in (0, 1] : x^2 + (\sin(1/x) - y)^2 < \varepsilon^2 },
 $$
 
 meets the condition periodically: as $x \to 0^+$, the value $1/x$ sweeps through infinitely many
@@ -239,7 +239,7 @@ point of $N$ has $x$-coordinate $x_1$ (graph points at $x_1$ sit on the boundary
 vertical-segment points have $x = 0$). Hence
 
 $$
-N = \bigl(N \cap \{\pi_x < x_1\}\bigr) \cup \bigl(N \cap \{\pi_x > x_1\}\bigr)
+N = \bigl(N \cap {\pi_x < x_1}\bigr) \cup \bigl(N \cap {\pi_x > x_1}\bigr)
 $$
 
 splits $N$ into two nonempty, disjoint, open subsets; the first contains $(0, y) \in V$, the second
@@ -270,12 +270,12 @@ topology), for finite and even arbitrary index sets.
 **Proof.** *Two factors.* Fix $(x_0, y_0) \in X \times Y$. For each $y \in Y$ consider
 
 $$
-T_y = (\{x_0\} \times Y) \cup (X \times \{y\}).
+T_y = ({x_0} \times Y) \cup (X \times {y}).
 $$
 
 The two pieces are homeomorphic to $Y$ and $X$ respectively, hence connected, and they share the
 point $(x_0, y)$. By the pencil lemma, $T_y$ is connected. Every $T_y$ contains the common set
-$\{x_0\} \times Y \ni (x_0, y_0)$, and $X \times Y = \bigcup_y T_y$ since $(x, y) \in X \times \{y\} \subseteq T_y$.
+${x_0} \times Y \ni (x_0, y_0)$, and $X \times Y = \bigcup_y T_y$ since $(x, y) \in X \times {y} \subseteq T_y$.
 The pencil lemma once more: $X \times Y$ is connected.
 
 *Arbitrary products.* Let $P = \prod_{i \in I} X_i$ with each $X_i$ connected, and fix
@@ -300,10 +300,10 @@ axioms.
 $A \subseteq B \subseteq \overline{A}$ is connected. In particular, the closure of a connected set is
 connected.
 
-**Proof.** Let $h : B \to \{0, 1\}$ be continuous into the discrete two-point space; by the
+**Proof.** Let $h : B \to {0, 1}$ be continuous into the discrete two-point space; by the
 two-point characterisation it suffices to show $h$ is constant. The restriction $h|_A$ is constant
 (say $0$), since $A$ is connected. The set $h^{-1}(0)$ is closed in $B$ (preimage of the closed -
-indeed clopen; subset $\{0\}$ of the discrete space) and contains $A$, so it contains
+indeed clopen; subset ${0}$ of the discrete space) and contains $A$, so it contains
 $\overline{A} \cap B = B$: every point of $B$ is a limit point of $A$, and $h$ is $0$ on all of
 $A$, so by continuity $h$ is $0$ on all of $B$. Hence $h$ is constant, and $B$ is connected. $\blacksquare$
 
@@ -313,15 +313,15 @@ $A$, so by continuity $h$ is $0$ on all of $B$. Hence $h$ is constant, and $B$ i
 Examples include $\mathbb{Q}$ (with the subspace topology from $\mathbb{R}$) and the Cantor set $C$.
 
 **Proposition 6.8.** The Cantor set $C$ is totally disconnected, compact, uncountable, and perfect
-(every point is a limit point). It is homeomorphic to $\{0, 1\}^{\mathbb{N}}$ with the product
+(every point is a limit point). It is homeomorphic to ${0, 1}^{\mathbb{N}}$ with the product
 topology.
 
 **Proof.** Write $C = \bigcap_{n=0}^{\infty} C_n$, where $C_0 = [0, 1]$ and $C_{n+1}$ deletes the
 open middle third of each interval of $C_n$. Equivalently, $C$ is the set of reals in $[0, 1]$
 admitting a base-3 (ternary) expansion using only the digits $0$ and $2$: surviving stage $n$ means
-the first $n$ ternary digits can be chosen in $\{0, 2\}$, and the nested intersection is exactly
+the first $n$ ternary digits can be chosen in ${0, 2}$, and the nested intersection is exactly
 those $x$ with such an expansion (the ambiguous case, a trailing digit $1$, corresponds to an
-endpoint that also has an all-$\{0,2\}$ expansion, e.g. $1/3 = 0.1_3 = 0.0222\ldots_3$).
+endpoint that also has an all-${0,2}$ expansion, e.g. $1/3 = 0.1_3 = 0.0222\ldots_3$).
 
 *Compact.* Each $C_n$ is a finite union of closed intervals, hence closed, and $C$ is an
 intersection of closed sets, hence closed and bounded in $\mathbb{R}$; compact by Heine--Borel.
@@ -333,7 +333,7 @@ stage-$n$ interval $J$ of length $3^{-n}$. The two endpoints of $J$ are in $C$, 
 them differs from $x$, giving a point of $C$ within $\varepsilon$ of $x$. So every point of $C$ is
 a limit point of $C$.
 
-*Uncountable.* Define $\varphi : \{0, 1\}^{\mathbb{N}} \to C$ by
+*Uncountable.* Define $\varphi : {0, 1}^{\mathbb{N}} \to C$ by
 $\varphi((a_n)) = \sum_{n=1}^{\infty} 2 a_n 3^{-n}$. This is the ternary digit map, and it is a
 bijection: *injective*, because if the sequences first differ at index $k$, then
 
@@ -342,16 +342,16 @@ $$
 $$
 
 so no two sequences map to the same point (the usual expansion ambiguity never arises for digits
-restricted to $\{0, 2\}$); *surjective*, because every point of $C$ has a ternary expansion with
+restricted to ${0, 2}$); *surjective*, because every point of $C$ has a ternary expansion with
 digits only $0$ and $2$, and that expansion is the required preimage. So
-$|C| = |\{0, 1\}^{\mathbb{N}}| = |\mathcal{P}(\mathbb{N})|$, uncountable by Cantor's theorem.
+$|C| = |{0, 1}^{\mathbb{N}}| = |\mathcal{P}(\mathbb{N})|$, uncountable by Cantor's theorem.
 
 *Homeomorphism.* The map $\varphi$ is continuous: if two sequences agree on the first $N$ digits,
 their images differ by at most $\sum_{n > N} 2 \cdot 3^{-n} = 3^{-N}$, which is exactly convergence
 in the product topology (a basic open set restricts finitely many coordinates). A continuous
-bijection from the compact space $\{0,1\}^{\mathbb{N}}$ (a product of finite discrete spaces) to the
+bijection from the compact space ${0,1}^{\mathbb{N}}$ (a product of finite discrete spaces) to the
 Hausdorff space $C \subseteq \mathbb{R}$ is a homeomorphism; the criterion proved in the compactness
-page. So $C \cong \{0, 1\}^{\mathbb{N}}$.
+page. So $C \cong {0, 1}^{\mathbb{N}}$.
 
 *Total disconnectedness.* Let $A \subseteq C$ be connected. As a subset of $\mathbb{R}$, $A$ is an
 interval (Theorem 6.1). But $C$ contains no interval of positive length: the total length of $C_n$
@@ -369,8 +369,8 @@ matrices with the subspace topology from $\mathbb{R}^4$) is disconnected.
 <details>
 <summary>Solution</summary>
 
-The determinant map $\det : \operatorname{GL}(2, \mathbb{R}) \to \mathbb{R}\setminus\{0\}$ is
-continuous (it is a polynomial in the matrix entries). The image is $\mathbb{R}\setminus\{0\}$, which
+The determinant map $\det : \operatorname{GL}(2, \mathbb{R}) \to \mathbb{R}\setminus{0}$ is
+continuous (it is a polynomial in the matrix entries). The image is $\mathbb{R}\setminus{0}$, which
 is disconnected (separated by $0$). Since the continuous image of a connected space must be connected,
 $\operatorname{GL}(2, \mathbb{R})$ cannot be connected.
 
@@ -381,19 +381,19 @@ $\blacksquare$
 
 </details>
 
-### 6.9 Worked Example: Path-Connectedness of $\mathbb{R}^n \setminus \{0\}$
+### 6.9 Worked Example: Path-Connectedness of $\mathbb{R}^n \setminus {0}$
 
-**Problem.** For which $n$ is $\mathbb{R}^n \setminus \{0\}$ path-connected?
+**Problem.** For which $n$ is $\mathbb{R}^n \setminus {0}$ path-connected?
 
 <details>
 <summary>Solution</summary>
 
 For $n \geq 2$, any two points $p, q \neq 0$ can be joined by a path avoiding the origin. For
 example, if $p$ and $q$ are not antipodal, use the straight line segment; if they are antipodal
-($q = -p$), take a path through a third point. Thus $\mathbb{R}^n \setminus \{0\}$ is path-connected
+($q = -p$), take a path through a third point. Thus $\mathbb{R}^n \setminus {0}$ is path-connected
 for $n \geq 2$.
 
-For $n = 1$, $\mathbb{R} \setminus \{0\} = (-\infty, 0) \cup (0, \infty)$ is disconnected (and hence
+For $n = 1$, $\mathbb{R} \setminus {0} = (-\infty, 0) \cup (0, \infty)$ is disconnected (and hence
 not path-connected).
 
 $\blacksquare$

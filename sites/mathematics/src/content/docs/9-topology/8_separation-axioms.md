@@ -25,7 +25,7 @@ Separation axioms formalise how well points and closed sets can be "separated" b
 **Definition.** $X$ is $T_0$ if for any two distinct points $x, y \in X$, at least one has an open
 neighbourhood not containing the other.
 
-**Example 8.1.** The Sierpiński space $\{0, 1\}$ with topology $\{\emptyset, \{0\}, \{0, 1\}\}$ is
+**Example 8.1.** The Sierpiński space ${0, 1}$ with topology ${\emptyset, {0}, {0, 1}}$ is
 $T_0$ but not $T_1$.
 
 ### 8.3 $T_1$ (Fréchet)
@@ -33,14 +33,14 @@ $T_0$ but not $T_1$.
 **Definition.** $X$ is $T_1$ if for any two distinct points $x, y \in X$, there exist open sets
 $U, V$ with $x \in U$, $y \notin U$ and $y \in V$, $x \notin V$.
 
-**Proposition 8.1.** $X$ is $T_1$ if and only if every singleton $\{x\}$ is closed.
+**Proposition 8.1.** $X$ is $T_1$ if and only if every singleton ${x}$ is closed.
 
 **Proof.** ($\Rightarrow$) Fix $x$ and let $y \neq x$. $T_1$ gives an open set $U_y$ with
-$y \in U_y$ and $x \notin U_y$. Then $X \setminus \{x\} = \bigcup_{y \neq x} U_y$ is a union of
-open sets, hence open; so $\{x\}$ is closed.
+$y \in U_y$ and $x \notin U_y$. Then $X \setminus {x} = \bigcup_{y \neq x} U_y$ is a union of
+open sets, hence open; so ${x}$ is closed.
 
-($\Leftarrow$) Suppose every singleton is closed and let $x \neq y$. Then $X \setminus \{x\}$ is
-open, contains $y$, excludes $x$; and $X \setminus \{y\}$ is open, contains $x$, excludes $y$. $\blacksquare$
+($\Leftarrow$) Suppose every singleton is closed and let $x \neq y$. Then $X \setminus {x}$ is
+open, contains $y$, excludes $x$; and $X \setminus {y}$ is open, contains $x$, excludes $y$. $\blacksquare$
 
 **Example 8.2.** Any infinite set with the cofinite topology is $T_1$ but not $T_2$.
 
@@ -84,11 +84,11 @@ $F_1, F_2$, there exist disjoint open sets $U, V$ with $F_1 \subseteq U$ and $F_
 **Proposition 8.5.** $T_4 \implies T_3 \implies T_2$ (assuming $T_1$).
 
 **Proof.** $T_4 \Rightarrow T_3$: let $x \notin F$ with $F$ closed. By $T_1$ and Proposition 8.1,
-$\{x\}$ is closed. Normality applied to the disjoint closed sets $\{x\}$ and $F$ produces exactly
+${x}$ is closed. Normality applied to the disjoint closed sets ${x}$ and $F$ produces exactly
 the separating open sets that regularity demands.
 
-$T_3 \Rightarrow T_2$: let $x \neq y$. By $T_1$, $\{y\}$ is closed and $x \notin \{y\}$; regularity
-separates the point $x$ from the closed set $\{y\}$. $\blacksquare$
+$T_3 \Rightarrow T_2$: let $x \neq y$. By $T_1$, ${y}$ is closed and $x \notin {y}$; regularity
+separates the point $x$ from the closed set ${y}$. $\blacksquare$
 
 The $T_1$ hypothesis is doing real work in both steps; it converts a *point* into a *closed set*,
 which is the currency the higher axioms trade in.
@@ -100,7 +100,7 @@ and $x \notin K$, there are disjoint open sets $U \ni x$ and $V \supseteq K$; (b
 $K \subseteq X$ is closed.
 
 **Proof.** (a) For each $y \in K$, Hausdorffness gives disjoint open $U_y \ni x$ and $V_y \ni y$.
-The family $\{V_y\}_{y \in K}$ is an open cover of $K$, so compactness extracts a finite subcover
+The family ${V_y}_{y \in K}$ is an open cover of $K$, so compactness extracts a finite subcover
 $K \subseteq V_{y_1} \cup \cdots \cup V_{y_n}$. Set $U = U_{y_1} \cap \cdots \cap U_{y_n}$ and
 $V = V_{y_1} \cup \cdots \cup V_{y_n}$: these are open, $x \in U$, $K \subseteq V$, and they are
 disjoint because $U$ misses each $U_{y_i}$; hence misses $V_{y_i}$, hence misses $V$.
@@ -111,7 +111,7 @@ is open and $K$ is closed. $\blacksquare$
 
 **Proof of Proposition 8.6.** Let $F_1, F_2$ be disjoint closed sets in the compact Hausdorff $X$.
 By part (b) of the lemma, $F_2$ is compact. For each $x \in F_1$, part (a) gives disjoint open
-$U_x \ni x$ and $V_x \supseteq F_2$. The family $\{U_x\}_{x \in F_1}$ covers the compact $F_1$, so
+$U_x \ni x$ and $V_x \supseteq F_2$. The family ${U_x}_{x \in F_1}$ covers the compact $F_1$, so
 $F_1 \subseteq U_{x_1} \cup \cdots \cup U_{x_n}$ for some $x_1, \dots, x_n \in F_1$. Set
 $U = U_{x_1} \cup \cdots \cup U_{x_n}$ and $V = V_{x_1} \cap \cdots \cap V_{x_n}$. Then $U$ and $V$
 are open, $F_1 \subseteq U$, $F_2 \subseteq V$, and $U \cap V = \emptyset$ because $U_{x_i} \cap V = \emptyset$
@@ -150,7 +150,7 @@ $$
 
 *Initialisation.* Set $U_1 = X \setminus F_2$, which is open. Applying the shrinking lemma to
 $C = F_1$ and $U = U_1$ yields an open $U_0$ with $F_1 \subseteq U_0 \subseteq \overline{U_0} \subseteq U_1$.
-Property ($*$) holds on the chain $\{r_0, r_1\}$.
+Property ($*$) holds on the chain ${r_0, r_1}$.
 
 *Inductive step.* Suppose $U_{r_0}, \dots, U_{r_n}$ satisfy ($*$) pairwise, and consider $r_{n+1}$.
 Let $p = \max\{r_i : r_i < r_{n+1}\}$ and $q = \min\{r_i : r_i > r_{n+1}\}$; these exist since the
@@ -170,21 +170,21 @@ $r \geq q$, so $\overline{U_{r_{n+1}}} \subseteq U_q \subseteq U_r$.
 *The function.* Define
 
 $$
-f(x) = \inf \{ r \in D : x \in U_r \}.
+f(x) = \inf { r \in D : x \in U_r }.
 $$
 
 The set is nonempty since $x \in U_1$ always, so $f$ is well defined with $0 \leq f(x) \leq 1$.
 If $x \in F_1$ then $x \in U_0$, so $f(x) = 0$. If $x \in F_2 = X \setminus U_1$ then
 $x \notin U_r$ for every $r < 1$, so $f(x) \geq 1$, i.e. $f(x) = 1$.
 
-*Continuity.* It suffices to show $\{f < a\}$ and $\{f > a\}$ are open for every real $a$, since
+*Continuity.* It suffices to show ${f < a}$ and ${f > a}$ are open for every real $a$, since
 these intervals generate the topology of $[0, 1]$.
 
-First, $\{f < a\} = \bigcup_{r < a} U_r$: if $x \in U_r$ for some $r < a$ then $f(x) \leq r < a$;
+First, ${f < a} = \bigcup_{r < a} U_r$: if $x \in U_r$ for some $r < a$ then $f(x) \leq r < a$;
 conversely if $f(x) < a$ then, by definition of the infimum over the dense set $D$, some
-$r < a$ has $x \in U_r$. So $\{f < a\}$ is open.
+$r < a$ has $x \in U_r$. So ${f < a}$ is open.
 
-Second, $\{f > a\} = \bigcup_{r > a} (X \setminus \overline{U_r})$, which is open as a union of
+Second, ${f > a} = \bigcup_{r > a} (X \setminus \overline{U_r})$, which is open as a union of
 open sets. For the inclusion ($\supseteq$): if $x \notin \overline{U_r}$ for some $r > a$, then
 $x \notin U_s$ for every $s \leq r$ (for $s < r$, $U_s \subseteq \overline{U_s} \subseteq U_r$; for
 $s = r$, $U_r \subseteq \overline{U_r}$), so the indexing set has infimum $\geq r > a$. For
@@ -209,8 +209,8 @@ $f : X \to [0, 1]$ with $f(x) = 0$ and $f(F) = 1$.
 regular: $T_4 \implies T_{3.5} \implies T_3$.
 
 **Proof.** $T_4 \Rightarrow T_{3.5}$: given a point $x$ and a closed set $F$ with $x \notin F$,
-$T_1$ makes $\{x\}$ closed, and $\{x\} \cap F = \emptyset$. Urysohn's lemma provides a continuous
-$f : X \to [0, 1]$ with $f = 0$ on $\{x\}$ and $f = 1$ on $F$.
+$T_1$ makes ${x}$ closed, and ${x} \cap F = \emptyset$. Urysohn's lemma provides a continuous
+$f : X \to [0, 1]$ with $f = 0$ on ${x}$ and $f = 1$ on $F$.
 
 $T_{3.5} \Rightarrow T_3$: given $x \notin F$ closed, complete regularity gives $f$ with
 $f(x) = 0$ and $f(F) = 1$. Then $U = f^{-1}([0, 1/2))$ and $V = f^{-1}((1/2, 1])$ are disjoint
@@ -291,7 +291,7 @@ $V \cap F$ are disjoint open in $F$ separating $A$ and $B$. $\blacksquare$
 
 **Problem 3.** In the proof of Proposition 8.9, the separating sets $U_1 \cup U_2$ need not cover
 $X$ even when $F_1 \cap F_2 = \emptyset$. Exhibit a point of $\mathbb{R}$ lying in neither, for
-$F_1 = \{0\}$ and $F_2 = \{2\}$, and explain why this does not affect the proof.
+$F_1 = {0}$ and $F_2 = {2}$, and explain why this does not affect the proof.
 
 **Problem 4.** Prove that a product of two $T_2$ spaces is $T_2$. Is the same true for $T_3$ or
 $T_4$?
@@ -311,13 +311,13 @@ is a $G_\delta$ set (a countable intersection of open sets).
 
 **Proposition 8.9.** Every metric space is $T_6$ (perfectly normal).
 
-**Proof.** *Normality.* For a nonempty closed $F$ define $d(x, F) = \inf\{d(x, y) : y \in F\}$.
+**Proof.** *Normality.* For a nonempty closed $F$ define $d(x, F) = \inf{d(x, y) : y \in F}$.
 The map $x \mapsto d(x, F)$ is continuous; in fact $|d(x, F) - d(y, F)| \leq d(x, y)$, since for
 every $z \in F$, $d(x, F) \leq d(x, z) \leq d(x, y) + d(y, z)$, and taking the infimum over $z$
 preserves the inequality. Given disjoint closed $F_1, F_2$, set
 
 $$
-U_1 = \{x : d(x, F_1) < d(x, F_2)\}, \qquad U_2 = \{x : d(x, F_2) < d(x, F_1)\}.
+U_1 = {x : d(x, F_1) < d(x, F_2)}, \qquad U_2 = {x : d(x, F_2) < d(x, F_1)}.
 $$
 
 These are open; preimages of $(-\infty, 0)$ under the continuous functions
@@ -329,7 +329,7 @@ $F_1 \subseteq U_1$, and symmetrically $F_2 \subseteq U_2$.
 *Closed sets are $G_\delta$.* Let $F$ be closed. Then
 
 $$
-F = \bigcap_{n=1}^{\infty} \{x : d(x, F) < 1/n\}.
+F = \bigcap_{n=1}^{\infty} {x : d(x, F) < 1/n}.
 $$
 
 Each set on the right is open, and $F$ is contained in each since $d(x, F) = 0$ for $x \in F$.
@@ -386,7 +386,7 @@ generated by $\{A^* : A \subseteq \mathbb{N}\}$ where $A^* = \{U \in \beta\mathb
 $T_4$ space.
 
 **Problem 8.** Prove that a space is Hausdorff if and only if the diagonal
-$\Delta = \{(x, x) : x \in X\}$ is closed in $X \times X$.
+$\Delta = {(x, x) : x \in X}$ is closed in $X \times X$.
 
 ## Intuition
 

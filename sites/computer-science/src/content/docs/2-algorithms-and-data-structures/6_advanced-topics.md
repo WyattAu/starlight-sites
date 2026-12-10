@@ -186,18 +186,18 @@ $\blacksquare$
 <details>
 <summary>Worked Example: Greedy Set Cover</summary>
 
-Universe $U = \\{1, 2, 3, 4, 5, 6\\}$. Sets: $S_1 = \\{1, 2, 3\\}$, $S_2 = \\{2, 4\\}$,
-$S_3 = \\{3, 5, 6\\}$, $S_4 = \\{4, 5\\}$, $S_5 = \\{1, 4, 6\\}$. All sets have equal cost 1.
+Universe $U = {1, 2, 3, 4, 5, 6}$. Sets: $S_1 = {1, 2, 3}$, $S_2 = {2, 4}$,
+$S_3 = {3, 5, 6}$, $S_4 = {4, 5}$, $S_5 = {1, 4, 6}$. All sets have equal cost 1.
 
 **Greedy:**
 
-1. Pick $S_1$ (covers 3 elements, tied with $S_3$). Covered: $\\{1, 2, 3\\}$.
-2. Remaining: $\\{4, 5, 6\\}$. $S_3$ covers $\\{5, 6\\}$ (2 new), $S_4$ covers $\\{4, 5\\}$ (2 new),
-   $S_5$ covers $\\{4, 6\\}$ (2 new). Pick $S_3$. Covered: $\\{1, 2, 3, 5, 6\\}$.
-3. Remaining: $\\{4\\}$. Pick $S_2$ (or $S_4$ or $S_5$). Covered: $\\{1, 2, 3, 4, 5, 6\\}$.
+1. Pick $S_1$ (covers 3 elements, tied with $S_3$). Covered: ${1, 2, 3}$.
+2. Remaining: ${4, 5, 6}$. $S_3$ covers ${5, 6}$ (2 new), $S_4$ covers ${4, 5}$ (2 new),
+   $S_5$ covers ${4, 6}$ (2 new). Pick $S_3$. Covered: ${1, 2, 3, 5, 6}$.
+3. Remaining: ${4}$. Pick $S_2$ (or $S_4$ or $S_5$). Covered: ${1, 2, 3, 4, 5, 6}$.
 
-**Greedy solution:** $\\{S_1, S_3, S_2\\}$ Size 3. **Optimal:** $\\{S_1, S_5, S_4\\}$ or
-$\\{S_3, S_5, S_2\\}$ Size 3. Here greedy is optimal, but it is a $\ln n$-approximation.
+**Greedy solution:** ${S_1, S_3, S_2}$ Size 3. **Optimal:** ${S_1, S_5, S_4}$ or
+${S_3, S_5, S_2}$ Size 3. Here greedy is optimal, but it is a $\ln n$-approximation.
 
 </details>
 
@@ -299,7 +299,7 @@ $\leq 4^{-k}$.
 
 #### 6.3.3 Hashing with Universal Hash Functions
 
-**Definition.** A family $\mathcal{H}$ of hash functions from $U$ to $\\{0, \ldots, m - 1\\}$ is
+**Definition.** A family $\mathcal{H}$ of hash functions from $U$ to ${0, \ldots, m - 1}$ is
 **universal** if for any distinct $x, y \in U$, $\Pr_{h \in \mathcal{H}}[h(x) = h(y)] \leq 1/m$.
 
 **Theorem 6.8.** With a universal hash family and chaining, the expected number of collisions for

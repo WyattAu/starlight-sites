@@ -284,7 +284,7 @@ algorithm from A to all vertices. (c) State the shortest path from A to E and it
 
 (b) **Dijkstra's algorithm from A:**
 
-Initial: dist $= [0, \infty, \infty, \infty, \infty]$ Visited $= \{\}$ Prev $= [-, -, -, -, -]$.
+Initial: dist $= [0, \infty, \infty, \infty, \infty]$ Visited $= {}$ Prev $= [-, -, -, -, -]$.
 
 Visit A (dist $= 0$): update B $= 4$ C $= 2$. Dist $= [0, 4, 2, \infty, \infty]$.
 

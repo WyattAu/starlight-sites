@@ -38,8 +38,8 @@ The naive idea is that dimension is the number of coordinates. But "the number
 of coordinates" presupposes a basis, and the whole point of the concept is that
 every basis gives the same number.
 
-Suppose someone hands you $\{(1,0), (0,1), (1,1)\}$ as a basis for
-$\mathbb{R}^2$. Three vectors. Someone else hands you $\{(1,0), (0,1)\}$. Two.
+Suppose someone hands you ${(1,0), (0,1), (1,1)}$ as a basis for
+$\mathbb{R}^2$. Three vectors. Someone else hands you ${(1,0), (0,1)}$. Two.
 Both claim to be a basis. If dimension were just "how many vectors", those are
 different answers -- so either the word is broken, or something deeper is going
 on.
@@ -217,7 +217,7 @@ Therefore $\mathrm{rank}(A) = n - k = n - \mathrm{nullity}(A)$. $\blacksquare$
 ### 2.7 Worked Examples
 
 **Problem.** Find a basis for and the dimension of the subspace
-$W = \mathrm{span}\{(1, 2, -1, 0), (3, 1, 0, 2), (-1, 3, -2, -2)\}$ of $\mathbb{R}^4$.
+$W = \mathrm{span}{(1, 2, -1, 0), (3, 1, 0, 2), (-1, 3, -2, -2)}$ of $\mathbb{R}^4$.
 
 <details>
 <summary>Solution</summary>
@@ -233,7 +233,7 @@ $$
 $$
 
 The row echelon form has two non-zero rows, so $\dim(W) = 2$. A basis is given by the non-zero Rows:
-$\{(1, 2, -1, 0), (0, -5, 3, 2)\}$. $\blacksquare$
+${(1, 2, -1, 0), (0, -5, 3, 2)}$. $\blacksquare$
 
 </details>
 
@@ -254,7 +254,7 @@ $$
 
 This has pivots in columns 1, 3, and 4. The free variable is $x_2$. Setting $x_2 = t$ and
 Back-substituting: $x_4 = 0$, $x_3 = 0$, $x_1 = -2t$. The null space is
-$\{t(-2, 1, 0, 0) : t \in \mathbb{R}\}$ With basis $\{(-2, 1, 0, 0)\}$ and dimension 1.
+$\{t(-2, 1, 0, 0) : t \in \mathbb{R}\}$ With basis ${(-2, 1, 0, 0)}$ and dimension 1.
 $\blacksquare$
 
 </details>
@@ -297,7 +297,7 @@ Adding: $2b + 2d = 0$ So $d = -b$. Subtracting: $2a + 2c = 0$ So $c = -a$.
 
 Therefore $p(x) = ax^3 + bx^2 - ax - b = a(x^3 - x) + b(x^2 - 1)$.
 
-A basis for $W$ is $\{x^3 - x, x^2 - 1\}$ And $\dim(W) = 2$.
+A basis for $W$ is ${x^3 - x, x^2 - 1}$ And $\dim(W) = 2$.
 
 _If you get this wrong, revise: Section 2.7 (Worked Examples)._
 
@@ -347,11 +347,11 @@ $$
 \xrightarrow{R_3 - 2R_2} \begin{pmatrix} 1 & 2 & 3 \\ 0 & -3 & -6 \\ 0 & 0 & 0 \end{pmatrix}
 $$
 
-The non-zero rows form a basis for the row space: $\{(1, 2, 3), (0, -3, -6)\}$, or equivalently
-$\{(1, 2, 3), (0, 1, 2)\}$ after scaling. The dimension of the row space is 2.
+The non-zero rows form a basis for the row space: ${(1, 2, 3), (0, -3, -6)}$, or equivalently
+${(1, 2, 3), (0, 1, 2)}$ after scaling. The dimension of the row space is 2.
 
 Note that $\mathrm{rank}(A) = 2 < 3 = n$, so $A$ is singular. The null space has dimension
-$3 - 2 = 1$, with basis $\{(1, -2, 1)^T\}$.
+$3 - 2 = 1$, with basis ${(1, -2, 1)^T}$.
 
 **Connection to determinants:** $\det(A) = 0$ because the rank is less than 3, which is consistent
 with the fact that the columns (and rows) are linearly dependent. Indeed, the third column equals
@@ -393,7 +393,7 @@ $\blacksquare$
 
 | Claim | True? | Counterexample |
 | ----- | ----- | -------------- |
-| Any set of vectors that spans is a basis | no | it may not be independent; $\{(1,0),(0,1),(1,1)\}$ spans $\mathbb{R}^2$ and is not a basis |
+| Any set of vectors that spans is a basis | no | it may not be independent; ${(1,0),(0,1),(1,1)}$ spans $\mathbb{R}^2$ and is not a basis |
 | Any independent set is a basis | no | it may not span; a single vector in $\mathbb{R}^2$ is independent and spans a line |
 | A subset of a basis is a basis | no | it is independent but does not span |
 | Adding a vector to a basis gives a basis | no | if it is already in the span the set becomes dependent |
@@ -440,7 +440,7 @@ Linear Equations](/2-linear-algebra/4_systems-of-linear-equations/), [Measure
 Theory](/10-measure-theory/2_measures/) and [Representation
 Theory](/15-graduate-representation-theory/1_representation-theory-of-finite-groups/).
 
-1. (Vectors.) Determine whether $\{(1,1,0), (0,1,1), (1,0,1)\}$ is independent
+1. (Vectors.) Determine whether ${(1,1,0), (0,1,1), (1,0,1)}$ is independent
    in $\mathbb{R}^3$, and whether it spans. Then state the dimension of its
    span.
 2. (Eigenvalues.) Show that eigenvectors belonging to distinct eigenvalues are
@@ -450,7 +450,7 @@ Theory](/15-graduate-representation-theory/1_representation-theory-of-finite-gro
    and $n$ columns has how many free parameters in its solution? Derive the
    answer from rank-nullity rather than by elimination.
 4. (Measure theory.) State what goes wrong with dimension for the space of
-   functions spanned by $\{1, x, x^2, \ldots\}$, and explain why that space is
+   functions spanned by ${1, x, x^2, \ldots}$, and explain why that space is
    infinite-dimensional but has a countable spanning set.
 5. (Representation theory.) A representation of a group on a vector space has
    a dimension. Explain why irreducible representations have dimensions that

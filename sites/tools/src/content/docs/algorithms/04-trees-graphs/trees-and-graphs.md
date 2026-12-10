@@ -331,7 +331,7 @@ by at most 1. Named after Adelson-Velsky and Landis (1962).
 The balance factor of a node is:
 $\mathrm{bf(node)} = \mathrm{height(\mathrm{left)}} - \mathrm{height(\mathrm{right)}}$.
 
-Valid balance factors: $\{-1, 0, 1\}$. If the balance factor is outside this range, rotations are
+Valid balance factors: ${-1, 0, 1}$. If the balance factor is outside this range, rotations are
 Needed to restore balance.
 
 ### Rotations

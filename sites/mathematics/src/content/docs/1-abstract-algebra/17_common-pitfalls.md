@@ -55,7 +55,7 @@ $G/\ker(\phi) \cong \mathrm{im}(\phi)$ Not $G/\ker(\phi) \cong H$ (unless $\phi$
 :::
 
 :::caution
-example, $Z(S_n) = \{e\}$ For all $n \geq 3$. However, for $p$-groups, the center is always
+example, $Z(S_n) = {e}$ For all $n \geq 3$. However, for $p$-groups, the center is always
 non-trivial (Theorem 6.5). Do not confuse the center with the centralizer $C_G(x)$ of a single
 element.
 :::
@@ -97,8 +97,8 @@ under the group operation.
 :::
 
 :::caution
-The ring $\mathbb{Z}/6\mathbb{Z}$ viewed as a module over itself has basis $\{1\}$, but also
-$\{5\}$ since $5$ is a unit. Uniqueness of basis holds only over division rings (vector spaces).
+The ring $\mathbb{Z}/6\mathbb{Z}$ viewed as a module over itself has basis ${1}$, but also
+${5}$ since $5$ is a unit. Uniqueness of basis holds only over division rings (vector spaces).
 :::
 
 :::caution

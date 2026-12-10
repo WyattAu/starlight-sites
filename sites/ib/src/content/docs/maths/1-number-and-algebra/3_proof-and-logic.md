@@ -33,7 +33,7 @@ neither.
 "7 is prime" is a proposition (true). "Solve for x" is not a proposition. "This sentence is false"
 Is not a proposition (it is paradoxical).
 
-The truth value of a proposition $P$ is denoted $\mathcal{T}(P) \in \{T, F\}$.
+The truth value of a proposition $P$ is denoted $\mathcal{T}(P) \in {T, F}$.
 
 ### 1.2 Logical Connectives
 
@@ -1005,8 +1005,8 @@ $$
 
 Equivalently, for any integer $a$ and prime $p$: $a^p \equiv a \pmod{p}$.
 
-**Proof sketch (using the fact that $\{a, 2a, 3a, \ldots, (p-1)a\}$ is a permutation of
-$\{1, 2, \ldots, p-1\}$ modulo $p$):**
+**Proof sketch (using the fact that ${a, 2a, 3a, \ldots, (p-1)a}$ is a permutation of
+${1, 2, \ldots, p-1}$ modulo $p$):**
 
 Consider the product $1 \cdot 2 \cdot 3 \cdots (p-1) = (p-1)!$.
 
@@ -1014,7 +1014,7 @@ Modulo $p$ The numbers $a, 2a, 3a, \ldots, (p-1)a$ are all nonzero and pairwise 
 $p$ (since $ja \equiv ka \pmod{p}$ implies $p \mid (j-k)a$ And since $p \nmid a$ We get
 $p \mid (j-k)$ Which means $j \equiv k \pmod{p}$ And since $1 \le j, k \le p-1$ We get $j = k$).
 
-Therefore $\{a, 2a, \ldots, (p-1)a\}$ is a complete residue system modulo $p$ excluding 0, so:
+Therefore ${a, 2a, \ldots, (p-1)a}$ is a complete residue system modulo $p$ excluding 0, so:
 
 $$
 a \cdot 2a \cdot 3a \cdots (p-1)a \equiv (p-1)! \pmod{p}

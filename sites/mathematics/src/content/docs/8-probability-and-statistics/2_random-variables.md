@@ -44,7 +44,7 @@ $\omega = $ "rolled a four", then $X(\omega) = 4$ is certain once $\omega$ is
 known -- it is $\omega$ that was uncertain.
 
 **Why measurability is the definition.** Writing $P(X \le x)$ is shorthand for
-$P(\{\omega : X(\omega) \le x\})$, and that set has to be in
+$P({\omega : X(\omega) \le x})$, and that set has to be in
 $\mathcal{F}$ or the probability is undefined. So $X$ must be *measurable*:
 preimages of Borel sets must be events. That single requirement is the whole
 definition, and it is not technicality for its own sake -- it is what stops you
@@ -72,14 +72,14 @@ $$
 2. $\lim_{x \to -\infty} F(x) = 0$ and $\lim_{x \to +\infty} F(x) = 1$.
 3. $F$ is right-continuous: $\lim_{x \to a^+} F(x) = F(a)$.
 
-_Proof._ (1) If $a \leq b$ Then $\{X \leq a\} \subseteq \{X \leq b\}$ So
+_Proof._ (1) If $a \leq b$ Then ${X \leq a} \subseteq {X \leq b}$ So
 $F(a) = P(X \leq a) \leq P(X \leq b) = F(b)$ by Proposition 1.1(3).
 
-(2) As $x \to -\infty$ The events $\{X \leq x\}$ decrease to $\emptyset$ So by continuity from above
+(2) As $x \to -\infty$ The events ${X \leq x}$ decrease to $\emptyset$ So by continuity from above
 of probability measures, $F(x) \to 0$. As $x \to +\infty$ The events increase to $\Omega$ So
 $F(x) \to 1$.
 
-(3) As $x \to a^+$ The events $\{X \leq x\}$ decrease to $\{X \leq a\}$ Giving right-continuity.
+(3) As $x \to a^+$ The events ${X \leq x}$ decrease to ${X \leq a}$ Giving right-continuity.
 $\blacksquare$
 
 ### 2.2 Discrete Random Variables
@@ -132,7 +132,7 @@ $$
 
 | Distribution       | PMF                             | $E[X]$    | $\mathrm{Var}(X)$ |
 | ------------------ | ------------------------------- | --------- | ---------------- |
-| Bernoulli$(p)$     | $p^x(1-p)^{1-x}$, $x \in \{0,1\}$ | $p$       | $p(1-p)$         |
+| Bernoulli$(p)$     | $p^x(1-p)^{1-x}$, $x \in {0,1}$ | $p$       | $p(1-p)$         |
 | Binomial$(n,p)$    | $\binom{n}{x}p^x(1-p)^{n-x}$    | $np$      | $np(1-p)$        |
 | Poisson$(\lambda)$ | $e^{-\lambda}\lambda^x / x!$    | $\lambda$ | $\lambda$        |
 | Geometric$(p)$     | $(1-p)^{x-1}p$, $x \geq 1$        | $1/p$     | $(1-p)/p^2$      |
@@ -256,7 +256,7 @@ heavy-tailed distribution in statistics.
 The conditional probability $P(A|B) = P(A \cap B)/P(B)$ is not the same as $P(B|A) = P(A \cap B)/P(A)$. These are equal only when $P(A) = P(B)$. A common error is to assume that if $P(A|B)$ is high, then $P(B|A)$ is also high. This is the basis of the prosecutor's fallacy.
 
 **Mistake 2: Assuming that independence implies uncorrelatedness.**
-If two random variables $X$ and $Y$ are independent, then they are uncorrelated (their covariance is zero). However, the converse is not true: uncorrelated variables can be dependent. For example, let $X$ be uniform on $\{-1, 0, 1\}$ and $Y = X^2$. Then $X$ and $Y$ are uncorrelated but not independent.
+If two random variables $X$ and $Y$ are independent, then they are uncorrelated (their covariance is zero). However, the converse is not true: uncorrelated variables can be dependent. For example, let $X$ be uniform on ${-1, 0, 1}$ and $Y = X^2$. Then $X$ and $Y$ are uncorrelated but not independent.
 
 **Mistake 3: Forgetting Bayes' theorem.**
 Bayes' theorem states that $P(A|B) = P(B|A)P(A)/P(B)$. A common mistake is to ignore the prior $P(A)$ and the evidence $P(B)$, leading to incorrect updates of probabilities. Always use the full form of Bayes' theorem when updating beliefs based on new evidence.

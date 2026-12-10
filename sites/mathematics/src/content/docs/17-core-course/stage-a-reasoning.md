@@ -247,7 +247,7 @@ objects, its elements; sets $S, T$ are equal exactly when
 $\forall x\ (x \in S \leftrightarrow x \in T)$.
 
 **Ponder 6 (construct the operations).** Take two concrete sets,
-$S := \{a, b, c, d\}$ and $T := \{c, d, e, f\}$. Work by listing:
+$S := {a, b, c, d}$ and $T := {c, d, e, f}$. Work by listing:
 which elements belong to both at once? Which belong to at least one?
 Which belong to $S$ yet fail to belong to $T$? Each of your three
 answers was produced by running a *test* on a candidate element $x$,
@@ -267,9 +267,9 @@ Your first list is collected by the test $x \in S \land x \in T$,
 the second by $x \in S \lor x \in T$, the third by $x \in S \land x
 \notin T$. Read as definitions, each formula sweeps the test into a
 set:
-- $S \cap T := \{x : x \in S \land x \in T\}$.
-- $S \cup T := \{x : x \in S \lor x \in T\}$.
-- $S \setminus T := \{x : x \in S \land x \notin T\}$.
+- $S \cap T := {x : x \in S \land x \in T}$.
+- $S \cup T := {x : x \in S \lor x \in T}$.
+- $S \setminus T := {x : x \in S \land x \notin T}$.
 
 The fourth attempt is different in kind: it does not test one
 candidate $x$ but claims something about all of them at once,
@@ -286,8 +286,8 @@ is the licence Section 2 states next.
 </details>
 
 **Definition (bounded comprehension).** For a set $S$ and proposition
-$P$: $\{x \in S : P(x)\}$ collects the elements of $S$ satisfying
-$P$. The unbounded form $\{x : P(x)\}$ is forbidden; the next ponder
+$P$: ${x \in S : P(x)}$ collects the elements of $S$ satisfying
+$P$. The unbounded form ${x : P(x)}$ is forbidden; the next ponder
 is the reason.
 
 **Ponder 7 (the monster).** Let $R$ be "the set of all sets that
@@ -321,7 +321,7 @@ relation, an object $(a, b)$ that determines $a$ and $b$ uniquely.
 <summary>Compare your construction</summary>
 <div class="wn-spoiler-body">
 
-The recipe: $(a, b) := \{\{a\}, \{a, b\}\}$. It is justified by one
+The recipe: $(a, b) := {{a}, {a, b}}$. It is justified by one
 theorem: $(a, b) = (c, d) \leftrightarrow (a = c \land b = d)$
 (Problem 2 proves it). The ugliness is the price of building pairs
 from extensionality alone, with no new kinds of object declared.
@@ -344,9 +344,9 @@ element separately, in or out. $\blacksquare$
    steps).
 3. Prove: $\varnothing \in \mathcal{P}(\varnothing)$.
 4. Prove: $S \subseteq T \to S \cup T = T$.
-5. List $\mathcal{P}(\{a, b, c\})$ completely.
-6. Compute $(S \setminus T) \cup (T \setminus S)$ for $S = \{a, b\}$,
-   $T = \{b, c\}$.
+5. List $\mathcal{P}({a, b, c})$ completely.
+6. Compute $(S \setminus T) \cup (T \setminus S)$ for $S = {a, b}$,
+   $T = {b, c}$.
 7. Prove $S \cap (T \cup U) = (S \cap T) \cup (S \cap U)$ by element
    chase, citing the connective table.
 8. What paradox does unbounded comprehension produce, and which
@@ -359,10 +359,10 @@ element separately, in or out. $\blacksquare$
 **1.** $S = T :\Longleftrightarrow \forall x\ (x \in S
 \leftrightarrow x \in T)$. **2.** Let $x \in S \cap T$; the $\land$
 rule gives $x \in S$; so $S \cap T \subseteq S$. **3.** True:
-$\mathcal{P}(\varnothing) = \{\varnothing\}$. **4.** $\supseteq$
+$\mathcal{P}(\varnothing) = {\varnothing}$. **4.** $\supseteq$
 direct; $\subseteq$: $x \in S \cup T$ is $x \in S \lor x \in T$;
 either branch gives $x \in T$. **5.** $\varnothing$, the three
-singletons, the three pairs, the whole set. **6.** $\{a, c\}$: the
+singletons, the three pairs, the whole set. **6.** ${a, c}$: the
 elements in exactly one of the two sets. **7.** The chase reduces to
 $\land$ distributing over $\lor$, row-checked in Section 1. **8.**
 Russell's $R$: neither $R \in R$ nor $R \notin R$, violating the
@@ -376,12 +376,12 @@ classical-logic axiom; bounded comprehension is the repair, the move Ernst Zerme
 ## 3. Relations: Order and Equivalence
 
 **The naive conjecture.** "Order" means everything compares. Refuted
-immediately by Section 2: the singletons $\{a\}$ and $\{b\}$ neither
+immediately by Section 2: the singletons ${a}$ and ${b}$ neither
 contain each other. The repair is a definition, and you will
 construct its laws yourself.
 
 **Ponder 9 (construct the order laws).** Section 2 gave you
-$\subseteq$ on $\mathcal{P}(\{a, b\})$. Study its behaviour and
+$\subseteq$ on $\mathcal{P}({a, b})$. Study its behaviour and
 invent the three laws every "order" must satisfy, plus the extra law
 $\subseteq$ fails.
 
@@ -395,7 +395,7 @@ $\subseteq$ fails.
 - Transitive: $\forall a, b, c\ ((a \,R\, b \land b \,R\, c) \to a
   \,R\, c)$.
 - Totality: $\forall a, b\ (a \,R\, b \lor b \,R\, a)$, the law
-  $\subseteq$ fails on $\{\{a\}, \{b\}\}$.
+  $\subseteq$ fails on ${{a}, {b}}$.
 
 </div>
 </details>
@@ -406,7 +406,7 @@ $R \in \mathcal{P}(S \times S)$; write $x \,R\, y :\Longleftrightarrow
 laws; a total order when it also satisfies comparability.
 
 **Theorem (representation check).** $\subseteq$ on
-$\mathcal{P}(\{a, b\})$ is a partial order and not total.
+$\mathcal{P}({a, b})$ is a partial order and not total.
 
 *Proof.* Reflexive: $X \subseteq X$ for every subset, by definition.
 Antisymmetric: $X \subseteq Y$ and $Y \subseteq X$ is mutual
@@ -417,7 +417,7 @@ $\blacksquare$
 *In words:* the subset relation never surprises: everything contains
 itself, containment cannot run both ways between distinct sets, and
 containment chains. But it does not line its elements up in a row:
-$\{a\}$ and $\{b\}$ sit beside each other with no order between them.
+${a}$ and ${b}$ sit beside each other with no order between them.
 
 **Ponder 10 (sort the room).** Take the people in a room and sort
 them into groups by birth month: everyone born in January goes into
@@ -459,13 +459,13 @@ relation** when:
   \sim c))$.
 
 For $x \in S$, the **equivalence class** of $x$ is
-$[x] := \{y \in S : y \sim x\}$, the group that $x$ belongs to under
+$[x] := {y \in S : y \sim x}$, the group that $x$ belongs to under
 your sorting. The classes are what you built when you sorted the
 room: the January class, the February class, and so on.
 
 **Theorem (the partition correspondence).** The classes of an
 equivalence relation on $S$ form a disjoint cover of $S$; conversely,
-every disjoint cover $\{F_i\}$ of $S$ induces exactly one equivalence
+every disjoint cover ${F_i}$ of $S$ induces exactly one equivalence
 relation ("same $F_i$").
 
 **Ponder (attempt it).** The first direction's danger is overlap: two
@@ -516,7 +516,7 @@ section is the prototype of that construction.
 
 1. State the three order laws as formal $\forall$-statements.
 2. List the ordered pairs $(X, Y)$ with $X \subsetneq Y$ in the
-   $\mathcal{P}(\{a, b\})$ table.
+   $\mathcal{P}({a, b})$ table.
 3. Prove antisymmetry of $\subseteq$ from extensionality alone.
 4. State symmetry and transitivity formally.
 5. For the same-birth-month relation: state the rule in symbols and
@@ -535,8 +535,8 @@ section is the prototype of that construction.
 antisymmetric: $\forall a, b\ ((a \,R\, b \land b \,R\, a) \to a =
 b)$; transitive: $\forall a, b, c\ ((a \,R\, b \land b \,R\, c) \to
 a \,R\, c)$; total adds $\forall a, b\ (a \,R\, b \lor b \,R\, a)$.
-**2.** $(\varnothing, \{a\})$, $(\varnothing, \{b\})$,
-$(\varnothing, \{a, b\})$, $(\{a\}, \{a, b\})$, $(\{b\}, \{a, b\})$.
+**2.** $(\varnothing, {a})$, $(\varnothing, {b})$,
+$(\varnothing, {a, b})$, $({a}, {a, b})$, $({b}, {a, b})$.
 **3.** Mutual containment is extensionality. **4.** Symmetric:
 $\forall a, b\ ((a \sim b) \to (b \sim a))$; transitive:
 $\forall a, b, c\ ((a \sim b \land b \sim c) \to (a \sim c))$.
@@ -618,7 +618,7 @@ image.
 **Ponder (attempt it).** Construct $D$ before reading the proof.
 (Hint: $D$ must disagree with $f(s)$ *at* $s$, for every $s$.)
 
-*Proof.* $D := \{x \in S : x \notin f(x)\}$ (bounded comprehension).
+*Proof.* $D := {x \in S : x \notin f(x)}$ (bounded comprehension).
 If $f(s) = D$ for some $s$: $s \in D \leftrightarrow s \notin D$ by
 $D$'s definition, contradicting the classical-logic axiom. So $D$ is
 unhit. $\blacksquare$
@@ -635,7 +635,7 @@ same diagonal move Stage D will run against lists of the real line.
 4. Where do surjectivity and injectivity each enter the inverse
    construction?
 5. In the diagonal proof, which axiom does the contradiction invoke?
-6. For $S = \{a\}$: give $f: S \to \mathcal{P}(S)$ and an unhit
+6. For $S = {a}$: give $f: S \to \mathcal{P}(S)$ and an unhit
    subset.
 7. Prove: $f$ injective and $g \circ f$ injective imply $g$
    injective on $f$'s image.
@@ -654,7 +654,7 @@ g(f(x'))$ gives $f(x) = f(x')$ by $g$ injective, then $x = x'$ by $f$
 injective. **4.** Surjectivity: existence of the preimage;
 injectivity: its uniqueness. **5.** "$s \in D \leftrightarrow s
 \notin D$" is neither T nor F. **6.** $f(a) := \varnothing$; the
-unhit subset is $\{a\}$. **7.** $g(f(x)) = g(f(x'))$ gives $f(x) =
+unhit subset is ${a}$. **7.** $g(f(x)) = g(f(x'))$ gives $f(x) =
 f(x')$, then $x = x'$. **8.** Two functions with the same values on
 every input are the same set of pairs.
 
@@ -692,8 +692,8 @@ never $\exists y\ \forall x\ R(x, y)$.
 </div>
 </details>
 
-**The counterexample (representation).** Domain $\{a, b\}$; relation
-$L := \{(a, a), (b, b)\}$:
+**The counterexample (representation).** Domain ${a, b}$; relation
+$L := {(a, a), (b, b)}$:
 
 | $L$ | $a$ | $b$ |
 |---|---|---|
@@ -735,12 +735,12 @@ definition.
 :::note[Quick check]
 
 1. State the violated rule with $\forall/\exists$.
-2. Verify both quantified claims on $L = \{(a, a), (b, b)\}$.
+2. Verify both quantified claims on $L = {(a, a), (b, b)}$.
 3. What licence does a case proof need beyond exhaustion?
 4. Which shapes rest on the classical-logic axiom?
 5. Prove: $\exists y\ \forall x,\ R(x, y) \to \forall x\ \exists y,\
    R(x, y)$. Which direction is the false proof?
-6. Give $R$ on $\{a, b\}$ where both quantified claims hold.
+6. Give $R$ on ${a, b}$ where both quantified claims hold.
 7. Write the witness function $m$ explicitly for the mothers.
 8. Why does the counterexample need at least two elements?
 
@@ -782,8 +782,8 @@ Section 4; 5: Section 5).
 <div class="wn-spoiler-body">
 
 **1.** Axiom, definition, previously proved statement, rule-licensed
-consequence. **2.** $\{x \in S : P(x)\}$ collects inside a given $S$;
-unbounded $\{x : P(x)\}$ produces Russell's $R$. **3.** Classes are a
+consequence. **2.** ${x \in S : P(x)}$ collects inside a given $S$;
+unbounded ${x : P(x)}$ produces Russell's $R$. **3.** Classes are a
 disjoint cover; every disjoint cover induces exactly one equivalence
 relation. **4.** $g \circ f$ surjective: for $z \in U$, pick $t$
 with $g(t) = z$, then $x$ with $f(x) = t$; injective: $g(f(x)) =
@@ -803,22 +803,22 @@ generalised variable.
 results and require full written arguments.
 
 1. Prove $\subseteq$ on $\mathcal{P}(S)$ is a partial order
-   (reflexive, antisymmetric, transitive), then take $S = \{a, b\}$
+   (reflexive, antisymmetric, transitive), then take $S = {a, b}$
    and show it is not total.
    *(Hint: antisymmetry is extensionality; the transitivity chase is
    three licensed steps.)*
 2. Prove the pair law: $(a, b) = (c, d) \leftrightarrow (a = c \land
    b = d)$ for the Kuratowski recipe.
-   *(Hint: the case $a = b$ collapses $\{\{a\}, \{a, b\}\}$ to
-   $\{\{a\}\}$, forcing $c = d = a$; otherwise $\{a\} = \{c\}$ forces
+   *(Hint: the case $a = b$ collapses ${{a}, {a, b}}$ to
+   ${{a}}$, forcing $c = d = a$; otherwise ${a} = {c}$ forces
    $a = c$, then compare remaining members.)*
 3. Prove: the composition of two bijections is a bijection, and
    $(g \circ f)^{-1} = f^{-1} \circ g^{-1}$.
    *(Hint: the two inverting laws for the pair are
    $x = f^{-1}(g^{-1}((g \circ f)(x)))$ and
    $z = (g \circ f)(f^{-1}(g^{-1}(z)))$.)*
-4. Prove: there is no injective function from $\{x, y, z\}$ to
-   $\{u, v\}$, by exhaustive cases on $(f(x), f(y), f(z))$.
+4. Prove: there is no injective function from ${x, y, z}$ to
+   ${u, v}$, by exhaustive cases on $(f(x), f(y), f(z))$.
    *(Hint: every branch is a complete choice of outputs, and with
    two outputs some branch forces a collision.)*
 5. In the diagonal proof, attempt the same construction with

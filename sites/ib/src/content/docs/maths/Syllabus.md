@@ -491,7 +491,7 @@ If you get this wrong, revise: First and second derivative tests (Topic 5).
 - Let $y = \dfrac{3x + 2}{x - 1}$. Swap: $x = \dfrac{3y + 2}{y - 1}$.
 - $x(y - 1) = 3y + 2 \implies xy - x = 3y + 2 \implies xy - 3y = x + 2$
 - $y(x - 3) = x + 2 \implies f^{-1}(x) = \dfrac{x + 2}{x - 3}$
-- **Domain of $f^{-1}$:** $x \neq 3$ (i.e. $\mathbb{R} \setminus \{3\}$).
+- **Domain of $f^{-1}$:** $x \neq 3$ (i.e. $\mathbb{R} \setminus {3}$).
 
 If you get this wrong, revise: Finding inverse functions and domain restrictions (Topic 2).
 

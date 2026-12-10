@@ -33,11 +33,11 @@ categories:
 The real numbers can be classified into several nested subsets. Understanding these classifications
 is essential for working with the number system fluently.
 
-**Definition.** The set of **natural numbers** is $\mathbb{N} = \{1, 2, 3, \ldots\}$. The set of
-**integers** is $\mathbb{Z} = \{\ldots, -2, -1, 0, 1, 2, \ldots\}$.
+**Definition.** The set of **natural numbers** is $\mathbb{N} = {1, 2, 3, \ldots}$. The set of
+**integers** is $\mathbb{Z} = {\ldots, -2, -1, 0, 1, 2, \ldots}$.
 
 A **rational number** is any number that can be expressed as $\frac{p}{q}$ where $p \in \mathbb{Z}$
-$q \in \mathbb{Z} \setminus \{0\}$ And $p$ and $q$ have no common factors other than 1 (i.e. The
+$q \in \mathbb{Z} \setminus {0}$ And $p$ and $q$ have no common factors other than 1 (i.e. The
 Fraction is in its **lowest terms**).
 
 An **irrational number** is a real number that cannot be expressed as a fraction of two integers.
@@ -78,7 +78,7 @@ irrationality of $s$. $\blacksquare$
 
 **Proposition.** The product of a non-zero rational and an irrational number is irrational.
 
-**Proof.** Let $r \in \mathbb{Q} \setminus \{0\}$ and $s \notin \mathbb{Q}$. Suppose
+**Proof.** Let $r \in \mathbb{Q} \setminus {0}$ and $s \notin \mathbb{Q}$. Suppose
 $rs = q \in
 \mathbb{Q}$. Then $S = \frac{q}{r} \in \mathbb{Q}$ (since $R \neq 0$), a contradiction.
 $\blacksquare$
