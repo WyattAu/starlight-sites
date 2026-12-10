@@ -32,13 +32,13 @@ jobs:
         continue-on-error: true
         run: |
           npx --yes @lhci/cli@0.14.x autorun \
-            --collect.staticDistDir=sites/physics/dist \
-            --collect.numberOfRuns=3 \
-            --collect.url=http://localhost/index.html \
-            --collect.url=http://localhost/course/a1-models-not-truths/index.html \
-            --collect.url=http://localhost/3-electromagnetism/1_maxwell-s-equations/index.html \
-            --collect.url=http://localhost/practice-mechanics/index.html \
-            --collect.url=http://localhost/diagnostics/diag-physics/index.html
+            --collect.startServerCommand="npx --yes serve sites/physics/dist -l 39325 --no-clipboard" \
+            --collect.url=http://localhost:39325/ \
+            --collect.url=http://localhost:39325/course/a1-models-not-truths/ \
+            --collect.url=http://localhost:39325/3-electromagnetism/1_maxwell-s-equations/ \
+            --collect.url=http://localhost:39325/practice-mechanics/ \
+            --collect.url=http://localhost:39325/diagnostics/diag-physics/ \
+            --collect.numberOfRuns=3
 
       - name: Upload Lighthouse results
         uses: actions/upload-artifact@v4

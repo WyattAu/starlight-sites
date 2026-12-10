@@ -1542,3 +1542,47 @@ REMAINING QUEUE:
    ib maths x2 (+29/+28).
 4. Distractor-standard compliance sweep over the 285 existing
    questions (42% currently carry diagnoses).
+
+## PERF PHASE 0/1: INSTRUMENTATION + PHYSICS BASELINE (2026-12-10)
+
+COMMITS: cfe2dec29 (baseline + harness), follow-up workflow fix.
+Decisions locked by the user: RUM yes, FULL crawl yes, measure-first
+on the AEO fix, CWV thresholds yes.
+
+SHIPPED:
+- perf.yml: Lighthouse CI pilot (physics x 5 page classes x 3 runs,
+  advisory + artifact upload). First run failed on the lhci built-in
+  static server (ERRORED_DOCUMENT_REQUEST); switched to explicit
+  `serve` + clean URLs -- next push validates the fix.
+- scripts/build-memory.sh: peak-RSS capture per site (hosting01 runs).
+- crawlkit FULL baseline of physics: 307 pages crawled, 21,512
+  analyzer findings ALL severity=info (zero warnings/errors), 7
+  alerts empty. Baseline artifacts in docs/perf-baseline/.
+- docs/perf-audit.md: runbook, thresholds, instrumentation inventory.
+
+BASELINE CONFIRMATIONS (numbers, not hypotheses):
+1. DUPLICATE TITLES (SEO defect): 18x "Problem Set | Physics",
+   9x "Fourier Optics | Physics", 6x Flashcards, 6x Pitfalls,
+   6x SR-and-EM -- generic per-track titles collide across tracks.
+2. Descriptions + canonicals: 100% coverage (clean).
+3. Structured data: 0 entries stored -- JSON-LD coverage gap.
+4. CrUX: 0 rows (traffic below threshold) -- field p99 requires RUM.
+5. PRACTICE-PAGE AEO GAP CONFIRMED: /practice-mechanics/ serves
+   96,633 bytes with ZERO question text -- the entire Q&A corpus of
+   converted pages is client:only, invisible to crawlers and AI
+   engines. Static chapter control: 137 KB with content present.
+6. RUM: fully wired but DARK -- no CLOUDFLARE_ANALYTICS_TOKEN secret.
+   Enablement is ONE external action: create the Web Analytics token
+   in the CF dashboard, `gh secret set CLOUDFLARE_ANALYTICS_TOKEN`,
+   next push lights the beacon; web-vitals.js (vendored 4.2.4) is
+   already wired on flagship heads to send LCP/CLS/INP/TTFB.
+
+NEXT SESSION QUEUE:
+1. RUM token (user action) -> beacon live -> first real field CWV.
+2. Lighthouse pilot iteration (serve fix validation) -> first lab
+   LCP/INP/CLS numbers per page class.
+3. Duplicate-title fix campaign (45+ pages: per-track title
+   templates in the generator or frontmatter).
+4. Maths repair campaign: 189 soft findings.
+5. JSON-LD coverage: verify emission, add schema where missing.
+6. Practice-page AEO fix decision (SSR stems vs static summaries).
