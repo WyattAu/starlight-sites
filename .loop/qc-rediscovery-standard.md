@@ -1586,3 +1586,19 @@ NEXT SESSION QUEUE:
 4. Maths repair campaign: 189 soft findings.
 5. JSON-LD coverage: verify emission, add schema where missing.
 6. Practice-page AEO fix decision (SSR stems vs static summaries).
+
+## LHCI ITERATION NOTE (2026-12-10, session end)
+
+The perf workflow ran (job success via continue-on-error) but no
+Lighthouse reports were produced -- the artifact path matched nothing
+and the log shows no scores. The serve-method fix (explicit `serve`
++ clean URLs) did not complete a successful collect either, OR the
+collect wrote to a different cwd. NEXT STEP: add `ls -la
+.lighthouseci/` + full lhci log dump to the workflow, run once, and
+read exactly what lhci did. Advisory throughout; nothing blocked.
+
+ crawl baseline + harness + runbook all shipped this session
+(commits cfe2dec29, ae3a98919); physics baseline results confirmed:
+duplicate titles (45+ pages), practice-page AEO gap (zero question
+text in served HTML), CrUX empty (RUM pending the CF token),
+descriptions/canonicals at 100%.
