@@ -1645,3 +1645,39 @@ NEXT SESSION QUEUE:
 3. Ladder retrofit backlog: 101 ladders under the per-block lens.
 4. Duplicate-content policy decision (25 flat-vs-index pairs).
 5. Conversions + diagnoses sweep unchanged.
+
+## MATHS CAMPAIGN COMPLETE: SCANNER FULLY HARD (2026-12-10)
+
+COMMIT: 78e7d9720. Gate green with every KaTeX class blocking.
+
+RESULT: the 189-class soft worklist (literal-brace + left/right)
+cleared and flipped to HARD. Scanner state: 3,419 files, 0 hard, 0
+soft -- every KaTeX corruption class now blocks the gate.
+
+THE CAMPAIGN:
+- Pass 1 (span-gated): 2,180 spans repaired across 294 files --
+  escaped grouping braces (\\{ \\}) in inline and display math,
+  concentrated in the ap maths practice pages and alevel content.
+  The 50-finding report cap had hidden the true scale.
+- Pass 2 (line-scoped): 17 lines in 9 files -- prose pseudo-math
+  without $ delimiters (flashcards pages).
+- Laplace: \\right restored after a carriage-return escape ate its
+  leading character -- NEW corruption class logged: escape-eaten
+  command heads (Ight = \\right minus \\r). Fleet sweep found no
+  other victims.
+- Classes flipped to hard: literal-brace, left/right.
+
+CUMULATIVE GATE STATE (all blocking, all at zero):
+- backslash-doubling commands, unbalanced $, unbalanced environments,
+  left/right balance, literal-brace grouping, spacing commands
+- plus the content lints: asides, prose-damage, duplicate titles
+  (0 collisions fleet-wide), landing pages (0 failing)
+
+REMAINING QUEUE (unchanged):
+1. Ladder retrofit backlog: 101 ladders (trap/tags/hint) under the
+   per-block lens -- true compliance 148/249.
+2. Duplicate-content policy decision (25 flat-vs-index page pairs).
+3. Conversions: python basics, ib english/history, statistical-
+   mechanics, cbse physics, ib maths x2.
+4. RUM token (user dashboard action) -> field CWV.
+5. Lighthouse pilot: one debug iteration (artifact upload empty).
