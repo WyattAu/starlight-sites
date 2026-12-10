@@ -1602,3 +1602,46 @@ read exactly what lhci did. Advisory throughout; nothing blocked.
 duplicate titles (45+ pages), practice-page AEO gap (zero question
 text in served HTML), CrUX empty (RUM pending the CF token),
 descriptions/canonicals at 100%.
+
+## DUPLICATE-TITLE CAMPAIGN COMPLETE (2026-12-10)
+
+COMMIT: cf82ed218. Gate green. All lints clean, KaTeX 0 hard.
+
+RESULT: 177 collision groups / 438 pages found by the fleet-wide
+frontmatter scan; 490 titles deduplicated (438 context qualifiers +
+52 role-based fixes); final residual collision groups: **0 across all
+46 sites**.
+
+THE CAMPAIGN IN THREE PASSES:
+1. Section-context qualifiers: "Problem Set -- Classical Mechanics",
+   "Diagnostics -- Physics", language-qualified variants for the
+   languages site's nested structure.
+2. First pass left 123 residual groups + created some triple-
+   qualified titles (substring idempotency too loose). REVERTED via
+   git checkout, redone with exact-match pairing only.
+3. Role-based pass for the structural class: superseded flat-page +
+   section-hub pairs (the dir migration left both). Content pages
+   keep the clean title (they carry the inbound links: 2-33 each);
+   section hubs get "(Overview)"; intro pages "(Introduction)";
+   detail pages get their stem.
+
+STRUCTURAL DISCOVERY: the residual 230 were NOT title problems --
+they are duplicate-content pages from the flat-to-directory
+migration (old flat .md + new dir/index.md coexisting). 25 of them
+carry 2-33 inbound links each; deletion is NOT safe without
+redirects. The role-based titles resolve the SEO symptom; the
+content-dedup question (consolidate or keep both) remains a policy
+decision for the site owners. Flagged in the content audit.
+
+AUDIT TOOLING NOTE: the fleet-wide title scanner (same pattern as
+check-katex.py) is a candidate gate -- zero collisions is now the
+fleet state; a blocking gate preserves it.
+
+NEXT SESSION QUEUE:
+1. Maths repair campaign: 189 soft findings (left/right,
+   literal-brace) -- then flip to hard.
+2. Landing-page worklist: 12 pages (done) -- NEW: verify the 12
+   fixed pages render correctly (lint clean, links real).
+3. Ladder retrofit backlog: 101 ladders under the per-block lens.
+4. Duplicate-content policy decision (25 flat-vs-index pairs).
+5. Conversions + diagnoses sweep unchanged.
