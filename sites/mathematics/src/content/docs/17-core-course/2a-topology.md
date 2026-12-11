@@ -253,15 +253,33 @@ whole real line is, topologically, a finite interval. $\blacksquare$
 **Quick check.**
 :::note[Quick check]
 
-1. Define continuity through preimages.
-2. Why does composition preserve continuity?
-3. What is a homeomorphism?
-4. Which pairs of intervals are provably homeomorphic on this page?
-5. Which theorem makes $\varepsilon$–$\delta$ equal to the open-set definition?
+1. (M) Define continuity through preimages.
+2. (M) Why does composition preserve continuity?
+3. (E) Explain what makes two spaces homeomorphic.
+4. (M) Which pairs of intervals are provably homeomorphic on this page?
+5. (E) Which theorem makes $\varepsilon$–$\delta$ equal to the open-set definition?
 
-*Answers:* **1.** The preimage of every open set is open. **2.** $(g \circ f)^{-1}(U) = f^{-1}(g^{-1}(U))$ and preimages inherit openness step by step (Theorem 2.1). **3.** A continuous bijection with continuous inverse. **4.** Any two nonempty open intervals, by affine maps; also $(0,1) \cong \mathbb{R}$ via $\tan$. **5.** Theorem 2.2.
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 5)</summary>
+<div class="wn-spoiler-body">
 
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+Slot 4: $(0, 1) \cong \mathbb{R}$ via a $	an$ rescaling -- the open interval bends to the whole line.
+
+Slot 5: the $\varepsilon$--$\delta$ contract translates verbatim: the $\varepsilon$-ball becomes an arbitrary open set.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The preimage of every open set is open. **2.** $(g \circ f)^{-1}(U) = f^{-1}(g^{-1}(U))$ and preimages inherit openness step by step (Theorem 2.1). **3.** A continuous bijection with continuous inverse. **4.** Any two nonempty open intervals, by affine maps; also $(0,1) \cong \mathbb{R}$ via $\tan$. **5.** Theorem 2.2.
+
+The trap is defining continuity by images of opens: continuity controls PREIMAGES -- the image of an open set under a continuous map need not be open.
+
+</div>
+</details>
 :::
 ## 3. Closed Sets, Interior, Closure
 
@@ -309,13 +327,37 @@ limit points of $A$ are **isolated**.
 **Quick check.**
 :::note[Quick check]
 
-1. Define closed.
-2. Describe $\overline{A}$ in two equivalent ways.
-3. What is a limit point of $A$?
-4. Compute $\overline{[0,1)}$ in $\mathbb{R}$.
-5. What does a point outside $\overline{A}$ have?
+1. (M) Define closed.
+2. (M) Describe $\overline{A}$ in two equivalent ways.
+3. (E) What is a limit point of $A$?
+4. (M) Compute $\overline{[0,1)}$ in $\mathbb{R}$.
+5. (M) What does a point outside $\overline{A}$ have?
 
-*Answers:* **1.** Its complement is open. **2.** The smallest closed superset; equivalently, the set of points whose every neighbourhood meets $A$. **3.** A point whose every neighbourhood meets $A$ in a point other than itself. **4.** $[0, 1]$ (Proposition 3.2's example method). **5.** A neighbourhood disjoint from $A$.
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 4)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: a limit point has every punctured neighbourhood meeting $A$ -- the point itself need not belong.
+
+Slot 4: $[0, 1)$ accumulates at $1$ -- every open interval around $1$ meets $[0, 1)$.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Its complement is open. **2.** The smallest closed superset; equivalently, the set of points whose every neighbourhood meets $A$. **3.** A point whose every neighbourhood meets $A$ in a point other than itself. **4.** $[0, 1]$ (Proposition 3.2's example method). **5.** A neighbourhood disjoint from $A$.
+
+The trap is reading the closure as the set of limit points alone: the closure contains $A$ ITSELF too -- $\overline{A} = A \cup A'$, the union of the set with its limit points.
+
+</div>
+</details>
+
+The trap is reading the closure as the set of limit points alone: the closure contains $A$ ITSELF too -- $\overline{A} = A \cup A'$, the union of the set with its limit points.
+
+
 
 :::
 ## 4. Subspaces and Products
@@ -368,13 +410,37 @@ product is the categorical product in $\mathbf{Top}$.
 **Quick check.**
 :::note[Quick check]
 
-1. What are the opens of a subspace $A \subseteq X$?
-2. When is $g: Y \to A$ continuous?
-3. What is a box in $X \times Z$?
-4. What does the product topology contain at minimum?
-5. State the product's characteristic property.
+1. (M) Explain what the opens of a subspace $A \subseteq X$ are.
+2. (M) When is $g: Y \to A$ continuous?
+3. (M) What is a box in $X \times Z$?
+4. (M) What does the product topology contain at minimum?
+5. (H) Formulate the product's characteristic property.
 
-*Answers:* **1.** Intersections $A \cap U$ with $U$ open in $X$. **2.** Exactly when its composite with the inclusion $A \hookrightarrow X$ is (Proposition 4.1). **3.** $U \times V$ with $U$, $V$ open. **4.** All unions of boxes. **5.** $f$ into $X \times Z$ is continuous iff both components are (Proposition 4.2).
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: the product topology is the COARSEST making both projections continuous -- boxes alone are too fine to be forced.
+
+Slot 5: a map into a product is continuous iff its components are -- that IS the characteristic property, and it pins the topology down.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Intersections $A \cap U$ with $U$ open in $X$. **2.** Exactly when its composite with the inclusion $A \hookrightarrow X$ is (Proposition 4.1). **3.** $U \times V$ with $U$, $V$ open. **4.** All unions of boxes. **5.** $f$ into $X \times Z$ is continuous iff both components are (Proposition 4.2).
+
+The trap is putting box topologies on infinite products: the box topology is strictly finer than the product topology, and every decent theorem (compactness of products) dies in the box version.
+
+</div>
+</details>
+
+The trap is putting box topologies on infinite products: the box topology is strictly finer than the product topology, and every decent theorem (compactness of products) dies in the box version.
+
+
 
 :::
 ## 5. Hausdorff Spaces
@@ -399,13 +465,37 @@ overlap lies in $U \cap V = \emptyset$: contradiction. $\blacksquare$
 **Quick check.**
 :::note[Quick check]
 
-1. Define Hausdorff.
-2. Why are metric spaces Hausdorff?
-3. What does Hausdorff give for singletons?
-4. What does it give for convergent sequences?
-5. Is the indiscrete two-point space Hausdorff?
+1. (E) Define Hausdorff.
+2. (M) Why are metric spaces Hausdorff?
+3. (M) What does Hausdorff give for singletons?
+4. (M) What does it give for convergent sequences?
+5. (E) Is the indiscrete two-point space Hausdorff?
 
-*Answers:* **1.** Distinct points have disjoint neighbourhoods. **2.** Balls of radius $d(x,y)/2$ separate (Proposition 5.1). **3.** Closed. **4.** At most one limit. **5.** No: the only nonempty open set is the whole space.
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 4)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: separate $x$ from $y$ with disjoint opens -- a singleton in a Hausdorff space is closed, being the intersection of all such neighbourhoods.
+
+Slot 4: two limits of the same sequence would need disjoint neighbourhoods, and the sequence eventually sits in each -- contradiction.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Distinct points have disjoint neighbourhoods. **2.** Balls of radius $d(x,y)/2$ separate (Proposition 5.1). **3.** Closed. **4.** At most one limit. **5.** No: the only nonempty open set is the whole space.
+
+The trap is treating the indiscrete space as pathological trivia: with no disjoint opens, sequences converge to EVERY point at once -- Hausdorff is exactly the axiom that makes limits unique.
+
+</div>
+</details>
+
+The trap is treating the indiscrete space as pathological trivia: with no disjoint opens, sequences converge to EVERY point at once -- Hausdorff is exactly the axiom that makes limits unique.
+
+
 
 :::
 ## 6. Connectedness
@@ -494,13 +584,37 @@ topologically, before any measure or limit theory.
 **Quick check.**
 :::note[Quick check]
 
-1. Define separation and connectedness.
-2. Why is a continuous image of a connected space connected?
-3. Why is every interval connected, given $[a,b]$ is?
-4. State the intermediate value theorem's mechanism.
-5. Is $\mathbb{Q}$ connected?
+1. (M) Define separation and connectedness.
+2. (M) Why is a continuous image of a connected space connected?
+3. (M) Why is every interval connected, given $[a,b]$ is?
+4. (E) State the intermediate value theorem's mechanism.
+5. (M) Is $\mathbb{Q}$ connected?
 
-*Answers:* **1.** A separation is a cover by two disjoint nonempty opens; connected means none exists. **2.** A separation of the image pulls back to one of the domain (Theorem 6.2). **3.** A hypothetical separation restricts to a closed subinterval, contradicting Theorem 6.1. **4.** Nonattainment of the intermediate value splits $[a,b]$ into two preimage half-spaces, a separation (Corollary 6.4). **5.** No: split at $\sqrt{2}$ (Proposition 6.6).
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: glue $[a, b]$ to the image of a continuous map -- continuous images of connected sets are connected, and $\mathbb{R}$'s intervals are exactly its connected subsets.
+
+Slot 5: $\mathbb{Q} = \mathbb{Q} \cap (-\infty, \sqrt{2}) \cup \mathbb{Q} \cap (\sqrt{2}, \infty)$ -- a separation by irrational cuts.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** A separation is a cover by two disjoint nonempty opens; connected means none exists. **2.** A separation of the image pulls back to one of the domain (Theorem 6.2). **3.** A hypothetical separation restricts to a closed subinterval, contradicting Theorem 6.1. **4.** Nonattainment of the intermediate value splits $[a,b]$ into two preimage half-spaces, a separation (Corollary 6.4). **5.** No: split at $\sqrt{2}$ (Proposition 6.6).
+
+The trap is assuming connectedness is inherited by dense subsets: $\mathbb{Q}$ sits densely in $\mathbb{R}$ yet is totally disconnected -- connectedness lives in the completeness $\mathbb{Q}$ lacks.
+
+</div>
+</details>
+
+The trap is assuming connectedness is inherited by dense subsets: $\mathbb{Q}$ sits densely in $\mathbb{R}$ yet is totally disconnected -- connectedness lives in the completeness $\mathbb{Q}$ lacks.
+
+
 
 :::
 ## 7. Compactness
@@ -611,14 +725,38 @@ separates $[0, 2\pi]$ from $[0, 2\pi)$.
 **Quick check.**
 :::note[Quick check]
 
-1. Define compactness.
-2. Why is a closed subset of a compact space compact?
-3. Why is a continuous image of a compact space compact?
-4. Why are compact subsets of Hausdorff spaces closed?
-5. What mechanism proves the extreme value theorem?
-6. Why is $[0, 2\pi)$ not compact?
+1. (E) Define compactness.
+2. (M) Why is a closed subset of a compact space compact?
+3. (M) Why is a continuous image of a compact space compact?
+4. (M) Why are compact subsets of Hausdorff spaces closed?
+5. (M) What mechanism proves the extreme value theorem?
+6. (M) Why is $[0, 2\pi)$ not compact?
 
-*Answers:* **1.** Every open cover has a finite subcover. **2.** Add the complement to the cover; a finite subcover minus the complement covers the subset (Theorem 7.2 i). **3.** Pull the cover back, take a finite subcover, push it forward (Theorem 7.2 ii). **4.** Each outside point separates finitely from the set (Theorem 7.2 iii). **5.** The image is compact, hence closed and bounded; the supremum is then attained (Corollary 7.3). **6.** The cover ${(-1, 2\pi - 1/n)}$ has no finite subcover (wrap-map example).
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: in a Hausdorff space, a point outside a compact set has a neighbourhood separated from the set -- finitely many such opens cover the compact set.
+
+Slot 6: the cover $\{(1/n, 3)\}$ has no finite subcover of $[0, 2\pi)$ -- the missing endpoint is where compactness dies.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Every open cover has a finite subcover. **2.** Add the complement to the cover; a finite subcover minus the complement covers the subset (Theorem 7.2 i). **3.** Pull the cover back, take a finite subcover, push it forward (Theorem 7.2 ii). **4.** Each outside point separates finitely from the set (Theorem 7.2 iii). **5.** The image is compact, hence closed and bounded; the supremum is then attained (Corollary 7.3). **6.** The cover ${(-1, 2\pi - 1/n)}$ has no finite subcover (wrap-map example).
+
+The trap is reading compactness as boundedness or closedness alone: it is an EVERY-OPEN-COVER statement -- half-open intervals are bounded and closed on one side, yet fail the finite-subcover test.
+
+</div>
+</details>
+
+The trap is reading compactness as boundedness or closedness alone: it is an EVERY-OPEN-COVER statement -- half-open intervals are bounded and closed on one side, yet fail the finite-subcover test.
+
+
 
 :::
 ## 8. Problems
