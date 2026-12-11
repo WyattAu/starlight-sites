@@ -572,7 +572,7 @@ Slot 8: $\int K \, dA$ depends only on $\chi$ -- deform the metric as wildly as 
 **1.** A smoothly varying inner product on each tangent space, varying smoothly across the manifold -- the structure that makes lengths and angles intrinsic.
 **2.** Metric completeness iff geodesic completeness and
 minimising geodesics between points; engines: Stage G's geodesic
-ODEs and 2B's completeness. **3.** $\int K \, dA + \int_{\partial} k_g \, ds = 2\pi \chi(S)$, the Gauss-Bonnet identity linking curvature, boundary turn, and Euler characteristic.)$. **4.** $0$ for the flat torus, and by
+ODEs and 2B's completeness. **3.** $\int K \, dA + \int_{\partial} k_g \, ds = 2\pi \chi(S)$, the Gauss-Bonnet identity linking curvature, boundary turn, and Euler characteristic. **4.** $0$ for the flat torus, and by
 Gauss-Bonnet for *every* metric on the torus: no metric has
 everywhere positive curvature. **5.** Stage J's Stokes theorem, via Section 5's Euler class -- the global topological term absorbs the local curvature integral.
 **6.** On the flat torus $\mathbb{R}^2/\mathbb{Z}^2$, the connection is trivial, so $\nabla_{\gamma'} \gamma' = 0$ is the straight-line equation in the plane; projected to the quotient, those are exactly the geodesics. **7.** The sphere is complete, so any two points are joined by a geodesic realising the distance: minimising paths exist, not merely approach. **8.** Gauss's theorema egregium makes $K$ intrinsic, and Gauss-Bonnet equates its integral to $2\pi\chi$, a topological constant of the surface: changing the metric changes $K$ pointwise but not the integral.
