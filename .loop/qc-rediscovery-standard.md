@@ -1681,3 +1681,40 @@ REMAINING QUEUE (unchanged):
    mechanics, cbse physics, ib maths x2.
 4. RUM token (user dashboard action) -> field CWV.
 5. Lighthouse pilot: one debug iteration (artifact upload empty).
+
+## RETROFIT CAMPAIGN OPENED: stage-g COMPLETE (2026-12-11)
+
+COMMIT: 27e233f3c. Gate green.
+
+CAMPAIGN STATE: 102 non-compliant ladders under the per-block lens,
+ALL in the maths 17-core-course (the per-file lens had hidden the
+later blocks of every multi-section file). stage-g (8 ladders, the
+biggest file) fully retrofitted: 156/249 compliant.
+
+THE PROVEN PATTERN (codified in .loop/retrofit-ladder-blocks.py):
+- config JSON per file: block -> levels string (EMH per item),
+  2 authored nudges, trap sentence, recall stem rewrites
+- mechanics: tag insertion, nudge layer before Answers, trap moved
+  INSIDE the answers body, stem rewrites
+- run: python3 .loop/retrofit-ladder-blocks.py <page.md> <config.json>
+
+THREE LESSONS PAID FOR:
+1. Stale offsets: block spans computed once shifted after every edit
+   -- edits landed across boundaries. Fix: re-read the file and
+   re-find spans EVERY iteration.
+2. Trap termination: the trap paragraph inserted after the body's
+   final \n\n broke the capture pattern (\\n\\n</div>) -- the audit
+   then swallowed content past the block. Fix: normalize to
+   \\n\\n<trap>\\n\\n</div>.
+3. Tag-aware recall: tags now precede stems ((E) State...) -- the
+   RECALL regex must look past them or the recall gate goes vacuous
+   for exactly the ladders that were just improved. Fixed.
+
+REMAINING CAMPAIGN (94 ladders / 16 files, by ladder count):
+stage-i (7), stage-n (6), stage-m (6), 2a-topology (6), stage-d (5),
+f9 (5), stage-o (4), stage-l (4), stage-c (4), stage-b (4),
+3d-stokes (4), 3a-manifolds (4), 1b-linear-algebra (4),
+1a-categories (4), 1d-inner-products (4), h5 (3), h4 (3),
+stage-k (3). Each file = one session pass (author config, run tool,
+verify). Recall-rewrite + nudge authoring needs the file's real
+item texts.
