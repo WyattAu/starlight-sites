@@ -1718,3 +1718,34 @@ f9 (5), stage-o (4), stage-l (4), stage-c (4), stage-b (4),
 stage-k (3). Each file = one session pass (author config, run tool,
 verify). Recall-rewrite + nudge authoring needs the file's real
 item texts.
+
+## ECHO CLEARED + RECALL REWRITES (2026-12-11, continued)
+
+COMMIT: 648cdd3ff. Gate green. All lints clean, KaTeX 0 hard.
+
+DELIVERED:
+- Echo answers: 5 -> 0 fleet-wide (h5 x2, stage-a, stage-c, stage-g
+  trap tail reworded fresh).
+- stage-i fully compliant (7 ladders): tags, nudges, trap-in-body,
+  recall rewrites.
+- 9 recall-only ladders fixed with one analytical stem rewrite each
+  (f9, j6-j7, noether, small-oscillations, microcanonical,
+  response-functions, irreversible, schrodinger, GR).
+- Tool hardening: json import, int config keys, full soft-report cap
+  (the 50-line cap was hiding the true worklist scale).
+- Audit RECALL regex: tag-aware (looks past (E)/(M)/(H)).
+
+STATE: 157/249 fully compliant. Recall overuse 46/249 (18%).
+Echo 0. Bare 69 items across the remaining backlog.
+
+REMAINING BACKLOG (by class):
+1. TAGS+HINT+TRAP retrofits: ~85 ladders (the campaign pattern runs
+   at ~1 file per session pass).
+2. BARE answers: 69 items across the retrofit backlog (fixed per
+   file as retrofits land).
+3. RECALL overuse: 46 ladders (stem rewrites).
+4. Duplicate-content policy (25 flat-vs-index pairs): user decision.
+5. RUM token: user dashboard action.
+
+NEXT SESSION: continue the campaign at the next biggest file
+(stage-n or stage-m, 6 ladders each), running the codified tool.
