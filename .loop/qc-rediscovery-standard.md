@@ -1819,3 +1819,32 @@ C. details-without-body (stage-i block 2 style): wrap-then-retrofit.
 NEXT SESSION: stage-d (5 ladders) + f9 (5) -- class A direct
 retrofits; then stage-c/stage-b/3d/3a/1b/1a/1d/h5/h4/stage-k (3-4
 each; inspect classes first).
+
+## F9 + STAGE-D COMPLETE (2026-12-11)
+
+COMMIT: f44b04bd2. Gate green. All lints clean, KaTeX 0 hard.
+
+f9-canonical-forms (5 ladders): triangularisation, nilpotents/minimal
+polynomial, Jordan blocks, rational canonical form -- class A direct
+retrofit + bare extension. stage-d (5 ladders): cuts/embedding,
+decimals/0.999, countability, ordinals/transfinite induction, axiom
+of choice/Zorn -- class C-normalised then retrofitted (the page's
+spoiler bodies had single-newline spacing; normalised to the audit's
+capture shape FIRST, which revealed the blocks to the audit).
+
+TOOL FIX: tagging now scoped to the question region (pre-spoiler) --
+answer-numbered lines no longer consume levels or receive tags.
+Root cause: stage-d's blocks count 16 numbered lines (8 Q + 8 A),
+which failed the naive count and double-tagged nothing.
+
+CAMPAIGN STATE: 43 ladders retrofitted (stage-g 8, stage-i 7,
+stage-n 6, stage-m 6, 2a 6, f9 5, stage-d 5). Compliance:
+178/249 (was 148 at campaign start; +30).
+
+REMAINING BACKLOG (71 ladders / 13 files, worst-first):
+stage-c (4), stage-b (4), 3d-stokes (4), 3a-manifolds (4),
+1b-linear-algebra (4), 1a-categories (4), 1d-inner-products (4),
+h5-quotient-topology (3), h4-approximation (3), stage-k (3),
+stage-o (4), stage-l (4), stage-o/1a... plus smaller tails.
+NEXT SESSION: stage-c + stage-b + 3d-stokes (12 ladders), then the
+1a/1b/1d/3a quartet.
