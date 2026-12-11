@@ -1767,3 +1767,23 @@ not a prefix -- prefixes leave orphan tails.
 
 CAMPAIGN STATE: 21 ladders retrofitted (stage-g 8, stage-i 7,
 stage-n 6). Remaining: 87 ladders / 14 files.
+
+## STAGE-M COMPLETE + BIOME FIX (2026-12-11)
+
+COMMIT: 575f0c763 (stage-m), e69083e4a (biome trailing newlines).
+Gate green.
+
+stage-m (6 ladders) fully retrofitted: Banach/Hilbert spaces, spectral
+theorem, weak convergence and distributions, Sobolev spaces and
+Lax-Milgram, Laplacian/Fredholm alternative, unbounded operators and
+Stone's theorem -- tags, nudges, trap-in-body, recall rewrites, 2 bare
+extensions.
+
+INCIDENT: the first push failed Biome format -- 3 crawl-artifact JSONs
+(docs/alerts.json, docs/metrics.json, docs/perf-baseline/alerts.json)
+missing trailing newlines. Fixed + committed; gate green after.
+LESSON: crawl-artifact JSONs get linted -- write them with trailing
+newlines (the content-audit imports them as artifacts).
+
+CAMPAIGN STATE: 27 ladders retrofitted (stage-g 8, stage-i 7,
+stage-n 6, stage-m 6). Remaining: 75 ladders / 13 files.
