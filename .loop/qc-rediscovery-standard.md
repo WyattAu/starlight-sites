@@ -1749,3 +1749,21 @@ REMAINING BACKLOG (by class):
 
 NEXT SESSION: continue the campaign at the next biggest file
 (stage-n or stage-m, 6 ladders each), running the codified tool.
+
+## STAGE-N COMPLETE (2026-12-10)
+
+COMMIT: 769695636. Gate green, KaTeX 0 hard, 162/249 compliant.
+
+stage-n (6 ladders) fully retrofitted: homology, Betti numbers, de
+Rham cohomology, fibre bundles/curvature, Gauss-Bonnet,
+representation theory -- tags, nudges, trap-in-body, recall
+rewrites, bare extensions.
+
+INCIDENT: my Gauss-Bonnet bare-answer fix replaced a PREFIX of the
+segment, leaving a duplicated remnant (`)$`) that broke $-parity
+(1 hard finding). Caught by the scanner immediately, fixed same
+session. LESSON: bare-segment fixes must match the FULL segment,
+not a prefix -- prefixes leave orphan tails.
+
+CAMPAIGN STATE: 21 ladders retrofitted (stage-g 8, stage-i 7,
+stage-n 6). Remaining: 87 ladders / 14 files.
