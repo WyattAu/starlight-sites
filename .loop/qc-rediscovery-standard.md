@@ -1787,3 +1787,35 @@ newlines (the content-audit imports them as artifacts).
 
 CAMPAIGN STATE: 27 ladders retrofitted (stage-g 8, stage-i 7,
 stage-n 6, stage-m 6). Remaining: 75 ladders / 13 files.
+
+## 2A-TOPOLOGY COMPLETE + INLINE-ANSWERS PATTERN (2026-12-11)
+
+COMMIT: c6710cbea. Gate green. All lints clean, KaTeX 0 hard.
+
+2a-topology (6 ladders) fully retrofitted AND converted: the blocks
+used INLINE `*Answers:*` paragraphs (no spoiler structure) -- the
+campaign's third structural class. Conversion = wrap the inline
+answers into the standard details/spoiler-body structure, authored
+trap inside, nudge layer before.
+
+THE PHANTOM REGEX MYSTERY SOLVED (2 hours, 4 hypotheses eliminated):
+my pattern `\\*Answers:\\*\\* ` demanded colon-star-STAR-space, but
+the text is `*Answers:* ` -- colon-star-SPACE-star-star. One
+misplaced asterisk. NOT unicode lookalikes (hex-checked), NOT module
+shadowing (re.__file__ verified), NOT an interpreter bug (synthetic
+strings matched). Lesson: when a regex fails on text you can SEE,
+char-code dump the exact region and diff it against the pattern
+CHARACTER BY CHARACTER before forming exotic hypotheses.
+
+CAMPAIGN STATE: 27 ladders retrofitted (stage-g 8, stage-i 7,
+stage-n 6, stage-m 6, 2a 6) = 173/249 compliant. Remaining: 76
+ladders / 13 files.
+
+STRUCTURAL CLASSES for the campaign tool:
+A. Spoiler-body answers (standard): direct retrofit.
+B. Inline `*Answers:*` paragraphs: convert-then-retrofit (2a done).
+C. details-without-body (stage-i block 2 style): wrap-then-retrofit.
+
+NEXT SESSION: stage-d (5 ladders) + f9 (5) -- class A direct
+retrofits; then stage-c/stage-b/3d/3a/1b/1a/1d/h5/h4/stage-k (3-4
+each; inspect classes first).
