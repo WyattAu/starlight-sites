@@ -234,20 +234,31 @@ territory; this section supplies the definition and the vigilance.)
 
 :::note[Quick check]
 
-1. Define the series and its sum, and evaluate the geometric series
+1. (E) Explain what the sum of a series means, and evaluate the geometric series
    at $x = 1/3$.
-2. State the comparison theorem and name the completeness fact it
+2. (M) State the comparison theorem and name the completeness fact it
    consumes.
-3. Show $\sum 1/k^2$ converges (which test, against what?).
-4. Give the pointwise limit of $f_k(x) = x^k$ on $[0, 1]$ and state
+3. (M) Show $\sum 1/k^2$ converges (which test, against what?).
+4. (M) Give the pointwise limit of $f_k(x) = x^k$ on $[0, 1]$ and state
    why the limit is discontinuous.
-5. State uniform convergence, and what it adds to the pointwise
+5. (M) Formulate uniform convergence, and explain what it adds to the pointwise
    contract.
-6. Prove the harmonic series diverges by grouping terms in blocks
+6. (M) Prove the harmonic series diverges by grouping terms in blocks
    $[2^m, 2^{m+1})$.
-7. Where do the limit laws enter the geometric series' evaluation?
-8. Why is $x^k$ on $[0, 1]$ the standard counterexample to
+7. (H) Where do the limit laws enter the geometric series' evaluation?
+8. (M) Why is $x^k$ on $[0, 1]$ the standard counterexample to
    exchanging limit and continuity?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 6 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 6: group dyadic blocks $[2^m, 2^{m+1})$ -- each block's sum is at least its shortest term times its length, so the partial sums grow like $m/2$.
+
+Slot 8: each $f_k$ is continuous and the pointwise limit jumps at $x = 1$ -- ask what uniformity would have prevented exactly that.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -265,10 +276,10 @@ must serve every $x$ simultaneously at each tolerance; pointwise
 allows a private threshold per point.
 **6.** Each block's sum is at least its last term $2^{-(m+1)}$ times its length $2^m$, which is $1/2$: the partial sums exceed $m/2$ and are unbounded. **7.** The partial-sum identity $s_n = (1 - x^n)/(1 - x)$ needs $x^n \to 0$ (the contract) and passage to the limit in a quotient with nonvanishing denominator. **8.** Each $f_k$ is continuous, the pointwise limit exists, and the limit is discontinuous: continuity failed to survive a non-uniform limit, which is exactly the exchange the theorem forbids.
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+
 </div>
 </details>
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Continuity in Several Variables
@@ -303,19 +314,30 @@ continuity.
 
 :::note[Quick check]
 
-1. State continuity at a point as a limit contract.
-2. State the sequential test.
-3. In the monster $g = xy/(x^2 + y^2)$ (with $g(0, 0) := 0$),
+1. (E) Formulate continuity at a point as a limit contract, and say what each quantifier controls.
+2. (M) State the sequential test.
+3. (H) In the monster $g = xy/(x^2 + y^2)$ (with $g(0, 0) := 0$),
    compute the limit along $y = 2x$ and compare with the diagonal.
-4. Where does $g$'s coordinatewise continuity hold, and what does
+4. (M) Where does $g$'s coordinatewise continuity hold, and what does
    the example prove?
-5. Give the multivariable limit laws (sums, products, compositions
+5. (M) Explain how the multivariable limit laws extend the single-variable ones (sums, products, compositions
    with continuous functions).
-6. Prove $f(x, y) = xy$ is continuous at the origin by the
+6. (M) Prove $f(x, y) = xy$ is continuous at the origin by the
    contract.
-7. Compute $g(t, t^2)$ for $g = xy/(x^2 + y^2)$ and compare with
+7. (M) Compute $g(t, t^2)$ for $g = xy/(x^2 + y^2)$ and compare with
    the axis and diagonal paths.
-8. State the composition law for continuous functions.
+8. (M) State the composition law for continuous functions.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: fix $y = 0$ then $x = 0$ separately -- each coordinatewise slice is continuous, yet the joint limit depends on the path.
+
+Slot 7: along $y = t^2$ the ratio tends to $1/2$, along $y = 0$ it tends to $0$ -- the paths disagree.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -333,6 +355,8 @@ and products by the limit laws per coordinate; composition: if $f$
 is continuous at $p$ and $g$ continuous at $f(p)$, then $g \circ f$
 is continuous at $p$ (sequential test, one line).
 **6.** $|xy| \leq (x^2 + y^2)/2 = \|(x, y)\|^2 / 2$; given $\varepsilon$, take $\delta := \sqrt{\varepsilon}$: then $|f| < \varepsilon/2 < \varepsilon$ inside the ball. **7.** $g(t, t^2) = t^3/(t^2 + t^4) = t/(1 + t^2) \to 0$: a third path value, after $0$ (axes) and $1/2$ (diagonal); any one disagreement already kills the limit. **8.** If $f$ is continuous at $p$ and $g$ is continuous at $f(p)$, then $g \circ f$ is continuous at $p$: one line with the sequential test.
+
+The trap is reading continuity in each variable separately as joint continuity: the monster $xy/(x^2+y^2)$ is coordinatewise continuous at the origin yet path-dependent, so the exchange fails.
 
 </div>
 </details>
@@ -386,19 +410,30 @@ directions out of infinitely many.
 
 :::note[Quick check]
 
-1. State differentiability at $p$ with the error term made explicit.
-2. Prove uniqueness of the approximating linear map.
-3. Compute the Jacobian of $f(x, y) = (xy, x + y)$ at $(1, 2)$.
-4. Why does the existence of all partials not give
+1. (M) Formulate differentiability at $p$ so the error term's order is explicit. term made explicit.
+2. (M) Prove uniqueness of the approximating linear map.
+3. (H) Compute the Jacobian of $f(x, y) = (xy, x + y)$ at $(1, 2)$.
+4. (E) Why does the existence of all partials not give
    differentiability, by the function $g = xy/(x^2 + y^2)$?
-5. What does differentiability at $p$ imply about continuity at $p$,
+5. (M) What does differentiability at $p$ imply about continuity at $p$,
    and why?
-6. Compute both partial derivatives of $f(x, y) = (x^2 y, y^3)$
+6. (E) Compute both partial derivatives of $f(x, y) = (x^2 y, y^3)$
    at the origin.
-7. Why is the zero map the only candidate Jacobian for $g =
+7. (M) Why is the zero map the only candidate Jacobian for $g =
    xy/(x^2 + y^2)$ at the origin, and what refutes it?
-8. State what differentiability implies, and what it does not,
+8. (M) Separate what differentiability implies about continuity from what it does not imply.t it does not,
    about partial derivatives.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 4)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: if two linear maps both approximate $f(p+h) - f(p)$ to order $o(|h|)$, their difference is $o(|h|)$ AND linear -- only the zero map is both.
+
+Slot 4: the monster $xy/(x^2+y^2)$ has both partials at the origin yet is discontinuous there -- partials probe axes, not paths.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -416,6 +451,8 @@ accuracy in *every* direction, and $g$'s diagonal behaviour refutes
 it. **5.** Continuity: $f(p + h) - f(p) = Lh + r(h) \to 0$ since
 $\|Lh\| \leq \|L\| \|h\|$ and $r$ is $o(\|h\|)$.
 **6.** $\partial f / \partial x = (2xy, 0)$, which is $(0, 0)$ at the origin; $\partial f / \partial y = (x^2, 3y^2)$, also $(0, 0)$: the Jacobian is the zero matrix. **7.** Both coordinate slices of $g$ vanish on the axes, so both partials are $0$ and differentiability would force the zero Jacobian, demanding $g(h)/\|h\| \to 0$; the diagonal divergence refutes it. **8.** Differentiable at $p$ implies continuous at $p$ (the linear and error terms both vanish); continuity implies nothing about whether partial derivatives exist.
+
+The trap is treating the existence of partial derivatives as differentiability: partials probe the coordinate axes only, and the monster function is the standing counterexample.
 
 </div>
 </details>
@@ -478,19 +515,30 @@ middle expression forces equality. $\blacksquare$
 
 :::note[Quick check]
 
-1. State the chain rule in matrix form.
-2. Where do the two remainder terms in the chain rule proof get
+1. (M) Derive the chain rule in matrix form, and say why the composition is matrix multiplication.
+2. (H) Where do the two remainder terms in the chain rule proof get
    their $o(\|h\|)$ estimates?
-3. State the $C^1$-differentiability theorem, and name the tool its
+3. (M) Formulate the $C^1$-differentiability theorem, and name the tool its proof consumes.d name the tool its
    proof borrows per coordinate step.
-4. State the MVT's hypotheses, and which stage owns its proof.
-5. State Clairaut, and the role continuity of the second partials
+4. (M) Explain the MVT's hypotheses, and which stage owns its proof.wns its proof.
+5. (M) Formulate Clairaut's theorem, and explain the role continuity of the second partials plays.e second partials
    plays.
-6. Compute $D(g \circ f)'$ at $t = 1$ for $g(t) = (t, t^2)$ and
+6. (M) Compute $D(g \circ f)'$ at $t = 1$ for $g(t) = (t, t^2)$ and
    $f(x, y) = xy$.
-7. State Clairaut's hypotheses precisely.
-8. Why must $Df(p)$ be a bounded (linear) map in the chain rule's
+7. (E) Check Clairaut's hypotheses precisely -- where does continuity of the second partials enter?
+8. (H) Why must $Df(p)$ be a bounded (linear) map in the chain rule's
    error estimate?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: each differentiability hypothesis gives a remainder $o(|k|)$ -- the chain rule proof needs both remainders to vanish against $|Dg||h|$.
+
+Slot 8: the remainder estimate divides by $|h|$ -- a linear map must be bounded for that division to mean anything.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -507,6 +555,8 @@ theorem). **5.** Continuous second partials commute; continuity is
 what lets the MVT's intermediate points converge to $p$ carrying
 their second-partial values with them.
 **6.** $Dg(1) = (1, 2)^T$ and $Df(1, 1) = (y, x) = (1, 1)$; the chain rule gives $(1, 1) \cdot (1, 2)^T = 3$. **7.** Both second partials exist and are continuous near the point; then the two mixed partials are equal at the point. **8.** The estimate $\|Df(p) h\| \leq \|Df(p)\| \, \|h\|$ needs a bounded operator; without it, the composed remainder would not stay first-order small.
+
+The trap is applying the chain rule at a point where only one factor is differentiable: $C^1$ on a neighbourhood, not differentiability at a lone point, is what the proof consumes.
 
 </div>
 </details>
@@ -557,21 +607,32 @@ differentiable inverses with them.
 
 :::note[Quick check]
 
-1. State the theorem's hypothesis and conclusion.
-2. Compute $Df(p)^{-1}$ for $f(x, y) = (e^x \cos y, e^x \sin y)$ at
+1. (E) Separate the theorem's hypothesis from its conclusion, and say which hypothesis does the work.
+2. (M) Compute $Df(p)^{-1}$ for $f(x, y) = (e^x \cos y, e^x \sin y)$ at
    $p = (0, 0)$.
-3. Why does $\det Df(p) = 0$ genuinely kill local invertibility, in
+3. (H) Why does $\det Df(p) = 0$ genuinely kill local invertibility, in
    the example $(x, y) \mapsto (x^2, y)$?
-4. What role does $C^1$ (not mere differentiability at one point)
+4. (H) What role does $C^1$ (not mere differentiability at one point)
    play in the proof sketch?
-5. Derive the inverse's Jacobian formula by applying the chain
+5. (M) Derive the inverse's Jacobian formula by applying the chain
    rule to $f^{-1} \circ f = \mathrm{id}$.
-6. Compute $\det Df$ for $f(x, y) = (x^2, y)$ at $(1, 0)$ and
+6. (M) Compute $\det Df$ for $f(x, y) = (x^2, y)$ at $(1, 0)$ and
    $(0, 0)$, and state where local invertibility holds.
-7. State the inverse Jacobian formula and its one-dimensional
+7. (M) Derive the inverse Jacobian formula, and match it with the one-dimensional analogue $(f^{-1})' = 1/f'$.e-dimensional
    reading.
-8. Name the two theorems the inverse function theorem's proof
+8. (M) Identify the two theorems the inverse function theorem's proof consumes, and where each enters.eorem's proof
    rests on.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 4)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: if $\det Df(p) = 0$, the linear map crushes a direction -- an inverse would have to blow that direction back up, contradicting boundedness.
+
+Slot 4: $C^1$ makes $\det Df$ continuous, so nonvanishing at $p$ spreads to a neighbourhood -- that is what buys local invertibility.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -590,6 +651,8 @@ by the chain rule: $D(f^{-1})_{f(p)} \, Df_p = I$, so
 $D(f^{-1})(f(p)) = (Df(p))^{-1}$; the hypothesis needed is that
 $Df_p$ is invertible.
 **6.** $\det Df = 2x$: it is $2$ at $(1, 0)$, where the map is locally invertible, and $0$ at $(0, 0)$, the fold where two inputs share one output. **7.** $D(f^{-1})(q) = (Df(f^{-1}(q)))^{-1}$; in one variable, the inverse's derivative is the reciprocal of the derivative at the preimage. **8.** The contraction mapping principle (Section 9) for the local inverse's existence, and the chain rule for its Jacobian.
+
+The trap is reading local invertibility off $\det Df(p) \neq 0$ alone without the continuity hypothesis: the proof needs the determinant to stay nonzero nearby, which is exactly what $C^1$ provides.
 
 </div>
 </details>
@@ -641,19 +704,30 @@ theorems.
 
 :::note[Quick check]
 
-1. Why does $\sum x^k / k!$ converge for every $x$?
-2. State the coefficient of $x^n$ in the Cauchy product, and which
+1. (M) Why does $\sum x^k / k!$ converge for every $x$?
+2. (M) Compute the coefficient of $x^n$ in the Cauchy product, and name the convergence fact the rearrangement consumes.product, and which
    Stage B theorem evaluates the sum.
-3. Derive $\exp' = \exp$ from the series.
-4. Prove $\sin^2 + \cos^2 = 1$ by the derivative trick, including
+3. (M) Derive $\exp' = \exp$ from the series.
+4. (H) Prove $\sin^2 + \cos^2 = 1$ by the derivative trick, including
    the constant's value.
-5. State how $\pi$ is defined and which completeness fact the
+5. (M) Explain how $\pi$ enters through the zero of $\cos$, and which completeness fact guarantees that zero.ness fact the
    definition consumes.
-6. Sum the exponential series through $k = 7$ and state
+6. (M) Sum the exponential series through $k = 7$ and state
    $\exp(1)$ to two decimal places.
-7. Derive $\cos' = -\sin$ term by term.
-8. Prove $\sin^2 + \cos^2 = 1$ from a vanishing derivative plus
+7. (M) Derive $\cos' = -\sin$ term by term.
+8. (H) Prove $\sin^2 + \cos^2 = 1$ from a vanishing derivative plus
    one value.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: differentiate $\sin^2 + \cos^2$ -- a function with vanishing derivative is constant, and the constant is read off at $x = 0$.
+
+Slot 8: the vanishing-derivative argument needs ONE value to fix the constant -- evaluate at $x = 0$, where both series are known.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -671,6 +745,8 @@ $\frac{d}{dx} \sum x^k/k! = \sum_{k \geq 1} x^{k-1}/(k-1)! =
 exists by completeness (D2), with nonemptiness checked by the
 series bound $\cos 2 < 0$.
 **6.** $1 + 1 + 1/2 + 1/6 + 1/24 + 1/120 + 1/720 + 1/5040 = 2.71825\ldots$: $\exp(1) \approx 2.72$. **7.** Differentiating $(-1)^k x^{2k+1}/(2k+1)!$ term by term gives $(-1)^k x^{2k}/(2k)!$: exactly the cosine series with matching signs. **8.** The derivative of $\sin^2 + \cos^2$ is $0$, so the function is constant (the mean value theorem's zero-derivative case), and at $0$ the value is $1$.
+
+The trap is differentiating the series term by term without justification: term-by-term differentiation is licensed by uniform convergence of the differentiated series on bounded intervals.
 
 </div>
 </details>
@@ -726,20 +802,31 @@ its licence finally printed.
 
 :::note[Quick check]
 
-1. Define lower and upper integrals, and state which theorem makes
+1. (E) Define lower and upper integrals, and state which theorem makes
    them meet for continuous integrands.
-2. State the two halves of the fundamental theorem.
-3. In the first half's proof, what estimate drives the difference
+2. (M) Formulate the two halves of the fundamental theorem, and say which direction each proof needs.em.
+3. (H) In the first half's proof, what estimate drives the difference
    quotient to $f(x)$?
-4. Why does the second half need the MVT, and where is that proof
+4. (H) Why does the second half need the MVT, and where is that proof
    actually located in the course?
-5. Compute $\int_0^1 x^2$ from the definition as the limit of
+5. (M) Compute $\int_0^1 x^2$ from the definition as the limit of
    Riemann-style lower sums (Stage B's sum identity is available).
-6. Why can a lower integral never exceed the upper integral?
-7. State the evaluation rule for $\int_0^1 x^2$ from the
+6. (M) Why can a lower integral never exceed the upper integral?
+7. (M) Derive the evaluation rule for $\int_0^1 x^2$ from the antiderivative, rather than from the limit of sums.from the
    fundamental theorem, and verify it.
-8. Name the theorem that makes upper and lower sums meet for
+8. (M) Identify the theorem that forces upper and lower sums to meet, and where its proof consumes completeness.ums meet for
    continuous integrands, and the stage that proves it.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 4)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: on each subinterval the inf and sup of $x^2$ differ by at most the mesh times the derivative bound -- sum the telescoping differences.
+
+Slot 4: the MVT turns a difference of values into a derivative times an interval length -- that is what collapses the Riemann sum.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -757,6 +844,8 @@ from the extreme value theorem. **5.** Equal subdivisions give
 lower sum $\frac{1}{n} \sum_{j} ((j-1)/n)^2 = \frac{(n-1)n(2n-1)}{6
 n^3} \to 1/3$, via Stage B's sum-of-squares identity.
 **6.** For any chopping, the lower sum is at most the corresponding upper sum; the supremum over all lower chopplings therefore cannot exceed the infimum over all upper chopplings. **7.** $G(x) = x^3/3$ has $G' = x^2$, so $\int_0^1 x^2 = G(1) - G(0) = 1/3$. **8.** Heine-Cantor (uniform continuity on a closed bounded interval); proved at H2, where compactness is built.
+
+The trap is computing $\int_0^1 x^2$ from upper sums alone: the definition needs BOTH the lower and upper integrals to meet, which is where the partition-refinement argument enters.
 
 </div>
 </details>
@@ -839,18 +928,29 @@ are, at bottom, this one paragraph.
 
 :::note[Quick check]
 
-1. State the contraction contract, and give the fixed-point
+1. (E) Formulate the contraction contract, and give the fixed-point iteration it licenses.fixed-point
    uniqueness line.
-2. Where do the geometric series and completeness each enter the
+2. (M) Where do the geometric series and completeness each enter the
    proof?
-3. Restate the initial value problem as a fixed-point problem.
-4. Which two earlier theorems does the Picard argument consume?
-5. Compute the error bound after $10$ iterations for $q = 1/2$
+3. (M) Restate the initial value problem as a fixed-point problem.
+4. (M) Which two earlier theorems does the Picard argument consume?
+5. (M) Compute the error bound after $10$ iterations for $q = 1/2$
    starting distance $1$ from the fixed point.
-6. Write the uniqueness line of the fixed-point proof in full.
-7. Why is a contraction automatically continuous?
-8. In the Picard argument, state the two constraints on $h$ and
+6. (M) Reconstruct the uniqueness line of the fixed-point proof in full -- where does the contraction bound enter the inequality?proof in full.
+7. (H) Why is a contraction automatically continuous?
+8. (H) In the Picard argument, state the two constraints on $h$ and
    why each is needed.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 7 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 7: a contraction IS a Lipschitz map with constant $q < 1$ -- Lipschitz implies continuity by the squeeze $\delta = \varepsilon/q$.
+
+Slot 8: $h$ must keep the iterate inside the complete metric space AND satisfy $q < 1$, so the geometric series of errors converges.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -868,6 +968,8 @@ one) and the contraction mapping principle (to win the fixed
 point). **5.** $q^{10} = 2^{-10} < 10^{-3}$: within a thousandth
 after ten applications.
 **6.** $d(x^*, y^*) = d(Tx^*, Ty^*) \leq q \, d(x^*, y^*)$ with $q < 1$ forces $d(x^*, y^*) = 0$: the fixed points coincide. **7.** The contract gives $\|Tx - Ty\| \leq q \, \|x - y\|$; given $\varepsilon$, $\|x - y\| < \varepsilon / q$ suffices. **8.** $h < 1/K$ makes $\Phi$ a contraction, and $h$ small enough keeps the iterates inside the box so $\Phi$ maps the space into itself; both fail the proof without the other.
+
+The trap is quoting the fixed-point theorem without checking the self-map condition: the contraction contract requires $T$ to map the complete space into itself, which is what the constraint on $h$ enforces.
 
 </div>
 </details>
