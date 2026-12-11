@@ -30,7 +30,7 @@ for idx in sorted(CFG, key=int):
     body_tail = seg.split('</div>')[-1]
     if 'The trap' not in body_tail and cfg.get('trap'):
         body_close = seg.rfind('</div>')
-        seg = seg[:body_close] + '\n\n' + cfg['trap'] + seg[body_close:]
+        seg = seg[:body_close] + '\n\n' + cfg['trap'] + '\n\n' + seg[body_close:]
     anchor = seg.find('<details class="wn-spoiler">')
     summary, t1, t2 = cfg['nudges']
     layer = (f'<details class="wn-spoiler">\n<summary>{summary}</summary>\n'

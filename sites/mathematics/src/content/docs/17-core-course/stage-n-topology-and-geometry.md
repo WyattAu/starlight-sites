@@ -182,18 +182,29 @@ $\mathbb{Z}$.
 
 :::note[Quick check]
 
-1. State the boundary-of-boundary condition and its consequence.
-2. Define homology in one line, and interpret $H_0$.
-3. What does $\mathrm{Tor}_1$ detect, per its name?
-4. What is a resolution, in one sentence?
-5. Why must maps satisfy $d \circ d = 0$ for homology to be
+1. (M) State the boundary-of-boundary condition and its consequence.
+2. (E) Define homology in one line, and interpret $H_0$.
+3. (M) What does $\mathrm{Tor}_1$ detect, per its name?
+4. (M) Sketch what a resolution is, in one sentence.
+5. (M) Why must maps satisfy $d \circ d = 0$ for homology to be
    defined?
-6. Prove that $H_0$ of a chain complex built from a connected
+6. (M) Prove that $H_0$ of a chain complex built from a connected
    graph is one-dimensional.
-7. State what $H_1$ measures for the same graph, in terms of edges
+7. (M) Explain what $H_1$ measures for the same graph, in terms of edges
    and vertices.
-8. Give an example of torsion in a module, and say what Tor detects
+8. (H) Construct an example of torsion in a module, and say what Tor detects
    about it.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: $d \circ d = 0$ makes every boundary a cycle -- homology counts cycles that are NOT boundaries, so the condition is what makes the count well-defined.
+
+Slot 8: $\mathbb{Z}/n$ as a $\mathbb{Z}$-module -- Tor detects exactly the torsion that free resolutions measure.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -254,21 +265,32 @@ algebraically, ending the point-set guessing of Stage 2A.
 
 :::note[Quick check]
 
-1. Define the boundary of a 2-simplex, and verify $d \circ d =
+1. (M) Define the boundary of a 2-simplex, and verify $d \circ d =
    0$.
-2. Interpret $b_0$, $b_1$, $b_2$ geometrically.
-3. State the homology of the torus, and match its loops to the
+2. (E) Interpret $b_0$, $b_1$, $b_2$ geometrically.
+3. (M) State the homology of the torus, and match its loops to the
    square's glued edges.
-4. What does singular homology buy over simplicial, and what does
+4. (M) What does singular homology buy over simplicial, and what does
    it cost?
-5. Which theorem lets homology be computed on a convenient
+5. (M) Explain which theorem lets homology be computed on a convenient
    triangulation?
-6. Compute the homology of two disjoint circles.
-7. Prove that the boundary of a 1-simplex's formal sum equals the
+6. (M) Compute the homology of two disjoint circles.
+7. (M) Prove that the boundary of a 1-simplex's formal sum equals the
    alternating sum of endpoints, and verify $d \circ d = 0$ on a
    triangle.
-8. State the homology of the sphere $S^2$ and what it says about
+8. (H) Keep the homology of the sphere $S^2$ and what it says about
    the sphere versus the torus.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: homotopy-invariant spaces share homology -- deform the space to a convenient model and compute there.
+
+Slot 8: $H_0 = \mathbb{Z}$ (connected), $H_2 = \mathbb{Z}$ (the void inside), $H_1 = 0$ -- the sphere encloses but does not loop.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -276,8 +298,7 @@ algebraically, ending the point-set guessing of Stage 2A.
 
 **1.** The alternating sum of the three edges; each edge appears
 once positively and once negatively across the two adjacent
-triangles, so the double boundary vanishes. **2.** Components,
-independent loops, enclosed voids. **3.** $H_0 = \mathbb{Z}$,
+triangles, so the double boundary vanishes. **2.** Components ($b_0$), independent loops ($b_1$), and enclosed voids ($b_2$): the Betti numbers read the space's connectivity, its loops, and its cavities. **3.** $H_0 = \mathbb{Z}$,
 $H_1 = \mathbb{Z}^2$, $H_2 = \mathbb{Z}$; the two $H_1$ generators
 are the horizontal and vertical glued edge classes. **4.** It
 covers arbitrary spaces; the cost is computability, restored by
@@ -285,6 +306,8 @@ invariance and Mayer-Vietoris. **5.** Homotopy invariance:
 homeomorphic (indeed homotopy equivalent) spaces have isomorphic
 homology.
 **6.** $H_0 = \mathbb{Z}^2$ (two components), $H_1 = \mathbb{Z}^2$ (one independent loop per circle), $H_2 = 0$: two copies of the circle's invariants, added component-wise. **7.** $d$ of the edge from vertex $a$ to $b$ is $b - a$; around the triangle the three signed endpoint differences cancel in the sum: $d(d(\text{face})) = 0$. **8.** $H_0 = H_2 = \mathbb{Z}$, $H_1 = 0$: the sphere encloses a void but carries no loops; the torus carries two, which is the algebraic distinction.
+
+The trap is computing homology cell by cell without the boundary maps: the Betti numbers $b_0, b_1, b_2$ come from the alternating quotients, and skipping the maps counts holes that cancel.
 
 </div>
 </details>
@@ -347,18 +370,29 @@ Section 3's homology promised.
 
 :::note[Quick check]
 
-1. Define closed and exact forms, and de Rham cohomology.
-2. What does Stokes say about integrating a closed form over two
+1. (M) Define closed and exact forms, and de Rham cohomology.
+2. (M) What does Stokes say about integrating a closed form over two
    chains sharing a boundary?
-3. Compute $H^1_{dR}$ of the torus, and name the two generating
+3. (M) Compute $H^1_{dR}$ of the torus, and name the two generating
    forms.
-4. Why does the winding number live in de Rham language?
-5. State the sphere's de Rham cohomology in all degrees.
-6. Prove that every exact form is closed.
-7. Compute the de Rham cohomology of the circle $S^1$ in all
+4. (M) Why does the winding number live in de Rham language?
+5. (M) State the sphere's de Rham cohomology in all degrees.
+6. (E) Prove that every exact form is closed.
+7. (M) Compute the de Rham cohomology of the circle $S^1$ in all
    degrees.
-8. Explain what the pairing statement means for a closed form on
+8. (H) Explain what the pairing statement means for a closed form on
    the torus integrated over the two edge loops.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: $d\theta$ on the circle is closed but NOT exact -- its integral over $S^1$ is the winding number, which no potential function can produce.
+
+Slot 8: the pairing $\int_M \omega$ of a closed form against a cycle -- de Rham's theorem says homology and cohomology pair perfectly.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -374,6 +408,8 @@ edge. **4.** The winding number is the pairing of $d\theta/2\pi$
 **5.** $\mathbb{R}$ in degrees $0$ and $n$, zero between: the
 radial contraction contracts all positive-degree closed forms.
 **6.** $\omega = d\eta$ implies $d\omega = d \circ d \eta = 0$: the exterior derivative's defining nilpotence. **7.** $H^0 = \mathbb{R}$ (constants) and $H^1 = \mathbb{R}$ (generated by $d\theta$); everything higher vanishes on the one-dimensional circle. **8.** The integrals of the closed form over the two edge loops give a linear map $\mathbb{R}^2 \to \mathbb{R}$, and the theorem says every such pairing arises from a unique cohomology class: pairings classify the forms.
+
+The trap is assuming closed implies exact: on the circle, $d\theta$ is closed with no primitive -- the obstruction is exactly the cohomology class the theory measures.
 
 </div>
 </details>
@@ -419,19 +455,30 @@ to combinatorics is the chapter's crown.
 
 :::note[Quick check]
 
-1. Define a fibre bundle, and name the simplest instance.
-2. Define a connection, and which Stage J6 construction it makes
+1. (M) Define a fibre bundle, and name the simplest instance.
+2. (M) Define a connection, and which Stage J6 construction it makes
    intrinsic.
-3. Write the curvature formula, and say what it measures.
-4. What are characteristic classes, and why are they
+3. (M) Derive the curvature formula, and say what it measures.
+4. (H) Explain what characteristic classes are, and why they are
    connection-independent?
-5. State the Euler-class computation on the sphere and the integer
+5. (M) State the Euler-class computation on the sphere and the integer
    it produces.
-6. Give the transition maps of the circle's two-sheet covering.
-7. Prove that a tangent vector field on the sphere must vanish
+6. (M) Give the transition maps of the circle's two-sheet covering.
+7. (H) Prove that a tangent vector field on the sphere must vanish
    somewhere, using the Euler class's nonzero integral.
-8. State what the curvature form's integral computes for a
+8. (M) Interpret what the curvature form's integral computes for a
    connection on the tangent bundle of $S^2$.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: characteristic classes are cohomology classes measuring twisting -- they are OBSTRUCTIONS, which is why they survive every deformation.
+
+Slot 7: a nowhere-vanishing vector field on $S^2$ would pair nontrivially with the Euler class -- but $\chi(S^2) = 2 \neq 0$ kills it (the hairy ball theorem).
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -447,6 +494,8 @@ polynomials; their cohomology classes do not change when the
 connection changes. **5.** The Euler class of the tangent bundle
 integrates to $\chi(S^2) = 2$.
 **6.** Over each semicircle of $S^1$, the covering sheet label flips by one integer between the two preimages: the transition map adds or subtracts $1$ in $\mathbb{Z}$. **7.** A nowhere-vanishing field would trivialise the tangent bundle, making its Euler class integrate to zero; but the Euler class integrates to $\chi(S^2) = 2$: contradiction. **8.** By Gauss-Bonnet, $\int K \, dA = 2\pi \chi = 4\pi$: the curvature integral is the Euler class's characteristic number.
+
+The trap is gluing bundle charts without checking the cocycle condition on overlaps: the transition maps' compatibility is what makes the total space a bundle, and curvature reads its failure from the connection.
 
 </div>
 </details>
@@ -492,32 +541,43 @@ positive curvature.
 
 :::note[Quick check]
 
-1. Define a Riemannian metric.
-2. State Hopf-Rinow's equivalence, and name its two proof engines.
-3. State Gauss-Bonnet for a closed surface.
-4. Compute the curvature integral for the torus, and what it
+1. (E) Define a Riemannian metric.
+2. (M) State Hopf-Rinow's equivalence, and name its two proof engines.
+3. (M) State Gauss-Bonnet for a closed surface.
+4. (M) Compute the curvature integral for the torus, and what it
    forbids.
-5. Which stage's Stokes is the theorem's engine?
-6. Prove that the flat torus's geodesics are exactly the
+5. (M) Explain which stage's Stokes is the theorem's engine.
+6. (H) Prove that the flat torus's geodesics are exactly the
    straight-line projections from the plane.
-7. State Hopf-Rinow's consequence for pairs of points on the
+7. (M) Explain Hopf-Rinow's consequence for pairs of points on the
    sphere.
-8. Explain why Gauss-Bonnet's integral is metric-independent on a
+8. (H) Explain why Gauss-Bonnet's integral is metric-independent on a
    fixed surface.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: the torus is flat -- $K \equiv 0$ pointwise, so the integral vanishes and $\chi = 0$ agrees.
+
+Slot 8: $\int K \, dA$ depends only on $\chi$ -- deform the metric as wildly as you like; the integral cannot change.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** A smoothly varying inner product on the tangent spaces.
+**1.** A smoothly varying inner product on each tangent space, varying smoothly across the manifold -- the structure that makes lengths and angles intrinsic.
 **2.** Metric completeness iff geodesic completeness and
 minimising geodesics between points; engines: Stage G's geodesic
-ODEs and 2B's completeness. **3.** $\int K \, dA + \int_{\partial}
-k_g \, ds = 2\pi \chi(S)$. **4.** $0$ for the flat torus, and by
+ODEs and 2B's completeness. **3.** $\int K \, dA + \int_{\partial} k_g \, ds = 2\pi \chi(S)$, the Gauss-Bonnet identity linking curvature, boundary turn, and Euler characteristic.)$. **4.** $0$ for the flat torus, and by
 Gauss-Bonnet for *every* metric on the torus: no metric has
-everywhere positive curvature. **5.** Stage J's Stokes, via
-Section 5's Euler class.
+everywhere positive curvature. **5.** Stage J's Stokes theorem, via Section 5's Euler class -- the global topological term absorbs the local curvature integral.
 **6.** On the flat torus $\mathbb{R}^2/\mathbb{Z}^2$, the connection is trivial, so $\nabla_{\gamma'} \gamma' = 0$ is the straight-line equation in the plane; projected to the quotient, those are exactly the geodesics. **7.** The sphere is complete, so any two points are joined by a geodesic realising the distance: minimising paths exist, not merely approach. **8.** Gauss's theorema egregium makes $K$ intrinsic, and Gauss-Bonnet equates its integral to $2\pi\chi$, a topological constant of the surface: changing the metric changes $K$ pointwise but not the integral.
+
+The trap is reading Gauss-Bonnet as an analysis result: the curvature integral is metric-INDEPENDENT -- deform the metric freely, and only the Euler characteristic survives.
 
 </div>
 </details>
@@ -561,17 +621,28 @@ characters classify its harmonic analysis.
 
 :::note[Quick check]
 
-1. Define a representation and a character.
-2. Why does compactness enable invariant inner products?
-3. State the orthogonality of characters.
-4. State Peter-Weyl, and name its abelian special case.
-5. What does the theory conclude about compact groups and
+1. (E) Define a representation and a character.
+2. (M) Why does compactness enable invariant inner products?
+3. (M) State the orthogonality of characters.
+4. (H) State Peter-Weyl, and name its abelian special case.
+5. (E) What does the theory conclude about compact groups and
    matrices?
-6. Compute the character of the defining representation of
+6. (M) Compute the character of the defining representation of
    $SO(2)$.
-7. Prove that the trace is constant on conjugacy classes.
-8. State what Peter-Weyl says for the circle, matching Stage I's
+7. (E) Prove that the trace is constant on conjugacy classes.
+8. (M) Connect what Peter-Weyl says for the circle with Stage I's
    Fourier theory.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: Peter-Weyl says the matrix coefficients of the irreducibles are dense in $L^2(G)$ -- the abelian special case recovers the classical Fourier basis.
+
+Slot 7: $\rho(hgh^{-1})$ and $\rho(g)$ are similar matrices -- similar matrices share a trace.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -586,6 +657,8 @@ $G$; the circle's Fourier series is the abelian case. **5.** Every
 compact group embeds into some $GL_n$: finite-dimensional symmetry
 suffices.
 **6.** A rotation by $\theta$ has trace $2\cos\theta$: the character of $SO(2)$'s standard representation. **7.** $\mathrm{tr}(\rho(hgh^{-1})) = \mathrm{tr}(\rho(h)\rho(g)\rho(h)^{-1}) = \mathrm{tr}(\rho(g))$: traces are invariant under cyclic permutation. **8.** The irreducible characters are $e^{int}$ for integers $n$, and their denseness in continuous functions on the circle is exactly Stage I's Fourier completeness.
+
+The trap is treating characters as arbitrary functions: they are CLASS FUNCTIONS (constant on conjugacy classes), and their orthogonality is what makes them the right basis for the theory.
 
 </div>
 </details>
