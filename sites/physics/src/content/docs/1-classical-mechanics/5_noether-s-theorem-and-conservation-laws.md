@@ -340,7 +340,7 @@ the symplectic structure page.
 :::note[Quick check]
 
 1. (E) Define a representation and a character of a group.
-2. (E) State Noether's theorem in one sentence.
+2. (E) Formulate Noether's theorem in one sentence.
 3. (M) Prove energy conservation from time-translation symmetry.
 4. (M) Why does the minus sign in L = T - V matter? Attempt L = T + V.
 5. (M) Derive the Euler-Lagrange equation from Hamilton's principle.

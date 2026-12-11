@@ -539,7 +539,7 @@ number, so the match propagates to the end.
 **4.** The existence induction is strong induction, justified by well-ordering's least-counterexample reading.
 **5.** $12$ is always two $2$s and one $3$: same primes, same multiplicities, any order.
 **6.** $48 = 2 \times 18 + 12$, $18 = 1 \times 12 + 6$, $12 = 2 \times 6 + 0$: the gcd is $6$; back-substitution gives $6 = 18 - 12 = 3 \times 18 - 48$, so $u = -1$, $v = 3$.
-**7.** Only $1$ or $p$: a common divisor of $p$ and $a$ divides the prime $p$, whose only divisors are $1$ and $p$.
+**7.** Only $1$ or the prime itself: any common factor of $p$ and $a$ is trapped between them, and $p$ admits no proper divisors.ly divisors are $1$ and $p$.
 **8.** It does not: uniqueness means same primes with same multiplicities, in any order. Both factorisations carry two $2$s, one $3$, one $5$.
 
 </div>

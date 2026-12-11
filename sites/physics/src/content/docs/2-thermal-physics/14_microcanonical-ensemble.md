@@ -276,7 +276,7 @@ The trap is assuming the naive reading suffices: the mistake is treating a surfa
 3. (M) State the ideal-gas entropy's large-$N$ form (Sackur-Tetrode) and the mean energy it implies.
 4. (M) State the classical virial theorem's consequence for a power-law potential $U \propto r^n$.
 5. (M) What mechanism drives ensemble equivalence in the thermodynamic limit?
-6. (M) Write the Legendre-transform relation between microcanonical entropy and canonical free energy.
+6. (M) Derive the Legendre-transform relation between microcanonical entropy and canonical free energy.
 7. (H) What does the microcanonical picture give for the third law?
 8. (H) For the two-state paramagnet, give the multiplicity, the equation of state, and where $T \to \infty$.
 

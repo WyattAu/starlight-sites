@@ -232,7 +232,7 @@ $\blacksquare$
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $U$ is open exactly when $q^{-1}(U)$ is open in $X$. **2.**
+**1.** $U$ qualifies precisely when its preimage under $q$ is open in $X$. **2.**
 Maps out of the quotient are exactly the relation-respecting maps
 out of the original, with matching continuity. **3.** Exactly the
 continuous maps with $g(0) = g(1)$: constant on the one nontrivial
@@ -312,8 +312,8 @@ quotient. $\blacksquare$
 **1.** The quotient's opens are images of saturated opens; the
 saturation of any interval around $0_A$ includes the punctured
 neighbourhood, whose points are glued to their $B$-twins. **2.**
-Compactness survives (continuous image of compact); Hausdorff does
-not (the constructed counterexample). **3.** Yes: the two origins
+Compactness passes to continuous images; Hausdorffness does not --
+the constructed quotient can identify points the original kept apart. **3.** Yes: the two origins
 have isomorphic punctured neighbourhoods, which is why no local
 argument can separate them. **4.** Equivalence relations and their
 quotient sets, Stage A Section 3. **5.** When gluing, check the

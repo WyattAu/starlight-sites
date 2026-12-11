@@ -156,7 +156,7 @@ The trap is assuming the naive reading suffices: the mistake is treating a surfa
    $1\,\text{Å}$ box, and compare with hydrogen's $13.6\,\text{eV}$.
 2. (E) The same box, level $n = 3$: compute the energy, and the number
    of nodes in $\psi_3$.
-3. (M) State the two boundary conditions the box imposes, and why the
+3. (M) Identify the two boundary conditions the box imposes, and why the
    levels must be discrete.
 4. (M) Write the time-independent Schrödinger equation for the box, and
    verify $\psi_n$ satisfies it with $E_n$.

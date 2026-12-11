@@ -276,7 +276,7 @@ must serve every $x$ simultaneously at each tolerance; pointwise
 allows a private threshold per point.
 **6.** Each block's sum is at least its last term $2^{-(m+1)}$ times its length $2^m$, which is $1/2$: the partial sums exceed $m/2$ and are unbounded. **7.** The partial-sum identity $s_n = (1 - x^n)/(1 - x)$ needs $x^n \to 0$ (the contract) and passage to the limit in a quotient with nonvanishing denominator. **8.** Each $f_k$ is continuous, the pointwise limit exists, and the limit is discontinuous: continuity failed to survive a non-uniform limit, which is exactly the exchange the theorem forbids.
 
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+The tempting error is quoting the pointwise limit's continuity -- uniformity is precisely the hypothesis that preserves it.
 
 </div>
 </details>

@@ -153,7 +153,7 @@ cloudy the analysis) chose the geometry.
    from being.
 2. (E) Compute the Schwarzschild radius of Earth ($M = 6\times
    10^{24}\,\text{kg}$) and of the Sun, and state what it marks.
-3. (M) State why an orbiting astronaut is weightless (J2's answer) and
+3. (M) Explain why an orbiting astronaut is weightless (J2's answer) and
    how general relativity rewords it.
 4. (M) Compute how much slower GPS satellite clocks run per day from
    gravitational redshift alone ($r = 2.66\times10^7\,\text{m}$).

@@ -406,7 +406,7 @@ Thermodynamic response functions measure how a system reacts to small changes in
 3. (M) Why is $C_P$ never smaller than $C_V$?
 4. (M) Generate the Maxwell relation from the Helmholtz potential $F(T,V)$.
 5. (M) Generate the Maxwell relation from the Gibbs potential $G(T,P)$.
-6. (M) State the Jacobian conversion rule for a constrained partial derivative.
+6. (M) Explain the Jacobian conversion rule for a constrained partial derivative.
 7. (H) What is the triple-product rule and its sign?
 8. (H) Use the worked example to give $C_P/C_V$ for a monatomic and a diatomic gas at room temperature.
 

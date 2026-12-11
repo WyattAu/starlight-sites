@@ -217,7 +217,7 @@ $\blacksquare$
 
 1. (M) Show that the time-domain fluctuation-dissipation theorem expresses the response function as a derivative of an equilibrium autocorrelation.
 2. (M) Extract the Einstein relation from the Brownian velocity correlation $\langle v(t) v(0) \rangle = (k_B T/m) e^{-t/\tau}$, and name the memory time's role.
-3. (E) State the Johnson-Nyquist spectrum and the frequency range of its whiteness.
+3. (E) Formulate the Johnson-Nyquist spectrum and the frequency range of its whiteness.
 4. (E) Write the Jarzynski equality and define its average.
 5. (M) Derive the second law from Jarzynski's equality in one line, diagnose the apparent single-trajectory violation, and give the quasi-static limit.
 6. (E) Decide where the equality was verified experimentally, and on what systems.

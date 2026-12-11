@@ -649,8 +649,8 @@ same diagonal move Stage D will run against lists of the real line.
 \in f)$; single-valued: $\forall x\ \forall y, y'\ (((x, y) \in f
 \land (x, y') \in f) \to y = y')$. **2.** Injective:
 $\forall x, x'\ (f(x) = f(x') \to x = x')$; surjective:
-$\forall t \in T\ \exists s \in S\ (f(s) = t)$. **3.** $g(f(x)) =
-g(f(x'))$ gives $f(x) = f(x')$ by $g$ injective, then $x = x'$ by $f$
+$\forall t \in T\ \exists s \in S\ (f(s) = t)$. **3.** From $g(f(x)) = g(f(x'))$, injectivity of $g$ forces $f(x) = f(x')$,
+and injectivity of $f$ then forces $x = x'$.
 injective. **4.** Surjectivity: existence of the preimage;
 injectivity: its uniqueness. **5.** "$s \in D \leftrightarrow s
 \notin D$" is neither T nor F. **6.** $f(a) := \varnothing$; the

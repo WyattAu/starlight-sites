@@ -109,7 +109,7 @@ The trap is assuming the naive reading suffices: the mistake is treating a surfa
    eigenvector.
 5. (H) Which operator, $R$ or $S$, is rescued by enlarging the field, and
    why is the other unrescuable?
-6. (M) Give the eigenvector for eigenvalue $-i$, and verify
+6. (M) Compute the eigenvector for eigenvalue $-i$, and verify
    $R v = -i v$ on it.
 7. (H) Prove $S^2 \neq 0$ by evaluating at one well-chosen vector.
 8. (H) Which of the two instances changes if the field is

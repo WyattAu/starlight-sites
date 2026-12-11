@@ -102,7 +102,7 @@ The trap is assuming the naive reading suffices: the mistake is treating a surfa
 1. (E) State the regularity condition, and derive the dimension formula $\dim = n - (\text{codimension of } dF)$.
 2. (M) Prove the circle $x^2 + y^2 = 1$ is a regular level set, and give its tangent space at $(1, 0)$.
 3. (H) Trap: diagnose why the figure eight fails the regularity condition at the crossing, by computing $dF$ there and comparing with the two branches' tangent lines.
-4. (M) State the implicit function theorem's role in one sentence, and what it licenses you to do with a regular level set locally.
+4. (M) Summarise the implicit function theorem's role in one sentence, and what it licenses you to do with a regular level set locally.
 5. (M) Give the tangent plane of the unit sphere at the north pole via the kernel, and decide which vectors lie in it.
 6. (M) Decide whether the hyperbola $xy = 1$ is a regular level set, and give the tangent line at $(1, 1)$.
 7. (M) Prove the level set ${x = c}$ of the coordinate function is a flat submanifold of dimension $n - 1$.

@@ -2,20 +2,22 @@ import re
 from pathlib import Path
 
 import sys
+import json
 P = Path(sys.argv[1])
 CFG = json.load(open(sys.argv[2]))
 
 
-for idx in sorted(CFG):
+for idx in sorted(CFG, key=int):
     T = P.read_text(encoding='utf-8')
     blocks = list(re.finditer(r':::note\[Quick check\]', T))
+    idx = int(idx)
     if idx > len(blocks):
         print(f"block {idx}: out of range"); break
     m = blocks[idx - 1]
     close = T.find('\n:::', m.end())
     start, end = m.start(), close
     seg = T[start:end]
-    cfg = CFG[idx]
+    cfg = CFG[str(idx)]
     levels = cfg['levels']
     items = list(re.finditer(r'^(\d+)\. ', seg, flags=re.MULTILINE))
     if len(items) != len(levels):
