@@ -184,19 +184,30 @@ form applied to a triangular matrix).
 
 :::note[Quick check]
 
-1. Which theorem guarantees the eigenvalue that starts the induction?
-2. Why does $T$ descend to the quotient $V / \langle v_1 \rangle$?
-3. Where exactly does the induction hypothesis get applied, and to
+1. (M) Which theorem guarantees the eigenvalue that starts the induction?
+2. (M) Why does $T$ descend to the quotient $V / \langle v_1 \rangle$?
+3. (M) Where exactly does the induction hypothesis get applied, and to
    what space?
-4. State the three things the corollary reads off a triangular matrix.
-5. Does triangularisation hold over $\mathbb{R}$ for every operator?
+4. (E) State the three things the corollary reads off a triangular matrix.
+5. (M) Does triangularisation hold over $\mathbb{R}$ for every operator?
    Give the counterexample from Section 1.
-6. Why does the induction's base case cost nothing at dimension
+6. (E) Why does the induction's base case cost nothing at dimension
    one?
-7. In the triangularising basis, what is the matrix's first column,
+7. (M) In the triangularising basis, what is the matrix's first column,
    and why?
-8. Prove: an upper triangular matrix's diagonal entries are exactly
+8. (H) Prove: an upper triangular matrix's diagonal entries are exactly
    its eigenvalues.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 1 and 4)</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: over $\mathbb{C}$ the characteristic polynomial always has a root -- that eigenvalue's eigenvector seeds the induction.
+
+Slot 4: read the diagonal entries (the eigenvalues), the triangularity (upper), and which dimensions force zero rows.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -215,10 +226,10 @@ No: the quarter turn has no real eigenvalue to start the induction
 with; over $\mathbb{R}$ its triangularisation is impossible.
 **6.** With a single entry there is no subdiagonal to fill: every $1 \times 1$ matrix is already upper triangular. **7.** $(\lambda_1, 0, \ldots, 0)^T$: the first basis vector is the eigenvector and $T v_1 = \lambda_1 v_1$ fixes the column. **8.** $xI - M$ is upper triangular with determinant $\prod_j (x - m_{jj})$ (the triangular determinant), whose roots are the diagonal entries, and those roots are the eigenvalues.
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+
 </div>
 </details>
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Cayley-Hamilton in Four Lines
@@ -264,21 +275,32 @@ $\blacksquare$
 
 :::note[Quick check]
 
-1. Why is $p(T)$ upper triangular, and why is its diagonal zero?
-2. State the one-notch-per-power argument that kills a strictly
+1. (M) Why is $p(T)$ upper triangular, and why is its diagonal zero?
+2. (H) State the one-notch-per-power argument that kills a strictly
    triangular matrix.
-3. For the shift $S$ of Section 1, state its characteristic
+3. (E) For the shift $S$ of Section 1, state its characteristic
    polynomial and verify Cayley-Hamilton by hand.
-4. Prove: the minimal polynomial divides every polynomial that $T$
+4. (M) Prove: the minimal polynomial divides every polynomial that $T$
    satisfies.
-5. An operator satisfies $T^2 = T$ (an idempotent, 1C's projection).
+5. (M) An operator satisfies $T^2 = T$ (an idempotent, 1C's projection).
    What are the only possible eigenvalues, and what does the minimal
    polynomial look like?
-6. Why does $p(T)$'s diagonal entry $j$ always contain a zero
+6. (E) Why does $p(T)$'s diagonal entry $j$ always contain a zero
    factor?
-7. State the minimal polynomial of the quarter turn $R$.
-8. Prove: a minimal polynomial of degree one forces $T$ to be a
+7. (M) State the minimal polynomial of the quarter turn $R$.
+8. (H) Prove: a minimal polynomial of degree one forces $T$ to be a
    scalar multiple of the identity.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: each application of $p(T)$ drops the ladder by one notch -- strictly triangular matrices die after finitely many powers.
+
+Slot 8: degree one means $m_T = x - a$ -- so $(T - aI)v = 0$ for some nonzero $v$, i.e. an eigenvector exists.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -289,14 +311,17 @@ each diagonal entry of a product is the product of the diagonals;
 entry $j$ includes the factor $\lambda_j - \lambda_j = 0$. **2.**
 $M e_k$ lives in $\mathrm{span}(e_1, \ldots, e_{k-1})$, each power
 pushes one notch lower, and after $n$ powers the allowable span is
-empty. **3.** $p(x) = x^3$; indeed $S^3 = 0$ was computed in Section
-1. **4.** Division with remainder: $f = q m_T + r$ with $\deg r <
+empty. **3.** $p(x) = x^3$; indeed $S^3 = 0$ was computed in Section 1 -- the shift's cube vanishes.1. (M) **4.** Division with remainder: $f = q m_T + r$ with $\deg r <
 \deg m_T$; then $r(T) = f(T) - q(T)m_T(T) = 0$, so minimality of
 $\deg m_T$ forces $r = 0$. **5.** Eigenvalues satisfy $\lambda^2 =
 \lambda$: only $0$ and $1$; the minimal polynomial divides $x^2 -
 x$ and is $(x - 0)$ or $(x - 1)$ (scalar cases) or the full $x^2 -
 x = x(x-1)$ (genuine projection).
 **6.** Entry $j$ of the product's diagonal is $\prod_i (\lambda_j - \lambda_i)$, and the factor with $i = j$ is $\lambda_j - \lambda_j = 0$. **7.** $x^2 + 1$: it kills $R$, and no linear polynomial does, since $R$ is not a scalar operator. **8.** $m_T(x) = x - \lambda$ and $m_T(T) = 0$ read directly as $T = \lambda I$.
+
+
+
+The trap is conflating the minimal polynomial with the characteristic one: the minimal polynomial is the generator of ALL annihilating polynomials -- it divides the characteristic polynomial, never the reverse.
 
 </div>
 </details>
@@ -375,22 +400,33 @@ size $1$: $w_1 - w_2 = 1$; of size $2$: $w_2 - w_3 = 2$; total $1
 
 :::note[Quick check]
 
-1. Why is the ladder sequence eventually constant?
-2. Compute the ladder jumps of a single nilpotent block of size $4$,
+1. (M) Why is the ladder sequence eventually constant?
+2. (M) Compute the ladder jumps of a single nilpotent block of size $4$,
    and verify the count formula gives exactly one block of size 4.
-3. Prove: a nilpotent operator is diagonalisable exactly when it is
+3. (H) Prove: a nilpotent operator is diagonalisable exactly when it is
    zero.
-4. Two nilpotent operators on a 5-space have ladders $(0, 3, 5)$ and
+4. (H) Two nilpotent operators on a 5-space have ladders $(0, 3, 5)$ and
    $(0, 2, 4, 5)$. Without any further computation, are they
    similar?
-5. Where in the construction does nilpotency get used, as against
+5. (M) Where in the construction does nilpotency get used, as against
    mere triangularity?
-6. Why is the jump sequence nonincreasing, in terms of what each
+6. (M) Why is the jump sequence nonincreasing, in terms of what each
    jump counts?
-7. Compute the ladder of the direct sum of a size-3 block and a
+7. (M) Compute the ladder of the direct sum of a size-3 block and a
    size-1 block.
-8. State what "basis-free" means for the block counts, and why it
+8. (M) State what "basis-free" means for the block counts, and why it
    makes them similarity invariants.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: ladders $(0, 3, 5)$ and $(0, 2, 5)$ differ in a jump -- conjugate the blocks and compare the jump sequences.
+
+Slot 8: basis-free means the block MULTISETS determine everything -- no basis choice can change the counts.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -413,6 +449,10 @@ is what makes the ladder reach $V$ in finitely many steps and what
 makes each chain terminate; a merely triangular operator has no
 such forcing.
 **6.** $w_k$ counts blocks of size at least $k$; every block counted at height $k + 1$ was already counted at height $k$, so $w_{k+1} \leq w_k$. **7.** $\beta = (0, 2, 3, 3)$: jumps $(2, 1, 0)$, so blocks of size exactly $2$ number $2 - 1 = 1$ and of size exactly $1$ number $1 - 0 = 1$: multiset $(2, 1)$. **8.** The $\beta_k$ are dimensions of intrinsically defined subspaces (kernels of powers of the operator), unchanged by any change of basis; similar operators therefore have identical ladders and identical counts.
+
+
+
+The trap is reconstructing the ladder from dimensions alone: the jumps come from $\dim \ker T^k$ DIFFERENCES, and two different block multisets can share the same total dimension.
 
 </div>
 </details>
@@ -468,21 +508,32 @@ table you can carry:
 
 :::note[Quick check]
 
-1. Define the generalised eigenspace $V_\lambda$, and distinguish it
+1. (M) Define the generalised eigenspace $V_\lambda$, and distinguish it
    from the eigenspace.
-2. Which theorem of Stage C is transported to polynomials to prove
+2. (M) Which theorem of Stage C is transported to polynomials to prove
    the $V_\lambda$ intersect only in $0$?
-3. A $4 \times 4$ complex operator has characteristic polynomial
+3. (M) A $4 \times 4$ complex operator has characteristic polynomial
    $(x - 2)^3 (x + 1)$ and is not diagonalisable. What are the
    possible block multisets?
-4. Why does similarity preserve the ladder, hence the block counts?
-5. Where does the proof use that the field is $\mathbb{C}$, exactly?
-6. Compute the Jordan form of an operator with characteristic
+4. (M) Why does similarity preserve the ladder, hence the block counts?
+5. (M) Where does the proof use that the field is $\mathbb{C}$, exactly?
+6. (M) Compute the Jordan form of an operator with characteristic
    polynomial $(x - 2)^3 (x + 1)$ that is diagonalisable.
-7. Why does equality of block multisets decide similarity in both
+7. (H) Why does equality of block multisets decide similarity in both
    directions?
-8. Which single theorem, if it failed, breaks Section 5's proof
+8. (H) Which single theorem, if it failed, breaks Section 5's proof
    first?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 6 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 6: the characteristic polynomial's root multiplicities give the ALGEBRAIC multiplicities -- Jordan blocks of each eigenvalue must sum to them.
+
+Slot 7: similarity preserves $\dim \ker (T - \lambda)^k$ for every $k$ -- the jump sequences, hence the block multisets, are invariants.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -503,6 +554,10 @@ the claim that the characteristic polynomial splits (FTA), which
 delivers enough eigenvalues for triangularisation and for the
 generalised eigenspaces to cover $V$.
 **6.** Blocks $J_1(2) \oplus J_1(2) \oplus J_1(2) \oplus J_1(-1)$: the diagonal matrix $\mathrm{diag}(2, 2, 2, -1)$. **7.** Similar operators have equal ladders, hence equal multisets; conversely, equal multisets identify the block decompositions block by block and exhibit the conjugating basis change. **8.** The fundamental theorem of algebra: without splitting, the generalised eigenspaces need not cover $V$.
+
+
+
+The trap is reading the Jordan form off the characteristic polynomial alone: the multiplicities give the TOTAL sizes per eigenvalue, and the block SPLITTING needs the minimal polynomial's exponents.
 
 </div>
 </details>
@@ -554,22 +609,33 @@ scaling factor.
 
 :::note[Quick check]
 
-1. Verify the $2 \times 2$ companion block of $x^2 + a_1 x + a_0$
+1. (M) Verify the $2 \times 2$ companion block of $x^2 + a_1 x + a_0$
    has characteristic polynomial $x^2 + a_1 x + a_0$.
-2. What is the rational canonical form of the quarter turn $R$?
-3. Why does the rational form not contradict the Jordan form over
+2. (M) Compute the rational canonical form of the quarter turn $R$?
+3. (M) Why does the rational form not contradict the Jordan form over
    $\mathbb{C}$? (What is the relation of the two decompositions?)
-4. State the invariant-factor divisibility condition, and what it
+4. (M) Explain the invariant-factor divisibility condition, and what it
    rules out.
-5. Which stage is named as the payee for the module theory declared
+5. (M) Which stage is named as the payee for the module theory declared
    here?
-6. Verify that $C(x - a)$ is the $1 \times 1$ block with entry
+6. (E) Verify that $C(x - a)$ is the $1 \times 1$ block with entry
    $a$, and state its characteristic polynomial.
-7. State the rational canonical form of a nilpotent block of size
+7. (M) State the rational canonical form of a nilpotent block of size
    three.
-8. What is the rational form of the quarter turn over
+8. (M) Describe the rational form of the quarter turn over
    $\mathbb{R}$, and how does $\mathbb{C}$ read the same
    operator?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 4)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: $\mathbb{R}$ lacks $\pm i$ -- the companion block for $x^2 + 1$ is as far as the rational form can go, and that is not a failure.
+
+Slot 4: each invariant factor divides the next -- the divisibility chain is what makes the decomposition unique, not merely existent.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -587,6 +653,10 @@ rules out orderings where a later factor fails to divide an earlier
 one (the list is unique only up to this canonical arrangement).
 **5.** Stage K, where polynomial rings and their modules are built.
 **6.** $C(x - a) = (a)$, the companion of a degree-one polynomial is the scalar itself; its characteristic polynomial is $x - a$. **7.** The single companion block $C(x^3)$: the invariant factor list is just $x^3$, and the block is the shift of Section 1. **8.** $C(x^2 + 1)$; over $\mathbb{C}$ the same operator splits into $J_1(i) \oplus J_1(-i)$: the rational block is the complex pair packaged.
+
+
+
+The trap is expecting the rational canonical form to become the Jordan form over $\mathbb{R}$: without the eigenvalues, the companion blocks for irreducible quadratics are the canonical witnesses -- and that is the form's power.
 
 </div>
 </details>

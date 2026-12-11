@@ -19,14 +19,22 @@ for idx in sorted(CFG, key=int):
     seg = T[start:end]
     cfg = CFG[str(idx)]
     levels = cfg['levels']
-    items = list(re.finditer(r'^(\d+)\. ', seg, flags=re.MULTILINE))
+    anchor0 = seg.find('<details class="wn-spoiler">')
+    head0, tail0 = (seg[:anchor0], seg[anchor0:]) if anchor0 >= 0 else (seg, "")
+    items = list(re.finditer(r'^(\d+)\. ', head0, flags=re.MULTILINE))
     if len(items) != len(levels):
         print(f"block {idx}: item count {len(items)} != levels {len(levels)} -- SKIP")
         continue
     def tag_repl(mm):
         n = int(mm.group(1))
         return f"{n}. ({levels[n-1]}) "
-    seg = re.sub(r'^(\d+)\. ', tag_repl, seg, flags=re.MULTILINE)
+    # scope tagging to the question list (before the answers spoiler):
+    # answer lines inside the spoiler are also numbered and must not
+    # consume a level or receive a tag
+    anchor = seg.find('<details class="wn-spoiler">')
+    head, tail = (seg[:anchor], seg[anchor:]) if anchor >= 0 else (seg, "")
+    head = re.sub(r'^(\d+)\. ', tag_repl, head, flags=re.MULTILINE)
+    seg = head + tail
     body_tail = seg.split('</div>')[-1]
     if 'The trap' not in body_tail and cfg.get('trap'):
         body_close = seg.rfind('</div>')
