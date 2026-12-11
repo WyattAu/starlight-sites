@@ -239,21 +239,32 @@ theorem spends.
 
 :::note[Quick check]
 
-1. Define inner product and Hilbert space.
-2. Compute $\langle f, g\rangle$ for $f = \mathbf{1}_{[0, 1/2]}$,
+1. (E) Define inner product and Hilbert space.
+2. (M) Compute $\langle f, g\rangle$ for $f = \mathbf{1}_{[0, 1/2]}$,
    $g = \mathbf{1}_{[0, 1/4]}$ in $L^2[0, 1]$.
-3. State the Riesz representation theorem, and what uniqueness
+3. (M) Formulate the Riesz representation theorem, and explain what uniqueness it grants.
    uses.
-4. State the projection theorem, and what completeness buys in its
+4. (M) State the projection theorem, and what completeness buys in its
    proof.
-5. Which Stage F notion does orthogonality generalise?
-6. Prove the parallelogram law identity for $\|f + g\|^2 +
+5. (M) Which Stage F notion does orthogonality generalise?
+6. (E) Prove the parallelogram law identity for $\|f + g\|^2 +
    \|f - g\|^2$ in $L^2$, and say which theorem it is the litmus
    test for.
-7. Compute $\|f - g\|$ for $f = \mathbf{1}_{[0, 1/2]}$ and $g =
+7. (M) Compute $\|f - g\|$ for $f = \mathbf{1}_{[0, 1/2]}$ and $g =
    \mathbf{1}_{[0, 1/4]}$, and decide orthogonality.
-8. State the Pythagorean identity for orthogonal vectors and what
+8. (M) Derive the Pythagorean identity for orthogonal vectors, and what it
    it computes for two orthogonal unit vectors' sum.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 6 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 6: expand $\|f+g\|^2 + \|f-g\|^2$ via the inner product -- the cross terms cancel, and what remains is the parallelogram identity (true exactly in inner-product spaces).
+
+Slot 7: $\mathbf{1}_{[0,1/2]}$ and $\mathbf{1}_{[1/2,1]}$ differ on a set of measure $1/2$ -- compute $\|f - g\|_2 = \sqrt{1/2}$.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -261,7 +272,7 @@ theorem spends.
 
 **1.** Inner product: linear in one argument, conjugate-symmetric,
 positive definite; Hilbert: complete under its induced norm.
-**2.** $\int_0^{1/2} 1 = 1/2$. **3.** Every continuous linear
+**2.** $\int_0^{1/2} \mathbf{1}_{[0,1/2]} \, dx = 1/2$: half the interval's length enters the inner product. **3.** Every continuous linear
 functional is inner product with a unique vector. **4.** The
 closest point exists because the distance-minimising sequence is
 Cauchy (parallelogram law) and completeness hands over the limit.
@@ -314,17 +325,28 @@ theory, the Laplacian's discrete spectrum on bounded domains
 
 :::note[Quick check]
 
-1. Define compact operator, and name the standing instance.
-2. Why are eigenvalues of a self-adjoint operator real?
-3. State the spectral theorem's three claims about the spectrum.
-4. Which H4 theorem does the integral-operator instance spend?
-5. Where does compactness enter the eigenvector construction?
-6. Compute the eigenvalues and eigenvectors of the doubling map
+1. (E) Define compact operator, and name the standing instance.
+2. (M) Why are eigenvalues of a self-adjoint operator real?
+3. (M) State the spectral theorem's three claims about the spectrum.
+4. (M) Which H4 theorem does the integral-operator instance spend?
+5. (M) Where does compactness enter the eigenvector construction?
+6. (M) Compute the eigenvalues and eigenvectors of the doubling map
    $T(x, y) := (2x, 3y)$ on $\mathbb{R}^2$, and decide compactness.
-7. Show the identity operator on an infinite-dimensional space is
+7. (M) Show the identity operator on an infinite-dimensional space is
    not compact.
-8. Explain why a compact self-adjoint operator cannot have
+8. (H) Explain why a compact self-adjoint operator cannot have
    eigenvalues bounded away from $0$ infinitely often.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: compactness turns bounded sequences into convergent subsequences -- the eigenvector construction extracts limits where boundedness alone cannot.
+
+Slot 8: an infinite orthonormal sequence has no convergent subsequence -- its image under a compact operator would have to converge, contradicting the mutual distances.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -340,6 +362,10 @@ subsequence convergence making the integral operator compact.
 **5.** Compactness makes the quadratic form's supremum on the unit
 sphere attained, and the maximiser is the eigenvector.
 **6.** Eigenvalues $2$ and $3$ with the coordinate axes as eigenvectors; not compact: the bounded sequence of unit vectors along the $3$-eigenvector direction has no convergent subsequence (all images have norm $3$ and point in different directions). **7.** The image of the unit vectors is the whole unit ball's worth; H4's spike construction gives a bounded sequence with no convergent subsequence. **8.** If $|\lambda| \geq c > 0$ for infinitely many orthonormal eigenvectors $e_k$, their images $\lambda_k e_k$ would have pairwise distance $\geq c \sqrt{2}$: no convergent subsequence, contradicting compactness.
+
+
+
+The trap is reading the spectral theorem as representation theory: its three claims (spectrum real, eigenvectors orthogonal, resolution of identity) are analytic facts about compact self-adjoint operators -- the algebra is downstream.
 
 </div>
 </details>
@@ -379,19 +405,30 @@ the functions whose distributional derivatives remain integrable.
 
 :::note[Quick check]
 
-1. Define weak convergence, and give the sine-wave instance.
-2. Why is weak convergence strictly coarser than strong in
+1. (M) Define weak convergence, and give the sine-wave instance.
+2. (M) Why is weak convergence strictly coarser than strong in
    $L^2$?
-3. Define a distribution as a functional, and the space it acts
+3. (M) Define a distribution as a functional, and the space it acts
    on.
-4. Define the distributional derivative, and say which theorem
+4. (M) Define the distributional derivative, and say which theorem
    moves the derivative onto the test function.
-5. Compute the distributional derivative of $|x|$ on $(-1, 1)$.
-6. Prove that weak limits are unique.
-7. Compute the distributional derivative of a step function that
+5. (M) Compute the distributional derivative of $|x|$ on $(-1, 1)$.
+6. (M) Prove that weak limits are unique.
+7. (M) Compute the distributional derivative of a step function that
    jumps from $0$ to $1$ at $t = 1/2$.
-8. Explain why distributions make every continuous function
+8. (H) Explain why distributions make every continuous function
    infinitely differentiable in the distributional sense.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: integrate the test function against the derivative of $|x|$ -- integration by parts moves the derivative onto the test function, and the kink contributes $2\delta_0$.
+
+Slot 7: a jump of size $j$ at $x_0$ contributes $j\,\delta_{x_0}$ -- every jump is a delta mass in the distributional derivative.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -408,6 +445,10 @@ distributional derivative is the sign function: integrate by parts
 away from $0$ and the corner contributes nothing once tests
 vanish at the boundary.
 **6.** If $x_k \rightharpoonup x$ and $\rightharpoonup y$, every functional $\ell$ has $\ell(x) = \lim \ell(x_k) = \ell(y)$; the functionals separate points (Hahn-Banach), so $x = y$. **7.** $\langle DT, \varphi \rangle = -\int \mathbf{1}_{[1/2, \infty)} \varphi' = \varphi(1/2)$ by the fundamental theorem of calculus with the boundary split: the derivative is the delta mass at the jump. **8.** The derivative definition $\langle DT, \varphi \rangle = -\langle T, \varphi' \rangle$ applies to any functional on test functions, and $\varphi'$ is again a test function: differentiating never leaves the class, so the chain can continue forever.
+
+
+
+The trap is differentiating a kink pointwise: the classical derivative fails AT the corner, while the distributional derivative sees a delta mass -- distributions exist precisely because classical differentiation is too narrow.
 
 </div>
 </details>
@@ -438,16 +479,27 @@ solutions actually live in.
 
 :::note[Quick check]
 
-1. Define $H^k$ and its norm.
-2. Why are smooth functions dense in $H^k$ by definition?
-3. Give the instance of a function in $H^1$ but not $H^2$ near
+1. (M) Define $H^k$ and its norm.
+2. (E) Why are smooth functions dense in $H^k$ by definition?
+3. (H) Give the instance of a function in $H^1$ but not $H^2$ near
    $0$.
-4. State Lax-Milgram's role for $-u'' = f$.
-5. What does "weak" buy that classical derivatives cannot?
-6. Prove that constants lie in every $H^k$.
-7. Compute the $H^1$ norm of $f(t) = t$ on $[0, 1]$.
-8. State why the weak solution of $-u'' = f$ with $u(0) = u(1) =
+4. (M) Explain Lax-Milgram's role for $-u'' = f$.
+5. (M) What does "weak" buy that classical derivatives cannot?
+6. (M) Prove that constants lie in every $H^k$.
+7. (M) Compute the $H^1$ norm of $f(t) = t$ on $[0, 1]$.
+8. (M) Explain why the weak solution of $-u'' = f$ with $u(0) = u(1) =
    0$ automatically satisfies the boundary conditions.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: $|x|$ on $[-1, 1]$ -- its weak derivative is the sign function, square-integrable, so $|x| \in H^1$; but the derivative jumps, so the second derivative is a delta -- not in $H^2$.
+
+Slot 8: Lax-Milgram hands existence AND stability in the energy norm -- the boundary conditions are baked into the choice of function space.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -455,7 +507,7 @@ solutions actually live in.
 
 **1.** Functions with distributional derivatives up to order $k$
 in $L^2$, normed by the sum of squared derivative norms. **2.**
-$H^k$ is defined as their closure under the norm. **3.** $|x|$ on
+$H^k$ is defined as the closure of the smooth functions under the $H^k$ norm -- smooth functions are dense by construction. **3.** $|x|$ on
 $(-1, 1)$: one weak derivative (sign function) in $L^2$, second
 distributional derivative the delta mass, not a function: in
 $H^1$, not $H^2$. **4.** Lax-Milgram guarantees the unique weak
@@ -464,6 +516,10 @@ exist in the weak class for data where classical solutions do not
 exist at all, and regularity theory (Section 6) then improves
 them.
 **6.** All distributional derivatives of a constant vanish, and the constant is in $L^2$ on bounded domains: every $\|D^j\|$ term beyond order $0$ is zero. **7.** $\|f\|^2 = \int_0^1 t^2 = 1/3$ and $\|f'\|^2 = \int_0^1 1 = 1$, so $\|f\|_{H^1}^2 = 4/3$. **8.** The space $H^1_0$ is the closure of smooth functions vanishing at the endpoints, so its members inherit the boundary values in the trace sense: the solution space carries the conditions.
+
+
+
+The trap is demanding classical derivatives from weak solutions: the weak formulation only asks for square-integrable first derivatives -- corners are fine, and elliptic regularity is what upgrades them when the data allow.
 
 </div>
 </details>
@@ -501,20 +557,31 @@ where the data allows.
 
 :::note[Quick check]
 
-1. Define the Laplacian and the Poisson equation.
-2. State the Fredholm alternative for $-\Delta u = f$.
-3. Which two theorems of this page make the inverse compact?
-4. What does elliptic regularity conclude about Section 5's weak
+1. (M) Define the Laplacian and the Poisson equation.
+2. (M) Formulate the Fredholm alternative for $-\Delta u = f$.
+3. (M) Identify the two theorems of this page that make the inverse compact.
+4. (M) What does elliptic regularity conclude about Section 5's weak
    solutions?
-5. Why is the Laplacian's theory the model for all elliptic
+5. (M) Why is the Laplacian's theory the model for all elliptic
    equations?
-6. Compute $\Delta f$ for $f(x, y) := x^2 + y^2$, and decide
+6. (M) Compute $\Delta f$ for $f(x, y) := x^2 + y^2$, and decide
    whether it is harmonic ($\Delta f = 0$).
-7. State the Fredholm alternative's dichotomy for the equation
+7. (M) State the Fredholm alternative's dichotomy for the equation
    $\lambda u - \Delta u = f$ in terms of $\lambda$'s position
    among the eigenvalues.
-8. Why does regularity need the equation, not just the solution's
+8. (H) Why does regularity need the equation, not just the solution's
    smoothness assumptions?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: the inverse of $-\Delta$ gains a derivative -- bounded maps into Sobolev space compose with the Sobolev embedding into compactness.
+
+Slot 6: $\Delta(x^2 + y^2) = 4$ -- constant, so the right-hand side sits in the range regardless of the kernel question.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -531,6 +598,10 @@ solutions, smooth data gives smooth solutions. **5.** Its weak
 theory is the template: every uniformly elliptic operator repeats
 the same projection-plus-regularity architecture.
 **6.** $\Delta f = 2 + 2 = 4$: not harmonic; it is the model of a Poisson source. **7.** If $\lambda$ is not a Dirichlet eigenvalue, unique solvability for every $f$; if $\lambda$ equals one, solvability exactly for $f$ orthogonal to that eigenspace: the alternative is the spectral bookkeeping. **8.** The bootstrap derives smoothness from the equation: weak solutions satisfy the differentiated equations, and each differentiation round promotes the solution a stage, using the data's smoothness as fuel.
+
+
+
+The trap is expecting a unique solution without checking the kernel: constants sit in the kernel of $-\Delta$ under Neumann conditions -- the Fredholm alternative is what tells you when to expect solvability.
 
 </div>
 </details>
@@ -572,21 +643,32 @@ evolve by a unitary group, energy is its self-adjoint generator.
 
 :::note[Quick check]
 
-1. Compute $\|D f_k\|$ for the sine waves, and conclude about
+1. (M) Compute $\|D f_k\|$ for the sine waves, and conclude about
    boundedness.
-2. What extra structure must an unbounded operator carry that a
+2. (H) What extra structure must an unbounded operator carry that a
    bounded one does not?
-3. Define self-adjointness for unbounded operators.
-4. State Stone's theorem, and name the physics it underwrites.
-5. Which Stage G construction generalises to the operator-valued
+3. (M) Define self-adjointness for unbounded operators.
+4. (M) Formulate Stone's theorem, and name the physics it underwrites.
+5. (M) Which Stage G construction generalises to the operator-valued
    setting?
-6. Compute the domain question for $D = d/dt$ on $L^2[0, 1]$:
+6. (M) Compute the domain question for $D = d/dt$ on $L^2[0, 1]$:
    which functions lie in it?
-7. State why self-adjointness is stronger than symmetry for
+7. (M) State why self-adjointness is stronger than symmetry for
    unbounded operators.
-8. Give the generator reading of the translation group: for $U_t f
+8. (M) Interpret the generator reading of the translation group: for $U_t f
    (t) := f(t + s)$-style shifts on $L^2(\mathbb{R})$, what is the
    infinitesimal generator?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: an unbounded operator needs a DOMAIN -- where it acts is part of the operator, not a technicality.
+
+Slot 7: symmetric means $\langle Ax, y\rangle = \langle x, Ay\rangle$ on the domain; self-adjoint demands the domains of $A$ and $A^*$ coincide -- that is what makes spectral theory work.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -600,6 +682,10 @@ common domain plus the domains of $D$ and $D^*$ coinciding.
 self-adjoint; quantum time evolution. **5.** The exponential:
 Stage G's power series promoted to operators on the domain.
 **6.** Exactly the absolutely continuous functions with derivative in $L^2$: the domain is a proper dense subspace, not all of $L^2$. **7.** Symmetry asks $\langle Dx, y \rangle = \langle x, Dy \rangle$ where both sides are defined; self-adjointness additionally demands the domains of $D$ and $D^*$ coincide: the operator cannot be extended further. **8.** The generator is $d/dt$ with its natural domain: $U_s = e^{isD}$, and Stone's theorem certifies $D$ self-adjoint because the shifts are unitary for every real $s$.
+
+
+
+The trap is treating $d/dt$ as defined everywhere: its domain is the absolutely continuous functions with $L^2$ derivative -- changing the domain changes the operator, even when the formula is identical.
 
 </div>
 </details>
