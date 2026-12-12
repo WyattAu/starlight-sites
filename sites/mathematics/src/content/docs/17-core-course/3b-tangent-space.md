@@ -357,11 +357,11 @@ coordinate descriptions in different charts.
 **Quick check.**
 :::note[Quick check]
 
-1. Define the tangent space at p.
-2. What is the chart transport of Theorem 2.1?
-3. Write the basis derivation as an operator on germs.
-4. How do basis derivations transform between two charts?
-5. What is the dimension of the tangent space?
+1. (E) Define the tangent space at p.
+2. (H) Explain the chart transport of Theorem 2.1.
+3. (M) Write the basis derivation as an operator on germs.
+4. (H) How do basis derivations transform between two charts?
+5. (M) Compute the dimension of the tangent space, and say why.
 
 *Answers:* **1.** The derivations of the germ algebra at p. **2.** X maps to the list of X applied to the coordinate germs, an isomorphism onto R^n. **3.** A germ f maps to the i-th partial of f composed with phi inverse, at phi(p). **4.** By the Jacobian matrix of the transition map (Theorem 2.2). **5.** n: the transport is a linear isomorphism.
 
@@ -454,13 +454,17 @@ one, chart by chart. $\blacksquare$
 **Quick check.**
 :::note[Quick check]
 
-1. Define the differential df_p.
-2. Why is the differential independent of the representative g?
-3. What is the matrix of the differential in chart bases?
-4. State the chain rule on manifolds.
-5. What is the velocity of a curve gamma at t?
+1. (M) Define the differential df_p.
+2. (M) Why is the differential independent of the representative g?
+3. (M) Compute the matrix of the differential in chart bases.
+4. (H) State the chain rule on manifolds.
+5. (M) Characterise the velocity of a curve $\gamma$ at $t$.
 
 *Answers:* **1.** Applied to a germ g at the target, it evaluates X on the germ of g composed with f. **2.** Representatives agreeing near the target compose with f to germs agreeing near p (continuity of f). **3.** The Jacobian matrix of the chart representation (Theorem 3.2). **4.** The differential of the composition is the composition of the differentials (Theorem 3.3). **5.** The differential d gamma_t applied to the standard basis derivation.
+
+The trap is computing the differential without a curve or a derivation: the differential is a LINEAR MAP between tangent spaces -- it eats tangent vectors, not points.
+
+
 
 :::
 ## 4. The Inverse Function Theorem on Manifolds
@@ -509,13 +513,17 @@ definition must pass. $\blacksquare$
 **Quick check.**
 :::note[Quick check]
 
-1. State the inverse function theorem on manifolds.
-2. Which two theorems does its proof assemble?
-3. What does the differential of the identity do?
-4. Why is the local diffeomorphism's image open?
-5. What is a diffeomorphism's differential at each point?
+1. (H) Formulate the inverse function theorem on manifolds.
+2. (M) Which two theorems does its proof assemble?
+3. (E) What does the differential of the identity do?
+4. (M) Why is the local diffeomorphism's image open?
+5. (M) Characterise a diffeomorphism's differential at each point.
 
 *Answers:* **1.** An isomorphism df_p makes f a local diffeomorphism at p (Theorem 4.1). **2.** The Euclidean inverse function theorem; the chart transport isomorphism of Theorem 2.1. **3.** It is the identity on the tangent space. **4.** It is F applied to an open subset of its domain, and F is a homeomorphism there. **5.** An isomorphism: the chain rule on f composed with its inverse gives the identity matrices.
+
+The trap is reading the inverse function theorem as a global statement: it is LOCAL -- invertibility near $p$, guaranteed by a nonzero differential determinant, which charts transport verbatim.
+
+
 
 :::
 ## 5. Problems

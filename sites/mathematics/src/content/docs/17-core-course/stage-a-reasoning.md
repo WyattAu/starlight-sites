@@ -338,19 +338,29 @@ element separately, in or out. $\blacksquare$
 
 :::note[Quick check]
 
-1. State extensionality as a formal $\forall \leftrightarrow$
-   statement.
-2. Prove $S \cap T \subseteq S$ (element chase, three licensed
+1. (E) Formulate extensionality as a formal $\forall \leftrightarrow$ statement, with both directions labelled.
+2. (M) Prove $S \cap T \subseteq S$ (element chase, three licensed
    steps).
-3. Prove: $\varnothing \in \mathcal{P}(\varnothing)$.
-4. Prove: $S \subseteq T \to S \cup T = T$.
-5. List $\mathcal{P}({a, b, c})$ completely.
-6. Compute $(S \setminus T) \cup (T \setminus S)$ for $S = {a, b}$,
+3. (M) Prove: $\varnothing \in \mathcal{P}(\varnothing)$.
+4. (M) Prove: $S \subseteq T \to S \cup T = T$.
+5. (E) List $\mathcal{P}({a, b, c})$ completely.
+6. (M) Compute $(S \setminus T) \cup (T \setminus S)$ for $S = {a, b}$,
    $T = {b, c}$.
-7. Prove $S \cap (T \cup U) = (S \cap T) \cup (S \cap U)$ by element
+7. (H) Prove $S \cap (T \cup U) = (S \cap T) \cup (S \cap U)$ by element
    chase, citing the connective table.
-8. What paradox does unbounded comprehension produce, and which
+8. (H) What paradox does unbounded comprehension produce, and which
    axiom does it violate?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 7 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 7: element-chase both containments -- pick an element of one side and prove it lies in the other, citing the connective table at each step.
+
+Slot 8: unrestricted comprehension builds $S = \{x : x \notin x\}$ -- Russell's paradox, avoided by separating with a predicated set.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -367,6 +377,10 @@ elements in exactly one of the two sets. **7.** The chase reduces to
 $\land$ distributing over $\lor$, row-checked in Section 1. **8.**
 Russell's $R$: neither $R \in R$ nor $R \notin R$, violating the
 classical-logic axiom; bounded comprehension is the repair, the move Ernst Zermelo formalised in 1908 when he axiomatised set theory to cage exactly this monster.
+
+
+
+The trap is chasing elements without citing the licensed steps: every set-builder identity in Stage A is proved by ELEMENT CHASE with the connective table cited at each move -- that citation is the proof.
 
 </div>
 </details>
@@ -514,11 +528,11 @@ section is the prototype of that construction.
 
 :::note[Quick check]
 
-1. State the three order laws as formal $\forall$-statements.
-2. List the ordered pairs $(X, Y)$ with $X \subsetneq Y$ in the
+1. (E) Formulate the three order laws as formal $\forall$-statements.
+2. (E) Tabulate the ordered pairs $(X, Y)$ with $X \subsetneq Y$ in the
    $\mathcal{P}({a, b})$ table.
 3. Prove antisymmetry of $\subseteq$ from extensionality alone.
-4. State symmetry and transitivity formally.
+4. (E) Formulate symmetry and transitivity formally, and give one instance of each.
 5. For the same-birth-month relation: state the rule in symbols and
    list the classes.
 6. Prove $x \sim y \to [x] = [y]$ (symmetry, transitivity,
@@ -526,6 +540,17 @@ section is the prototype of that construction.
 7. What does the converse half of the correspondence construct?
 8. Your room-sorting satisfied one more property the birth-month
    relation has: name it. (Every person is in *some* group.)
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: antisymmetry needs BOTH inclusions -- if $x \subseteq y$ and $y \subseteq x$, extensionality makes them the same set.
+
+Slot 8: the birth-month relation also needed TRANSITIVITY -- without it, the classes would overlap.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -546,6 +571,10 @@ classes are the twelve birth-month groups. **6.** $w \in [x] \to w
 symmetric argument gives the reverse inclusion. **7.** The disjoint
 cover the classes realize. **8.** Every class is nonempty: everyone
 lands in some group (the covering half of the correspondence).
+
+
+
+The trap is proving antisymmetry by obvious: without extensionality -- two sets equal when they contain the same elements -- subset in both directions means nothing.
 
 </div>
 </details>
@@ -629,17 +658,28 @@ same diagonal move Stage D will run against lists of the real line.
 
 :::note[Quick check]
 
-1. Write the two function laws formally.
-2. Write injective and surjective formally.
-3. Prove: the composition of two injections is injective.
-4. Where do surjectivity and injectivity each enter the inverse
+1. (M) Formulate the two function laws formally.
+2. (M) Formulate injective and surjective formally.
+3. (M) Prove: the composition of two injections is injective.
+4. (M) Where do surjectivity and injectivity each enter the inverse
    construction?
-5. In the diagonal proof, which axiom does the contradiction invoke?
-6. For $S = {a}$: give $f: S \to \mathcal{P}(S)$ and an unhit
+5. (H) In the diagonal proof, which axiom does the contradiction invoke?
+6. (H) For $S = {a}$: give $f: S \to \mathcal{P}(S)$ and an unhit
    subset.
-7. Prove: $f$ injective and $g \circ f$ injective imply $g$
+7. (M) Prove: $f$ injective and $g \circ f$ injective imply $g$
    injective on $f$'s image.
-8. Why does the uniqueness of $g$ end with extensionality?
+8. (M) Why does the uniqueness of $g$ end with extensionality?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: the diagonal set $D = \{s : s \notin f(s)\}$ cannot be in the image -- whatever $f(d)$ is, $D$ differs from it at $d$.
+
+Slot 6: with $S = \{a\}$ there are exactly two maps to $\mathcal{P}(S)$ -- check both and see the unhit subset.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -657,6 +697,10 @@ injectivity: its uniqueness. **5.** "$s \in D \leftrightarrow s
 unhit subset is ${a}$. **7.** $g(f(x)) = g(f(x'))$ gives $f(x) =
 f(x')$, then $x = x'$. **8.** Two functions with the same values on
 every input are the same set of pairs.
+
+
+
+The trap is hunting the missing subset in the image: it is not missing by accident -- the diagonal construction is a PROOF that no map $\mathcal{P}(S) \to S$ can be surjective.
 
 </div>
 </details>
@@ -734,15 +778,26 @@ definition.
 
 :::note[Quick check]
 
-1. State the violated rule with $\forall/\exists$.
-2. Verify both quantified claims on $L = {(a, a), (b, b)}$.
-3. What licence does a case proof need beyond exhaustion?
-4. Which shapes rest on the classical-logic axiom?
-5. Prove: $\exists y\ \forall x,\ R(x, y) \to \forall x\ \exists y,\
+1. (M) Formulate the violated rule with $\forall/\exists$ quantifiers.
+2. (E) Verify both quantified claims on $L = {(a, a), (b, b)}$.
+3. (M) What licence does a case proof need beyond exhaustion?
+4. (H) Which shapes rest on the classical-logic axiom?
+5. (H) Prove: $\exists y\ \forall x,\ R(x, y) \to \forall x\ \exists y,\
    R(x, y)$. Which direction is the false proof?
-6. Give $R$ on ${a, b}$ where both quantified claims hold.
-7. Write the witness function $m$ explicitly for the mothers.
-8. Why does the counterexample need at least two elements?
+6. (M) Construct $R$ on $\{a, b\}$ where both quantified claims hold.
+7. (M) Define the witness function $m$ explicitly for the mothers.
+8. (M) Why does the counterexample need at least two elements?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: case analysis and contradiction both rest on classical logic -- intuitionistic logic withholds them.
+
+Slot 5: $\exists y\ \forall x$ versus $\forall x\ \exists y$ -- the ORDER of the quantifiers is the whole difference; swap them on the mothers example and watch it fail.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -751,12 +806,14 @@ definition.
 **1.** $\forall x\ \exists y\ R(x, y) \not\to \exists
 y\ \forall x\ R(x, y)$. **2.** $\forall x\ \exists y$ holds with $y
 := x$; $\exists y\ \forall x$ fails (no column has two ✓s). **3.**
-Independent arguments per case. **4.** Cases and contradiction.
+Independent arguments per case -- each case's proof stands alone, so exhausting the cases exhausts the claim. **4.** Cases and contradiction -- the two classical moves the intuitionistic calculus drops.
 **5.** Given $y_0$ serving all $x$, each $x$ witnesses with $y_0$:
-valid. The false proof ran the invalid converse. **6.** $R =
-\{(a, a), (b, b), (a, b)\}$: $y := b$ serves both. **7.** $m(x) :=
-$ the mother of $x$. **8.** On one element both claims hold, so no
+valid. The false proof ran the invalid converse. **6.** $R = \{(a, a), (b, b), (a, b)\}$: $y := b$ serves every $x$, and every $x$ has SOME $y$.both. **7.** $m(x) :=$ the mother of $x$ -- the witness the $\forall x\ \exists y$ direction requires. **8.** On one element both claims hold, so no
 counterexample exists.
+
+
+
+The trap is verifying both quantified claims on the same relation and calling them equivalent: $\exists y\ \forall x$ is far STRONGER than $\forall x\ \exists y$ -- the mothers example shows one can hold while the other fails.
 
 </div>
 </details>
