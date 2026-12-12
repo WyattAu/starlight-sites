@@ -1887,3 +1887,27 @@ h5-quotient-topology (3), h4-approximation (3), stage-k (3),
 stage-l (4), stage-o (4), plus smaller tails.
 All are class A direct retrofits via the codified tool, one file
 per pass.
+
+## 1A + 1B COMPLETE (2026-12-12)
+
+COMMITS: d652fc249, ede87b9a2 (stray-$ fix). Gate green.
+
+1a-categories (4 ladders) + 1b-linear-algebra (4 ladders) fully
+retrofitted: tags, nudges, trap-in-body, recall rewrites, 12 bare
+extensions (mono/epi, universal properties, dual spaces, quotients,
+determinants, exterior algebra).
+
+INCIDENT (same class as stage-n): the 1a bare-extension matched a
+PREFIX of the segment, leaving a stray `$.` that broke $-parity --
+the blocking KaTeX scanner caught it, fixed same session. The
+prefix-match lesson now has THREE instances: bare fixes must match
+the FULL segment.
+
+CAMPAIGN STATE: 43 ladders retrofitted (stage-g 8, stage-i 7,
+stage-n 6, stage-m 6, 2a 6, f9 5, stage-d 5, 1a 4, 1b 4).
+Compliance: 190/249 (76%).
+
+REMAINING BACKLOG (59 ladders / 11 files):
+1d-inner-products (4), 3a-manifolds (4), 3c-forms (4), h5 (3),
+h4 (3), stage-k (3), stage-l (4), stage-o (4), plus per-block
+residues in already-touched files (stage-a 5, stage-b residues...).
