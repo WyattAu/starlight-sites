@@ -318,13 +318,33 @@ support of $\omega$. $\blacksquare$
 **Quick check.**
 :::note[Quick check]
 
-1. When is the integral of a form a chart integral?
-2. What makes two chart integrals agree?
-3. What is a partition of unity?
-4. Why is the global integral partition-independent?
-5. Which three analysis facts are declared for integration?
+1. (M) When is the integral of a form a chart integral?
+2. (M) What makes two chart integrals agree?
+3. (E) Define a partition of unity subordinate to an atlas.
+4. (M) Why is the global integral partition-independent?
+5. (E) Explain the three declared analysis facts the integration theory consumes.?
 
-*Answers:* **1.** The support is compact inside one positively oriented chart domain. **2.** The change-of-variables formula with positive Jacobian (Proposition 3.1). **3.** A locally finite smooth family between zero and one, supports in chart domains, summing to one. **4.** Refine both partitions through the pairwise products and apply Proposition 3.1 (Proposition 3.2). **5.** Fubini; the change-of-variables formula; existence of smooth partitions of unity.
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: a partition of unity subordinate to the atlas -- bump functions summing to 1, each supported inside one chart.
+
+Slot 5: compact support, Fubini on the half-space, and the fundamental theorem -- the declared analysis facts the assembly consumes.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The support is compact inside one positively oriented chart domain. **2.** The change-of-variables formula with positive Jacobian (Proposition 3.1). **3.** A locally finite smooth family between zero and one, supports in chart domains, summing to one. **4.** Refine both partitions through the pairwise products and apply Proposition 3.1 (Proposition 3.2). **5.** Fubini; the change-of-variables formula; existence of smooth partitions of unity.
+
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+
+</div>
+</details>
 
 The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
@@ -427,14 +447,35 @@ whose signs "come out right" without this audit is not a proof.
 **Quick check.**
 :::note[Quick check]
 
-1. State the local Stokes theorem.
-2. Which summands of the exterior derivative die on the half-space, and why?
-3. Name the three signs in the surviving term.
-4. Why does the fundamental theorem of calculus appear in the proof?
-5. How many terms survive for a single basis summand?
+1. (E) Formulate the local Stokes theorem for a compactly supported form on the half-space.
+2. (M) Which summands of the exterior derivative die on the half-space, and why?
+3. (H) Name the three signs in the surviving term.
+4. (M) Why does the fundamental theorem of calculus appear in the proof?
+5. (E) How many terms survive for a single basis summand?
 
-*Answers:* **1.** The integral of the derivative over the half-space equals the integral of the form over its boundary (Theorem 4.1). **2.** A missing index other than the last: the compactly supported derivative integrates to zero over the whole line. **3.** The insertion sign; the fundamental theorem's minus; the boundary orientation's sign. **4.** Fubini reduces the integral to the last-coordinate antiderivative evaluated at the boundary. **5.** Exactly one: the term whose missing index is the last coordinate.
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 3)</summary>
+<div class="wn-spoiler-body">
 
+Slot 2: a summand with a missing NON-LAST index integrates to zero over the half-space -- compact support kills the boundary terms.
+
+Slot 3: the insertion sign from the contraction, the minus from the fundamental theorem, and the boundary orientation's sign -- three signs, one product.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The integral of the derivative over the half-space equals the integral of the form over its boundary (Theorem 4.1). **2.** A missing index other than the last: the compactly supported derivative integrates to zero over the whole line. **3.** The insertion sign; the fundamental theorem's minus; the boundary orientation's sign. **4.** Fubini reduces the integral to the last-coordinate antiderivative evaluated at the boundary. **5.** Exactly one: the term whose missing index is the last coordinate.
+
+
+
+The trap is reading the local theorem as a consequence of the global one: the local half-space computation IS the proof -- the global theorem is its assembly, not its source.
+
+</div>
+</details>
 :::
 ## 5. The Generalised Stokes Theorem
 
@@ -500,14 +541,35 @@ definition. $\blacksquare$
 **Quick check.**
 :::note[Quick check]
 
-1. State the generalised Stokes theorem.
-2. How does the partition of unity assemble its proof?
-3. Why do interior charts contribute zero boundary terms?
-4. What does Corollary 5.2 say?
-5. Why is the boundary orientation convention essential to the assembly?
+1. (E) Formulate the generalised Stokes theorem for a compact oriented manifold with boundary.
+2. (M) How does the partition of unity assemble its proof?
+3. (M) Why do interior charts contribute zero boundary terms?
+4. (M) What does Corollary 5.2 say?
+5. (M) Why is the boundary orientation convention essential to the assembly?
 
-*Answers:* **1.** The integral of the derivative over M equals the integral of the form over the boundary (Theorem 5.1). **2.** The form is the sum of the cut-off pieces; apply the local statement to each and sum. **3.** Their supports miss the boundary hyperplane, so the trace vanishes. **4.** A compact oriented manifold without boundary has zero integral of every exact top form. **5.** The local statement uses the half-space convention; Section 2 defines the boundary orientation as its transport, so the signs agree.
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 5)</summary>
+<div class="wn-spoiler-body">
 
+Slot 3: interior chart supports stay away from the boundary -- the trace term vanishes on each, and only boundary charts contribute.
+
+Slot 5: the half-space convention DEFINES the boundary orientation -- the assembly inherits its signs, so any other convention breaks the identity.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The integral of the derivative over M equals the integral of the form over the boundary (Theorem 5.1). **2.** The form is the sum of the cut-off pieces; apply the local statement to each and sum. **3.** Their supports miss the boundary hyperplane, so the trace vanishes. **4.** A compact oriented manifold without boundary has zero integral of every exact top form. **5.** The local statement uses the half-space convention; Section 2 defines the boundary orientation as its transport, so the signs agree.
+
+
+
+The trap is assembling the global proof before checking the sign conventions locally: one flipped boundary orientation makes every interior contribution sum to the NEGATIVE -- conventions are load-bearing.
+
+</div>
+</details>
 :::
 ## 6. The Classical Theorems as Coordinates of Stokes
 
@@ -556,14 +618,35 @@ One theorem, four costumes.
 **Quick check.**
 :::note[Quick check]
 
-1. Which theorem is Stokes in one dimension?
-2. What 2-form is the derivative of (P dx plus Q dy)?
-3. What 3-form is the derivative of the flux form?
-4. What does the classical Stokes theorem equate?
-5. Which corollary covers the boundaryless case?
+1. (E) Which theorem is Stokes in one dimension?
+2. (E) What 2-form is the derivative of (P dx plus Q dy)?
+3. (M) What 3-form is the derivative of the flux form?
+4. (M) What does the classical Stokes theorem equate?
+5. (M) Which corollary covers the boundaryless case?
 
-*Answers:* **1.** The fundamental theorem of calculus. **2.** The difference of the partials, times the area form. **3.** The divergence, times the volume form. **4.** The surface integral of the curl against the circulation of the boundary. **5.** Corollary 5.2.
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 4)</summary>
+<div class="wn-spoiler-body">
 
+Slot 3: contract the flux form's indices -- the exterior derivative's skew symmetry produces exactly the divergence times the volume form.
+
+Slot 4: the flux of the curl through the surface equals the circulation around the boundary -- the classical Stokes theorem is the 2-form case.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The fundamental theorem of calculus. **2.** The difference of the partials, times the area form. **3.** The divergence, times the volume form. **4.** The surface integral of the curl against the circulation of the boundary. **5.** Corollary 5.2.
+
+
+
+The trap is reciting the classical theorems as separate facts: each is the generalised Stokes theorem on a specific manifold-and-form pair -- the general theorem is the content, the classics are instances.
+
+</div>
+</details>
 :::
 ## 7. Problems
 
