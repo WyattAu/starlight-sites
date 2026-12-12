@@ -1911,3 +1911,25 @@ REMAINING BACKLOG (59 ladders / 11 files):
 1d-inner-products (4), 3a-manifolds (4), 3c-forms (4), h5 (3),
 h4 (3), stage-k (3), stage-l (4), stage-o (4), plus per-block
 residues in already-touched files (stage-a 5, stage-b residues...).
+
+## 1D + 3A + 3C COMPLETE (2026-12-12)
+
+COMMIT: c76dd9150. Gate green. All lints clean, KaTeX 0 hard.
+
+1d-inner-products (4 ladders), 3a-manifolds (4), 3c-forms (3) fully
+retrofitted: tags, nudges, trap-in-body, recall rewrites.
+
+CAMPAIGN STATE: 42 ladders retrofitted (stage-g 8, stage-i 7,
+stage-n 6, stage-m 6, 2a 6, f9 5, stage-d 5, 1d 4, 3a 4, 3c 3).
+Compliance: 194/249 (78%). 148 -> 194 since the campaign opened.
+
+REMAINING BACKLOG (55 ladders / 7 files):
+h5-quotient-topology (4), h4-approximation (4), stage-k (4),
+stage-l (5), stage-o (5), plus per-block residues in stage-a/b/c
+files (~20) -- all class A retrofits via the codified tool.
+
+SESSION-END NOTE: a verification-script bug (re.split with an
+accidental capturing group) produced tuple noise during triage; the
+audit script (battle-tested) remains the source of truth. Tooling
+lesson: reuse the audit's own extraction logic in verification
+scripts instead of re-deriving it.
