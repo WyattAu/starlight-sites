@@ -1958,3 +1958,31 @@ REMAINING QUEUE:
 The campaign tool + config pattern is stable: dump inventory,
 author config, run tool, verify, ship. Remaining sessions are
 mechanical repetition at ~1-2 files per pass.
+
+## STAGE-A COMPLETE + 3B PARTIAL (2026-12-12)
+
+COMMIT: 1d5903fae. Gate green. All lints clean, KaTeX 0 hard.
+
+stage-a fully compliant: block 3 full retrofit (tags, nudges, trap,
+3 recall rewrites), block 5's 4 bare answers extended. 3b-tangent-
+space: nudges + trap-in-body added to blocks 2-4 (tags/recalls
+pending for a follow-up pass).
+
+CAMPAIGN STATE: 61+ ladders retrofitted. Compliance: 211/249 (85%).
+Worst-offenders now max at score 12 -- the remaining 42 spread as
+1-3 gate failures per ladder across stage-e, j6-j7, 2b, 3b tags/
+recalls, 3a bare, 3c recalls, 8_rigid-body recall, 3d-stokes bare,
+f9 echo, 2a bare, stage-c tails.
+
+THE STALE-OFFSETS BUG STRUCK AGAIN IN MY OWN VERIFICATION: the fix
+scripts re-derived block positions from stale offsets -- twice today
+-- until I adopted the re-read-and-re-find-every-iteration discipline
+everywhere. Codified in the tool; still worth vigilance in ad-hoc
+scripts.
+
+NEXT SESSION QUEUE:
+1. The 42-residual tail: per-file pass with the codified tool
+   (3b tags/recalls, 3a bare extensions, 3c recall rewrites,
+   stage-e/j6-j7/2b full retrofits, 8_rigid-body, 3d-stokes bare).
+2. Duplicate-content policy decision (25 flat-vs-index pairs).
+3. RUM token + Lighthouse pilot debug.
