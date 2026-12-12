@@ -1933,3 +1933,28 @@ accidental capturing group) produced tuple noise during triage; the
 audit script (battle-tested) remains the source of truth. Tooling
 lesson: reuse the audit's own extraction logic in verification
 scripts instead of re-deriving it.
+
+## STAGE-K + STAGE-L + STAGE-O COMPLETE (2026-12-12)
+
+COMMITS: 5a3c74a62 (+ stage-m block 6 levels fix). Gate green. All
+lints clean, KaTeX 0 hard.
+
+stage-k (3 ladders), stage-l (4), stage-o (4), stage-m block 6 (1)
+-- 12 more ladders this pass, all via the codified tool.
+
+CAMPAIGN STATE: 57 ladders retrofitted. Compliance: 207/249 (83%).
+Worst-offenders now begin at score 16 (stage-a block 5) -- the
+remaining 42 are smaller per-block residues across stage-a/b/c/e,
+j6-j7, 2b, 3b-tangent-space, h5/h4 tails, and the untouched 1d/3a/
+3c-era files.
+
+REMAINING QUEUE:
+1. ~42 residual ladders: stage-a (2), stage-e (1), j6-j7 (1),
+   2b-completeness (1), 3b-tangent-space (3), 1a/1b/1d residues,
+   h5/h4 tails -- a long tail of 1-3 ladders per file.
+2. Duplicate-content policy decision (25 flat-vs-index pairs).
+3. RUM token + Lighthouse pilot debug iteration.
+
+The campaign tool + config pattern is stable: dump inventory,
+author config, run tool, verify, ship. Remaining sessions are
+mechanical repetition at ~1-2 files per pass.
