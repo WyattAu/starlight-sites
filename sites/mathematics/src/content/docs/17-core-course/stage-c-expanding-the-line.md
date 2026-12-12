@@ -306,11 +306,11 @@ built to prevent.
 
 :::note[Quick check]
 
-1. State the equivalence relation defining $\mathbb{Q}$.
+1. Formulate the equivalence relation defining $\mathbb{Q}$, and say what each pair records.
 2. Which stage's which law makes rational addition well-defined?
 3. Compute the inverse of $[(3, 5)]$ and verify the product recovers
    $1_{\mathbb{Q}}$.
-4. State density in one sentence, and one thing it does not claim.
+4. Formulate density in one sentence, and name one thing it does not claim.
 5. Why must the second component avoid $0_{\mathbb{Z}}$?
 6. Decide whether $[(2, 4)] = [(3, 6)]$ without reducing anything to
    lowest terms.
@@ -402,7 +402,7 @@ shape proved Stage B's division theorem; here it does historic work.
 1. Which two facts about evenness drive the proof?
 2. What exactly contradicts what, at the end of the proof?
 3. Why does the proof not need density or limits?
-4. State what the theorem says about the equation $x \times x = 2$ over
+4. Explain what the theorem says about the equation $x \times x = 2$ over
    $\mathbb{Q}$.
 5. What does the theorem imply about the rational line, and what must
    any completed line add?
@@ -426,10 +426,10 @@ shape proved Stage B's division theorem; here it does historic work.
 **7.** $p \times p = 6 \times q \times q$ forces $p$ even (an odd square is odd) and $3 \mid p \times p$, so $3 \mid p$ by Euclid's lemma; write $p = 2 \times h$: then $2 \times h \times h = 3 \times q \times q$, so $2 \mid 3 \times q \times q$, and since $2 \nmid 3$, Euclid's lemma gives $2 \mid q$, so $q$ even. Both even contradicts lowest terms.
 **8.** The hypotenuse $d$ satisfies $d \times d = 1 \times 1 + 1 \times 1 = 2$ (the geometric fact motivating this section's algebra); if $d = p/q$ then $p \times p = 2 \times q \times q$, the crisis equation, and this section's theorem kills it.
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+
 </div>
 </details>
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 4. Primes and the Fundamental Theorem of Arithmetic
@@ -542,6 +542,10 @@ number, so the match propagates to the end.
 **7.** Only $1$ or the prime itself: any common factor of $p$ and $a$ is trapped between them, and $p$ admits no proper divisors.ly divisors are $1$ and $p$.
 **8.** It does not: uniqueness means same primes with same multiplicities, in any order. Both factorisations carry two $2$s, one $3$, one $5$.
 
+
+
+The trap is quoting Bezout as if the coefficients were unique: only the gcd is unique -- the Bezout coefficients form an entire arithmetic-progression family, and uniqueness is a property of the PAIR up to units.
+
 </div>
 </details>
 
@@ -646,6 +650,10 @@ has cancellation but its order wraps into a cycle. Stage L's algebra
 stage is precisely the study of systems by their laws rather than their
 contents, and these two are the first pair of contrasting specimens.
 
+
+
+The trap is reading Fermat's theorem as a statement about exponents: the theorem constrains $a^{p-1}$ modulo $p$ -- the exponent arithmetic and the prime condition are both load-bearing.
+
 </div>
 </details>
 
@@ -653,7 +661,7 @@ contents, and these two are the first pair of contrasting specimens.
 
 1. Why does $\mathbb{Z}/6$ fail cancellation where $\mathbb{Z}/5$ does
    not?
-2. State the units theorem for prime and composite moduli.
+2. Formulate the units theorem, and contrast prime and composite moduli.
 3. Which two earlier results does Fermat's proof chain together?
 4. Compute $2^{4} \bmod 5$ and check Fermat's conclusion for $a = 2$,
    $p = 5$.

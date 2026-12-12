@@ -552,7 +552,7 @@ at what the induction principle's verdicts share.
 
 **1.** $a + 0 := a$ and $a + S(b) := S(a + b)$; the
 recursion walks the right argument. **2.** $a + 1 = a + S(0) =
-S(a + 0) = S(a)$. **3.** $0 + n = n$ (the first crack);
+S(a + 0) = S(a)$: the successor swap and the zero case do all the work. **3.** $0 + n = n$ (the first crack);
 commutativity swaps arguments and needed the left-zero case.
 **4.** $S(2) + 3 = S(S(2) + 2) = S(S(S(2) + 1)) =
 S(S(S(S(2) + 0))) = S(S(S(S(2))))$, which is $6$ by name-unwalking.
@@ -566,10 +566,10 @@ the same principle answers it. **8.** Extensionality: two functions
 with the same values on every input are the same set of pairs
 (Stage A).
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+
 </div>
 </details>
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Multiplication, Order, Exponentiation: All Theorems
@@ -708,9 +708,9 @@ use the multiplication step line twice.
 <div class="wn-spoiler-body">
 
 **1.** $a \times 0 := 0$ and $a \times S(b) := a \times b + a$; the recursion walks the right argument. **2.** Associativity
-of addition and the multiplication step line. **3.** $a \leq b$
-when some $c$ satisfies $a + c = b$. **4.** Witness $c := 1$: $a +
-1 = S(a)$ by Section 2. **5.** $a^{S(b)} = a^b \times a$. **6.**
+of addition and the multiplication step line -- distributivity reduces products of sums to those two facts. **3.** $a \leq b$
+when some $c$ satisfies $a + c = b$ -- the defining inequality in addition form. **4.** Witness $c := 1$: $a +
+1 = S(a)$ by Section 2, which is exactly the strict inequality. **5.** $a^{S(b)} = a^b \times a$: one extra factor per successor step. **6.**
 The left-zero theorem ($0 \times b = 0$ by induction on $b$) does
 the work. **7.** The tempting reading is that antisymmetry is obvious; the load-bearing step is Stage B cancellation: $a + c = b$ and $b + d = a$ give $a + (c + d) = a$,
 so $c + d = 0$ by Stage B cancellation, so $c = d = 0$, so $a = b$.
@@ -851,10 +851,9 @@ audit; find them.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Strong induction on $a$ (least-counterexample
-shape). **2.** It bounds $d$: a larger quotient would add at least a
+**1.** Strong induction on $a$, in its least-counterexample shape -- the well-ordering skeleton carries the descent. **2.** It bounds $d$: a larger quotient would add at least a
 full $b \times 1$, exceeding $b \times q + d$ when $d < b$. **3.**
-$q := 0$ and $r := 0$. **4.** For every $a$ and every $b \neq 0$,
+$q := 0$ and $r := 0$: the zero dividend is the degenerate case where both witnesses are immediate. **4.** For every $a$ and every $b \neq 0$,
 some multiple $b \times n$ exceeds $a$. **5.** The remainder
 (the stopping place); the quotient is discarded. **6.** $r < b
 \leq a$ (Section 3's successor-grows chain: $b \leq a$ when $b
@@ -865,6 +864,10 @@ solution, not a contradiction; strictness of $d < b$ is exactly
 what rules the boundary case out. **8.** Walk: $4 \ominus 2 = 2$,
 $2 \ominus 2 = 0$, stop: $q = 2$, $r = 0$, and $2 \times 2 + 0 = 4$
 checks.
+
+
+
+The trap is trusting the quotient-remainder guesses without the inequality check: existence comes from the Archimedean squeeze, but UNIQUENESS comes from $r < b$ -- skip that step and every quotient is arguable.
 
 </div>
 </details>
@@ -961,6 +964,10 @@ y^{n \ominus 1} + \dots + B(n, n) \, x^n$, with each term $B(n, k)
 Section 3's distributivity and the recurrence. (Problem 4 carries
 out the induction.) $\blacksquare$
 
+The trap is proving the pigeonhole principle for the WRONG enumeration: the bijection's existence is the hypothesis -- the proof's job is only to see that two injections $[m] \to [n]$ with $m > n$ would collide.
+
+
+
 :::note[Quick check]
 
 1. (E) State the pigeonhole principle with its exact hypotheses.
@@ -1000,7 +1007,7 @@ stage proved; name which ones.
 on distinct inputs; equivalently no injection exists. **2.** In the
 case where the top value is in the image: removing that one pair
 turns the problem into the previous case. **3.** There exists a
-bijection from $[n]$ onto $X$. **4.** $B(n, k) = B(n \ominus 1, k
+bijection from $[n]$ onto $X$ -- that bijection IS the enumeration the principle re-labels. **4.** $B(n, k) = B(n \ominus 1, k
 \ominus 1) + B(n \ominus 1, k)$, with $B(n, 0) = B(n, n) = 1$.
 **5.** Coefficient of $x^0$: $0$; of $x^1$: $1$; of $x^2$: $1$; of
 $x^3$: $1$; of $x^4$: $0$, the sequence $(0, 1, 1, 1, 0)$.
