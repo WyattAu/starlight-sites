@@ -262,12 +262,12 @@ This is Parseval's identity's engine: in an orthonormal basis, coordinates
 **Quick check.**
 :::note[Quick check]
 
-1. State Pythagoras and where its proof uses orthogonality.
-2. Why is a pairwise orthogonal family of nonzero vectors automatically
+1. (M) Formulate Pythagoras, and say where its proof uses orthogonality.
+2. (H) Why is a pairwise orthogonal family of nonzero vectors automatically
    independent?
-3. What does Gram-Schmidt take in and produce?
-4. Why is each $u_i$ in the construction nonzero?
-5. In an orthonormal basis, what are the coordinates of $v$?
+3. (M) What does Gram-Schmidt take in and produce?
+4. (E) Why is each $u_i$ in the construction nonzero?
+5. (M) In an orthonormal basis, what are the coordinates of $v$?
 
 *Answers:* **1.** $\|u+v\|^2 = \|u\|^2 + \|v\|^2$; the cross term is the
 inner product, which is zero. **2.** Testing against $v_j$ kills every other
@@ -324,17 +324,21 @@ exactly the part the basis cannot see.
 **Quick check.**
 :::note[Quick check]
 
-1. Define $W^\perp$ and say why it is a subspace.
-2. State the orthogonal decomposition theorem.
-3. What is the orthogonal projection $p_W$?
-4. Which lemma does the best-approximation inequality use, and where?
-5. When does $\|v - w\| = \|v - p_W(v)\|$ for $w \in W$?
+1. (E) Define $W^\perp$ and say why it is a subspace.
+2. (M) Formulate the orthogonal decomposition theorem, and say which projection realises it.
+3. (M) Characterise the orthogonal projection $p_W$ by its error vector.
+4. (M) Explain which lemma the best-approximation inequality uses, and where it enters.
+5. (H) When does $\|v - w\| = \|v - p_W(v)\|$ for $w \in W$?
 
 *Answers:* **1.** The vectors orthogonal to every element of $W$; it is a
 kernel-like subspace by linearity. **2.** $V = W \oplus W^\perp$, unique
 decomposition (Theorem 3.1). **3.** The unique $W$-component of $v$.
 **4.** Pythagoras (Lemma 2.1) on the split $v - w = (v - p_W) + (p_W - w)$.
 **5.** Exactly when $w = p_W(v)$ (the second Pythagoras summand vanishes).
+
+The trap is projecting by moving along $W$ blindly: the error vector $v - p_W(v)$ must be ORTHOGONAL to $W$ -- that condition, not minimisation intuition, is what pins the projection.
+
+
 
 :::
 ## 4. Adjoints
@@ -376,11 +380,11 @@ self-adjoint map by the same computation in reverse. $\blacksquare$
 **Quick check.**
 :::note[Quick check]
 
-1. Define the adjoint of $T$.
-2. What is the matrix of $T^*$ in an orthonormal basis?
-3. Define self-adjoint.
-4. Why must an adjoint be unique? (Which norm argument?)
-5. Does "symmetric matrix" depend on the basis?
+1. (M) Define the adjoint of $T$.
+2. (E) What is the matrix of $T^*$ in an orthonormal basis?
+3. (E) Define self-adjointness, and say what condition the operator and its adjoint satisfy.
+4. (H) Why must an adjoint be unique? (Which norm argument?)
+5. (H) Does "symmetric matrix" depend on the basis?
 
 *Answers:* **1.** The unique linear $T^*$ with $\langle T u, v \rangle =
 \langle u, T^* v \rangle$ for all $u, v$. **2.** The transpose of $T$'s
@@ -388,6 +392,10 @@ matrix (Theorem 4.1). **3.** $T^* = T$. **4.** If two adjoints differed,
 their difference applied to some $v$ would be a nonzero vector orthogonal
 to every vector, including itself: norm zero, contradiction. **5.** Not in
 arbitrary bases; only in orthonormal ones (Proposition 4.2).
+
+The trap is defining the adjoint by transposing the matrix: transposition is basis-dependent -- the adjoint is DEFINED by the identity $\langle Tx, y \rangle = \langle x, T^*y \rangle$, and the matrix follows in orthonormal bases.
+
+
 
 :::
 ## 5. The Spectral Theorem
@@ -471,11 +479,11 @@ and $A Q = Q D$, so $A = Q D Q^T$. $\blacksquare$
 **Quick check.**
 :::note[Quick check]
 
-1. Why are a self-adjoint map's eigenvalues real?
-2. State the Hermitian symmetry used in that proof.
-3. Why is $E_\lambda^\perp$ invariant under a self-adjoint $T$?
-4. What does the complexification buy in the spectral proof?
-5. Write the principal axis decomposition of a symmetric matrix.
+1. (H) Why are a self-adjoint map's eigenvalues real?
+2. (M) State the Hermitian symmetry used in that proof.
+3. (M) Why is $E_\lambda^\perp$ invariant under a self-adjoint $T$?
+4. (M) What does the complexification buy in the spectral proof?
+5. (M) Compute the principal axis decomposition of a symmetric matrix, and say what it says geometrically.
 
 *Answers:* **1.** $\lambda \langle v, v \rangle = \langle v, T v
 \rangle = \bar{\lambda} \langle v, v \rangle$ in the complexification,
@@ -486,6 +494,10 @@ for $x \in E_\lambda$, $y \perp E_\lambda$. **4.** It makes the
 characteristic polynomial split (via the declared fundamental theorem of
 algebra) while Lemma 5.1 pulls the eigenvalues back to the reals. **5.** $A
 = Q D Q^T$ with $Q$ orthogonal, $D$ real diagonal (Corollary 5.3).
+
+The trap is quoting the spectral theorem without self-adjointness: an arbitrary operator on a complex space need not have real eigenvalues or orthogonal eigenspaces -- self-adjointness is exactly the hypothesis that buys the orthonormal eigenbasis.
+
+
 
 :::
 ## 6. Problems

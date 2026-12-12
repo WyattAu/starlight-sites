@@ -189,11 +189,22 @@ $\Omega^0(U) = C^\infty(U)$.
 **Quick check.**
 :::note[Quick check]
 
-1. (E) (E) Evaluate dx^I on k vectors.
-2. (E) When is dx^j wedge dx^I zero?
-3. (M) What is dx^j wedge dx^I when j is not in I?
-4. (M) Why do the increasing dx^I form a basis?
-5. (M) What is the wedge of two fields?
+1. (E) (E) (E) Evaluate dx^I on k vectors.
+2. (E) (E) When is dx^j wedge dx^I zero?
+3. (M) (M) What is dx^j wedge dx^I when j is not in I?
+4. (M) (M) Why do the increasing dx^I form a basis?
+5. (M) (M) Describe the wedge product of two 1-form fields.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 4)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: a repeated index means two IDENTICAL 1-form factors -- antisymmetry swaps them, and swapping equal factors gives the negative of itself.
+
+Slot 4: evaluate a general $k$-form on increasing tuples -- the values on those tuples determine everything, and there are exactly $\binom{n}{k}$ of them.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 4 and 5)</summary>
@@ -332,11 +343,22 @@ and summing gives $(-1)^k\, \omega \wedge d\eta$. $\blacksquare$
 **Quick check.**
 :::note[Quick check]
 
-1. Compute d of x squared times y.
-2. Why is d squared zero on functions?
-3. State the graded Leibniz rule.
-4. Verify d of df vanishes for f = x squared y in coordinates.
-5. What is d of (a dx^I)?
+1. (E) Compute d of x squared times y.
+2. (E) Why is d squared zero on functions?
+3. (M) Formulate the graded Leibniz rule, and say where the sign sits.
+4. (E) Verify d of df vanishes for f = x squared y in coordinates.
+5. (M) Compute $d$ of $a \, dx^I$ term by term.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: the degree of $dx^I$ moves the sign -- $\alpha \wedge \beta = (-1)^{pq} \beta \wedge \alpha$ for degrees $p, q$, and the Leibniz rule carries that sign.
+
+Slot 5: differentiate the coefficient, then wedge the differential -- each partial derivative brings its own $dx^j$.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -444,17 +466,32 @@ dx^n$, a computation included as a self-test.
 **Quick check.**
 :::note[Quick check]
 
-1. Define the pullback of b dy^J.
-2. Which proved rule kills the d-of-df terms in the pullback proof?
-3. Which rule rewrites d of the pulled-back coefficient?
-4. State the coordinate-independence theorem for d on manifolds.
-5. What is the pullback of (g times omega)?
+1. (M) Define the pullback of b dy^J.
+2. (M) Which proved rule kills the d-of-df terms in the pullback proof?
+3. (M) Which rule rewrites d of the pulled-back coefficient?
+4. (H) Formulate the coordinate-independence theorem for $d$ on manifolds.
+5. (E) What is the pullback of (g times omega)?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 4)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: $d^2 = 0$ on functions kills the $d(df)$ terms -- the pullback proof's second-order terms die by that identity alone.
+
+Slot 4: both routes to $d$ (charts versus abstract) agree on functions and respect the Leibniz rule -- they agree on everything.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
 **1.** The pulled-back coefficient times the wedge of the pulled-back differentials. **2.** d squared equals zero on functions (Theorem 2.2). **3.** The chain rule (Theorem 3.1's first sum). **4.** The chart-wise d satisfies the compatibility condition because d commutes with transitions (Theorem 3.2). **5.** (g composed with f) times the pullback of omega.
+
+
+
+The trap is defining $d$ on manifolds chart by chart without proving coordinate-independence: the theorem says the chart computations glue -- without it, $d$ is not well-defined at all.
 
 </div>
 </details>

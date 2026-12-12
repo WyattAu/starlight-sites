@@ -284,11 +284,22 @@ charts cover $W$. $\blacksquare$
 **Quick check.**
 :::note[Quick check]
 
-1. Name the three clauses defining a topological manifold.
-2. What is a base, and what does second countable mean?
-3. Why is the line with two origins not a manifold?
-4. Is an open subset of a manifold a manifold?
-5. Why is $\mathbb{R}^n$ second countable?
+1. (M) List the three clauses defining a topological manifold, and say what each rules out.
+2. (M) What is a base, and what does second countable mean?
+3. (M) Why is the line with two origins not a manifold?
+4. (M) Is an open subset of a manifold a manifold?
+5. (E) Why is $\mathbb{R}^n$ second countable?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: the two origins share every punctured neighbourhood -- no disjoint opens can separate them, which is the Hausdorff failure.
+
+Slot 5: balls form a countable base for $\mathbb{R}^n$ -- intersect with the chart's image for second countability.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -429,17 +440,32 @@ the smooth structure adds no topology.
 **Quick check.**
 :::note[Quick check]
 
-1. What is a chart, and what is an atlas?
-2. What is the transition map of charts $(U, \varphi)$, $(V, \psi)$?
-3. What does smoothly compatible mean?
-4. Is smooth compatibility transitive among arbitrary charts?
-5. What repairs transitivity, and how does Theorem 3.2 use it?
+1. (E) Define what a chart is and what an atlas collects.
+2. (E) Write the transition map of charts $(U, \varphi)$, $(V, \psi)$.
+3. (E) What does smoothly compatible mean?
+4. (M) Is smooth compatibility transitive among arbitrary charts?
+5. (H) What repairs transitivity, and how does Theorem 3.2 use it?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: smooth compatibility is defined pairwise -- transitivity needs the maximal atlas, which closes the family under composition.
+
+Slot 5: Theorem 3.2 passes to the maximal atlas -- the identity map then certifies every pair as compatible.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
 **1.** A homeomorphism onto an open subset of $\mathbb{R}^n$; an atlas is charts covering $M$. **2.** $\psi \circ \varphi^{-1}$ on $\varphi(U \cap V)$. **3.** Both transition directions are smooth. **4.** No: the $\theta(t) = t + \frac{1}{4}|t-1|^3$ counterexample is compatible with $\psi$ but not with $\varphi$. **5.** Compatibility through a common covering atlas, applied locally (Proposition 3.1); that is what makes $\operatorname{Max}(\mathcal{A})$ consistent and unique (Theorem 3.2).
+
+
+
+The trap is choosing charts whose overlap is empty and calling them smoothly compatible: compatibility is VACUOUS there -- it binds only on overlaps, which is why maximal atlases carry the structure.
 
 </div>
 </details>
@@ -548,17 +574,32 @@ $\blacksquare$
 **Quick check.**
 :::note[Quick check]
 
-1. Write the stereographic inverse $\psi_N$.
-2. What is the transition $\varphi_S \circ \psi_N$?
-3. Why is $S^n$ Hausdorff and second countable?
-4. Why is $M \times N$ a manifold, and of what dimension?
-5. What did the sphere construction not need?
+1. (M) Write the stereographic inverse $\psi_N$ in coordinates.
+2. (M) Compute the transition $\varphi_S \circ \psi_N$.
+3. (E) Explain why $S^n$ is Hausdorff and second countable.
+4. (E) Show why $M \times N$ is a manifold, and state its dimension.
+5. (M) What did the sphere construction not need?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: the transition is inversion in the unit sphere -- a rational map with no fixed points, smooth away from the pole.
+
+Slot 5: no trigonometry -- stereographic projection builds the sphere from rational functions, keeping every check algebraic.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
 **1.** $\psi_N(y) = (2y/(\|y\|^2+1),\ (\|y\|^2-1)/(\|y\|^2+1))$. **2.** $y \mapsto y/\|y\|^2$ on $\mathbb{R}^n \setminus {0}$. **3.** It is a subspace of $\mathbb{R}^{n+1}$ (Proposition 2.1). **4.** Product charts form a smooth atlas (Theorem 4.1); dimension $m + n$. **5.** No trigonometry: only rational functions and algebra.
+
+
+
+The trap is verifying the sphere's manifold axioms by appealing to pictures: Hausdorff comes from the subspace topology, second countability from the ambient space -- the stereographic charts add only the atlas.
 
 </div>
 </details>
@@ -686,17 +727,32 @@ rank–nullity make the dimension unforgeable.
 **Quick check.**
 :::note[Quick check]
 
-1. When is $f: M \to N$ smooth at $p$?
-2. How many lines does smoothness-to-continuity take, and how?
-3. Why is the definition independent of charts?
-4. What is a diffeomorphism?
-5. Why is dimension a diffeomorphism invariant?
+1. (M) When is $f: M \to N$ smooth at $p$?
+2. (M) How many lines does smoothness-to-continuity take, and how?
+3. (M) Why is the definition independent of charts?
+4. (M) Define a diffeomorphism, and say what must be smooth in both directions.
+5. (H) Why is dimension a diffeomorphism invariant?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: compose with charts on both sides -- the coordinate expression is smooth in $\mathbb{R}^n$, which charts cannot change.
+
+Slot 5: a diffeomorphism transfers dimension both ways -- $n \neq m$ spaces cannot be diffeomorphic, though they can be bijective.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
 **1.** Some chart at $p$ carries inside a chart at $f(p)$ with a smooth chart representation. **2.** Two lines: factor $f$ as $\psi^{-1}$ after representation after $\varphi$ on the chart domain (Proposition 5.1). **3.** Continuity lets domains shrink; transitions are smooth; the chain rule finishes (Proposition 5.2). **4.** A smooth bijection with smooth inverse. **5.** The chain rule gives $BA = I_n$ and $AB = I_m$; rank–nullity forces $n = m$ (Theorem 5.4).
+
+
+
+The trap is calling a smooth bijection a diffeomorphism: the INVERSE must be smooth too -- $t \mapsto t^3$ on $\mathbb{R}$ is a smooth bijection whose inverse fails smoothness at the origin.
 
 </div>
 </details>
