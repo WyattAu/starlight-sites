@@ -202,7 +202,7 @@ Slot 5: a split epi comes with a section -- $f \circ g = \mathrm{id}$ makes $f$ 
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $f \circ g_1 = f \circ g_2$ forces $g_1 = g_2$, for all pairs into the domain. **2.** Composing with the inverse $g$ cancels $f$: the cancellation is the whole proof that every invertible map is both mono and epi. **3.** A homomorphism out of $\mathbb{Z}$ is pinned by $f(1)$, since $f(-1)$ is the unique two-sided inverse of $f(1)$. **4.** Mono is injective and epi is surjective THERE -- in $\mathbf{Set}$ the elements make the definitions agree. **5.** There is $g$ with $f \circ g = \operatorname{id}_B$: the section certifies the split.$.
+**1.** $f \circ g_1 = f \circ g_2$ forces $g_1 = g_2$, for all pairs into the domain. **2.** Composing with the inverse $g$ cancels $f$: the cancellation is the whole proof that every invertible map is both mono and epi. **3.** A homomorphism out of $\mathbb{Z}$ is pinned by $f(1)$, since $f(-1)$ is the unique two-sided inverse of $f(1)$. **4.** Mono is injective and epi is surjective THERE -- in $\mathbf{Set}$ the elements make the definitions agree. **5.** There is $g$ with $f \circ g = \operatorname{id}_B$: the section certifies the split.
 
 </div>
 </details>
