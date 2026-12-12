@@ -1848,3 +1848,20 @@ h5-quotient-topology (3), h4-approximation (3), stage-k (3),
 stage-o (4), stage-l (4), stage-o/1a... plus smaller tails.
 NEXT SESSION: stage-c + stage-b + 3d-stokes (12 ladders), then the
 1a/1b/1d/3a quartet.
+
+## STAGE-B + STAGE-C COMPLETE (2026-12-12)
+
+COMMIT: ce21dbaf9. Gate green. All lints clean, KaTeX 0 hard.
+
+stage-b (4 ladders): trap-move, authored traps, 8 bare extensions.
+stage-c (4 ladders): 4 recall stem rewrites, trap moves/inserts.
+
+CAMPAIGN STATE: 35 ladders retrofitted (stage-g 8, stage-i 7,
+stage-n 6, stage-m 6, 2a 6, f9 5, stage-d 5, stage-b 4, stage-c 4).
+Compliance: 180/249 (72%). Echo 0. KaTeX 0 hard.
+
+REMAINING BACKLOG (69 ladders / 11 files, by ladder count):
+3d-stokes (4, inline-answers conversion + full retrofit),
+1a/1b/1d/3a/3c (4 each), h5/h4/stage-k (3 each), stage-o/l (4/3),
+plus smaller tails from the per-block lens (stage-a 5, 1b 5...).
+Also 3d-stokes needs the inline-answers conversion pattern first.
