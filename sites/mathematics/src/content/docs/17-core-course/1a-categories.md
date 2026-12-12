@@ -181,17 +181,28 @@ with $n + 1 = 0$, and there is no such natural number.
 **Quick check.**
 :::note[Quick check]
 
-1. State monomorphism in one line.
-2. What is the pivot of Theorem 2.1's proof?
-3. Why is $\mathbb{N} \hookrightarrow \mathbb{Z}$ epi in $\mathbf{Mon}$?
-4. Why does mono plus epi give an isomorphism in $\mathbf{Set}$?
-5. What is a split epimorphism?
+1. (M) Formulate monomorphism in one line.
+2. (H) Identify the pivot of Theorem 2.1's proof.
+3. (M) Why is $\mathbb{N} \hookrightarrow \mathbb{Z}$ epi in $\mathbf{Mon}$?
+4. (M) Why does mono plus epi give an isomorphism in $\mathbf{Set}$?
+5. (M) Define a split epimorphism, and say what it splits.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: the pivot is the cancellation lemma -- $g \circ f = g' \circ f$ forces $g = g'$ when $f$ is epi.
+
+Slot 5: a split epi comes with a section -- $f \circ g = \mathrm{id}$ makes $f$ surjective ON THE NOSE.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $f \circ g_1 = f \circ g_2$ forces $g_1 = g_2$, for all pairs into the domain. **2.** Composing with the inverse $g$ cancels $f$. **3.** A homomorphism out of $\mathbb{Z}$ is pinned by $f(1)$, since $f(-1)$ is the unique two-sided inverse of $f(1)$. **4.** Mono is injective and epi is surjective there. **5.** There is $g$ with $f \circ g = \operatorname{id}_B$.
+**1.** $f \circ g_1 = f \circ g_2$ forces $g_1 = g_2$, for all pairs into the domain. **2.** Composing with the inverse $g$ cancels $f$: the cancellation is the whole proof that every invertible map is both mono and epi. **3.** A homomorphism out of $\mathbb{Z}$ is pinned by $f(1)$, since $f(-1)$ is the unique two-sided inverse of $f(1)$. **4.** Mono is injective and epi is surjective THERE -- in $\mathbf{Set}$ the elements make the definitions agree. **5.** There is $g$ with $f \circ g = \operatorname{id}_B$: the section certifies the split.$.
 
 </div>
 </details>
@@ -256,17 +267,32 @@ configuration.
 **Quick check.**
 :::note[Quick check]
 
-1. Define terminal and initial objects.
-2. What does unique up to unique isomorphism give for two terminal objects?
-3. State the product's universal property.
-4. State the kernel's universal property.
-5. How does the disjoint union dualise the product?
+1. (E) Define terminal and initial objects.
+2. (M) What does unique up to unique isomorphism give for two terminal objects?
+3. (M) Formulate the product's universal property, and say what maps into it look like.
+4. (M) Formulate the kernel pair's universal property, and say what it equalises.
+5. (M) How does the disjoint union dualise the product?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 4)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: a map into $A \times B$ is the PAIR of its projections -- the universal property says those two components determine everything.
+
+Slot 4: the kernel pair equalises the two legs -- any map that equalises them factors through it uniquely.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
 **1.** Terminal: every object has exactly one arrow to it; initial: exactly one from it. **2.** An isomorphism $T \cong T'$, and it is the only one compatible with the universal arrows. **3.** Projections $\pi_A, \pi_B$; every pair $f: C \to A$, $g: C \to B$ factors uniquely through $h: C \to A \times B$. **4.** Every $k: K \to G$ with $\varphi \circ k$ trivial factors uniquely through $\ker \varphi \to G$. **5.** Every pair of maps from $A$ and from $B$ extends uniquely to a map $A \sqcup B \to C$.
+
+
+
+The trap is confusing terminal with initial: terminal receives a UNIQUE map from every object; initial sends one -- the arrows point in opposite directions.
 
 </div>
 </details>
@@ -311,17 +337,32 @@ $g \circ f = \operatorname{id}$" – the functorial axioms do the rest.
 **Quick check.**
 :::note[Quick check]
 
-1. What two laws define a functor?
-2. What do functors do to isomorphisms?
-3. What does the forgetful functor $\mathbf{Grp} \to \mathbf{Set}$ forget?
-4. In what sense is the fundamental group a functor?
-5. Give one functor from this page and one thing it preserves or forgets.
+1. (E) What two laws define a functor?
+2. (E) What do functors do to isomorphisms?
+3. (M) What does the forgetful functor $\mathbf{Grp} \to \mathbf{Set}$ forget?
+4. (E) In what sense is the fundamental group a functor?
+5. (M) Exhibit one functor from this page and one thing it preserves or forgets.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 4)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: functors carry isomorphisms to isomorphisms -- $F(f^{-1}) = F(f)^{-1}$ follows from the two laws.
+
+Slot 4: $\pi_1$ assigns to each based space its group and to each based map its induced homomorphism -- functoriality is the compatibility check.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $F(\operatorname{id}_A) = \operatorname{id}_{F(A)}$ and $F(g \circ f) = F(g) \circ F(f)$. **2.** Carry them to isomorphisms (Theorem 4.1). **3.** The group structure; it keeps the underlying set and functions. **4.** Continuous pointed maps induce group homomorphisms, compatibly with composition. **5.** For instance: $U$ forgets; $\pi_1$ preserves loop composition.
+**1.** $F(\operatorname{id}_A) = \operatorname{id}_{F(A)}$ and $F(g \circ f) = F(g) \circ F(f)$. **2.** Carry them to isomorphisms (Theorem 4.1): the inverse maps to the inverse, so no isomorphism is lost. **3.** The group structure; it keeps the underlying set and functions. **4.** Continuous pointed maps induce group homomorphisms, compatibly with composition. **5.** For instance: $U$ forgets; $\pi_1$ preserves loop composition.
+
+
+
+The trap is checking only the object map of a functor: the morphism map must preserve identities AND composition -- forgetting either is the classic functor-shaped bug.
 
 </div>
 </details>
@@ -341,7 +382,7 @@ F(B) @>>{\eta_B}> G(B)
 \end{CD}
 $$
 
-commutes: $G(f) \circ \eta_A = \eta_B \circ F(f)$.
+commutes: $G(f) \circ \eta_A = \eta_B \circ F(f)$: the square commutes for every morphism $f$, which is the naturality condition.
 
 **Definition.** An **adjunction** between functors $F: \mathcal{C} \to
 \mathcal{D}$ and $G: \mathcal{D} \to \mathcal{C}$ is, for every pair of objects
@@ -384,17 +425,32 @@ in topology, the base-change adjunction in geometry.
 **Quick check.**
 :::note[Quick check]
 
-1. State the naturality square of $\eta: F \Rightarrow G$.
-2. What does an adjunction assign to each pair $A, B$?
-3. Which two naturality equations did the adjunction definition demand?
-4. What do the free and forgetful functors form?
-5. In words: what does $\operatorname{Hom}_{\mathbf{Grp}}(F(S), G) \cong \operatorname{Hom}_{\mathbf{Set}}(S, U(G))$ say?
+1. (M) Draw the naturality square of $\eta: F \Rightarrow G$, and say why it commutes.
+2. (M) What does an adjunction assign to each pair $A, B$?
+3. (H) Recover the two naturality equations the adjunction definition demanded.ition demand?
+4. (M) What do the free and forgetful functors form?
+5. (M) In words: what does $\operatorname{Hom}_{\mathbf{Grp}}(F(S), G) \cong \operatorname{Hom}_{\mathbf{Set}}(S, U(G))$ say?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: the adjunction assigns bijections $\mathrm{Hom}(F(S), G) \cong \mathrm{Hom}(S, U(G))$ -- natural in both variables.
+
+Slot 5: the isomorphism sends a group homomorphism from the free group on $S$ to the FUNCTION $S \to G$ that generates it -- one function in, one homomorphism out.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $G(f) \circ \eta_A = \eta_B \circ F(f)$. **2.** A bijection $\operatorname{Hom}_{\mathcal{D}}(F(A), B) \cong \operatorname{Hom}_{\mathcal{C}}(A, G(B))$. **3.** $\Phi_{A',B}(h \circ F(a)) = \Phi_{A,B}(h) \circ a$ and $\Phi_{A,B'}(b \circ h) = G(b) \circ \Phi_{A,B}(h)$. **4.** An adjunction $F \dashv U$. **5.** A homomorphism from the free group on $S$ is exactly a function from $S$ into $G$.
+**1.** $G(f) \circ \eta_A = \eta_B \circ F(f)$. **2.** A bijection $\operatorname{Hom}_{\mathcal{D}}(F(A), B) \cong \operatorname{Hom}_{\mathcal{C}}(A, G(B))$. **3.** $\Phi_{A',B}(h \circ F(a)) = \Phi_{A,B}(h) \circ a$ and $\Phi_{A,B'}(b \circ h) = G(b) \circ \Phi_{A,B}(h)$. **4.** An adjunction $F \dashv U$ -- free left of the turnstile, forgetful right of it. **5.** A homomorphism from the free group on $S$ is exactly a function from $S$ into $G$.
+
+
+
+The trap is treating the unit as data rather than structure: naturality of $\eta$ is a CONDITION that can fail -- and the failure is exactly what stops an arbitrary assignment from being an adjunction.
 
 </div>
 </details>

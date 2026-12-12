@@ -259,7 +259,7 @@ $\dim V^{**} = \dim V^* = \dim V$ (Theorem 2.1 applied twice), injective plus
 equal dimensions gives surjective. $\blacksquare$
 
 **Definition.** For a linear map $T: V \to W$, the **dual map** is
-$T^*: W^* \to V^*$, $T^*(\varphi) = \varphi \circ T$. It is linear, because
+$T^*: W^* \to V^*$, $T^*(\varphi) = \varphi \circ T$: the dual map precomposes functionals, reversing the arrows. It is linear, because
 $T^*(\alpha\varphi + \beta\psi)(v) = (\alpha\varphi + \beta\psi)(T(v)) =
 \alpha T^*(\varphi)(v) + \beta T^*(\psi)(v)$. Applying the construction twice
 gives $T^{**} = (T^*)^*: V^{**} \to W^{**}$.
@@ -299,17 +299,28 @@ transformation.
 **Quick check.**
 :::note[Quick check]
 
-1. What is the dual basis of $e_1, \dots, e_n$?
-2. Why is $V \cong V^{**}$ canonical while $V \cong V^*$ is not?
-3. Define the dual map $T^*$.
-4. What does Proposition 2.3 say?
-5. Compute $e^3(v)$ for $v = 2e_1 - e_3$.
+1. (E) Describe the dual basis of $e_1, \dots, e_n$, and what each $e^j$ does.
+2. (M) Why is $V \cong V^{**}$ canonical while $V \cong V^*$ is not?
+3. (M) Define the dual map $T^*$.
+4. (E) What does Proposition 2.3 say?
+5. (M) Compute $e^3(v)$ for $v = 2e_1 - e_3$.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 3)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: $V \to V^{**}$ needs no basis -- the evaluation map is defined for every vector, which is what CANONICAL means here.
+
+Slot 3: precompose functionals with $T$ -- the map on duals runs the original map backwards.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Functionals $e^j$ with $e^j(e_i) = \delta_{ij}$. **2.** $\operatorname{ev}$ uses no choice of basis; the isomorphism $V \cong V^*$ needs one. **3.** $T^*(\varphi) = \varphi \circ T$. **4.** $T^{**} \circ \operatorname{ev}_V = \operatorname{ev}_W \circ T$: the square commutes. **5.** $-1$.
+**1.** Functionals $e^j$ with $e^j(e_i) = \delta_{ij}$: each reads off a single coordinate. **2.** $\operatorname{ev}$ uses no choice of basis; the isomorphism $V \cong V^*$ needs one. **3.** $T^*(\varphi) = \varphi \circ T$. **4.** $T^{**} \circ \operatorname{ev}_V = \operatorname{ev}_W \circ T$: the square commutes. **5.** $-1$: the third coordinate of $v$ survives the evaluation, with its sign.
 
 </div>
 </details>
@@ -355,17 +366,32 @@ freedom left. $\blacksquare$
 **Quick check.**
 :::note[Quick check]
 
-1. When do two cosets coincide?
-2. Why is the kernel of the quotient map equal to U?
-3. State the universal property of the quotient.
-4. What is the dimension of the quotient?
-5. What makes a map out of the quotient well defined?
+1. (M) When do two cosets coincide?
+2. (M) Why is the kernel of the quotient map equal to U?
+3. (M) Formulate the universal property of the quotient, and say what makes a map descend.
+4. (M) Compute the dimension of the quotient, and connect it with the rank-nullity account.
+5. (M) What makes a map out of the quotient well defined?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: a map descends when it is CONSTANT on cosets -- $u$ in the kernel changes nothing.
+
+Slot 5: well-defined means the representative does not matter -- check two representatives of the same coset give the same image.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** v + U = v' + U exactly when v - v' lies in U. **2.** The quotient map sends v to U exactly when v lies in U. **3.** A map killing U factors uniquely through the quotient map (Theorem 3.2). **4.** dim V minus dim U. **5.** It must take the same value on every representative: its pre-composition must kill U.
+**1.** $v + U = v' + U$ exactly when $v - v'$ lies in $U$: the difference witnesses the same coset. **2.** The quotient map sends $v$ to its own coset -- $v$ lies in $v + U$ by construction.in U. **3.** A map killing U factors uniquely through the quotient map (Theorem 3.2). **4.** $\dim V$ minus $\dim U$: the kernel's dimension is what the quotient removes. **5.** It must take the same value on every representative: its pre-composition must kill U.
+
+
+
+The trap is adding vectors from different cosets: representatives must be chosen INSIDE the same coset -- the quotient's addition is defined on cosets, not on chosen representatives.
 
 </div>
 </details>
@@ -626,17 +652,32 @@ falls out of composing an alternating form with a linear map.
 **Quick check.**
 :::note[Quick check]
 
-1. How is the sign of a permutation defined on this page?
-2. What is the sign of a product of permutations?
-3. State the determination theorem in one line.
-4. Why does the Leibniz form equal one on the basis?
-5. What is the determinant of the inverse in terms of the determinant?
+1. (M) How is the sign of a permutation defined on this page?
+2. (M) Explain the sign of a product of permutations.
+3. (M) State the determination theorem in one line.
+4. (H) Why does the Leibniz form equal one on the basis?
+5. (M) Relate the determinant of the inverse to the determinant itself. determinant?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: every permutation factors into transpositions -- the sign reads off the parity, and the factorisation's parity is well-defined by the alternating group's index-2 property.
+
+Slot 5: $\det(A^{-1}) = \det(A)^{-1}$ -- take determinants of $AA^{-1} = I$ and divide.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
 **1.** sigma P equals the sign times P, for P the product of (x_i - x_j) over i less than j (Proposition 4.3). **2.** Signs multiply: a transposition has sign minus one (Proposition 4.3). **3.** An alternating n-form is the Leibniz form times its value on the basis (Theorem 4.6). **4.** Only the identity permutation survives the delta coordinates. **5.** Its reciprocal: the two determinants multiply to the determinant of the identity, which is one.
+
+
+
+The trap is computing determinants of sums: the determinant is MULTILINEAR in rows, not additive -- $\det(A + B) \neq \det A + \det B$, and only products behave.
 
 </div>
 </details>
@@ -809,18 +850,33 @@ intervening levels use.
 **Quick check.**
 :::note[Quick check]
 
-1. What is a pure wedge?
-2. Why does $v \wedge w = -w \wedge v$?
-3. Why do dependent vectors wedge to zero?
-4. State the universal property of $\bigwedge^k V$.
-5. What is $\dim \bigwedge^k V$, and what for $k > n$?
-6. Write $v_1 \wedge \cdots \wedge v_n$ in terms of the determinant.
+1. (M) Define what makes a wedge $v_1 \wedge \cdots \wedge v_k$ pure.
+2. (M) Why does $v \wedge w = -w \wedge v$?
+3. (M) Why do dependent vectors wedge to zero?
+4. (H) Formulate the universal property of $\bigwedge^k V$, and say which maps it classifies.
+5. (M) Compute $\dim \bigwedge^k V$, and what happens for $k > n$.
+6. (M) Connect $v_1 \wedge \cdots \wedge v_n$ with the determinant of the coordinate matrix.terminant.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: dependent vectors wedge to zero -- substitute $v_k = a v_1 + \cdots$ into the wedge and watch the antisymmetry cancel.
+
+Slot 6: the top wedge of an $n$-dimensional space is one-dimensional -- the wedge of a basis is the determinant times the basis wedge.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
 **1.** The coset in $F/R$ of a tuple's symbol. **2.** Expand $(v+w) \wedge (v+w) = 0$ (Theorem 5.1). **3.** Substitute the dependence; every resulting term repeats a factor (Corollary 5.2). **4.** Alternating $k$-linear maps factor uniquely through the wedge (Theorem 5.3). **5.** $\binom{n}{k}$; and $\bigwedge^k V = 0$ (Theorem 5.4). **6.** $v_1 \wedge \cdots \wedge v_n = \det(B)\, e_1 \wedge \cdots \wedge e_n$ (Corollary 5.5).
+
+
+
+The trap is commuting wedge factors: $v \wedge w = -w \wedge v$ is the DEFINING relation -- the exterior algebra is the free algebra modulo exactly that antisymmetry.
 
 </div>
 </details>
