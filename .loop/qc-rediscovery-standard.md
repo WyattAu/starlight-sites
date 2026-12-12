@@ -1865,3 +1865,25 @@ REMAINING BACKLOG (69 ladders / 11 files, by ladder count):
 1a/1b/1d/3a/3c (4 each), h5/h4/stage-k (3 each), stage-o/l (4/3),
 plus smaller tails from the per-block lens (stage-a 5, 1b 5...).
 Also 3d-stokes needs the inline-answers conversion pattern first.
+
+## 3D-STOKES COMPLETE (2026-12-12)
+
+COMMIT: 99eabde46. Gate green. All lints clean, KaTeX 0 hard.
+
+3d-stokes (4 ladders) fully retrofitted: orientation/boundary
+convention, chart integrals and partitions of unity, local Stokes on
+the half-space, the generalised Stokes assembly, and the classical
+instances (FTC, Green, divergence, classical Stokes) -- tags, nudge
+layers, trap-in-body, recall rewrites, inline-answers conversion.
+
+CAMPAIGN STATE: 31 ladders retrofitted (stage-g 8, stage-i 7,
+stage-n 6, stage-m 6, 2a 6, f9 5, stage-d 5, 3d-stokes 4).
+Compliance: 184/249 (74%). 148 -> 184 since the campaign opened.
+
+REMAINING BACKLOG (65 ladders / 12 files):
+1a-categories (4), 1b-linear-algebra (4), 1d-inner-products (4),
+3a-manifolds (4), 3c-forms (4), stage-b residue (partial),
+h5-quotient-topology (3), h4-approximation (3), stage-k (3),
+stage-l (4), stage-o (4), plus smaller tails.
+All are class A direct retrofits via the codified tool, one file
+per pass.
