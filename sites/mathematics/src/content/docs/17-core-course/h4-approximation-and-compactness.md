@@ -165,19 +165,30 @@ dimensions, and it is not negotiable, as Section 1's monster showed.
 
 :::note[Quick check]
 
-1. Why must subsequences be extracted one rational at a time,
+1. (M) Why must subsequences be extracted one rational at a time,
    rather than handling all rationals at once?
-2. Why does the diagonal family $g_k = f^{(k)}_k$ converge at every
+2. (M) Why does the diagonal family $g_k = f^{(k)}_k$ converge at every
    rational?
-3. Where do equicontinuity and density each enter the promotion
+3. (M) Where do equicontinuity and density each enter the promotion
    step?
-4. Where does the completeness of $\mathcal{C}[0,1]$ enter?
-5. State what the family $f_k(t) = t^k$ rules out about
+4. (M) Where does the completeness of $\mathcal{C}[0,1]$ enter?
+5. (H) Explain what the family $f_k(t) = t^k$ rules out about
    Arzelà-Ascoli: which of the two hypotheses could not be dropped,
    and what does the family do that violates it?
-6. Why must the dense set be countable for the diagonal argument?
-7. Where is Bolzano-Weierstrass used, and on what space?
-8. State the subsequence-of-subsequence bookkeeping in one sentence.
+6. (M) Why must the dense set be countable for the diagonal argument?
+7. (M) Where is Bolzano-Weierstrass used, and on what space?
+8. (M) State the subsequence-of-subsequence bookkeeping in one sentence.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: equicontinuity upgrades pointwise agreement on the dense set to uniform agreement -- density guarantees the dense points are close to everything.
+
+Slot 7: Bolzano-Weierstrass on $[0, 1]$ extracts the convergent subsequence of VALUES at each rational -- compactness of the interval is what makes the extraction possible.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -268,18 +279,29 @@ uniform closeness of the expected value to $f(t)$.
 
 :::note[Quick check]
 
-1. Compute $B_1(f)$ and $B_2(f)$ for $f(t) = t^2$; where does each
+1. (M) Compute $B_1(f)$ and $B_2(f)$ for $f(t) = t^2$; where does each
    miss the graph, and how does the miss shrink as $n$ grows?
-2. Verify the weights sum to one, naming the theorem used.
-3. Where does uniform (not mere pointwise) continuity of $f$ enter?
-4. What does the concentration estimate bound, and by what kind of
+2. (M) Verify the weights sum to one, naming the theorem used.
+3. (M) Where does uniform (not mere pointwise) continuity of $f$ enter?
+4. (E) What does the concentration estimate bound, and by what kind of
    quantity?
-5. Why does the theorem close the earlier question about
+5. (M) Why does the theorem close the earlier question about
    $\mathcal{C}[0,1]$ being "too big"?
-6. Compute $B_n(1)$ for any $n$.
-7. Prove $B_n(f)(0) = f(0)$ and $B_n(f)(1) = f(1)$ for every $n$.
-8. State what happens to $B_n(f)$ when $f$ itself is a polynomial of
+6. (E) Compute $B_n(1)$ for any $n$.
+7. (M) Prove $B_n(f)(0) = f(0)$ and $B_n(f)(1) = f(1)$ for every $n$.
+8. (M) State what happens to $B_n(f)$ when $f$ itself is a polynomial of
    degree at most $n$.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 4)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: uniform continuity gives $\delta$ for every $\varepsilon$ -- the binomial concentration keeps $(t - T)^2$ small, and the two bounds compose.
+
+Slot 4: the concentration estimate bounds a PROBABILITY -- Bernstein's inequality on the binomial distribution at the mesh scale.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -296,6 +318,10 @@ $|k/n - t| < \delta$ window, bounded by a constant times $1/n$.
 every continuous function is a uniform limit of polynomials, so
 statements proved for polynomials pass to all continuous functions.
 **6.** $B_n(1)(t) = \sum_k B(n,k) t^k (1-t)^{n-k} = 1$: the constant function one is reproduced exactly, by the binomial law. **7.** At $t = 0$ only the $k = 0$ term survives, giving $f(0)$; at $t = 1$ only the $k = n$ term survives, giving $f(1)$: the approximant interpolates the endpoints. **8.** If $f$ has degree at most $1$, $B_n(f) = f$ exactly; for higher degrees the approximants have degree at most $n$ and converge to $f$, never oscillating away as interpolants do.
+
+
+
+The trap is reading Bernstein polynomials as interpolating polynomials: they do not interpolate -- they APPROXIMATE by averaging, which is exactly why no Runge phenomenon appears.
 
 </div>
 </details>
@@ -317,20 +343,31 @@ functional stage as payee.
 
 :::note[Quick check]
 
-1. State Peano's theorem and compare its hypothesis with Picard's.
-2. Why are Euler polygons equicontinuous when slopes are uniformly
+1. (M) Formulate Peano's theorem and compare its hypothesis with Picard's.
+2. (M) Why are Euler polygons equicontinuous when slopes are uniformly
    bounded?
-3. State Schauder's theorem, and name its stage.
-4. Which of the two existence engines (Picard, Peano) gives
+3. (H) State Schauder's theorem, and name its stage.
+4. (H) Which of the two existence engines (Picard, Peano) gives
    uniqueness?
-5. What does Weierstrass approximation add to the function-space
+5. (M) What does Weierstrass approximation add to the function-space
    toolkit that completeness alone does not?
-6. State the price each existence engine pays: what does Picard
+6. (M) State the price each existence engine pays: what does Picard
    need that Peano does not, and vice versa?
-7. Why does density of polynomials make function-space arguments
+7. (H) Why does density of polynomials make function-space arguments
    easier?
-8. Give one theorem about polynomials that transports to continuous
+8. (M) Exhibit one theorem about polynomials that transports to continuous
    functions by Weierstrass, and name the transport step.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: Picard needs a LIPSCHITZ right-hand side; Peano needs only continuity -- the price is uniqueness versus bare existence.
+
+Slot 6: Picard pays Lipschitz for uniqueness and construction; Peano pays nothing but gets no uniqueness -- Schauder pays compactness.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -349,6 +386,10 @@ branch. **5.** Density of polynomials: a dense, well-understood
 subclass; statements can be proved on polynomials and transported
 by uniform approximation.
 **6.** Picard needs Lipschitz (a quantitative contract) and buys uniqueness; Peano needs only continuity and buys existence without uniqueness. **7.** A dense subclass lets you prove statements for the well-understood members and transport by uniform approximation, provided the statement is preserved under uniform limits. **8.** The intermediate value theorem, first proved for polynomials with rational coefficients, transports to all continuous functions; the transport step is uniform convergence plus closure of the property under uniform limits.
+
+
+
+The trap is preferring Picard because it is constructive: without Lipschitz continuity Picard's iteration never converges -- Peano's compactness argument is what covers the merely continuous case.
 
 </div>
 </details>

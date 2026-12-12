@@ -222,16 +222,27 @@ are the same construction. $\blacksquare$
 
 :::note[Quick check]
 
-1. State the ring axioms, and name the two operations' roles.
-2. Define a module, and give the lattice instance.
-3. What is an ideal, and why does a kernel form one?
-4. Which Stage C object is a quotient ring, and by which ideal?
-5. State the units theorem for $\mathbb{Z}/p$ from Stage C.
-6. Decide whether $2$ is a unit in $\mathbb{Z}/6$ and in
+1. (E) Formulate the ring axioms, and name the two operations' roles.
+2. (M) Define a module, and give the lattice instance.
+3. (M) What is an ideal, and why does a kernel form one?
+4. (M) Identify the Stage C object that is a quotient ring, and by which ideal.
+5. (M) State the units theorem for $\mathbb{Z}/p$ from Stage C.
+6. (M) Decide whether $2$ is a unit in $\mathbb{Z}/6$ and in
    $\mathbb{Z}/7$.
-7. Prove the ideals of $\mathbb{Z}$ are exactly $d\mathbb{Z}$.
-8. Is $\mathbb{Q}$ a free $\mathbb{Z}$-module? State the
+7. (H) Prove the ideals of $\mathbb{Z}$ are exactly $d\mathbb{Z}$.
+8. (H) Is $\mathbb{Q}$ a free $\mathbb{Z}$-module? State the
    obstruction.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: an ideal absorbs multiplication by ANY ring element -- kernels of ring maps satisfy exactly that, which is why they form ideals.
+
+Slot 7: $d\mathbb{Z}$ is closed under subtraction and under multiplication by anything -- the division algorithm identifies every ideal of $\mathbb{Z}$ with such a set.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -248,10 +259,10 @@ $n\mathbb{Z}$. **5.** For prime $p$, every nonzero class has a
 multiplicative inverse; composite moduli have nonzero non-units.
 **6.** In $\mathbb{Z}/6$: $2 \times 3 = 6 = 0$, and no multiple of $2$ lands on $1$: not a unit. In $\mathbb{Z}/7$: $2 \times 4 = 8 = 1$: a unit with inverse $4$. **7.** Given an ideal $I$ with a smallest positive member $d$ (well-ordering), division with remainder writes every member as $qd + r$ with $r$ in $I$ and $0 \leq r < d$; minimality forces $r = 0$, so $I = d\mathbb{Z}$. **8.** No: any two rationals are $\mathbb{Z}$-dependent ($p/q$ and $p'/q'$ satisfy $q' p' - q p = 0$ scaled), so no linearly independent generating set exists; divisibility is the obstruction.
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+
 </div>
 </details>
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Galois Theory: the Symmetry of Equations
@@ -312,18 +323,29 @@ by halving degrees. $\blacksquare$
 
 :::note[Quick check]
 
-1. Define the Galois group of a polynomial.
-2. State the correspondence, and which way containment reverses.
-3. What does solvable-by-radicals mean in group terms?
-4. Why must constructible lengths have power-of-two degree?
-5. State the two classical impossibilities and the degree that
+1. (M) Define the Galois group of a polynomial.
+2. (H) Formulate the correspondence, and which way containment reverses.
+3. (M) What does solvable-by-radicals mean in group terms?
+4. (M) Why must constructible lengths have power-of-two degree?
+5. (M) State the two classical impossibilities and the degree that
    kills each.
-6. Compute the Galois group of $x^2 - 3$ over $\mathbb{Q}$.
-7. The roots of $x^4 - 2$ are $r, ir, -r, -ir$ with $r =
+6. (M) Compute the Galois group of $x^2 - 3$ over $\mathbb{Q}$.
+7. (M) The roots of $x^4 - 2$ are $r, ir, -r, -ir$ with $r =
    \sqrt[4]{2}$: confirm that choosing $r \mapsto i^j r$ forces the
    images of the other three, so the Galois group is $\mathbb{Z}/4$.
-8. State the tower law: what happens to degrees along a tower of
+8. (M) State the tower law: what happens to degrees along a tower of
    fields?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: each straightedge-compass step solves a quadratic -- degrees multiply along towers, so constructible degrees are powers of two.
+
+Slot 6: $\mathbb{Q}(\sqrt{3})$ has degree 2 with Galois group $\mathbb{Z}/2$ -- the nontrivial element flips $\sqrt{3} \mapsto -\sqrt{3}$.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -339,6 +361,10 @@ functions and square roots. **5.** Trisecting $60°$ needs
 $8x^3 - 6x = 1$, degree three; doubling the cube needs $x^3 = 2$,
 degree three: neither three is a power of two.
 **6.** The nontrivial symmetry $\sqrt{3} \mapsto -\sqrt{3}$: the group is $\mathbb{Z}/2$. **7.** Choosing $r \mapsto i^j r$ forces $ir \mapsto i^{j+1} r$, and four choices wrap around: the four symmetries compose exactly as $\mathbb{Z}/4$ composes. **8.** Degrees multiply along towers: $[L : K] = [L : F][F : K]$ for $K \subseteq F \subseteq L$; this is the counting that powers the constructibility arithmetic.
+
+
+
+The trap is reading the Galois group as permutations of the POLYNOMIAL'S letters: the group permutes the ROOTS while fixing the base field -- not every root permutation is field-preserving.
 
 </div>
 </details>
@@ -369,17 +395,28 @@ Stage M's summit territory, declared here.
 
 :::note[Quick check]
 
-1. Define a Lie group.
-2. Give the three standing instances with their smooth structures.
-3. What lives at the identity's tangent space?
-4. What does the exponential map produce, and from which Stage G
+1. (M) Define a Lie group.
+2. (M) Present the three standing instances with their smooth structures.
+3. (M) What lives at the identity's tangent space?
+4. (M) What does the exponential map produce, and from which Stage G
    theorem?
-5. Name the stage where Lie groups become the summit's language.
-6. Show $SO(2)$ is a circle, via the matrix's columns.
-7. What is the Lie algebra of the circle group, and what is its
+5. (M) Name the stage where Lie groups become the summit's language.
+6. (M) Show $SO(2)$ is a circle, via the matrix's columns.
+7. (H) What is the Lie algebra of the circle group, and what is its
    bracket?
-8. Explain the bracket as the failure to commute, for matrix
+8. (H) Explain the bracket as the failure to commute, for matrix
    groups.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 7 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 7: the circle group's tangent space at the identity is $i\mathbb{R}$ -- one dimension, which is why $SO(2)$ is abelian.
+
+Slot 8: $AB - BA$ measures the noncommutativity to FIRST order -- the bracket is that measurement, made into an algebra.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -392,6 +429,10 @@ open subset of matrix space; $SO(3)$ as rotations of space.
 bracket. **4.** One-parameter subgroups; Stage G's ODE existence
 theorem runs the flow. **5.** Stage M, the functional summit.
 **6.** The columns of a rotation matrix are orthonormal: the first column runs over the unit circle and the second is determined as its quarter turn; so $SO(2)$ is the circle $S^1$. **7.** The tangent line at the identity, one-dimensional, with zero bracket: the circle's directions all commute, which is why the circle is the abelian specimen. **8.** $[U, V] := UV - VU$: zero exactly when the group directions commute; the bracket measures the infinitesimal non-commutation.
+
+
+
+The trap is treating the Lie algebra as a separate object: it is the tangent space AT THE IDENTITY -- the group's local linearisation, inherited from the ambient matrix space.
 
 </div>
 </details>
@@ -451,24 +492,35 @@ and computed at Stage N.
 
 :::note[Quick check]
 
-1. State the fifth postulate in its through-a-point form.
-2. Name the three geometries with their curvature signs and
+1. (M) Formulate the fifth postulate in its through-a-point form.
+2. (E) Tabulate the three geometries with their curvature signs and
    parallel counts.
-3. What is the Poincaré disk's role in the consistency argument?
-4. Which stage's curvature machinery classifies the three
+3. (H) Explain the Poincaré disk's role in the consistency argument.
+4. (H) Explain which stage's curvature machinery classifies the three
    geometries?
-5. What does each geometry's symmetry group have to do with Stage
+5. (M) What does each geometry's symmetry group have to do with Stage
    L's first section?
-6. Which geometry has triangle angle sums above two right
+6. (M) Identify the geometry with triangle angle sums above two right
    angles, and by what quantity?
-7. Why can the Euclidean plane not be isometric to the sphere?
-8. State the hyperbolic parallel count and the curvature sign.
+7. (M) Why can the Euclidean plane not be isometric to the sphere?
+8. (M) Report the hyperbolic parallel count and the curvature sign.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: the Poincaré disk models the hyperbolic axioms INSIDE Euclidean geometry -- a relative consistency proof: if Euclidean geometry is consistent, so is hyperbolic.
+
+Slot 8: through a point off a line, infinitely many parallels -- with curvature $-1$ per unit scale.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Through a point off a line, exactly one parallel line.
+**1.** Through a point off a line, exactly one parallel line. -- Euclid's fifth postulate, the axiom hyperbolic geometry negates.
 **2.** Euclidean $K = 0$ (one parallel), spherical $K > 0$ (none),
 hyperbolic $K < 0$ (infinitely many). **3.** It is a model inside
 Euclidean geometry satisfying all axioms but the fifth: relative
@@ -477,6 +529,10 @@ curvature signs. **5.** Each geometry's motions form a group, and
 the geometry is its symmetry: the group lens of Section 1 applied
 to whole spaces.
 **6.** The sphere: angle sums exceed $2\pi$ by exactly $K$ times the triangle's area (Gauss's relation), the excess that Euclidean triangles lack. **7.** Isometries preserve curvature; the plane has $K = 0$ everywhere and the sphere $K = 1/R^2 > 0$: no distance-preserving correspondence exists. **8.** Infinitely many parallels through a point off a line, in every direction's worth: the signature of $K < 0$.
+
+
+
+The trap is looking for the error in hyperbolic geometry's proofs: there is none -- the axiom swap is legitimate, and the models prove relative consistency, not contradiction.
 
 </div>
 </details>

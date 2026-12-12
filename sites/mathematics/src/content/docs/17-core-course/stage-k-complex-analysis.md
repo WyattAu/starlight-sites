@@ -265,18 +265,29 @@ than a second calculus.
 
 :::note[Quick check]
 
-1. Compute $\int_\gamma z^2$ around the unit circle twice, once by
+1. (M) Compute $\int_\gamma z^2$ around the unit circle twice, once by
    parametrisation and once by Cauchy.
-2. State the CR-audit reading of Cauchy's theorem.
-3. What does Goursat's refinement remove, and which nested
+2. (E) Formulate the CR-audit reading of Cauchy's theorem.
+3. (M) What does Goursat's refinement remove, and which nested
    machinery does its proof spend?
-4. State Cauchy's integral formula, and the consequence for
+4. (M) State Cauchy's integral formula, and the consequence for
    derivatives.
-5. State the rigidity theorem in one sentence.
-6. Compute $\oint_{|z - a| = r} \frac{1}{z - a} \, dz$.
-7. State the formula for $f''$ from Cauchy's integral formula.
-8. Why does the rigidity theorem not contradict $f(z) = 1/z$ on the
+5. (E) State the rigidity theorem in one sentence.
+6. (M) Compute $\oint_{|z - a| = r} \frac{1}{z - a} \, dz$.
+7. (M) Derive the formula for $f''$ from Cauchy's integral formula.
+8. (H) Why does the rigidity theorem not contradict $f(z) = 1/z$ on the
    punctured plane?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: rigidity means BOUNDED derivatives force constants -- $1/z$ is bounded on its domain but the domain is not the whole plane.
+
+Slot 8: $1/z$ is not entire -- it is undefined at the origin, which is exactly where rigidity's hypothesis fails.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -341,17 +352,28 @@ reading the pole at $i$.
 
 :::note[Quick check]
 
-1. State Liouville, and where the radius $R \to \infty$ enters.
-2. Define the residue as a coefficient, and as an integral.
-3. Why do all Laurent terms except $c_{-1}$ integrate to zero?
-4. Compute $\oint_{|z| = 2} \frac{e^z}{z^2 + 1} dz$ by residues.
-5. Name the real-integral corollary computed for $\frac{\cos x}{1 +
+1. (M) Formulate Liouville's theorem, and where the radius $R \to \infty$ enters.
+2. (E) Define the residue as a coefficient, and as an integral.
+3. (M) Why do all Laurent terms except $c_{-1}$ integrate to zero?
+4. (M) Compute $\oint_{|z| = 2} \frac{e^z}{z^2 + 1} dz$ by residues.
+5. (E) Name the real-integral corollary computed for $\frac{\cos x}{1 +
    x^2}$.
-6. Compute $\mathrm{Res}\left(\frac{1}{z^2 + 1}, i\right)$ and
+6. (M) Compute $\mathrm{Res}\left(\frac{1}{z^2 + 1}, i\right)$ and
    the residue at $-i$.
-7. Prove $\oint e^z \, dz = 0$ around any closed loop.
-8. Give non-constant entire functions, and state what Liouville
+7. (M) Prove $\oint e^z \, dz = 0$ around any closed loop.
+8. (H) Give non-constant entire functions, and state what Liouville
    forbids.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: $\oint z^n \, dz = 0$ for $n \neq -1$ by the fundamental theorem -- only the $c_{-1}$ term fails to have a primitive.
+
+Slot 6: $\mathrm{Res} = \frac{e^i}{2i}$ -- the coefficient of $(z - i)^{-1}$ in the Laurent expansion at $i$.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -367,6 +389,10 @@ after substitution). **4.** $2\pi i (\frac{e^i}{2i} -
 \frac{e^{-i}}{2i}) = \pi(e^i - e^{-i}) = 2\pi i \sin 1$. **5.**
 $\int_{-\infty}^{\infty} \frac{\cos x}{1 + x^2} dx = \pi/e$.
 **6.** $\frac{1}{2i}$ at $i$ (evaluate the other factor there) and $\frac{1}{-2i}$ at $-i$: each is the partner factor at the pole. **7.** $e^z$ is entire and closed loops contract in $\mathbb{C}$: Cauchy's theorem applies directly. **8.** $z$, $e^z$, $\sin z$: entire and non-constant but unbounded; Liouville forbids bounded non-constants, not growth.
+
+
+
+The trap is summing residues without locating the poles: only poles INSIDE the contour contribute -- $|z| = 2$ encloses $\pm i$, and each contributes its own residue.
 
 </div>
 </details>
@@ -432,17 +458,28 @@ wearing matrices.
 
 :::note[Quick check]
 
-1. Prove $|p(z)| \to \infty$ as $|z| \to \infty$ for non-constant
+1. (M) Prove $|p(z)| \to \infty$ as $|z| \to \infty$ for non-constant
    $p$.
-2. Where do compactness and the extreme value theorem enter?
-3. Why is $1/p$ non-constant?
-4. State the factorisation conclusion, and what "algebraically
+2. (M) Where do compactness and the extreme value theorem enter?
+3. (M) Why is $1/p$ non-constant?
+4. (M) Formulate the factorisation conclusion, and what algebraically
    closed" means.
-5. List the three ledger entries this section closes.
-6. Compute the complete factorisation of $z^3 - 1$.
-7. State the real-polynomial corollary, and verify it for $x^2 +
+5. (M) List the three ledger entries this section closes.
+6. (E) Compute the complete factorisation of $z^3 - 1$.
+7. (M) Formulate the real-polynomial corollary, and verify it for $x^2 +
    1$.
-8. Where does the factorisation induction's base case sit?
+8. (M) Where does the factorisation induction's base case sit?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: on $|z| = R$ large, $|p(z)|$ dominates -- the extreme value theorem on the disc gives the minimum that Liouville's proof consumes.
+
+Slot 6: $z^3 - 1 = (z - 1)(z^2 + z + 1)$ -- the quadratic's roots are the two primitive cube roots of unity.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -459,6 +496,10 @@ polynomial has a root in the field. **5.** E3's FTA declaration,
 Stage F's spent instances (triangularisation, Jordan), and Stage
 I8's characteristic-function payee: all paid here.
 **6.** $z^3 - 1 = (z - 1)(z - e^{2\pi i/3})(z - e^{4\pi i/3})$: the three cube roots of unity. **7.** Real polynomials factor into linear and irreducible quadratic factors; $x^2 + 1 = (x - i)(x + i)$ over $\mathbb{C}$, irreducible over $\mathbb{R}$. **8.** Degree zero (constant polynomials need no splitting): the induction descends to it after $n$ divisions.
+
+
+
+The trap is proving the minimum of $|p|$ is zero from boundedness alone: boundedness gives a MINIMISER, and Liouville turns a nonzero minimum into a contradiction -- the two steps are separate.
 
 </div>
 </details>

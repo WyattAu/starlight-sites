@@ -557,20 +557,31 @@ where the data allows.
 
 :::note[Quick check]
 
-1. (M) Define the Laplacian and the Poisson equation.
-2. (M) Formulate the Fredholm alternative for $-\Delta u = f$.
-3. (M) Identify the two theorems of this page that make the inverse compact.
-4. (M) What does elliptic regularity conclude about Section 5's weak
+1. (M) (M) Define the Laplacian and the Poisson equation.
+2. (M) (M) Formulate the Fredholm alternative for $-\Delta u = f$.
+3. (M) (M) Identify the two theorems of this page that make the inverse compact.
+4. (M) (M) What does elliptic regularity conclude about Section 5's weak
    solutions?
-5. (M) Why is the Laplacian's theory the model for all elliptic
+5. (M) (M) Why is the Laplacian's theory the model for all elliptic
    equations?
-6. (M) Compute $\Delta f$ for $f(x, y) := x^2 + y^2$, and decide
+6. (M) (M) Compute $\Delta f$ for $f(x, y) := x^2 + y^2$, and decide
    whether it is harmonic ($\Delta f = 0$).
-7. (M) State the Fredholm alternative's dichotomy for the equation
+7. (M) (M) State the Fredholm alternative's dichotomy for the equation
    $\lambda u - \Delta u = f$ in terms of $\lambda$'s position
    among the eigenvalues.
-8. (H) Why does regularity need the equation, not just the solution's
+8. (H) (H) Why does regularity need the equation, not just the solution's
    smoothness assumptions?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: the inverse of $-\Delta$ gains a derivative -- bounded maps into Sobolev space compose with the Sobolev embedding into compactness.
+
+Slot 6: $\Delta(x^2 + y^2) = 4$ -- constant, so the right-hand side sits in the range regardless of the kernel question.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 3 and 6)</summary>
@@ -598,6 +609,10 @@ solutions, smooth data gives smooth solutions. **5.** Its weak
 theory is the template: every uniformly elliptic operator repeats
 the same projection-plus-regularity architecture.
 **6.** $\Delta f = 2 + 2 = 4$: not harmonic; it is the model of a Poisson source. **7.** If $\lambda$ is not a Dirichlet eigenvalue, unique solvability for every $f$; if $\lambda$ equals one, solvability exactly for $f$ orthogonal to that eigenspace: the alternative is the spectral bookkeeping. **8.** The bootstrap derives smoothness from the equation: weak solutions satisfy the differentiated equations, and each differentiation round promotes the solution a stage, using the data's smoothness as fuel.
+
+
+
+The trap is expecting a unique solution without checking the kernel: constants sit in the kernel of $-\Delta$ under Neumann conditions -- the Fredholm alternative is what tells you when to expect solvability.
 
 
 

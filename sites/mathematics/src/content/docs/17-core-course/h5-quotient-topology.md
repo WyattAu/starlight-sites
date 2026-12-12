@@ -213,20 +213,31 @@ $\blacksquare$
 
 :::note[Quick check]
 
-1. State the quotient topology by its open sets.
-2. State the universal property in one sentence.
-3. In the glued interval, which maps $[0, 1] \to Y$ descend to maps
+1. (E) State the quotient topology by its open sets.
+2. (E) Formulate the universal property in one sentence.
+3. (M) In the glued interval, which maps $[0, 1] \to Y$ descend to maps
    of the glued space?
-4. Why is the projection $q$ continuous by construction, and what
+4. (M) Why is the projection $q$ continuous by construction, and what
    does "finest" rule out?
-5. Give the torus reading: which continuous maps
+5. (M) Give the torus reading: which continuous maps
    $\mathbb{R}^2 \to Y$ descend to the torus?
-6. Prove that $q$ maps saturated open sets to open sets, by the
+6. (M) Prove that $q$ maps saturated open sets to open sets, by the
    definition of the quotient topology.
-7. State the continuity half of the universal property for the
+7. (H) Formulate the continuity half of the universal property for the
    torus.
-8. Give a non-example: a map on $[0, 1]$ that does not descend to
+8. (M) Construct a non-example: a map on $[0, 1]$ that fails to descend to
    the glued interval, and the reason.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 6 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 6: saturated means the preimage of the singleton is the whole pair of points -- such sets are exactly the unions of $q$-fibres, and $q$ is an open map exactly on those.
+
+Slot 8: a map that fails constant-on-fibres cannot descend -- the recognition rule is the obstruction.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -289,21 +300,32 @@ quotient. $\blacksquare$
 
 :::note[Quick check]
 
-1. Why does every open set around $0_A$ contain punctured intervals
+1. (M) Why does every open set around $0_A$ contain punctured intervals
    from both copies?
-2. State what survives gluing and what does not, with the theorem
+2. (M) Formulate what survives gluing and what does not, with the theorem
    names.
-3. In the line with two origins, are the two origins' neighbourhood
+3. (M) In the line with two origins, are the two origins' neighbourhood
    structures identical away from the origin itself?
-4. Which Stage A machinery is doing the work of "glue these pairs"?
-5. Give one practical rule the counterexample teaches about later
+4. (M) Which Stage A machinery is doing the work of "glue these pairs"?
+5. (H) Propose one practical rule the counterexample teaches about later
    gluings.
-6. Show that any two neighbourhoods of the two origins intersect,
+6. (M) Show that any two neighbourhoods of the two origins intersect,
    not just the small ones.
-7. Which point of the glued interval's quotient could have caused a
+7. (M) Identify the point of the glued interval's quotient that could have caused a
    Hausdorff failure, and why does it not?
-8. State one property the line with two origins shares with the
+8. (H) State one property the line with two origins shares with the
    ordinary line, and one it lacks.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 6 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 6: any neighbourhood of $0_A$ contains $(0, \varepsilon)$ and any neighbourhood of $0_B$ contains $(-\varepsilon, 0)$ -- they intersect away from zero.
+
+Slot 7: the glue point $0 \sim 1$ is where fibres double -- the failed Hausdorff separation lives exactly there.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -321,6 +343,10 @@ saturation of neighbourhoods around the glued seam: separation
 failures announce themselves as neighbourhoods forced to share
 points.
 **6.** Every neighbourhood of either origin contains a punctured interval from the shared line; any two such neighbourhoods intersect there, whatever their size. **7.** The class ${0, 1}$: its two members have disjoint preimage-neighbourhoods $[0, \varepsilon)$ and $(1 - \varepsilon, 1]$, so the class separates cleanly from every other point, and the space stays Hausdorff. **8.** It shares the local structure (every point has interval neighbourhoods); it lacks Hausdorff separation between the two origins.
+
+
+
+The trap is blaming the gluing map: the equivalence relation is fine -- the FAILURE is that no Hausdorff topology can carry the quotient universal property for this relation, which is why the example matters.
 
 </div>
 </details>
@@ -349,19 +375,30 @@ must be checked the same way.
 
 :::note[Quick check]
 
-1. Restate doubly periodic functions as maps from the torus.
-2. Name the three earlier universal properties this chapter's
+1. (M) Restate doubly periodic functions as maps from the torus.
+2. (M) Identify the three earlier universal properties this chapter's
    matches.
-3. Why does a theorem about plane-periodic functions transfer to the
+3. (M) Why does a theorem about plane-periodic functions transfer to the
    torus without reproof?
-4. What must be checked before declaring a glued space usable?
-5. Which later stages will reuse this pattern?
-6. Restate the universal property for maps *into* the quotient:
+4. (M) Verify what must be checked before declaring a glued space usable.
+5. (M) Which later stages will reuse this pattern?
+6. (M) Formulate the universal property for maps *into* the quotient:
    what must a map $Y \to X/{\sim}$ look like?
-7. Give the torus as a product of two glued intervals, and justify
+7. (M) Give the torus as a product of two glued intervals, and justify
    by the universal properties.
-8. State the one-sentence moral of the line with two origins for
+8. (H) State the one-sentence moral of the line with two origins for
    later stages.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: precompose with the quotient map $\mathbb{R}^2 \to \mathbb{R}^2/\mathbb{Z}^2$ -- the universal property translates the plane-periodic theorem verbatim.
+
+Slot 8: the moral is that universal properties TRANSPORT theorems -- the glued space inherits everything its construction proves.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -377,6 +414,10 @@ seam: whether Hausdorff and any needed separation survive the
 gluing. **5.** Stage J (charts glued into manifolds) and Stage N
 (fibre bundles as quotient constructions).
 **6.** No universal property constrains maps in: a map into the quotient is any map landing in the classes, checked for well-definedness and continuity on representatives by hand. **7.** $\mathbb{R}^2/\mathbb{Z}^2$ is homeomorphic to $(\mathbb{R}/\mathbb{Z}) \times (\mathbb{R}/\mathbb{Z})$: gluing the coordinates independently, and the product and quotient universal properties compose the homeomorphism both ways. **8.** After any gluing, test separation at the seam: saturation forces shared neighbourhoods, and Hausdorff is the first casualty.
+
+
+
+The trap is treating the torus as a new computation: it is the product of two glued intervals -- every theorem already proved transfers through the product universal property.
 
 </div>
 </details>

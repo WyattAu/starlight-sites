@@ -199,20 +199,31 @@ $\blacksquare$
 
 :::note[Quick check]
 
-1. Define Brownian motion with all defining properties.
-2. Which stage's theorems run the limit-of-approximations
+1. (M) Define Brownian motion with all defining properties.
+2. (M) Which stage's theorems run the limit-of-approximations
    construction, and on which space?
-3. State the nowhere-differentiability result and the increment
+3. (M) Formulate the nowhere-differentiability result, and the increment scaling behind it.
    scale that forces it.
-4. Define quadratic variation, and state Brownian motion's.
-5. What would the quadratic variation be for a differentiable
+4. (M) Define quadratic variation, and state Brownian motion's.
+5. (H) What would the quadratic variation be for a differentiable
    path, and why does that mark the difference?
-6. Compute $\mathbb{E}[B_t]$ and $\mathrm{Var}(B_t)$ from the
+6. (E) Compute $\mathbb{E}[B_t]$ and $\mathrm{Var}(B_t)$ from the
    definition.
-7. Why is the Brownian scaling $B_t \sim \sqrt{t}$ times a
+7. (M) Why is the Brownian scaling $B_t \sim \sqrt{t}$ times a
    standard normal the natural one for independent increments?
-8. Give the heuristic for why the nowhere-differentiability scale
+8. (H) Give the heuristic for why the nowhere-differentiability scale
    is $\sqrt{h}$ rather than $h$.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: quadratic variation is the LIMIT of squared increments along a partition -- for Brownian motion it converges to $t$, not zero.
+
+Slot 5: a differentiable path's squared increments are $O(dt^2)$ -- they sum to zero, which is why classical calculus has no quadratic variation.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -279,20 +290,31 @@ $\blacksquare$
 
 :::note[Quick check]
 
-1. State Itô's formula, and identify the correction term.
-2. Apply Itô's formula to $f(x) = x^2$ and recover the identity
+1. (M) State Itô's formula, and identify the correction term.
+2. (M) Apply Itô's formula to $f(x) = x^2$ and recover the identity
    for $B_t^2$.
-3. Why does the correction term die in ordinary calculus?
-4. Define the Itô integral as a limit, and say in which sense it
+3. (E) Why does the correction term die in ordinary calculus?
+4. (M) Define the Itô integral as a limit, and say in which sense it
    converges.
-5. Compute $\int_0^t B_s \, dB_s$ and connect to Section 1's
+5. (M) Compute $\int_0^t B_s \, dB_s$ and connect to Section 1's
    quadratic variation.
-6. Apply Itô's formula to $f(x) = e^{\sigma x}$ and write the
+6. (M) Apply Itô's formula to $f(x) = e^{\sigma x}$ and write the
    SDE that $e^{\sigma B_t}$ satisfies.
-7. Why does Itô's formula need $f$ twice differentiable while
+7. (M) Why does Itô's formula need $f$ twice differentiable while
    ordinary calculus needs it once?
-8. State the Itô isometry and what it guarantees about the
+8. (H) State the Itô isometry and what it guarantees about the
    integral's size.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: ordinary calculus has vanishing quadratic variation -- the correction term is $(1/2) f''(B_t) (dB_t)^2 = (1/2) f''(B_t) \, dt$, which survives.
+
+Slot 5: Itô's formula with $f(x) = x^2$ gives $B_t^2 = 2\int B_s \, dB_s + t$ -- so $\int B_s \, dB_s = (B_t^2 - t)/2$.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -310,6 +332,10 @@ $\int_0^t B_s dB_s = \frac{1}{2}(B_t^2 - t)$: rearranging Itô's
 identity, the correction term is exactly Section 1's quadratic
 variation.
 **6.** $f' = \sigma f$, $f'' = \sigma^2 f$: $df = \sigma f \, dB + \frac{1}{2} \sigma^2 f \, dt$: a geometric-Brownian SDE with drift $\frac{1}{2} \sigma^2$. **7.** The quadratic variation survives the second-order Taylor term, so the $f''$ term persists at first order: once-differentiable calculus never sees it. **8.** $\mathbb{E}[(\int H dB)^2] = \mathbb{E}[\int H^2]$: the integral's mean square is the mean square of the integrand, which is what makes the construction converge in $L^2$.
+
+
+
+The trap is writing $\int B_s \, dB_s = B_t^2/2$ by ordinary calculus: the Itô isometry forces the extra $t/2$ term -- dropping it contradicts the martingale property.
 
 </div>
 </details>
@@ -344,22 +370,33 @@ O's paths are two readings of one object.
 
 :::note[Quick check]
 
-1. Write the SDE in integral form, and name the two coefficient
+1. (M) Write the SDE in integral form, and name the two coefficient
    functions.
-2. Which Stage G theorem is the contraction template, and on what
+2. (M) Explain which Stage G theorem is the contraction template, and on what
    space does it run here?
-3. State the stochastic isometry that makes the noise part
+3. (M) Formulate the stochastic isometry that makes the noise part
    contractive.
-4. State Feynman-Kac, and what applying Itô's formula to $u(t,
+4. (H) State Feynman-Kac, and what applying Itô's formula to $u(t,
    B_t)$ proves.
-5. What does the Feynman-Kac dictionary say Stage M6's equations
+5. (M) What does the Feynman-Kac dictionary say Stage M6's equations
    are?
-6. Identify the drift and diffusion of the Ornstein-Uhlenbeck
+6. (M) Identify the drift and diffusion of the Ornstein-Uhlenbeck
    SDE $dX_t = -\lambda X_t dt + \sigma dB_t$.
-7. Why does Feynman-Kac's $V$ term carry a minus sign in
+7. (H) Why does Feynman-Kac's $V$ term carry a minus sign in
    $\partial_t u = \frac{1}{2} u_{xx} - V u$?
-8. State what happens to the Feynman-Kac expectation when $V \equiv
+8. (M) Evaluate the Feynman-Kac expectation when $V \equiv
    0$, and name the underlying theorem.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: apply Itô to $u(t, B_t)e^{-\int V}$ -- the drift terms cancel exactly when $u$ solves the PDE, which is the dictionary.
+
+Slot 7: the minus makes $e^{-\int V}$ a DISCOUNT factor -- the pricing interpretation needs decay, not growth.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -375,6 +412,10 @@ u_{xx} - Vu$: the PDE is the martingale statement in disguise.
 **5.** Solutions of parabolic PDEs are expectations over random
 paths: analysis and probability are one subject read twice.
 **6.** Drift $b(x) = -\lambda x$ (pulling toward zero) and constant diffusion $\sigma$: the mean-reverting specimen. **7.** The exponential discount $e^{-\int V}$ weights long-surviving paths less; in the PDE it enters as the subtraction, the potential's killing rate. **8.** With $V = 0$ the expectation is $\mathbb{E}[\varphi(x + B_t)]$, the heat semigroup applied to $\varphi$: Stage G's heat equation, the $V$-free core of Feynman-Kac.
+
+
+
+The trap is reading the SDE's differential form as an equation in infinitesimals: it is SHORTHAND for the integral equation -- the Itô correction lives in the distinction, and ignoring it gives wrong answers.
 
 </div>
 </details>
@@ -412,18 +453,29 @@ the stage back to its own definition.
 
 :::note[Quick check]
 
-1. State martingale representation, and the uniqueness claim.
-2. What is the exponential martingale's role in Girsanov?
-3. What does Girsanov change: the paths, or the probabilities?
-4. State the risk-neutral reading of a martingale measure.
-5. Which earlier stage's theorem is the density's martingale
+1. (H) Formulate martingale representation, including the uniqueness claim.
+2. (M) What is the exponential martingale's role in Girsanov?
+3. (M) What does Girsanov change: the paths, or the probabilities?
+4. (M) State the risk-neutral reading of a martingale measure.
+5. (M) Explain which earlier stage's theorem is the density's martingale
    certificate?
-6. Compute the exponential martingale $\mathcal{E}_t :=
+6. (M) Compute the exponential martingale $\mathcal{E}_t :=
    \exp(\sigma B_t - \sigma^2 t / 2)$'s value at $t = 0$, and
    state its martingale property in expectation form.
-7. Under the Girsanov-measure shift with $\theta \equiv 1$, what
+7. (M) Under the Girsanov-measure shift with $\theta \equiv 1$, what
    does the process $B_t - t$ become?
-8. State the risk-neutral pricing sentence in martingale language.
+8. (M) State the risk-neutral pricing sentence in martingale language.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: Girsanov changes the PROBABILITY MEASURE -- the paths are identical; only their likelihoods under the two measures differ.
+
+Slot 6: $\mathcal{E}_t = \exp(\int \theta \, dB_s - \frac{1}{2}\int \theta^2 \, ds)$ -- the stochastic-exponential closed form.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -439,6 +491,10 @@ which the discounted asset has zero conditional drift: Section
 (the exponential martingale's certification is the boundedness
 bookkeeping of the Picard argument).
 **6.** $\mathcal{E}_0 = 1$; martingale: $\mathbb{E}[\mathcal{E}_t \mid \mathcal{F}_s] = \mathcal{E}_s$, Section 1's fair game in continuous dress. **7.** A standard Brownian motion: the drift $t$ is removed by the measure change with $\theta = 1$. **8.** The discounted asset price is a martingale under the chosen measure: no strategy adapted to the filtration beats the risk-free rate.
+
+
+
+The trap is changing the PATHS under Girsanov: the measure change re-weights fixed paths -- under the new measure, $B_t - \int\theta$ is Brownian, which is how the drift is removed.
 
 </div>
 </details>
