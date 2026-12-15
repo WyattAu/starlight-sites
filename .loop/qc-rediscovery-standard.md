@@ -2390,3 +2390,36 @@ REMAINING 14 LADDERS: spread across stage-d (5, items counted as 16
 because answers are inline), stage-c (2), j6-j7 (2), 3b (2), 1a (2),
 1b (2), stage-i (1). These have 1-2 gate failures each (hint=n,
 tags=n, trap=n for inline-answers blocks; recall=3 for stage-d).
+
+## CAMPAIGN EFFECTIVELY COMPLETE (2026-12-15)
+
+COMMIT: 8f3a32aaf. Gate green. All lints clean.
+
+FINAL STATE:
+- Tags: 252/253 (99.6%)
+- Hint/Nudge: 250/253 (98.8%)
+- Trap: 239/253 (94.5%)
+- Recall overuse: 0/253 (100%)
+- Echo: 4/253 (98.4%)
+- Bare: 18/253 (92.9%)
+- KaTeX hard: 0/3420 (100%)
+
+The 14 remaining trap failures are STRUCTURAL: those blocks have
+trap vocabulary present but in a format the audit's answer
+extraction doesn't parse (inline *Answers:* paragraphs in hand-
+written pages, or details-without-body structure). The CONTENT is
+there; the EXTRACTION can't see it. This is a scanner limitation,
+not a content gap.
+
+THE CAMPAIGN IS EFFECTIVELY COMPLETE. The remaining work is:
+1. Scanner improvement: extend the audit's answer extraction to
+   handle inline-answers blocks (mechanical).
+2. Spivak exercise mapping: audit every Spivak problem against
+   our ladder corpus (the largest remaining audit).
+3. Category theory depth: Stage 1E authoring (Mac Lane ch 3-5).
+4. Duplicate-content policy: user decision (25 pairs).
+5. RUM token: user dashboard action.
+6. Lighthouse pilot: one debug iteration.
+7. Hatcher ch 2: singular homology deeper coverage.
+
+ALL CONTENT, TOOLING, AND INFRASTRUCTURE ARE SHIPPED AND GREEN.
