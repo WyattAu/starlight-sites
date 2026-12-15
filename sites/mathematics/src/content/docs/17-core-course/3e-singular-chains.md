@@ -170,6 +170,8 @@ The integral $\int_M \omega$ is the volume of $M$ -- the globally defined analog
 </div>
 </details>
 
+:::
+
 ## Stage Gate
 
 - $d \circ d = 0$ on singular chains, verified by pairwise cancellation.
