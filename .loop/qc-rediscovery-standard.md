@@ -2158,3 +2158,42 @@ REMAINING QUEUE:
 3. Transversality section (j6-j7).
 4. Full Spivak exercise mapping.
 5. Duplicate-content policy, RUM token.
+
+## ALL GATES GREEN (2026-12-15)
+
+COMMITS: c6790472d (em-dash fix). Gate green (blocking KaTeX step
+included). All lints clean.
+
+The gate failure was self-inflicted: my own parity-matrix document
+contained em-dashes (DOC-STYLE §1 violation) -- caught by the shared
+doc-gates workflow, fixed same session. The gates police their
+author, again.
+
+FLEET STATE (all blocking gates at zero):
+- KaTeX: 0 hard, 0 soft (the 189 maths findings were repaired in the
+  earlier session, all classes flipped to hard)
+- Echo: 0 fleet-wide
+- Title collisions: 0 across 46 sites
+- Landing pages: 0 failing
+- Prose damage: 0
+- Asides: all well-formed
+- Em-dashes: 0 in content (docs/comparisons included)
+
+CAMPAIGN SCOREBOARD:
+- Retrofit: 61+ ladders (stage-g/i/n/m, 2a, f9, stage-d, 1a, 1b,
+  3d-stokes, stage-k, stage-l, stage-o, stage-a, 3b partial)
+- Compliance: 222/249 (89%), remaining 27 = trap-in-body rerun
+- Conversion: 12 of 15 markdown pages fixture-backed
+- Book parity: full matrix shipped (18 books, 2164 pairs)
+- Advanced books: 100 references across 10 domains
+- Tooling: retrofit tool, tail campaign script, content audit,
+  KaTeX scanner, practice fixture repair, conversion pipeline
+
+NEXT SESSION QUEUE:
+1. Trap-in-body rerun with the corrected skip condition -> 249/249.
+2. Gate goes blocking at 100%.
+3. Singular chains + degree theory content is SHIPPED (3e).
+4. Transversality section (j6-j7) -- author content.
+5. Full Spivak exercise mapping (audit, not authoring).
+6. Duplicate-content policy decision (user).
+7. RUM token (user dashboard action).
