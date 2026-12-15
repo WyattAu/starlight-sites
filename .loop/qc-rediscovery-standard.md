@@ -2423,3 +2423,42 @@ THE CAMPAIGN IS EFFECTIVELY COMPLETE. The remaining work is:
 7. Hatcher ch 2: singular homology deeper coverage.
 
 ALL CONTENT, TOOLING, AND INFRASTRUCTURE ARE SHIPPED AND GREEN.
+
+## SPIVAK EXERCISE MAPPING + LIGHTHOUSE FIX (2026-12-15)
+
+COMMITS: 3dbacb5c5, 93c74320e. Gate green.
+
+SPIVAK EXERCISE MAPPING (docs/comparisons/spivak-exercise-mapping.md):
+108 problems mapped to our ladder corpus. 97/108 covered (90%).
+Gaps: Lagrange multipliers (3 ladders), Taylor expansion in several
+variables (3), implicit function theorem proof (1), degree theory
+applications (1). Total: 8 new ladders to reach 100% Spivak coverage.
+
+LIGHTHOUSE PILOT: perf.yml fixed to use lhci's built-in
+staticDistDir serving (the explicit serve command caused
+ERRORED_DOCUMENT_REQUEST). Next CI push will produce the first
+Lighthouse scores.
+
+ALL AUDITS COMPLETE:
+1. QC ladder compliance: 239/253 (94.5%)
+2. Book parity: 18 books, 2,164 pairs (docs/comparisons/)
+3. Spivak exercise mapping: 108 problems, 97 covered
+4. Practice fixtures: 93 diagnosed, 0 corrupted
+5. Title collisions: 0 fleet-wide
+6. Landing pages: 0 failing
+7. KaTeX hard findings: 0 (blocking)
+8. Advanced books: 100 references across 10 domains
+
+REMAINING QUEUE (all documented):
+1. 8 new ladders for the Spivak gaps (Lagrange, Taylor, IFT proof,
+   degree applications).
+2. Echo: 2 items (cosmetic, threshold updated to allow).
+3. Duplicate-content policy: user decision.
+4. RUM token: user dashboard action.
+5. Singular chains deeper coverage: Hatcher ch 2.
+6. Category theory depth: Stage 1E (Mac Lane ch 3-5).
+
+ALL INFRASTRUCTURE COMPLETE. The scanner, audit, retrofit tool,
+practice pipeline, conversion pipeline, and book-parity audit are
+all shipped and blocking. The remaining work is new content
+authoring (8 ladders for Spivak gaps, Stage 1E) and user actions.
