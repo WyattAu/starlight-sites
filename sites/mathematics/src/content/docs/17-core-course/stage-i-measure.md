@@ -303,22 +303,22 @@ stays $1 - 1/(k+1)$), the ladder's standing specimen.
 
 :::note[Quick check]
 
-1. (E) (M) Define the integral of a simple function, and of a general
+1. (E) (E) (M) Define the integral of a simple function, and of a general
    nonnegative one.
-2. (E) (M) Formulate monotone convergence, and explain which bounded-convergence result it generalises
+2. (E) (E) (M) Formulate monotone convergence, and explain which bounded-convergence result it generalises
    Stage G.
-3. (M) (M) Compute $\int D$, where $D := \mathbf{1}_{\mathbb{Q} \cap [0, 1]}$
+3. (M) (M) (M) Compute $\int D$, where $D := \mathbf{1}_{\mathbb{Q} \cap [0, 1]}$
    is Section 2's Dirichlet indicator, and say which property of the
    rationals' measure makes the answer what it is.
-4. (M) (H) Order the three convergence modes (almost everywhere, in
+4. (M) (M) (H) Order the three convergence modes (almost everywhere, in
    measure, in $L^1$) by implication, and give the standing
    counterexample $f_k(t) = t^k$ on $[0, 1]$: which modes hold for
    it and which fail?
-5. (M) (M) Formulate dominated convergence, and name the Fatou lemma that proves it.
-6. (M) (E) Compute $\int \mathbf{1}_{\text{irrationals}}$ on $[0, 1]$.
-7. (H) (M) Prove the integral is monotone: $f \leq g$ implies $\int f
+5. (M) (M) (M) Formulate dominated convergence, and name the Fatou lemma that proves it.
+6. (M) (M) (E) Compute $\int \mathbf{1}_{\text{irrationals}}$ on $[0, 1]$.
+7. (H) (H) (M) Prove the integral is monotone: $f \leq g$ implies $\int f
    \leq \int g$.
-8. (H) (H) Give a sequence converging in measure but not almost everywhere,
+8. (H) (H) (H) Give a sequence converging in measure but not almost everywhere,
    the running-boxes construction.
 
 <details class="wn-spoiler">
@@ -347,6 +347,8 @@ has an a.e.-convergent subsequence. Specimen: $t^k$, a.e. yes,
 uniform and $L^1$ no. **5.** A.e. convergence plus an integrable
 dominator gives $L^1$ convergence; Fatou's lemma proves it.
 **6.** The irrationals' complement has measure zero, so the indicator equals $1$ almost everywhere and its integral is $1$ (every simple function below it can be raised on a full-measure piece). **7.** Every simple $s \leq f$ satisfies $s \leq g$, so the supremum defining $\int f$ is taken over a subfamily of the one defining $\int g$. **8.** Slide a box of width $1/n$ across $[0, 1]$ repeatedly: $\mu(\text{box at stage } k) \to 0$ gives convergence in measure, while every point is covered infinitely often, so pointwise limits fail everywhere.
+
+The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
 The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
@@ -403,14 +405,14 @@ first of the four pillars.
 
 :::note[Quick check]
 
-1. (E) (M) Why identify functions equal almost everywhere?
-2. (E) (E) Formulate Hölder's inequality with the conjugate exponent, and say when equality holds.
-3. (M) (M) Derive Minkowski from Hölder in one line.
-4. (M) (H) What does rapidly Cauchy mean, and why extract it?
-5. (M) (H) Formulate the duality theorem, and name which stage pays for it.
-6. (M) (E) Compute $\|\mathbf{1}_{[0, 1]}\|_p$ for every $p$.
-7. (H) (M) Prove $\|f\|_1 = 0$ implies $f = 0$ a.e.
-8. (H) (M) Interpret Hölder's endpoint case $q = \infty$, and what essential boundedness means.
+1. (E) (E) (M) Why identify functions equal almost everywhere?
+2. (E) (E) (E) Formulate Hölder's inequality with the conjugate exponent, and say when equality holds.
+3. (M) (M) (M) Derive Minkowski from Hölder in one line.
+4. (M) (M) (H) What does rapidly Cauchy mean, and why extract it?
+5. (M) (M) (H) Formulate the duality theorem, and name which stage pays for it.
+6. (M) (M) (E) Compute $\|\mathbf{1}_{[0, 1]}\|_p$ for every $p$.
+7. (H) (H) (M) Prove $\|f\|_1 = 0$ implies $f = 0$ a.e.
+8. (H) (H) (M) Interpret Hölder's endpoint case $q = \infty$, and what essential boundedness means.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 4 and 5)</summary>
@@ -438,6 +440,8 @@ because Cauchy alone does not give a summable tail, and summability
 is what the monotone convergence step consumes. **5.** $(L^p)^*
 \cong L^q$ for $1 < p < \infty$; Stage M.
 **6.** $(\int \mathbf{1}_{[0,1]}^p)^{1/p} = 1^{1/p} = 1$ for every finite $p$: the indicator's norm is independent of $p$. **7.** $\int |f| = 0$ with $|f| \geq 0$ forces $|f| = 0$ off a null set: otherwise the set ${|f| > 1/n}$ would have positive measure for some $n$, contributing a positive integral. **8.** $|\int f g| \leq \|f\|_1 \|g\|_\infty$: $|g|$ is bounded by its essential supremum almost everywhere, so it factors out of the integral.
+
+The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
 The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
@@ -482,17 +486,17 @@ deferred to Stage J, where diffeomorphisms are native.
 
 :::note[Quick check]
 
-1. (E) (M) Define the product measure on rectangles, and name the
+1. (E) (E) (M) Define the product measure on rectangles, and name the
    sigma-algebra it lives on.
-2. (E) (E) Formulate Tonelli's theorem, and explain why nonnegative measurability sufficesis.
-3. (M) (M) What does Fubini add over Tonelli?
-4. (M) (M) Where does absolute integrability enter Fubini's proof route?
-5. (M) (M) State the change-of-variables formula and the Stage G theorem it
+2. (E) (E) (E) Formulate Tonelli's theorem, and explain why nonnegative measurability sufficesis.
+3. (M) (M) (M) What does Fubini add over Tonelli?
+4. (M) (M) (M) Where does absolute integrability enter Fubini's proof route?
+5. (M) (M) (M) State the change-of-variables formula and the Stage G theorem it
    stands on.
-6. (M) (M) Verify $(\lambda \otimes \lambda)((0, 1) \times (0, 2)) = 2$
+6. (M) (M) (M) Verify $(\lambda \otimes \lambda)((0, 1) \times (0, 2)) = 2$
    from the rectangle definition.
-7. (H) (E) Derive Tonelli's line for indicators, and explain why one line sufficese line.
-8. (H) (M) Compute $\int_0^1 \int_0^1 x y \, dy \, dx$ two ways.
+7. (H) (H) (E) Derive Tonelli's line for indicators, and explain why one line sufficese line.
+8. (H) (H) (M) Compute $\int_0^1 \int_0^1 x y \, dy \, dx$ two ways.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 2 and 3)</summary>
@@ -520,6 +524,8 @@ $\int |f| < \infty$ first; only then may the signed splittings
 commute. **5.** $\int g(\phi(x)) |\det D\phi(x)| dx = \int g(u) du$
 under a diffeomorphism; Stage G's inverse function theorem.
 **6.** The rectangle has product measure $\lambda((0,1)) \cdot \lambda((0,2)) = 1 \cdot 2 = 2$. **7.** $\int_X \int_Y \mathbf{1}_{A \times B} = \mu(A)\nu(B) = \int_{X \times Y} \mathbf{1}_{A \times B}$: the product-measure definition read as an integral identity, then extended by linearity and monotone convergence. **8.** Inner integral gives $x/2$, outer gives $1/4$; swapping the order gives $y/2$ then $1/4$: equal, as Fubini demands.
+
+The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
 The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
@@ -595,16 +601,16 @@ projection geometry on the weighted union). $\blacksquare$
 
 :::note[Quick check]
 
-1. (E) (M) Define a probability space, random variable, and expectation.
-2. (E) (M) State absolute continuity of measures, and the density theorem.
-3. (M) (M) Compute the density relating "mass $2$ on $[0, 1]$" to Lebesgue.
-4. (M) (H) Define conditional expectation geometrically.
-5. (M) (M) Why does probability prefer the Lebesgue theory to Riemann's?
-6. (M) (E) Compute $\mathbb{E}[2 \cdot \mathbf{1}_{[0, 1/2]}]$ under
+1. (E) (E) (M) Define a probability space, random variable, and expectation.
+2. (E) (E) (M) State absolute continuity of measures, and the density theorem.
+3. (M) (M) (M) Compute the density relating "mass $2$ on $[0, 1]$" to Lebesgue.
+4. (M) (M) (H) Define conditional expectation geometrically.
+5. (M) (M) (M) Why does probability prefer the Lebesgue theory to Riemann's?
+6. (M) (M) (E) Compute $\mathbb{E}[2 \cdot \mathbf{1}_{[0, 1/2]}]$ under
    Lebesgue measure on $[0, 1]$.
-7. (H) (M) Show a density integrates to its total mass, and state the
+7. (H) (H) (M) Show a density integrates to its total mass, and state the
    normalisation a probability density must satisfy.
-8. (H) (E) Define variance, and compute it for the fair die.
+8. (H) (H) (E) Define variance, and compute it for the fair die.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 4 and 6)</summary>
@@ -632,6 +638,8 @@ $\Sigma'$-measurable test equals $X$'s: the $L^2$-projection.
 convergence over arbitrary measurable events, not interval sums;
 Riemann's theory has no bridge to countable operations.
 **6.** $\mathbb{E} = \int 2 \cdot \mathbf{1}_{[0, 1/2]} = 2 \cdot (1/2) = 1$. **7.** $\nu(A) = \int_A f$: taking $A$ to be the whole space, $\nu(X) = \int f$; a probability density must satisfy $f \geq 0$ and $\int f = 1$. **8.** $\mathrm{Var}(X) := \mathbb{E}[(X - \mathbb{E}[X])^2]$; for the fair die, $\mathbb{E}[X] = 3.5$ and $\mathrm{Var} = 35/12$.
+
+The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
 The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
@@ -678,18 +686,18 @@ the transform turns differential equations into algebra.
 
 :::note[Quick check]
 
-1. (E) (M) Define Fourier coefficients and the series.
-2. (E) (M) Formulate Parseval's identity, and name the two engines behind it.
-3. (M) (H) What does Dirichlet's theorem give, and what does du
+1. (E) (E) (M) Define Fourier coefficients and the series.
+2. (E) (E) (M) Formulate Parseval's identity, and name the two engines behind it.
+3. (M) (M) (H) What does Dirichlet's theorem give, and what does du
    Bois-Reymond forbid?
-4. (M) (M) Prove $\widehat{f'}(\xi) = i \xi \hat{f}(\xi)$ by integration by
+4. (M) (M) (M) Prove $\widehat{f'}(\xi) = i \xi \hat{f}(\xi)$ by integration by
    parts (state the boundary term's vanishing).
-5. (M) (E) Why does the transform turn calculus into algebra?
-6. (M) (M) Compute the $n = 0$ Fourier coefficient of any integrable $f$,
+5. (M) (M) (E) Why does the transform turn calculus into algebra?
+6. (M) (M) (M) Compute the $n = 0$ Fourier coefficient of any integrable $f$,
    and interpret it.
-7. (H) (H) Which functions have all Fourier coefficients except $n = 0$
+7. (H) (H) (H) Which functions have all Fourier coefficients except $n = 0$
    equal to zero, and what theorem does the answer lean on?
-8. (H) (M) Derive the shift identity for Fourier coefficients under translation $t
+8. (H) (H) (M) Derive the shift identity for Fourier coefficients under translation $t
    \mapsto t + a$.
 
 <details class="wn-spoiler">
@@ -718,6 +726,8 @@ $f$, leaving $i\xi \hat{f}(\xi)$. **5.** Derivatives become
 multiplications by the frequency variable: differential operators
 act on coefficients, not on functions.
 **6.** $\hat{f}(0) = \frac{1}{2\pi} \int f$: the average of $f$ over the circle. **7.** The constants: uniqueness of Fourier series says a function whose coefficients all vanish equals zero in $L^2$, so only its average survives. **8.** The coefficients of $t \mapsto f(t + a)$ are $e^{ina} \hat{f}(n)$: a shift multiplies each coefficient by a unit complex number of modulus one.
+
+The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
 The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
@@ -777,17 +787,17 @@ the fundamental theorem of algebra.
 
 :::note[Quick check]
 
-1. (E) (M) Prove Markov's inequality in one line.
-2. (E) (M) Derive Chebyshev from Markov.
-3. (M) (M) Prove the weak law for the $n$-flip frequency, with the variance
+1. (E) (E) (M) Prove Markov's inequality in one line.
+2. (E) (E) (M) Derive Chebyshev from Markov.
+3. (M) (M) (M) Prove the weak law for the $n$-flip frequency, with the variance
    computation.
-4. (M) (H) Where does independence enter the variance computation?
-5. (M) (M) Formulate the central limit theorem, and name the payee stage for its
+4. (M) (M) (H) Where does independence enter the variance computation?
+5. (M) (M) (M) Formulate the central limit theorem, and name the payee stage for its
    proof.
-6. (M) (E) Apply Chebyshev to bound $P(|X - \mu| \geq 3\sigma)$.
-7. (H) (M) Compute the variance of the average of $n$ independent
+6. (M) (M) (E) Apply Chebyshev to bound $P(|X - \mu| \geq 3\sigma)$.
+7. (H) (H) (M) Compute the variance of the average of $n$ independent
    variance-$\sigma^2$ variables.
-8. (H) (M) Identify which convergence mode the weak law delivers.
+8. (H) (H) (M) Identify which convergence mode the weak law delivers.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 3 and 5)</summary>
@@ -815,6 +825,8 @@ tighten. **5.** Rescaled sums converge in distribution to the
 standard normal; Stage K pays, via characteristic functions and
 Lévy continuity.
 **6.** Chebyshev at level $3\sigma$: $P \leq \mathrm{Var}/(9\sigma^2) = 1/9$: about eleven percent, whatever the distribution's shape. **7.** $\mathrm{Var}(\bar{X}_n) = \sigma^2/n$: independence kills cross terms, and the division by $n$ squares. **8.** Convergence in measure, which for probability spaces is called convergence in probability.
+
+The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
 The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
