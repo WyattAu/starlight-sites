@@ -454,9 +454,9 @@ the stage back to its own definition.
 :::note[Quick check]
 
 1. (H) Formulate martingale representation, including the uniqueness claim.
-2. (M) What is the exponential martingale's role in Girsanov?
+2. (M) Explain the exponential martingale's role in Girsanov.
 3. (M) What does Girsanov change: the paths, or the probabilities?
-4. (M) State the risk-neutral reading of a martingale measure.
+4. (M) Formulate the risk-neutral reading of a martingale measure.
 5. (M) Explain which earlier stage's theorem is the density's martingale
    certificate?
 6. (M) Compute the exponential martingale $\mathcal{E}_t :=

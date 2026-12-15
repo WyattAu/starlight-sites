@@ -409,16 +409,27 @@ Each is Baire plus bookkeeping; none needs anything else.
 :::note[Quick check]
 
 1. Define nowhere dense, and give one set that is dense but meagre.
-2. State Baire's theorem, and where completeness enters its proof.
+2. Formulate Baire's theorem, and say where completeness enters its proof.
 3. Why must the escaping balls be chosen *closed*?
 4. What does "second order" mean in the claim that Baire spends
    completeness at second order?
-5. Name the three corollaries and their payees.
+5. Identify the three corollaries, and name their payees.
 6. Prove that a closed ball in a complete space is complete.
 7. Give two dense meagre sets whose union is dense and meagre, and
    state the general principle.
 8. Why does Baire need the sets to be *countably* many? What fails
    for two sets?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: Baire 'spends second order' because the construction builds nested closed balls of radius $2^{-n}$ -- the $n$-th iteration's error bound is what 'second order' tracks.
+
+Slot 6: a closed ball in a complete metric space is complete -- the ball inherits completeness because Cauchy sequences cannot escape a closed set.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

@@ -340,8 +340,8 @@ The parallel axis theorem for the inertia tensor is $I_{jk}' = I_{jk}^{(\mathrm{
 :::note[Quick check]
 
 1. (E) (E) Define the inertia tensor and the role of its eigenvectors.
-2. (E) State Euler's equations of motion for torque-free rotation.
-3. (M) What are the principal axes, and why are they useful?
+2. (E) Formulate Euler's equations of motion for torque-free rotation.
+3. (M) Explain what the principal axes are, and why diagonalising into them simplifies the inertia tensor.
 4. (M) State the intermediate-axis theorem, and give its modern
    demonstration.
 5. (M) Describe the spinning top's precession and what drives it.

@@ -399,19 +399,30 @@ shape proved Stage B's division theorem; here it does historic work.
 
 :::note[Quick check]
 
-1. Which two facts about evenness drive the proof?
-2. What exactly contradicts what, at the end of the proof?
-3. Why does the proof not need density or limits?
-4. Explain what the theorem says about the equation $x \times x = 2$ over
+1. (E) Which two facts about evenness drive the proof?
+2. (M) What exactly contradicts what, at the end of the proof?
+3. (H) Why does the proof not need density or limits?
+4. (M) Explain what the theorem says about the equation $x \times x = 2$ over
    $\mathbb{Q}$.
-5. What does the theorem imply about the rational line, and what must
+5. (E) What does the theorem imply about the rational line, and what must
    any completed line add?
-6. Run the descent with $4$ in place of $2$: where does it stall, and
+6. (M) Run the descent with $4$ in place of $2$: where does it stall, and
    why is stalling the correct outcome? ($x \times x = 4$ does have a
    rational solution.)
-7. Adapt the proof to show no rational squares to $6$.
-8. A right triangle has legs $1$ and $1$. Which equation kills its
+7. (H) Adapt the proof to show no rational squares to $6$.
+8. (H) A right triangle has legs $1$ and $1$. Which equation kills its
    hypotenuse-as-fraction, and which theorem is it?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 1 and 4)</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: the two facts are EVENNESS of the partial sums and the DESCENT to the predecessor -- both feed the infinite-descent contradiction.
+
+Slot 4: the theorem says $x \times x = 2$ has NO rational solution -- that is what the descent proves, not what it assumes.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -514,20 +525,31 @@ number, so the match propagates to the end.
 
 :::note[Quick check]
 
-1. Why does the remainder sequence in Euclid's algorithm terminate?
-2. State Bezout's identity.
-3. State Euclid's lemma, and which theorem its proof consumes.
-4. Where does well-ordering enter the fundamental theorem's existence
+1. (E) Why does the remainder sequence in Euclid's algorithm terminate?
+2. (M) State Bezout's identity.
+3. (H) State Euclid's lemma, and which theorem its proof consumes.
+4. (M) Where does well-ordering enter the fundamental theorem's existence
    proof?
-5. What does "unique up to order" mean concretely for $12 = 2 \times 2
+5. (E) What does "unique up to order" mean concretely for $12 = 2 \times 2
    \times 3$?
-6. Run the Euclidean sequence for $(48, 18)$; state the gcd and find
+6. (M) Run the Euclidean sequence for $(48, 18)$; state the gcd and find
    one Bezout pair by back-substitution.
-7. For a prime $p$ and any $a$: what are the only possible values of
+7. (H) For a prime $p$ and any $a$: what are the only possible values of
    $\gcd(p, a)$, and which fact about primes restricts them?
-8. Factor $60$ as $2 \times 2 \times 3 \times 5$ and as $5 \times 3
+8. (H) Factor $60$ as $2 \times 2 \times 3 \times 5$ and as $5 \times 3
    \times 2 \times 2$. Why does the fundamental theorem not call this
    a contradiction?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 3)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: Bézout certifies $ma + nb = \gcd(a, b)$ -- the coefficients exist by the Euclidean sequence's backward walk.
+
+Slot 3: Euclid's lemma consumes Bézout -- if $p | ab$, then $p | a$ or $p | b$ by the Bezout coefficients' divisibility argument.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

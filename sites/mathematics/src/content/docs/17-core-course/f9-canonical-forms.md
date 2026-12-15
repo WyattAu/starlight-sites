@@ -184,11 +184,11 @@ form applied to a triangular matrix).
 
 :::note[Quick check]
 
-1. (M) Which theorem guarantees the eigenvalue that starts the induction?
+1. (M) Explain which theorem guarantees the eigenvalue that starts the induction.
 2. (M) Why does $T$ descend to the quotient $V / \langle v_1 \rangle$?
 3. (M) Where exactly does the induction hypothesis get applied, and to
    what space?
-4. (E) State the three things the corollary reads off a triangular matrix.
+4. (E) Formulate the three things the corollary reads off a triangular matrix.
 5. (M) Does triangularisation hold over $\mathbb{R}$ for every operator?
    Give the counterexample from Section 1.
 6. (E) Why does the induction's base case cost nothing at dimension

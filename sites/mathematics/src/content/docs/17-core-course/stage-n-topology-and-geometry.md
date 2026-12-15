@@ -648,10 +648,9 @@ Slot 7: $\rho(hgh^{-1})$ and $\rho(g)$ are similar matrices -- similar matrices 
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** A homomorphism into $GL(V)$; its trace function.
+**1.** A homomorphism $\rho: G \to GL(V)$; its character is the trace function $\chi(g) = \mathrm{tr}\,\rho(g)$, constant on conjugacy classes.
 **2.** Average any inner product over the group: compactness makes
-the integral finite and the invariance exact. **3.** Distinct
-irreducibles have $L^2$-orthogonal characters. **4.** Matrix
+the integral finite and the invariance exact. **3.** Distinct irreducibles have $L^2$-orthogonal characters -- the orthogonality relations are the representation-theoretic Fourier basis. **4.** Matrix
 coefficients of irreducibles are dense in continuous functions on
 $G$; the circle's Fourier series is the abelian case. **5.** Every
 compact group embeds into some $GL_n$: finite-dimensional symmetry

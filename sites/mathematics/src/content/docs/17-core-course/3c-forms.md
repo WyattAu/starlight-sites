@@ -467,8 +467,8 @@ dx^n$, a computation included as a self-test.
 :::note[Quick check]
 
 1. (M) Define the pullback of b dy^J.
-2. (M) Which proved rule kills the d-of-df terms in the pullback proof?
-3. (M) Which rule rewrites d of the pulled-back coefficient?
+2. (M) Explain which proved rule kills the d-of-df terms in the pullback proof.
+3. (M) Explain which rule rewrites d of the pulled-back coefficient.
 4. (H) Formulate the coordinate-independence theorem for $d$ on manifolds.
 5. (E) What is the pullback of (g times omega)?
 

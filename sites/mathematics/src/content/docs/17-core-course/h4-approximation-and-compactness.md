@@ -346,12 +346,12 @@ functional stage as payee.
 1. (M) Formulate Peano's theorem and compare its hypothesis with Picard's.
 2. (M) Why are Euler polygons equicontinuous when slopes are uniformly
    bounded?
-3. (H) State Schauder's theorem, and name its stage.
-4. (H) Which of the two existence engines (Picard, Peano) gives
+3. (H) Formulate Schauder's theorem, and name its stage.
+4. (H) Compare the two existence engines (Picard, Peano) -- which gives
    uniqueness?
 5. (M) What does Weierstrass approximation add to the function-space
    toolkit that completeness alone does not?
-6. (M) State the price each existence engine pays: what does Picard
+6. (M) Explain the price each existence engine pays: what does Picard
    need that Peano does not, and vice versa?
 7. (H) Why does density of polynomials make function-space arguments
    easier?
