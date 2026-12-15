@@ -36,7 +36,12 @@ for idx in sorted(CFG, key=int):
     head = re.sub(r'^(\d+)\. ', tag_repl, head, flags=re.MULTILINE)
     seg = head + tail
     body_tail = seg.split('</div>')[-1]
-    if 'The trap' not in body_tail and cfg.get('trap'):
+    answers_text = ' '.join(
+        s.strip() for s in re.split(r'\*\*\d+\.\*\*', seg)[:1] +
+        [s.strip() for m2 in re.finditer(r'<div class="wn-spoiler-body">\n\n(.*?)\n\n</div>', seg, flags=re.DOTALL)
+         for s in re.split(r'\*\*\d+\.\*\*', m2.group(1))]
+    )
+    if not TRAPV.search(answers_text) and cfg.get('trap'):
         body_close = seg.rfind('</div>')
         seg = seg[:body_close] + '\n\n' + cfg['trap'] + '\n\n' + seg[body_close:]
     anchor = seg.find('<details class="wn-spoiler">')
