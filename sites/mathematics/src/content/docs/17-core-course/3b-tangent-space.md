@@ -500,8 +500,6 @@ The trap is computing the differential without a curve or a derivation: the diff
 </div>
 </details>is computing the differential without a curve or a derivation: the differential is a LINEAR MAP between tangent spaces -- it eats tangent vectors, not points.
 
-
-
 :::
 ## 4. The Inverse Function Theorem on Manifolds
 
@@ -558,8 +556,6 @@ definition must pass. $\blacksquare$
 *Answers:* **1.** An isomorphism df_p makes f a local diffeomorphism at p (Theorem 4.1). **2.** The Euclidean inverse function theorem; the chart transport isomorphism of Theorem 2.1. **3.** It is the identity on the tangent space. **4.** It is F applied to an open subset of its domain, and F is a homeomorphism there. **5.** An isomorphism: the chain rule on f composed with its inverse gives the identity matrices.
 
 The trap is reading the inverse function theorem as a global statement: it is LOCAL -- invertibility near $p$, guaranteed by a nonzero differential determinant, which charts transport verbatim.
-
-
 
 :::
 ## 5. Problems

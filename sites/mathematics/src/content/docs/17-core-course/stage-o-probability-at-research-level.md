@@ -331,8 +331,6 @@ identity, the correction term is exactly Section 1's quadratic
 variation.
 **6.** $f' = \sigma f$, $f'' = \sigma^2 f$: $df = \sigma f \, dB + \frac{1}{2} \sigma^2 f \, dt$: a geometric-Brownian SDE with drift $\frac{1}{2} \sigma^2$. **7.** The quadratic variation survives the second-order Taylor term, so the $f''$ term persists at first order: once-differentiable calculus never sees it. **8.** $\mathbb{E}[(\int H dB)^2] = \mathbb{E}[\int H^2]$: the integral's mean square is the mean square of the integrand, which is what makes the construction converge in $L^2$.
 
-
-
 The trap is writing $\int B_s \, dB_s = B_t^2/2$ by ordinary calculus: the Itô isometry forces the extra $t/2$ term -- dropping it contradicts the martingale property.
 
 </div>
@@ -411,8 +409,6 @@ u_{xx} - Vu$: the PDE is the martingale statement in disguise.
 paths: analysis and probability are one subject read twice.
 **6.** Drift $b(x) = -\lambda x$ (pulling toward zero) and constant diffusion $\sigma$: the mean-reverting specimen. **7.** The exponential discount $e^{-\int V}$ weights long-surviving paths less; in the PDE it enters as the subtraction, the potential's killing rate. **8.** With $V = 0$ the expectation is $\mathbb{E}[\varphi(x + B_t)]$, the heat semigroup applied to $\varphi$: Stage G's heat equation, the $V$-free core of Feynman-Kac.
 
-
-
 The trap is reading the SDE's differential form as an equation in infinitesimals: it is SHORTHAND for the integral equation -- the Itô correction lives in the distinction, and ignoring it gives wrong answers.
 
 </div>
@@ -489,8 +485,6 @@ which the discounted asset has zero conditional drift: Section
 (the exponential martingale's certification is the boundedness
 bookkeeping of the Picard argument).
 **6.** $\mathcal{E}_0 = 1$; martingale: $\mathbb{E}[\mathcal{E}_t \mid \mathcal{F}_s] = \mathcal{E}_s$, Section 1's fair game in continuous dress. **7.** A standard Brownian motion: the drift $t$ is removed by the measure change with $\theta = 1$. **8.** The discounted asset price is a martingale under the chosen measure: no strategy adapted to the filtration beats the risk-free rate.
-
-
 
 The trap is changing the PATHS under Girsanov: the measure change re-weights fixed paths -- under the new measure, $B_t - \int\theta$ is Brownian, which is how the drift is removed.
 

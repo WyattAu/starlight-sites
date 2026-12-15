@@ -319,8 +319,6 @@ every continuous function is a uniform limit of polynomials, so
 statements proved for polynomials pass to all continuous functions.
 **6.** $B_n(1)(t) = \sum_k B(n,k) t^k (1-t)^{n-k} = 1$: the constant function one is reproduced exactly, by the binomial law. **7.** At $t = 0$ only the $k = 0$ term survives, giving $f(0)$; at $t = 1$ only the $k = n$ term survives, giving $f(1)$: the approximant interpolates the endpoints. **8.** If $f$ has degree at most $1$, $B_n(f) = f$ exactly; for higher degrees the approximants have degree at most $n$ and converge to $f$, never oscillating away as interpolants do.
 
-
-
 The trap is reading Bernstein polynomials as interpolating polynomials: they do not interpolate -- they APPROXIMATE by averaging, which is exactly why no Runge phenomenon appears.
 
 </div>
@@ -386,8 +384,6 @@ branch. **5.** Density of polynomials: a dense, well-understood
 subclass; statements can be proved on polynomials and transported
 by uniform approximation.
 **6.** Picard needs Lipschitz (a quantitative contract) and buys uniqueness; Peano needs only continuity and buys existence without uniqueness. **7.** A dense subclass lets you prove statements for the well-understood members and transport by uniform approximation, provided the statement is preserved under uniform limits. **8.** The intermediate value theorem, first proved for polynomials with rational coefficients, transports to all continuous functions; the transport step is uniform convergence plus closure of the property under uniform limits.
-
-
 
 The trap is preferring Picard because it is constructive: without Lipschitz continuity Picard's iteration never converges -- Peano's compactness argument is what covers the merely continuous case.
 

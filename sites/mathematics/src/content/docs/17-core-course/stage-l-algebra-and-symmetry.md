@@ -362,8 +362,6 @@ $8x^3 - 6x = 1$, degree three; doubling the cube needs $x^3 = 2$,
 degree three: neither three is a power of two.
 **6.** The nontrivial symmetry $\sqrt{3} \mapsto -\sqrt{3}$: the group is $\mathbb{Z}/2$. **7.** Choosing $r \mapsto i^j r$ forces $ir \mapsto i^{j+1} r$, and four choices wrap around: the four symmetries compose exactly as $\mathbb{Z}/4$ composes. **8.** Degrees multiply along towers: $[L : K] = [L : F][F : K]$ for $K \subseteq F \subseteq L$; this is the counting that powers the constructibility arithmetic.
 
-
-
 The trap is reading the Galois group as permutations of the POLYNOMIAL'S letters: the group permutes the ROOTS while fixing the base field -- not every root permutation is field-preserving.
 
 </div>
@@ -429,8 +427,6 @@ open subset of matrix space; $SO(3)$ as rotations of space.
 bracket. **4.** One-parameter subgroups; Stage G's ODE existence
 theorem runs the flow. **5.** Stage M, the functional summit.
 **6.** The columns of a rotation matrix are orthonormal: the first column runs over the unit circle and the second is determined as its quarter turn; so $SO(2)$ is the circle $S^1$. **7.** The tangent line at the identity, one-dimensional, with zero bracket: the circle's directions all commute, which is why the circle is the abelian specimen. **8.** $[U, V] := UV - VU$: zero exactly when the group directions commute; the bracket measures the infinitesimal non-commutation.
-
-
 
 The trap is treating the Lie algebra as a separate object: it is the tangent space AT THE IDENTITY -- the group's local linearisation, inherited from the ambient matrix space.
 
@@ -529,8 +525,6 @@ curvature signs. **5.** Each geometry's motions form a group, and
 the geometry is its symmetry: the group lens of Section 1 applied
 to whole spaces.
 **6.** The sphere: angle sums exceed $2\pi$ by exactly $K$ times the triangle's area (Gauss's relation), the excess that Euclidean triangles lack. **7.** Isometries preserve curvature; the plane has $K = 0$ everywhere and the sphere $K = 1/R^2 > 0$: no distance-preserving correspondence exists. **8.** Infinitely many parallels through a point off a line, in every direction's worth: the signature of $K < 0$.
-
-
 
 The trap is looking for the error in hyperbolic geometry's proofs: there is none -- the axiom swap is legitimate, and the models prove relative consistency, not contradiction.
 

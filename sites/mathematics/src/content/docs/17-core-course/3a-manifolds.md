@@ -461,8 +461,6 @@ Slot 5: Theorem 3.2 passes to the maximal atlas -- the identity map then certifi
 
 **1.** A homeomorphism onto an open subset of $\mathbb{R}^n$; an atlas is charts covering $M$. **2.** $\psi \circ \varphi^{-1}$ on $\varphi(U \cap V)$. **3.** Both transition directions are smooth. **4.** No: the $\theta(t) = t + \frac{1}{4}|t-1|^3$ counterexample is compatible with $\psi$ but not with $\varphi$. **5.** Compatibility through a common covering atlas, applied locally (Proposition 3.1); that is what makes $\operatorname{Max}(\mathcal{A})$ consistent and unique (Theorem 3.2).
 
-
-
 The trap is choosing charts whose overlap is empty and calling them smoothly compatible: compatibility is VACUOUS there -- it binds only on overlaps, which is why maximal atlases carry the structure.
 
 </div>
@@ -594,8 +592,6 @@ Slot 5: no trigonometry -- stereographic projection builds the sphere from ratio
 <div class="wn-spoiler-body">
 
 **1.** $\psi_N(y) = (2y/(\|y\|^2+1),\ (\|y\|^2-1)/(\|y\|^2+1))$: stereographic inversion from the north pole.. **2.** $y \mapsto y/\|y\|^2$ on $\mathbb{R}^n \setminus \{0\}$: inversion in the unit sphere, the transition map's core.. **3.** It is a subspace of $\mathbb{R}^{n+1}$ (Proposition 2.1) -- subspace topology and ambient charts transfer.). **4.** Product charts form a smooth atlas (Theorem 4.1); dimension $m + n$. **5.** No trigonometry: only rational functions and algebra -- the stereographic charts keep every check algebraic.ra.
-
-
 
 The trap is verifying the sphere's manifold axioms by appealing to pictures: Hausdorff comes from the subspace topology, second countability from the ambient space -- the stereographic charts add only the atlas.
 
@@ -747,8 +743,6 @@ Slot 5: a diffeomorphism transfers dimension both ways -- $n \neq m$ spaces cann
 <div class="wn-spoiler-body">
 
 **1.** Some chart at $p$ carries inside a chart at $f(p)$ with a smooth chart representation. **2.** Two lines: factor $f$ as $\psi^{-1}$ after representation after $\varphi$ on the chart domain (Proposition 5.1). **3.** Continuity lets domains shrink; transitions are smooth; the chain rule finishes (Proposition 5.2). **4.** A smooth bijection with smooth inverse. **5.** The chain rule gives $BA = I_n$ and $AB = I_m$; rank–nullity forces $n = m$ (Theorem 5.4).
-
-
 
 The trap is calling a smooth bijection a diffeomorphism: the INVERSE must be smooth too -- $t \mapsto t^3$ on $\mathbb{R}$ is a smooth bijection whose inverse fails smoothness at the origin.
 

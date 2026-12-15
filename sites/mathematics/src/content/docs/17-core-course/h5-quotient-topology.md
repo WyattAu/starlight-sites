@@ -344,8 +344,6 @@ failures announce themselves as neighbourhoods forced to share
 points.
 **6.** Every neighbourhood of either origin contains a punctured interval from the shared line; any two such neighbourhoods intersect there, whatever their size. **7.** The class ${0, 1}$: its two members have disjoint preimage-neighbourhoods $[0, \varepsilon)$ and $(1 - \varepsilon, 1]$, so the class separates cleanly from every other point, and the space stays Hausdorff. **8.** It shares the local structure (every point has interval neighbourhoods); it lacks Hausdorff separation between the two origins.
 
-
-
 The trap is blaming the gluing map: the equivalence relation is fine -- the FAILURE is that no Hausdorff topology can carry the quotient universal property for this relation, which is why the example matters.
 
 </div>
@@ -414,8 +412,6 @@ seam: whether Hausdorff and any needed separation survive the
 gluing. **5.** Stage J (charts glued into manifolds) and Stage N
 (fibre bundles as quotient constructions).
 **6.** No universal property constrains maps in: a map into the quotient is any map landing in the classes, checked for well-definedness and continuity on representatives by hand. **7.** $\mathbb{R}^2/\mathbb{Z}^2$ is homeomorphic to $(\mathbb{R}/\mathbb{Z}) \times (\mathbb{R}/\mathbb{Z})$: gluing the coordinates independently, and the product and quotient universal properties compose the homeomorphism both ways. **8.** After any gluing, test separation at the seam: saturation forces shared neighbourhoods, and Hausdorff is the first casualty.
-
-
 
 The trap is treating the torus as a new computation: it is the product of two glued intervals -- every theorem already proved transfers through the product universal property.
 

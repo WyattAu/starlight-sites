@@ -279,8 +279,6 @@ isometries preserve intrinsic curvature; the sphere's curvature
 differs, so no rolling or folding gets there.
 **6.** The tangent never rotates: $T$ is constant, so $T' = 0$ and $\kappa = 0$: zero price of staying on the path. **7.** Over one lap of length $2\pi R$ the unit tangent turns by $2\pi$, so the rotation rate is $2\pi / 2\pi R = 1/R$: exactly the acceleration's magnitude at unit speed. **8.** The sphere's rotations are isometries carrying one great circle to any other and preserving the geodesic equation, and a meridian satisfies $\nabla_{\gamma'} \gamma' = 0$ by direct computation of the projected acceleration.
 
-
-
 The trap is computing Gaussian curvature from the sphere's second fundamental form alone: the theorema egregium says K is INTRINSIC -- paper bends onto cylinders (K = 0 preserved) but cannot stretch onto spheres (K = 1/R).
 
 </div>

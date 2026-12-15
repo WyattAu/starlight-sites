@@ -338,8 +338,6 @@ decomposition (Theorem 3.1). **3.** The unique $W$-component of $v$.
 
 The trap is projecting by moving along $W$ blindly: the error vector $v - p_W(v)$ must be ORTHOGONAL to $W$ -- that condition, not minimisation intuition, is what pins the projection.
 
-
-
 :::
 ## 4. Adjoints
 
@@ -412,8 +410,6 @@ The trap is defining the adjoint by transposing the matrix: transposition is bas
 
 </div>
 </details>is defining the adjoint by transposing the matrix: transposition is basis-dependent -- the adjoint is DEFINED by the identity $\langle Tx, y \rangle = \langle x, T^*y \rangle$, and the matrix follows in orthonormal bases.
-
-
 
 :::
 ## 5. The Spectral Theorem
@@ -532,8 +528,6 @@ The trap is quoting the spectral theorem without self-adjointness: an arbitrary 
 
 </div>
 </details>is quoting the spectral theorem without self-adjointness: an arbitrary operator on a complex space need not have real eigenvalues or orthogonal eigenspaces -- self-adjointness is exactly the hypothesis that buys the orthonormal eigenbasis.
-
-
 
 :::
 ## 6. Problems

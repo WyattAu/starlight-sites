@@ -865,8 +865,6 @@ what rules the boundary case out. **8.** Walk: $4 \ominus 2 = 2$,
 $2 \ominus 2 = 0$, stop: $q = 2$, $r = 0$, and $2 \times 2 + 0 = 4$
 checks.
 
-
-
 The trap is trusting the quotient-remainder guesses without the inequality check: existence comes from the Archimedean squeeze, but UNIQUENESS comes from $r < b$ -- skip that step and every quotient is arguable.
 
 </div>
@@ -966,8 +964,6 @@ out the induction.) $\blacksquare$
 
 The trap is proving the pigeonhole principle for the WRONG enumeration: the bijection's existence is the hypothesis -- the proof's job is only to see that two injections $[m] \to [n]$ with $m > n$ would collide.
 
-
-
 :::note[Quick check]
 
 1. (E) Formulate the pigeonhole principle with its exact hypotheses.
@@ -1017,8 +1013,6 @@ the strong induction that Stage B built (which climbs). **8.**
 $S(2)$ times the count for $[S(1)]$, which is $S(1)$ times the
 count for $[0]$, which is $1$: the count is $2$, the two
 bijections are the identity and the swap.
-
-
 
 The trap is proving the pigeonhole principle by counting: the proof needs the REMOVAL lemma -- each element of $[m]$ with $m > n$ forces a collision, by induction on $m$.
 

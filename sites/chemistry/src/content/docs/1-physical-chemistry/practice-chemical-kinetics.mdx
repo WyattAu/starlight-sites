@@ -5,7 +5,6 @@ date: 2026-12-03
 ---
 import PracticeProblem from "@components/PracticeProblem";
 
-
 <PracticeProblem client:only="solid-js" question={"For a first-order reaction, the integrated rate law is $\\ln[A] = -kt + \\ln[A]_0$. What is the half-life in terms of the rate constant $k$?"} options={["$t_{1/2} = \\ln 2 / k = 0.693/k$", "$t_{1/2} = [A]_0 / 2k$", "$t_{1/2} = 1/k[A]_0$", "$t_{1/2} = 1/k$"]} correctAnswer={0} explanation={"At half-life: $[A] = [A]_0/2$, so $\\ln([A]_0/2) = -kt_{1/2} + \\ln[A]_0$, giving $-\\ln 2 = -kt_{1/2}$, thus $t_{1/2} = \\ln 2/k$. For a first-order reaction, the half-life is independent of the initial concentration. For zero-order: $t_{1/2} = [A]_0/2k$ (depends on $[A]_0$). For second-order: $t_{1/2} = 1/k[A]_0$."} difficulty="hard" />
 
 <PracticeProblem client:only="solid-js" question={"A plot of $\\ln[A]$ versus time yields a straight line with slope $-0.0231\\,\\text{s}^{-1}$. What is the order of the reaction and the rate constant?"} options={["First order; $k = 0.0231\\,\\text{s}^{-1}$", "Zero order; $k = -0.0231\\,\\text{s}^{-1}$", "Second order; $k = 0.0231\\,\\text{s}^{-1}$", "First order; $k = 2.31\\,\\text{s}^{-1}$"]} correctAnswer={0} explanation={"A straight line of $\\ln[A]$ vs. time indicates a first-order reaction, since $\\ln[A] = -kt + \\ln[A]_0$ is linear with slope $-k$. Here $k = 0.0231$ s$^{-1}$ and $t_{1/2} = 0.693/0.0231 = 30.0$ s. For second-order, a plot of $1/[A]$ vs. time would be linear. For zero-order, $[A]$ vs. time is linear."} difficulty="medium" />

@@ -470,8 +470,6 @@ Slot 3: the insertion sign from the contraction, the minus from the fundamental 
 
 **1.** The integral of the derivative over the half-space equals the integral of the form over its boundary (Theorem 4.1). **2.** A missing index other than the last: the compactly supported derivative integrates to zero over the whole line. **3.** The insertion sign; the fundamental theorem's minus; the boundary orientation's sign. **4.** Fubini reduces the integral to the last-coordinate antiderivative evaluated at the boundary. **5.** Exactly one: the term whose missing index is the last coordinate.
 
-
-
 The trap is reading the local theorem as a consequence of the global one: the local half-space computation IS the proof -- the global theorem is its assembly, not its source.
 
 </div>
@@ -564,8 +562,6 @@ Slot 5: the half-space convention DEFINES the boundary orientation -- the assemb
 
 **1.** The integral of the derivative over M equals the integral of the form over the boundary (Theorem 5.1). **2.** The form is the sum of the cut-off pieces; apply the local statement to each and sum. **3.** Their supports miss the boundary hyperplane, so the trace vanishes. **4.** A compact oriented manifold without boundary has zero integral of every exact top form. **5.** The local statement uses the half-space convention; Section 2 defines the boundary orientation as its transport, so the signs agree.
 
-
-
 The trap is assembling the global proof before checking the sign conventions locally: one flipped boundary orientation makes every interior contribution sum to the NEGATIVE -- conventions are load-bearing.
 
 </div>
@@ -640,8 +636,6 @@ Slot 4: the flux of the curl through the surface equals the circulation around t
 <div class="wn-spoiler-body">
 
 **1.** The fundamental theorem of calculus: Stokes on $[a, b]$ integrates a 1-form over an interval. **2.** $(Q_x - P_y)\,dx \wedge dy$: the difference of the partials, times the area form. **3.** $(\nabla \cdot F)\,dV$: the divergence, times the volume form. **4.** The surface integral of the curl against the circulation of the boundary. **5.** Corollary 5.2.
-
-
 
 The trap is reciting the classical theorems as separate facts: each is the generalised Stokes theorem on a specific manifold-and-form pair -- the general theorem is the content, the classics are instances.
 

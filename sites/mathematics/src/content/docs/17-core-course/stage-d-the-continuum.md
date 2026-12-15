@@ -439,8 +439,6 @@ Slot 7: $1/3 = 0.333\ldots$ REPEATS, and repeating means rational -- consistency
 7. It illustrates the theorem: $1/3$ is rational and its expansion repeats with period $1$ (the remainders of $10^k$ upon division by $3$ are all $1$).
 8. $0.5000\ldots$; the twin is $0.4999\ldots$, the recurring-$9$ form of the same real, which the canonical-expansion choice excludes.
 
-
-
 The trap is treating $0.999\ldots$ as approaching 1: the decimal notation names a least upper bound -- $0.999\ldots$ IS 1, by completeness, not by a limit process that never arrives.
 
 </div>
@@ -571,8 +569,6 @@ Slot 7: the manufactured number avoids every rational on the list -- digits in $
 7. Outside the rationals: the manufactured number's digits are $5$s and $6$s and need not repeat, so the argument exhibits an irrational the rational-only list never mentioned, with no contradiction.
 8. Yes: each terminating decimal is a fraction $m/10^k$; the pairs $(m, k)$ of counting numbers inject into $\mathbb{N}$ (Stage B's pairing bookkeeping), so the terminating decimals inject into a countable set and are countable.
 
-
-
 The trap is diagonalising against the rationals directly: Cantor's construction needs the LIST to enumerate candidates whose decimal expansions are unique -- diagonalise against the reals, not the fractions.
 
 </div>
@@ -673,8 +669,6 @@ Slot 6: append one point after all of $\mathbb{N}$ -- the order type $\omega + 1
 6. Take $\mathbb{N}$ in its usual order and append one new point after all of them: every subset still has a least member, but the order type is past $\omega$ (the world calls it $\omega + 1$).
 7. The appended point: its smaller members are all the counting numbers, and it has no immediate predecessor, since no counting number is last.
 8. The whole set is a nonempty subset of itself with no least element (the reversed order runs $\ldots, 3, 2, 1, 0$ with no end).
-
-
 
 The trap is assuming every infinite well-order looks like $\omega$: appending a point gives a genuinely new order type -- the ordinals climb far beyond the counting numbers.
 
@@ -818,8 +812,6 @@ Slot 7: if Zorn delivered a maximal CHAIN rather than a maximal element, nothing
 6. Shoes: choice-free, because "pick the left one" is a defining rule. Socks: choice is needed, because an arbitrary family of indistinguishable pairs offers no rule, so the existence of a simultaneous selection must be asserted.
 7. Nothing would force the element to cover $X$: a chain-bounded element can still miss members of $X$, and the append-one-point contradiction (the engine of maximality) would have nothing to contradict.
 8. Choice implies Zorn used transfinite recursion: the climb appends choice-selected strict upper bounds at successor positions and chain-upper-bounds at limit positions, until it outruns the set.
-
-
 
 The trap is quoting Zorn's lemma as if the chain's union were automatically a member of the chain: maximality of the CHAIN is not maximality of an ELEMENT -- the hypothesis does that work.
 

@@ -378,8 +378,6 @@ $\land$ distributing over $\lor$, row-checked in Section 1. **8.**
 Russell's $R$: neither $R \in R$ nor $R \notin R$, violating the
 classical-logic axiom; bounded comprehension is the repair, the move Ernst Zermelo formalised in 1908 when he axiomatised set theory to cage exactly this monster.
 
-
-
 The trap is chasing elements without citing the licensed steps: every set-builder identity in Stage A is proved by ELEMENT CHASE with the connective table cited at each move -- that citation is the proof.
 
 </div>
@@ -572,8 +570,6 @@ symmetric argument gives the reverse inclusion. **7.** The disjoint
 cover the classes realize. **8.** Every class is nonempty: everyone
 lands in some group (the covering half of the correspondence).
 
-
-
 The trap is proving antisymmetry by obvious: without extensionality -- two sets equal when they contain the same elements -- subset in both directions means nothing.
 
 </div>
@@ -698,8 +694,6 @@ unhit subset is ${a}$. **7.** $g(f(x)) = g(f(x'))$ gives $f(x) =
 f(x')$, then $x = x'$. **8.** Two functions with the same values on
 every input are the same set of pairs.
 
-
-
 The trap is hunting the missing subset in the image: it is not missing by accident -- the diagonal construction is a PROOF that no map $\mathcal{P}(S) \to S$ can be surjective.
 
 </div>
@@ -810,8 +804,6 @@ Independent arguments per case -- each case's proof stands alone, so exhausting 
 **5.** Given $y_0$ serving all $x$, each $x$ witnesses with $y_0$:
 valid. The false proof ran the invalid converse. **6.** $R = \{(a, a), (b, b), (a, b)\}$: $y := b$ serves every $x$, and every $x$ has SOME $y$.both. **7.** $m(x) :=$ the mother of $x$ -- the witness the $\forall x\ \exists y$ direction requires. **8.** On one element both claims hold, so no
 counterexample exists.
-
-
 
 The trap is verifying both quantified claims on the same relation and calling them equivalent: $\exists y\ \forall x$ is far STRONGER than $\forall x\ \exists y$ -- the mothers example shows one can hold while the other fails.
 

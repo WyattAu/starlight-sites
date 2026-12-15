@@ -231,7 +231,6 @@ products of matching inputs.
 </div>
 </details>
 
-
 The trap is assuming the naive reading suffices. The wrong path is plugging into the theorem without checking its hypotheses: the trap is that the theorem's conditions are the physics.
 :::
 **Ponder (invent the derivative of forms).** On functions, the derivative $df$ is Stage J's differential. Attempt to invent $d$ on 1-forms: what should $d(f \, dx)$ be, if the rule "differentiate the coefficient, wedge with the differential" and the product rule $d(fg) = f \, dg + g \, df$ are your only guides?
@@ -488,8 +487,6 @@ Slot 4: both routes to $d$ (charts versus abstract) agree on functions and respe
 <div class="wn-spoiler-body">
 
 **1.** The pulled-back coefficient times the wedge of the pulled-back differentials. **2.** $d^2 = 0$ on functions (Theorem 2.2) -- the identity the pullback proof leans on. **3.** The chain rule (Theorem 3.1's first sum) -- it rewrites the pulled-back partials. **4.** The chart-wise d satisfies the compatibility condition because d commutes with transitions (Theorem 3.2). **5.** (g composed with f) times the pullback of omega.
-
-
 
 The trap is defining $d$ on manifolds chart by chart without proving coordinate-independence: the theorem says the chart computations glue -- without it, $d$ is not well-defined at all.
 

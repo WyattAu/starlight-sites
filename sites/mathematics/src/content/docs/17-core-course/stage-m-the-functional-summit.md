@@ -361,8 +361,6 @@ subsequence convergence making the integral operator compact.
 sphere attained, and the maximiser is the eigenvector.
 **6.** Eigenvalues $2$ and $3$ with the coordinate axes as eigenvectors; not compact: the bounded sequence of unit vectors along the $3$-eigenvector direction has no convergent subsequence (all images have norm $3$ and point in different directions). **7.** The image of the unit vectors is the whole unit ball's worth; H4's spike construction gives a bounded sequence with no convergent subsequence. **8.** If $|\lambda| \geq c > 0$ for infinitely many orthonormal eigenvectors $e_k$, their images $\lambda_k e_k$ would have pairwise distance $\geq c \sqrt{2}$: no convergent subsequence, contradicting compactness.
 
-
-
 The trap is reading the spectral theorem as representation theory: its three claims (spectrum real, eigenvectors orthogonal, resolution of identity) are analytic facts about compact self-adjoint operators -- the algebra is downstream.
 
 </div>
@@ -444,8 +442,6 @@ away from $0$ and the corner contributes nothing once tests
 vanish at the boundary.
 **6.** If $x_k \rightharpoonup x$ and $\rightharpoonup y$, every functional $\ell$ has $\ell(x) = \lim \ell(x_k) = \ell(y)$; the functionals separate points (Hahn-Banach), so $x = y$. **7.** $\langle DT, \varphi \rangle = -\int \mathbf{1}_{[1/2, \infty)} \varphi' = \varphi(1/2)$ by the fundamental theorem of calculus with the boundary split: the derivative is the delta mass at the jump. **8.** The derivative definition $\langle DT, \varphi \rangle = -\langle T, \varphi' \rangle$ applies to any functional on test functions, and $\varphi'$ is again a test function: differentiating never leaves the class, so the chain can continue forever.
 
-
-
 The trap is differentiating a kink pointwise: the classical derivative fails AT the corner, while the distributional derivative sees a delta mass -- distributions exist precisely because classical differentiation is too narrow.
 
 </div>
@@ -514,8 +510,6 @@ exist in the weak class for data where classical solutions do not
 exist at all, and regularity theory (Section 6) then improves
 them.
 **6.** All distributional derivatives of a constant vanish, and the constant is in $L^2$ on bounded domains: every $\|D^j\|$ term beyond order $0$ is zero. **7.** $\|f\|^2 = \int_0^1 t^2 = 1/3$ and $\|f'\|^2 = \int_0^1 1 = 1$, so $\|f\|_{H^1}^2 = 4/3$. **8.** The space $H^1_0$ is the closure of smooth functions vanishing at the endpoints, so its members inherit the boundary values in the trace sense: the solution space carries the conditions.
-
-
 
 The trap is demanding classical derivatives from weak solutions: the weak formulation only asks for square-integrable first derivatives -- corners are fine, and elliptic regularity is what upgrades them when the data allow.
 
@@ -608,11 +602,7 @@ theory is the template: every uniformly elliptic operator repeats
 the same projection-plus-regularity architecture.
 **6.** $\Delta f = 2 + 2 = 4$: not harmonic; it is the model of a Poisson source. **7.** If $\lambda$ is not a Dirichlet eigenvalue, unique solvability for every $f$; if $\lambda$ equals one, solvability exactly for $f$ orthogonal to that eigenspace: the alternative is the spectral bookkeeping. **8.** The bootstrap derives smoothness from the equation: weak solutions satisfy the differentiated equations, and each differentiation round promotes the solution a stage, using the data's smoothness as fuel.
 
-
-
 The trap is expecting a unique solution without checking the kernel: constants sit in the kernel of $-\Delta$ under Neumann conditions -- the Fredholm alternative is what tells you when to expect solvability.
-
-
 
 The trap is expecting a unique solution without checking the kernel: constants sit in the kernel of $-\Delta$ under Neumann conditions -- the Fredholm alternative is what tells you when to expect solvability.
 
@@ -695,8 +685,6 @@ common domain plus the domains of $D$ and $D^*$ coinciding.
 self-adjoint; quantum time evolution. **5.** The exponential:
 Stage G's power series promoted to operators on the domain.
 **6.** Exactly the absolutely continuous functions with derivative in $L^2$: the domain is a proper dense subspace, not all of $L^2$. **7.** Symmetry asks $\langle Dx, y \rangle = \langle x, Dy \rangle$ where both sides are defined; self-adjointness additionally demands the domains of $D$ and $D^*$ coincide: the operator cannot be extended further. **8.** The generator is $d/dt$ with its natural domain: $U_s = e^{isD}$, and Stone's theorem certifies $D$ self-adjoint because the shifts are unitary for every real $s$.
-
-
 
 The trap is treating $d/dt$ as defined everywhere: its domain is the absolutely continuous functions with $L^2$ derivative -- changing the domain changes the operator, even when the formula is identical.
 

@@ -566,8 +566,6 @@ Slot 3: Euclid's lemma consumes Bézout -- if $p | ab$, then $p | a$ or $p | b$ 
 **7.** Only $1$ or the prime itself: any common factor of $p$ and $a$ is trapped between them, and $p$ admits no proper divisors.ly divisors are $1$ and $p$.
 **8.** It does not: uniqueness means same primes with same multiplicities, in any order. Both factorisations carry two $2$s, one $3$, one $5$.
 
-
-
 The trap is quoting Bezout as if the coefficients were unique: only the gcd is unique -- the Bezout coefficients form an entire arithmetic-progression family, and uniqueness is a property of the PAIR up to units.
 
 </div>
@@ -674,8 +672,6 @@ has cancellation but its order wraps into a cycle. Stage L's algebra
 stage is precisely the study of systems by their laws rather than their
 contents, and these two are the first pair of contrasting specimens.
 
-
-
 The trap is reading Fermat's theorem as a statement about exponents: the theorem constrains $a^{p-1}$ modulo $p$ -- the exponent arithmetic and the prime condition are both load-bearing.
 
 </div>
@@ -710,8 +706,6 @@ The trap is reading Fermat's theorem as a statement about exponents: the theorem
 **6.** $2^{6} = 64 = 9 \times 7 + 1$, so $2^{6} \equiv 1 = 2^{7 \ominus 1}$: exactly Fermat's claim when $p \nmid a$.
 **7.** Bezout on $(7, 3)$: $7 = 2 \times 3 + 1$, so $3 \times (-2) + 7 \times 1 = 1$; reduce mod $7$: $[3] \times [-2] = [1]$, and $[-2] = [5]$, so $[3]^{-1} = [5]$ (check: $3 \times 5 = 15 = 2 \times 7 + 1$).
 **8.** Units: $[1]$ and $[5]$ ($5 \times 5 = 25 = 4 \times 6 + 1$). Nonzero non-units: $[2], [3], [4]$, since $[2] \times [3] = [0]$ and $[4] \times [3] = [0]$: the zero-divisors pair up exactly as the factor pairs of $6$.
-
-
 
 The trap is applying Fermat's theorem to composite moduli: $a^{p-1} \equiv 1 \bmod p$ needs p PRIME -- $\mathbb{Z}/6$'s units fail the pattern, which is where Euler's theorem generalises it.
 

@@ -319,8 +319,6 @@ x$ and is $(x - 0)$ or $(x - 1)$ (scalar cases) or the full $x^2 -
 x = x(x-1)$ (genuine projection).
 **6.** Entry $j$ of the product's diagonal is $\prod_i (\lambda_j - \lambda_i)$, and the factor with $i = j$ is $\lambda_j - \lambda_j = 0$. **7.** $x^2 + 1$: it kills $R$, and no linear polynomial does, since $R$ is not a scalar operator. **8.** $m_T(x) = x - \lambda$ and $m_T(T) = 0$ read directly as $T = \lambda I$.
 
-
-
 The trap is conflating the minimal polynomial with the characteristic one: the minimal polynomial is the generator of ALL annihilating polynomials -- it divides the characteristic polynomial, never the reverse.
 
 </div>
@@ -450,8 +448,6 @@ makes each chain terminate; a merely triangular operator has no
 such forcing.
 **6.** $w_k$ counts blocks of size at least $k$; every block counted at height $k + 1$ was already counted at height $k$, so $w_{k+1} \leq w_k$. **7.** $\beta = (0, 2, 3, 3)$: jumps $(2, 1, 0)$, so blocks of size exactly $2$ number $2 - 1 = 1$ and of size exactly $1$ number $1 - 0 = 1$: multiset $(2, 1)$. **8.** The $\beta_k$ are dimensions of intrinsically defined subspaces (kernels of powers of the operator), unchanged by any change of basis; similar operators therefore have identical ladders and identical counts.
 
-
-
 The trap is reconstructing the ladder from dimensions alone: the jumps come from $\dim \ker T^k$ DIFFERENCES, and two different block multisets can share the same total dimension.
 
 </div>
@@ -555,8 +551,6 @@ delivers enough eigenvalues for triangularisation and for the
 generalised eigenspaces to cover $V$.
 **6.** Blocks $J_1(2) \oplus J_1(2) \oplus J_1(2) \oplus J_1(-1)$: the diagonal matrix $\mathrm{diag}(2, 2, 2, -1)$. **7.** Similar operators have equal ladders, hence equal multisets; conversely, equal multisets identify the block decompositions block by block and exhibit the conjugating basis change. **8.** The fundamental theorem of algebra: without splitting, the generalised eigenspaces need not cover $V$.
 
-
-
 The trap is reading the Jordan form off the characteristic polynomial alone: the multiplicities give the TOTAL sizes per eigenvalue, and the block SPLITTING needs the minimal polynomial's exponents.
 
 </div>
@@ -653,8 +647,6 @@ rules out orderings where a later factor fails to divide an earlier
 one (the list is unique only up to this canonical arrangement).
 **5.** Stage K, where polynomial rings and their modules are built.
 **6.** $C(x - a) = (a)$, the companion of a degree-one polynomial is the scalar itself; its characteristic polynomial is $x - a$. **7.** The single companion block $C(x^3)$: the invariant factor list is just $x^3$, and the block is the shift of Section 1. **8.** $C(x^2 + 1)$; over $\mathbb{C}$ the same operator splits into $J_1(i) \oplus J_1(-i)$: the rational block is the complex pair packaged.
-
-
 
 The trap is expecting the rational canonical form to become the Jordan form over $\mathbb{R}$: without the eigenvalues, the companion blocks for irreducible quadratics are the canonical witnesses -- and that is the form's power.
 

@@ -357,8 +357,6 @@ The trap is reading the closure as the set of limit points alone: the closure co
 
 The trap is reading the closure as the set of limit points alone: the closure contains $A$ ITSELF too -- $\overline{A} = A \cup A'$, the union of the set with its limit points.
 
-
-
 :::
 ## 4. Subspaces and Products
 
@@ -440,8 +438,6 @@ The trap is putting box topologies on infinite products: the box topology is str
 
 The trap is putting box topologies on infinite products: the box topology is strictly finer than the product topology, and every decent theorem (compactness of products) dies in the box version.
 
-
-
 :::
 ## 5. Hausdorff Spaces
 
@@ -494,8 +490,6 @@ The trap is treating the indiscrete space as pathological trivia: with no disjoi
 </details>
 
 The trap is treating the indiscrete space as pathological trivia: with no disjoint opens, sequences converge to EVERY point at once -- Hausdorff is exactly the axiom that makes limits unique.
-
-
 
 :::
 ## 6. Connectedness
@@ -613,8 +607,6 @@ The trap is assuming connectedness is inherited by dense subsets: $\mathbb{Q}$ s
 </details>
 
 The trap is assuming connectedness is inherited by dense subsets: $\mathbb{Q}$ sits densely in $\mathbb{R}$ yet is totally disconnected -- connectedness lives in the completeness $\mathbb{Q}$ lacks.
-
-
 
 :::
 ## 7. Compactness
@@ -755,8 +747,6 @@ The trap is reading compactness as boundedness or closedness alone: it is an EVE
 </details>
 
 The trap is reading compactness as boundedness or closedness alone: it is an EVERY-OPEN-COVER statement -- half-open intervals are bounded and closed on one side, yet fail the finite-subcover test.
-
-
 
 :::
 ## 8. Problems

@@ -388,8 +388,6 @@ after substitution). **4.** $2\pi i (\frac{e^i}{2i} -
 $\int_{-\infty}^{\infty} \frac{\cos x}{1 + x^2} dx = \pi/e$.
 **6.** $\frac{1}{2i}$ at $i$ (evaluate the other factor there) and $\frac{1}{-2i}$ at $-i$: each is the partner factor at the pole. **7.** $e^z$ is entire and closed loops contract in $\mathbb{C}$: Cauchy's theorem applies directly. **8.** $z$, $e^z$, $\sin z$: entire and non-constant but unbounded; Liouville forbids bounded non-constants, not growth.
 
-
-
 The trap is summing residues without locating the poles: only poles INSIDE the contour contribute -- $|z| = 2$ encloses $\pm i$, and each contributes its own residue.
 
 </div>
@@ -494,8 +492,6 @@ polynomial has a root in the field. **5.** E3's FTA declaration,
 Stage F's spent instances (triangularisation, Jordan), and Stage
 I8's characteristic-function payee: all paid here.
 **6.** $z^3 - 1 = (z - 1)(z - e^{2\pi i/3})(z - e^{4\pi i/3})$: the three cube roots of unity. **7.** Real polynomials factor into linear and irreducible quadratic factors; $x^2 + 1 = (x - i)(x + i)$ over $\mathbb{C}$, irreducible over $\mathbb{R}$. **8.** Degree zero (constant polynomials need no splitting): the induction descends to it after $n$ divisions.
-
-
 
 The trap is proving the minimum of $|p|$ is zero from boundedness alone: boundedness gives a MINIMISER, and Liouville turns a nonzero minimum into a contradiction -- the two steps are separate.
 
