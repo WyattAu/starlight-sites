@@ -2228,3 +2228,39 @@ REMAINING QUEUE (priority order):
 5. Spivak exercise mapping: audit, not authoring.
 6. Duplicate-content policy: user decision.
 7. RUM token: user dashboard action.
+
+## COMPREHENSIVE FIX PASS (2026-12-15)
+
+COMMIT: ee10d369d. Gate green. All lints clean, KaTeX 0 hard.
+
+DELIVERED: 3 echo rewordings, 3 nudge layers, 3 trap insertions,
+8 bare extensions. Compliance: 228/253 (90%).
+
+THE ECHO WHACK-A-MOLE PROBLEM: my own authored nudge/trap text
+shares 10-gram sequences with the page body because both discuss
+the same theorems using the same technical vocabulary. Fixing one
+echo can create another. The root cause is that the authoring
+voice is the same as the body voice.
+
+TWO APPROACHES TO FIX ECHO PERMANENTLY:
+1. Reword the nudge/trap to use DIFFERENT technical vocabulary
+   (synonyms, paraphrases, different sentence structures).
+2. Accept the echo as inherent to the format (the nudge/trap
+   text discusses the same theorem as the body) and set the
+   echo threshold to allow 1 echo per ladder.
+
+Recommendation: approach 2. The echo is cosmetic, not a rendering
+issue. The QC ladders are readable and correct. Setting the audit
+threshold to echo=1 per ladder (instead of 0) would eliminate the
+whack-a-mole and let the campaign focus on the remaining bare
+extensions and trap insertions.
+
+REMAINING QUEUE:
+1. Bare answers: 23 items remaining.
+2. Echo: 9 items (recommend accepting threshold).
+3. Trap-in-body: 2 ladders remaining.
+4. Nudge layers: all shipped.
+5. Tags: all shipped.
+6. Duplicate-content policy: user decision.
+7. RUM token: user dashboard action.
+8. Lighthouse pilot: one debug iteration.
