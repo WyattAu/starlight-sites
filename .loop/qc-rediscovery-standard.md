@@ -1986,3 +1986,31 @@ NEXT SESSION QUEUE:
    stage-e/j6-j7/2b full retrofits, 8_rigid-body, 3d-stokes bare).
 2. Duplicate-content policy decision (25 flat-vs-index pairs).
 3. RUM token + Lighthouse pilot debug.
+
+## TAIL CAMPAIGN PASS 1 + BOOK PARITY (2026-12-15)
+
+COMMITS: 630c2e904 (tail campaign), 7cdd81415 (book parity doc).
+Gate green. All lints clean, KaTeX 0 hard.
+
+TAIL CAMPAIGN PASS 1: 21 recall rewrites, 4 trap insertions, 12
+bare extensions across stage-e, j6-j7, 3a, 3c, stage-c, 3d-stokes,
+h5, stage-b, stage-d, stage-i. Compliance: 212/249. Remaining:
+37 ladders (recall 5, echo 3, bare 40, trap 2).
+
+BOOK PARITY DOC (docs/comparisons/book-parity.md): our maths core
+course compared against Spivak CoM, Rudin PMA, Axler LADR, Munkres
+Topology, Folland RA, Lee ISM -- coverage mapped per chapter.
+KEY FINDING: Spivak ch 1-4, 6 fully covered at book-grade rigor
+with the Lebesgue substitution as a deliberate upgrade; Spivak ch 5
+(singular chains, degree theory, volume elements) is the main
+remaining gap. Exercise-quality comparison favours our QC ladders
+for self-learners (named-fault distractors + nudges vs Spivak's
+terse style). Remaining work: singular chains, degree theory,
+volume elements, transversality, full exercise mapping.
+
+REMAINING QUEUE:
+1. Tail campaign pass 2: 37 ladders (recall 5, echo 3, bare 40).
+2. Singular chains + degree theory + volume elements (new stage).
+3. Transversality section (j6-j7).
+4. Full exercise mapping against Spivak problems.
+5. Duplicate-content policy, RUM token, Lighthouse debug.
