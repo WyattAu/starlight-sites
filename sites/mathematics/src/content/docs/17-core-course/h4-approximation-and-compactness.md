@@ -187,6 +187,8 @@ Slot 3: equicontinuity upgrades pointwise agreement on the dense set to uniform 
 
 Slot 7: Bolzano-Weierstrass on $[0, 1]$ extracts the convergent subsequence of VALUES at each rational -- compactness of the interval is what makes the extraction possible.
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+
 </div>
 </details>
 
@@ -210,8 +212,6 @@ equicontinuity clause is load-bearing.
 
 </div>
 </details>
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Bernstein Polynomials: Weierstrass by Construction

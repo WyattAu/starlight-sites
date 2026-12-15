@@ -203,6 +203,8 @@ Slot 5: $d \circ d = 0$ makes every boundary a cycle -- homology counts cycles t
 
 Slot 8: $\mathbb{Z}/n$ as a $\mathbb{Z}$-module -- Tor detects exactly the torsion that free resolutions measure.
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+
 </div>
 </details>
 
@@ -223,8 +225,6 @@ kernels, and the quotient has no meaning.
 
 </div>
 </details>
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Homology: Simplicial and Singular

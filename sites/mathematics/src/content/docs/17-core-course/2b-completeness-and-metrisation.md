@@ -282,6 +282,8 @@ Slot 7: Cantor's theorem needs *nested* sets whose diameters vanish,
 not merely disjoint sets that approach; ask which configuration the
 theorem speaks to.
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+
 </div>
 </details>
 
@@ -336,8 +338,6 @@ the frozen coordinate contributes zero.
 
 </div>
 </details>
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Nowhere Dense Sets and the Baire Category Theorem

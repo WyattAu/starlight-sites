@@ -313,6 +313,8 @@ Slot 2: $V \to V^{**}$ needs no basis -- the evaluation map is defined for every
 
 Slot 3: precompose functionals with $T$ -- the map on duals runs the original map backwards.
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+
 </div>
 </details>
 
@@ -324,8 +326,6 @@ Slot 3: precompose functionals with $T$ -- the map on duals runs the original ma
 
 </div>
 </details>
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 ## 3. Quotient Spaces
 

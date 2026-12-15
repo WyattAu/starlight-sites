@@ -167,6 +167,8 @@ about.
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
 
+The trap is treating friction as always opposing motion: STATIC friction opposes the TENDENCY to move -- its direction is whatever prevents sliding, not necessarily opposite to the velocity.
+
 </div>
 </details>
 

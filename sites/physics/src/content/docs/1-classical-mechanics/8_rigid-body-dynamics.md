@@ -354,6 +354,8 @@ The parallel axis theorem for the inertia tensor is $I_{jk}' = I_{jk}^{(\mathrm{
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
 
+The trap is reading Euler's equations as describing the body's orientation: they describe the ANGULAR VELOCITY in the body frame -- the orientation is the integral of the velocity, not the equations' output.
+
 </div>
 </details>
 

@@ -332,6 +332,8 @@ built to prevent.
 **7.** $[(1 \times 3 + 1 \times 2, 2 \times 3)] = [(5, 6)]$; between $[(5, 6)]$ and $[(1, 1)]$ lies $[(11, 12)]$.
 **8.** $(0, 0) \sim (p, q)$ for every legal pair, since $0 \times q = p \times 0$ always: every class would collapse into one, and $\mathbb{Q}$ would be a single object instead of a number system.
 
+The trap is assuming that adjoining $\sqrt{2}$ to the rationals merely adds one number: it adds every polynomial expression in $\sqrt{2}$ -- the algebraic structure is the extension, not a single element.
+
 </div>
 </details>
 

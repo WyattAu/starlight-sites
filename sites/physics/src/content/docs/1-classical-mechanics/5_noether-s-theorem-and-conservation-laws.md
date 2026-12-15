@@ -354,6 +354,8 @@ the symplectic structure page.
 
 See the chapter's content for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
 
+The trap is treating Noether's theorem as a physics-only result: it is a statement about GROUP ACTIONS on Lagrangian systems -- the same theorem applies to any variational problem with a symmetry group.
+
 </div>
 </details>
 

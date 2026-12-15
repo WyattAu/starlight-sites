@@ -180,6 +180,8 @@ neither story is more real. This is the shape of every relativity
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
 
+The trap is reading time dilation as a clock malfunction: the dilation is a property of SPACETIME itself -- two observers disagree about elapsed time because they disagree about simultaneity, not because one clock runs slow.
+
 </div>
 </details>
 

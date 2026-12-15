@@ -195,6 +195,8 @@ Slot 2: the pivot is the cancellation lemma -- $g \circ f = g' \circ f$ forces $
 
 Slot 5: a split epi comes with a section -- $f \circ g = \mathrm{id}$ makes $f$ surjective ON THE NOSE.
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+
 </div>
 </details>
 
@@ -206,8 +208,6 @@ Slot 5: a split epi comes with a section -- $f \circ g = \mathrm{id}$ makes $f$ 
 
 </div>
 </details>
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 **Ponder (invent the universal property).** Many constructions are "the right one" without any formula singling them out. Attempt the pattern: what must a claim like "the product of $X$ and $Y$" promise so that *any other* candidate is automatically the same thing as yours?
 

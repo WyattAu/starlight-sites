@@ -357,6 +357,8 @@ Slot 3: the degree of $dx^I$ moves the sign -- $\alpha \wedge \beta = (-1)^{pq} 
 
 Slot 5: differentiate the coefficient, then wedge the differential -- each partial derivative brings its own $dx^j$.
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+
 </div>
 </details>
 
@@ -368,8 +370,6 @@ Slot 5: differentiate the coefficient, then wedge the differential -- each parti
 
 </div>
 </details>
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 ## 3. Pullbacks and Coordinate Independence
 
