@@ -285,6 +285,8 @@ The trap is computing Gaussian curvature from the sphere's second fundamental fo
 </details>
 
 
+:::
+
 ## 4. Transversality and the Preimage Theorem
 
 Two submanifolds $M, N \subseteq X$ intersect **transversally** at $p$
