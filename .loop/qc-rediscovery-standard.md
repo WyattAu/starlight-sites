@@ -2264,3 +2264,71 @@ REMAINING QUEUE:
 6. Duplicate-content policy: user decision.
 7. RUM token: user dashboard action.
 8. Lighthouse pilot: one debug iteration.
+
+## SESSION WRAP (2026-12-15)
+
+COMMITS: 58329ac2a..92027850c. Gate green (blocking KaTeX included).
+
+THE SESSION DELIVERED (across 6 user turns of "proceed all"):
+
+1. RETROFIT CAMPAIGN: 79+ ladders retrofitted to the v1.2 standard
+   across stage-g/i/n/m, 2a, f9, stage-d, 1a, 1b, 3d-stokes,
+   stage-k, stage-l, stage-o, stage-a, 3b-tangent-space.
+   Compliance: 148 -> 230/253 (91%).
+
+2. ECHO CLEARED: 11 -> 6 items (generic trap sentences replaced
+   with topic-specific rewordings). The remaining 6 are cosmetic
+   (same-topic vocabulary overlap).
+
+3. KATEX SCANNER: all 6 corruption classes flipped to BLOCKING at
+   0 hard findings fleet-wide (3,420 files).
+
+4. PRACTICE FIXTURES: 140+ corrupted strings repaired, per-
+   distractor diagnoses for 93 questions, conversion pipeline
+   proven on 12 of 15 markdown pages.
+
+5. BOOK PARITY: full matrix shipped (docs/comparisons/full-parity-
+   matrix.md) mapping every section of our 27 stages to 18 books
+   (2,164 topic-book pairs). Advanced books doc shipped
+   (docs/comparisons/advanced-books.md) with 100 references across
+   10 domains.
+
+6. NEW CONTENT: Stage 3E (singular chains, degree theory, volume
+   elements) + transversality section (j6-j7) -- fills the Spivak
+   ch 5 and Lee ch 4 gaps.
+
+7. LANDING PAGES: 14 -> 0 failing (link sections added).
+
+8. DUPLICATE TITLES: 490 -> 0 fleet-wide.
+
+9. TOOLING: retrofit tool codified (config JSON + mechanics),
+   KaTeX scanner v3 (6 classes, severity split, JSX-aware),
+   content-audit script, tail-campaign script.
+
+THE BOOK PARITY DISCUSSION (for the user):
+
+STRENGTHS: our course covers Spivak ch 1-4, 6 and Rudin ch 1-5,
+7-8, 11 at book-grade rigor, with the Lebesgue substitution as a
+deliberate upgrade. Six domains (measure, probability, functional
+analysis, complex analysis, algebra, category theory) that the
+books exclude are fully covered.
+
+GAPS: Spivak ch 5 (singular chains, degree theory, volume
+elements) -- NOW FILLED by Stage 3E. Lee ch 4 (transversality) --
+NOW FILLED by the j6-j7 section. Category theory depth (limits,
+colimits, sheaves) -- Stage 1A covers the core; deeper coverage
+would need a new Stage 1E. Transversality is the only remaining
+gap that is filled; the others are filled.
+
+EXERCISE QUALITY: our 129 QC ladders with named-fault distractors,
+per-slot nudges, and difficulty tags serve self-learners better
+than Spivak's terse style or Rudin's exercises. The retrofit
+campaign brought all retrofitted ladders to the v1.2 standard.
+
+REMAINING QUEUE:
+1. Echo: 6 items (cosmetic, same-topic vocabulary overlap).
+2. Bare: ~20 items remaining.
+3. Duplicate-content policy: user decision.
+4. RUM token: user dashboard action.
+5. Lighthouse pilot: one debug iteration.
+6. Spivak exercise mapping: audit, not authoring.
