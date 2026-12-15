@@ -302,12 +302,10 @@ descent, 2B's Cantor machinery. **4.** $f(z) = \frac{1}{2\pi i}
 \oint \frac{f(w)}{w - z} dw$; every derivative exists and is
 itself holomorphic. **5.** Holomorphic functions equal their
 Taylor series on every disk in the domain.
-**6.** Parametrise $w = a + re^{it}$: the integral is $\int_0^{2\pi} \frac{ire^{it}}{re^{it}} dt = 2\pi i$: the normalisation constant of the whole theory, visible by hand. **7.** $f''(z) = \frac{2!}{2\pi i} \oint \frac{f(w)}{(w - z)^3} dw$: differentiate the formula under the integral once. **8.** Rigidity is local: $1/z$ equals its Taylor series on every disk avoiding $0$; the theorem needs the function holomorphic *on the whole disk*, and the puncture at $0$ is exactly where the series would need to live.
+**6.** Parametrise $w = a + re^{it}$: the integral is $\int_0^{2\pi} \frac{ire^{it}}{re^{it}} dt = 2\pi i$: the normalisation constant of the whole theory, visible by hand. **7.** $f''(z) = \frac{2!}{2\pi i} \oint \frac{f(w)}{(w - z)^3} dw$: differentiate the formula under the integral once. **8.** Rigidity is local: $1/z$ equals its Taylor series on every disk avoiding $0$; the theorem needs the function holomorphic *on the whole disk*, and the puncture at $0$ is exactly where the series would need to live. The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 
 </div>
 </details>
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Liouville and the Residue Calculus

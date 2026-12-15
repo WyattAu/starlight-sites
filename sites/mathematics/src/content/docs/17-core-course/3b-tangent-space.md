@@ -363,9 +363,27 @@ coordinate descriptions in different charts.
 4. (H) How do basis derivations transform between two charts?
 5. (M) Compute the dimension of the tangent space, and say why.
 
-*Answers:* **1.** The derivations of the germ algebra at p. **2.** X maps to the list of X applied to the coordinate germs, an isomorphism onto R^n. **3.** A germ f maps to the i-th partial of f composed with phi inverse, at phi(p). **4.** By the Jacobian matrix of the transition map (Theorem 2.2). **5.** n: the transport is a linear isomorphism.
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 4)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: Theorem 2.1 transports derivations between charts -- the coordinate vector fields transform by the Jacobian.
+
+Slot 4: the chain rule in coordinates -- the Jacobians of the transition maps conjugate the coordinate derivations.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The derivations of the germ algebra at p. **2.** X maps to the list of X applied to the coordinate germs, an isomorphism onto R^n. **3.** A germ f maps to the i-th partial of f composed with phi inverse, at phi(p). **4.** By the Jacobian matrix of the transition map (Theorem 2.2). **5.** n: the transport is a linear isomorphism.
 
 The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+
+</div>
+</details>is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 ## 3. The Differential
 
@@ -460,9 +478,27 @@ one, chart by chart. $\blacksquare$
 4. (H) State the chain rule on manifolds.
 5. (M) Characterise the velocity of a curve $\gamma$ at $t$.
 
-*Answers:* **1.** Applied to a germ g at the target, it evaluates X on the germ of g composed with f. **2.** Representatives agreeing near the target compose with f to germs agreeing near p (continuity of f). **3.** The Jacobian matrix of the chart representation (Theorem 3.2). **4.** The differential of the composition is the composition of the differentials (Theorem 3.3). **5.** The differential d gamma_t applied to the standard basis derivation.
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 4)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: if $g$ and $\tilde{g}$ agree near $p$, the difference quotient is unchanged -- representative independence is automatic from germs.
+
+Slot 4: the chain rule on manifolds IS the matrix product -- $D(g \circ f)_p = Dg_{f(p)} \circ Df_p$, checked in charts.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Applied to a germ g at the target, it evaluates X on the germ of g composed with f. **2.** Representatives agreeing near the target compose with f to germs agreeing near p (continuity of f). **3.** The Jacobian matrix of the chart representation (Theorem 3.2). **4.** The differential of the composition is the composition of the differentials (Theorem 3.3). **5.** The differential d gamma_t applied to the standard basis derivation.
 
 The trap is computing the differential without a curve or a derivation: the differential is a LINEAR MAP between tangent spaces -- it eats tangent vectors, not points.
+
+</div>
+</details>is computing the differential without a curve or a derivation: the differential is a LINEAR MAP between tangent spaces -- it eats tangent vectors, not points.
 
 
 

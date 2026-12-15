@@ -305,12 +305,10 @@ Slot 5: balls form a countable base for $\mathbb{R}^n$ -- intersect with the cha
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Hausdorff; second countable; locally Euclidean of dimension $n$. **2.** A base is opens whose unions give all opens; second countable means a countable base. **3.** It is not Hausdorff: the two origins cannot be separated -- every pair of neighbourhoods intersects. **4.** Yes, with the restricted charts (Proposition 2.2) -- intersections of chart images stay chart domains. **5.** Balls with rational centres and rational radii (Proposition 2.1).
+**1.** Hausdorff; second countable; locally Euclidean of dimension $n$. **2.** A base is opens whose unions give all opens; second countable means a countable base. **3.** It is not Hausdorff: the two origins cannot be separated -- every pair of neighbourhoods intersects. **4.** Yes, with the restricted charts (Proposition 2.2) -- intersections of chart images stay chart domains. **5.** Balls with rational centres and rational radii (Proposition 2.1). The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 
 </div>
 </details>
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 **Ponder (attempt the atlas on the sphere).** Attempt to cover the whole sphere with a single chart (one bijection from the sphere to an open piece of the plane). Where does the attempt fail, and what does the failure force?
 
@@ -595,7 +593,7 @@ Slot 5: no trigonometry -- stereographic projection builds the sphere from ratio
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $\psi_N(y) = (2y/(\|y\|^2+1),\ (\|y\|^2-1)/(\|y\|^2+1))$. **2.** $y \mapsto y/\|y\|^2$ on $\mathbb{R}^n \setminus {0}$. **3.** It is a subspace of $\mathbb{R}^{n+1}$ (Proposition 2.1). **4.** Product charts form a smooth atlas (Theorem 4.1); dimension $m + n$. **5.** No trigonometry: only rational functions and algebra.
+**1.** $\psi_N(y) = (2y/(\|y\|^2+1),\ (\|y\|^2-1)/(\|y\|^2+1))$: stereographic inversion from the north pole.. **2.** $y \mapsto y/\|y\|^2$ on $\mathbb{R}^n \setminus \{0\}$: inversion in the unit sphere, the transition map's core.. **3.** It is a subspace of $\mathbb{R}^{n+1}$ (Proposition 2.1) -- subspace topology and ambient charts transfer.). **4.** Product charts form a smooth atlas (Theorem 4.1); dimension $m + n$. **5.** No trigonometry: only rational functions and algebra -- the stereographic charts keep every check algebraic.ra.
 
 
 

@@ -386,7 +386,22 @@ self-adjoint map by the same computation in reverse. $\blacksquare$
 4. (H) Why must an adjoint be unique? (Which norm argument?)
 5. (H) Does "symmetric matrix" depend on the basis?
 
-*Answers:* **1.** The unique linear $T^*$ with $\langle T u, v \rangle =
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: if two adjoints differed, their difference applied to some $v$ would be a nonzero vector orthogonal to EVERY $u$ -- contradiction by the norm's positive-definiteness.
+
+Slot 5: the matrix of $T^*$ is the TRANSPOSE only when the basis is orthonormal -- a non-orthonormal basis mixes the coordinates.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The unique linear $T^*$ with $\langle T u, v \rangle =
 \langle u, T^* v \rangle$ for all $u, v$. **2.** The transpose of $T$'s
 matrix (Theorem 4.1). **3.** $T^* = T$. **4.** If two adjoints differed,
 their difference applied to some $v$ would be a nonzero vector orthogonal
@@ -394,6 +409,9 @@ to every vector, including itself: norm zero, contradiction. **5.** Not in
 arbitrary bases; only in orthonormal ones (Proposition 4.2).
 
 The trap is defining the adjoint by transposing the matrix: transposition is basis-dependent -- the adjoint is DEFINED by the identity $\langle Tx, y \rangle = \langle x, T^*y \rangle$, and the matrix follows in orthonormal bases.
+
+</div>
+</details>is defining the adjoint by transposing the matrix: transposition is basis-dependent -- the adjoint is DEFINED by the identity $\langle Tx, y \rangle = \langle x, T^*y \rangle$, and the matrix follows in orthonormal bases.
 
 
 
@@ -485,7 +503,22 @@ and $A Q = Q D$, so $A = Q D Q^T$. $\blacksquare$
 4. (M) What does the complexification buy in the spectral proof?
 5. (M) Compute the principal axis decomposition of a symmetric matrix, and say what it says geometrically.
 
-*Answers:* **1.** $\lambda \langle v, v \rangle = \langle v, T v
+<details class="wn-spoiler">
+<summary>Nudges (slots 1 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: $\langle Tv, v \rangle = \langle v, Tv \rangle$ by self-adjointness, and realness follows because the left side equals its own conjugate.
+
+Slot 5: the principal axis decomposition is the spectral theorem restated for real symmetric matrices -- the eigenvalues are real and the eigenvectors orthonormal.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\lambda \langle v, v \rangle = \langle v, T v
 \rangle = \bar{\lambda} \langle v, v \rangle$ in the complexification,
 so $\lambda$ equals its conjugate (Lemma 5.1). **2.** $\langle u, w
 \rangle = \overline{\langle w, u \rangle}$. **3.** $\langle T y, x
@@ -496,6 +529,9 @@ algebra) while Lemma 5.1 pulls the eigenvalues back to the reals. **5.** $A
 = Q D Q^T$ with $Q$ orthogonal, $D$ real diagonal (Corollary 5.3).
 
 The trap is quoting the spectral theorem without self-adjointness: an arbitrary operator on a complex space need not have real eigenvalues or orthogonal eigenspaces -- self-adjointness is exactly the hypothesis that buys the orthonormal eigenbasis.
+
+</div>
+</details>is quoting the spectral theorem without self-adjointness: an arbitrary operator on a complex space need not have real eigenvalues or orthogonal eigenspaces -- self-adjointness is exactly the hypothesis that buys the orthonormal eigenbasis.
 
 
 

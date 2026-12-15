@@ -239,12 +239,10 @@ $\sum (B_{t_{j+1}} - B_{t_j})^2$ over refining partitions; it is
 $t$. **5.** For differentiable paths the sum tends to $0$ (each
 increment is $O(h)$, its square $O(h^2)$, the total
 $O(h)$): the nonzero limit is the signature of roughness.
-**6.** Mean zero and variance $t$: normal with variance the elapsed time, by definition. **7.** Independent increments add variances, and variances add like the elapsed time: $B_{t+h} - B_t$ has variance $h$, so the natural magnitude is $\sqrt{h}$. **8.** The increment over $h$ is of size $\sqrt{h}$, so the difference quotient $\Delta B / h$ is of size $1/\sqrt{h}$, which diverges: no derivative survives.
+**6.** Mean zero and variance $t$: normal with variance the elapsed time, by definition. **7.** Independent increments add variances, and variances add like the elapsed time: $B_{t+h} - B_t$ has variance $h$, so the natural magnitude is $\sqrt{h}$. **8.** The increment over $h$ is of size $\sqrt{h}$, so the difference quotient $\Delta B / h$ is of size $1/\sqrt{h}$, which diverges: no derivative survives. The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 
 </div>
 </details>
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. The Itô Calculus
