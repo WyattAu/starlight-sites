@@ -996,21 +996,21 @@ the constraint's tightness.
 
 :::note[Quick check]
 
-1. (E) State the Lagrange multiplier condition for optimising $f$
+1. (E) (E) State the Lagrange multiplier condition for optimising $f$
    subject to $g = c$.
-2. (M) Find the extrema of $f(x, y) = xy$ on the circle
+2. (E) (M) Find the extrema of $f(x, y) = xy$ on the circle
    $x^2 + y^2 = 1$.
-3. (M) Explain why $
+3. (M) (M) Explain why $
 abla f = \lambda 
 abla g$ at a constrained
    extremum, using the implicit function theorem.
-4. (M) Compute the maximum of $f(x, y) = x + 2y$ on the ellipse
+4. (M) (M) Compute the maximum of $f(x, y) = x + 2y$ on the ellipse
    $x^2/4 + y^2 = 1$.
-5. (H) Prove the Lagrange multiplier theorem using the implicit
+5. (M) (H) Prove the Lagrange multiplier theorem using the implicit
    function theorem and the chain rule.
-6. (M) Interpret the multiplier $\lambda$ geometrically.
-7. (H) Extend Lagrange multipliers to two constraints.
-8. (H) Show that the multipliers measure sensitivity: $\lambda =
+6. (M) (M) Interpret the multiplier $\lambda$ geometrically.
+7. (H) (H) Extend Lagrange multipliers to two constraints.
+8. (H) (H) Show that the multipliers measure sensitivity: $\lambda =
    \partial f^*/\partial c$ at the optimum.
 
 <details class="wn-spoiler">
@@ -1097,6 +1097,8 @@ The envelope theorem gives $\partial f^*/\partial c = \lambda$ --
 perturbing the constraint by $dc$ changes the optimum by $\lambda \,
 dc$.
 
+The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+
 </div>
 </details>
 
@@ -1126,19 +1128,19 @@ where $H_f$ is the Hessian matrix of second partials.
 
 :::note[Quick check]
 
-1. (E) Write the second-order Taylor expansion of $f$ near
+1. (E) (E) Write the second-order Taylor expansion of $f$ near
    $\mathbf{a}$.
-2. (E) Compute the Hessian of $f(x, y) = x^2 y$.
-3. (M) Approximate $f(x, y) = e^x \cos y$ near the origin to second
+2. (E) (E) Compute the Hessian of $f(x, y) = x^2 y$.
+3. (M) (M) Approximate $f(x, y) = e^x \cos y$ near the origin to second
    order.
-4. (M) Show that the Hessian is symmetric when $f \in C^2$.
-5. (H) Prove Taylor's theorem in several variables using the
+4. (M) (M) Show that the Hessian is symmetric when $f \in C^2$.
+5. (M) (H) Prove Taylor's theorem in several variables using the
    one-dimensional theorem on $f(\mathbf{a} + t\mathbf{h})$.
-6. (M) Use Taylor expansion to classify the critical point of
+6. (M) (M) Use Taylor expansion to classify the critical point of
    $f(x, y) = x^2 + xy + y^2$.
-7. (H) Explain why the Hessian's eigenvalues determine the critical
+7. (H) (H) Explain why the Hessian's eigenvalues determine the critical
    point's type.
-8. (M) Compute the second-order approximation of $e^{-(x^2+y^2)}$
+8. (H) (M) Compute the second-order approximation of $e^{-(x^2+y^2)}$
    near the origin.
 
 <details class="wn-spoiler">
@@ -1199,6 +1201,8 @@ If all negative -- local maximum. If mixed -- saddle.
 expansion of $e^{-u}$ is $1 - u + \rac{u^2}{2} - \cdots$ with $u =
 x^2 + y^2$, and $u^2$ is fourth order -- dropped.
 
+The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+
 </div>
 </details>
 
@@ -1222,17 +1226,17 @@ implicit function is recovered from the inverse of $G$.
 
 :::note[Quick check]
 
-1. (H) Prove the implicit function theorem from the inverse function
+1. (E) (H) Prove the implicit function theorem from the inverse function
    theorem.
-2. (M) Explain why $\partial F/\partial \mathbf{y}$ must be invertible.
-3. (M) Compute the derivative of the implicit function.
-4. (H) Show that the implicit function is as smooth as $F$.
-5. (M) Apply the implicit function theorem to $x^2 + y^2 = 1$ near
+2. (E) (M) Explain why $\partial F/\partial \mathbf{y}$ must be invertible.
+3. (M) (M) Compute the derivative of the implicit function.
+4. (M) (H) Show that the implicit function is as smooth as $F$.
+5. (M) (M) Apply the implicit function theorem to $x^2 + y^2 = 1$ near
    $(1, 0)$.
-6. (H) Explain why the theorem is local, not global.
-7. (M) What goes wrong at a point where $\partial F/\partial \mathbf{y}
+6. (M) (H) Explain why the theorem is local, not global.
+7. (H) (M) What goes wrong at a point where $\partial F/\partial \mathbf{y}
    = 0$?
-8. (H) Connect the implicit function theorem to the preimage theorem.
+8. (H) (H) Connect the implicit function theorem to the preimage theorem.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 1 and 6)</summary>
@@ -1302,6 +1306,8 @@ cusp $y^2 = x^3$ at the origin is the standard example.
 theorem: if $f: M 	o N$ is smooth and $y$ is a regular value, then
 in coordinates $f$ becomes a projection, and the implicit function
 theorem gives local charts for $f^{-1}(y)$ as a submanifold.
+
+The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
 </div>
 </details>

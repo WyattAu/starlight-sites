@@ -262,12 +262,12 @@ This is Parseval's identity's engine: in an orthonormal basis, coordinates
 **Quick check.**
 :::note[Quick check]
 
-1. (E) (E) (M) Formulate Pythagoras, and say where its proof uses orthogonality.
-2. (E) (E) (H) Why is a pairwise orthogonal family of nonzero vectors automatically
+1. (E) (E) (E) (M) Formulate Pythagoras, and say where its proof uses orthogonality.
+2. (E) (E) (E) (H) Why is a pairwise orthogonal family of nonzero vectors automatically
    independent?
-3. (M) (M) (M) What does Gram-Schmidt take in and produce?
-4. (H) (H) (E) Why is each $u_i$ in the construction nonzero?
-5. (H) (H) (M) In an orthonormal basis, what are the coordinates of $v$?
+3. (M) (M) (M) (M) What does Gram-Schmidt take in and produce?
+4. (H) (H) (H) (E) Why is each $u_i$ in the construction nonzero?
+5. (H) (H) (H) (M) In an orthonormal basis, what are the coordinates of $v$?
 
 *Answers:* **1.** $\|u+v\|^2 = \|u\|^2 + \|v\|^2$; the cross term is the
 inner product, which is zero. **2.** Testing against $v_j$ kills every other
@@ -284,6 +284,8 @@ The trap is assuming the naive reading suffices: the mistake is treating the for
 Slot 1: the key is the hypothesis that makes the theorem work -- check that every condition is satisfied before applying the result.
 
 Slot 2: the proof uses the structure established in the earlier sections -- trace the argument through the definitions and theorems.
+
+The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
 The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
@@ -339,11 +341,11 @@ exactly the part the basis cannot see.
 **Quick check.**
 :::note[Quick check]
 
-1. (E) (E) (E) Define $W^\perp$ and say why it is a subspace.
-2. (E) (E) (M) Formulate the orthogonal decomposition theorem, and say which projection realises it.
-3. (M) (M) (M) Characterise the orthogonal projection $p_W$ by its error vector.
-4. (H) (H) (M) Explain which lemma the best-approximation inequality uses, and where it enters.
-5. (H) (H) (H) When does $\|v - w\| = \|v - p_W(v)\|$ for $w \in W$?
+1. (E) (E) (E) (E) Define $W^\perp$ and say why it is a subspace.
+2. (E) (E) (E) (M) Formulate the orthogonal decomposition theorem, and say which projection realises it.
+3. (M) (M) (M) (M) Characterise the orthogonal projection $p_W$ by its error vector.
+4. (H) (H) (H) (M) Explain which lemma the best-approximation inequality uses, and where it enters.
+5. (H) (H) (H) (H) When does $\|v - w\| = \|v - p_W(v)\|$ for $w \in W$?
 
 *Answers:* **1.** The vectors orthogonal to every element of $W$; it is a
 kernel-like subspace by linearity. **2.** $V = W \oplus W^\perp$, unique
@@ -359,6 +361,8 @@ The trap is projecting by moving along $W$ blindly: the error vector $v - p_W(v)
 Slot 1: the key is the hypothesis that makes the theorem work -- check that every condition is satisfied before applying the result.
 
 Slot 3: the proof uses the structure established in the earlier sections -- trace the argument through the definitions and theorems.
+
+The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
 The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
