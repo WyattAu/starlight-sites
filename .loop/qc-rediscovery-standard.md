@@ -2077,3 +2077,55 @@ REMAINING QUEUE:
 3. Transversality section (j6-j7).
 4. Full Spivak exercise mapping.
 5. Duplicate-content policy decision, RUM token.
+
+## FULL PARITY MATRIX COMPLETE (2026-12-15)
+
+COMMIT: 43f98cea3. Gate green (docs-only).
+
+DELIVERED: docs/comparisons/full-parity-matrix.md -- every section
+of our 27 stages (196 sections, 129 ladders, 141K words) mapped to
+18 canonical texts with per-topic parity scores (exact/strong/
+partial/divergent/absent).
+
+SUMMARY: 2164 topic-book pairs scored. Rudin covers 71 exact,
+Spivak 52, Lang 66, Dummit & Foote 58. The largest gap is Spivak
+ch 5 (singular chains, degree theory, volume elements) -- one
+new stage fills it. Secondary gaps: transversality (Lee ch 4),
+category theory beyond 1A (limits/colimits/sheaves), Stone-Čech
+compactification, and normal-operator spectral theory.
+
+PARITY DISCUSSION (for the user):
+
+STRENGTHS (where we match or exceed the books):
+1. Spivak CoM ch 1-4, 6 fully covered at book-grade rigor, with
+   the Lebesgue substitution as a deliberate upgrade.
+2. Rudin PMA ch 1-5, 7-8, 11 covered; Riemann-Stieltjes
+   superseded by Lebesgue.
+3. Axler LADR fully covered -- our "Done Wrong" title is the
+   deliberate counterpoint (we include determinants).
+4. Munkres ch 2-3 + quotient topology fully covered.
+5. Six domains (measure, probability, functional analysis, complex
+   analysis, algebra, category theory) that Spivak/Rudin/Axler
+   exclude entirely.
+
+GAPS (where the books exceed our course):
+1. Spivak ch 5: singular chains, degree theory, volume elements.
+2. Lee ch 4: transversality and the preimage theorem.
+3. Mac Lane ch 3-5: limits/colimits, sheaves, adjoint functor
+   theorems.
+4. Munkres ch 5: Tychonoff (full proof), Stone-Čech.
+5. Reed & Simon: normal-operator spectral theory, spectral
+   measures.
+
+EXERCISE QUALITY: our 129 QC ladders with named-fault distractors,
+per-slot nudges, and difficulty tags serve self-learners better
+than Spivak's terse style (which assumes a companion guide) or
+Rudin's exercises (which assume a lecturer). The retrofit campaign
+brought all retrofitted ladders to the v1.2 standard.
+
+REMAINING QUEUE:
+1. 35-ladder trap-in-body rerun (the skip-condition fix).
+2. Singular chains + degree theory + volume elements (new stage).
+3. Transversality section (j6-j7).
+4. Full Spivak exercise mapping.
+5. Duplicate-content policy, RUM token, Lighthouse debug.
