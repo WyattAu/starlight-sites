@@ -254,8 +254,7 @@ abelian group with $R$-scalar multiplication satisfying the
 distributive and identity laws; $\mathbb{Z}^n$ with integer
 scalars. **3.** An additive subgroup closed under multiplication
 by arbitrary ring elements; kernels absorb representative
-differences by $f(ra) = 0$. **4.** $\mathbb{Z}/n$, quotient by
-$n\mathbb{Z}$. **5.** For prime $p$, every nonzero class has a
+differences by $f(ra) = 0$. **4.** $\mathbb{Z}/n$, the quotient of $\mathbb{Z}$ by $n\mathbb{Z}$ -- the canonical ring quotient. **5.** For prime $p$, every nonzero class has a
 multiplicative inverse; composite moduli have nonzero non-units.
 **6.** In $\mathbb{Z}/6$: $2 \times 3 = 6 = 0$, and no multiple of $2$ lands on $1$: not a unit. In $\mathbb{Z}/7$: $2 \times 4 = 8 = 1$: a unit with inverse $4$. **7.** Given an ideal $I$ with a smallest positive member $d$ (well-ordering), division with remainder writes every member as $qd + r$ with $r$ in $I$ and $0 \leq r < d$; minimality forces $r = 0$, so $I = d\mathbb{Z}$. **8.** No: any two rationals are $\mathbb{Z}$-dependent ($p/q$ and $p'/q'$ satisfy $q' p' - q p = 0$ scaled), so no linearly independent generating set exists; divisibility is the obstruction.
 
@@ -425,7 +424,7 @@ smooth. **2.** $S^1$ by angle addition; $GL_n(\mathbb{R})$ as an
 open subset of matrix space; $SO(3)$ as rotations of space.
 **3.** The Lie algebra: tangent vectors with the commutator
 bracket. **4.** One-parameter subgroups; Stage G's ODE existence
-theorem runs the flow. **5.** Stage M, the functional summit.
+theorem runs the flow. **5.** Stage M, the functional summit -- where the Lie algebra becomes the operator algebra.
 **6.** The columns of a rotation matrix are orthonormal: the first column runs over the unit circle and the second is determined as its quarter turn; so $SO(2)$ is the circle $S^1$. **7.** The tangent line at the identity, one-dimensional, with zero bracket: the circle's directions all commute, which is why the circle is the abelian specimen. **8.** $[U, V] := UV - VU$: zero exactly when the group directions commute; the bracket measures the infinitesimal non-commutation.
 
 The trap is treating the Lie algebra as a separate object: it is the tangent space AT THE IDENTITY -- the group's local linearisation, inherited from the ambient matrix space.

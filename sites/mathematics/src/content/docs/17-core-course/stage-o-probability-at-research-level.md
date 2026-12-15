@@ -320,7 +320,7 @@ Slot 5: Itô's formula with $f(x) = x^2$ gives $B_t^2 = 2\int B_s \, dB_s + t$ -
 
 **1.** $f(B_t) = f(B_0) + \int f'(B_s) dB_s + \frac{1}{2} \int
 f''(B_s) ds$: the extra half-second-derivative time integral.
-**2.** $f' = 2x$, $f'' = 2$: $B_t^2 = 2\int B_s dB_s + t$.
+**2.** $f' = 2x$, $f'' = 2$: $B_t^2 = 2\int_0^t B_s \, dB_s + t$ -- the correction term is the $t$.
 **3.** Ordinary increments square to second order
 ($O(\Delta t^2)$), total $O(\Delta t) \to 0$; Brownian increments
 square to first order because quadratic variation is $t$. **4.**

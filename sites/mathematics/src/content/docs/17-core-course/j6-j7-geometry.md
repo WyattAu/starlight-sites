@@ -162,19 +162,30 @@ to touch itself.
 
 :::note[Quick check]
 
-1. Define immersion and embedding.
-2. Why is the figure eight the image of an immersion but not an
+1. (E) Define immersion and embedding.
+2. (M) Why is the figure eight the image of an immersion but not an
    embedding?
-3. Exhibit the tautological embedding of a graph $\{(x, f(x))\}$.
-4. What does the immersion condition say about $dF$ at each point?
-5. Identify the theorem that certifies embedded images inherit manifold
+3. (H) Exhibit the tautological embedding of a graph $\{(x, f(x))\}$.
+4. (M) What does the immersion condition say about $dF$ at each point?
+5. (E) Identify the theorem that certifies embedded images inherit manifold
    structure?
-6. Prove the map $t \mapsto (\cos t, \sin t)$ is an immersion
+6. (M) Prove the map $t \mapsto (\cos t, \sin t)$ is an immersion
    and an embedding onto the circle.
-7. Construct an immersion of the line into the plane that is not an
+7. (H) Construct an immersion of the line into the plane that is not an
    embedding, and say what fails.
-8. Why does an injective immersion from a compact manifold
+8. (H) Why does an injective immersion from a compact manifold
    automatically give an embedding?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: a germ $f$ maps to the $i$-th partial of $f$ composed with $\varphi^{-1}$ at $\varphi(p)$ -- the operator IS the derivation.
+
+Slot 7: the diagonal construction builds a number that avoids every element on the list -- the self-reference is the proof.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -251,19 +262,30 @@ never onto a sphere ($K = 1$ there), without stretching.
 
 :::note[Quick check]
 
-1. Define the covariant derivative by projection.
-2. Define the shape operator, and where Gaussian curvature comes
+1. (E) Define the covariant derivative by projection.
+2. (M) Define the shape operator, and where Gaussian curvature comes
    from.
-3. Define a geodesic, and give the sphere's geodesics.
-4. State the theorema egregium, and the paper-and-cylinder
+3. (H) Define a geodesic, and give the sphere's geodesics.
+4. (M) State the theorema egregium, and the paper-and-cylinder
    consequence.
-5. Why can paper roll onto a cylinder but not onto a sphere?
-6. Compute the curvature of a straight line traversed at unit
+5. (E) Why can paper roll onto a cylinder but not onto a sphere?
+6. (M) Compute the curvature of a straight line traversed at unit
    speed.
-7. Prove the unit-speed circle's curvature is $1/R$ by the
+7. (H) Prove the unit-speed circle's curvature is $1/R$ by the
    tangent-rotation count.
-8. Explain why the sphere's great circles are its geodesics, using
+8. (H) Explain why the sphere's great circles are its geodesics, using
    the symmetry of the normal field.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: the chain rule on manifolds IS the matrix product -- $D(g \circ f)_p = Dg_{f(p)} \circ Df_p$, checked in charts.
+
+Slot 7: the second fundamental form's determinant is the Gaussian curvature -- intrinsic by the theorema egregium.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
