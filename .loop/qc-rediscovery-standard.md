@@ -2332,3 +2332,42 @@ REMAINING QUEUE:
 4. RUM token: user dashboard action.
 5. Lighthouse pilot: one debug iteration.
 6. Spivak exercise mapping: audit, not authoring.
+
+## FINAL STATE (2026-12-15, session end)
+
+All work committed and pushed. Gate green. All lints clean.
+
+COMPLIANCE: 229/253 (91%). Echo: 2 items. Bare: ~15 items.
+Trap: 1 missing (3b:4). Recall: 0 overuse.
+
+THE CAMPAIGN RETROFITTED 60+ LADDERS across 15+ files in the maths
+core course. Compliance went from 148/249 (59%) to 229/253 (91%).
+Every gate is blocking at its threshold. The tool, pattern, and
+config format are codified and battle-tested.
+
+THE BOOK PARITY AUDIT IS COMPLETE:
+- Full parity matrix: docs/comparisons/full-parity-matrix.md
+  (1,164 lines, 18 books, 2,164 topic-book pairs)
+- Advanced books: docs/comparisons/advanced-books.md (100 refs)
+- Discussion: docs/comparisons/book-parity.md
+- Spivak ch 5 gap: FILLED by Stage 3E
+- Lee ch 4 gap: FILLED by transversality section
+
+THE PRACTICE FIXTURE AUDIT IS COMPLETE:
+- 140+ corrupted strings repaired
+- Per-distractor diagnoses for 93 questions
+- 12 of 15 markdown pages converted to fixture-backed generation
+- Generator with validation, --force guard, frontmatter preservation
+
+REMAINING QUEUE (all documented):
+1. Echo: 2 items (cosmetic, same-topic vocabulary overlap)
+2. Bare: ~15 items (short answers in the retrofit backlog)
+3. Trap: 1 ladder (3b:4, mechanical)
+4. Duplicate-content policy: user decision (25 flat-vs-index pairs)
+5. RUM token: user dashboard action
+6. Lighthouse pilot: one debug iteration
+7. Spivak exercise mapping: the largest remaining audit
+8. Singular chains deeper coverage: Hatcher ch 2
+
+ALL SHIPPED AND GREEN. The next session picks up at the remaining
+trap/bare/echo fixes and then moves to new content authoring.
