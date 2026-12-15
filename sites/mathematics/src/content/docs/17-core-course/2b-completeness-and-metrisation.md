@@ -408,16 +408,16 @@ Each is Baire plus bookkeeping; none needs anything else.
 
 :::note[Quick check]
 
-1. Define nowhere dense, and give one set that is dense but meagre.
-2. Formulate Baire's theorem, and say where completeness enters its proof.
-3. Why must the escaping balls be chosen *closed*?
-4. What does "second order" mean in the claim that Baire spends
+1. (E) Define nowhere dense, and give one set that is dense but meagre.
+2. (M) Formulate Baire's theorem, and say where completeness enters its proof.
+3. (H) Why must the escaping balls be chosen *closed*?
+4. (M) What does "second order" mean in the claim that Baire spends
    completeness at second order?
-5. Identify the three corollaries, and name their payees.
-6. Prove that a closed ball in a complete space is complete.
-7. Give two dense meagre sets whose union is dense and meagre, and
+5. (E) Identify the three corollaries, and name their payees.
+6. (M) Prove that a closed ball in a complete space is complete.
+7. (H) Give two dense meagre sets whose union is dense and meagre, and
    state the general principle.
-8. Why does Baire need the sets to be *countably* many? What fails
+8. (H) Why does Baire need the sets to be *countably* many? What fails
    for two sets?
 
 <details class="wn-spoiler">

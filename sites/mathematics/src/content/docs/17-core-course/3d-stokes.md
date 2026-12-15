@@ -343,10 +343,10 @@ Slot 5: compact support, Fubini on the half-space, and the fundamental theorem -
 
 Do not read the local theorem as downstream of the global one: the half-space computation IS the proof -- the global theorem merely assembles what the local argument already establishes.
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+
 </div>
 </details>
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 ## 4. The Local Stokes Theorem
 

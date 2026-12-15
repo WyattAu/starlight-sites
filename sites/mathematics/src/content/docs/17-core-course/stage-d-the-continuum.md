@@ -310,10 +310,10 @@ Slot 8: the union of the $q^*$ for $q < 1/2$ IS the cut $(1/2)^*$ -- the supremu
 7. The union is $\{r \in \mathbb{Q} : r < 1/2\}$ (every member of a $q^*$ with $q < 1/2$ is itself below $1/2$, and every $r < 1/2$ lies in some $q^*$ by density): the cut $(1/2)^*$, the real we call one half.
 8. The union contains every member of the set by construction: $\sigma \supseteq \alpha$ for each $\alpha \in T$ is exactly what union means, so being an upper bound is not an extra fact to verify but the definition read aloud.
 
+The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+
 </div>
 </details>
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 :::
 
 ## 3. Decimals: Every Real Gets a Name

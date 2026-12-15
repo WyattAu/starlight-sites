@@ -306,18 +306,29 @@ built to prevent.
 
 :::note[Quick check]
 
-1. Formulate the equivalence relation defining $\mathbb{Q}$, and say what each pair records.
-2. Which stage's which law makes rational addition well-defined?
-3. Compute the inverse of $[(3, 5)]$ and verify the product recovers
+1. (E) Formulate the equivalence relation defining $\mathbb{Q}$, and say what each pair records.
+2. (M) Which stage's which law makes rational addition well-defined?
+3. (H) Compute the inverse of $[(3, 5)]$ and verify the product recovers
    $1_{\mathbb{Q}}$.
-4. Formulate density in one sentence, and name one thing it does not claim.
-5. Why must the second component avoid $0_{\mathbb{Z}}$?
-6. Decide whether $[(2, 4)] = [(3, 6)]$ without reducing anything to
+4. (M) Formulate density in one sentence, and name one thing it does not claim.
+5. (E) Why must the second component avoid $0_{\mathbb{Z}}$?
+6. (M) Decide whether $[(2, 4)] = [(3, 6)]$ without reducing anything to
    lowest terms.
-7. Compute $[(1, 2)] + [(1, 3)]$ on representatives, and exhibit a
+7. (H) Compute $[(1, 2)] + [(1, 3)]$ on representatives, and exhibit a
    rational strictly between the sum and $1$.
-8. The pair $(0, 0)$ is forbidden. Trace what the recognition rule
+8. (H) The pair $(0, 0)$ is forbidden. Trace what the recognition rule
    would do to $\mathbb{Q}$ if it were admitted.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: the two facts are EVENNESS of the partial sums and the DESCENT to the predecessor -- both feed the infinite-descent contradiction.
+
+Slot 7: the manufactured number avoids every rational on the list -- digits in $\{5, 6\}$ keep it off the terminating-decimal twins.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>

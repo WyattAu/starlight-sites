@@ -333,18 +333,29 @@ builds exactly enough rigidity to run this.
 
 :::note[Quick check]
 
-1. Formulate the fundamental theorem of algebra in root form and in
+1. (E) Formulate the fundamental theorem of algebra in root form and in
    factor form.
-2. How many roots does a degree-$n$ polynomial have, counted how?
-3. Why do nonreal roots of real polynomials come in pairs? (Section
+2. (M) How many roots does a degree-$n$ polynomial have, counted how?
+3. (H) Why do nonreal roots of real polynomials come in pairs? (Section
    2's conjugation facts.)
-4. What does each conjugate pair contribute to the real
+4. (M) What does each conjugate pair contribute to the real
    factorization?
-5. Identify the stage that pays the declaration, and the tool it uses.
-6. What does the declaration license for Stage F?
-7. Explain the rigidity consequence Stage K's proof consumes.
-8. Why is declaring with a named payee honest, per the ledger's
+5. (E) Identify the stage that pays the declaration, and the tool it uses.
+6. (M) What does the declaration license for Stage F?
+7. (H) Explain the rigidity consequence Stage K's proof consumes.
+8. (H) Why is declaring with a named payee honest, per the ledger's
    design?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: nonreal roots pair by conjugation -- the real quadratic $(x - z)(x - \overline{z})$ absorbs each pair, keeping the real coefficients real.
+
+Slot 8: the ledger's honesty rule -- a declaration names its payee and the tool, so the debt is checkable rather than promissory.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
