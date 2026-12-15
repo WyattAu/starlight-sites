@@ -459,7 +459,7 @@ Slot 5: Theorem 3.2 passes to the maximal atlas -- the identity map then certifi
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** A homeomorphism onto an open subset of $\mathbb{R}^n$; an atlas is charts covering $M$. **2.** $\psi \circ \varphi^{-1}$ on $\varphi(U \cap V)$. **3.** Both transition directions are smooth. **4.** No: the $\theta(t) = t + \frac{1}{4}|t-1|^3$ counterexample is compatible with $\psi$ but not with $\varphi$. **5.** Compatibility through a common covering atlas, applied locally (Proposition 3.1); that is what makes $\operatorname{Max}(\mathcal{A})$ consistent and unique (Theorem 3.2).
+**1.** A homeomorphism onto an open subset of $\mathbb{R}^n$; an atlas is charts covering $M$. **2.** $\psi \circ \varphi^{-1}$ on $\varphi(U \cap V)$: the transition map, smooth by compatibility. **3.** Both transition directions are smooth -- smooth compatibility is symmetric in the two charts. **4.** No: the $\theta(t) = t + \frac{1}{4}|t-1|^3$ counterexample is compatible with $\psi$ but not with $\varphi$. **5.** Compatibility through a common covering atlas, applied locally (Proposition 3.1); that is what makes $\operatorname{Max}(\mathcal{A})$ consistent and unique (Theorem 3.2).
 
 The trap is choosing charts whose overlap is empty and calling them smoothly compatible: compatibility is VACUOUS there -- it binds only on overlaps, which is why maximal atlases carry the structure.
 

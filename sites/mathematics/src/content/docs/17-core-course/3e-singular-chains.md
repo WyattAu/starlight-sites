@@ -53,6 +53,17 @@ is the $k$-th **singular homology group**.
 8. (H) Explain why the definition of $\partial$ uses alternating signs.
 
 <details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: Stage C's least-upper-bound theorem for rationals RETIRES -- the cuts prove it rather than assume it.
+
+Slot 8: the union of the $q^*$ for $q < 1/2$ IS the cut $(1/2)^*$ -- the supremum construction cannot fail to contain its witnesses.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
@@ -110,6 +121,17 @@ Every non-constant polynomial $p(z)$ has a root. Suppose not: then $p: \mathbb{C
 8. (M) State the degree's multiplicative property.
 
 <details class="wn-spoiler">
+<summary>Nudges (slots 4 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: the diagonal construction builds a number that avoids every element on the list -- the self-reference is the proof.
+
+Slot 5: Cantor's construction needs the LIST to enumerate candidates whose decimal expansions are unique -- diagonalise against the reals, not the fractions.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
@@ -128,6 +150,10 @@ Every non-constant polynomial $p(z)$ has a root. Suppose not: then $p: \mathbb{C
 **7.** The degree is a homotopy invariant: changing the regular value changes the preimages but not their signed count -- the argument uses that the target is a manifold without boundary.
 
 **8.** $\deg(f \circ g) = \deg(f) \cdot \deg(g)$: the signed preimage counts multiply, as the Jacobian determinants compose.
+
+
+
+The trap is reading the degree as a count of preimages: it is a SIGNED count -- the orientation signs are what make the degree a homotopy invariant.
 
 </div>
 </details>
@@ -152,6 +178,17 @@ The integral $\int_M \omega$ is the volume of $M$ -- the globally defined analog
 8. (M) What is the volume element for a Riemannian surface with metric $g_{ij}$?
 
 <details class="wn-spoiler">
+<summary>Nudges (slots 4 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: the rank theorem gives coordinates where $f$ is a projection -- the preimage becomes a coordinate subspace, and the smooth structure descends.
+
+Slot 5: the manufactured number avoids every rational on the list -- digits in $\{5, 6\}$ keep it off the terminating-decimal twins.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
@@ -170,6 +207,10 @@ The integral $\int_M \omega$ is the volume of $M$ -- the globally defined analog
 **7.** $\int_M \omega$ is the Riemannian volume -- for the flat torus, $\int_{[0,2\pi] \times [0,2\pi]} dx \wedge dy = (2\pi)^2$.
 
 **8.** $\omega = \sqrt{\det(g_{ij})} \, dx^1 \wedge dx^2$: the square root of the metric determinant is the Jacobian factor that makes the integral coordinate-independent.
+
+
+
+The trap is diagonalising against the rationals directly: Cantor's construction needs the LIST to enumerate candidates whose decimal expansions are unique -- diagonalise against the reals, not the fractions.
 
 </div>
 </details>

@@ -282,7 +282,7 @@ than a second calculus.
 <summary>Nudges (slots 5 and 8)</summary>
 <div class="wn-spoiler-body">
 
-Slot 5: rigidity means BOUNDED derivatives force constants -- $1/z$ is bounded on its domain but the domain is not the whole plane.
+Slot 5: rigidity says BOUNDED derivatives force constants -- $1/z$ is bounded away from the origin but the origin is where the pole lives.
 
 Slot 8: $1/z$ is not entire -- it is undefined at the origin, which is exactly where rigidity's hypothesis fails.
 

@@ -373,6 +373,10 @@ Slot 8: two transverse submanifolds of dimensions $k$ and $l$ in an $n$-manifold
 
 **8.** Two submanifolds of dimensions $k$ and $l$ in an $n$-manifold intersect transversally in dimension $k + l - n$: the codimensions add -- the intersection's codimension is the sum of the individual codimensions.
 
+
+
+The trap is reading the transversality section as a separate topic: the preimage theorem IS the machinery that makes submanifolds from equations -- it is the tool, not a corollary.
+
 </div>
 </details>
 

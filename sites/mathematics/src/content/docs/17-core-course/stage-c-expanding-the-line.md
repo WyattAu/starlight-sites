@@ -419,7 +419,7 @@ shape proved Stage B's division theorem; here it does historic work.
 <summary>Nudges (slots 1 and 4)</summary>
 <div class="wn-spoiler-body">
 
-Slot 1: the two facts are EVENNESS of the partial sums and the DESCENT to the predecessor -- both feed the infinite-descent contradiction.
+Slot 1: EVENNESS of the partial sums and the DESCENT to the predecessor -- both feed the infinite-descent contradiction that proves irrationality.
 
 Slot 4: the theorem says $x \times x = 2$ has NO rational solution -- that is what the descent proves, not what it assumes.
 

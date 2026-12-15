@@ -218,7 +218,7 @@ $\blacksquare$
 <summary>Nudges (slots 4 and 5)</summary>
 <div class="wn-spoiler-body">
 
-Slot 4: quadratic variation is the LIMIT of squared increments along a partition -- for Brownian motion it converges to $t$, not zero.
+Slot 4: quadratic variation is the SUM of squared increments along finer and finer partitions -- for Brownian motion the sum converges to $t$.
 
 Slot 5: a differentiable path's squared increments are $O(dt^2)$ -- they sum to zero, which is why classical calculus has no quadratic variation.
 

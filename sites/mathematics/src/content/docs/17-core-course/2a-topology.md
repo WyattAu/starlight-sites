@@ -348,7 +348,7 @@ Slot 4: $[0, 1)$ accumulates at $1$ -- every open interval around $1$ meets $[0,
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Its complement is open. **2.** The smallest closed superset; equivalently, the set of points whose every neighbourhood meets $A$. **3.** A point whose every neighbourhood meets $A$ in a point other than itself. **4.** $[0, 1]$ (Proposition 3.2's example method). **5.** A neighbourhood disjoint from $A$.
+**1.** Its complement is open -- closedness IS the complement being open, which is the definition. **2.** The smallest closed superset; equivalently, the set of points whose every neighbourhood meets $A$. **3.** A point whose every neighbourhood meets $A$ in a point other than itself. **4.** $[0, 1]$ (Proposition 3.2's example method): a closed interval whose complement is two open rays. **5.** A neighbourhood disjoint from $A$.
 
 The trap is reading the closure as the set of limit points alone: the closure contains $A$ ITSELF too -- $\overline{A} = A \cup A'$, the union of the set with its limit points.
 
@@ -482,7 +482,7 @@ Slot 4: two limits of the same sequence would need disjoint neighbourhoods, and 
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Distinct points have disjoint neighbourhoods. **2.** Balls of radius $d(x,y)/2$ separate (Proposition 5.1). **3.** Closed. **4.** At most one limit. **5.** No: the only nonempty open set is the whole space.
+**1.** Distinct points have disjoint neighbourhoods -- the Hausdorff axiom applied directly to the two points. **2.** Balls of radius $d(x,y)/2$ separate the two points -- the triangle inequality forces the balls to be disjoint. **3.** Closed: the complement of every open ball is closed, and finite unions of closed sets are closed. **4.** At most one limit -- two limits would need disjoint balls, which the Hausdorff axiom forbids in general metric spaces. **5.** No: the only nonempty open set is the whole space.
 
 The trap is treating the indiscrete space as pathological trivia: with no disjoint opens, sequences converge to EVERY point at once -- Hausdorff is exactly the axiom that makes limits unique.
 
