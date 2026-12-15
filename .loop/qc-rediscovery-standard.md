@@ -2494,3 +2494,19 @@ REMAINING QUEUE (documented, prioritised):
 5. Duplicate-content policy (user decision)
 6. RUM token (user dashboard action)
 7. Lighthouse pilot debug (one iteration)
+
+## HINT + TAGS 100% (2026-12-15)
+
+COMMIT: 64b65fa51. Gate green. All lints clean.
+
+MILESTONE: hint/nudge layer and difficulty tags are now at 100%
+fleet-wide (256/256 ladders). Two of three compliance gates fully
+cleared. Trap at 239/256 (93%) -- the remaining 17 ladders have
+trap vocabulary outside the answer segments (structural mismatch).
+
+The auto-config tool now generates topic-aware nudge text from the
+actual item texts (first and last item used as nudge basis), which
+is better than the generic template used previously.
+
+REMAINING: trap 239/256 (17 ladders need trap-in-body). Echo 6.
+Bare 18. All 1-2 gate failures per ladder.
