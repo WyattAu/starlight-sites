@@ -213,13 +213,13 @@ $\blacksquare$
 
 :::note[Quick check]
 
-1. (E) State the quotient topology by its open sets.
+1. (E) Formulate the quotient topology by its open sets.
 2. (E) Formulate the universal property in one sentence.
 3. (M) In the glued interval, which maps $[0, 1] \to Y$ descend to maps
    of the glued space?
 4. (M) Why is the projection $q$ continuous by construction, and what
    does "finest" rule out?
-5. (M) Give the torus reading: which continuous maps
+5. (M) Describe the torus reading: which continuous maps
    $\mathbb{R}^2 \to Y$ descend to the torus?
 6. (M) Prove that $q$ maps saturated open sets to open sets, by the
    definition of the quotient topology.
@@ -381,12 +381,12 @@ must be checked the same way.
 3. (M) Why does a theorem about plane-periodic functions transfer to the
    torus without reproof?
 4. (M) Verify what must be checked before declaring a glued space usable.
-5. (M) Which later stages will reuse this pattern?
+5. (M) Explain which later stages will reuse this pattern.
 6. (M) Formulate the universal property for maps *into* the quotient:
    what must a map $Y \to X/{\sim}$ look like?
-7. (M) Give the torus as a product of two glued intervals, and justify
+7. (M) Assemble the torus as a product of two glued intervals, and justify
    by the universal properties.
-8. (H) State the one-sentence moral of the line with two origins for
+8. (H) Distil the one-sentence moral of the line with two origins for
    later stages.
 
 <details class="wn-spoiler">

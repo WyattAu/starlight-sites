@@ -165,13 +165,13 @@ to touch itself.
 1. Define immersion and embedding.
 2. Why is the figure eight the image of an immersion but not an
    embedding?
-3. Give the tautological embedding of a graph ${ (x, f(x)) }$.
+3. Exhibit the tautological embedding of a graph $\{(x, f(x))\}$.
 4. What does the immersion condition say about $dF$ at each point?
-5. Which theorem certifies that embedded images inherit manifold
+5. Identify the theorem that certifies embedded images inherit manifold
    structure?
 6. Prove the map $t \mapsto (\cos t, \sin t)$ is an immersion
    and an embedding onto the circle.
-7. Give an immersion of the line into the plane that is not an
+7. Construct an immersion of the line into the plane that is not an
    embedding, and say what fails.
 8. Why does an injective immersion from a compact manifold
    automatically give an embedding?
@@ -187,8 +187,7 @@ point, so it is not a homeomorphism onto its image. **3.** $x
 \mapsto (x, f(x))$ from $\\{x\\}$-space into $\\{(x, y)\\}$-space:
 its derivative is injective and the map is a homeomorphism onto
 the graph. **4.** No nonzero tangent vector collapses: the image
-tangent spaces have the domain's dimension. **5.** The implicit
-function theorem, via the local graph form.
+tangent spaces have the domain's dimension. **5.** The implicit function theorem, via its local graph form -- the image is locally a graph, hence a manifold.
 **6.** The derivative $(-\sin t, \cos t)$ is never zero, so an immersion; the map is injective as a point map and its inverse (angle reading) is continuous: an embedding onto the circle. **7.** The figure-eight parametrisation: the derivative is injective along the line, but two times map to the crossing point, so the point map is not injective and the image is not a submanifold. **8.** A continuous injection from a compact space to a Hausdorff space is a homeomorphism onto its image (2A): the immersion condition plus compactness closes the embedding definition.
 
 </div>
@@ -279,6 +278,10 @@ unreachable without stretching. **5.** Rolling is an isometry and
 isometries preserve intrinsic curvature; the sphere's curvature
 differs, so no rolling or folding gets there.
 **6.** The tangent never rotates: $T$ is constant, so $T' = 0$ and $\kappa = 0$: zero price of staying on the path. **7.** Over one lap of length $2\pi R$ the unit tangent turns by $2\pi$, so the rotation rate is $2\pi / 2\pi R = 1/R$: exactly the acceleration's magnitude at unit speed. **8.** The sphere's rotations are isometries carrying one great circle to any other and preserving the geodesic equation, and a meridian satisfies $\nabla_{\gamma'} \gamma' = 0$ by direct computation of the projected acceleration.
+
+
+
+The trap is computing Gaussian curvature from the sphere's second fundamental form alone: the theorema egregium says K is INTRINSIC -- paper bends onto cylinders (K = 0 preserved) but cannot stretch onto spheres (K = 1/R).
 
 </div>
 </details>

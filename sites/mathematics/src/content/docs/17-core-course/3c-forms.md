@@ -487,7 +487,7 @@ Slot 4: both routes to $d$ (charts versus abstract) agree on functions and respe
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** The pulled-back coefficient times the wedge of the pulled-back differentials. **2.** d squared equals zero on functions (Theorem 2.2). **3.** The chain rule (Theorem 3.1's first sum). **4.** The chart-wise d satisfies the compatibility condition because d commutes with transitions (Theorem 3.2). **5.** (g composed with f) times the pullback of omega.
+**1.** The pulled-back coefficient times the wedge of the pulled-back differentials. **2.** $d^2 = 0$ on functions (Theorem 2.2) -- the identity the pullback proof leans on. **3.** The chain rule (Theorem 3.1's first sum) -- it rewrites the pulled-back partials. **4.** The chart-wise d satisfies the compatibility condition because d commutes with transitions (Theorem 3.2). **5.** (g composed with f) times the pullback of omega.
 
 
 

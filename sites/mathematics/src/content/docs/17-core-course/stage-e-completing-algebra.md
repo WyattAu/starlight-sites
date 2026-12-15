@@ -333,16 +333,16 @@ builds exactly enough rigidity to run this.
 
 :::note[Quick check]
 
-1. State the fundamental theorem of algebra in root form and in
+1. Formulate the fundamental theorem of algebra in root form and in
    factor form.
 2. How many roots does a degree-$n$ polynomial have, counted how?
 3. Why do nonreal roots of real polynomials come in pairs? (Section
    2's conjugation facts.)
 4. What does each conjugate pair contribute to the real
    factorization?
-5. Which stage pays the declaration, and with which tool?
+5. Identify the stage that pays the declaration, and the tool it uses.
 6. What does the declaration license for Stage F?
-7. Name the rigidity consequence Stage K's proof consumes.
+7. Explain the rigidity consequence Stage K's proof consumes.
 8. Why is declaring with a named payee honest, per the ledger's
    design?
 
@@ -356,10 +356,9 @@ builds exactly enough rigidity to run this.
 
 **1.** Root form: every nonconstant $f$ over $\mathbb{C}$
 has some $z$ with $f(z) = 0$; factor form: $f$ factors completely
-into linear factors. **2.** Exactly $n$, counted with multiplicity.
+into linear factors. **2.** Exactly $n$, counted with multiplicity -- the root form's content, and the factorisation's bookkeeping.
 **3.** Conjugation maps roots of real-coefficient polynomials to
-roots: $\overline{f(z)} = f(\overline{z})$. **4.** A real quadratic
-$(x - z)(x - \overline{z})$. **5.** Stage K, by Liouville-style
+roots: $\overline{f(z)} = f(\overline{z})$. **4.** A real quadratic $(x - z)(x - \overline{z})$: the conjugate pair multiplies back into real coefficients. **5.** Stage K, by Liouville-style
 rigidity of complex differentiation. **6.** Eigenvalues exist for
 every complex-linear operator: the characteristic polynomial always
 splits. **7.** A whole, bounded function is constant (Liouville's

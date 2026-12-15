@@ -305,7 +305,7 @@ Slot 5: balls form a countable base for $\mathbb{R}^n$ -- intersect with the cha
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Hausdorff; second countable; locally Euclidean of dimension $n$. **2.** A base is opens whose unions give all opens; second countable means a countable base. **3.** It is not Hausdorff: the two origins cannot be separated. **4.** Yes, with the restricted charts (Proposition 2.2). **5.** Balls with rational centres and rational radii (Proposition 2.1).
+**1.** Hausdorff; second countable; locally Euclidean of dimension $n$. **2.** A base is opens whose unions give all opens; second countable means a countable base. **3.** It is not Hausdorff: the two origins cannot be separated -- every pair of neighbourhoods intersects. **4.** Yes, with the restricted charts (Proposition 2.2) -- intersections of chart images stay chart domains. **5.** Balls with rational centres and rational radii (Proposition 2.1).
 
 </div>
 </details>

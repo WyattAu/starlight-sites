@@ -274,8 +274,8 @@ next stage's raw material.
 
 :::note[Quick check]
 
-1. (E) State the three cut conditions.
-2. (M) What is $q^*$, and why does $\mathbb{Q}$ embed?
+1. (E) Formulate the three cut conditions.
+2. (M) Describe what $q^*$ is, and why $\mathbb{Q}$ embeds.
 3. (M) Formulate completeness in one sentence, and identify which object in
    the proof *is* the supremum.
 4. (M) Why is the completeness proof so short?

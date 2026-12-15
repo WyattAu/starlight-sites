@@ -970,11 +970,11 @@ The trap is proving the pigeonhole principle for the WRONG enumeration: the bije
 
 :::note[Quick check]
 
-1. (E) State the pigeonhole principle with its exact hypotheses.
+1. (E) Formulate the pigeonhole principle with its exact hypotheses.
 2. (M) Locate where the removal lemma enters the pigeonhole proof.
 3. (M) Explain what "the set $X$ has $n$ elements" means in Stage A's
    language.
-4. (E) Write the binomial recurrence and the two boundary values.
+4. (E) Derive the binomial recurrence and the two boundary values.
 5. (M) Compute the convolution of $(0, 1, 1)$ with $(1, 0, 1)$
    coefficient by coefficient.
 6. (M) Decide why the pigeonhole proof's base case does not need the
@@ -1017,6 +1017,10 @@ the strong induction that Stage B built (which climbs). **8.**
 $S(2)$ times the count for $[S(1)]$, which is $S(1)$ times the
 count for $[0]$, which is $1$: the count is $2$, the two
 bijections are the identity and the swap.
+
+
+
+The trap is proving the pigeonhole principle by counting: the proof needs the REMOVAL lemma -- each element of $[m]$ with $m > n$ forces a collision, by induction on $m$.
 
 </div>
 </details>

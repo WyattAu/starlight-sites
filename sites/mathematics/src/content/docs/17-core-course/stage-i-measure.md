@@ -404,13 +404,13 @@ first of the four pillars.
 :::note[Quick check]
 
 1. (M) Why identify functions equal almost everywhere?
-2. (E) State Hölder with the conjugate exponent.
+2. (E) Formulate Hölder's inequality with the conjugate exponent, and say when equality holds.
 3. (M) Derive Minkowski from Hölder in one line.
 4. (H) What does rapidly Cauchy mean, and why extract it?
 5. (H) Formulate the duality theorem, and name which stage pays for it.
 6. (E) Compute $\|\mathbf{1}_{[0, 1]}\|_p$ for every $p$.
 7. (M) Prove $\|f\|_1 = 0$ implies $f = 0$ a.e.
-8. (M) State the $q = \infty$ reading of Hölder.
+8. (M) Interpret Hölder's endpoint case $q = \infty$, and what essential boundedness means.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 4 and 5)</summary>
@@ -782,12 +782,12 @@ the fundamental theorem of algebra.
 3. (M) Prove the weak law for the $n$-flip frequency, with the variance
    computation.
 4. (H) Where does independence enter the variance computation?
-5. (M) State the central limit theorem and name the payee stage for its
+5. (M) Formulate the central limit theorem, and name the payee stage for its
    proof.
 6. (E) Apply Chebyshev to bound $P(|X - \mu| \geq 3\sigma)$.
 7. (M) Compute the variance of the average of $n$ independent
    variance-$\sigma^2$ variables.
-8. (M) State which convergence mode the weak law delivers.
+8. (M) Identify which convergence mode the weak law delivers.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 3 and 5)</summary>

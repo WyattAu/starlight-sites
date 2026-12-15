@@ -438,6 +438,10 @@ statement); the uniform boundedness principle (Stage M); and
 Baire's own number-theoretic instances (none needed).
 **6.** A closed ball is a closed subset of a complete space, and 2B Section 1's closed-subset theorem applies directly. **7.** $\mathbb{Q}$ and the irrationals are both dense; $\mathbb{Q}$ is meagre and the irrationals contain a meagre... more precisely: $\mathbb{Q}$ is a countable union of singletons (nowhere dense), and any countable union of meagre sets is meagre by regrouping the unions. **8.** Nothing fails: finitely many nowhere dense sets are a fortiori countable, and Baire covers that case; the theorem's power is exactly the countable statement, which is what diagonal and iteration arguments consume.
 
+
+
+The trap is proving Baire's theorem by intersecting two dense opens and generalising: countably many needs the COMPLETENESS -- the nested closed balls' construction is where completeness enters, and without it the intersection can be empty.
+
 </div>
 </details>
 

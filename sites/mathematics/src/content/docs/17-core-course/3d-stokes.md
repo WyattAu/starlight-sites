@@ -618,11 +618,11 @@ One theorem, four costumes.
 **Quick check.**
 :::note[Quick check]
 
-1. (E) Which theorem is Stokes in one dimension?
+1. (E) Identify the one-dimensional theorem Stokes reduces to.
 2. (E) What 2-form is the derivative of (P dx plus Q dy)?
 3. (M) What 3-form is the derivative of the flux form?
 4. (M) What does the classical Stokes theorem equate?
-5. (M) Which corollary covers the boundaryless case?
+5. (M) Point to the corollary that covers the boundaryless case.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 3 and 4)</summary>
@@ -639,7 +639,7 @@ Slot 4: the flux of the curl through the surface equals the circulation around t
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** The fundamental theorem of calculus. **2.** The difference of the partials, times the area form. **3.** The divergence, times the volume form. **4.** The surface integral of the curl against the circulation of the boundary. **5.** Corollary 5.2.
+**1.** The fundamental theorem of calculus: Stokes on $[a, b]$ integrates a 1-form over an interval. **2.** $(Q_x - P_y)\,dx \wedge dy$: the difference of the partials, times the area form. **3.** $(\nabla \cdot F)\,dV$: the divergence, times the volume form. **4.** The surface integral of the curl against the circulation of the boundary. **5.** Corollary 5.2.
 
 
 

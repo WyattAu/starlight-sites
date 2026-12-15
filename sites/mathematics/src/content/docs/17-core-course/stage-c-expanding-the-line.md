@@ -420,7 +420,7 @@ shape proved Stage B's division theorem; here it does historic work.
 **1.** An odd times an odd is odd (so $p \times p$ even forces $p$ even); and then $p$ even makes $q \times q$ even, so $q$ even.
 **2.** The lowest-terms hypothesis (no common factor) is contradicted by both $p$ and $q$ being even.
 **3.** It uses only Stage B's arithmetic, order, and well-ordering descent.
-**4.** It has no rational solution.
+**4.** It has no rational solution: the descent transfers to any squarefree multiple, and $6$ is squarefree.
 **5.** The rational line has holes (the diagonal's length is missing); a completed line must contain that length. Its construction is Stage D. (Forward-honesty marker: Stage D is future content; this theorem stands on its own.)
 **6.** $p \times p = 4 \times q \times q$ forces $p$ even; write $p = 2 \times h$ and substitute: $4 \times h \times h = 4 \times q \times q$, so $h \times h = q \times q$. No contradiction: the descent stalls because $4$ is itself a square, so both factors of $2$ on the right are used up at once. Correct, since $x = 2$ solves the equation.
 **7.** $p \times p = 6 \times q \times q$ forces $p$ even (an odd square is odd) and $3 \mid p \times p$, so $3 \mid p$ by Euclid's lemma; write $p = 2 \times h$: then $2 \times h \times h = 3 \times q \times q$, so $2 \mid 3 \times q \times q$, and since $2 \nmid 3$, Euclid's lemma gives $2 \mid q$, so $q$ even. Both even contradicts lowest terms.
@@ -680,12 +680,16 @@ The trap is reading Fermat's theorem as a statement about exponents: the theorem
 
 **1.** $6 = 2 \times 3$ is composite, so $[2]$ and $[3]$ are nonzero non-units with $[2] \times [3] = [0]$: cancellation fails exactly when nonzero zero-divisors exist.
 **2.** Prime: every nonzero class is a unit; composite: at least one nonzero class is not.
-**3.** The binomial law and Euclid's lemma (via Bezout).
+**3.** The binomial law handles the exponent arithmetic, and Euclid's lemma (via Bézout) handles the prime divisibility -- chained together.
 **4.** $2^4 = 16 = 3 \times 5 + 1$, so $2^4 \equiv 1 = 2^{5 \ominus 1}$: matches Fermat.
 **5.** Exactly $n$ classes, represented by $0, 1, \dots, n \ominus 1$.
 **6.** $2^{6} = 64 = 9 \times 7 + 1$, so $2^{6} \equiv 1 = 2^{7 \ominus 1}$: exactly Fermat's claim when $p \nmid a$.
 **7.** Bezout on $(7, 3)$: $7 = 2 \times 3 + 1$, so $3 \times (-2) + 7 \times 1 = 1$; reduce mod $7$: $[3] \times [-2] = [1]$, and $[-2] = [5]$, so $[3]^{-1} = [5]$ (check: $3 \times 5 = 15 = 2 \times 7 + 1$).
 **8.** Units: $[1]$ and $[5]$ ($5 \times 5 = 25 = 4 \times 6 + 1$). Nonzero non-units: $[2], [3], [4]$, since $[2] \times [3] = [0]$ and $[4] \times [3] = [0]$: the zero-divisors pair up exactly as the factor pairs of $6$.
+
+
+
+The trap is applying Fermat's theorem to composite moduli: $a^{p-1} \equiv 1 \bmod p$ needs p PRIME -- $\mathbb{Z}/6$'s units fail the pattern, which is where Euler's theorem generalises it.
 
 </div>
 </details>
