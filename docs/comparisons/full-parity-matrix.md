@@ -30,7 +30,7 @@ Legend:
 | Classical vs intuitionistic logic | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 
 **Parity**: Rudin/Lang/Spivak all assume propositional logic; our Stage A
-teaches it explicitly — a deliberate gap-filling for self-learners.
+teaches it explicitly -- a deliberate gap-filling for self-learners.
 
 ### A.2 Sets
 
@@ -1065,7 +1065,7 @@ teaches it explicitly — a deliberate gap-filling for self-learners.
 
 ## STAGE K: Complex Analysis (continued)
 
-### K.1-2 (See Above — Already Mapped)
+### K.1-2 (See Above -- Already Mapped)
 
 ## STAGE L: Algebra and Symmetry
 
@@ -1123,7 +1123,7 @@ teaches it explicitly — a deliberate gap-filling for self-learners.
 
 ## STAGE O: Probability (continued)
 
-### O.1-5 (See Above — Already Mapped)
+### O.1-5 (See Above -- Already Mapped)
 
 ---
 
