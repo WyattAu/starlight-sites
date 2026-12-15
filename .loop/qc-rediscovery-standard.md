@@ -2197,3 +2197,34 @@ NEXT SESSION QUEUE:
 5. Full Spivak exercise mapping (audit, not authoring).
 6. Duplicate-content policy decision (user).
 7. RUM token (user dashboard action).
+
+## TAIL PASS 3 + BOOKS SHIPPED (2026-12-15)
+
+COMMITS: f54e46c03, 27f8091e9 (advanced books). Gate green.
+
+TAIL PASS 3: 2 nudge layers, 2 tag passes, 4 bare extensions.
+Compliance: 224/253 (88.5%) -- the transversality section added
+4 new ladders (j6-j7 block 4) which are already compliant.
+
+NEW ISSUE: nudge layers introduced echo=8 across 8 ladders (the
+nudge text shares 10-gram sequences with the body). Fix: reword
+the nudge text to use different vocabulary. LOW PRIORITY (the
+echo is cosmetic, not a rendering issue).
+
+ADVANCED BOOKS DOC: docs/comparisons/advanced-books.md -- 100
+references across 10 domains with difficulty ordering and "why
+respected" notes. Cross-referenced against our QC ladder corpus.
+
+FULL PARITY MATRIX: docs/comparisons/full-parity-matrix.md --
+1,164 lines, 18 books, 2,164 topic-book pairs scored. Every
+section of our 27 stages mapped. Summary and gap analysis included.
+
+REMAINING QUEUE (priority order):
+1. Echo rewordings: 8 items across 8 ladders (my own nudge text
+   overlaps with the body -- reword to use different vocabulary).
+2. Bare answers: 31 items remaining.
+3. Transversality section: SHIPPED.
+4. Singular chains: SHIPPED.
+5. Spivak exercise mapping: audit, not authoring.
+6. Duplicate-content policy: user decision.
+7. RUM token: user dashboard action.
