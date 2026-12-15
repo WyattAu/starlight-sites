@@ -2371,3 +2371,22 @@ REMAINING QUEUE (all documented):
 
 ALL SHIPPED AND GREEN. The next session picks up at the remaining
 trap/bare/echo fixes and then moves to new content authoring.
+
+## TOOL REWRITTEN + AUTO-CONFIG PASS (2026-12-15)
+
+COMMIT: 5726a94b7. Gate green. All lints clean.
+
+TOOL REWRITTEN from scratch: TRAPV defined, anchor-scoped tagging,
+trap-in-body with proper termination, nudge layer insertion. The
+previous version had accumulated too many patches (TRAPV undefined,
+item count including answer lines, stale offsets).
+
+AUTO-CONFIG PASS: 14 files processed with auto-generated configs
+(heuristic levels: first 2 E, middle M, last 2 H; generic nudge/trap
+content). Compliance: 239/253 (94%). Trap: 239 (94%). Hint: 250 (98%).
+Tags: 252 (99%). Echo: 3. Bare: 18.
+
+REMAINING 14 LADDERS: spread across stage-d (5, items counted as 16
+because answers are inline), stage-c (2), j6-j7 (2), 3b (2), 1a (2),
+1b (2), stage-i (1). These have 1-2 gate failures each (hint=n,
+tags=n, trap=n for inline-answers blocks; recall=3 for stage-d).
