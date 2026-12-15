@@ -290,8 +290,6 @@ Slot 4: the kernel pair equalises the two legs -- any map that equalises them fa
 
 **1.** Terminal: every object has exactly one arrow to it; initial: exactly one from it. **2.** An isomorphism $T \cong T'$, and it is the only one compatible with the universal arrows. **3.** Projections $\pi_A, \pi_B$; every pair $f: C \to A$, $g: C \to B$ factors uniquely through $h: C \to A \times B$. **4.** Every $k: K \to G$ with $\varphi \circ k$ trivial factors uniquely through $\ker \varphi \to G$. **5.** Every pair of maps from $A$ and from $B$ extends uniquely to a map $A \sqcup B \to C$.
 
-
-
 The trap is confusing terminal with initial: terminal receives a UNIQUE map from every object; initial sends one -- the arrows point in opposite directions.
 
 </div>
@@ -359,8 +357,6 @@ Slot 4: $\pi_1$ assigns to each based space its group and to each based map its 
 <div class="wn-spoiler-body">
 
 **1.** $F(\operatorname{id}_A) = \operatorname{id}_{F(A)}$ and $F(g \circ f) = F(g) \circ F(f)$. **2.** Carry them to isomorphisms (Theorem 4.1): the inverse maps to the inverse, so no isomorphism is lost. **3.** The group structure; it keeps the underlying set and functions. **4.** Continuous pointed maps induce group homomorphisms, compatibly with composition. **5.** For instance: $U$ forgets; $\pi_1$ preserves loop composition.
-
-
 
 The trap is checking only the object map of a functor: the morphism map must preserve identities AND composition -- forgetting either is the classic functor-shaped bug.
 
@@ -447,8 +443,6 @@ Slot 5: the isomorphism sends a group homomorphism from the free group on $S$ to
 <div class="wn-spoiler-body">
 
 **1.** $G(f) \circ \eta_A = \eta_B \circ F(f)$. **2.** A bijection $\operatorname{Hom}_{\mathcal{D}}(F(A), B) \cong \operatorname{Hom}_{\mathcal{C}}(A, G(B))$. **3.** $\Phi_{A',B}(h \circ F(a)) = \Phi_{A,B}(h) \circ a$ and $\Phi_{A,B'}(b \circ h) = G(b) \circ \Phi_{A,B}(h)$. **4.** An adjunction $F \dashv U$ -- free left of the turnstile, forgetful right of it. **5.** A homomorphism from the free group on $S$ is exactly a function from $S$ into $G$.
-
-
 
 The trap is treating the unit as data rather than structure: naturality of $\eta$ is a CONDITION that can fail -- and the failure is exactly what stops an arbitrary assignment from being an adjunction.
 
