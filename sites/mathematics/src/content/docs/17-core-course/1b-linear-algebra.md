@@ -389,8 +389,6 @@ Slot 5: well-defined means the representative does not matter -- check two repre
 
 **1.** $v + U = v' + U$ exactly when $v - v'$ lies in $U$: the difference witnesses the same coset. **2.** The quotient map sends $v$ to its own coset -- $v$ lies in $v + U$ by construction.in U. **3.** A map killing U factors uniquely through the quotient map (Theorem 3.2). **4.** $\dim V$ minus $\dim U$: the kernel's dimension is what the quotient removes. **5.** It must take the same value on every representative: its pre-composition must kill U.
 
-
-
 The trap is adding vectors from different cosets: representatives must be chosen INSIDE the same coset -- the quotient's addition is defined on cosets, not on chosen representatives.
 
 </div>
@@ -675,8 +673,6 @@ Slot 5: $\det(A^{-1}) = \det(A)^{-1}$ -- take determinants of $AA^{-1} = I$ and 
 
 **1.** sigma P equals the sign times P, for P the product of (x_i - x_j) over i less than j (Proposition 4.3). **2.** Signs multiply: a transposition has sign minus one (Proposition 4.3). **3.** An alternating n-form is the Leibniz form times its value on the basis (Theorem 4.6). **4.** Only the identity permutation survives the delta coordinates. **5.** Its reciprocal: the two determinants multiply to the determinant of the identity, which is one.
 
-
-
 The trap is computing determinants of sums: the determinant is MULTILINEAR in rows, not additive -- $\det(A + B) \neq \det A + \det B$, and only products behave.
 
 </div>
@@ -873,8 +869,6 @@ Slot 6: the top wedge of an $n$-dimensional space is one-dimensional -- the wedg
 <div class="wn-spoiler-body">
 
 **1.** The coset in $F/R$ of a tuple's symbol. **2.** Expand $(v+w) \wedge (v+w) = 0$ (Theorem 5.1). **3.** Substitute the dependence; every resulting term repeats a factor (Corollary 5.2). **4.** Alternating $k$-linear maps factor uniquely through the wedge (Theorem 5.3). **5.** $\binom{n}{k}$; and $\bigwedge^k V = 0$ (Theorem 5.4). **6.** $v_1 \wedge \cdots \wedge v_n = \det(B)\, e_1 \wedge \cdots \wedge e_n$ (Corollary 5.5).
-
-
 
 The trap is commuting wedge factors: $v \wedge w = -w \wedge v$ is the DEFINING relation -- the exterior algebra is the free algebra modulo exactly that antisymmetry.
 

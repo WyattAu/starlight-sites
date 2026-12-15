@@ -1,6 +1,6 @@
 ---
 title: "Level 3E: Singular Chains and Degree Theory"
-description: "The chain complex on singular simplices, the degree of a proper map, and volume elements on oriented manifolds — completing the de Rham story."
+description: "The chain complex on singular simplices, the degree of a proper map, and volume elements on oriented manifolds -- completing the de Rham story."
 ---
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
