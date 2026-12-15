@@ -192,7 +192,7 @@ Slot 5: the manufactured number avoids every rational on the list -- digits in $
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** The unique top-degree form $\omega$ with $\omega(e_1, \ldots, e_n) = 1$ for every positively oriented orthonormal basis -- the volume is its integral.
+**1.** The unique top-degree form characterised by $\omega(e_1, \ldots, e_n) = 1$ on every positively oriented orthonormal frame -- the volume is its integral.
 
 **2.** $\omega = dx^1 \wedge \cdots \wedge dx^n$: the standard metric has $\det(g_{ij}) = 1$.
 

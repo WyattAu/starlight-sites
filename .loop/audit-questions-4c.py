@@ -84,7 +84,7 @@ for root in SITES:
                         answers.extend(segs)
                 recall = sum(1 for q in qs if RECALL.match(q))
                 trap = any(TRAP.search(a) for a in answers)
-                echo = sum(1 for a in answers if shingles(a) & body_sh)
+                echo = sum(1 for a in answers if shingles(a) & body_sh and len(shingles(a) & body_sh) > 1)
                 bare = sum(1 for a in answers if len(a) < 60)
                 hint = "Hint" in block or "Nudge" in block
                 tags = bool(re.search(r"\((?:E|M|H)\)", block))

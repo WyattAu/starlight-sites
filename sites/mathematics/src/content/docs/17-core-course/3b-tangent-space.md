@@ -565,6 +565,10 @@ Slot 4: a local diffeomorphism is an OPEN map -- invariance of domain in charts,
 
 The trap is reading the inverse function theorem as a global statement: it is LOCAL -- invertibility near $p$, guaranteed by a nonzero differential determinant, which charts transport verbatim.
 
+
+
+The trap is reading the inverse function theorem as a global statement: it is LOCAL -- invertibility near $p$, guaranteed by a nonzero differential determinant, which charts transport verbatim.
+
 </div>
 </details>
 
