@@ -201,7 +201,7 @@ the graph. **4.** No nonzero tangent vector collapses: the image
 tangent spaces have the domain's dimension. **5.** The implicit function theorem, via its local graph form -- the image is locally a graph, hence a manifold.
 **6.** The derivative $(-\sin t, \cos t)$ is never zero, so an immersion; the map is injective as a point map and its inverse (angle reading) is continuous: an embedding onto the circle. **7.** The figure-eight parametrisation: the derivative is injective along the line, but two times map to the crossing point, so the point map is not injective and the image is not a submanifold. **8.** A continuous injection from a compact space to a Hausdorff space is a homeomorphism onto its image (2A): the immersion condition plus compactness closes the embedding definition.
 
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+The trap is treating injective immersion as embedding: the figure eight's self-intersection is an IMAGE problem, not a map problem -- injective immersions from non-compact domains can still fail to be embeddings.
 
 </div>
 </details>

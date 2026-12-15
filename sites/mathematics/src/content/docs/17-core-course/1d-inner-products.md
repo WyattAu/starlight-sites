@@ -400,8 +400,7 @@ Slot 5: the matrix of $T^*$ is the TRANSPOSE only when the basis is orthonormal 
 <div class="wn-spoiler-body">
 
 **1.** The unique linear $T^*$ with $\langle T u, v \rangle =
-\langle u, T^* v \rangle$ for all $u, v$. **2.** The transpose of $T$'s
-matrix (Theorem 4.1). **3.** $T^* = T$. **4.** If two adjoints differed,
+\langle u, T^* v \rangle$ for all $u, v$. **2.** The transpose of the matrix of $T$ (Theorem 4.1): the adjoint's matrix is the transpose only in ORTHONORMAL bases. **3.** $T^* = T$: the operator equals its own adjoint, which is what self-adjointness means. **4.** If two adjoints differed,
 their difference applied to some $v$ would be a nonzero vector orthogonal
 to every vector, including itself: norm zero, contradiction. **5.** Not in
 arbitrary bases; only in orthonormal ones (Proposition 4.2).

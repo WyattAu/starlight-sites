@@ -226,7 +226,7 @@ No: the quarter turn has no real eigenvalue to start the induction
 with; over $\mathbb{R}$ its triangularisation is impossible.
 **6.** With a single entry there is no subdiagonal to fill: every $1 \times 1$ matrix is already upper triangular. **7.** $(\lambda_1, 0, \ldots, 0)^T$: the first basis vector is the eigenvector and $T v_1 = \lambda_1 v_1$ fixes the column. **8.** $xI - M$ is upper triangular with determinant $\prod_j (x - m_{jj})$ (the triangular determinant), whose roots are the diagonal entries, and those roots are the eigenvalues.
 
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+The trap is reading triangularisation as a diagonalisation step: triangularisation gives an UPPER TRIANGULAR matrix -- the diagonal entries are eigenvalues, but the matrix is not diagonal unless the operator is normal.
 
 </div>
 </details>

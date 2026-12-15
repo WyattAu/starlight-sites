@@ -439,7 +439,7 @@ Slot 4: the theorem says $x \times x = 2$ has NO rational solution -- that is wh
 **7.** $p \times p = 6 \times q \times q$ forces $p$ even (an odd square is odd) and $3 \mid p \times p$, so $3 \mid p$ by Euclid's lemma; write $p = 2 \times h$: then $2 \times h \times h = 3 \times q \times q$, so $2 \mid 3 \times q \times q$, and since $2 \nmid 3$, Euclid's lemma gives $2 \mid q$, so $q$ even. Both even contradicts lowest terms.
 **8.** The hypotenuse $d$ satisfies $d \times d = 1 \times 1 + 1 \times 1 = 2$ (the geometric fact motivating this section's algebra); if $d = p/q$ then $p \times p = 2 \times q \times q$, the crisis equation, and this section's theorem kills it.
 
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+The trap is proving irrationality by contradiction without the DESCENT structure: the proof works because $x^2 = 2n^2$ forces $x$ even, which makes $y$ even too -- infinite descent, not mere contradiction.
 
 </div>
 </details>

@@ -367,6 +367,10 @@ The trap is assuming the naive reading suffices: the mistake is treating the for
 
 **1.** 2xy dx plus x squared dy. **2.** Mixed partials agree, and the antisymmetric pairing cancels the terms (Theorem 2.2, Clairaut). **3.** d of a wedge = d of the first wedge the second, plus minus one to the degree of the first, times the first wedge d of the second (Theorem 2.3). **4.** The dy-wedge-dx term and the dx-wedge-dy term cancel by antisymmetry. **5.** Sum over j of the j-th partial times dx^j wedge dx^I.
 
+
+
+The trap is computing $d$ without the wedge: $d(f \, dx) = df \wedge dx$ -- the wedge and the sign are what make $d^2 = 0$ true, not a convention to forget.
+
 </div>
 </details>
 :::

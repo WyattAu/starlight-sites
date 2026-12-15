@@ -210,6 +210,10 @@ hypotheses cannot be weakened to boundedness, and the theorem's
 equicontinuity clause is load-bearing.
 **6.** The construction extracts one subsequence per base point, and passing through infinitely many stages requires the stages to be countable; the diagonal is indexed by the same countable list. **7.** At each extraction stage, Bolzano-Weierstrass runs on the bounded number sequence of values at that stage's rational, in $\mathbb{R}$. **8.** The $k$-th diagonal member sits in stage $k$, and for fixed $q_j$ the diagonal agrees with stage $j$ from member $j$ on, so it inherits that stage's convergence at $q_j$.
 
+
+
+The trap is extracting a subsequence for ALL points at once: uncountably many points cannot be sequenced -- the diagonal argument handles countably many rationals, and equicontinuity promotes the rest.
+
 </div>
 </details>
 :::

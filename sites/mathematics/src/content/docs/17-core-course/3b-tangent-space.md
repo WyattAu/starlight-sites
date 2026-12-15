@@ -378,7 +378,7 @@ Slot 4: the chain rule in coordinates -- the Jacobians of the transition maps co
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** The derivations of the germ algebra at p. **2.** X maps to the list of X applied to the coordinate germs, an isomorphism onto R^n. **3.** A germ f maps to the i-th partial of f composed with phi inverse, at phi(p). **4.** By the Jacobian matrix of the transition map (Theorem 2.2). **5.** n: the transport is a linear isomorphism.
+**1.** The derivations of the germ algebra at $p$: linear maps on germs satisfying the Leibniz rule. **2.** X maps to the list of X applied to the coordinate germs, an isomorphism onto R^n. **3.** A germ f maps to the i-th partial of f composed with phi inverse, at phi(p). **4.** By the Jacobian matrix of the transition map at $\varphi(p)$ -- the chain rule in coordinates.rem 2.2). **5.** n: the transport is a linear isomorphism.
 
 The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 
@@ -552,6 +552,21 @@ definition must pass. $\blacksquare$
 3. (E) What does the differential of the identity do?
 4. (M) Why is the local diffeomorphism's image open?
 5. (M) Characterise a diffeomorphism's differential at each point.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 1 and 4)</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: the proof assembles the chain rule with the inverse function theorem of Stage G -- both consumed in coordinates.
+
+Slot 4: a local diffeomorphism is an OPEN map -- invariance of domain in charts, or the inverse function theorem directly.
+
+
+
+The trap is reading the inverse function theorem as a global statement: it is LOCAL -- invertibility near $p$, guaranteed by a nonzero differential determinant, which charts transport verbatim.
+
+</div>
+</details>
 
 *Answers:* **1.** An isomorphism df_p makes f a local diffeomorphism at p (Theorem 4.1). **2.** The Euclidean inverse function theorem; the chart transport isomorphism of Theorem 2.1. **3.** It is the identity on the tangent space. **4.** It is F applied to an open subset of its domain, and F is a homeomorphism there. **5.** An isomorphism: the chain rule on f composed with its inverse gives the identity matrices.
 
