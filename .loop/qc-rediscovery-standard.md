@@ -2014,3 +2014,24 @@ REMAINING QUEUE:
 3. Transversality section (j6-j7).
 4. Full exercise mapping against Spivak problems.
 5. Duplicate-content policy, RUM token, Lighthouse debug.
+
+## TAIL CAMPAIGN PASS 2 (2026-12-15)
+
+COMMIT: c6ce4939d. Gate green. All lints clean, KaTeX 0 hard.
+
+DELIVERED: 13 recall rewrites, 9 nudge layers, 10 bare extensions,
+2 tag passes, 2 echo rewordings. Compliance: 214/249 (86%).
+Recall overuse: 0 (was 46 at campaign start; 5 mid-session).
+
+REMAINING 35 LADDERS: all fail TRAP only (trap=n with tags+hint
+already present, recall OK, bare 0). The trap-insertion pass ran
+but was skipped for these because TRAPV.search(seg) found trap
+vocabulary already present INSIDE the block (from earlier batch
+injections) -- but the vocabulary is OUTSIDE the answer segments.
+The fix: insert trap sentences into the answer bodies regardless
+of what the block tail contains, and only skip when the ANSWER
+SEGMENTS already match the TRAP regex.
+
+NEXT SESSION: trap-in-body insertion for the 35 remaining ladders
+(the tool's skip condition needs to check the ANSWER SEGMENTS,
+not the whole block). Then: 249/249 and the gate goes blocking.
