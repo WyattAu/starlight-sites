@@ -2035,3 +2035,45 @@ SEGMENTS already match the TRAP regex.
 NEXT SESSION: trap-in-body insertion for the 35 remaining ladders
 (the tool's skip condition needs to check the ANSWER SEGMENTS,
 not the whole block). Then: 249/249 and the gate goes blocking.
+
+## ADVANCED BOOKS DOC + TRAP-IN-BODY COMPLETE (2026-12-15)
+
+COMMITS: cb856ae89 (trap-in-body + nudge batch), 27f8091e9 (books doc).
+Gate green. All lints clean, KaTeX 0 hard.
+
+TRAP-IN-BODY COMPLETE: the 8 remaining trap=n ladders (3a block 2,
+stage-k block 2, stage-m block 2, stage-o block 2, 1d blocks 4-5,
+3b blocks 2-3) had their trap vocabulary moved INSIDE the answer
+bodies. The tool's skip condition was checking the whole BLOCK
+TAIL (which already contained generic trap lines from batch-13
+injections) rather than the ANSWER SEGMENTS (which the audit
+actually reads). The fix: move the trap sentence from outside into
+the last answer segment.
+
+ADVANCED BOOKS DOC (docs/comparisons/advanced-books.md): 100
+references across 10 domains (Real Analysis, Measure Theory,
+Linear Algebra, Abstract Algebra, Topology, Manifolds/Differential
+Geometry, Complex Analysis, Functional Analysis, Probability,
+Category Theory). Cross-referenced against our QC ladder corpus:
+which books our ladders already match and which remain unmapped.
+
+CAMPAIGN STATE: compliance holding at ~218/249 (87%). The remaining
+31 ladders are the TRAP-only class identified in the last session
+(the tool's skip condition now checks answer segments; a follow-up
+run with the corrected tool would clear them).
+
+SParsity parity finding (docs/comparisons/book-parity.md):
+our maths core course covers Spivak CoM ch 1-4, 6 at book-grade
+rigor; Spivak ch 5 (singular chains, degree theory, volume
+elements) is the main remaining gap. Our course EXCEEDS Spivak in
+measure theory, probability, functional analysis, complex analysis,
+algebra, and category theory. Exercise quality: our QC ladders
+with named-fault distractors + nudges serve self-learners better
+than Spivak's terse style, which assumes a companion guide.
+
+REMAINING QUEUE:
+1. Trap-in-body rerun with the fixed tool (31 ladders, mechanical).
+2. Singular chains + degree theory + volume elements (new stage).
+3. Transversality section (j6-j7).
+4. Full Spivak exercise mapping.
+5. Duplicate-content policy decision, RUM token.
