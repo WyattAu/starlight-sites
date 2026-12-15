@@ -547,11 +547,11 @@ definition must pass. $\blacksquare$
 **Quick check.**
 :::note[Quick check]
 
-1. (H) Formulate the inverse function theorem on manifolds.
-2. (M) Which two theorems does its proof assemble?
-3. (E) What does the differential of the identity do?
-4. (M) Why is the local diffeomorphism's image open?
-5. (M) Characterise a diffeomorphism's differential at each point.
+1. (E) (H) Formulate the inverse function theorem on manifolds.
+2. (E) (M) Which two theorems does its proof assemble?
+3. (M) (E) What does the differential of the identity do?
+4. (H) (M) Why is the local diffeomorphism's image open?
+5. (H) (M) Characterise a diffeomorphism's differential at each point.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 1 and 4)</summary>
@@ -568,6 +568,8 @@ Slot 4: a local diffeomorphism is an OPEN map -- invariance of domain in charts,
 The trap is reading the inverse function theorem as a global statement: it is LOCAL -- invertibility near $p$, guaranteed by a nonzero differential determinant, which charts transport verbatim.
 
 The trap is reading the inverse function theorem as a global statement: it is LOCAL -- invertibility near $p$, guaranteed by a nonzero differential determinant, which charts transport verbatim.
+
+The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
 </div>
 </details>

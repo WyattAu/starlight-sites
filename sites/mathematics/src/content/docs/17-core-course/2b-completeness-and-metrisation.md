@@ -261,14 +261,14 @@ distance at most every diameter, hence $0$. $\blacksquare$
 
 :::note[Quick check]
 
-1. (M) Prove that the sequence $x_j \in F_j$ (with $j, k \geq K$ putting both points in $F_K$) is Cauchy, using the diameters' vanishing.
-2. (M) Locate exactly where completeness enters the nested-sets theorem and where closedness does: name the step each one licenses.
-3. (M) Construct the empty rational intersection explicitly: nested rational intervals around $\sqrt{2}$ with diameters tending to zero.
-4. (H) Explain what the nested-sets theorem becomes for a complete space of functions with the sup-norm, and why the conclusion upgrades from "the limit exists in the big space" to "the convergence is uniform".
-5. (M) Identify the theorem's ancestor in Stage D, and decide what makes this construction a theorem there rather than a definition.
-6. (M) Prove that a Cauchy sequence is bounded, in any metric space.
-7. (H) Trap: two disjoint closed sets in $\mathbb{R}$ can sit at distance zero (the integers, and the shifted reciprocals $n + 1/n$). Reconcile with Cantor's nested-interval theorem, and name the property the sets lack.
-8. (E) Define the diameter of a set, and compute it for $[0, 1] \times {3}$ in $\mathbb{R}^2$.
+1. (E) (M) Prove that the sequence $x_j \in F_j$ (with $j, k \geq K$ putting both points in $F_K$) is Cauchy, using the diameters' vanishing.
+2. (E) (M) Locate exactly where completeness enters the nested-sets theorem and where closedness does: name the step each one licenses.
+3. (M) (M) Construct the empty rational intersection explicitly: nested rational intervals around $\sqrt{2}$ with diameters tending to zero.
+4. (M) (H) Explain what the nested-sets theorem becomes for a complete space of functions with the sup-norm, and why the conclusion upgrades from "the limit exists in the big space" to "the convergence is uniform".
+5. (M) (M) Identify the theorem's ancestor in Stage D, and decide what makes this construction a theorem there rather than a definition.
+6. (M) (M) Prove that a Cauchy sequence is bounded, in any metric space.
+7. (H) (H) Trap: two disjoint closed sets in $\mathbb{R}$ can sit at distance zero (the integers, and the shifted reciprocals $n + 1/n$). Reconcile with Cantor's nested-interval theorem, and name the property the sets lack.
+8. (H) (E) Define the diameter of a set, and compute it for $[0, 1] \times {3}$ in $\mathbb{R}^2$.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 4 and 7)</summary>
@@ -335,6 +335,8 @@ whose absence made slot 3's rational intersection possible.
 $[0, 1] \times {3}$ it is $1$ (the second coordinate never varies).
 Verification: the diameter realises the largest coordinate spread, and
 the frozen coordinate contributes zero.
+
+The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
 </div>
 </details>

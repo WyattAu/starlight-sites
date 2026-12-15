@@ -299,11 +299,11 @@ transformation.
 **Quick check.**
 :::note[Quick check]
 
-1. (E) Describe the dual basis of $e_1, \dots, e_n$, and what each $e^j$ does.
-2. (M) Why is $V \cong V^{**}$ canonical while $V \cong V^*$ is not?
-3. (M) Define the dual map $T^*$.
-4. (E) What does Proposition 2.3 say?
-5. (M) Compute $e^3(v)$ for $v = 2e_1 - e_3$.
+1. (E) (E) Describe the dual basis of $e_1, \dots, e_n$, and what each $e^j$ does.
+2. (E) (M) Why is $V \cong V^{**}$ canonical while $V \cong V^*$ is not?
+3. (M) (M) Define the dual map $T^*$.
+4. (H) (E) What does Proposition 2.3 say?
+5. (H) (M) Compute $e^3(v)$ for $v = 2e_1 - e_3$.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 2 and 3)</summary>
@@ -323,6 +323,8 @@ The trap is assuming the naive reading suffices: the mistake is treating the for
 <div class="wn-spoiler-body">
 
 **1.** Functionals $e^j$ with $e^j(e_i) = \delta_{ij}$: each reads off a single coordinate. **2.** $\operatorname{ev}$ uses no choice of basis; the isomorphism $V \cong V^*$ needs one. **3.** $T^*(\varphi) = \varphi \circ T$. **4.** $T^{**} \circ \operatorname{ev}_V = \operatorname{ev}_W \circ T$: the square commutes. **5.** $-1$: the third coordinate of $v$ survives the evaluation, with its sign.
+
+The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
 </div>
 </details>

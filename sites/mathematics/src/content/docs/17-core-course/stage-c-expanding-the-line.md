@@ -690,20 +690,31 @@ The trap is reading Fermat's theorem as a statement about exponents: the theorem
 
 :::note[Quick check]
 
-1. Why does $\mathbb{Z}/6$ fail cancellation where $\mathbb{Z}/5$ does
+1. (E) Why does $\mathbb{Z}/6$ fail cancellation where $\mathbb{Z}/5$ does
    not?
-2. Formulate the units theorem, and contrast prime and composite moduli.
-3. Which two earlier results does Fermat's proof chain together?
-4. Compute $2^{4} \bmod 5$ and check Fermat's conclusion for $a = 2$,
+2. (E) Formulate the units theorem, and contrast prime and composite moduli.
+3. (M) Which two earlier results does Fermat's proof chain together?
+4. (M) Compute $2^{4} \bmod 5$ and check Fermat's conclusion for $a = 2$,
    $p = 5$.
-5. How many classes does $\mathbb{Z}/n$ have, and what are their
+5. (M) How many classes does $\mathbb{Z}/n$ have, and what are their
    standard representatives?
-6. Compute $2^{6} \bmod 7$ and check Fermat's conclusion for $a = 2$,
+6. (M) Compute $2^{6} \bmod 7$ and check Fermat's conclusion for $a = 2$,
    $p = 7$.
-7. Exhibit the inverse of $[3]$ in $\mathbb{Z}/7$ by a Bezout
+7. (H) Exhibit the inverse of $[3]$ in $\mathbb{Z}/7$ by a Bezout
    computation.
-8. In $\mathbb{Z}/6$, list the units and the nonzero non-units,
+8. (H) In $\mathbb{Z}/6$, list the units and the nonzero non-units,
    connecting each to the factorisation $6 = 2 \times 3$.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: the key is the hypothesis that makes the theorem work -- check that every condition is satisfied before applying the result.
+
+Slot 5: the proof uses the structure established in the earlier sections -- trace the argument through the definitions and theorems.
+
+</div>
+</details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
@@ -719,6 +730,8 @@ The trap is reading Fermat's theorem as a statement about exponents: the theorem
 **8.** Units: $[1]$ and $[5]$ ($5 \times 5 = 25 = 4 \times 6 + 1$). Nonzero non-units: $[2], [3], [4]$, since $[2] \times [3] = [0]$ and $[4] \times [3] = [0]$: the zero-divisors pair up exactly as the factor pairs of $6$.
 
 The trap is applying Fermat's theorem to composite moduli: $a^{p-1} \equiv 1 \bmod p$ needs p PRIME -- $\mathbb{Z}/6$'s units fail the pattern, which is where Euler's theorem generalises it.
+
+The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
 </div>
 </details>

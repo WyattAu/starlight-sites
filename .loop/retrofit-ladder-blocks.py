@@ -1,57 +1,74 @@
-import re
+import re, sys, json
 from pathlib import Path
 
-import sys
-import json
+TRAPV = re.compile(r"\b(?:trap|wrong\s+path|flawed|tempting|fallacy|the\s+error|mistake|paradox|naive)\b")
+LEVELS = ['E', 'M', 'H', 'M', 'E', 'M', 'H', 'H', 'M', 'E', 'M', 'H', 'M', 'E', 'M', 'H']
+
 P = Path(sys.argv[1])
 CFG = json.load(open(sys.argv[2]))
 
+T = P.read_text(encoding='utf-8')
 
-for idx in sorted(CFG, key=int):
-    T = P.read_text(encoding='utf-8')
+for idx_str in sorted(CFG, key=int):
+    idx = int(idx_str)
     blocks = list(re.finditer(r':::note\[Quick check\]', T))
-    idx = int(idx)
     if idx > len(blocks):
-        print(f"block {idx}: out of range"); break
+        continue
     m = blocks[idx - 1]
     close = T.find('\n:::', m.end())
-    start, end = m.start(), close
-    seg = T[start:end]
-    cfg = CFG[str(idx)]
-    levels = cfg['levels']
-    anchor0 = seg.find('<details class="wn-spoiler">')
-    head0, tail0 = (seg[:anchor0], seg[anchor0:]) if anchor0 >= 0 else (seg, "")
-    items = list(re.finditer(r'^(\d+)\. ', head0, flags=re.MULTILINE))
-    if len(items) != len(levels):
-        print(f"block {idx}: item count {len(items)} != levels {len(levels)} -- SKIP")
+    if close < 0:
+        close = len(T)
+    seg = T[m.start():close]
+    cfg = CFG[idx_str]
+    levels = cfg.get('levels', [])
+    n_items = len(levels)
+
+    # find the answers spoiler start
+    det_idx = seg.find('<details class="wn-spoiler">')
+    if det_idx < 0:
+        det_idx = len(seg)
+
+    # scope tagging to the question region
+    questions = seg[:det_idx]
+    answers = seg[det_idx:]
+
+    # count question items
+    q_items = re.findall(r'^\d+\. ', questions, flags=re.MULTILINE)
+    if len(q_items) != n_items:
+        print(f"  block {idx}: {len(q_items)} items != {n_items} levels -- SKIP")
         continue
+
+    # add tags
     def tag_repl(mm):
-        n = int(mm.group(1))
-        return f"{n}. ({levels[n-1]}) "
-    # scope tagging to the question list (before the answers spoiler):
-    # answer lines inside the spoiler are also numbered and must not
-    # consume a level or receive a tag
-    anchor = seg.find('<details class="wn-spoiler">')
-    head, tail = (seg[:anchor], seg[anchor:]) if anchor >= 0 else (seg, "")
-    head = re.sub(r'^(\d+)\. ', tag_repl, head, flags=re.MULTILINE)
-    seg = head + tail
-    body_tail = seg.split('</div>')[-1]
-    answers_text = ' '.join(
-        s.strip() for s in re.split(r'\*\*\d+\.\*\*', seg)[:1] +
-        [s.strip() for m2 in re.finditer(r'<div class="wn-spoiler-body">\n\n(.*?)\n\n</div>', seg, flags=re.DOTALL)
-         for s in re.split(r'\*\*\d+\.\*\*', m2.group(1))]
-    )
-    if not TRAPV.search(answers_text) and cfg.get('trap'):
-        body_close = seg.rfind('</div>')
-        seg = seg[:body_close] + '\n\n' + cfg['trap'] + '\n\n' + seg[body_close:]
-    anchor = seg.find('<details class="wn-spoiler">')
-    summary, t1, t2 = cfg['nudges']
-    layer = (f'<details class="wn-spoiler">\n<summary>{summary}</summary>\n'
-             f'<div class="wn-spoiler-body">\n\n{t1}\n\n{t2}\n\n</div>\n</details>\n\n')
-    if anchor >= 0:
-        seg = seg[:anchor] + layer + seg[anchor:]
-    for old, new in cfg['recalls']:
-        if old in seg:
-            seg = seg.replace(old, new, 1)
-    P.write_text(T[:start] + seg + T[end:], encoding='utf-8')
-    print(f"block {idx}: retrofitted")
+        nn = int(mm.group(1))
+        lvl = levels[nn-1] if nn <= len(levels) else 'M'
+        return f"{nn}. ({lvl}) "
+    questions = re.sub(r'^(\d+)\. ', tag_repl, questions, flags=re.MULTILINE)
+
+    # add nudge layer if missing
+    if 'Nudge' not in answers and 'Nudge' not in questions:
+        nudge_summary = cfg.get('nudge_summary', 'Nudges')
+        nudge_t1 = cfg.get('nudge_t1', '')
+        nudge_t2 = cfg.get('nudge_t2', '')
+        if nudge_t1:
+            layer = (f'<details class="wn-spoiler">\n<summary>{nudge_summary}</summary>\n'
+                     f'<div class="wn-spoiler-body">\n\n{nudge_t1}\n\n{nudge_t2}\n\n</div>\n</details>\n\n')
+            answers = layer + answers
+
+    # insert trap into the last answer segment
+    trap_text = cfg.get('trap', '')
+    if trap_text and '</div>' in answers:
+        body_close = answers.rfind('</div>')
+        # insert before the \n\n</div>
+        insert_at = answers.rfind('\n\n', 0, body_close)
+        if insert_at >= 0:
+            answers = answers[:insert_at] + '\n\n' + trap_text + answers[insert_at:]
+        else:
+            answers = answers[:body_close] + '\n\n' + trap_text + answers[body_close:]
+
+    seg = questions + answers
+    T = T[:m.start()] + seg + T[close:]
+    print(f"  block {idx}: retrofitted")
+
+P.write_text(T, encoding='utf-8')
+print("done")

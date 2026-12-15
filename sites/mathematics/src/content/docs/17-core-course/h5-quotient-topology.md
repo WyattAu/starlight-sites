@@ -213,19 +213,19 @@ $\blacksquare$
 
 :::note[Quick check]
 
-1. (E) Formulate the quotient topology by its open sets.
-2. (E) Formulate the universal property in one sentence.
-3. (M) In the glued interval, which maps $[0, 1] \to Y$ descend to maps
+1. (E) (E) Formulate the quotient topology by its open sets.
+2. (E) (E) Formulate the universal property in one sentence.
+3. (M) (M) In the glued interval, which maps $[0, 1] \to Y$ descend to maps
    of the glued space?
-4. (M) Why is the projection $q$ continuous by construction, and what
+4. (M) (M) Why is the projection $q$ continuous by construction, and what
    does "finest" rule out?
-5. (M) Describe the torus reading: which continuous maps
+5. (M) (M) Describe the torus reading: which continuous maps
    $\mathbb{R}^2 \to Y$ descend to the torus?
-6. (M) Prove that $q$ maps saturated open sets to open sets, by the
+6. (M) (M) Prove that $q$ maps saturated open sets to open sets, by the
    definition of the quotient topology.
-7. (H) Formulate the continuity half of the universal property for the
+7. (H) (H) Formulate the continuity half of the universal property for the
    torus.
-8. (M) Construct a non-example: a map on $[0, 1]$ that fails to descend to
+8. (H) (M) Construct a non-example: a map on $[0, 1]$ that fails to descend to
    the glued interval, and the reason.
 
 <details class="wn-spoiler">
@@ -255,6 +255,8 @@ universal property by making too many $g$ continuous. **5.** Those
 constant on each coset of $\mathbb{Z}^2$, that is, periodic with
 integer periods in both coordinates.
 **6.** $U$ saturated means $U = q^{-1}(q(U))$; if $U$ is open and saturated, $q(U)$ has open preimage $U$, so $q(U)$ is open by the quotient definition. **7.** $g$ on the torus is continuous exactly when its composite with the plane's projection is continuous on $\mathbb{R}^2$. **8.** $g(t) = t$: it sends the identified pair $0, 1$ to different values, so it is not constant on classes and no well-defined descended map exists.
+
+The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
 </div>
 </details>

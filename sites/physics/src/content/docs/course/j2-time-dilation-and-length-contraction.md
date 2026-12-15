@@ -153,26 +153,26 @@ neither story is more real. This is the shape of every relativity
 
 :::note[Quick check]
 
-1. (E) Compute $\gamma$ and the dilated lifetime of a muon at $0.99c$
+1. (E) (E) Compute $\gamma$ and the dilated lifetime of a muon at $0.99c$
    ($\tau_0 = 2.2\,\mu\text{s}$), and the distance covered.
-2. (E) A spaceship passes at $0.8c$. Compute the length of a $100\,\text{m}$
+2. (E) (E) A spaceship passes at $0.8c$. Compute the length of a $100\,\text{m}$
    ship as measured from Earth, and state which dimension does not
    contract.
-3. (M) State whose clock reads proper time, and why both passing
+3. (M) (M) State whose clock reads proper time, and why both passing
    observers can each see the other's clock slow without
    contradiction.
-4. (M) Derive the muon's survival in both frames, and state the
+4. (M) (M) Derive the muon's survival in both frames, and state the
    invariant that makes the two descriptions agree.
-5. (M) Trap: "if you travel fast enough you will see the universe's
+5. (M) (M) Trap: "if you travel fast enough you will see the universe's
    clocks slow and come back younger than your own birthdate."
    Decide the two errors.
-6. (M) GPS satellites orbit at $3.9\,\text{km/s}$. Compute the
+6. (M) (M) GPS satellites orbit at $3.9\,\text{km/s}$. Compute the
    special-relativistic rate loss per day, and state which theory
    supplies the bigger $45\,\mu\text{s/day}$ correction.
-7. (H) The pole-and-barn: a $20\,\text{m}$ pole, a $10\,\text{m}$ barn,
+7. (H) (H) The pole-and-barn: a $20\,\text{m}$ pole, a $10\,\text{m}$ barn,
    $\gamma = 2$. State each frame's story and what protects the
    pole from contradiction.
-8. (H) Synthesise with J1 and C5: state what the Lorentz transformations
+8. (H) (H) Synthesise with J1 and C5: state what the Lorentz transformations
    and the rotation of a vector share, and why the twin's bent
    worldline echoes the skater's bent arms.
 
@@ -225,6 +225,8 @@ rotations preserve length: time and space are coordinates of one
 object. The twin's bent worldline accumulates less proper time the
 way the skater's pulled-in arms raised spin: geometry's
 bookkeeping, in spacetime now instead of on the stool.
+
+The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
 </div>
 </details>

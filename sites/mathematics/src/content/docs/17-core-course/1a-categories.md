@@ -181,11 +181,11 @@ with $n + 1 = 0$, and there is no such natural number.
 **Quick check.**
 :::note[Quick check]
 
-1. (M) Formulate monomorphism in one line.
-2. (H) Identify the pivot of Theorem 2.1's proof.
-3. (M) Why is $\mathbb{N} \hookrightarrow \mathbb{Z}$ epi in $\mathbf{Mon}$?
-4. (M) Why does mono plus epi give an isomorphism in $\mathbf{Set}$?
-5. (M) Define a split epimorphism, and say what it splits.
+1. (E) (M) Formulate monomorphism in one line.
+2. (E) (H) Identify the pivot of Theorem 2.1's proof.
+3. (M) (M) Why is $\mathbb{N} \hookrightarrow \mathbb{Z}$ epi in $\mathbf{Mon}$?
+4. (H) (M) Why does mono plus epi give an isomorphism in $\mathbf{Set}$?
+5. (H) (M) Define a split epimorphism, and say what it splits.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 2 and 5)</summary>
@@ -205,6 +205,8 @@ The trap is assuming the naive reading suffices: the mistake is treating the for
 <div class="wn-spoiler-body">
 
 **1.** $f \circ g_1 = f \circ g_2$ forces $g_1 = g_2$, for all pairs into the domain. **2.** Composing with the inverse $g$ cancels $f$: the cancellation is the whole proof that every invertible map is both mono and epi. **3.** A homomorphism out of $\mathbb{Z}$ is pinned by $f(1)$, since $f(-1)$ is the unique two-sided inverse of $f(1)$. **4.** Mono is injective and epi is surjective THERE -- in $\mathbf{Set}$ the elements make the definitions agree. **5.** There is $g$ with $f \circ g = \operatorname{id}_B$: the section certifies the split.
+
+The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
 </div>
 </details>

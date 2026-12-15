@@ -339,15 +339,15 @@ The parallel axis theorem for the inertia tensor is $I_{jk}' = I_{jk}^{(\mathrm{
 
 :::note[Quick check]
 
-1. (E) (E) Define the inertia tensor and the role of its eigenvectors.
-2. (E) Formulate Euler's equations of motion for torque-free rotation.
-3. (M) Explain what the principal axes are, and why diagonalising into them simplifies the inertia tensor.
-4. (M) State the intermediate-axis theorem, and give its modern
+1. (E) (E) (E) Define the inertia tensor and the role of its eigenvectors.
+2. (E) (E) Formulate Euler's equations of motion for torque-free rotation.
+3. (M) (M) Explain what the principal axes are, and why diagonalising into them simplifies the inertia tensor.
+4. (M) (M) State the intermediate-axis theorem, and give its modern
    demonstration.
-5. (M) Describe the spinning top's precession and what drives it.
-6. (M) Why is the middle-axis rotation unstable, in one sentence?
-7. (H) What role do Euler angles play in rigid body kinematics?
-8. (H) State the gyroscopic precession rate for a spinning top, and
+5. (M) (M) Describe the spinning top's precession and what drives it.
+6. (M) (M) Why is the middle-axis rotation unstable, in one sentence?
+7. (H) (H) What role do Euler angles play in rigid body kinematics?
+8. (H) (H) State the gyroscopic precession rate for a spinning top, and
    name the mass, length, and spin quantities it is built from.
 
 <details class="wn-spoiler">
@@ -379,6 +379,8 @@ angles parameterising orientation: they locate the body frame
 relative to the lab frame. **8.** Omega = m g l / (I3 omega3):
 proportional to the weight times the lever arm, inversely to the
 spin angular momentum.
+
+The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
 </div>
 </details>
