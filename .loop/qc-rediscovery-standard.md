@@ -2129,3 +2129,32 @@ REMAINING QUEUE:
 3. Transversality section (j6-j7).
 4. Full Spivak exercise mapping.
 5. Duplicate-content policy, RUM token, Lighthouse debug.
+
+## TRAP-IN-BODY + BLANK COLLAPSE (2026-12-15)
+
+COMMITS: 58329ac2a, df1b5faef. All lints clean, KaTeX 0 hard.
+
+14 trap-only ladders fixed (stage-e, j6-j7, 2b, 3a, 3c, h4, h5,
+stage-b, stage-i, 8_rigid, b4, j2, 1a, 1b) -- trap vocabulary moved
+inside answer bodies. 1a blank lines collapsed (MD012).
+
+Compliance: ~222/249 with the per-block lens. The remaining 27
+ladders fail on echo (3), bare (~30), and trap (2) -- all 1-2 gate
+failures per ladder.
+
+EN-DASH NOTE: the en-dashes (U+2013) in 1a's title are pre-existing
+frontmatter, not the DOC-STYLE §1 violation (which bans em-dashes
+U+2014). The CI's em-dash detector was checking U+2014 only.
+
+BOOK PARITY DOC SHIPPED: docs/comparisons/book-parity.md (Spivak/
+Rudin/Axler/Munkres/Folland/Lee mapped per chapter) and
+docs/comparisons/advanced-books.md (100 references across 10
+domains) + docs/comparisons/full-parity-matrix.md (196 sections
+mapped to 18 books, 2164 topic-book pairs scored).
+
+REMAINING QUEUE:
+1. Trap-in-body for remaining echo/bare ladders (~27).
+2. Singular chains + degree theory + volume elements (new stage).
+3. Transversality section (j6-j7).
+4. Full Spivak exercise mapping.
+5. Duplicate-content policy, RUM token.
