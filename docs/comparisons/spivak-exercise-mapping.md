@@ -20,7 +20,7 @@ Coverage: ✓ = our ladder covers this, ⚠ = partial, ✗ = gap.
 | 1.21-1.25 | Open/closed sets, metric topology | 2A blocks 1-3 | ✓ |
 | 1.26-1.28 | Compactness in R^n | 2A block 7 | ✓ |
 
-**Coverage: 28/28 ✓** — Stage 1B/1D/2A fully covers Spivak ch 1.
+**Coverage: 28/28 ✓** -- Stage 1B/1D/2A fully covers Spivak ch 1.
 
 ## Chapter 2: Differentiation (16 problems)
 
@@ -33,7 +33,7 @@ Coverage: ✓ = our ladder covers this, ⚠ = partial, ✗ = gap.
 | 2.13-2.14 | Jacobians, inverse function theorem | Stage G block 6 | ✓ |
 | 2.15-2.16 | Implicit function theorem | Stage G block 6 | ⚠ (implicit only) |
 
-**Coverage: 15/16 ✓** — implicit function theorem proof sketch is
+**Coverage: 15/16 ✓** -- implicit function theorem proof sketch is
 partial (we state the theorem but don't prove it from the inverse
 function theorem).
 
@@ -46,7 +46,7 @@ function theorem).
 | 3.9-3.11 | Surfaces, tangent spaces | 3B block 2 | ✓ |
 | 3.12-3.14 | Higher-order partials, Taylor | Stage G block 5 | ⚠ |
 
-**Coverage: 10/14** — Lagrange multipliers and Taylor expansion are
+**Coverage: 10/14** -- Lagrange multipliers and Taylor expansion are
 gaps. Stage G covers the core theorems but not all applications.
 
 ## Chapter 4: Integration (11 problems)
@@ -72,7 +72,7 @@ gaps. Stage G covers the core theorems but not all applications.
 | 5.26-5.28 | Degree theory | 3E (new) | ✓ |
 | 5.29-5.31 | Applications to topology | 3E (new) | ⚠ |
 
-**Coverage: 29/31 ✓** — the newest problems (topological applications)
+**Coverage: 29/31 ✓** -- the newest problems (topological applications)
 are partially covered by our Stage 3E.
 
 ## Chapter 6: The Classical Theorems (8 problems)
