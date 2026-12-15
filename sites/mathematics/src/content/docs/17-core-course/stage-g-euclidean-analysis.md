@@ -1166,7 +1166,7 @@ connects the eigenvalues to the leading principal minors.
 \mathbf{h} + R_2(\mathbf{h})$, where $\|R_2(\mathbf{h})\| =
 o(\|\mathbf{h}\|^2)$.
 
-**2.** $H_f = \egin{pmatrix} 2y & 2x \ 2x & 0 \end{pmatrix}$ --
+**2.** $H_f = \begin{pmatrix} 2y & 2x \ 2x & 0 \end{pmatrix}$ --
 the Hessian of $f(x, y) = x^2 y$.
 
 **3.** $e^x \cos y \pprox 1 + x + \rac{1}{2}(x^2 - y^2)$ to second
@@ -1186,7 +1186,7 @@ g''(0) + R$. Since $g'(t) = Df(\mathbf{a} + t\mathbf{h}) \cdot
 $R = \rac{1}{2} \mathbf{h}^T H_f(\mathbf{a} + 	heta\mathbf{h})
 \mathbf{h}$ for some $	heta \in (0, 1)$.
 
-**6.** $H_f = \egin{pmatrix} 2 & 1 \ 1 & 2 \end{pmatrix}$,
+**6.** $H_f = \begin{pmatrix} 2 & 1 \ 1 & 2 \end{pmatrix}$,
 eigenvalues $3$ and $1$: both positive, so the critical point at the
 origin is a strict minimum.
 
@@ -1264,7 +1264,7 @@ $G^{-1}(u, v) = (\psi(u, v), \phi(u, v))$. Then $F(\psi(u,v),
 $F(\mathbf{x}, \phi(\mathbf{x}, \mathbf{0})) = \mathbf{0}$: the
 implicit function is $\mathbf{y} = \phi(\mathbf{x}, \mathbf{0})$.
 
-**2.** The block structure of $DG$ is $\egin{pmatrix} I & 0 \
+**2.** The block structure of $DG$ is $\begin{pmatrix} I & 0 \
 \partial F/\partial \mathbf{x} & \partial F/\partial \mathbf{y}
 \end{pmatrix}$, which is invertible iff $\partial F/\partial
 \mathbf{y}$ is invertible -- the lower-right block must be
