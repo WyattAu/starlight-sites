@@ -1023,7 +1023,7 @@ $\blacksquare$
 
 $\bar{x} = \frac{3(5) + 7(15) + 5(25)}{15} = \frac{15 + 105 + 125}{15} = \frac{245}{15} = \frac{49}{3}$.
 
-$\sigma^2 = \frac{\sum fx^2}{n} - \bar{x}^2 = \frac{3(25) + 7(225) + 5(625)}{15} - \left(\frac{49}{3}\right)^2 = \frac{4655}{15} - \frac{2401}{9} = \frac{931}{3} - \frac{2401}{9} = \frac{2793 - 2401}{9} = \frac{392}{9} pprox 43.6$.
+$\sigma^2 = \frac{\sum fx^2}{n} - \bar{x}^2 = \frac{3(25) + 7(225) + 5(625)}{15} - \left(\frac{49}{3}\right)^2 = \frac{4655}{15} - \frac{2401}{9} = \frac{931}{3} - \frac{2401}{9} = \frac{2793 - 2401}{9} = \frac{392}{9} \pprox 43.6$.
 
 $\blacksquare$
 

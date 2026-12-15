@@ -641,7 +641,7 @@ it can actually reduce their lifespan.
 
 4. Explain three differences between BIOS and UEFI.
 
-5. Design a truth table for the Boolean expression $(A \cdot B) + (ar{A} \cdot C)$.
+5. Design a truth table for the Boolean expression $(A \cdot B) + (\ar{A} \cdot C)$.
 
 6. Explain the difference between contiguous and linked file allocation methods.
 

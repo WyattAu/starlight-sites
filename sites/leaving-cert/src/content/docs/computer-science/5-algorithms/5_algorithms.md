@@ -541,7 +541,7 @@ print(activity_selection(activities))
 
 **Proof that the greedy choice is optimal.** By always choosing the activity with the earliest
 Finish time, we maximise the remaining time for other activities. Any optimal solution that does Not
-include this activity can be modified to include it without reducing the total count. $lacksquare$
+include this activity can be modified to include it without reducing the total count. $\lacksquare$
 
 ## Backtracking in Detail (HL)
 
@@ -721,7 +721,7 @@ otherwise.
 - If `target` is not in the array: no index satisfies `arr[i] == target`. So the loop completes
   without returning, and the function returns -1.
 
-Both cases are correct. $lacksquare$
+Both cases are correct. $\lacksquare$
 
 ### Proof: Bubble Sort Correctness
 
@@ -738,7 +738,7 @@ position $n - k - 1$ (one position left of the previously sorted elements). Afte
 elements Are sorted.
 
 Termination: After $n-1$ passes, $n-1$ elements are sorted, so all $n$ elements are sorted.
-$lacksquare$
+$\lacksquare$
 
 ## Greedy vs Dynamic Programming (HL)
 

@@ -592,7 +592,7 @@ public static boolean isPalindrome(String s) {
 **Proof of correctness.** The loop compares characters at symmetric positions: position 0 with
 Position n-1, position 1 with position n-2, etc. If any pair differs, the string is not a palindrome
 and the method returns false. If all pairs match, the string reads the same forwards and backwards,
-So it is a palindrome. $lacksquare$
+So it is a palindrome. $\lacksquare$
 
 **String reversal (iterative):**
 

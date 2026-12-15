@@ -975,6 +975,346 @@ The trap is quoting the fixed-point theorem without checking the self-map condit
 
 :::
 
+
+## 10. Lagrange Multipliers: Constrained Extrema
+
+To find the extrema of $f$ restricted to a constraint surface
+$g(\mathbf{x}) = c$, one uses Lagrange multipliers: at a constrained
+extremum, $
+abla f = \lambda 
+abla g$ for some scalar $\lambda$ (the
+multiplier). The proof uses the implicit function theorem to
+parametrise the constraint surface and the chain rule to express the
+restricted derivative.
+
+The method reduces a constrained problem to an unconstrained system:
+solve $
+abla f = \lambda 
+abla g$ together with $g(\mathbf{x}) = c$.
+The multiplier $\lambda$ measures the sensitivity of the optimum to
+the constraint's tightness.
+
+:::note[Quick check]
+
+1. (E) State the Lagrange multiplier condition for optimising $f$
+   subject to $g = c$.
+2. (M) Find the extrema of $f(x, y) = xy$ on the circle
+   $x^2 + y^2 = 1$.
+3. (M) Explain why $
+abla f = \lambda 
+abla g$ at a constrained
+   extremum, using the implicit function theorem.
+4. (M) Compute the maximum of $f(x, y) = x + 2y$ on the ellipse
+   $x^2/4 + y^2 = 1$.
+5. (H) Prove the Lagrange multiplier theorem using the implicit
+   function theorem and the chain rule.
+6. (M) Interpret the multiplier $\lambda$ geometrically.
+7. (H) Extend Lagrange multipliers to two constraints.
+8. (H) Show that the multipliers measure sensitivity: $\lambda =
+   \partial f^*/\partial c$ at the optimum.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 5)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: the implicit function theorem parametrises the constraint
+surface near a regular point -- the chain rule then gives the
+restricted derivative, which must vanish at an extremum.
+
+Slot 5: the proof uses the rank theorem to flatten the constraint
+surface to a hyperplane, where the unconstrained optimality condition
+applies -- the multiplier is the rate of change along the normal
+direction.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $
+abla f(\mathbf{x}) = \lambda 
+abla g(\mathbf{x})$ and
+$g(\mathbf{x}) = c$, for some scalar $\lambda$.
+
+**2.** The constraint gives $x^2 + y^2 = 1$; $
+abla f = (y, x)$,
+$
+abla g = (2x, 2y)$. Setting $y = 2\lambda x$ and $x = 2\lambda y$:
+either $\lambda = \pm 1/2$, giving $(\pm 1/\sqrt{2}, \pm 1/\sqrt{2})$.
+The maximum is $f = 1/2$ at $(1/\sqrt{2}, 1/\sqrt{2})$; the minimum is
+$f = -1/2$ at $(-1/\sqrt{2}, -1/\sqrt{2})$.
+
+**3.** By the implicit function theorem, the constraint surface is
+locally a graph $y = h(x)$. The restricted function $	ilde{f}(x) =
+f(x, h(x))$ has $	ilde{f}'(x) = f_x + f_y h'(x) = 0$ at an extremum.
+Since $h'(x) = -g_x/g_y$, this gives $f_x/f_y = g_x/g_y$, which is
+$
+abla f = \lambda 
+abla g$.
+
+**4.** $
+abla f = (1, 2)$, $
+abla g = (x/2, y)$. Setting $
+abla f =
+\lambda 
+abla g$: $1 = \lambda x/2$ and $2 = \lambda y$, so $x =
+2/\lambda$ and $y = 4/\lambda$. Substituting into $x^2/4 + y^2 = 1$:
+$1/\lambda^2 + 4/\lambda^2 = 1$, so $\lambda = \pm\sqrt{5}$. The
+maximum is at $(2/\sqrt{5}, 4/\sqrt{5})$ with $f = 2/\sqrt{5} + 8/\sqrt{5}
+= 10/\sqrt{5} = 2\sqrt{5}$.
+
+**5.** By the rank theorem, the constraint surface $g(\mathbf{x}) = c$
+is locally a graph $x_{n} = h(x_1, \ldots, x_{n-1})$ when
+$\partial g/\partial x_n 
+eq 0$. The restricted function
+$	ilde{f} = f(x_1, \ldots, x_{n-1}, h(x_1, \ldots, x_{n-1}))$ has
+$\partial	ilde{f}/\partial x_i = \partial f/\partial x_i +
+(\partial f/\partial x_n)(\partial h/\partial x_i)$ for $i < n$. At an
+extremum, all these vanish. Setting $\lambda = -(\partial f/\partial
+x_n)/(\partial g/\partial x_n)$ gives $
+abla f = \lambda 
+abla g$.
+The implicit function theorem guarantees $h$ exists and is smooth.
+
+**6.** $\lambda$ measures how much the optimal value changes when the
+constraint level $c$ changes: $\lambda = \partial f^*/\partial c$ --
+the shadow price of the constraint.
+
+**7.** With two constraints $g_1 = c_1$ and $g_2 = c_2$, the condition
+becomes $
+abla f = \lambda_1 
+abla g_1 + \lambda_2 
+abla g_2$ with
+two multipliers, provided $
+abla g_1$ and $
+abla g_2$ are linearly
+independent.
+
+**8.** Define $f^*(c)$ as the optimal value at constraint level $c$.
+The envelope theorem gives $\partial f^*/\partial c = \lambda$ --
+perturbing the constraint by $dc$ changes the optimum by $\lambda \,
+dc$.
+
+</div>
+</details>
+
+The trap is applying Lagrange multipliers without checking that the
+constraint qualification $
+abla g 
+eq 0$ holds: if $
+abla g = 0$ at
+the extremum, the implicit function theorem fails and the multiplier
+may not exist.
+
+:::
+
+## 11. Taylor's Theorem in Several Variables
+
+Taylor's theorem approximates a $C^{k+1}$ function near a point by a
+polynomial of degree $k$, with an explicit remainder. In several
+variables, the polynomial involves the Hessian matrix of second
+partials and the multi-index notation for higher-order terms.
+
+The first-order approximation is
+$$f(\mathbf{a} + \mathbf{h}) \pprox f(\mathbf{a}) + Df(\mathbf{a})
+\cdot \mathbf{h},$$
+and the second-order approximation adds
+$$\rac{1}{2} \mathbf{h}^T H_f(\mathbf{a}) \mathbf{h},$$
+where $H_f$ is the Hessian matrix of second partials.
+
+:::note[Quick check]
+
+1. (E) Write the second-order Taylor expansion of $f$ near
+   $\mathbf{a}$.
+2. (E) Compute the Hessian of $f(x, y) = x^2 y$.
+3. (M) Approximate $f(x, y) = e^x \cos y$ near the origin to second
+   order.
+4. (M) Show that the Hessian is symmetric when $f \in C^2$.
+5. (H) Prove Taylor's theorem in several variables using the
+   one-dimensional theorem on $f(\mathbf{a} + t\mathbf{h})$.
+6. (M) Use Taylor expansion to classify the critical point of
+   $f(x, y) = x^2 + xy + y^2$.
+7. (H) Explain why the Hessian's eigenvalues determine the critical
+   point's type.
+8. (M) Compute the second-order approximation of $e^{-(x^2+y^2)}$
+   near the origin.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: restrict $f$ to the line $\mathbf{a} + t\mathbf{h}$ and apply
+the one-dimensional Taylor theorem -- the derivatives along the line
+are the directional derivatives, which the Hessian captures.
+
+Slot 7: at a critical point, the Hessian's eigenvalues determine
+whether the quadratic form is positive definite (minimum), negative
+definite (maximum), or indefinite (saddle) -- Sylvester's criterion
+connects the eigenvalues to the leading principal minors.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $f(\mathbf{a} + \mathbf{h}) = f(\mathbf{a}) + Df(\mathbf{a})
+\cdot \mathbf{h} + \rac{1}{2}\mathbf{h}^T H_f(\mathbf{a})
+\mathbf{h} + R_2(\mathbf{h})$, where $\|R_2(\mathbf{h})\| =
+o(\|\mathbf{h}\|^2)$.
+
+**2.** $H_f = \egin{pmatrix} 2y & 2x \ 2x & 0 \end{pmatrix}$ --
+the Hessian of $f(x, y) = x^2 y$.
+
+**3.** $e^x \cos y \pprox 1 + x + \rac{1}{2}(x^2 - y^2)$ to second
+order near $(0, 0)$: the linear terms come from $
+abla f(0,0) = (1,
+0)$, and the quadratic terms from the Hessian.
+
+**4.** $\partial^2 f/\partial x_i \partial x_j = \partial^2 f/\partial
+x_j \partial x_i$ by Clairaut's theorem (Stage G block 5), which
+requires $f \in C^2$ -- the Hessian is symmetric.
+
+**5.** Define $g(t) = f(\mathbf{a} + t\mathbf{h})$. By the
+one-dimensional Taylor theorem, $g(1) = g(0) + g'(0) + \rac{1}{2}
+g''(0) + R$. Since $g'(t) = Df(\mathbf{a} + t\mathbf{h}) \cdot
+\mathbf{h}$ and $g''(t) = \mathbf{h}^T H_f(\mathbf{a} + t\mathbf{h})
+\mathbf{h}$, this gives the multivariable expansion. The remainder is
+$R = \rac{1}{2} \mathbf{h}^T H_f(\mathbf{a} + 	heta\mathbf{h})
+\mathbf{h}$ for some $	heta \in (0, 1)$.
+
+**6.** $H_f = \egin{pmatrix} 2 & 1 \ 1 & 2 \end{pmatrix}$,
+eigenvalues $3$ and $1$: both positive, so the critical point at the
+origin is a strict minimum.
+
+**7.** Sylvester's criterion: the Hessian is positive definite iff all
+leading principal minors are positive. If all eigenvalues are
+positive, the quadratic form is positive definite -- local minimum.
+If all negative -- local maximum. If mixed -- saddle.
+
+**8.** $e^{-(x^2+y^2)} \pprox 1 - (x^2 + y^2)$ to second order: the
+expansion of $e^{-u}$ is $1 - u + \rac{u^2}{2} - \cdots$ with $u =
+x^2 + y^2$, and $u^2$ is fourth order -- dropped.
+
+</div>
+</details>
+
+The trap is confusing the Hessian matrix with the second differential:
+the Hessian is the matrix of second partials, while the second
+differential is the bilinear form it defines -- they are related by
+$d^2 f_p(\mathbf{h}, \mathbf{k}) = \mathbf{h}^T H_f(\mathbf{p})
+\mathbf{k}$.
+
+:::
+
+## 12. The Implicit Function Theorem: Proof
+
+The implicit function theorem's proof reduces to the inverse function
+theorem. Given $F(\mathbf{x}, \mathbf{y}) = \mathbf{0}$ with
+$\partial F/\partial \mathbf{y}$ invertible at $(\mathbf{a},
+\mathbf{b})$, define $G(\mathbf{x}, \mathbf{y}) = (\mathbf{x},
+F(\mathbf{x}, \mathbf{y}))$. The differential $DG$ is invertible, so
+by the inverse function theorem $G$ is locally invertible. The
+implicit function is recovered from the inverse of $G$.
+
+:::note[Quick check]
+
+1. (H) Prove the implicit function theorem from the inverse function
+   theorem.
+2. (M) Explain why $\partial F/\partial \mathbf{y}$ must be invertible.
+3. (M) Compute the derivative of the implicit function.
+4. (H) Show that the implicit function is as smooth as $F$.
+5. (M) Apply the implicit function theorem to $x^2 + y^2 = 1$ near
+   $(1, 0)$.
+6. (H) Explain why the theorem is local, not global.
+7. (M) What goes wrong at a point where $\partial F/\partial \mathbf{y}
+   = 0$?
+8. (H) Connect the implicit function theorem to the preimage theorem.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 1 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 1: define $G(\mathbf{x}, \mathbf{y}) = (\mathbf{x},
+F(\mathbf{x}, \mathbf{y}))$ -- the inverse function theorem applied
+to $G$ at $(\mathbf{a}, \mathbf{b})$ gives a local inverse
+$G^{-1}$, and the implicit function is the second component of
+$G^{-1}(\mathbf{x}, \mathbf{0})$.
+
+Slot 6: the implicit function theorem is LOCAL -- it guarantees the
+implicit function near $(\mathbf{a}, \mathbf{b})$ only -- extending
+globally requires additional hypotheses (compactness, properness).
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Define $G(\mathbf{x}, \mathbf{y}) = (\mathbf{x},
+F(\mathbf{x}, \mathbf{y}))$. Since $\partial F/\partial \mathbf{y}$ is
+invertible, $DG_{(\mathbf{a},\mathbf{b})}$ is invertible. By the
+inverse function theorem, $G$ has a local inverse $G^{-1}$. Write
+$G^{-1}(u, v) = (\psi(u, v), \phi(u, v))$. Then $F(\psi(u,v),
+\phi(u,v)) = v$, so $\phi(\mathbf{a}, \mathbf{0}) = \mathbf{b}$ and
+$F(\mathbf{x}, \phi(\mathbf{x}, \mathbf{0})) = \mathbf{0}$: the
+implicit function is $\mathbf{y} = \phi(\mathbf{x}, \mathbf{0})$.
+
+**2.** The block structure of $DG$ is $\egin{pmatrix} I & 0 \
+\partial F/\partial \mathbf{x} & \partial F/\partial \mathbf{y}
+\end{pmatrix}$, which is invertible iff $\partial F/\partial
+\mathbf{y}$ is invertible -- the lower-right block must be
+invertible for the whole matrix to be.
+
+**3.** Differentiating $F(\mathbf{x}, \phi(\mathbf{x})) = 0$ by the
+chain rule: $\partial F/\partial \mathbf{x} + (\partial F/\partial
+\mathbf{y})(\partial \phi/\partial \mathbf{x}) = 0$, giving $\partial
+\phi/\partial \mathbf{x} = -(\partial F/\partial \mathbf{y})^{-1}
+(\partial F/\partial \mathbf{x})$.
+
+**4.** The implicit function $\phi$ is as smooth as $F$ because
+$G^{-1}$ is as smooth as $G$ (by the inverse function theorem), and
+$\phi$ is the second component of $G^{-1}$. If $F$ is $C^k$, then
+$\phi$ is $C^k$.
+
+**5.** Near $(1, 0)$ on the circle $x^2 + y^2 = 1$:
+$\partial F/\partial y = 2y = 0$ at $(1, 0)$, so the theorem does NOT
+apply with $y$ as the dependent variable. But $\partial F/\partial x =
+2x = 2 
+eq 0$, so $x$ can be expressed as a function of $y$: $x =
+\sqrt{1 - y^2}$ near $(1, 0)$.
+
+**6.** The theorem is local because the inverse function theorem only
+provides a LOCAL inverse: the implicit function exists near
+$(\mathbf{a}, \mathbf{b})$ but may fail elsewhere -- the circle
+$y = \sqrt{1 - x^2}$ works near $(1, 0)$ but not globally.
+
+**7.** If $\partial F/\partial \mathbf{y} = 0$ at a point, the
+implicit function theorem does not apply -- the equation may have no
+solution, multiple solutions, or a solution that is not smooth: the
+cusp $y^2 = x^3$ at the origin is the standard example.
+
+**8.** The preimage theorem follows from the implicit function
+theorem: if $f: M 	o N$ is smooth and $y$ is a regular value, then
+in coordinates $f$ becomes a projection, and the implicit function
+theorem gives local charts for $f^{-1}(y)$ as a submanifold.
+
+</div>
+</details>
+
+The trap is confusing the implicit function theorem with the inverse
+function theorem: the IFT gives a LOCAL inverse for $G$, while the
+implicit function theorem extracts the implicit relation -- the
+reduction from one to the other is the proof's content.
+
+:::
+
+
+
 ## Stage Gate
 
 :::caution[Pass mark: four of five]

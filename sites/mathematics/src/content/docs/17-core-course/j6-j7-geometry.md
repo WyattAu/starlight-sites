@@ -325,7 +325,7 @@ $\dim f^{-1}(y) = \dim M - \dim N$.
 is surjective. By the rank theorem, there exist coordinates near $p$ and
 $y$ in which $f$ is the projection $(x^1, \ldots, x^m) \mapsto (x^1, \ldots, x^n)$.
 The preimage is $\{x^{n+1} = \cdots = x^m = 0\}$, which is locally a
-submanifold of dimension $m - n$. $lacksquare$
+submanifold of dimension $m - n$. $\lacksquare$
 
 The preimage theorem is the workhorse: it produces submanifolds from
 equations, guarantees that generic intersections are transverse, and
