@@ -292,7 +292,7 @@ next stage's raw material.
 
 Slot 5: Stage C's least-upper-bound theorem for rationals RETIRES -- the cuts prove it rather than assume it.
 
-Slot 8: the union of the $q^*$ for $q < 1/2$ IS the cut $(1/2)^*$ -- the supremum construction cannot fail to contain its witnesses.
+ The trap is treating cuts as notation for rationals: a cut is a SET of rationals with its own completeness -- the irrationals it admits are the entire point.Slot 8: the union of the $q^*$ for $q < 1/2$ IS the cut $(1/2)^*$ -- the supremum construction cannot fail to contain its witnesses.
 
 </div>
 </details>
@@ -425,7 +425,7 @@ dispute.
 
 Slot 5: two decimals name one real exactly when one ends in trailing 9s -- the recurring-9 twin is the only ambiguity.
 
-Slot 7: $1/3 = 0.333\ldots$ REPEATS, and repeating means rational -- consistency, not contradiction.
+ The trap is treating $0.999\ldots$ as approaching 1: the decimal notation names a least upper bound -- $0.999\ldots$ IS 1, by completeness, not by a limit process that never arrives.Slot 7: $1/3 = 0.333\ldots$ REPEATS, and repeating means rational -- consistency, not contradiction.
 
 </div>
 </details>
@@ -559,7 +559,7 @@ manufactured points, no listing survives.
 
 Slot 4: if the irrationals were countable, their union with the countable rationals would make $[0, 1]$ countable -- but the diagonal construction builds a missing real.
 
-Slot 7: the manufactured number avoids every rational on the list -- digits in $\{5, 6\}$ keep it off the terminating-decimal twins.
+ The trap is diagonalising against the rationals directly: Cantor's construction needs the LIST to enumerate candidates whose decimal expansions are unique -- diagonalise against the reals, not the fractions.Slot 7: the manufactured number avoids every rational on the list -- digits in $\{5, 6\}$ keep it off the terminating-decimal twins.
 
 </div>
 </details>
@@ -664,7 +664,7 @@ accident of $\mathbb{N}$'s simple shape.
 
 Slot 3: a limit position has no immediate predecessor -- transfinite induction handles it by the all-smaller-members clause, which classical induction lacks.
 
-Slot 6: append one point after all of $\mathbb{N}$ -- the order type $\omega + 1$ is well-ordered and NOT isomorphic to $\omega$.
+ The trap is assuming every infinite well-order looks like $\omega$: appending a point gives a genuinely new order type -- the ordinals climb far beyond the counting numbers.Slot 6: append one point after all of $\mathbb{N}$ -- the order type $\omega + 1$ is well-ordered and NOT isomorphic to $\omega$.
 
 </div>
 </details>
@@ -811,7 +811,7 @@ use.
 
 Slot 3: the climb appends choice-selected strict upper bounds -- Hartogs' lemma is what stops it before the set outruns itself.
 
-Slot 7: if Zorn delivered a maximal CHAIN rather than a maximal element, nothing would force that chain's union to cover $X$.
+ The trap is quoting Zorn's lemma as if the chain's union were automatically a member of the chain: maximality of the CHAIN is not maximality of an ELEMENT -- the hypothesis does that work.Slot 7: if Zorn delivered a maximal CHAIN rather than a maximal element, nothing would force that chain's union to cover $X$.
 
 </div>
 </details>

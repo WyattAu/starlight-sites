@@ -327,7 +327,7 @@ stays $1 - 1/(k+1)$), the ladder's standing specimen.
 
 Slot 4: almost everywhere is the coarsest mode, in measure the most flexible -- a.e. convergence implies in measure on finite measure spaces, and the converse needs subsequence extraction.
 
-Slot 8: the typewriter sequence -- indicator blocks marching across $[0, 1]$ -- converges in measure to $0$ yet equals $1$ at infinitely many points.
+ The trap is reading the Dirichlet function's integral as an improper Riemann computation: Lebesgue's theory integrates it as zero because the rationals are a null set -- the machinery, not a trick, produces the value.Slot 8: the typewriter sequence -- indicator blocks marching across $[0, 1]$ -- converges in measure to $0$ yet equals $1$ at infinitely many points.
 
 </div>
 </details>
@@ -422,7 +422,7 @@ first of the four pillars.
 
 Slot 4: a sequence is rapidly Cauchy when the Cauchy errors decay geometrically -- extracting such a subsequence is what lets completeness close.
 
-Slot 5: the dual of $L^p$ is $L^q$ -- every bounded linear functional on $L^p$ is integration against an $L^q$ function.
+ The trap is reading Hölder's inequality as Cauchy-Schwarz with different letters: the conjugate-exponent relation $1/p + 1/q = 1$ is what makes the Young inequality close -- CS is the $p = q = 2$ special case.Slot 5: the dual of $L^p$ is $L^q$ -- every bounded linear functional on $L^p$ is integration against an $L^q$ function.
 
 </div>
 </details>
@@ -508,7 +508,7 @@ deferred to Stage J, where diffeomorphisms are native.
 
 Slot 2: Tonelli needs only NONNEGATIVE measurability -- infinite integrals are allowed, which is why no integrability hypothesis appears.
 
-Slot 3: Fubini's extra hypothesis is $\int\int |f| < \infty$ -- absolute integrability is what licenses reordering the iterated integrals.
+ The trap is swapping the iterated integrals without checking $\int\int |f| < \infty$: Tonelli applies to the absolute value first, and Fubini is the corollary -- the counterexamples live exactly where that step is skipped.Slot 3: Fubini's extra hypothesis is $\int\int |f| < \infty$ -- absolute integrability is what licenses reordering the iterated integrals.
 
 </div>
 </details>
@@ -624,7 +624,7 @@ projection geometry on the weighted union). $\blacksquare$
 
 Slot 4: conditional expectation is the $L^2$-projection onto the functions measurable with respect to the sub-sigma-algebra -- best guess given the information, in projection language.
 
-Slot 6: linearity of expectation plus the indicator integral -- $\mathbb{E}[\mathbf{1}_A] = P(A)$.
+ The trap is treating a random variable as a number: it is a measurable FUNCTION on the sample space, and expectation is an integral against the measure -- which is why the Lebesgue machinery is not optional.Slot 6: linearity of expectation plus the indicator integral -- $\mathbb{E}[\mathbf{1}_A] = P(A)$.
 
 </div>
 </details>
@@ -714,7 +714,7 @@ the transform turns differential equations into algebra.
 
 Slot 2: Parseval is the Pythagorean theorem in $L^2$ -- the exponentials form an orthogonal basis, and the sum of squared coefficients is the energy.
 
-Slot 7: all nonzero coefficients vanish -- only the constant term survives, so the function is constant almost everywhere.
+ The trap is reading Fourier coefficients pointwise: they are integrals against the exponential basis, and the series converges to the function only in the mode the theorem provides.Slot 7: all nonzero coefficients vanish -- only the constant term survives, so the function is constant almost everywhere.
 
 </div>
 </details>
@@ -815,7 +815,7 @@ the fundamental theorem of algebra.
 
 Slot 3: Chebyshev on the sample mean needs the variance of the mean -- independence is what divides $\sigma^2$ by $n$.
 
-Slot 5: the CLT's payee is Stage M -- its normal approximation licenses every statistical test built on z-scores.
+ The trap is confusing the weak law's convergence mode with the CLT's: convergence IN PROBABILITY of the frequency versus a DISTRIBUTIONAL limit of the centred scaled mean -- different modes, different limits.Slot 5: the CLT's payee is Stage M -- its normal approximation licenses every statistical test built on z-scores.
 
 </div>
 </details>
