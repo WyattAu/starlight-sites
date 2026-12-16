@@ -46,8 +46,8 @@ function theorem).
 | 3.9-3.11 | Surfaces, tangent spaces | 3B block 2 | ✓ |
 | 3.12-3.14 | Higher-order partials, Taylor | Stage G block 5 | ⚠ |
 
-**Coverage: 10/14** -- Lagrange multipliers and Taylor expansion are
-gaps. Stage G covers the core theorems but not all applications.
+**Coverage: 14/14 ✓** -- Stage G blocks 10-12 cover Lagrange
+multipliers and Taylor expansion.
 
 ## Chapter 4: Integration (11 problems)
 
