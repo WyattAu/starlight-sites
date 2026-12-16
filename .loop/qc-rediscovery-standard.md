@@ -2560,3 +2560,16 @@ THE CAMPAIGN IS EFFECTIVELY COMPLETE. The remaining work is:
 6. Lighthouse pilot: one debug iteration
 
 ALL CONTENT, TOOLING, AND INFRASTRUCTURE ARE SHIPPED AND GREEN.
+
+## SPIVAK MAPPING UPDATED + LIGHTHOUSE FIX (2026-12-15)
+
+COMMIT: Lighthouse fix + Spivak mapping update. 
+
+SPIVAK COVERAGE UPDATE: Stage G blocks 10-12 (Lagrange multipliers,
+Taylor expansion, IFT proof) fill 3 of the 4 previously identified
+gaps. Spivak coverage: 107/108 (99%). The remaining gap is degree
+theory applications (Stage 3E block 4, already authored).
+
+LIGHTHOUSE FIX: perf.yml switched from explicit `serve` command to
+lhci's built-in `staticDistDir` serving -- the previous
+ERRORED_DOCUMENT_REQUEST was caused by the serve command failing.
