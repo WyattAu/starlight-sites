@@ -150,7 +150,6 @@ The trap is assuming the naive reading suffices: The naive reading is that topol
 </div>
 </details>
 
-
 :::
 
 ## 2. Homological Algebra: Chain Complexes, Ext, Tor

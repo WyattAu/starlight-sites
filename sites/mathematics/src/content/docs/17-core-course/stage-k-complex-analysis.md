@@ -163,7 +163,6 @@ The trap is assuming the naive reading suffices: The naive reading is that compl
 </div>
 </details>
 
-
 :::
 
 ## 2. Contour Integrals and Cauchy's Theorem

@@ -224,7 +224,6 @@ The trap is assuming the naive reading suffices: The naive shortcut is reading t
 </div>
 </details>
 
-
 :::
 
 **Ponder (attempt the coordinate change).** Attempt to integrate the 2-form $dx \wedge dy$ over a region and then over the same region read through the map $(x, y) \mapsto (2x, 3y)$. What must happen to the form for the integral to be invariant, and what object computes the correction?

@@ -146,7 +146,6 @@ The trap is assuming the naive reading suffices: The naive reading is that one e
 </div>
 </details>
 
-
 :::
 
 ## 2. Triangularisation over C: Always Possible

@@ -346,7 +346,6 @@ uniform and $L^1$ no. **5.** A.e. convergence plus an integrable
 dominator gives $L^1$ convergence; Fatou's lemma proves it.
 **6.** The irrationals' complement has measure zero, so the indicator equals $1$ almost everywhere and its integral is $1$ (every simple function below it can be raised on a full-measure piece). **7.** Every simple $s \leq f$ satisfies $s \leq g$, so the supremum defining $\int f$ is taken over a subfamily of the one defining $\int g$. **8.** Slide a box of width $1/n$ across $[0, 1]$ repeatedly: $\mu(\text{box at stage } k) \to 0$ gives convergence in measure, while every point is covered infinitely often, so pointwise limits fail everywhere.
 
-
 The trap is reading the Dirichlet function's integral as an improper Riemann computation: Lebesgue's theory integrates it as zero because the rationals are a null set -- the machinery, not a trick, produces the value.Slot 8: the typewriter sequence -- indicator blocks marching across $[0, 1]$ -- converges in measure to $0$ yet equals $1$ at infinitely many points.
 
 </div>
@@ -435,7 +434,6 @@ is what the monotone convergence step consumes. **5.** $(L^p)^*
 \cong L^q$ for $1 < p < \infty$; Stage M.
 **6.** $(\int \mathbf{1}_{[0,1]}^p)^{1/p} = 1^{1/p} = 1$ for every finite $p$: the indicator's norm is independent of $p$. **7.** $\int |f| = 0$ with $|f| \geq 0$ forces $|f| = 0$ off a null set: otherwise the set ${|f| > 1/n}$ would have positive measure for some $n$, contributing a positive integral. **8.** $|\int f g| \leq \|f\|_1 \|g\|_\infty$: $|g|$ is bounded by its essential supremum almost everywhere, so it factors out of the integral.
 
-
 The trap is reading Hölder's inequality as Cauchy-Schwarz with different letters: the conjugate-exponent relation $1/p + 1/q = 1$ is what makes the Young inequality close -- CS is the $p = q = 2$ special case.Slot 5: the dual of $L^p$ is $L^q$ -- every bounded linear functional on $L^p$ is integration against an $L^q$ function.
 
 </div>
@@ -514,7 +512,6 @@ $\int |f| < \infty$ first; only then may the signed splittings
 commute. **5.** $\int g(\phi(x)) |\det D\phi(x)| dx = \int g(u) du$
 under a diffeomorphism; Stage G's inverse function theorem.
 **6.** The rectangle has product measure $\lambda((0,1)) \cdot \lambda((0,2)) = 1 \cdot 2 = 2$. **7.** $\int_X \int_Y \mathbf{1}_{A \times B} = \mu(A)\nu(B) = \int_{X \times Y} \mathbf{1}_{A \times B}$: the product-measure definition read as an integral identity, then extended by linearity and monotone convergence. **8.** Inner integral gives $x/2$, outer gives $1/4$; swapping the order gives $y/2$ then $1/4$: equal, as Fubini demands.
-
 
 The trap is swapping the iterated integrals without checking $\int\int |f| < \infty$: Tonelli applies to the absolute value first, and Fubini is the corollary -- the counterexamples live exactly where that step is skipped.Slot 3: Fubini's extra hypothesis is $\int\int |f| < \infty$ -- absolute integrability is what licenses reordering the iterated integrals.
 
@@ -625,7 +622,6 @@ convergence over arbitrary measurable events, not interval sums;
 Riemann's theory has no bridge to countable operations.
 **6.** $\mathbb{E} = \int 2 \cdot \mathbf{1}_{[0, 1/2]} = 2 \cdot (1/2) = 1$. **7.** $\nu(A) = \int_A f$: taking $A$ to be the whole space, $\nu(X) = \int f$; a probability density must satisfy $f \geq 0$ and $\int f = 1$. **8.** $\mathrm{Var}(X) := \mathbb{E}[(X - \mathbb{E}[X])^2]$; for the fair die, $\mathbb{E}[X] = 3.5$ and $\mathrm{Var} = 35/12$.
 
-
 The trap is treating a random variable as a number: it is a measurable FUNCTION on the sample space, and expectation is an integral against the measure -- which is why the Lebesgue machinery is not optional.Slot 6: linearity of expectation plus the indicator integral -- $\mathbb{E}[\mathbf{1}_A] = P(A)$.
 
 </div>
@@ -708,7 +704,6 @@ $f$, leaving $i\xi \hat{f}(\xi)$. **5.** Derivatives become
 multiplications by the frequency variable: differential operators
 act on coefficients, not on functions.
 **6.** $\hat{f}(0) = \frac{1}{2\pi} \int f$: the average of $f$ over the circle. **7.** The constants: uniqueness of Fourier series says a function whose coefficients all vanish equals zero in $L^2$, so only its average survives. **8.** The coefficients of $t \mapsto f(t + a)$ are $e^{ina} \hat{f}(n)$: a shift multiplies each coefficient by a unit complex number of modulus one.
-
 
 The trap is reading Fourier coefficients pointwise: they are integrals against the exponential basis, and the series converges to the function only in the mode the theorem provides.Slot 7: all nonzero coefficients vanish -- only the constant term survives, so the function is constant almost everywhere.
 
@@ -803,7 +798,6 @@ tighten. **5.** Rescaled sums converge in distribution to the
 standard normal; Stage K pays, via characteristic functions and
 Lévy continuity.
 **6.** Chebyshev at level $3\sigma$: $P \leq \mathrm{Var}/(9\sigma^2) = 1/9$: about eleven percent, whatever the distribution's shape. **7.** $\mathrm{Var}(\bar{X}_n) = \sigma^2/n$: independence kills cross terms, and the division by $n$ squares. **8.** Convergence in measure, which for probability spaces is called convergence in probability.
-
 
 The trap is confusing the weak law's convergence mode with the CLT's: convergence IN PROBABILITY of the frequency versus a DISTRIBUTIONAL limit of the centred scaled mean -- different modes, different limits.Slot 5: the CLT's payee is Stage M -- its normal approximation licenses every statistical test built on z-scores.
 

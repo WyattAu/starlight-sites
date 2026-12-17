@@ -263,7 +263,7 @@ whole real line is, topologically, a finite interval. $\blacksquare$
 <summary>Nudges (slots 4 and 5)</summary>
 <div class="wn-spoiler-body">
 
-Slot 4: $(0, 1) \cong \mathbb{R}$ via a $	an$ rescaling -- the open interval bends to the whole line.
+Slot 4: $(0, 1) \cong \mathbb{R}$ via a $    an$ rescaling -- the open interval bends to the whole line.
 
 Slot 5: the $\varepsilon$--$\delta$ contract translates verbatim: the $\varepsilon$-ball becomes an arbitrary open set.
 
@@ -355,7 +355,6 @@ The trap is reading the closure as the set of limit points alone: the closure co
 </div>
 </details>
 
-
 :::
 ## 4. Subspaces and Products
 
@@ -435,7 +434,6 @@ The trap is putting box topologies on infinite products: the box topology is str
 </div>
 </details>
 
-
 :::
 ## 5. Hausdorff Spaces
 
@@ -486,7 +484,6 @@ The trap is treating the indiscrete space as pathological trivia: with no disjoi
 
 </div>
 </details>
-
 
 :::
 ## 6. Connectedness
@@ -602,7 +599,6 @@ The trap is assuming connectedness is inherited by dense subsets: $\mathbb{Q}$ s
 
 </div>
 </details>
-
 
 :::
 ## 7. Compactness
@@ -741,7 +737,6 @@ The trap is reading compactness as boundedness or closedness alone: it is an EVE
 
 </div>
 </details>
-
 
 :::
 ## 8. Problems

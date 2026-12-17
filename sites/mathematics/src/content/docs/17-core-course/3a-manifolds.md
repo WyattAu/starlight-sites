@@ -213,7 +213,6 @@ The trap is assuming the naive reading suffices. The fallacy is reading the resu
 </div>
 </details>
 
-
 :::
 ## 2. Topological Manifolds
 

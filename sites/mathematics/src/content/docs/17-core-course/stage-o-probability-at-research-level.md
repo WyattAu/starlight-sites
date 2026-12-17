@@ -150,7 +150,6 @@ The trap is assuming the naive reading suffices: The naive reading is that proba
 </div>
 </details>
 
-
 :::
 
 ## 2. Brownian Motion: Construction and Pathologies

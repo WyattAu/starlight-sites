@@ -219,7 +219,6 @@ The trap is assuming the naive reading suffices: The naive reading is that compl
 </div>
 </details>
 
-
 :::
 
 ## 2. Nested Intervals: Completeness Doing Visible Work

@@ -206,7 +206,6 @@ The trap is assuming the naive reading suffices. The tempting shortcut skips the
 </div>
 </details>
 
-
 :::
 **Ponder (invent the dual basis).** Given a basis $e_1, \ldots, e_n$ of $V$, attempt to invent linear functionals $e^1, \ldots, e^n$ on $V$ that "read off" coordinates: what must $e^i(e_j)$ be for the reading to work, and why do the $e^i$ form a basis of the dual?
 

@@ -143,7 +143,6 @@ The trap is assuming the naive reading suffices: The naive reading is that the c
 </div>
 </details>
 
-
 :::
 
 ## 2. Immersions and Embeddings
@@ -308,7 +307,6 @@ The trap is computing Gaussian curvature from the sphere's second fundamental fo
 </div>
 </details>
 
-
 :::
 
 ## 4. Transversality and the Preimage Theorem
@@ -319,11 +317,11 @@ ambient tangent space. Transversality is an open condition -- it is
 stable under small perturbations, which is why generic intersections
 are transverse.
 
-**Preimage Theorem.** If $f: M 	o N$ is smooth and $y \in N$ is a
+**Preimage Theorem.** If $f: M     o N$ is smooth and $y \in N$ is a
 regular value, then $f^{-1}(y)$ is a submanifold of $M$ with
 $\dim f^{-1}(y) = \dim M - \dim N$.
 
-*Proof.* At each $p \in f^{-1}(y)$, the differential $Df_p: T_p M 	o T_y N$
+*Proof.* At each $p \in f^{-1}(y)$, the differential $Df_p: T_p M     o T_y N$
 is surjective. By the rank theorem, there exist coordinates near $p$ and
 $y$ in which $f$ is the projection $(x^1, \ldots, x^m) \mapsto (x^1, \ldots, x^n)$.
 The preimage is $\{x^{n+1} = \cdots = x^m = 0\}$, which is locally a
@@ -361,7 +359,7 @@ Slot 8: two transverse submanifolds of dimensions $k$ and $l$ in an $n$-manifold
 
 **1.** Transversal at $p$: $T_p M + T_p N = T_p X$. The two tangent spaces together span the ambient tangent space -- no direction is missed by their union.
 
-**2.** If $f: M 	o N$ is smooth and $y$ is a regular value (meaning $Df_p$ is surjective for every $p \in f^{-1}(y)$), then $f^{-1}(y)$ is a submanifold of $M$ with dimension $\dim M - \dim N$.
+**2.** If $f: M     o N$ is smooth and $y$ is a regular value (meaning $Df_p$ is surjective for every $p \in f^{-1}(y)$), then $f^{-1}(y)$ is a submanifold of $M$ with dimension $\dim M - \dim N$.
 
 **3.** Transversality is an open condition: small perturbations of $M$ or $N$ preserve the spanning property, because surjectivity of a linear map survives small perturbations of its matrix.
 
@@ -371,11 +369,9 @@ Slot 8: two transverse submanifolds of dimensions $k$ and $l$ in an $n$-manifold
 
 **6.** Surjectivity of a linear map fails only on a measure-zero set of matrices (where the determinant vanishes). Since transversality reduces to a rank condition on linear maps, the set of non-transverse intersections is generically empty.
 
-**7.** For $f: M 	o \mathbb{R}$, every $c$ that is a regular value gives a hypersurface $f^{-1}(c)$ of dimension $\dim M - 1$ -- the level sets of smooth functions are the simplest examples.
+**7.** For $f: M     o \mathbb{R}$, every $c$ that is a regular value gives a hypersurface $f^{-1}(c)$ of dimension $\dim M - 1$ -- the level sets of smooth functions are the simplest examples.
 
 **8.** Two submanifolds of dimensions $k$ and $l$ in an $n$-manifold intersect transversally in dimension $k + l - n$: the codimensions add -- the intersection's codimension is the sum of the individual codimensions.
-
-
 
 The trap is reading the transversality section as a separate topic: the preimage theorem IS the machinery that makes submanifolds from equations -- it is the tool, not a corollary.
 

@@ -201,7 +201,6 @@ The trap is assuming the naive reading suffices: The naive reading is that algeb
 </div>
 </details>
 
-
 :::
 
 ## 2. The Failure of Division; the Rationals

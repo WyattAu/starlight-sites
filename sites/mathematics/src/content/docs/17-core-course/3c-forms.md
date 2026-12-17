@@ -233,7 +233,6 @@ The trap is assuming the naive reading suffices. The wrong path is plugging into
 </div>
 </details>
 
-
 :::
 **Ponder (invent the derivative of forms).** On functions, the derivative $df$ is Stage J's differential. Attempt to invent $d$ on 1-forms: what should $d(f \, dx)$ be, if the rule "differentiate the coefficient, wedge with the differential" and the product rule $d(fg) = f \, dg + g \, df$ are your only guides?
 

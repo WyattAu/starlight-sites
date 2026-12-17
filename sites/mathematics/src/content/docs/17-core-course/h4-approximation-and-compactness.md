@@ -129,7 +129,6 @@ The trap is assuming the naive reading suffices: The naive shortcut is applying 
 </div>
 </details>
 
-
 :::
 
 ## 2. Arzelà-Ascoli: the Compactness Criterion

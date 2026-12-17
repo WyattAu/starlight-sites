@@ -511,7 +511,6 @@ The trap is assuming the naive reading suffices: The naive reading is the trap: 
 </div>
 </details>
 
-
 :::
 
 ## Cross-References

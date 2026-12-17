@@ -175,7 +175,6 @@ The trap is assuming the naive reading suffices: The naive reading is the trap: 
 </div>
 </details>
 
-
 :::
 
 ## 2. Series and the Exchange of Limits
@@ -977,7 +976,6 @@ The trap is quoting the fixed-point theorem without checking the self-map condit
 
 :::
 
-
 ## 10. Lagrange Multipliers: Constrained Extrema
 
 To find the extrema of $f$ restricted to a constraint surface
@@ -1049,8 +1047,8 @@ The maximum is $f = 1/2$ at $(1/\sqrt{2}, 1/\sqrt{2})$; the minimum is
 $f = -1/2$ at $(-1/\sqrt{2}, -1/\sqrt{2})$.
 
 **3.** By the implicit function theorem, the constraint surface is
-locally a graph $y = h(x)$. The restricted function $	ilde{f}(x) =
-f(x, h(x))$ has $	ilde{f}'(x) = f_x + f_y h'(x) = 0$ at an extremum.
+locally a graph $y = h(x)$. The restricted function $    ilde{f}(x) =
+f(x, h(x))$ has $    ilde{f}'(x) = f_x + f_y h'(x) = 0$ at an extremum.
 Since $h'(x) = -g_x/g_y$, this gives $f_x/f_y = g_x/g_y$, which is
 $
 abla f = \lambda 
@@ -1071,8 +1069,8 @@ maximum is at $(2/\sqrt{5}, 4/\sqrt{5})$ with $f = 2/\sqrt{5} + 8/\sqrt{5}
 is locally a graph $x_{n} = h(x_1, \ldots, x_{n-1})$ when
 $\partial g/\partial x_n 
 eq 0$. The restricted function
-$	ilde{f} = f(x_1, \ldots, x_{n-1}, h(x_1, \ldots, x_{n-1}))$ has
-$\partial	ilde{f}/\partial x_i = \partial f/\partial x_i +
+$    ilde{f} = f(x_1, \ldots, x_{n-1}, h(x_1, \ldots, x_{n-1}))$ has
+$\partial    ilde{f}/\partial x_i = \partial f/\partial x_i +
 (\partial f/\partial x_n)(\partial h/\partial x_i)$ for $i < n$. At an
 extremum, all these vanish. Setting $\lambda = -(\partial f/\partial
 x_n)/(\partial g/\partial x_n)$ gives $
@@ -1103,7 +1101,6 @@ The trap is applying Lagrange multipliers without checking that the constraint q
 
 </div>
 </details>
-
 
 :::
 
@@ -1180,8 +1177,8 @@ one-dimensional Taylor theorem, $g(1) = g(0) + g'(0) + \rac{1}{2}
 g''(0) + R$. Since $g'(t) = Df(\mathbf{a} + t\mathbf{h}) \cdot
 \mathbf{h}$ and $g''(t) = \mathbf{h}^T H_f(\mathbf{a} + t\mathbf{h})
 \mathbf{h}$, this gives the multivariable expansion. The remainder is
-$R = \rac{1}{2} \mathbf{h}^T H_f(\mathbf{a} + 	heta\mathbf{h})
-\mathbf{h}$ for some $	heta \in (0, 1)$.
+$R = \rac{1}{2} \mathbf{h}^T H_f(\mathbf{a} +     heta\mathbf{h})
+\mathbf{h}$ for some $    heta \in (0, 1)$.
 
 **6.** $H_f = \begin{pmatrix} 2 & 1 \ 1 & 2 \end{pmatrix}$,
 eigenvalues $3$ and $1$: both positive, so the critical point at the
@@ -1200,7 +1197,6 @@ The trap is confusing the Hessian matrix with the second differential: the Hessi
 
 </div>
 </details>
-
 
 :::
 
@@ -1293,7 +1289,7 @@ solution, multiple solutions, or a solution that is not smooth: the
 cusp $y^2 = x^3$ at the origin is the standard example.
 
 **8.** The preimage theorem follows from the implicit function
-theorem: if $f: M 	o N$ is smooth and $y$ is a regular value, then
+theorem: if $f: M     o N$ is smooth and $y$ is a regular value, then
 in coordinates $f$ becomes a projection, and the implicit function
 theorem gives local charts for $f^{-1}(y)$ as a submanifold.
 
@@ -1302,10 +1298,7 @@ The trap is confusing the implicit function theorem with the inverse function th
 </div>
 </details>
 
-
 :::
-
-
 
 ## Stage Gate
 
