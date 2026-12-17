@@ -1,0 +1,79 @@
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/1a-categories.md:block 2: 'The trap is assuming the naive reading suffices. The naive reading is the trap: '
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/1a-categories.md:block 3: 'The trap is applying the theorem without verifying its hypotheses: each conditio'
+BARE sites/mathematics/src/content/docs/17-core-course/1a-categories.md:block 6 slot 1 (40ch): '$G(f) \\circ \\eta_A = \\eta_B \\circ F(f)$.'
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/1b-linear-algebra.md:block 2: 'The trap is assuming the naive reading suffices. The tempting shortcut skips the'
+BARE sites/mathematics/src/content/docs/17-core-course/1b-linear-algebra.md:block 3 slot 3 (33ch): '$T^*(\\varphi) = \\varphi \\circ T$.'
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/1b-linear-algebra.md:block 3: 'The trap is applying the theorem without verifying its hypotheses: each conditio'
+BARE sites/mathematics/src/content/docs/17-core-course/1b-linear-algebra.md:block 6 slot 1 (39ch): "The coset in $F/R$ of a tuple's symbol."
+BARE sites/mathematics/src/content/docs/17-core-course/1b-linear-algebra.md:block 6 slot 2 (46ch): 'Expand $(v+w) \\wedge (v+w) = 0$ (Theorem 5.1).'
+BARE sites/mathematics/src/content/docs/17-core-course/1b-linear-algebra.md:block 6 slot 5 (54ch): '$\\binom{n}{k}$; and $\\bigwedge^k V = 0$ (Theorem 5.4).'
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/1d-inner-products.md:block 3: 'The trap is applying the theorem without verifying its hypotheses: each conditio'
+BARE sites/mathematics/src/content/docs/17-core-course/1d-inner-products.md:block 4 slot 2 (59ch): '$V = W \\oplus W^\\perp$, unique\ndecomposition (Theorem 3.1).'
+BARE sites/mathematics/src/content/docs/17-core-course/1d-inner-products.md:block 4 slot 3 (32ch): 'The unique $W$-component of $v$.'
+NUDGE-EMPTY sites/mathematics/src/content/docs/17-core-course/1d-inner-products.md:block 4
+BARE sites/mathematics/src/content/docs/17-core-course/1d-inner-products.md:block 6 slot 2 (57ch): '$\\langle u, w\n\\rangle = \\overline{\\langle w, u \\rangle}$.'
+BARE sites/mathematics/src/content/docs/17-core-course/2a-topology.md:block 8 slot 1 (39ch): 'Every open cover has a finite subcover.'
+ECHO sites/mathematics/src/content/docs/17-core-course/2b-completeness-and-metrisation.md:block 2 slot 8
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/2b-completeness-and-metrisation.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is that compl'
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/2b-completeness-and-metrisation.md:block 3: 'The trap is applying the theorem without verifying its hypotheses: each conditio'
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/3a-manifolds.md:block 2: 'The trap is assuming the naive reading suffices. The fallacy is reading the resu'
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/3a-manifolds.md:block 3: 'The trap is assuming the naive reading suffices: the mistake is treating the for'
+BARE sites/mathematics/src/content/docs/17-core-course/3a-manifolds.md:block 6 slot 4 (39ch): 'A smooth bijection with smooth inverse.'
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/3b-tangent-space.md:block 3: 'The trap is assuming the naive reading suffices: the mistake is treating the for'
+BARE sites/mathematics/src/content/docs/17-core-course/3b-tangent-space.md:block 5 slot 3 (40ch): 'It is the identity on the tangent space.'
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/3b-tangent-space.md:block 5: 'The trap is reading the inverse function theorem as a global statement: it is LO'
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/3c-forms.md:block 2: 'The trap is assuming the naive reading suffices. The wrong path is plugging into'
+BARE sites/mathematics/src/content/docs/17-core-course/3c-forms.md:block 3 slot 1 (25ch): '2xy dx plus x squared dy.'
+ECHO sites/mathematics/src/content/docs/17-core-course/3d-stokes.md:block 2 slot 5
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/3d-stokes.md:block 2: 'The trap is assuming the naive reading suffices: The naive shortcut is reading t'
+ECHO sites/mathematics/src/content/docs/17-core-course/3d-stokes.md:block 3 slot 5
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/3d-stokes.md:block 3: 'The trap is assuming the naive reading suffices: the mistake is treating the for'
+ECHO sites/mathematics/src/content/docs/17-core-course/3e-singular-chains.md:block 4 slot 8
+ECHO sites/mathematics/src/content/docs/17-core-course/f9-canonical-forms.md:block 2 slot 8
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/f9-canonical-forms.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is that one e'
+ECHO sites/mathematics/src/content/docs/17-core-course/h4-approximation-and-compactness.md:block 2 slot 8
+RECALL sites/mathematics/src/content/docs/17-core-course/h4-approximation-and-compactness.md:block 2 (3 recall stems of 8)
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/h4-approximation-and-compactness.md:block 2: 'The trap is assuming the naive reading suffices: The naive shortcut is applying '
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/h5-quotient-topology.md:block 3: 'The trap is applying the theorem without verifying its hypotheses: each conditio'
+ECHO sites/mathematics/src/content/docs/17-core-course/j6-j7-geometry.md:block 2 slot 8
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/j6-j7-geometry.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is that the c'
+BARE sites/mathematics/src/content/docs/17-core-course/j6-j7-geometry.md:block 4 slot 2 (45ch): '$s(U) = -\\nabla_U N$; $K$ is its\ndeterminant.'
+ECHO sites/mathematics/src/content/docs/17-core-course/stage-a-reasoning.md:block 2 slot 8
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/stage-a-reasoning.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is that all r'
+BARE sites/mathematics/src/content/docs/17-core-course/stage-a-reasoning.md:block 3 slot 3 (49ch): 'True:\n$\\mathcal{P}(\\varnothing) = {\\varnothing}$.'
+BARE sites/mathematics/src/content/docs/17-core-course/stage-a-reasoning.md:block 3 slot 6 (54ch): '${a, c}$: the\nelements in exactly one of the two sets.'
+BARE sites/mathematics/src/content/docs/17-core-course/stage-a-reasoning.md:block 4 slot 3 (37ch): 'Mutual containment is extensionality.'
+BARE sites/mathematics/src/content/docs/17-core-course/stage-a-reasoning.md:block 4 slot 7 (39ch): 'The disjoint\ncover the classes realize.'
+BARE sites/mathematics/src/content/docs/17-core-course/stage-a-reasoning.md:block 5 slot 5 (58ch): '"$s \\in D \\leftrightarrow s\n\\notin D$" is neither T nor F.'
+BARE sites/mathematics/src/content/docs/17-core-course/stage-a-reasoning.md:block 5 slot 6 (49ch): '$f(a) := \\varnothing$; the\nunhit subset is ${a}$.'
+BARE sites/mathematics/src/content/docs/17-core-course/stage-a-reasoning.md:block 5 slot 7 (57ch): "$g(f(x)) = g(f(x'))$ gives $f(x) =\nf(x')$, then $x = x'$."
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/stage-b-counting.md:block 3: 'The trap is assuming the naive reading suffices: the mistake is treating the for'
+ECHO sites/mathematics/src/content/docs/17-core-course/stage-c-expanding-the-line.md:block 2 slot 8
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/stage-c-expanding-the-line.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is that algeb'
+BARE sites/mathematics/src/content/docs/17-core-course/stage-d-the-continuum.md:block 3 slot 1 (55ch): 'Nonempty, proper, downward closed, no greatest element.'
+ECHO sites/mathematics/src/content/docs/17-core-course/stage-d-the-continuum.md:block 3 slot 3
+BARE sites/mathematics/src/content/docs/17-core-course/stage-d-the-continuum.md:block 3 slot 5 (56ch): 'The crisis theorem: the diagonal now has a real measure.'
+BARE sites/mathematics/src/content/docs/17-core-course/stage-d-the-continuum.md:block 4 slot 3 (52ch): 'The pigeonhole principle on the division remainders.'
+BARE sites/mathematics/src/content/docs/17-core-course/stage-d-the-continuum.md:block 4 slot 4 (59ch): 'It is the least upper bound of $1 - 10^{-k}$, which is $1$.'
+BARE sites/mathematics/src/content/docs/17-core-course/stage-d-the-continuum.md:block 5 slot 2 (19ch): 'Schröder-Bernstein.'
+BARE sites/mathematics/src/content/docs/17-core-course/stage-d-the-continuum.md:block 6 slot 4 (30ch): 'The recursion principle; paid.'
+BARE sites/mathematics/src/content/docs/17-core-course/stage-d-the-continuum.md:block 7 slot 2 (50ch): 'A subfamily whose members are pairwise comparable.'
+RECALL sites/mathematics/src/content/docs/17-core-course/stage-e-completing-algebra.md:block 2 (3 recall stems of 20)
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/stage-e-completing-algebra.md:block 3: 'The trap is assuming the naive reading suffices: the mistake is treating the for'
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/stage-i-measure.md:block 3: 'The trap is assuming the naive reading suffices: the mistake is treating the for'
+ECHO sites/mathematics/src/content/docs/17-core-course/stage-i-measure.md:block 4 slot 4
+BARE sites/mathematics/src/content/docs/17-core-course/stage-i-measure.md:block 5 slot 2 (54ch): '$\\int |fg| \\leq \\|f\\|_p \\|g\\|_q$ when $1/p + 1/q = 1$.'
+BARE sites/mathematics/src/content/docs/17-core-course/stage-i-measure.md:block 5 slot 5 (50ch): '$(L^p)^*\n\\cong L^q$ for $1 < p < \\infty$; Stage M.'
+BARE sites/mathematics/src/content/docs/17-core-course/stage-i-measure.md:block 9 slot 2 (45ch): 'Apply Markov to $(X -\n\\mu)^2$ at level $a^2$.'
+ECHO sites/mathematics/src/content/docs/17-core-course/stage-k-complex-analysis.md:block 2 slot 8
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/stage-k-complex-analysis.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is that compl'
+BARE sites/mathematics/src/content/docs/17-core-course/stage-k-complex-analysis.md:block 5 slot 3 (46ch): 'It tends to $0$ at infinity; constants do\nnot.'
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/stage-l-algebra-and-symmetry.md:block 3: 'The trap is assuming the naive reading suffices: the mistake is treating the for'
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/stage-m-the-functional-summit.md:block 3: 'The trap is assuming the naive reading suffices: the mistake is treating the for'
+ECHO sites/mathematics/src/content/docs/17-core-course/stage-n-topology-and-geometry.md:block 2 slot 8
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/stage-n-topology-and-geometry.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is that topol'
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/stage-n-topology-and-geometry.md:block 3: 'The trap is applying the theorem without verifying its hypotheses: each conditio'
+ECHO sites/mathematics/src/content/docs/17-core-course/stage-o-probability-at-research-level.md:block 2 slot 8
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/stage-o-probability-at-research-level.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is that proba'
+ECHO sites/mathematics/src/content/docs/17-core-course/stage-o-probability-at-research-level.md:block 3 slot 8
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/stage-o-probability-at-research-level.md:block 3: 'The trap is assuming the naive reading suffices: the mistake is treating the for'

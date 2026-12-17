@@ -1,0 +1,29 @@
+RECALL sites/physics/src/content/docs/1-classical-mechanics/1_newtonian-mechanics-review.md:block 2 (3 recall stems of 8)
+ECHO sites/physics/src/content/docs/1-classical-mechanics/4_hamiltonian-mechanics.md:block 2 slot 8
+TRAP-BOILER sites/physics/src/content/docs/1-classical-mechanics/4_hamiltonian-mechanics.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is the trap: '
+ECHO sites/physics/src/content/docs/2-thermal-physics/12_ising-model-and-mean-field-theory.md:block 2 slot 8
+TRAP-BOILER sites/physics/src/content/docs/2-thermal-physics/12_ising-model-and-mean-field-theory.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is the trap: '
+TRAP-BOILER sites/physics/src/content/docs/2-thermal-physics/14_microcanonical-ensemble.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is the trap: '
+TRAP-BOILER sites/physics/src/content/docs/course/d2-keplers-laws.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is the trap: '
+TRAP-BOILER sites/physics/src/content/docs/course/h4-maxwells-synthesis.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is the trap: '
+ECHO sites/physics/src/content/docs/course/j1-the-two-postulates.md:block 2 slot 8
+TRAP-BOILER sites/physics/src/content/docs/course/j1-the-two-postulates.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is the trap: '
+ECHO sites/physics/src/content/docs/course/k4-the-schrodinger-equation.md:block 2 slot 8
+TRAP-BOILER sites/physics/src/content/docs/course/k4-the-schrodinger-equation.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is the trap: '
+ECHO sites/physics/src/content/docs/course/l2-spin-and-the-pauli-principle.md:block 2 slot 8
+RECALL sites/physics/src/content/docs/course/l2-spin-and-the-pauli-principle.md:block 2 (3 recall stems of 8)
+TRAP-BOILER sites/physics/src/content/docs/course/l2-spin-and-the-pauli-principle.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is the trap: '
+ECHO sites/physics/src/content/docs/course/l4-particles-and-the-standard-model.md:block 2 slot 8
+RECALL sites/physics/src/content/docs/course/l4-particles-and-the-standard-model.md:block 2 (3 recall stems of 8)
+TRAP-BOILER sites/physics/src/content/docs/course/l4-particles-and-the-standard-model.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is the trap: '
+ECHO sites/physics/src/content/docs/course/m2-boltzmanns-entropy-and-temperature.md:block 2 slot 8
+TRAP-BOILER sites/physics/src/content/docs/course/m2-boltzmanns-entropy-and-temperature.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is the trap: '
+ECHO sites/physics/src/content/docs/course/m4-quantum-statistics.md:block 2 slot 8
+TRAP-BOILER sites/physics/src/content/docs/course/m4-quantum-statistics.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is the trap: '
+TRAP-BOILER sites/physics/src/content/docs/course/n2-semiconductors-and-the-band-gap.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is the trap: '
+ECHO sites/physics/src/content/docs/course/n3-magnetism-in-matter.md:block 2 slot 8
+RECALL sites/physics/src/content/docs/course/n3-magnetism-in-matter.md:block 2 (3 recall stems of 8)
+TRAP-BOILER sites/physics/src/content/docs/course/n3-magnetism-in-matter.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is the trap: '
+TRAP-BOILER sites/physics/src/content/docs/course/n4-superconductivity.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is the trap: '
+TRAP-BOILER sites/physics/src/content/docs/course/o2-cosmology.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is the trap: '
+TRAP-BOILER sites/physics/src/content/docs/course/o3-quantum-field-theory.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is the trap: '

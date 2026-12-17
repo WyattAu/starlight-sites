@@ -1,0 +1,12 @@
+{
+  "crawl_id": "15d163fd-35bc-47ec-a920-40f39c500abd",
+  "max_pages": 400,
+  "measurements_excluded_from_totals": true,
+  "pages_crawled": 307,
+  "pages_stored": 307,
+  "seed": null,
+  "status": "completed",
+  "target_url": "https://mathematics.wyattau.com",
+  "total_issues": 21376,
+  "total_measurements": 7707
+}

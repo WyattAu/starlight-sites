@@ -1,0 +1,2 @@
+ECHO sites/mathematics/src/content/docs/17-core-course/stage-g-euclidean-analysis.md:block 2 slot 8
+TRAP-BOILER sites/mathematics/src/content/docs/17-core-course/stage-g-euclidean-analysis.md:block 2: 'The trap is assuming the naive reading suffices: The naive reading is the trap: '
