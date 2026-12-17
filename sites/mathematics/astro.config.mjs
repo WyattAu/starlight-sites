@@ -63,6 +63,7 @@ export default defineConfig({
             { label: '1B: Linear Algebra', slug: '17-core-course/1b-linear-algebra' },
             { label: '1C: Eigenvectors', slug: '17-core-course/1c-eigenthings' },
             { label: '1D: Inner Products', slug: '17-core-course/1d-inner-products' },
+            { label: '1E: Category Theory', slug: '17-core-course/1e-category-theory' },
             { label: 'F9: Canonical Forms', slug: '17-core-course/f9-canonical-forms' },
             {
               label: 'Stage G: Euclidean Analysis',
