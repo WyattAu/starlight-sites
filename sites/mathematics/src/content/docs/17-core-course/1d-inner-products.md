@@ -262,22 +262,14 @@ This is Parseval's identity's engine: in an orthonormal basis, coordinates
 **Quick check.**
 :::note[Quick check]
 
-1. (E) (E) (E) (M) Formulate Pythagoras, and say where its proof uses orthogonality.
-2. (E) (E) (E) (H) Why is a pairwise orthogonal family of nonzero vectors automatically
+1. (E) Formulate Pythagoras, and say where its proof uses orthogonality.
+2. (E) Why is a pairwise orthogonal family of nonzero vectors automatically
    independent?
-3. (M) (M) (M) (M) What does Gram-Schmidt take in and produce?
-4. (H) (H) (H) (E) Why is each $u_i$ in the construction nonzero?
-5. (H) (H) (H) (M) In an orthonormal basis, what are the coordinates of $v$?
+3. (M) What does Gram-Schmidt take in and produce?
+4. (H) Why is each $u_i$ in the construction nonzero?
+5. (H) In an orthonormal basis, what are the coordinates of $v$?
 
-*Answers:* **1.** $\|u+v\|^2 = \|u\|^2 + \|v\|^2$; the cross term is the
-inner product, which is zero. **2.** Testing against $v_j$ kills every other
-coefficient by orthogonality and the last by positive definiteness
-(Lemma 2.2). **3.** An independent list in; an orthonormal list out, with
-the same successive spans. **4.** Otherwise $w_i$ would lie in the previous
-span, contradicting independence. **5.** The inner products $\langle v, e_i
-\rangle$ (Theorem 2.5).
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.<details class="wn-spoiler">
+<details class="wn-spoiler">
 <summary>Nudges (slots 1 and 2)</summary>
 <div class="wn-spoiler-body">
 
@@ -285,15 +277,25 @@ Slot 1: the key is the hypothesis that makes the theorem work -- check that ever
 
 Slot 2: the proof uses the structure established in the earlier sections -- trace the argument through the definitions and theorems.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+</div>
+</details>
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\|u+v\|^2 = \|u\|^2 + \|v\|^2$; the cross term is the
+inner product, which is zero. **2.** Testing against $v_j$ kills every other
+coefficient by orthogonality and the last by positive definiteness
+(Lemma 2.2). **3.** An independent list in; an orthonormal list out, with
+the same successive spans. **4.** Otherwise $w_i$ would lie in the previous
+span, contradicting independence. **5.** The inner products $\langle v, e_i
+\rangle$ (Theorem 2.5).
 
 The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
 </div>
 </details>
-
 
 :::
 ## 3. Orthogonal Complements and Projection
@@ -341,36 +343,33 @@ exactly the part the basis cannot see.
 **Quick check.**
 :::note[Quick check]
 
-1. (E) (E) (E) (E) Define $W^\perp$ and say why it is a subspace.
-2. (E) (E) (E) (M) Formulate the orthogonal decomposition theorem, and say which projection realises it.
-3. (M) (M) (M) (M) Characterise the orthogonal projection $p_W$ by its error vector.
-4. (H) (H) (H) (M) Explain which lemma the best-approximation inequality uses, and where it enters.
-5. (H) (H) (H) (H) When does $\|v - w\| = \|v - p_W(v)\|$ for $w \in W$?
-
-*Answers:* **1.** The vectors orthogonal to every element of $W$; it is a
-kernel-like subspace by linearity. **2.** $V = W \oplus W^\perp$, unique
-decomposition (Theorem 3.1). **3.** The unique $W$-component of $v$.
-**4.** Pythagoras (Lemma 2.1) on the split $v - w = (v - p_W) + (p_W - w)$.
-**5.** Exactly when $w = p_W(v)$ (the second Pythagoras summand vanishes).
-
-The trap is projecting by moving along $W$ blindly: the error vector $v - p_W(v)$ must be ORTHOGONAL to $W$ -- that condition, not minimisation intuition, is what pins the projection.
-<details class="wn-spoiler">
-<summary>Nudges (slots 1 and 3)</summary>
-<div class="wn-spoiler-body">
+1. (E) Define $W^\perp$ and say why it is a subspace.
+2. (E) Formulate the orthogonal decomposition theorem, and say which projection realises it.
+3. (M) Characterise the orthogonal projection $p_W$ by its error vector.
+4. (H) Explain which lemma the best-approximation inequality uses, and where it enters.
+5. (H) When does $\|v - w\| = \|v - p_W(v)\|$ for $w \in W$?
 
 Slot 1: the key is the hypothesis that makes the theorem work -- check that every condition is satisfied before applying the result.
 
 Slot 3: the proof uses the structure established in the earlier sections -- trace the argument through the definitions and theorems.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
-
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
-
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
-
 </div>
 </details>
 
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The vectors orthogonal to every element of $W$; it is a
+kernel-like subspace by linearity. **2.** $V = W \oplus W^\perp$, unique
+decomposition (Theorem 3.1). **3.** The unique $W$-component of $v$.
+**4.** Pythagoras (Lemma 2.1) on the split $v - w = (v - p_W) + (p_W - w)$.
+**5.** Exactly when $w = p_W(v)$ (the second Pythagoras summand vanishes).
+
+The trap is projecting by moving along $W$ blindly: the error vector $v - p_W(v)$ must be ORTHOGONAL to $W$ -- that condition, not minimisation intuition, is what pins the projection. <details class="wn-spoiler"> <summary>Nudges (slots 1 and 3)</summary> <div class="wn-spoiler-body">
+
+</div>
+</details>
 
 :::
 ## 4. Adjoints

@@ -146,7 +146,7 @@ microscopic chemistry, is one of physics' deepest verified claims.
 
 :::note[Quick check]
 
-1. (E) (E) State water's triple point conditions, and why the kelvin is
+1. (E) State water's triple point conditions, and why the kelvin is
    anchored near it.
 2. (E) Compute the pressure at which water boils on Everest's summit
    ($P \approx 0.35\,\text{atm}$), from the Clausius-Clapeyron

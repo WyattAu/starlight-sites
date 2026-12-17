@@ -159,7 +159,7 @@ rather than accumulating.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is the trap: the mistake is assuming the obvious answer survives the standard's scrutiny.
 :::note[Quick check]
 
-1. (E) (E) State both postulates, and which one contradicts Galilean speed
+1. (E) State both postulates, and which one contradicts Galilean speed
    addition.
 2. (E) A passenger moving at $0.9c$ chases a light beam. Compute the
    light's speed in the passenger's frame, and what Galileo would
@@ -226,10 +226,12 @@ foreshadow) needed general relativity. H4's synthesis already
 implied the constancy: Maxwell's $c = 1/\sqrt{\varepsilon_0\mu_0}$
 named no frame, and the second postulate takes that seriously.
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 :::
 
 ## Worked Example: The Light Clock Preview

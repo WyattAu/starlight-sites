@@ -214,10 +214,12 @@ $\mathcal{C}[0, 1]$ is complete is three moves (pointwise Cauchy,
 uniform passage, Stage G), and the last move is the theorem that made
 the space worth studying. $\blacksquare$
 
+The trap is assuming the naive reading suffices: The naive reading is that completeness and closure are interchangeable; the mistake is forgetting that closedness localises the limit while completeness produces it.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is that completeness and closure are interchangeable; the mistake is forgetting that closedness localises the limit while completeness produces it.
+
 :::
 
 ## 2. Nested Intervals: Completeness Doing Visible Work
@@ -261,14 +263,14 @@ distance at most every diameter, hence $0$. $\blacksquare$
 
 :::note[Quick check]
 
-1. (E) (M) Prove that the sequence $x_j \in F_j$ (with $j, k \geq K$ putting both points in $F_K$) is Cauchy, using the diameters' vanishing.
-2. (E) (M) Locate exactly where completeness enters the nested-sets theorem and where closedness does: name the step each one licenses.
-3. (M) (M) Construct the empty rational intersection explicitly: nested rational intervals around $\sqrt{2}$ with diameters tending to zero.
-4. (M) (H) Explain what the nested-sets theorem becomes for a complete space of functions with the sup-norm, and why the conclusion upgrades from "the limit exists in the big space" to "the convergence is uniform".
-5. (M) (M) Identify the theorem's ancestor in Stage D, and decide what makes this construction a theorem there rather than a definition.
-6. (M) (M) Prove that a Cauchy sequence is bounded, in any metric space.
-7. (H) (H) Trap: two disjoint closed sets in $\mathbb{R}$ can sit at distance zero (the integers, and the shifted reciprocals $n + 1/n$). Reconcile with Cantor's nested-interval theorem, and name the property the sets lack.
-8. (H) (E) Define the diameter of a set, and compute it for $[0, 1] \times {3}$ in $\mathbb{R}^2$.
+1. (E) Prove that the sequence $x_j \in F_j$ (with $j, k \geq K$ putting both points in $F_K$) is Cauchy, using the diameters' vanishing.
+2. (E) Locate exactly where completeness enters the nested-sets theorem and where closedness does: name the step each one licenses.
+3. (M) Construct the empty rational intersection explicitly: nested rational intervals around $\sqrt{2}$ with diameters tending to zero.
+4. (M) Explain what the nested-sets theorem becomes for a complete space of functions with the sup-norm, and why the conclusion upgrades from "the limit exists in the big space" to "the convergence is uniform".
+5. (M) Identify the theorem's ancestor in Stage D, and decide what makes this construction a theorem there rather than a definition.
+6. (M) Prove that a Cauchy sequence is bounded, in any metric space.
+7. (H) Trap: two disjoint closed sets in $\mathbb{R}$ can sit at distance zero (the integers, and the shifted reciprocals $n + 1/n$). Reconcile with Cantor's nested-interval theorem, and name the property the sets lack.
+8. (H) Define the diameter of a set, and compute it for $[0, 1] \times {3}$ in $\mathbb{R}^2$.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 4 and 7)</summary>
@@ -281,8 +283,6 @@ simultaneously, which is the definition of uniform convergence.
 Slot 7: Cantor's theorem needs *nested* sets whose diameters vanish,
 not merely disjoint sets that approach; ask which configuration the
 theorem speaks to.
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 
 </div>
 </details>

@@ -151,7 +151,7 @@ mirror image of Onnes' discovery.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that superconductors are perfect conductors; the mistake is forgetting that the Meissner effect is the defining property.
 :::note[Quick check]
 
-1. (E) (E) Compute the magnetic pressure supporting a levitated
+1. (E) Compute the magnetic pressure supporting a levitated
    superconductor under a $0.1\,\text{T}$ field, and the mass it
    can hold per square metre.
 2. (E) State the Meissner effect, and why it distinguishes
@@ -225,10 +225,12 @@ sum to an integer, making it bosonic, so M4's Bose counting and
 condensation run the state: L2's fermion arithmetic pairing into
 M4's statistics, with the lattice as the matchmaker.
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 :::
 
 ## Worked Example: The Levitating Cube

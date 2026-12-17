@@ -152,7 +152,7 @@ rather than asserted.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is the trap: the mistake is assuming the obvious answer survives the standard's scrutiny.
 :::note[Quick check]
 
-1. (E) (E) Compute the ground-state energy of an electron confined to a
+1. (E) Compute the ground-state energy of an electron confined to a
    $1\,\text{Å}$ box, and compare with hydrogen's $13.6\,\text{eV}$.
 2. (E) The same box, level $n = 3$: compute the energy, and the number
    of nodes in $\psi_3$.
@@ -220,10 +220,12 @@ adds that the eigenfunction's square is a probability, a meaning
 no classical mode ever carried: the mathematics is old, the
 ontology is new.
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 :::
 
 ## Worked Example: The Atom-Sized Box

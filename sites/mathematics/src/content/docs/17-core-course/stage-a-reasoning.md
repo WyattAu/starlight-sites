@@ -171,7 +171,7 @@ hypothesis must have failed, or the implication would have been false.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that all reasoning is the same; the mistake is treating a definition's consequences as equivalent to its construction.
 :::note[Quick check]
 
-1. (E) (E) Construct the truth table of $\neg(P \land Q)$ and of
+1. (E) Construct the truth table of $\neg(P \land Q)$ and of
    $\neg P \lor \neg Q$; what do you observe?
 2. (E) In which rows is $P \to Q$ true with $Q$ false?
 3. (M) State the classical-logic axiom, and where it is recorded.
@@ -209,10 +209,12 @@ definition, previously proved statement, rule-licensed consequence.
 **8.** Disprove: row (F, T) has $P \to Q$ true and $Q \to P$ false;
 the converse does not follow.
 
+The trap is assuming the naive reading suffices: The naive reading is that all reasoning is the same; the mistake is treating a definition's consequences as equivalent to its construction.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is that all reasoning is the same; the mistake is treating a definition's consequences as equivalent to its construction.
+
 :::
 
 ## 2. Sets: Membership, Operations, Products, Power Sets
@@ -575,7 +577,7 @@ The trap is proving antisymmetry by obvious: without extensionality -- two sets 
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+
 :::
 
 ## 4. Functions: Relations with Two Extra Laws

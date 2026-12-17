@@ -159,7 +159,7 @@ d$ in $\mathbb{N}$; well-defined by the same representative bookkeeping
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that algebra's expansion is just more notation; the mistake is forgetting that each structure change requires re-proving every theorem.
 :::note[Quick check]
 
-1. (E) (E) State the equivalence relation defining $\mathbb{Z}$.
+1. (E) State the equivalence relation defining $\mathbb{Z}$.
 2. (E) Why is the map $n \mapsto n_{\mathbb{Z}}$ injective?
 3. (M) Compute $[(3, 7)] + [(5, 2)]$ and identify the resulting class in
    simple terms.
@@ -196,10 +196,12 @@ holds, so both pairs name the same integer.
 **7.** The recognition rule demands $a + (b + k) = (a + k) + b$, true by commutativity of addition on $\mathbb{N}$.
 **8.** $[(3 \times 2 + 7 \times 4, 3 \times 4 + 7 \times 2)] = [(34, 26)]$, which is the class of $(8, 0)$: the integer $8$ (check: $34 + 0 = 8 + 26$).
 
+The trap is assuming the naive reading suffices: The naive reading is that algebra's expansion is just more notation; the mistake is forgetting that each structure change requires re-proving every theorem.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is that algebra's expansion is just more notation; the mistake is forgetting that each structure change requires re-proving every theorem.
+
 :::
 
 ## 2. The Failure of Division; the Rationals
@@ -730,8 +732,6 @@ Slot 5: the proof uses the structure established in the earlier sections -- trac
 **8.** Units: $[1]$ and $[5]$ ($5 \times 5 = 25 = 4 \times 6 + 1$). Nonzero non-units: $[2], [3], [4]$, since $[2] \times [3] = [0]$ and $[4] \times [3] = [0]$: the zero-divisors pair up exactly as the factor pairs of $6$.
 
 The trap is applying Fermat's theorem to composite moduli: $a^{p-1} \equiv 1 \bmod p$ needs p PRIME -- $\mathbb{Z}/6$'s units fail the pattern, which is where Euler's theorem generalises it.
-
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
 </div>
 </details>

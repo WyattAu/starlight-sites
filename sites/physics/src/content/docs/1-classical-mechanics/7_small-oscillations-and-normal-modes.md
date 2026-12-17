@@ -221,7 +221,7 @@ Normal modes are like the natural hum of a system. When you pluck a guitar strin
 
 :::note[Quick check]
 
-1. (E) (E) Define equilibrium and its stability in terms of the potential.
+1. (E) Define equilibrium and its stability in terms of the potential.
 2. (E) Write the matrix formulation for two coupled oscillators.
 3. (M) Define the secular equation.
 4. (M) Explain the orthogonality of normal modes and what it enables.

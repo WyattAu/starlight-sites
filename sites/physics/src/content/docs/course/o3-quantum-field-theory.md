@@ -146,7 +146,7 @@ mechanics predicted from empty space.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that virtual particles are real particles; the mistake is forgetting that they are calculation bookkeeping, not observable objects.
 :::note[Quick check]
 
-1. (E) (E) State the field-first inversion in one sentence, and what it
+1. (E) State the field-first inversion in one sentence, and what it
    explains about identical particles.
 2. (E) Compute the minimum photon energy for electron-positron pair
    creation, and state what must supply it.
@@ -211,10 +211,12 @@ L4 entry (electron field, quark fields, gluon fields, Higgs field)
 is a field whose quanta are the chart's particles: the standard
 model is the fields' rulebook.
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 :::
 
 ## Worked Example: Empty Space Squeezes

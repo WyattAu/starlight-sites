@@ -145,7 +145,7 @@ architecture, only symmetry and shells.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is the trap: the mistake is assuming the obvious answer survives the standard's scrutiny.
 :::note[Quick check]
 
-1. (E) (E) State the electron's spin magnitude and its measured components,
+1. (E) State the electron's spin magnitude and its measured components,
    and what Stern-Gerlach displayed.
 2. (E) Compute the classical spinning-ball surface speed for a
    $2.8\times10^{-15}\,\text{m}$ electron carrying $\hbar/2$
@@ -212,10 +212,12 @@ adds the fourth number and the exclusion that fills shells in
 order; white dwarfs cash K5's confinement-energy currency at
 stellar density: the atom's lesson repeated at a star's gravity.
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 :::
 
 ## Worked Example: The First Three Periods

@@ -303,22 +303,22 @@ stays $1 - 1/(k+1)$), the ladder's standing specimen.
 
 :::note[Quick check]
 
-1. (E) (E) (E) (M) Define the integral of a simple function, and of a general
+1. (E) Define the integral of a simple function, and of a general
    nonnegative one.
-2. (E) (E) (E) (M) Formulate monotone convergence, and explain which bounded-convergence result it generalises
+2. (E) Formulate monotone convergence, and explain which bounded-convergence result it generalises
    Stage G.
-3. (M) (M) (M) (M) Compute $\int D$, where $D := \mathbf{1}_{\mathbb{Q} \cap [0, 1]}$
+3. (M) Compute $\int D$, where $D := \mathbf{1}_{\mathbb{Q} \cap [0, 1]}$
    is Section 2's Dirichlet indicator, and say which property of the
    rationals' measure makes the answer what it is.
-4. (M) (M) (M) (H) Order the three convergence modes (almost everywhere, in
+4. (M) Order the three convergence modes (almost everywhere, in
    measure, in $L^1$) by implication, and give the standing
    counterexample $f_k(t) = t^k$ on $[0, 1]$: which modes hold for
    it and which fail?
-5. (M) (M) (M) (M) Formulate dominated convergence, and name the Fatou lemma that proves it.
-6. (M) (M) (M) (E) Compute $\int \mathbf{1}_{\text{irrationals}}$ on $[0, 1]$.
-7. (H) (H) (H) (M) Prove the integral is monotone: $f \leq g$ implies $\int f
+5. (M) Formulate dominated convergence, and name the Fatou lemma that proves it.
+6. (M) Compute $\int \mathbf{1}_{\text{irrationals}}$ on $[0, 1]$.
+7. (H) Prove the integral is monotone: $f \leq g$ implies $\int f
    \leq \int g$.
-8. (H) (H) (H) (H) Give a sequence converging in measure but not almost everywhere,
+8. (H) Give a sequence converging in measure but not almost everywhere,
    the running-boxes construction.
 
 <details class="wn-spoiler">
@@ -326,8 +326,6 @@ stays $1 - 1/(k+1)$), the ladder's standing specimen.
 <div class="wn-spoiler-body">
 
 Slot 4: almost everywhere is the coarsest mode, in measure the most flexible -- a.e. convergence implies in measure on finite measure spaces, and the converse needs subsequence extraction.
-
- The trap is reading the Dirichlet function's integral as an improper Riemann computation: Lebesgue's theory integrates it as zero because the rationals are a null set -- the machinery, not a trick, produces the value.Slot 8: the typewriter sequence -- indicator blocks marching across $[0, 1]$ -- converges in measure to $0$ yet equals $1$ at infinitely many points.
 
 </div>
 </details>
@@ -348,14 +346,10 @@ uniform and $L^1$ no. **5.** A.e. convergence plus an integrable
 dominator gives $L^1$ convergence; Fatou's lemma proves it.
 **6.** The irrationals' complement has measure zero, so the indicator equals $1$ almost everywhere and its integral is $1$ (every simple function below it can be raised on a full-measure piece). **7.** Every simple $s \leq f$ satisfies $s \leq g$, so the supremum defining $\int f$ is taken over a subfamily of the one defining $\int g$. **8.** Slide a box of width $1/n$ across $[0, 1]$ repeatedly: $\mu(\text{box at stage } k) \to 0$ gives convergence in measure, while every point is covered infinitely often, so pointwise limits fail everywhere.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+The trap is reading the Dirichlet function's integral as an improper Riemann computation: Lebesgue's theory integrates it as zero because the rationals are a null set -- the machinery, not a trick, produces the value.Slot 8: the typewriter sequence -- indicator blocks marching across $[0, 1]$ -- converges in measure to $0$ yet equals $1$ at infinitely many points.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
-
-The trap is reading the Dirichlet function's integral as an improper Riemann computation: Lebesgue's theory integrates it as zero because the rationals are a null set -- the machinery, not a trick, produces the value.</div>
-</details>
+</div>
 
 :::
 
@@ -407,22 +401,20 @@ first of the four pillars.
 
 :::note[Quick check]
 
-1. (E) (E) (E) (M) Why identify functions equal almost everywhere?
-2. (E) (E) (E) (E) Formulate Hölder's inequality with the conjugate exponent, and say when equality holds.
-3. (M) (M) (M) (M) Derive Minkowski from Hölder in one line.
-4. (M) (M) (M) (H) What does rapidly Cauchy mean, and why extract it?
-5. (M) (M) (M) (H) Formulate the duality theorem, and name which stage pays for it.
-6. (M) (M) (M) (E) Compute $\|\mathbf{1}_{[0, 1]}\|_p$ for every $p$.
-7. (H) (H) (H) (M) Prove $\|f\|_1 = 0$ implies $f = 0$ a.e.
-8. (H) (H) (H) (M) Interpret Hölder's endpoint case $q = \infty$, and what essential boundedness means.
+1. (E) Why identify functions equal almost everywhere?
+2. (E) Formulate Hölder's inequality with the conjugate exponent, and say when equality holds.
+3. (M) Derive Minkowski from Hölder in one line.
+4. (M) What does rapidly Cauchy mean, and why extract it?
+5. (M) Formulate the duality theorem, and name which stage pays for it.
+6. (M) Compute $\|\mathbf{1}_{[0, 1]}\|_p$ for every $p$.
+7. (H) Prove $\|f\|_1 = 0$ implies $f = 0$ a.e.
+8. (H) Interpret Hölder's endpoint case $q = \infty$, and what essential boundedness means.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 4 and 5)</summary>
 <div class="wn-spoiler-body">
 
 Slot 4: a sequence is rapidly Cauchy when the Cauchy errors decay geometrically -- extracting such a subsequence is what lets completeness close.
-
- The trap is reading Hölder's inequality as Cauchy-Schwarz with different letters: the conjugate-exponent relation $1/p + 1/q = 1$ is what makes the Young inequality close -- CS is the $p = q = 2$ special case.Slot 5: the dual of $L^p$ is $L^q$ -- every bounded linear functional on $L^p$ is integration against an $L^q$ function.
 
 </div>
 </details>
@@ -443,14 +435,10 @@ is what the monotone convergence step consumes. **5.** $(L^p)^*
 \cong L^q$ for $1 < p < \infty$; Stage M.
 **6.** $(\int \mathbf{1}_{[0,1]}^p)^{1/p} = 1^{1/p} = 1$ for every finite $p$: the indicator's norm is independent of $p$. **7.** $\int |f| = 0$ with $|f| \geq 0$ forces $|f| = 0$ off a null set: otherwise the set ${|f| > 1/n}$ would have positive measure for some $n$, contributing a positive integral. **8.** $|\int f g| \leq \|f\|_1 \|g\|_\infty$: $|g|$ is bounded by its essential supremum almost everywhere, so it factors out of the integral.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+The trap is reading Hölder's inequality as Cauchy-Schwarz with different letters: the conjugate-exponent relation $1/p + 1/q = 1$ is what makes the Young inequality close -- CS is the $p = q = 2$ special case.Slot 5: the dual of $L^p$ is $L^q$ -- every bounded linear functional on $L^p$ is integration against an $L^q$ function.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
-
-The trap is reading Holder as a statement about points: it bounds integrals of products, and the conjugate-exponent condition $1/p + 1/q = 1$ is what makes the inequality close.</div>
-</details>
+</div>
 
 :::
 
@@ -490,25 +478,23 @@ deferred to Stage J, where diffeomorphisms are native.
 
 :::note[Quick check]
 
-1. (E) (E) (E) (M) Define the product measure on rectangles, and name the
+1. (E) Define the product measure on rectangles, and name the
    sigma-algebra it lives on.
-2. (E) (E) (E) (E) Formulate Tonelli's theorem, and explain why nonnegative measurability sufficesis.
-3. (M) (M) (M) (M) What does Fubini add over Tonelli?
-4. (M) (M) (M) (M) Where does absolute integrability enter Fubini's proof route?
-5. (M) (M) (M) (M) State the change-of-variables formula and the Stage G theorem it
+2. (E) Formulate Tonelli's theorem, and explain why nonnegative measurability sufficesis.
+3. (M) What does Fubini add over Tonelli?
+4. (M) Where does absolute integrability enter Fubini's proof route?
+5. (M) State the change-of-variables formula and the Stage G theorem it
    stands on.
-6. (M) (M) (M) (M) Verify $(\lambda \otimes \lambda)((0, 1) \times (0, 2)) = 2$
+6. (M) Verify $(\lambda \otimes \lambda)((0, 1) \times (0, 2)) = 2$
    from the rectangle definition.
-7. (H) (H) (H) (E) Derive Tonelli's line for indicators, and explain why one line sufficese line.
-8. (H) (H) (H) (M) Compute $\int_0^1 \int_0^1 x y \, dy \, dx$ two ways.
+7. (H) Derive Tonelli's line for indicators, and explain why one line sufficese line.
+8. (H) Compute $\int_0^1 \int_0^1 x y \, dy \, dx$ two ways.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 2 and 3)</summary>
 <div class="wn-spoiler-body">
 
 Slot 2: Tonelli needs only NONNEGATIVE measurability -- infinite integrals are allowed, which is why no integrability hypothesis appears.
-
- The trap is swapping the iterated integrals without checking $\int\int |f| < \infty$: Tonelli applies to the absolute value first, and Fubini is the corollary -- the counterexamples live exactly where that step is skipped.Slot 3: Fubini's extra hypothesis is $\int\int |f| < \infty$ -- absolute integrability is what licenses reordering the iterated integrals.
 
 </div>
 </details>
@@ -529,14 +515,10 @@ commute. **5.** $\int g(\phi(x)) |\det D\phi(x)| dx = \int g(u) du$
 under a diffeomorphism; Stage G's inverse function theorem.
 **6.** The rectangle has product measure $\lambda((0,1)) \cdot \lambda((0,2)) = 1 \cdot 2 = 2$. **7.** $\int_X \int_Y \mathbf{1}_{A \times B} = \mu(A)\nu(B) = \int_{X \times Y} \mathbf{1}_{A \times B}$: the product-measure definition read as an integral identity, then extended by linearity and monotone convergence. **8.** Inner integral gives $x/2$, outer gives $1/4$; swapping the order gives $y/2$ then $1/4$: equal, as Fubini demands.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+The trap is swapping the iterated integrals without checking $\int\int |f| < \infty$: Tonelli applies to the absolute value first, and Fubini is the corollary -- the counterexamples live exactly where that step is skipped.Slot 3: Fubini's extra hypothesis is $\int\int |f| < \infty$ -- absolute integrability is what licenses reordering the iterated integrals.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
-
-The trap is swapping the iterated integrals without checking $\int\int |f| < \infty$: Tonelli applies to the absolute value first, and Fubini is the corollary -- the counterexamples live exactly where that step is skipped.</div>
-</details>
+</div>
 
 :::
 
@@ -607,24 +589,22 @@ projection geometry on the weighted union). $\blacksquare$
 
 :::note[Quick check]
 
-1. (E) (E) (E) (M) Define a probability space, random variable, and expectation.
-2. (E) (E) (E) (M) State absolute continuity of measures, and the density theorem.
-3. (M) (M) (M) (M) Compute the density relating "mass $2$ on $[0, 1]$" to Lebesgue.
-4. (M) (M) (M) (H) Define conditional expectation geometrically.
-5. (M) (M) (M) (M) Why does probability prefer the Lebesgue theory to Riemann's?
-6. (M) (M) (M) (E) Compute $\mathbb{E}[2 \cdot \mathbf{1}_{[0, 1/2]}]$ under
+1. (E) Define a probability space, random variable, and expectation.
+2. (E) State absolute continuity of measures, and the density theorem.
+3. (M) Compute the density relating "mass $2$ on $[0, 1]$" to Lebesgue.
+4. (M) Define conditional expectation geometrically.
+5. (M) Why does probability prefer the Lebesgue theory to Riemann's?
+6. (M) Compute $\mathbb{E}[2 \cdot \mathbf{1}_{[0, 1/2]}]$ under
    Lebesgue measure on $[0, 1]$.
-7. (H) (H) (H) (M) Show a density integrates to its total mass, and state the
+7. (H) Show a density integrates to its total mass, and state the
    normalisation a probability density must satisfy.
-8. (H) (H) (H) (E) Define variance, and compute it for the fair die.
+8. (H) Define variance, and compute it for the fair die.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 4 and 6)</summary>
 <div class="wn-spoiler-body">
 
 Slot 4: conditional expectation is the $L^2$-projection onto the functions measurable with respect to the sub-sigma-algebra -- best guess given the information, in projection language.
-
- The trap is treating a random variable as a number: it is a measurable FUNCTION on the sample space, and expectation is an integral against the measure -- which is why the Lebesgue machinery is not optional.Slot 6: linearity of expectation plus the indicator integral -- $\mathbb{E}[\mathbf{1}_A] = P(A)$.
 
 </div>
 </details>
@@ -645,14 +625,10 @@ convergence over arbitrary measurable events, not interval sums;
 Riemann's theory has no bridge to countable operations.
 **6.** $\mathbb{E} = \int 2 \cdot \mathbf{1}_{[0, 1/2]} = 2 \cdot (1/2) = 1$. **7.** $\nu(A) = \int_A f$: taking $A$ to be the whole space, $\nu(X) = \int f$; a probability density must satisfy $f \geq 0$ and $\int f = 1$. **8.** $\mathrm{Var}(X) := \mathbb{E}[(X - \mathbb{E}[X])^2]$; for the fair die, $\mathbb{E}[X] = 3.5$ and $\mathrm{Var} = 35/12$.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+The trap is treating a random variable as a number: it is a measurable FUNCTION on the sample space, and expectation is an integral against the measure -- which is why the Lebesgue machinery is not optional.Slot 6: linearity of expectation plus the indicator integral -- $\mathbb{E}[\mathbf{1}_A] = P(A)$.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
-
-The trap is treating a random variable as a number: it is a measurable FUNCTION on the sample space, and expectation is an integral against the measure -- which is why the Lebesgue machinery is not optional.</div>
-</details>
+</div>
 
 :::
 
@@ -694,18 +670,18 @@ the transform turns differential equations into algebra.
 
 :::note[Quick check]
 
-1. (E) (E) (E) (M) Define Fourier coefficients and the series.
-2. (E) (E) (E) (M) Formulate Parseval's identity, and name the two engines behind it.
-3. (M) (M) (M) (H) What does Dirichlet's theorem give, and what does du
+1. (E) Define Fourier coefficients and the series.
+2. (E) Formulate Parseval's identity, and name the two engines behind it.
+3. (M) What does Dirichlet's theorem give, and what does du
    Bois-Reymond forbid?
-4. (M) (M) (M) (M) Prove $\widehat{f'}(\xi) = i \xi \hat{f}(\xi)$ by integration by
+4. (M) Prove $\widehat{f'}(\xi) = i \xi \hat{f}(\xi)$ by integration by
    parts (state the boundary term's vanishing).
-5. (M) (M) (M) (E) Why does the transform turn calculus into algebra?
-6. (M) (M) (M) (M) Compute the $n = 0$ Fourier coefficient of any integrable $f$,
+5. (M) Why does the transform turn calculus into algebra?
+6. (M) Compute the $n = 0$ Fourier coefficient of any integrable $f$,
    and interpret it.
-7. (H) (H) (H) (H) Which functions have all Fourier coefficients except $n = 0$
+7. (H) Which functions have all Fourier coefficients except $n = 0$
    equal to zero, and what theorem does the answer lean on?
-8. (H) (H) (H) (M) Derive the shift identity for Fourier coefficients under translation $t
+8. (H) Derive the shift identity for Fourier coefficients under translation $t
    \mapsto t + a$.
 
 <details class="wn-spoiler">
@@ -713,8 +689,6 @@ the transform turns differential equations into algebra.
 <div class="wn-spoiler-body">
 
 Slot 2: Parseval is the Pythagorean theorem in $L^2$ -- the exponentials form an orthogonal basis, and the sum of squared coefficients is the energy.
-
- The trap is reading Fourier coefficients pointwise: they are integrals against the exponential basis, and the series converges to the function only in the mode the theorem provides.Slot 7: all nonzero coefficients vanish -- only the constant term survives, so the function is constant almost everywhere.
 
 </div>
 </details>
@@ -735,14 +709,10 @@ multiplications by the frequency variable: differential operators
 act on coefficients, not on functions.
 **6.** $\hat{f}(0) = \frac{1}{2\pi} \int f$: the average of $f$ over the circle. **7.** The constants: uniqueness of Fourier series says a function whose coefficients all vanish equals zero in $L^2$, so only its average survives. **8.** The coefficients of $t \mapsto f(t + a)$ are $e^{ina} \hat{f}(n)$: a shift multiplies each coefficient by a unit complex number of modulus one.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+The trap is reading Fourier coefficients pointwise: they are integrals against the exponential basis, and the series converges to the function only in the mode the theorem provides.Slot 7: all nonzero coefficients vanish -- only the constant term survives, so the function is constant almost everywhere.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
-
-The trap is reading Fourier coefficients pointwise: they are integrals against the exponential basis, and the series converges to the function only in the mode the theorem provides ($L^2$ for Parseval, pointwise at jumps for Dirichlet).</div>
-</details>
+</div>
 
 :::
 
@@ -797,25 +767,23 @@ the fundamental theorem of algebra.
 
 :::note[Quick check]
 
-1. (E) (E) (E) (M) Prove Markov's inequality in one line.
-2. (E) (E) (E) (M) Derive Chebyshev from Markov.
-3. (M) (M) (M) (M) Prove the weak law for the $n$-flip frequency, with the variance
+1. (E) Prove Markov's inequality in one line.
+2. (E) Derive Chebyshev from Markov.
+3. (M) Prove the weak law for the $n$-flip frequency, with the variance
    computation.
-4. (M) (M) (M) (H) Where does independence enter the variance computation?
-5. (M) (M) (M) (M) Formulate the central limit theorem, and name the payee stage for its
+4. (M) Where does independence enter the variance computation?
+5. (M) Formulate the central limit theorem, and name the payee stage for its
    proof.
-6. (M) (M) (M) (E) Apply Chebyshev to bound $P(|X - \mu| \geq 3\sigma)$.
-7. (H) (H) (H) (M) Compute the variance of the average of $n$ independent
+6. (M) Apply Chebyshev to bound $P(|X - \mu| \geq 3\sigma)$.
+7. (H) Compute the variance of the average of $n$ independent
    variance-$\sigma^2$ variables.
-8. (H) (H) (H) (M) Identify which convergence mode the weak law delivers.
+8. (H) Identify which convergence mode the weak law delivers.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 3 and 5)</summary>
 <div class="wn-spoiler-body">
 
 Slot 3: Chebyshev on the sample mean needs the variance of the mean -- independence is what divides $\sigma^2$ by $n$.
-
- The trap is confusing the weak law's convergence mode with the CLT's: convergence IN PROBABILITY of the frequency versus a DISTRIBUTIONAL limit of the centred scaled mean -- different modes, different limits.Slot 5: the CLT's payee is Stage M -- its normal approximation licenses every statistical test built on z-scores.
 
 </div>
 </details>
@@ -836,14 +804,10 @@ standard normal; Stage K pays, via characteristic functions and
 Lévy continuity.
 **6.** Chebyshev at level $3\sigma$: $P \leq \mathrm{Var}/(9\sigma^2) = 1/9$: about eleven percent, whatever the distribution's shape. **7.** $\mathrm{Var}(\bar{X}_n) = \sigma^2/n$: independence kills cross terms, and the division by $n$ squares. **8.** Convergence in measure, which for probability spaces is called convergence in probability.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+The trap is confusing the weak law's convergence mode with the CLT's: convergence IN PROBABILITY of the frequency versus a DISTRIBUTIONAL limit of the centred scaled mean -- different modes, different limits.Slot 5: the CLT's payee is Stage M -- its normal approximation licenses every statistical test built on z-scores.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
-
-The trap is reading the weak law as convergence of the flips themselves: the FREQUENCY converges in probability to $1/2$ -- the individual outcomes keep oscillating.</div>
-</details>
+</div>
 
 :::
 

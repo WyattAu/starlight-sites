@@ -100,7 +100,7 @@ irreducible pieces left after the eigenvalue part is peeled off.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that one eigenvalue means one operator; the mistake is conflating nilpotent with zero.
 :::note[Quick check]
 
-1. (E) (E) (E) Compute the characteristic polynomial of the quarter-turn $R$, and
+1. (E) Compute the characteristic polynomial of the quarter-turn $R$, and
    state why it has no real root.
 2. (E) Show the shift $S$ satisfies $S^3 = 0$ by computing $S^2$.
 3. (M) Why does "only eigenvalue $0$, not the zero operator" refute
@@ -121,6 +121,7 @@ The trap is assuming the naive reading suffices: the mistake is treating a surfa
 <div class="wn-spoiler-body">
 
 Slot 5: enlarging the field finds complex eigenvalues for R, but S's problem is not the field, the nilpotent block cannot be diagonalised over any field. Ask whether $S^2 \neq 0$ but $S^3 = 0$ is a field question or a structure question.
+
 </div>
 </details>
 
@@ -140,10 +141,12 @@ $x^2 + 1$. The shift is unrescuable because its failure is structural
 (nonzero nilpotent), not arithmetic (missing roots).
 **6.** $(1, i)$: $R(1, i) = (-i, 1)$ and $-i(1, i) = (-i, -i^2) = (-i, 1)$: matches. **7.** $S^2(1, 0, 0) = (0, 1, 0) \neq 0$, so $S^2$ is not the zero operator. **8.** Only the rotation changes ($x^2 + 1$ splits over $\mathbb{C}$); the shift's failure is structural rather than arithmetic, so no field enlargement touches it.
 
+The trap is assuming the naive reading suffices: The naive reading is that one eigenvalue means one operator; the mistake is conflating nilpotent with zero.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is that one eigenvalue means one operator; the mistake is conflating nilpotent with zero.
+
 :::
 
 ## 2. Triangularisation over C: Always Possible

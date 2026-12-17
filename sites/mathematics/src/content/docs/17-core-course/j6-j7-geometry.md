@@ -138,10 +138,12 @@ coordinate plane by locally inverting an extended map. **5.** $Dg
 the horizontal plane.
 **6.** $g = xy$: $\nabla g = (y, x) = (1, 1)$ at $(1, 1)$, nonzero, so regular; the tangent line is $\ker (1, 1)$, the line through $(1, 1)$ in direction $(1, -1)$. **7.** $g := x_1$ has $\nabla g$ the first unit vector, never zero, so every level ${x_1 = c}$ is regular of dimension $n - 1$: a hyperplane. **8.** $n = 3$, $m = 1$: dimension $2$; the tangent plane at $(a, b, c)$ is $\ker (a, b, c)$, the set of $(h_1, h_2, h_3)$ with $a h_1 + b h_2 + c h_3 = 0$.
 
+The trap is assuming the naive reading suffices: The naive reading is that the crossing point is regular; the mistake is assuming smoothness of the parametrisation implies regularity of the image.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is that the crossing point is regular; the mistake is assuming smoothness of the parametrisation implies regularity of the image.
+
 :::
 
 ## 2. Immersions and Embeddings

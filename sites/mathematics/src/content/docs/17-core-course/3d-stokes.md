@@ -219,10 +219,12 @@ boundary basis (one-dimensional by construction). The empty set's
 orientation is a convention: no basis exists, so no orientation is
 chosen, but the convention assigns one formally for functoriality.
 
+The trap is assuming the naive reading suffices: The naive shortcut is reading the boundary orientation as the interior's; the mistake is forgetting the outward-first convention's triangular independence.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive shortcut is reading the boundary orientation as the interior's; the mistake is forgetting the outward-first convention's triangular independence.
+
 :::
 
 **Ponder (attempt the coordinate change).** Attempt to integrate the 2-form $dx \wedge dy$ over a region and then over the same region read through the map $(x, y) \mapsto (2x, 3y)$. What must happen to the form for the integral to be invariant, and what object computes the correction?

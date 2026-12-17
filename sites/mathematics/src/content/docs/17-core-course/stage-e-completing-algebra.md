@@ -114,7 +114,7 @@ product has degree $m + n$. $\blacksquare$
 
 :::note[Quick check]
 
-1. (E) (E) (E) Write the coefficient sequences of $3 + 0 \times x + 5 \times x^2$
+1. (E) Write the coefficient sequences of $3 + 0 \times x + 5 \times x^2$
    and of $x$.
 2. (E) Compute the convolution coefficient of $x^1$ for
    $(1, 2) \times (3, 4)$.

@@ -119,7 +119,7 @@ matrix, not a rotation-scale.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that complex analysis is real analysis with complex numbers; the mistake is forgetting that holomorphic functions are infinitely differentiable.
 :::note[Quick check]
 
-1. (E) (E) Compute the difference quotient's two directional limits for
+1. (E) Compute the difference quotient's two directional limits for
    $f(z) = \bar{z}$, and conclude.
 2. (E) State the Cauchy-Riemann equations for $f = u + iv$.
 3. (M) Check holomorphy of $z^n$ and of $e^z$ via the equations.
@@ -158,10 +158,12 @@ $\begin{pmatrix} a & -b \\ b & a \end{pmatrix}$: the matrix of
 $a + ib$, a rotation composed with a scaling.
 **6.** $z^3 = (x^3 - 3xy^2) + i(3x^2 y - y^3)$: $u_x = 3x^2 - 3y^2 = v_y$ and $u_y = -6xy = -v_x$: the equations hold everywhere, so $z^3$ is entire. **7.** $\frac{e^{z+h} - e^z}{h} = e^z \frac{e^h - 1}{h} \to e^z$ since $\frac{e^h - 1}{h} \to 1$ as $h \to 0$ (the exponential series' first two terms dominate; Stage G's limit laws close it). **8.** Only the polynomials in $z$ alone: any genuine $\bar{z}$ factor fails the equations (Section 1's $\bar{z}$ computation), and the equations are linear in the coefficients.
 
+The trap is assuming the naive reading suffices: The naive reading is that complex analysis is real analysis with complex numbers; the mistake is forgetting that holomorphic functions are infinitely differentiable.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is that complex analysis is real analysis with complex numbers; the mistake is forgetting that holomorphic functions are infinitely differentiable.
+
 :::
 
 ## 2. Contour Integrals and Cauchy's Theorem

@@ -150,7 +150,7 @@ was the bottleneck that no circuit design could route around.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that doping adds charge; the mistake is forgetting that doping shifts the Fermi level, which changes the carrier populations.
 :::note[Quick check]
 
-1. (E) (E) Compute silicon's intrinsic carrier density's ratio to its atom
+1. (E) Compute silicon's intrinsic carrier density's ratio to its atom
    density ($5\times10^{22}\,\text{cm}^{-3}$), and what a
    $10^{16}$ doping does to it.
 2. (E) State what n-type and p-type doping contribute, and which
@@ -221,10 +221,12 @@ carrier populations at the junction's local band edges, the
 same exponential that becomes the diode equation's
 $e^{qV/kT}$.
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 :::
 
 ## Worked Example: The Blue LED's Colour

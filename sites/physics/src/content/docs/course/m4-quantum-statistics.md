@@ -159,7 +159,7 @@ the next floor, held by the same principle with a heavier fermion.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is the trap: the mistake is assuming the obvious answer survives the standard's scrutiny.
 :::note[Quick check]
 
-1. (E) (E) State the occupancy formulas for bosons and fermions, and what
+1. (E) State the occupancy formulas for bosons and fermions, and what
    the $+1$ versus $-1$ encodes.
 2. (E) Compute the Bose-Einstein condensation temperature for
    rubidium-87 ($n = 10^{14}\,\text{cm}^{-3}$, $m = 1.44\times
@@ -230,10 +230,12 @@ rule L2's fermions obeyed and M4's bosons obey inversely; and K1's
 blackbody spectrum is precisely Bose counting plus mode density:
 Planck's law stated as a photon occupancy curve.
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 :::
 
 ## Worked Example: Planck's Law, Bose's Way

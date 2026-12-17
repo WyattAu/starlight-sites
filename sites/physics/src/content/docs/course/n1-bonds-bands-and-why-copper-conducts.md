@@ -142,7 +142,7 @@ continuous by repetition.
 
 :::note[Quick check]
 
-1. (E) (E) State the three bond families and their representative solids.
+1. (E) State the three bond families and their representative solids.
 2. (E) Compute the density of states argument: how many electron states
    fit in copper's $4s$ band if copper has $10^{23}$ atoms, and how
    many conduction electrons it has.

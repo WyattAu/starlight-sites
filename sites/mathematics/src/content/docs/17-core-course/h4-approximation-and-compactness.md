@@ -84,7 +84,7 @@ one $\delta$ serves all members.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive shortcut is applying Stone-Weierstrass without checking separation; the mistake is assuming every closed subalgebra suffices.
 :::note[Quick check]
 
-1. (E) (E) (E) State the failure chain: why does no subsequence of $t^k$
+1. (E) State the failure chain: why does no subsequence of $t^k$
    converge uniformly?
 2. (E) Define equicontinuity, and say what one quantity serves all
    members.
@@ -103,6 +103,7 @@ The trap is assuming the naive reading suffices: the mistake is treating a surfa
 <div class="wn-spoiler-body">
 
 Slot 5: Stone-Weierstrass needs a subalgebra that separates points and contains the constants; ask which hypothesis the trigonometric polynomials' closure under multiplication supplies.
+
 </div>
 </details>
 
@@ -123,10 +124,12 @@ no common $\delta$ with $\varepsilon < 0.6$ survives. **5.** The
 theorem that uniform limits of continuous functions are continuous.
 **6.** $|\sin(t + k) - \sin(s + k)| \leq |t - s|$ for every $k$ by the mean-value bound $|\cos| \leq 1$: one $\delta = \varepsilon$ serves the whole family. **7.** One Lipschitz constant $L$ gives equicontinuity with $\delta = \varepsilon / L$: the Lipschitz inequality holds identically for every member. **8.** Finitely many members up to the convergence threshold handle $\delta$ individually; the tail members are within $\varepsilon/3$ of the limit, whose own continuity supplies the middle $\delta$.
 
+The trap is assuming the naive reading suffices: The naive shortcut is applying Stone-Weierstrass without checking separation; the mistake is assuming every closed subalgebra suffices.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive shortcut is applying Stone-Weierstrass without checking separation; the mistake is assuming every closed subalgebra suffices.
+
 :::
 
 ## 2. Arzelà-Ascoli: the Compactness Criterion
@@ -187,8 +190,6 @@ Slot 3: equicontinuity upgrades pointwise agreement on the dense set to uniform 
 
 Slot 7: Bolzano-Weierstrass on $[0, 1]$ extracts the convergent subsequence of VALUES at each rational -- compactness of the interval is what makes the extraction possible.
 
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
-
 </div>
 </details>
 
@@ -209,8 +210,6 @@ $\mathcal{C}[0, 1]$. **5.** Boundedness alone is insufficient: the
 hypotheses cannot be weakened to boundedness, and the theorem's
 equicontinuity clause is load-bearing.
 **6.** The construction extracts one subsequence per base point, and passing through infinitely many stages requires the stages to be countable; the diagonal is indexed by the same countable list. **7.** At each extraction stage, Bolzano-Weierstrass runs on the bounded number sequence of values at that stage's rational, in $\mathbb{R}$. **8.** The $k$-th diagonal member sits in stage $k$, and for fixed $q_j$ the diagonal agrees with stage $j$ from member $j$ on, so it inherits that stage's convergence at $q_j$.
-
-
 
 The trap is extracting a subsequence for ALL points at once: uncountably many points cannot be sequenced -- the diagonal argument handles countably many rationals, and equicontinuity promotes the rest.
 

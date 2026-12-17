@@ -213,19 +213,19 @@ $\blacksquare$
 
 :::note[Quick check]
 
-1. (E) (E) Formulate the quotient topology by its open sets.
-2. (E) (E) Formulate the universal property in one sentence.
-3. (M) (M) In the glued interval, which maps $[0, 1] \to Y$ descend to maps
+1. (E) Formulate the quotient topology by its open sets.
+2. (E) Formulate the universal property in one sentence.
+3. (M) In the glued interval, which maps $[0, 1] \to Y$ descend to maps
    of the glued space?
-4. (M) (M) Why is the projection $q$ continuous by construction, and what
+4. (M) Why is the projection $q$ continuous by construction, and what
    does "finest" rule out?
-5. (M) (M) Describe the torus reading: which continuous maps
+5. (M) Describe the torus reading: which continuous maps
    $\mathbb{R}^2 \to Y$ descend to the torus?
-6. (M) (M) Prove that $q$ maps saturated open sets to open sets, by the
+6. (M) Prove that $q$ maps saturated open sets to open sets, by the
    definition of the quotient topology.
-7. (H) (H) Formulate the continuity half of the universal property for the
+7. (H) Formulate the continuity half of the universal property for the
    torus.
-8. (H) (M) Construct a non-example: a map on $[0, 1]$ that fails to descend to
+8. (H) Construct a non-example: a map on $[0, 1]$ that fails to descend to
    the glued interval, and the reason.
 
 <details class="wn-spoiler">
@@ -235,8 +235,6 @@ $\blacksquare$
 Slot 6: saturated means the preimage of the singleton is the whole pair of points -- such sets are exactly the unions of $q$-fibres, and $q$ is an open map exactly on those.
 
 Slot 8: a map that fails constant-on-fibres cannot descend -- the recognition rule is the obstruction.
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 
 </div>
 </details>

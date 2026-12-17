@@ -401,7 +401,7 @@ Thermodynamic response functions measure how a system reacts to small changes in
 
 :::note[Quick check]
 
-1. (E) (E) Define the three canonical response functions $C_X$, $\kappa_T$, and $\alpha$.
+1. (E) Define the three canonical response functions $C_X$, $\kappa_T$, and $\alpha$.
 2. (E) State the identity linking $C_P$ and $C_V$, and evaluate it for the ideal gas.
 3. (M) Why is $C_P$ never smaller than $C_V$?
 4. (M) Generate the Maxwell relation from the Helmholtz potential $F(T,V)$.

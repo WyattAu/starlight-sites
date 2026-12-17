@@ -189,11 +189,11 @@ $\Omega^0(U) = C^\infty(U)$.
 **Quick check.**
 :::note[Quick check]
 
-1. (E) (E) (E) Evaluate dx^I on k vectors.
-2. (E) (E) When is dx^j wedge dx^I zero?
-3. (M) (M) What is dx^j wedge dx^I when j is not in I?
-4. (M) (M) Why do the increasing dx^I form a basis?
-5. (M) (M) Describe the wedge product of two 1-form fields.
+1. (E) Evaluate dx^I on k vectors.
+2. (E) When is dx^j wedge dx^I zero?
+3. (M) What is dx^j wedge dx^I when j is not in I?
+4. (M) Why do the increasing dx^I form a basis?
+5. (M) Describe the wedge product of two 1-form fields.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 2 and 4)</summary>
@@ -228,10 +228,12 @@ makes the two factors equal, and equal rows give determinant zero. **3.** The so
 the corresponding basis wedges: each output coefficient sums the
 products of matching inputs.
 
+The trap is assuming the naive reading suffices. The wrong path is plugging into the theorem without checking its hypotheses: the trap is that the theorem's conditions are the physics.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices. The wrong path is plugging into the theorem without checking its hypotheses: the trap is that the theorem's conditions are the physics.
+
 :::
 **Ponder (invent the derivative of forms).** On functions, the derivative $df$ is Stage J's differential. Attempt to invent $d$ on 1-forms: what should $d(f \, dx)$ be, if the rule "differentiate the coefficient, wedge with the differential" and the product rule $d(fg) = f \, dg + g \, df$ are your only guides?
 
@@ -356,8 +358,6 @@ Slot 3: the degree of $dx^I$ moves the sign -- $\alpha \wedge \beta = (-1)^{pq} 
 
 Slot 5: differentiate the coefficient, then wedge the differential -- each partial derivative brings its own $dx^j$.
 
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
-
 </div>
 </details>
 
@@ -366,8 +366,6 @@ The trap is assuming the naive reading suffices: the mistake is treating the for
 <div class="wn-spoiler-body">
 
 **1.** 2xy dx plus x squared dy. **2.** Mixed partials agree, and the antisymmetric pairing cancels the terms (Theorem 2.2, Clairaut). **3.** d of a wedge = d of the first wedge the second, plus minus one to the degree of the first, times the first wedge d of the second (Theorem 2.3). **4.** The dy-wedge-dx term and the dx-wedge-dy term cancel by antisymmetry. **5.** Sum over j of the j-th partial times dx^j wedge dx^I.
-
-
 
 The trap is computing $d$ without the wedge: $d(f \, dx) = df \wedge dx$ -- the wedge and the sign are what make $d^2 = 0$ true, not a convention to forget.
 

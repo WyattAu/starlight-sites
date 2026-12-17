@@ -180,7 +180,7 @@ this one remark. $\blacksquare$
 **Quick check.**
 :::note[Quick check]
 
-1. (E) (E) Define the derivative of $f$ at $a$.
+1. (E) Define the derivative of $f$ at $a$.
 2. (E) Do partial derivatives at a point determine the derivative?
 3. (M) Does existence of all partial derivatives force differentiability?
 4. (M) What is the derivative of the product $gh$ at $a$?
@@ -208,10 +208,12 @@ needed.
 **1.** The unique linear $L$ with $\|f(a+h) - f(a) - Lh\| = o(\|h\|)$. The tempting shortcut is reading charts as global coordinates; the error is assuming a single atlas member covers the manifold, which fails the moment the topology demands nontrivial transitions. **2.** Yes, when the derivative exists: the entries are the partials (Proposition 1.1). **3.** No: the Caution's counterexample has every directional derivative and no derivative. **4.** $h(a)\, g'(a) + g(a)\, h'(a)$ (Proposition 1.2): the product rule
 lives in the algebra's derivation, independent of coordinates. **5.** Polynomials and rational functions on their domains (Corollary 1.3).
 
+The trap is assuming the naive reading suffices. The fallacy is reading the result as a fact about the system rather than a fact about the model's domain: the naive answer dies at the boundary.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices. The fallacy is reading the result as a fact about the system rather than a fact about the model's domain: the naive answer dies at the boundary.
+
 :::
 ## 2. Topological Manifolds
 

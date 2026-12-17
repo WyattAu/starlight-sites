@@ -153,7 +153,7 @@ scale, and the Higgs's role in your mass is the one per cent.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is the trap: the mistake is assuming the obvious answer survives the standard's scrutiny.
 :::note[Quick check]
 
-1. (E) (E) List the standard model's twelve matter particles by generation,
+1. (E) List the standard model's twelve matter particles by generation,
    and state what repeats.
 2. (E) Compute a proton's charge from its $uud$ quarks ($+2/3$,
    $+2/3$, $-1/3$), and a neutron's from $udd$.
@@ -224,10 +224,12 @@ ledger weighs the confined field: the strong field's energy is
 mass, the same accounting that made the Sun lose four million
 tonnes a second.
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 :::
 
 ## Worked Example: Reading a Collision

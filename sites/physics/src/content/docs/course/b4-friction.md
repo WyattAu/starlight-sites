@@ -143,31 +143,29 @@ about.
 
 :::note[Quick check]
 
-1. (E) (E) State both friction laws with their inequality/equality structure,
+1. (E) State both friction laws with their inequality/equality structure,
    and say why one is an inequality.
-2. (E) (E) A crate needs $200\,\text{N}$ to start sliding and $160\,
+2. (E) A crate needs $200\,\text{N}$ to start sliding and $160\,
    \text{N}$ to keep sliding, with $N = 500\,\text{N}$. Compute both
    coefficients.
-3. (M) (M) Derive the sliding angle: the incline angle $\theta_s$ at which a
+3. (M) Derive the sliding angle: the incline angle $\theta_s$ at which a
    block breaks loose, and show $\tan\theta_s = \mu_s$.
-4. (M) (M) Decide whether friction always opposes motion, and give the two
+4. (M) Decide whether friction always opposes motion, and give the two
    standard counterexamples where friction drives the motion.
-5. (M) (M) Trap: "since $\mu_s > \mu_k$, an object once moving is easier to
+5. (M) Trap: "since $\mu_s > \mu_k$, an object once moving is easier to
    keep moving; therefore friction is less at higher speeds."
    Distinguish the static-kinetic boundary from speed dependence.
-6. (M) (M) Why do the coefficients belong to the *pair* of surfaces? Give one
+6. (M) Why do the coefficients belong to the *pair* of surfaces? Give one
    pairing change that transforms the coefficient.
-7. (H) (H) Compute the maximum speed for a car on an unbanked curve of radius
+7. (H) Compute the maximum speed for a car on an unbanked curve of radius
    $r = 50\,\text{m}$ with $\mu_s = 0.7$, from $\mu_s m g = m
    v^2/r$.
-8. (H) (H) Synthesise with A1: state the friction "laws" as a model with a
+8. (H) Synthesise with A1: state the friction "laws" as a model with a
    domain, naming two regime changes the table ignores.
 
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
-
-The trap is treating friction as always opposing motion: STATIC friction opposes the TENDENCY to move -- its direction is whatever prevents sliding, not necessarily opposite to the velocity.
 
 </div>
 </details>
@@ -203,7 +201,7 @@ it ignores: lubrication (a fluid film replaces junction shearing,
 $\mu$ drops a hundredfold) and ultrahigh vacuum clean-metal contact
 (junctions weld outright, seizure instead of sliding).
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+The trap is treating friction as always opposing motion: STATIC friction opposes the TENDENCY to move -- its direction is whatever prevents sliding, not necessarily opposite to the velocity.
 
 </div>
 </details>

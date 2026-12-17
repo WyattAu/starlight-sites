@@ -140,7 +140,7 @@ exchange rate measured.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is the trap: the mistake is assuming the obvious answer survives the standard's scrutiny.
 :::note[Quick check]
 
-1. (E) (E) List the five magnetic behaviours with one material each, and
+1. (E) List the five magnetic behaviours with one material each, and
    rank them by strength.
 2. (E) Compute iron's Curie temperature in kelvin, and state what
    happens to a magnetized screwdriver heated past it in a bonfire.
@@ -211,10 +211,12 @@ aligns domains, and the domains' alignment builds fields a
 thousandfold, the amplifier that made electromagnets, motors, and
 recording possible.
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 :::
 
 ## Worked Example: The Induction Cooktop's Secret

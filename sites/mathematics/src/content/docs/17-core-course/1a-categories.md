@@ -90,7 +90,7 @@ prerequisites.
 **Quick check.**
 :::note[Quick check]
 
-1. (E) (E) What two axioms must a category's composition satisfy?
+1. (E) What two axioms must a category's composition satisfy?
 2. (E) In $\mathbf{Set}$, what is the identity morphism of a set $A$?
 3. (M) Name a category whose objects are not sets.
 4. (M) How many identity morphisms can an object have?
@@ -118,10 +118,12 @@ second matching domain of the first.
 morphism returns that morphism unchanged. **3.** $\mathbf{Mat}_k$: objects are natural numbers, morphisms are matrices. **4.** Exactly one (Theorem 1.1): two candidate identities must compose
 to each other, so they coincide. **5.** The codomain of the first arrow must be the domain of the second.
 
+The trap is assuming the naive reading suffices. The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny when the mechanism says otherwise.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices. The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny when the mechanism says otherwise.
+
 :::
 ## 2. Monomorphisms, Epimorphisms, and Isomorphisms
 
@@ -181,11 +183,11 @@ with $n + 1 = 0$, and there is no such natural number.
 **Quick check.**
 :::note[Quick check]
 
-1. (E) (M) Formulate monomorphism in one line.
-2. (E) (H) Identify the pivot of Theorem 2.1's proof.
-3. (M) (M) Why is $\mathbb{N} \hookrightarrow \mathbb{Z}$ epi in $\mathbf{Mon}$?
-4. (H) (M) Why does mono plus epi give an isomorphism in $\mathbf{Set}$?
-5. (H) (M) Define a split epimorphism, and say what it splits.
+1. (E) Formulate monomorphism in one line.
+2. (E) Identify the pivot of Theorem 2.1's proof.
+3. (M) Why is $\mathbb{N} \hookrightarrow \mathbb{Z}$ epi in $\mathbf{Mon}$?
+4. (H) Why does mono plus epi give an isomorphism in $\mathbf{Set}$?
+5. (H) Define a split epimorphism, and say what it splits.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 2 and 5)</summary>
@@ -194,8 +196,6 @@ with $n + 1 = 0$, and there is no such natural number.
 Slot 2: the pivot is the cancellation lemma -- $g \circ f = g' \circ f$ forces $g = g'$ when $f$ is epi.
 
 Slot 5: a split epi comes with a section -- $f \circ g = \mathrm{id}$ makes $f$ surjective ON THE NOSE.
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 
 </div>
 </details>

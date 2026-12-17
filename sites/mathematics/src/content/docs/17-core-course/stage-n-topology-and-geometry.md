@@ -105,7 +105,7 @@ first non-abelian fundamental group.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that topology is set theory with new names; the mistake is forgetting that open sets are the primitive from which everything is defined.
 :::note[Quick check]
 
-1. (E) (E) Define $\pi_1(X, x_0)$ with its equivalence and composition.
+1. (E) Define $\pi_1(X, x_0)$ with its equivalence and composition.
 2. (E) Why does every loop in the interval deform to the constant loop?
 3. (M) State the winding number of a loop that circles twice
    anticlockwise, and of one circling once anticlockwise then once
@@ -145,10 +145,12 @@ group on two generators: no relations except the group axioms,
 the first non-abelian example.
 **6.** The free group on two generators: every reduced word in the two loops and their inverses is a distinct class; "free" means no relations beyond the group axioms. **7.** Slide the turnaround along the path: the out-and-back segment shrinks through the straight-line homotopy of H5's interval argument. **8.** Classes depend on loops pinned at the base point; in a path-connected space, different base points give isomorphic groups, though not canonically (Section 3's reparametrisation chase).
 
+The trap is assuming the naive reading suffices: The naive reading is that topology is set theory with new names; the mistake is forgetting that open sets are the primitive.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is that topology is set theory with new names; the mistake is forgetting that open sets are the primitive.
+
 :::
 
 ## 2. Homological Algebra: Chain Complexes, Ext, Tor
@@ -182,17 +184,17 @@ $\mathbb{Z}$.
 
 :::note[Quick check]
 
-1. (E) (M) State the boundary-of-boundary condition and its consequence.
-2. (E) (E) Define homology in one line, and interpret $H_0$.
-3. (M) (M) What does $\mathrm{Tor}_1$ detect, per its name?
-4. (M) (M) Sketch what a resolution is, in one sentence.
-5. (M) (M) Why must maps satisfy $d \circ d = 0$ for homology to be
+1. (E) State the boundary-of-boundary condition and its consequence.
+2. (E) Define homology in one line, and interpret $H_0$.
+3. (M) What does $\mathrm{Tor}_1$ detect, per its name?
+4. (M) Sketch what a resolution is, in one sentence.
+5. (M) Why must maps satisfy $d \circ d = 0$ for homology to be
    defined?
-6. (M) (M) Prove that $H_0$ of a chain complex built from a connected
+6. (M) Prove that $H_0$ of a chain complex built from a connected
    graph is one-dimensional.
-7. (H) (M) Explain what $H_1$ measures for the same graph, in terms of edges
+7. (H) Explain what $H_1$ measures for the same graph, in terms of edges
    and vertices.
-8. (H) (H) Construct an example of torsion in a module, and say what Tor detects
+8. (H) Construct an example of torsion in a module, and say what Tor detects
    about it.
 
 <details class="wn-spoiler">
@@ -202,8 +204,6 @@ $\mathbb{Z}$.
 Slot 5: $d \circ d = 0$ makes every boundary a cycle -- homology counts cycles that are NOT boundaries, so the condition is what makes the count well-defined.
 
 Slot 8: $\mathbb{Z}/n$ as a $\mathbb{Z}$-module -- Tor detects exactly the torsion that free resolutions measure.
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 
 </div>
 </details>

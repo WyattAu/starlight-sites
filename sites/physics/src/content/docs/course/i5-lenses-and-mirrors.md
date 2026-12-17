@@ -146,7 +146,7 @@ fixture is worth microns of destiny.
 
 :::note[Quick check]
 
-1. (E) (E) An object sits $30\,\text{cm}$ from a $10\,\text{cm}$ converging
+1. (E) An object sits $30\,\text{cm}$ from a $10\,\text{cm}$ converging
    lens. Compute the image distance, magnification, and image type.
 2. (E) The same lens with the object at $5\,\text{cm}$ (inside $f$):
    compute the image distance and state the type and use.

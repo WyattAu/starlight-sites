@@ -490,7 +490,7 @@ The action-reaction pair in Newton's third law always acts on different objects.
 
 :::note[Quick check]
 
-1. (E) (E) State Newton's three laws, and give the form of the second law
+1. (E) State Newton's three laws, and give the form of the second law
    that survives variable mass.
 2. (E) In polar coordinates, which extra acceleration terms appear, and
    which motion produces them?

@@ -146,7 +146,7 @@ the industry's strangest temperature requirement.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is the trap: the mistake is assuming the obvious answer survives the standard's scrutiny.
 :::note[Quick check]
 
-1. (E) (E) Compute the slope definition's reading for the ideal gas: show
+1. (E) Compute the slope definition's reading for the ideal gas: show
    $1/T = 3Nk/2E$, and recover F3's energy.
 2. (E) State which entropy changes when heat flows, and why the second
    law picks the direction.
@@ -209,10 +209,12 @@ the exact move (multiply the count, take the log): entropy and
 temperature are counting's slope, in every system from spin solid
 to star.
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 :::
 
 ## Worked Example: The Spin System's Thermometer

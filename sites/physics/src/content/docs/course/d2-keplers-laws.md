@@ -162,7 +162,7 @@ and you have weighed its primary.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that Kepler's laws are three independent rules; the mistake is forgetting that the first and second are consequences of the inverse-square law.
 :::note[Quick check]
 
-1. (E) (E) An orbit has $a = 4.0\,\text{AU}$ and $e = 0.5$. Compute the
+1. (E) An orbit has $a = 4.0\,\text{AU}$ and $e = 0.5$. Compute the
    perihelion and aphelion distances, and the period in years.
 2. (E) Compute the ratio of speeds at perihelion and aphelion for the orbit
    in item 1.
@@ -225,10 +225,12 @@ why a comet with angular momentum swings around rather than falling
 into the Sun, and why the effective well's shape (not the bare $1/r$)
 sets the orbit's radial motion.
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 :::
 
 ## Worked Example: Halley's Comet

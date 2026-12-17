@@ -201,10 +201,12 @@ lists; neither can be longer than the other, so their lengths agree.
 
 **1.** Associative commutative addition with identity and inverses; $1v = v$; $(\alpha\beta)v = \alpha(\beta v)$; two distributivities. The tempting shortcut is computing a basis and hoping the answer is basis-independent; the mistake is that a statement expressed through components must be re-checked under change of basis before it counts. **2.** A dependent member can be deleted while still spanning, contradicting minimality (Theorem 1.2). **3.** An independent list in a finitely spanned space has length at most the spanning list (Lemma 1.3). **4.** Lemma 1.3 applied in both directions between two bases (Corollary 1.4). **5.** Any independent list extends, using pieces of a spanning list, to a basis (Lemma 1.5).
 
+The trap is assuming the naive reading suffices. The tempting shortcut skips the structural step: the trap is treating the formula as a substitute for understanding why it applies here.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices. The tempting shortcut skips the structural step: the trap is treating the formula as a substitute for understanding why it applies here.
+
 :::
 **Ponder (invent the dual basis).** Given a basis $e_1, \ldots, e_n$ of $V$, attempt to invent linear functionals $e^1, \ldots, e^n$ on $V$ that "read off" coordinates: what must $e^i(e_j)$ be for the reading to work, and why do the $e^i$ form a basis of the dual?
 
@@ -299,11 +301,11 @@ transformation.
 **Quick check.**
 :::note[Quick check]
 
-1. (E) (E) Describe the dual basis of $e_1, \dots, e_n$, and what each $e^j$ does.
-2. (E) (M) Why is $V \cong V^{**}$ canonical while $V \cong V^*$ is not?
-3. (M) (M) Define the dual map $T^*$.
-4. (H) (E) What does Proposition 2.3 say?
-5. (H) (M) Compute $e^3(v)$ for $v = 2e_1 - e_3$.
+1. (E) Describe the dual basis of $e_1, \dots, e_n$, and what each $e^j$ does.
+2. (E) Why is $V \cong V^{**}$ canonical while $V \cong V^*$ is not?
+3. (M) Define the dual map $T^*$.
+4. (H) What does Proposition 2.3 say?
+5. (H) Compute $e^3(v)$ for $v = 2e_1 - e_3$.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 2 and 3)</summary>
@@ -312,8 +314,6 @@ transformation.
 Slot 2: $V \to V^{**}$ needs no basis -- the evaluation map is defined for every vector, which is what CANONICAL means here.
 
 Slot 3: precompose functionals with $T$ -- the map on duals runs the original map backwards.
-
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
 
 </div>
 </details>

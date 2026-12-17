@@ -547,11 +547,11 @@ definition must pass. $\blacksquare$
 **Quick check.**
 :::note[Quick check]
 
-1. (E) (E) (E) (H) Formulate the inverse function theorem on manifolds.
-2. (E) (E) (E) (M) Which two theorems does its proof assemble?
-3. (M) (M) (M) (E) What does the differential of the identity do?
-4. (H) (H) (H) (M) Why is the local diffeomorphism's image open?
-5. (H) (H) (H) (M) Characterise a diffeomorphism's differential at each point.
+1. (E) Formulate the inverse function theorem on manifolds.
+2. (E) Which two theorems does its proof assemble?
+3. (M) What does the differential of the identity do?
+4. (H) Why is the local diffeomorphism's image open?
+5. (H) Characterise a diffeomorphism's differential at each point.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 1 and 4)</summary>
@@ -561,26 +561,19 @@ Slot 1: the proof assembles the chain rule with the inverse function theorem of 
 
 Slot 4: a local diffeomorphism is an OPEN map -- invariance of domain in charts, or the inverse function theorem directly.
 
-
-
-
-
-The trap is reading the inverse function theorem as a global statement: it is LOCAL -- invertibility near $p$, guaranteed by a nonzero differential determinant, which charts transport verbatim.
-
-The trap is reading the inverse function theorem as a global statement: it is LOCAL -- invertibility near $p$, guaranteed by a nonzero differential determinant, which charts transport verbatim.
-
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
-
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
-
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
-
 </div>
 </details>
 
-*Answers:* **1.** An isomorphism df_p makes f a local diffeomorphism at p (Theorem 4.1). **2.** The Euclidean inverse function theorem; the chart transport isomorphism of Theorem 2.1. **3.** It is the identity on the tangent space. **4.** It is F applied to an open subset of its domain, and F is a homeomorphism there. **5.** An isomorphism: the chain rule on f composed with its inverse gives the identity matrices.
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** An isomorphism df_p makes f a local diffeomorphism at p (Theorem 4.1). **2.** The Euclidean inverse function theorem; the chart transport isomorphism of Theorem 2.1. **3.** It is the identity on the tangent space. **4.** It is F applied to an open subset of its domain, and F is a homeomorphism there. **5.** An isomorphism: the chain rule on f composed with its inverse gives the identity matrices.
 
 The trap is reading the inverse function theorem as a global statement: it is LOCAL -- invertibility near $p$, guaranteed by a nonzero differential determinant, which charts transport verbatim.
+
+</div>
+</details>
 
 :::
 ## 5. Problems

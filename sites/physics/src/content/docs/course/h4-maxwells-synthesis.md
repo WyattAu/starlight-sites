@@ -173,7 +173,7 @@ demand the experiment.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that Maxwell's equations are independent; the mistake is forgetting that the displacement current was needed to make them consistent.
 :::note[Quick check]
 
-1. (E) (E) Compute $1/\sqrt{\varepsilon_0\mu_0}$ and compare with the exact
+1. (E) Compute $1/\sqrt{\varepsilon_0\mu_0}$ and compare with the exact
    $c = 299{,}792{,}458\,\text{m/s}$.
 2. (E) A $100\,\text{pF}$ capacitor charges at $dV/dt = 2\times10^5\,
    \text{V/s}$. Compute the conduction current in the wire and the
@@ -235,10 +235,12 @@ two-stroke engine running on its own exhaust. The energy density is
 $\tfrac{1}{2}\varepsilon_0 E^2 + B^2/2\mu_0$, G5's stored energy
 now travelling at $c$: the wave is the capacitor's field, moving.
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 :::
 
 ## Worked Example: Reading the Speed Off the Table

@@ -100,7 +100,7 @@ are the honest hypotheses. $\blacksquare$
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that probability at the research level is just more counting; the mistake is forgetting that measure theory's rigor is what makes the limit theorems work.
 :::note[Quick check]
 
-1. (E) (E) Define filtration, adapted process, and martingale.
+1. (E) Define filtration, adapted process, and martingale.
 2. (E) Prove the zero-conditional-gain reading of the martingale
    property for one step.
 3. (M) Define a stopping time, and give one example that is one and
@@ -145,10 +145,12 @@ boundedness fail, and the optional stopping conclusion does not
 apply.
 **6.** $\mathbb{E}[c \mid \mathcal{F}_t] = c$ for every $t$ (the conditional expectation of a constant is the constant): adapted and martingale. **7.** Conditional expectation is linear: $\mathbb{E}[aX_t + bY_t \mid \mathcal{F}_s] = a X_s + b Y_s$. **8.** The tower property is Stage I's iterated-projection identity (M2's projection geometry); applying it collapses the nested conditioning to the earliest sigma-algebra, which is exactly the martingale definition for every horizon.
 
+The trap is assuming the naive reading suffices: The naive reading is that probability at the research level is just more counting; the mistake is forgetting that measure theory's rigor is what makes the limit theorems work.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is that probability at the research level is just more counting; the mistake is forgetting that measure theory's rigor is what makes the limit theorems work.
+
 :::
 
 ## 2. Brownian Motion: Construction and Pathologies

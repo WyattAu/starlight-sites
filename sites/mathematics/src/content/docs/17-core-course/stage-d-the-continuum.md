@@ -274,25 +274,23 @@ next stage's raw material.
 
 :::note[Quick check]
 
-1. (E) (E) (E) Formulate the three cut conditions.
-2. (E) (E) (M) Describe what $q^*$ is, and why $\mathbb{Q}$ embeds.
-3. (M) (M) (M) Formulate completeness in one sentence, and identify which object in
+1. (E) Formulate the three cut conditions.
+2. (E) Describe what $q^*$ is, and why $\mathbb{Q}$ embeds.
+3. (M) Formulate completeness in one sentence, and identify which object in
    the proof *is* the supremum.
-4. (M) (M) (M) Why is the completeness proof so short?
-5. (M) (M) (M) Identify which Stage C theorem Section 2's last theorem retires.
-6. (M) (M) (M) In the $\sqrt{2}$ cut $\alpha$, is the rational $1.4$ a member? Is
+4. (M) Why is the completeness proof so short?
+5. (M) Identify which Stage C theorem Section 2's last theorem retires.
+6. (M) In the $\sqrt{2}$ cut $\alpha$, is the rational $1.4$ a member? Is
    $1.5$?
-7. (H) (H) (M) Read the union $\bigcup \{q^* : q \in \mathbb{Q},\ q < 1/2\}$ as
+7. (H) Read the union $\bigcup \{q^* : q \in \mathbb{Q},\ q < 1/2\}$ as
    a set, and which real is it?
-8. (H) (H) (H) Why can the completeness proof not fail to produce an *upper* bound?
+8. (H) Why can the completeness proof not fail to produce an *upper* bound?
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 5 and 8)</summary>
 <div class="wn-spoiler-body">
 
 Slot 5: Stage C's least-upper-bound theorem for rationals RETIRES -- the cuts prove it rather than assume it.
-
- The trap is treating cuts as notation for rationals: a cut is a SET of rationals with its own completeness -- the irrationals it admits are the entire point.Slot 8: the union of the $q^*$ for $q < 1/2$ IS the cut $(1/2)^*$ -- the supremum construction cannot fail to contain its witnesses.
 
 </div>
 </details>
@@ -301,20 +299,16 @@ Slot 5: Stage C's least-upper-bound theorem for rationals RETIRES -- the cuts pr
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-1. Nonempty, proper, downward closed, no greatest element.
-2. The cut ${r : r < q}$; every rational law holds in its cut, so the embedding is faithful.
-3. Every nonempty bounded-above set of cuts has a least upper bound; the supremum is the union of the set.
-4. Dedekind's definition made "least upper bound" mean "the union of the cuts", and unions of downward-closed proper sets are themselves cuts.
-5. The crisis theorem: the diagonal now has a real measure.
-6. $1.4 \times 1.4 = 1.96 < 2$, so $1.4 \in \alpha$; $1.5 \times 1.5 = 2.25 > 2$, so $1.5 \notin \alpha$.
-7. The union is $\{r \in \mathbb{Q} : r < 1/2\}$ (every member of a $q^*$ with $q < 1/2$ is itself below $1/2$, and every $r < 1/2$ lies in some $q^*$ by density): the cut $(1/2)^*$, the real we call one half.
-8. The union contains every member of the set by construction: $\sigma \supseteq \alpha$ for each $\alpha \in T$ is exactly what union means, so being an upper bound is not an extra fact to verify but the definition read aloud.
+**1.** Nonempty, proper, downward closed, no greatest element.
+**2.** The cut ${r : r < q}$; every rational law holds in its cut, so the embedding is faithful.
+**3.** Every nonempty bounded-above set of cuts has a least upper bound; the supremum is the union of the set.
+**4.** Dedekind's definition made "least upper bound" mean "the union of the cuts", and unions of downward-closed proper sets are themselves cuts.
+**5.** The crisis theorem: the diagonal now has a real measure.
+**6.** $1.4 \times 1.4 = 1.96 < 2$, so $1.4 \in \alpha$; $1.5 \times 1.5 = 2.25 > 2$, so $1.5 \notin \alpha$.
+**7.** The union is $\{r \in \mathbb{Q} : r < 1/2\}$ (every member of a $q^*$ with $q < 1/2$ is itself below $1/2$, and every $r < 1/2$ lies in some $q^*$ by density): the cut $(1/2)^*$, the real we call one half.
+**8.** The union contains every member of the set by construction: $\sigma \supseteq \alpha$ for each $\alpha \in T$ is exactly what union means, so being an upper bound is not an extra fact to verify but the definition read aloud.
 
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
-
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
-
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+The trap is treating cuts as notation for rationals: a cut is a SET of rationals with its own completeness -- the irrationals it admits are the entire point.Slot 8: the union of the $q^*$ for $q < 1/2$ IS the cut $(1/2)^*$ -- the supremum construction cannot fail to contain its witnesses.
 
 </div>
 </details>
@@ -405,18 +399,18 @@ dispute.
 
 :::note[Quick check]
 
-1. (E) (E) (M) What does the infinite sum in the decimal theorem *mean*, given that
+1. (E) What does the infinite sum in the decimal theorem *mean*, given that
    Stage B only ever added finitely many terms?
-2. (E) (E) (M) Why do the partial sums have a least upper bound?
-3. (M) (M) (E) Which Stage B theorem proves that a rational's decimal repeats?
-4. (M) (M) (H) Derive the one-line proof that $0.999\ldots = 1$.
-5. (M) (M) (E) Why can two different decimals name the same number, and what is the
+2. (E) Why do the partial sums have a least upper bound?
+3. (M) Which Stage B theorem proves that a rational's decimal repeats?
+4. (M) Derive the one-line proof that $0.999\ldots = 1$.
+5. (M) Why can two different decimals name the same number, and what is the
    only way?
-6. (M) (M) (M) Compute the first three partial sums of $0.999\ldots$ and their
+6. (M) Compute the first three partial sums of $0.999\ldots$ and their
    distances from $1$.
-7. (H) (H) (M) Does $1/3 = 0.333\ldots$ contradict the repeating-means-rational
+7. (H) Does $1/3 = 0.333\ldots$ contradict the repeating-means-rational
    theorem, or illustrate it?
-8. (H) (H) (M) Construct the terminating decimal that names $1/2$, and its forbidden
+8. (H) Construct the terminating decimal that names $1/2$, and its forbidden
    twin.
 
 <details class="wn-spoiler">
@@ -425,8 +419,6 @@ dispute.
 
 Slot 5: two decimals name one real exactly when one ends in trailing 9s -- the recurring-9 twin is the only ambiguity.
 
- The trap is treating $0.999\ldots$ as approaching 1: the decimal notation names a least upper bound -- $0.999\ldots$ IS 1, by completeness, not by a limit process that never arrives.Slot 7: $1/3 = 0.333\ldots$ REPEATS, and repeating means rational -- consistency, not contradiction.
-
 </div>
 </details>
 
@@ -434,20 +426,16 @@ Slot 5: two decimals name one real exactly when one ends in trailing 9s -- the r
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-1. The least upper bound of the finite partial sums, which exists by completeness.
-2. They are nondecreasing and bounded above by $\lfloor x \rfloor + 1$.
-3. The pigeonhole principle on the division remainders.
-4. It is the least upper bound of $1 - 10^{-k}$, which is $1$.
-5. Only when one expansion ends in all $9$s and the other is its terminating twin; the diagonal argument of Section 4 must therefore avoid $9$s.
-6. $0.9$, $0.99$, $0.999$, at distances $10^{-1}$, $10^{-2}$, $10^{-3}$ from $1$: shrinking with no floor, which is the Archimedean squeeze.
-7. It illustrates the theorem: $1/3$ is rational and its expansion repeats with period $1$ (the remainders of $10^k$ upon division by $3$ are all $1$).
-8. $0.5000\ldots$; the twin is $0.4999\ldots$, the recurring-$9$ form of the same real, which the canonical-expansion choice excludes.
+**1.** The least upper bound of the finite partial sums, which exists by completeness.
+**2.** They are nondecreasing and bounded above by $\lfloor x \rfloor + 1$.
+**3.** The pigeonhole principle on the division remainders.
+**4.** It is the least upper bound of $1 - 10^{-k}$, which is $1$.
+**5.** Only when one expansion ends in all $9$s and the other is its terminating twin; the diagonal argument of Section 4 must therefore avoid $9$s.
+**6.** $0.9$, $0.99$, $0.999$, at distances $10^{-1}$, $10^{-2}$, $10^{-3}$ from $1$: shrinking with no floor, which is the Archimedean squeeze.
+**7.** It illustrates the theorem: $1/3$ is rational and its expansion repeats with period $1$ (the remainders of $10^k$ upon division by $3$ are all $1$).
+**8.** $0.5000\ldots$; the twin is $0.4999\ldots$, the recurring-$9$ form of the same real, which the canonical-expansion choice excludes.
 
-The trap is treating $0.999\ldots$ as approaching 1: the decimal notation names a least upper bound -- $0.999\ldots$ IS 1, by completeness, not by a limit process that never arrives.
-
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
-
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+The trap is treating $0.999\ldots$ as approaching 1: the decimal notation names a least upper bound -- $0.999\ldots$ IS 1, by completeness, not by a limit process that never arrives.Slot 7: $1/3 = 0.333\ldots$ REPEATS, and repeating means rational -- consistency, not contradiction.
 
 </div>
 </details>
@@ -540,26 +528,24 @@ manufactured points, no listing survives.
 
 :::note[Quick check]
 
-1. (E) (E) (M) Define countable and uncountable.
-2. (E) (E) (M) Which theorem lets an injection plus an injection become a
+1. (E) Define countable and uncountable.
+2. (E) Which theorem lets an injection plus an injection become a
    bijection?
-3. (M) (M) (M) Why does the diagonal construction choose digits from ${5, 6}$?
-4. (M) (M) (H) Is the set of irrationals countable? Justify in one sentence.
-5. (M) (M) (H) Compare $\mathbb{Q}$ and $\mathbb{N}$ in size, and justify with a
+3. (M) Why does the diagonal construction choose digits from ${5, 6}$?
+4. (M) Is the set of irrationals countable? Justify in one sentence.
+5. (M) Compare $\mathbb{Q}$ and $\mathbb{N}$ in size, and justify with a
    theorem.
-6. (M) (M) (M) Describe an interleaving bijection between $\mathbb{N}$ and
+6. (M) Describe an interleaving bijection between $\mathbb{N}$ and
    $\mathbb{Z}$ in words.
-7. (H) (H) (H) Running the diagonal construction on a list that contains only
+7. (H) Running the diagonal construction on a list that contains only
    rationals: where does the manufactured number land?
-8. (H) (H) (M) Is the set of terminating decimals countable? Justify.
+8. (H) Is the set of terminating decimals countable? Justify.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 4 and 7)</summary>
 <div class="wn-spoiler-body">
 
 Slot 4: if the irrationals were countable, their union with the countable rationals would make $[0, 1]$ countable -- but the diagonal construction builds a missing real.
-
- The trap is diagonalising against the rationals directly: Cantor's construction needs the LIST to enumerate candidates whose decimal expansions are unique -- diagonalise against the reals, not the fractions.Slot 7: the manufactured number avoids every rational on the list -- digits in $\{5, 6\}$ keep it off the terminating-decimal twins.
 
 </div>
 </details>
@@ -568,20 +554,16 @@ Slot 4: if the irrationals were countable, their union with the countable ration
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-1. Countable: in bijection with some $[n]$ or with $\mathbb{N}$; uncountable: not.
-2. Schröder-Bernstein.
-3. To dodge the dual-decimal expansion trap: a digit change outside ${0, 9}$ forces a genuinely different number.
-4. No: if the irrationals in $[0, 1]$ were countable, their union with the countable rationals would count $[0, 1]$, contradicting Cantor.
-5. Equal in size: $\mathbb{Q} \cong \mathbb{N}$ by the injection-and-Schröder-Bernstein argument.
-6. Send $0$ to $0$; send the odd counting numbers to the positives ($1 \mapsto 1$, $3 \mapsto 2$, and so on); send the even positives to the negatives ($2 \mapsto -1$, $4 \mapsto -2$, and so on). Every integer is hit exactly once.
-7. Outside the rationals: the manufactured number's digits are $5$s and $6$s and need not repeat, so the argument exhibits an irrational the rational-only list never mentioned, with no contradiction.
-8. Yes: each terminating decimal is a fraction $m/10^k$; the pairs $(m, k)$ of counting numbers inject into $\mathbb{N}$ (Stage B's pairing bookkeeping), so the terminating decimals inject into a countable set and are countable.
+**1.** Countable: in bijection with some $[n]$ or with $\mathbb{N}$; uncountable: not.
+**2.** Schröder-Bernstein.
+**3.** To dodge the dual-decimal expansion trap: a digit change outside ${0, 9}$ forces a genuinely different number.
+**4.** No: if the irrationals in $[0, 1]$ were countable, their union with the countable rationals would count $[0, 1]$, contradicting Cantor.
+**5.** Equal in size: $\mathbb{Q} \cong \mathbb{N}$ by the injection-and-Schröder-Bernstein argument.
+**6.** Send $0$ to $0$; send the odd counting numbers to the positives ($1 \mapsto 1$, $3 \mapsto 2$, and so on); send the even positives to the negatives ($2 \mapsto -1$, $4 \mapsto -2$, and so on). Every integer is hit exactly once.
+**7.** Outside the rationals: the manufactured number's digits are $5$s and $6$s and need not repeat, so the argument exhibits an irrational the rational-only list never mentioned, with no contradiction.
+**8.** Yes: each terminating decimal is a fraction $m/10^k$; the pairs $(m, k)$ of counting numbers inject into $\mathbb{N}$ (Stage B's pairing bookkeeping), so the terminating decimals inject into a countable set and are countable.
 
-The trap is diagonalising against the rationals directly: Cantor's construction needs the LIST to enumerate candidates whose decimal expansions are unique -- diagonalise against the reals, not the fractions.
-
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
-
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+The trap is diagonalising against the rationals directly: Cantor's construction needs the LIST to enumerate candidates whose decimal expansions are unique -- diagonalise against the reals, not the fractions.Slot 7: the manufactured number avoids every rational on the list -- digits in $\{5, 6\}$ keep it off the terminating-decimal twins.
 
 </div>
 </details>
@@ -646,25 +628,23 @@ accident of $\mathbb{N}$'s simple shape.
 
 :::note[Quick check]
 
-1. (E) (E) (M) Define well-ordered set and ordinal.
-2. (E) (E) (M) Formulate transfinite induction, and say what each clause covers.
-3. (M) (M) (H) What is a limit position, and why is it harmless?
-4. (M) (M) (M) Identify the Stage B debt this section discharges, and in which two
+1. (E) Define well-ordered set and ordinal.
+2. (E) Formulate transfinite induction, and say what each clause covers.
+3. (M) What is a limit position, and why is it harmless?
+4. (M) Identify the Stage B debt this section discharges, and in which two
    words?
-5. (M) (M) (M) Why does the proof of transfinite induction mirror the proof of
+5. (M) Why does the proof of transfinite induction mirror the proof of
    well-ordering's use in Section 3?
-6. (M) (M) (M) Exhibit a well-ordered set whose order type is not $\omega$.
-7. (H) (H) (M) In that set, which position is a limit position, and what are its
+6. (M) Exhibit a well-ordered set whose order type is not $\omega$.
+7. (H) In that set, which position is a limit position, and what are its
    smaller members?
-8. (H) (H) (M) Why is $\mathbb{N}$ with its order reversed not well-ordered?
+8. (H) Why is $\mathbb{N}$ with its order reversed not well-ordered?
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 3 and 6)</summary>
 <div class="wn-spoiler-body">
 
 Slot 3: a limit position has no immediate predecessor -- transfinite induction handles it by the all-smaller-members clause, which classical induction lacks.
-
- The trap is assuming every infinite well-order looks like $\omega$: appending a point gives a genuinely new order type -- the ordinals climb far beyond the counting numbers.Slot 6: append one point after all of $\mathbb{N}$ -- the order type $\omega + 1$ is well-ordered and NOT isomorphic to $\omega$.
 
 </div>
 </details>
@@ -673,20 +653,16 @@ Slot 3: a limit position has no immediate predecessor -- transfinite induction h
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-1. Well-ordered: every nonempty subset has a least member; ordinal: the order type of a well-ordering.
-2. Base at the least member; at each $w$, truth on all smaller members gives truth at $w$; conclude truth everywhere.
-3. A position with no immediate predecessor; the "all smaller members" hypothesis covers it without a predecessor.
-4. The recursion principle; paid.
-5. Both are least-counterexample arguments; the counterexample set is well-ordered so a least failure exists and contradicts the step hypothesis.
-6. Take $\mathbb{N}$ in its usual order and append one new point after all of them: every subset still has a least member, but the order type is past $\omega$ (the world calls it $\omega + 1$).
-7. The appended point: its smaller members are all the counting numbers, and it has no immediate predecessor, since no counting number is last.
-8. The whole set is a nonempty subset of itself with no least element (the reversed order runs $\ldots, 3, 2, 1, 0$ with no end).
+**1.** Well-ordered: every nonempty subset has a least member; ordinal: the order type of a well-ordering.
+**2.** Base at the least member; at each $w$, truth on all smaller members gives truth at $w$; conclude truth everywhere.
+**3.** A position with no immediate predecessor; the "all smaller members" hypothesis covers it without a predecessor.
+**4.** The recursion principle; paid.
+**5.** Both are least-counterexample arguments; the counterexample set is well-ordered so a least failure exists and contradicts the step hypothesis.
+**6.** Take $\mathbb{N}$ in its usual order and append one new point after all of them: every subset still has a least member, but the order type is past $\omega$ (the world calls it $\omega + 1$).
+**7.** The appended point: its smaller members are all the counting numbers, and it has no immediate predecessor, since no counting number is last.
+**8.** The whole set is a nonempty subset of itself with no least element (the reversed order runs $\ldots, 3, 2, 1, 0$ with no end).
 
-The trap is assuming every infinite well-order looks like $\omega$: appending a point gives a genuinely new order type -- the ordinals climb far beyond the counting numbers.
-
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
-
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+The trap is assuming every infinite well-order looks like $\omega$: appending a point gives a genuinely new order type -- the ordinals climb far beyond the counting numbers.Slot 6: append one point after all of $\mathbb{N}$ -- the order type $\omega + 1$ is well-ordered and NOT isomorphic to $\omega$.
 
 </div>
 </details>
@@ -792,17 +768,17 @@ use.
 
 :::note[Quick check]
 
-1. (E) (E) (M) Formulate the axiom of choice, and name its two proved equivalents.
-2. (E) (E) (E) What is a chain in a partially ordered set?
-3. (M) (M) (M) What does Zorn's proof climb with, and what stops the climb?
-4. (M) (M) (M) Why does the union of a chain of well-orderings remain
+1. (E) Formulate the axiom of choice, and name its two proved equivalents.
+2. (E) What is a chain in a partially ordered set?
+3. (M) What does Zorn's proof climb with, and what stops the climb?
+4. (M) Why does the union of a chain of well-orderings remain
    well-ordered?
-5. (M) (M) (H) Identify two later-stage theorems that spend choice, and one theorem
+5. (M) Identify two later-stage theorems that spend choice, and one theorem
    that shows its cost.
-6. (M) (M) (H) Explain the shoes-and-socks contrast: which union is choice-free, and why?
-7. (H) (H) (M) In the well-ordering proof, what would go wrong if Zorn delivered
+6. (M) Explain the shoes-and-socks contrast: which union is choice-free, and why?
+7. (H) In the well-ordering proof, what would go wrong if Zorn delivered
    only an element bounded above some chain rather than a maximal one?
-8. (H) (H) (M) Trace which of the three implications in this section used transfinite
+8. (H) Trace which of the three implications in this section used transfinite
    recursion, and what did the recursion climb with?
 
 <details class="wn-spoiler">
@@ -811,8 +787,6 @@ use.
 
 Slot 3: the climb appends choice-selected strict upper bounds -- Hartogs' lemma is what stops it before the set outruns itself.
 
- The trap is quoting Zorn's lemma as if the chain's union were automatically a member of the chain: maximality of the CHAIN is not maximality of an ELEMENT -- the hypothesis does that work.Slot 7: if Zorn delivered a maximal CHAIN rather than a maximal element, nothing would force that chain's union to cover $X$.
-
 </div>
 </details>
 
@@ -820,20 +794,16 @@ Slot 3: the climb appends choice-selected strict upper bounds -- Hartogs' lemma 
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-1. Every family of nonempty sets admits a choice function; equivalents: Zorn's lemma and the well-ordering principle.
-2. A subfamily whose members are pairwise comparable.
-3. The climb uses choice-selected strict upper bounds at every ordinal position; the climb is stopped by the set-size barrier (it outruns the set).
-4. Any nonempty subset of the union lies within one member of the chain, which is well-ordered, so it has a least member.
-5. Spend: the basis theorem (Stage F), maximal ideals (Stage L), Tychonoff (Stage H). Cost: Banach-Tarski.
-6. Shoes: choice-free, because "pick the left one" is a defining rule. Socks: choice is needed, because an arbitrary family of indistinguishable pairs offers no rule, so the existence of a simultaneous selection must be asserted.
-7. Nothing would force the element to cover $X$: a chain-bounded element can still miss members of $X$, and the append-one-point contradiction (the engine of maximality) would have nothing to contradict.
-8. Choice implies Zorn used transfinite recursion: the climb appends choice-selected strict upper bounds at successor positions and chain-upper-bounds at limit positions, until it outruns the set.
+**1.** Every family of nonempty sets admits a choice function; equivalents: Zorn's lemma and the well-ordering principle.
+**2.** A subfamily whose members are pairwise comparable.
+**3.** The climb uses choice-selected strict upper bounds at every ordinal position; the climb is stopped by the set-size barrier (it outruns the set).
+**4.** Any nonempty subset of the union lies within one member of the chain, which is well-ordered, so it has a least member.
+**5.** Spend: the basis theorem (Stage F), maximal ideals (Stage L), Tychonoff (Stage H). Cost: Banach-Tarski.
+**6.** Shoes: choice-free, because "pick the left one" is a defining rule. Socks: choice is needed, because an arbitrary family of indistinguishable pairs offers no rule, so the existence of a simultaneous selection must be asserted.
+**7.** Nothing would force the element to cover $X$: a chain-bounded element can still miss members of $X$, and the append-one-point contradiction (the engine of maximality) would have nothing to contradict.
+**8.** Choice implies Zorn used transfinite recursion: the climb appends choice-selected strict upper bounds at successor positions and chain-upper-bounds at limit positions, until it outruns the set.
 
-The trap is quoting Zorn's lemma as if the chain's union were automatically a member of the chain: maximality of the CHAIN is not maximality of an ELEMENT -- the hypothesis does that work.
-
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
-
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+The trap is quoting Zorn's lemma as if the chain's union were automatically a member of the chain: maximality of the CHAIN is not maximality of an ELEMENT -- the hypothesis does that work.Slot 7: if Zorn delivered a maximal CHAIN rather than a maximal element, nothing would force that chain's union to cover $X$.
 
 </div>
 </details>

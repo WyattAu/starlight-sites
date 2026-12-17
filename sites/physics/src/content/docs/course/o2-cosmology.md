@@ -150,7 +150,7 @@ needed before the debate closed.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that galaxies fly through space; the mistake is forgetting that space itself expands, carrying the galaxies with it.
 :::note[Quick check]
 
-1. (E) (E) Compute the recession velocity of a galaxy at $100\,\text{Mpc}$
+1. (E) Compute the recession velocity of a galaxy at $100\,\text{Mpc}$
    with $H_0 = 70\,\text{km/s/Mpc}$, and its redshift at small
    distances.
 2. (E) State what Hubble's law says happens at every point, and why
@@ -215,10 +215,12 @@ Friedmann's expanding metrics; and K1's Planck law identifies the
 microwave background as thermal radiation from a hot origin: the
 blackbody curve is the birth certificate.
 
+The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+
 :::
 
 ## Worked Example: The Universe's Age

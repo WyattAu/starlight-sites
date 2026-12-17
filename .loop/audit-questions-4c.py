@@ -33,6 +33,7 @@ TRAP = re.compile(
     r"|the\s+error|mistake|paradox|naive|order\s+of\s+limits)\b"
 )
 PROV = re.compile(r"\b(?:after [A-Z][a-z]+|adapted from|Putnam \d{4}|Krotov-style|qual\b)")
+MARK = re.compile(r"\*\*\d+\.\*\*")
 
 
 def norm(s):
@@ -68,14 +69,19 @@ for root in SITES:
                 # before the answers layer): collect across all of them, and
                 # take the item-marked bodies as the answers.
                 bodies = re.findall(r'<div class="wn-spoiler-body">\n\n(.*?)\n\n</div>', block, flags=re.DOTALL)
-                if not bodies:
-                    # v1.2.1: MDX asides cannot carry raw divs (the aside lint
-                    # rejects div/span/etc. because directive parsing leaks
-                    # literally), so .mdx ladders keep their answers directly
-                    # inside <details> after the summary line.
-                    bodies = re.findall(
+                # v1.3.1: only marker-carrying bodies are answer layers;
+                # nudges divs (no item markers) are hint-layer noise, never
+                # answers. Fall back to details, then inline *Answers:*.
+                cand_divs = [b for b in bodies if MARK.search(b)]
+                cand_det = cand_inline = []
+                if not cand_divs:
+                    cand_det = [b for b in re.findall(
                         r'<details class="wn-spoiler">\n<summary>Answers</summary>\n(.*?)\n</details>',
-                        block, flags=re.DOTALL)
+                        block, flags=re.DOTALL) if MARK.search(b)]
+                if not cand_divs and not cand_det:
+                    cand_inline = [b for b in re.findall(
+                        r'\*Answers:\* (.+?)(?=\n\n|\Z)', block, flags=re.DOTALL) if MARK.search(b)]
+                bodies = cand_divs or cand_det or cand_inline
                 answers = []
                 for b in bodies:
                     parts = re.split(r"\*\*\d+\.\*\*", b)
@@ -119,3 +125,8 @@ def score(r):
     return r[2] * 2 + r[4] * 3 + (0 if r[3] else 2) + r[5] + (0 if r[6] else 1) + (0 if r[7] else 1)
 for r in sorted(rows, key=score, reverse=True)[:20]:
     print(f"  s{score(r):3} recall={r[2]} echo={r[4]} bare={r[5]} trap={'y' if r[3] else 'n'} hint={'y' if r[6] else 'n'} tags={'y' if r[7] else 'n'} {r[0]}")
+
+# v1.3.2: the QC compliance gate is BLOCKING -- CI fails unless every ladder
+# carries the v1.2 mandatory layers (tags + hint + trap).
+import sys
+sys.exit(0 if total > 0 and len(full) == total else 1)

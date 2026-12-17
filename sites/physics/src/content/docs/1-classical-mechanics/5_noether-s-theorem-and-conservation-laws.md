@@ -339,22 +339,20 @@ the symplectic structure page.
 
 :::note[Quick check]
 
-1. (E) (E) Define a representation and a character of a group.
-2. (E) (E) Formulate Noether's theorem in one sentence.
-3. (M) (M) Prove energy conservation from time-translation symmetry.
-4. (M) (M) Why does the minus sign in L = T - V matter? Attempt L = T + V.
-5. (M) (M) Derive the Euler-Lagrange equation from Hamilton's principle.
-6. (M) (M) For the coupled pendulums, state the two normal modes and their frequencies.
-7. (H) (H) State the intermediate-axis instability, and name its demonstration.
-8. (H) (H) Name the two formulations the topic connects, and the theorem that links symmetry to conservation.
+1. (E) Define a representation and a character of a group.
+2. (E) Formulate Noether's theorem in one sentence.
+3. (M) Prove energy conservation from time-translation symmetry.
+4. (M) Why does the minus sign in L = T - V matter? Attempt L = T + V.
+5. (M) Derive the Euler-Lagrange equation from Hamilton's principle.
+6. (M) For the coupled pendulums, state the two normal modes and their frequencies.
+7. (H) State the intermediate-axis instability, and name its demonstration.
+8. (H) Name the two formulations the topic connects, and the theorem that links symmetry to conservation.
 
 <details class="wn-spoiler">
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
 
 See the chapter's content for the mechanism behind each answer; the trap vocabulary names the tempting path that fails.
-
-The trap is treating Noether's theorem as a physics-only result: it is a statement about GROUP ACTIONS on Lagrangian systems -- the same theorem applies to any variational problem with a symmetry group.
 
 </div>
 </details>
@@ -365,7 +363,7 @@ The trap is treating Noether's theorem as a physics-only result: it is a stateme
 
 **1.** A representation is a homomorphism into GL(V); the character is its trace function, constant on conjugacy classes. **2.** Every continuous symmetry of the action produces one conserved quantity, one-to-one. **3.** The chain rule with the Euler-Lagrange equation turns dL/dt into d/dt (q-dot partial L / partial q-dot - L) = 0: the energy E is conserved. **4.** The force term flips: particles accelerate up potential gradients instead of down them, contradicting experiment. The minus sign is physics, not convention. **5.** Stationary action plus integration by parts plus the fundamental lemma gives the Euler-Lagrange equation for every coordinate. **6.** Symmetric: both swing together at sqrt(g/l); antisymmetric: opposite swing at sqrt(g/l + 2k/m) for coupling strength k. **7.** Rotation about the intermediate principal axis is unstable, small wobbles growing exponentially; Dzhanibekov's 1985 wing-nut flips aboard Salyut 7 demonstrated it. **8.** d'Alembert's virtual-work principle and Hamilton's stationary action; Noether's theorem links every continuous symmetry to a conservation law.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+The trap is treating Noether's theorem as a physics-only result: it is a statement about GROUP ACTIONS on Lagrangian systems -- the same theorem applies to any variational problem with a symmetry group.
 
 </div>
 </details>
