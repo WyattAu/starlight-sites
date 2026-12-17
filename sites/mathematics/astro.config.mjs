@@ -86,6 +86,8 @@ export default defineConfig({
             { label: '3B: Tangent Spaces', slug: '17-core-course/3b-tangent-space' },
             { label: '3C: Differential Forms', slug: '17-core-course/3c-forms' },
             { label: '3D: Stokes', slug: '17-core-course/3d-stokes' },
+            { label: '3E: Singular Chains', slug: '17-core-course/3e-singular-chains' },
+            { label: '3F: Homology Theorems', slug: '17-core-course/3f-homology-theorems' },
             {
               label: 'J6-J7: Submanifolds and Curvature',
               slug: '17-core-course/j6-j7-geometry',
