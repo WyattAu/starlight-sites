@@ -2635,3 +2635,17 @@ DEBT LOG (new, informational only -- gate unaffected):
 5. SRI + self-ref-link crawlkit heuristics: config carve-outs candidate.
 6. Empty nudges divs in stage-i/d blocks (trap residue removed, no slot
    nudges authored) -- per-slot nudge authoring follow-up.
+
+## DUPLICATE-CONTENT INVESTIGATION (2026-12-17)
+
+Same-route collisions: 10 pairs (not 25 -- the prior count included near-
+pairs and zh twins). Every pair: FLAT page = deep study guide (3.1-5.5K
+words, dated 2026-11-05), DIR INDEX = thin auto-generated overview hub
+(192-1.4K words, dated 11-29/12-10). LIVE CHECK: the thin index serves at
+the shared route (gcse/biology = 1,227 rendered words = the 819-word index,
+NOT the 5,467-word guide). The study guides are UNREACHABLE at their
+canonical URLs. ~35K words shadowed. Pairs: alevel organic-chemistry, ap
+biology, civics-tests us-citizenship, driving-uk theory-test, gcse
+biology/chemistry/english/maths/physics, sat mathematics.
+Recommendation FLIPPED: flat content should become the route (delete thin
+index, flat -> index.md), NOT consolidate into the thin pages.
