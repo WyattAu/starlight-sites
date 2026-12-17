@@ -23,7 +23,10 @@ jobs:
       - uses: oven-sh/setup-bun@v2
 
       - name: Install dependencies
-        run: cd sites/physics && bun install --frozen-lockfile
+        # mirror deploy.yml: ROOT workspace install (hoisted deps + root
+        # version overrides). A site-local install pulls different astro/mdx
+        # versions and MDX parsing diverges from production.
+        run: bun install --frozen-lockfile
 
       - name: Build physics
         run: cd sites/physics && bun run build

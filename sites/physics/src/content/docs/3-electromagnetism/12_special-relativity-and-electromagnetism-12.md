@@ -13,7 +13,7 @@ description: "Study notes for Special Relativity and Electromagnetism with worke
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "12_special Relativity And Electromagnetism 12", "url": "https://physics.wyattau.com/3-electromagnetism/12_special-relativity-and-electromagnetism-12"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "12_special Relativity And Electromagnetism 12", "url": "https://physics.wyattau.com/3-electromagnetism/12_special-relativity-and-electromagnetism-12"}]}
 
 </script>
 

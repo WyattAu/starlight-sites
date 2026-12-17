@@ -13,7 +13,7 @@ description: "A plasma screens electric fields over the : Comprehensive educatio
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "13_plasma Physics Brief Overview", "url": "https://physics.wyattau.com/3-electromagnetism/13_plasma-physics-brief-overview"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "13_plasma Physics Brief Overview", "url": "https://physics.wyattau.com/3-electromagnetism/13_plasma-physics-brief-overview"}]}
 
 </script>
 

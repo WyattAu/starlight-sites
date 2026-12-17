@@ -2573,3 +2573,65 @@ theory applications (Stage 3E block 4, already authored).
 LIGHTHOUSE FIX: perf.yml switched from explicit `serve` command to
 lhci's built-in `staticDistDir` serving -- the previous
 ERRORED_DOCUMENT_REQUEST was caused by the serve command failing.
+
+## RETROFIT-RESIDUE NORMALIZATION + BLOCKING GATE (2026-12-17)
+
+COMMIT: fix(qc) normalize retrofit residue, 256/256 compliance, blocking audit.
+
+THE 14-BLOCK MYSTERY SOLVED: the failing blocks were NOT inline-answers-only.
+Structure: Nudges-details(div) + inline *Answers:* paragraph + generic trap
+copies. The audit's div-regex matched the nudges div first (short-circuit) ->
+marker-carrying answers never extracted -> empty answers -> rule4 fail. The
+prior session's inline-extraction edit VANISHED in a dev-tree flap (verify
+edits with grep after writing, flap window).
+
+FLEET-WIDE CORRUPTION FOUND + FIXED (.loop/normalize-trap-tags.py, 74 blocks,
+49 files): 209 trap paragraphs (4 boilerplate templates, x50 worst), duplicate
+difficulty tags in 44 files (quadruple `(E) (E) (E) (M)` from repeated
+retrofit runs), 1 glued `<details` tag, 2 inline-answers files, 4 stage-d
+blocks with plain `1.` answers, missing `</div>` in stage-i answers details.
+All normalized to canonical: single tag (keep first = latest retrofit intent),
+one trap per block inside the answers container, inline->canonical rebuild,
+plain numbering -> `**N.**` markers, details repaired.
+
+STALE-OFFSETS BIT ME AGAIN (third time): per-block patches with original
+offsets mangled multi-block files; fixed with bottom-up application (highest
+offset first). Glued-trap paragraphs must be split BEFORE paragraph
+enumeration or removal swallows the details opening. Lesson: bottom-up, and
+re-find after every intra-block edit.
+
+GATE: audit v1.3.2 -- answer extraction hardened (marker-carrying divs only,
+details fallback, inline fallback), blocking exit code (exit 1 unless 256/256
+tags+hint+trap), wired into ci.yml after KaTeX step. 256/256, exit 0. KaTeX
+0 hard / 0 soft at 3,420 files.
+
+PERF FIXED (two root causes): (1) perf.yml installed site-local
+(`cd sites/physics && bun install`) pulling @astrojs/mdx 6.0.3 diverging from
+the root workspace pins -- mirrored deploy.yml's root install. (2) REAL
+content bug: `e^{-2κL}` raw braces in
+5-quantum-mechanics/16_flashcards-quantum-mechanics.mdx:29 parsed as a JS
+expression ("Identifier directly after number") -- escaped to `e^\{-2κL\}`.
+MDX lesson: ANY raw `{` in .mdx is a build bomb; the gate does not build
+physics (canary only), so this survived to perf.
+
+SEO/AEO BASELINE SHIPPED: crawlkit 4.4.1 crawl of physics (307 pages, all
+200, 212ms avg). docs/seo-baseline-physics.md. Fixed same day: breadcrumb
+home link aria-label (1,228 a11y errors + ~900 collateral findings from ONE
+template line, shared/components/starlight/PageTitle.astro) and 6 invalid
+JSON-LD breadcrumb blocks (missing outer `}`, 3 en + zh twins overlay).
+Soft-404 findings = false positives on physics prose containing "error".
+
+DEBT LOG (new, informational only -- gate unaffected):
+1. Boilerplate trap texts: x50 "applying the theorem without verifying" +
+   x32 "naive reading" variants pass rule4 but are generic; per-block trap
+   authoring is future content work.
+2. Meta descriptions exceed SERP pixel width: 281 pages (MDESC-PX001) +
+   182 truncation risks. Description-length campaign.
+3. Echo 25 items / bare 31 items / recall-overuse 6 ladders -- informational;
+   improved extraction sees more answers than the old audit, so these counts
+   rose from previously-understated baselines.
+4. crawlkit schema parser misses unquoted `type=application/ld+json` (parser
+   gap, not site gap -- site ships 7 valid JSON-LD blocks per page).
+5. SRI + self-ref-link crawlkit heuristics: config carve-outs candidate.
+6. Empty nudges divs in stage-i/d blocks (trap residue removed, no slot
+   nudges authored) -- per-slot nudge authoring follow-up.

@@ -13,7 +13,7 @@ description: "The scalar potential of a localised charge distribution at large d
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "11_advanced Electrodynamics", "url": "https://physics.wyattau.com/3-electromagnetism/11_advanced-electrodynamics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "11_advanced Electrodynamics", "url": "https://physics.wyattau.com/3-electromagnetism/11_advanced-electrodynamics"}]}
 
 </script>
 

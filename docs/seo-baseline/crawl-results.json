@@ -1,0 +1,12 @@
+{
+  "crawl_id": "34632b3a-2ceb-43e7-a1cb-a5581cce1322",
+  "max_pages": 400,
+  "measurements_excluded_from_totals": true,
+  "pages_crawled": 307,
+  "pages_stored": 307,
+  "seed": null,
+  "status": "completed",
+  "target_url": "https://physics.wyattau.com",
+  "total_issues": 21527,
+  "total_measurements": 7719
+}
