@@ -98,7 +98,7 @@ jobs:
       - name: KaTeX / backslash-integrity lint (content)
         run: python3 scripts/check-katex.py
 
-      - name: QC ladder compliance (v1.2 gate: tags + hint + trap -- blocking, must stay 100%)
+      - name: QC ladder compliance (v1.2 gate -- tags + hint + trap, blocking 100%)
         run: python3 .loop/audit-questions-4c.py
 
       - name: Content validation
