@@ -6,7 +6,7 @@ Crawlkit 4.4.1 full crawl, 2026-12-17. 307 pages, all HTTP 200, avg response
 `alerts.json` here are the durable record).
 
 Comparison point: the Dec 15 perf baseline recorded 21,512 issues on the same
-page set; this crawl found 21,527 — issue mass is stable (drift +0.07%), so
+page set; this crawl found 21,527 -- issue mass is stable (drift +0.07%), so
 nothing regressed structurally between the two crawls.
 
 ## Issue census
@@ -33,7 +33,7 @@ nothing regressed structurally between the two crawls.
 1. **Breadcrumb home link has empty text (1,228 accessibility errors).**
    The breadcrumb home icon link (`<a>` with SVG only, no label) fired
    LNKACC001 on all 307 pages, plus INTLINK-V2001 (no anchor text) and the
-   GRAPH002 "link spam" heuristic — ~920 findings from one template line.
+   GRAPH002 "link spam" heuristic -- ~920 findings from one template line.
    Fix: `aria-label="Home"` on the home link in
    `shared/components/starlight/PageTitle.astro` (canonical; CI syncs the
    per-site copies).
