@@ -113,7 +113,7 @@ with his ch 6 Riemann-Stieltjes development, which Stage I deliberately
 replaces (book-parity records this substitution); the surviving
 content, the a.e. fundamental theorem (11.8-11.9), is only
 statement-adjacent here -- Stage G block 8 proves FTC for continuous
-integrand, not for f ∈ L.
+integrands, not for f ∈ L.
 
 ---
 

@@ -2698,3 +2698,17 @@ stage-d blk 3/5/6), run-on "Slot N:" text glued after trap paragraphs
 
 Spivak: 108/108 (100%) -- stage-g 13 authored (3 ladders), mapping doc
 closed. Book-parity headline complete for Spivak.
+
+## PHASE 3 OPENED: HATCHER + RUDIN (2026-12-17)
+
+Stage 3G (3g-fundamental-group.md, ~6.8K words, 4 ladders): Hatcher ch 1 --
+pi1, homotopy invariance, pi1(S1)=Z with the explicit degree bridge to 3E
+2.3, van Kampen (torus flagship), covering spaces + universal cover
+classification. Corpus: 272 ladders, all compliant under gate v1.4.
+
+Rudin ch 9-11 audit (docs/comparisons/rudin-ch9-11-mapping.md): 34/81 full
+(42%), 40 partial, 4 uncovered, 3 divergent. Priority gaps: 3C block 4
+(winding/solid-angle forms, Poincare lemma, period criterion -- all four
+uncovered), Stage I change-of-variables route, Rudin pathology gallery +
+Hessian test. Delighters: our Stage G already uses Rudin's own ex 9.17;
+Stage I block 4 proves Rudin 11.1-11.2 verbatim.

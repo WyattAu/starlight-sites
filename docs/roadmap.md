@@ -34,14 +34,20 @@ ledger). Statuses updated as phases land.
 ## Phase 3 -- Parity completion (1 book per session; Spivak CLOSED at 108/108)
 
 1. Spivak 3.1-3.5: DONE -- Stage G block 13 (graph-representation of solution sets,
-   3 ladders). Rudin ch 9-11 audit: in flight.
+   3 ladders). Rudin ch 9-11 audit: DONE (docs/comparisons/rudin-ch9-11-mapping.md:
+   34/81 full, 40 partial, 4 uncovered, 3 divergent). Hatcher ch 1: DONE
+   (Stage 3G shipped -- corpus at 272 ladders).
 2. Frontier topics where our column is partial and the books are full:
    propositional logic + quantifier discipline (Stage A depth), Russell's
    paradox / diagonal construction (Stage D).
-3. Then per-book audits off `docs/comparisons/full-parity-matrix.md`
-   (Hatcher ch 1/3, Rudin 9-11, Folland 5+, algebra texts) -- audit, map,
-   targeted ladders, gate-verified.
-4. Non-goal: topics ❌ in every book (e.g. intuitionistic logic) unless the
+3. Next ladders from the Rudin audit: 3C block 4 (winding/solid-angle
+   forms, Poincare lemma, period criterion -- all four uncovered), Stage I
+   change-of-variables route (primitive-mapping proof + applications),
+   Rudin's pathology gallery (9.14-9.16, 9.26-9.28) + Hessian test (9.31).
+4. Then per-book audits off `docs/comparisons/full-parity-matrix.md`
+   (Folland 5+, algebra texts) -- audit, map, targeted ladders,
+   gate-verified.
+5. Non-goal: topics ❌ in every book (e.g. intuitionistic logic) unless the
    course takes a documented divergent (🔄) position.
 
 ## Phase 4 -- Interactive layer (HELD, gated on data)
