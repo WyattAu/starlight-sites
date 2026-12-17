@@ -2669,3 +2669,17 @@ CORPUS NOW: 265 QC ladders, all compliant under the blocking gate.
 Spivak mapping reconciled: 103/108 full + 5 partial (3.1-3.5 graph-rep
 ladders = the one remaining gap, 3 ladders, Stage G block 13 candidate).
 Prior "107/108" was inflated; honest recount in the doc.
+
+## DUPLICATE-CONTENT RESOLVED: HUB + SUBPAGE (2026-12-17, user decision)
+
+User chose Hub + subpage over flat-becomes-route. All 10 collisions
+resolved: git mv flat guide -> <dir>/study-guide.md, hub index gains a
+"Full study guide" link line after the JSON-LD blocks, guide breadcrumb
+last-item urls updated to /<dir>/study-guide, one broken relative link
+fixed to absolute (alevel organic-chemistry -> /chemistry/).
+Tier-2 depth deficits from the move (civics 63->80+, driving-uk 75->80+)
+closed with substantive content: civics test structure (2008 vs 2020
+banks, 57/30/13 category split), theory test structure (50 Q / 43 pass,
+hazard perception 44/75, booking mechanics). Depth lint green, links
+green, em-dashes 0. Sites touched: gcse, alevel, ap, sat, civics-tests,
+driving-uk (all autogenerate sidebars -- no config edits needed).
