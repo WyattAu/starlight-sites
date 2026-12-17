@@ -1,3 +1,6 @@
+
+
+**Full study guide:** [Theory Test | Driving (UK)](/theory-test/study-guide/) -- the complete notes, worked examples, and practice for this topic.
 ---
 
 title: "Theory Test | driving-uk"

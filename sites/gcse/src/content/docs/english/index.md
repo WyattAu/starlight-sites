@@ -43,6 +43,8 @@ categories:
 }
 </script>
 
+**Full study guide:** [GCSE English Study Guide](/english/study-guide/) -- the complete notes, worked examples, and practice for this topic.
+
 ## GCSE English Literature
 
 GCSE English Literature is a compulsory qualification across all major examination boards in

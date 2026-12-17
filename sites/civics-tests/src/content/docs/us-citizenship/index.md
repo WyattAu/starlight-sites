@@ -1,3 +1,6 @@
+
+
+**Full study guide:** [Us Citizenship](/us-citizenship/study-guide/) -- the complete notes, worked examples, and practice for this topic.
 ---
 
 title: "Us Citizenship -- Civics Tests (Overview)"

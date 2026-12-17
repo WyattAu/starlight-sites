@@ -101,6 +101,36 @@ Focus on these areas when preparing for assessments and examinations.
 
 Good luck with your studies!
 
+## What the Civics Test Actually Asks
+
+The 2008 naturalisation civics test draws from a fixed bank of 100
+questions. At the interview the officer asks up to 10 of them orally;
+you need 6 correct to pass. Study the bank in its three official
+categories rather than as one long list.
+
+### The three categories
+
+1. **American Government** (57 questions): the Constitution, the
+   branches of government, checks and balances, and how officials are
+   elected. The highest-yield category -- the early questions usually
+   come from here.
+2. **American History** (30 questions): the colonial period,
+   Independence, the Civil War and its amendments, and
+   twentieth-century movements.
+3. **Integrated Civics** (13 questions): geography, symbols, and
+   holidays -- the smallest bank and the easiest marks.
+
+### Exam-day mechanics
+
+- Answers are oral; there is no writing component on the civics test
+  itself.
+- Some answers have official variations (the number of amendments,
+  justices, or representatives changes with appointments); either
+  current form counts.
+- Check with USCIS which version of the test applies to your
+  application date -- the 2008 bank (10 of 100, 6 to pass) and the
+  2020 bank (20 of 128, 12 to pass) have different rules.
+
 ## Related in this track
 
 - [About This Site | civics-tests](/about/)

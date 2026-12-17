@@ -1,3 +1,6 @@
+
+
+**Full study guide:** [Mathematics](/mathematics/study-guide/) -- the complete notes, worked examples, and practice for this topic.
 ---
 
 title: "Mathematics -- Sat (Overview)"

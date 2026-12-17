@@ -43,6 +43,8 @@ categories:
 }
 </script>
 
+**Full study guide:** [GCSE Chemistry Study Guide](/chemistry/study-guide/) -- the complete notes, worked examples, and practice for this topic.
+
 ## GCSE Chemistry
 
 Comprehensive revision notes for GCSE Chemistry, covering all major exam boards (AQA, Edexcel, OCR,

@@ -113,6 +113,34 @@ Good luck with your driving test!
 Practice makes perfect!
 
 Keep practising!
+## The Test Structure, Precisely
+
+The car theory test has two parts, taken the same day at the test
+centre, and you must pass both.
+
+### Multiple choice
+
+- 50 questions from the official question bank; the pass mark is 43.
+- You get 57 minutes, with a 3-minute break before the hazard
+  perception clips start.
+- A case study stretches one scenario across five questions; it tests
+  applying the rules, not reciting them.
+
+### Hazard perception
+
+- 14 video clips, each with at least one developing hazard (one clip
+  scores two hazards); the pass mark is 44 out of 75.
+- Click when the hazard begins to develop -- clicking too early, too
+  late, or in a rhythm scores zero for that clip.
+- Practise with official DVSA material: the licensed banks use the
+  same scoring window the real test does.
+
+### Booking facts
+
+- Book with your provisional licence number; the fee is £23 for cars.
+- Fail either part and you resit the whole test, both parts, after
+  three clear working days.
+
 ## See also
 
 - [Complete UK Driving Theory Test Study Guide](/hub/)

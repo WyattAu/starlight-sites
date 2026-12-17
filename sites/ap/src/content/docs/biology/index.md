@@ -19,6 +19,8 @@ categories:
 }
 </script>
 
+**Full study guide:** [AP Biology Study Guide](/biology/study-guide/) -- the complete notes, worked examples, and practice for this topic.
+
 ## AP Biology
 
 Comprehensive revision notes for AP Biology, aligned with the College Board Course and Exam

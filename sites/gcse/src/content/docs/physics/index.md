@@ -43,6 +43,8 @@ categories:
 }
 </script>
 
+**Full study guide:** [GCSE Physics Study Guide](/physics/study-guide/) -- the complete notes, worked examples, and practice for this topic.
+
 ## GCSE Physics
 
 Comprehensive revision notes for GCSE Physics, covering all major exam boards (AQA, Edexcel, OCR,

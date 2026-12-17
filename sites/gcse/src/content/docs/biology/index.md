@@ -43,6 +43,8 @@ categories:
 }
 </script>
 
+**Full study guide:** [GCSE Biology Study Guide](/biology/study-guide/) -- the complete notes, worked examples, and practice for this topic.
+
 ## GCSE Biology
 
 Comprehensive revision notes for GCSE Biology, covering all major exam boards (AQA, Edexcel, OCR,
