@@ -209,7 +209,11 @@ the exact move (multiply the count, take the log): entropy and
 temperature are counting's slope, in every system from spin solid
 to star.
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+The trap is ranking negative temperature below absolute zero: the
+mistake is reading the wrong axis, since hotness wraps through
+infinity and a population-inverted spectrum, possible only behind a
+bounded energy ceiling, dumps heat into every positive-temperature
+system.
 
 </div>
 </details>

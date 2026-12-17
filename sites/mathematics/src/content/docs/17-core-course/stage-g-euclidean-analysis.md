@@ -119,7 +119,6 @@ bounded, and a bounded sequence has a convergent subsequence whose
 limit is shown to drag the whole sequence with it (Problem 2).
 $\blacksquare$
 
-The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is the trap: the mistake is assuming the obvious answer survives the standard's scrutiny.
 :::note[Quick check]
 
 1. (E) State the convergence contract, with both quantifiers in order.
@@ -170,7 +169,7 @@ mentioned, which is why completeness is needed to turn it into
 convergence.
 **6.** The reverse triangle inequality gives $||a_k| - |a|| \leq |a_k - a|$, which dies by the contract. **7.** The limit is $0$: given $\varepsilon$, take $N > 1/\varepsilon$; every later term satisfies $|a_k| = 1/k < \varepsilon$. **8.** The contract with $\varepsilon = 1$ bounds the tail by $|a_N| + 1$; the finite head is bounded by the maximum of finitely many numbers.
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+The tempting error is reading Cauchy's contract as convergence itself: completeness is what closes that gap in $\mathbb{R}$, and the rationals -- where a sequence boxing in $\sqrt{2}$ is Cauchy with nowhere to land -- show the contract alone proves nothing.
 
 </div>
 </details>
@@ -1294,6 +1293,369 @@ in coordinates $f$ becomes a projection, and the implicit function
 theorem gives local charts for $f^{-1}(y)$ as a submanifold.
 
 The trap is confusing the implicit function theorem with the inverse function theorem: the IFT gives a LOCAL inverse for $G$, while the implicit function theorem extracts the implicit relation -- the reduction from one to the other is the proof's content.
+
+</div>
+</details>
+
+:::
+
+## 13. The Implicit Function Theorem: Graphs of Solution Sets
+
+An equation $f(x, y) = 0$ traces a curve without saying the
+curve can be written $y = g(x)$; school algebra treats "solve
+for $y$" as a mechanical right. Section 12's theorem answers, and the
+answer doubles as geometry's founding theorem: near a
+nondegenerate point, the solution set
+is not merely solvable -- it is a smooth object calculus can
+operate on.
+
+**Theorem (graph representation).** Let $f$ be $C^1$ near $(a, b)$
+with $f(a, b) = 0$ and $\frac{\partial f}{\partial y}(a, b) \neq 0$.
+Then near $(a, b)$ the solutions of $f(x, y) = 0$ inside a
+rectangle $U \times V$ are exactly the graph of a unique $C^1$
+function $g: U \to V$, $g(a) = b$, with slope $g'(x) = -f_x/f_y$.
+The point $(a, b)$ is called regular.
+
+This is Section 12 read geometrically: the implicit function
+exists, so near a regular point the solution set is a graph, and
+everything known about graphs -- tangents, derivatives,
+parametrisation -- transfers to it. The slogan "the solution set
+locally looks like $\mathbb{R}$" is now precise: $x \mapsto (x,
+g(x))$ parametrises the arc smoothly and one-to-one, and its
+inverse, projection onto the first coordinate, is smooth -- the
+arc carries an interval's smooth structure. The general count is
+identical: for $F: \mathbb{R}^k \times \mathbb{R}^m \to
+\mathbb{R}^m$ with $\partial F/\partial \mathbf{y}$ invertible at a
+zero $(a, b)$, the nearby solutions of $F = 0$ form the graph of
+one $C^1$ map into $\mathbb{R}^m$, an open piece of
+$\mathbb{R}^k$.
+
+:::note[Quick check]
+
+1. (E) Decide what the graph representation theorem concludes for
+   $f(x, y) = 0$ at a point where $f$ vanishes and
+   $\partial f/\partial y \neq 0$.
+2. (M) Prove that $x \mapsto (x, g(x))$ parametrises the solution
+   set near the regular point, and identify its inverse.
+3. (M) Compute the slope of the solution curve $x^3 + y^3 = 2$ at
+   $(1, 1)$.
+4. (M) Explain why the conclusion is confined to a small rectangle
+   $U \times V$ rather than all solutions at once.
+5. (E) State the two hypotheses the theorem demands at $(a, b)$.
+6. (M) Decide whether $y^2 = x$ gives $y$ as a $C^1$ function of
+   $x$ near $(1, 1)$, and diagnose what fails at $(0, 0)$.
+7. (H) An equation $f(x, y, z) = 0$ has a regular point where only
+   $\partial f/\partial z$ survives. Decide which coordinate plane
+   the solution set graphs over, and prove it is locally
+   two-dimensional.
+8. (H) A student claims $f(a, b) = 0$ with $\nabla f(a, b) \neq 0$
+   always lets one write $y = g(x)$ nearby. Diagnose the gap and
+   repair the claim.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: differentiate the identity in $x$ -- the chain rule
+hands over $f_x + f_y g' = 0$; solve for $g'$ and evaluate.
+
+Slot 8: the gradient has two components -- ask which one the
+theorem names as its hypothesis, and what the conclusion becomes
+when only the other one survives.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Near the point, all solutions are exactly the graph of one
+$C^1$ function $y = g(x)$, $g(a) = b$: solving for $y$ is an
+identity there, not an approximation.
+
+**2.** Smoothness is immediate since $g$ is $C^1$; injectivity holds
+because the first coordinate determines the point; the inverse
+is the linear map $(x, y) \mapsto x$. A smooth bijection with
+smooth inverse identifies arc and interval.
+
+**3.** Differentiate the identity: $3x^2 + 3y^2 y' = 0$, so
+$y' = -x^2/y^2$, which is $-1$ at $(1, 1)$; the same number comes
+from $-f_x/f_y$ with $f_x = 3x^2$, $f_y = 3y^2$.
+
+**4.** The construction is local: $g$ lives only where
+$\partial f/\partial y$ stays nonzero. A curve returning to one
+$x$ twice defeats single-valuedness globally while staying a
+graph near each point.
+
+**5.** Membership ($f(a, b) = 0$) and nondegeneracy
+($\partial f/\partial y(a, b) \neq 0$): the point lies on the
+solution set and the equation solves in the $y$-direction, which
+picks $y$, not $x$, as the dependent variable.
+
+**6.** Near $(1, 1)$: yes -- $\partial f/\partial y = 2 \neq 0$
+gives the smooth branch $y = \sqrt{x}$. At $(0, 0)$ the hypothesis dies and the
+branches $\pm\sqrt{x}$ meet with infinite slope in $x$, though
+$x = y^2$ stays smooth, graphing over the other axis.
+
+**7.** Only the $z$-partial alive means the theorem solves
+$z = h(x, y)$: a graph over the $xy$-plane; solving for $x$ or
+$y$ would demand partials that vanish. Three variables minus one
+equation leaves a two-dimensional set, parametrised by the two
+free coordinates.
+
+**8.** A nonzero gradient does not say WHICH partial is awake. If
+$\partial f/\partial y = 0$ while $\partial f/\partial x$
+survives, the theorem solves $x$ in terms of $y$, and $y = g(x)$
+fails -- a vertical tangent cannot be a function graph.
+Repaired: demand $\partial f/\partial y(a, b) \neq 0$, or
+conclude "a graph over some axis".
+
+The tempting shortcut treats a nonzero gradient as licence to
+solve for any variable: the hypothesis names a specific partial,
+and where only the other one survives the graph flips to the
+opposite axis -- the naive move assumes "solve for $y$" is
+symmetric in the variables.
+
+</div>
+</details>
+
+:::
+
+**Level sets and regular values.** Fix $f: \mathbb{R}^n \to
+\mathbb{R}$ and a value $c$; the level set $f^{-1}(c)$ collects
+the points where $f$ equals $c$, A value $c$ is a regular value when
+$\nabla f \neq 0$ at every point of $f^{-1}(c)$ (vacuously, if the
+fibre is empty). Some partial $\partial f/\partial x_j$ is then
+nonzero at each fibre point, so the graph representation runs
+with $x_j$ solved: the level set is locally a graph over the
+other $n - 1$ coordinates, and chaining patches makes it an
+$(n - 1)$-dimensional smooth object. The gradient sits
+perpendicular to the level set -- for tangent $\mathbf{v}$,
+$Df \mathbf{v} = \nabla f \cdot \mathbf{v} = 0$ -- so the tangent
+space at a regular point is the kernel of $Df$. A critical value,
+where some fibre point has $\nabla f = 0$, carries no guarantee:
+for $f(x, y) = x^2 - y^2$, the critical value $0$ has a fibre of
+two crossing lines, while every other value's fibre is a
+pair of hyperbola branches.
+
+:::note[Quick check]
+
+1. (E) Define regular value for a smooth $f: \mathbb{R}^n \to
+   \mathbb{R}$.
+2. (M) Prove that when $c$ is a regular value, every point of
+   $f^{-1}(c)$ has a neighbourhood in which the level set is a
+   graph.
+3. (M) Compute the critical points and critical values of
+   $f(x, y) = x^2 - y^2$, and describe the fibre over the
+   critical value.
+4. (M) Explain why $\nabla f$ is perpendicular to the level set
+   at a regular point.
+5. (E) Decide whether $c = 5$ is a regular value of
+   $f(x, y) = x^2 + y^2$, naming the check that justifies it.
+6. (M) Show, via $f(x, y) = x^3$, that a critical value may have
+   an uneventful fibre: locate where the gradient dies and
+   describe the level set there.
+7. (H) Prove that at a regular point of $f^{-1}(c)$ the tangent
+   space is the kernel of $Df$.
+8. (H) Explain how Section 10's condition $\nabla f = \lambda
+   \nabla g$ reads in the level-set picture: which geometric fact
+   about tangents forces the multiplier equation?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: regularity hands you one nonzero partial at each fibre
+point -- name the solved variable accordingly and let the other
+coordinates act as parameters.
+
+Slot 6: a cubic's gradient can vanish along an entire line -- and
+that line may sit calmly in the plane as a level set of its own.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $c$ is regular when $\nabla f(\mathbf{p}) \neq 0$ for every
+$\mathbf{p}$ with $f(\mathbf{p}) = c$; an empty fibre counts as
+regular. The property belongs to the value, checked on its
+fibre alone.
+
+**2.** Regularity supplies $j$ with
+$\partial f/\partial x_j(\mathbf{p}) \neq 0$; the theorem runs
+with $x_j$ solved, the other $n - 1$ coordinates as parameters,
+handing a patch to each fibre point.
+
+**3.** $\nabla f = (2x, -2y)$ vanishes only at the origin, whose
+value is $0$: the unique critical value. Its fibre is
+$y = \pm x$ -- four arms crossing where the gradient died, a
+graph over no axis there.
+
+**4.** A tangent vector $\mathbf{v}$ moves within the level set, so
+to first order $Df \mathbf{v} = 0$, and
+$Df \mathbf{v} = \nabla f \cdot \mathbf{v}$: zero dot product with
+every tangent is perpendicularity -- the gradient points across
+the levels.
+
+**5.** Yes: $\nabla f = (2x, 2y)$ dies only at the origin, whose
+value is $0$, not $5$; every point of the radius-$\sqrt{5}$
+circle carries a live gradient, so the value is regular.
+
+**6.** $\nabla f = (3x^2, 0)$ dies along the whole line $x = 0$: a
+critical value with an entirely critical fibre, yet $f^{-1}(0)$
+IS that line, perfectly smooth. Criticality suspends the
+guarantee; contrast $x^2 - y^2$, whose critical fibre breaks.
+
+**7.** In graph coordinates the fibre is $\{(u, h(u))\}$; the
+tangent vectors $(\mathbf{v}, Dh\,\mathbf{v})$ satisfy
+$Df(\mathbf{v}, Dh\,\mathbf{v}) = 0$ because the curve never
+leaves the fibre. Tangent space and kernel share dimension
+$n - 1$: the inclusion is equality.
+
+**8.** Restricted extrema occur where the two level sets share a
+tangent; parallel tangents have parallel normals, and $\nabla f$,
+$\nabla g$ are both normal to it, so one is a scalar multiple of
+the other. At $\nabla g = 0$ the normal is undefined: Section
+10's constraint qualification.
+
+The tempting conflation tests regularity anywhere in the ambient
+space instead of on the fibre: the definition demands a live
+gradient at the points of $f^{-1}(c)$ -- a critical point off the
+level set is irrelevant, and clean behaviour elsewhere proves
+nothing about the value in question.
+
+</div>
+</details>
+
+:::
+
+**The circle, worked.** Take $f(x, y) = x^2 + y^2 - 1$, gradient
+$(2x, 2y)$, nonzero at every circle point: $1$ is a regular
+value. Which variable can be solved depends on location. At
+$(0, 1)$, $\partial f/\partial y = 2 \neq 0$: the arc is
+$y = \sqrt{1 - x^2}$, a graph over the $x$-axis, tangent
+horizontal. At $(1, 0)$, $\partial f/\partial y = 0$ but
+$\partial f/\partial x = 2 \neq 0$: the roles swap,
+$x = \sqrt{1 - y^2}$ represents the arc, and the tangent is
+vertical. No single-valued $y = g(x)$ can represent the arc near
+$(1, 0)$ -- the curve crosses each nearby vertical line twice --
+yet the circle is perfectly smooth there: the failure belongs to
+the axis, not the curve. Neither axis works alone globally, but
+the two branches $x = \pm\sqrt{1 - y^2}$ cover the whole circle
+between them. Locally a graph everywhere, glued from patches:
+exactly what it means to be a one-dimensional manifold.
+
+**The generalisation, named.** For $F: \mathbb{R}^n \to
+\mathbb{R}^m$, a value $\mathbf{c}$ is regular when $DF$ has rank
+$m$ at every point of $F^{-1}(\mathbf{c})$; the implicit function
+theorem represents that fibre near each point as a graph over
+$n - m$ coordinates, the dimension falling out of the rank.
+Sard's theorem -- named here, not proved here -- says the
+critical values form a measure-zero set: almost every value is
+regular, so almost every fibre is a manifold.
+*The geometric reading:* one equation plus one
+nonvanishing-derivative hypothesis carves a smooth figure out of
+Euclidean space, and calculus -- tangents, gradients, constrained
+extrema (Section 10) -- lives on the figure. The implicit
+function theorem is the theorem that equations define manifolds.
+
+:::note[Quick check]
+
+1. (E) Compute $\nabla f$ for $f(x, y) = x^2 + y^2 - 1$ at
+   $(1, 0)$ and decide which partial derivative can serve the
+   theorem there.
+2. (M) Prove that $x = \sqrt{1 - y^2}$ represents the circle near
+   $(1, 0)$, and compute the tangent direction at that point.
+3. (M) Explain why no single-valued $y = g(x)$ represents the arc
+   near $(1, 0)$, even though the circle is perfectly smooth
+   there.
+4. (M) Decide, for each of $(\pm 1, 0)$ and $(0, \pm 1)$, which
+   axis the local graph runs over.
+5. (E) Explain why the circle cannot be one graph over either
+   axis, yet still qualifies as a manifold.
+6. (M) Show that the two graphs $x = \pm\sqrt{1 - y^2}$ cover the
+   entire circle, and name the patches the manifold structure
+   adds at $(0, \pm 1)$.
+7. (H) Prove the dimension count: if $F: \mathbb{R}^n \to
+   \mathbb{R}^m$ has rank $m$ at every point of
+   $F^{-1}(\mathbf{c})$, then the fibre is locally a graph over
+   $n - m$ coordinates.
+8. (H) Explain what Sard's theorem contributes to the manifold
+   programme: why measure-zero critical values make regular
+   values the rule rather than the exception.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: differentiate implicitly and read the tangent's
+direction: a vertical tangent means the $y$-axis parametrises, a
+horizontal one means the $x$-axis does.
+
+Slot 8: measure zero means "land there and you would never
+notice" -- a random target almost never sits in the bad set, so
+almost every fibre inherits the good structure.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\nabla f(1, 0) = (2, 0)$: the $y$-partial is $0$, the
+$x$-partial is $2$. Only $\partial f/\partial x$ can serve, so
+the theorem solves $x$ in terms of $y$ -- the local graph runs
+over the $y$-axis.
+
+**2.** Substitution gives $(\sqrt{1 - y^2})^2 + y^2 = 1$
+identically, the positive branch matching $x = 1$ at $y = 0$;
+implicit differentiation gives $2x x' + 2y = 0$, so $x' = 0$
+there -- the tangent is the vertical line $x = 1$.
+
+**3.** A function of $x$ crosses each vertical line once, but near
+$x = 1$ the circle crosses such lines twice: no single-valued
+$g$ exists. The vertical tangent is the obstacle -- $y$
+parametrises the arc perfectly.
+
+**4.** At $(1, 0)$ and $(-1, 0)$ the tangent is vertical, so
+graphs run over the $y$-axis ($x = \pm\sqrt{1 - y^2}$); at
+$(0, 1)$ and $(0, -1)$ it is horizontal, over the $x$-axis
+($y = \pm\sqrt{1 - x^2}$). Everywhere else both options work.
+
+**5.** One graph over the $x$-axis would make $y$ single-valued,
+but the circle takes two values at most $x$; symmetrically for
+the $y$-axis. Manifold status is local -- a graph patch at every
+point, which the circle has. Global solvability was never the
+standard.
+
+**6.** The positive branch carries the right half, including
+$(0, \pm 1)$, the negative the left: together they cover
+everything. As charts one adds the horizontal branches near
+$(0, \pm 1)$, where the vertical branches' slope blows up; on
+shared arcs all formulas describe the same points.
+
+**7.** Rank $m$ means some $m \times m$ Jacobian minor is
+invertible; relabel so it involves the last $m$ inputs and the
+theorem solves $\mathbf{y} = g(\mathbf{x})$. The remaining
+$n - m$ coordinates parametrise the fibre: dimension equals
+rank deficit.
+
+**8.** Sard: the bad values form a measure-zero set. A random value
+has an entirely regular fibre, and the dimension count makes
+that fibre a manifold -- failures shrink to a measure-zero
+spine, making "level sets are manifolds" usable rather than
+sometimes true.
+
+The tempting conclusion is that the circle "fails" at $(1, 0)$ --
+the flaw is blaming the curve for the axis's misfortune: a
+vertical tangent defeats $y = g(x)$ but yields to trading axes,
+and demanding one global graph instead of local patches is the
+naive picture the manifold definition exists to replace.
 
 </div>
 </details>

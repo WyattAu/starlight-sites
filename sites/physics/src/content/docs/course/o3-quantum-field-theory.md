@@ -211,7 +211,11 @@ L4 entry (electron field, quark fields, gluon fields, Higgs field)
 is a field whose quanta are the chart's particles: the standard
 model is the fields' rulebook.
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+The trap is picturing virtual particles as short-lived real ones
+borrowing energy: the mistake is that internal lines are off-shell
+perturbation bookkeeping no detector can register, and calling
+renormalization cheating misses that absorbing divergences into
+measured parameters is what makes the theory's predictions finite.
 
 </div>
 </details>

@@ -159,8 +159,8 @@ The trap is assuming the naive reading suffices: the mistake is treating a surfa
    up.
 6. (M) Decide why two electrons in the same orbital must have opposite
    spins, and what quantum numbers distinguish them.
-7. (H) State what degeneracy pressure is, and compute nothing: explain
-   it in one sentence from K5's confinement energy.
+7. (H) Explain what degeneracy pressure is, computing nothing: one
+   sentence from K5's confinement energy.
 8. (H) Synthesise with L1 and K5: state which quantum numbers L1's
    treatment already had, what spin adds, and which K5 principle
    the degeneracy pressure of white dwarfs cashes.
@@ -212,7 +212,11 @@ adds the fourth number and the exclusion that fills shells in
 order; white dwarfs cash K5's confinement-energy currency at
 stellar density: the atom's lesson repeated at a star's gravity.
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+The trap is modelling spin as a classical ball's rotation: the error
+is that the model demands surface speeds beyond light and misses the
+two-turn return of spin-1/2, and calling exclusion a repulsive force
+cannot explain white dwarfs, which stand on degeneracy pressure
+instead.
 
 </div>
 </details>

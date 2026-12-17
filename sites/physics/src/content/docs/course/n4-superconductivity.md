@@ -225,7 +225,11 @@ sum to an integer, making it bosonic, so M4's Bose counting and
 condensation run the state: L2's fermion arithmetic pairing into
 M4's statistics, with the lattice as the matchmaker.
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+The trap is equating a superconductor with a perfect conductor: the
+error is that zero resistance alone would freeze interior flux in
+place where the Meissner effect expels it, and ignoring the critical
+temperature, field, and current quenches any magnet design however
+impressive the material.
 
 </div>
 </details>

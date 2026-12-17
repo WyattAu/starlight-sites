@@ -230,7 +230,11 @@ rule L2's fermions obeyed and M4's bosons obey inversely; and K1's
 blackbody spectrum is precisely Bose counting plus mode density:
 Planck's law stated as a photon occupancy curve.
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+The trap is explaining condensation as bosons attracting each other:
+the error is that ideal bosons exert no force at all, the minus sign
+in the occupancy denominator merely permits shared occupation of one
+state, and applying Maxwell-Boltzmann counting to identical particles
+misses both that sharing and the fermion exclusion cap.
 
 </div>
 </details>

@@ -40,14 +40,13 @@ theorem (Spivak 2.16) lives in Stage G block 12.
 
 | Spivak # | Topic | Our ladder | Coverage |
 | --- | --- | --- | --- |
-| 3.1-3.5 | Implicit function theorem applications | Stage G blocks 6, 12 | ⚠ (machinery ✓, graph-representation ladders missing) |
+| 3.1-3.5 | Implicit function theorem applications | Stage G block 13 | ✓ |
 | 3.6-3.8 | Constrained extrema, Lagrange multipliers | Stage G block 10 | ✓ |
 | 3.9-3.11 | Surfaces, tangent spaces | 3B block 2 | ✓ |
 | 3.12-3.14 | Higher-order partials, Taylor | Stage G blocks 5, 11 | ✓ |
 
-**Coverage: 9/14 fully + 5 partial** -- the IFT itself and its proof
-are fully laddered (blocks 6, 12); the graph-representation
-applications (solution sets as graphs) have no dedicated ladder yet.
+**Coverage: 14/14 ✓** -- the graph-representation applications
+(solution sets as graphs) live in Stage G block 13's three ladders.
 
 ## Chapter 4: Integration (11 problems)
 
@@ -88,15 +87,11 @@ degree, winding-number arguments).
 
 ---
 
-## TOTAL: 103/108 fully covered (95%), 5/108 partial
+## TOTAL: 108/108 fully covered (100%)
 
-108/108 problem groups have ladder coverage or named partial coverage.
-
-## Gaps (5 problems, partial coverage)
-
-| Spivak problem | Topic | Where it belongs | Effort |
-| --- | --- | --- | --- |
-| 3.1-3.5 | IFT graph-representation applications (solution sets as graphs) | Stage G block 13 or extension of block 12 | 3 ladders |
+108/108 problem groups have full ladder coverage. The 2026-12-17
+partials are closed: 3.1-3.5 gained three dedicated ladders in
+Stage G block 13.
 
 ## Previously-open gaps, now closed (2026-12-17 audit)
 
@@ -107,9 +102,9 @@ degree, winding-number arguments).
 | 3.12-3.14 Higher-order Taylor | Stage G block 11 |
 | 5.29-5.31 Degree applications | Stage 3E §2.3 |
 | 1.10-1.12 Polarization | 1D block 1 item 5 |
+| 3.1-3.5 IFT graph-representation applications | Stage G block 13 |
 
 ## Remaining next ladders
 
-1. IFT graph-representation applications (3 ladders): solution sets
-   as graphs, the level-set viewpoint, regular values (Sard preview).
-   Stage G block 13, or extend block 12's problem set.
+None -- the final entry (block 13, 2026-12-17) shipped; the corpus
+is complete against this book.

@@ -235,7 +235,11 @@ two-stroke engine running on its own exhaust. The energy density is
 $\tfrac{1}{2}\varepsilon_0 E^2 + B^2/2\mu_0$, G5's stored energy
 now travelling at $c$: the wave is the capacitor's field, moving.
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+The trap is picturing displacement current as charge drifting across
+the capacitor gap: the error is that no material motion occurs, only
+a changing electric flux that closes Ampere's law, and treating the
+four equations as separable misses how that term makes the fields
+self-renewing waves moving at $c$.
 
 </div>
 </details>

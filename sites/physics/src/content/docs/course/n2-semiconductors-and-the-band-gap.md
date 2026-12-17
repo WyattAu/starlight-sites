@@ -221,7 +221,11 @@ carrier populations at the junction's local band edges, the
 same exponential that becomes the diode equation's
 $e^{qV/kT}$.
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+The trap is calling a doped crystal a metal because the carrier count
+rose: the mistake is that dopants set carrier type, not conduction
+alone, the junction's majority-minority balance gates every current,
+and guessing diode current linearly instead of through the
+exponential $e^{qV/kT}$ misses thresholds by orders of magnitude.
 
 </div>
 </details>

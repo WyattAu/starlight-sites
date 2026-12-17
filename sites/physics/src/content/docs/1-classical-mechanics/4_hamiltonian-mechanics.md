@@ -506,7 +506,11 @@ special case $G = H$.
 
 **1.** Momentum conjugate to a coordinate is $\partial L/\partial\dot{q}$, and Hamilton's pair reads $\dot{q} = \partial H/\partial p$, $\dot{p} = -\partial H/\partial q$. The tempting shortcut is reading H as just the total energy; the error is that the Legendre transform's invertibility is what makes the formulation work, and H equals E only when the constraints are time-independent. **2.** H = p^2/(2m) + V(x): the total energy, conserved when V has no explicit time dependence. **3.** H(q, p) = p v - L with v solved from p = partial L / partial v; invertible when L is convex in v. **4.** The phase-space flow preserves volumes: the density of states moving through phase space is constant. **5.** No explicit time dependence makes H itself the conserved quantity: dH/dt = partial H / partial t = 0. **6.** q-dot = p/m and p-dot = -k q: ellipses in phase space, clockwise, centred at the origin. **7.** The rate of change of any quantity F along the flow: dF/dt = the Poisson bracket of F with H. **8.** Lagrangian: positions and velocities, second-order equations; Hamiltonian: positions and momenta, doubled first-order equations with phase-space geometry.
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+The trap is reading $H$ as $T + V$ and conjugate momentum as plain
+$mv$ in every system: the error is that both identifications fail for
+velocity-dependent potentials and rheonomic constraints, and ignoring
+the Poisson bracket's antisymmetry flips the sign of every bracket
+you compute.
 
 </div>
 </details>

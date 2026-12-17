@@ -150,7 +150,7 @@ The trap is assuming the naive reading suffices: the mistake is treating a surfa
    atomic density ($8.5\times10^{28}\,\text{m}^{-3}$).
 5. (M) Trap: "all metals are attracted to magnets." Decide which
    families the claim covers and what copper and gold do.
-6. (M) State what hysteresis means for a transformer core, and why
+6. (M) Explain what hysteresis means for a transformer core, and why
    laminations and soft iron are chosen.
 7. (H) Decide why diamagnetism is called "universal and invisible
    in normal settings," and which famous demonstration made it
@@ -211,7 +211,11 @@ aligns domains, and the domains' alignment builds fields a
 thousandfold, the amplifier that made electromagnets, motors, and
 recording possible.
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+The trap is assuming every metal is attracted to a magnet: the error
+is that copper, gold, and water are diamagnetic and feebly repelled,
+the exchange alignment is quantum rather than dipolar, and heating
+past the Curie point erases ferromagnetic order the metal's chemistry
+cannot restore.
 
 </div>
 </details>

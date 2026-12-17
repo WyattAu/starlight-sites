@@ -220,7 +220,11 @@ adds that the eigenfunction's square is a probability, a meaning
 no classical mode ever carried: the mathematics is old, the
 ontology is new.
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+The trap is reading quantization as a decree forbidding other
+energies: the mistake is missing that discreteness is a boundary
+consequence, only wavelengths fitting integer half-periods survive
+the walls, and the wavefunction's value is an amplitude whose square,
+not itself, carries probability.
 
 </div>
 </details>

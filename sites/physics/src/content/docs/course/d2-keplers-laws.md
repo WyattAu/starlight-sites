@@ -225,7 +225,10 @@ why a comet with angular momentum swings around rather than falling
 into the Sun, and why the effective well's shape (not the bare $1/r$)
 sets the orbit's radial motion.
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+The trap is reading Kepler's laws as unit-free numerology: the
+mistake is dropping the $4\pi^2/GM$ from the third law, circularising
+orbits so the equal-areas speed variation vanishes, and treating the
+second focus as a physical body rather than empty geometry.
 
 </div>
 </details>

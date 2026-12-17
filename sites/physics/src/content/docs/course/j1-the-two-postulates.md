@@ -226,7 +226,10 @@ foreshadow) needed general relativity. H4's synthesis already
 implied the constancy: Maxwell's $c = 1/\sqrt{\varepsilon_0\mu_0}$
 named no frame, and the second postulate takes that seriously.
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+The trap is summarising the theory as everything is relative: the
+mistake is overlooking its invariants, the speed $c$ and the
+spacetime interval, and patching light's speed alone while keeping
+absolute simultaneity, which the second postulate forbids.
 
 </div>
 </details>

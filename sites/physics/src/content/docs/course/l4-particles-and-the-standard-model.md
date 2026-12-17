@@ -159,8 +159,8 @@ The trap is assuming the naive reading suffices: the mistake is treating a surfa
    $+2/3$, $-1/3$), and a neutron's from $udd$.
 3. (M) State the four forces, their carriers, and their relative
    strengths at femtometre scale.
-4. (M) State what beta decay's $d \to u$ conversion means for the
-   nucleus, and which carrier does it.
+4. (M) Explain what beta decay's $d \to u$ conversion means for the
+   nucleus, and name the carrier that does it.
 5. (M) Trap: "the LHC found the particle that gives everything mass."
    Decide the two half-truths.
 6. (M) Compute the energy a free quark pair would need: attempt to
@@ -224,7 +224,11 @@ ledger weighs the confined field: the strong field's energy is
 mass, the same accounting that made the Sun lose four million
 tonnes a second.
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+The trap is crediting the Higgs with all mass: the mistake is that it
+sets only the elementary particles' masses, while protons and nuclei
+draw nearly all of theirs from confined QCD field energy, and reading
+the particle generations as arbitrary hides the multiplet pattern
+that predicted the discoveries.
 
 </div>
 </details>

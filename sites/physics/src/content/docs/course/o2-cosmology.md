@@ -215,7 +215,11 @@ Friedmann's expanding metrics; and K1's Planck law identifies the
 microwave background as thermal radiation from a hot origin: the
 blackbody curve is the birth certificate.
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
+The trap is locating the big bang at a point in space: the mistake is
+reading the past as a place instead of every point's compressed
+state, which manufactures a preferred direction that the
+everywhere-equal Hubble flow and the isotropic microwave background
+both rule out.
 
 </div>
 </details>

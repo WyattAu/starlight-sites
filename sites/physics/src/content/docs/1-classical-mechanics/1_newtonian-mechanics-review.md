@@ -496,8 +496,8 @@ The action-reaction pair in Newton's third law always acts on different objects.
    which motion produces them?
 3. (M) For a block on an incline with friction, attempt the failure
    condition: at which angle does the block begin to slide?
-4. (M) State the conical pendulum's geometry, and what determines its
-   period.
+4. (M) Explain the conical pendulum's geometry, and derive what
+   determines its period.
 5. (M) Derive momentum conservation for two interacting bodies from the
    third law in two lines.
 6. (M) A ball dropped from height $h$ rebounds to $h/2$. What fraction
