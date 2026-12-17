@@ -118,7 +118,7 @@ second matching domain of the first.
 morphism returns that morphism unchanged. **3.** $\mathbf{Mat}_k$: objects are natural numbers, morphisms are matrices. **4.** Exactly one (Theorem 1.1): two candidate identities must compose
 to each other, so they coincide. **5.** The codomain of the first arrow must be the domain of the second.
 
-The trap is assuming the naive reading suffices. The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny when the mechanism says otherwise.
+The trap is stating the identity axiom with one global identity morphism: each object carries its OWN identity arrow, so a solver who checks associativity but never asks "identity for WHICH object" has verified only half the axioms.
 
 </div>
 </details>
@@ -205,7 +205,7 @@ Slot 5: a split epi comes with a section -- $f \circ g = \mathrm{id}$ makes $f$ 
 
 **1.** $f \circ g_1 = f \circ g_2$ forces $g_1 = g_2$, for all pairs into the domain. **2.** Composing with the inverse $g$ cancels $f$: the cancellation is the whole proof that every invertible map is both mono and epi. **3.** A homomorphism out of $\mathbb{Z}$ is pinned by $f(1)$, since $f(-1)$ is the unique two-sided inverse of $f(1)$. **4.** Mono is injective and epi is surjective THERE -- in $\mathbf{Set}$ the elements make the definitions agree. **5.** There is $g$ with $f \circ g = \operatorname{id}_B$: the section certifies the split.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+The trap is reading Theorem 2.1 backwards: mono plus epi yields an isomorphism in $\mathbf{Set}$ only, and the naive converse dies on $\mathbb{N} \hookrightarrow \mathbb{Z}$ in $\mathbf{Mon}$ -- both properties hold, yet no retraction $\mathbb{Z} \to \mathbb{N}$ exists.
 
 </div>
 </details>
@@ -443,7 +443,7 @@ Slot 5: the isomorphism sends a group homomorphism from the free group on $S$ to
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $G(f) \circ \eta_A = \eta_B \circ F(f)$. **2.** A bijection $\operatorname{Hom}_{\mathcal{D}}(F(A), B) \cong \operatorname{Hom}_{\mathcal{C}}(A, G(B))$. **3.** $\Phi_{A',B}(h \circ F(a)) = \Phi_{A,B}(h) \circ a$ and $\Phi_{A,B'}(b \circ h) = G(b) \circ \Phi_{A,B}(h)$. **4.** An adjunction $F \dashv U$ -- free left of the turnstile, forgetful right of it. **5.** A homomorphism from the free group on $S$ is exactly a function from $S$ into $G$.
+**1.** $G(f) \circ \eta_A = \eta_B \circ F(f)$: the naturality square for $f$ commutes, and this single equation -- checked for EVERY morphism $f$ -- is the whole naturality condition. **2.** A bijection $\operatorname{Hom}_{\mathcal{D}}(F(A), B) \cong \operatorname{Hom}_{\mathcal{C}}(A, G(B))$. **3.** $\Phi_{A',B}(h \circ F(a)) = \Phi_{A,B}(h) \circ a$ and $\Phi_{A,B'}(b \circ h) = G(b) \circ \Phi_{A,B}(h)$. **4.** An adjunction $F \dashv U$ -- free left of the turnstile, forgetful right of it. **5.** A homomorphism from the free group on $S$ is exactly a function from $S$ into $G$.
 
 The trap is treating the unit as data rather than structure: naturality of $\eta$ is a CONDITION that can fail -- and the failure is exactly what stops an arbitrary assignment from being an adjunction.
 

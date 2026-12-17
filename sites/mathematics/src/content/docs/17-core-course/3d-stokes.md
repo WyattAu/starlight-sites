@@ -219,7 +219,7 @@ boundary basis (one-dimensional by construction). The empty set's
 orientation is a convention: no basis exists, so no orientation is
 chosen, but the convention assigns one formally for functoriality.
 
-The trap is assuming the naive reading suffices: The naive shortcut is reading the boundary orientation as the interior's; the mistake is forgetting the outward-first convention's triangular independence.
+The trap is choosing the outward vector first and reading the orientation off it: the interior side is not chart-visible, so it is the convention -- boundary basis first, outward vector last -- that makes the sign definite, and the circular reading of slot 3 never pins anything down.
 
 </div>
 </details>
@@ -344,7 +344,7 @@ Slot 5: compact support, Fubini on the half-space, and the fundamental theorem -
 
 Do not read the local theorem as downstream of the global one: the half-space computation IS the proof -- the global theorem merely assembles what the local argument already establishes.
 
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+The trap is integrating a form chart by chart and summing the results: without compact support inside one oriented chart the chart integrals disagree, and the partition of unity is what makes the total independent -- skip it and the "integral" depends on the atlas you happened to pick.
 
 </div>
 </details>

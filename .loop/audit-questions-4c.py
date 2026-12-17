@@ -126,7 +126,10 @@ def score(r):
 for r in sorted(rows, key=score, reverse=True)[:20]:
     print(f"  s{score(r):3} recall={r[2]} echo={r[4]} bare={r[5]} trap={'y' if r[3] else 'n'} hint={'y' if r[6] else 'n'} tags={'y' if r[7] else 'n'} {r[0]}")
 
-# v1.3.2: the QC compliance gate is BLOCKING -- CI fails unless every ladder
-# carries the v1.2 mandatory layers (tags + hint + trap).
+# v1.4: the QC compliance gate is BLOCKING -- CI fails unless every ladder
+# carries the v1.2 mandatory layers (tags + hint + trap) AND the quality
+# residuals stay at zero (echo / bare / recall-stem overuse).
 import sys
-sys.exit(0 if total > 0 and len(full) == total else 1)
+ok = (total > 0 and len(full) == total
+      and echo_hits == 0 and bare_hits == 0 and len(over) == 0)
+sys.exit(0 if ok else 1)

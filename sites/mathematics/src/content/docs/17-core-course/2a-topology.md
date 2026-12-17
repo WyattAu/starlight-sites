@@ -731,7 +731,7 @@ Slot 6: the cover $\{(1/n, 3)\}$ has no finite subcover of $[0, 2\pi)$ -- the mi
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Every open cover has a finite subcover. **2.** Add the complement to the cover; a finite subcover minus the complement covers the subset (Theorem 7.2 i). **3.** Pull the cover back, take a finite subcover, push it forward (Theorem 7.2 ii). **4.** Each outside point separates finitely from the set (Theorem 7.2 iii). **5.** The image is compact, hence closed and bounded; the supremum is then attained (Corollary 7.3). **6.** The cover ${(-1, 2\pi - 1/n)}$ has no finite subcover (wrap-map example).
+**1.** Every open cover of the space admits a finite subcover: compactness is a quantified statement over ALL covers, so one clever cover refutes it while no single cover certifies it. **2.** Add the complement to the cover; a finite subcover minus the complement covers the subset (Theorem 7.2 i). **3.** Pull the cover back, take a finite subcover, push it forward (Theorem 7.2 ii). **4.** Each outside point separates finitely from the set (Theorem 7.2 iii). **5.** The image is compact, hence closed and bounded; the supremum is then attained (Corollary 7.3). **6.** The cover ${(-1, 2\pi - 1/n)}$ has no finite subcover (wrap-map example).
 
 The trap is reading compactness as boundedness or closedness alone: it is an EVERY-OPEN-COVER statement -- half-open intervals are bounded and closed on one side, yet fail the finite-subcover test.
 

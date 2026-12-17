@@ -566,7 +566,7 @@ the same principle answers it. **8.** Extensionality: two functions
 with the same values on every input are the same set of pairs
 (Stage A).
 
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+The trap is invoking commutativity in the middle of proving the very lemmas that build it: the successor swap $a + S(b) = S(a) + b$ must be established first -- a circular chain that borrows the theorem it supports proves nothing, and until then every recursion walks its named argument in the given order.
 
 </div>
 </details>

@@ -254,7 +254,7 @@ constant on each coset of $\mathbb{Z}^2$, that is, periodic with
 integer periods in both coordinates.
 **6.** $U$ saturated means $U = q^{-1}(q(U))$; if $U$ is open and saturated, $q(U)$ has open preimage $U$, so $q(U)$ is open by the quotient definition. **7.** $g$ on the torus is continuous exactly when its composite with the plane's projection is continuous on $\mathbb{R}^2$. **8.** $g(t) = t$: it sends the identified pair $0, 1$ to different values, so it is not constant on classes and no well-defined descended map exists.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+The trap is descending a map before checking it is constant on each fibre: $g(0) = g(1)$ is not bureaucracy -- without it the descended "map" is not even a well-defined function, and slot 8's $g(t) = t$ is the canonical failure.
 
 </div>
 </details>

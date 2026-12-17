@@ -214,7 +214,7 @@ $\mathcal{C}[0, 1]$ is complete is three moves (pointwise Cauchy,
 uniform passage, Stage G), and the last move is the theorem that made
 the space worth studying. $\blacksquare$
 
-The trap is assuming the naive reading suffices: The naive reading is that completeness and closure are interchangeable; the mistake is forgetting that closedness localises the limit while completeness produces it.
+The trap is treating Cauchy and convergent as the same property: the equivalence is a completeness theorem, and the rational intervals around $\sqrt{2}$ are Cauchy in $\mathbb{Q}$ with no limit anywhere in the space -- several slots above lean on exactly that distinction.
 
 </div>
 </details>
@@ -335,7 +335,7 @@ $[0, 1] \times {3}$ it is $1$ (the second coordinate never varies).
 Verification: the diameter realises the largest coordinate spread, and
 the frozen coordinate contributes zero.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+The trap is invoking the nested-sets theorem after dropping its vanishing-diameter hypothesis: nested nonempty closed sets alone can miss, and the disjoint-at-distance-zero pair of slot 7 shows that neither closedness nor mere proximity pins a common point.
 
 </div>
 </details>

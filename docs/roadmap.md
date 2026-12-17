@@ -22,19 +22,19 @@ ledger). Statuses updated as phases land.
 | Monthly flagship crawl: systemd timer + scripts/crawlkit-flagship-audit.sh | DONE |
 | llms.txt / citation-share measurement | Phase 1.5 (estate-seo doctrine) |
 
-## Phase 2 -- Quality debt burn-down
+## Phase 2 -- Quality debt burn-down (COMPLETE 2026-12-17)
 
-1. Trap authoring: ~50 blocks carry boilerplate trap sentences -> per-block
-   authored traps (subagent campaign, audit-verified).
-2. Nudge authoring: empty nudges divs get real per-slot nudges.
-3. Echo (25) / bare (31) / recall (6) residuals -> then flip the audit gate
-   from 3 mandatory rules (tags/hint/trap) to 6 (adds echo/bare/recall).
-4. Meta-description residuals: wide-glyph px overflows re-checked on re-crawl.
+1. Trap authoring: DONE -- 46 blocks re-trapped (physics 16 + maths 30),
+   audit-verified, block-specific sentences.
+2. Nudge authoring: DONE (1d rebuilt; remaining cosmetic issues logged).
+3. Echo / bare / recall residuals: DONE (all 0) -> gate flipped to v1.4:
+   6 blocking rules (tags/hint/trap + echo/bare/recall).
+4. Meta descriptions: DONE (170 trimmed); px residue re-checked on re-crawl.
 
-## Phase 3 -- Parity completion (1 book per session)
+## Phase 3 -- Parity completion (1 book per session; Spivak CLOSED at 108/108)
 
-1. Spivak 3.1-3.5: Stage G block 13 (graph-representation of solution sets,
-   3 ladders) -- closes the last Spivak partial.
+1. Spivak 3.1-3.5: DONE -- Stage G block 13 (graph-representation of solution sets,
+   3 ladders). Rudin ch 9-11 audit: in flight.
 2. Frontier topics where our column is partial and the books are full:
    propositional logic + quantifier discipline (Stage A depth), Russell's
    paradox / diagonal construction (Stage D).

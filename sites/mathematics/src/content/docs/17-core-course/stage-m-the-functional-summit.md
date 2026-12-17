@@ -278,7 +278,7 @@ closest point exists because the distance-minimising sequence is
 Cauchy (parallelogram law) and completeness hands over the limit.
 **5.** Perpendicularity of vectors in $\mathbb{R}^n$, Stage F's
 orthogonal complement and Stage 1D's inner products.
-**6.** Expand both norms: the cross terms cancel, leaving $2\|f\|^2 + 2\|g\|^2$; it is the litmus test for whether a norm comes from an inner product. **7.** $\|f - g\|^2 = \int_0^{1/4} 1 = 1/4$, so $\|f - g\| = 1/2$; the inner product $\langle f, g \rangle = 1/4 \neq 0$, so they are not orthogonal. **8.** $\|x + y\|^2 = \|x\|^2 + \|y\|^2$; for two orthogonal unit vectors the sum has norm $\sqrt{2}$. The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+**6.** Expand both norms: the cross terms cancel, leaving $2\|f\|^2 + 2\|g\|^2$; it is the litmus test for whether a norm comes from an inner product. **7.** $\|f - g\|^2 = \int_0^{1/4} 1 = 1/4$, so $\|f - g\| = 1/2$; the inner product $\langle f, g \rangle = 1/4 \neq 0$, so they are not orthogonal. **8.** $\|x + y\|^2 = \|x\|^2 + \|y\|^2$; for two orthogonal unit vectors the sum has norm $\sqrt{2}$. The trap is assuming every norm's geometry comes from an inner product: the parallelogram law fails in $L^p$ for $p \neq 2$, so a Hilbert space is a complete space PLUS that law -- and the projection theorem needs the completeness explicitly, which is what its least-distance proof consumes.
 
 </div>
 </details>

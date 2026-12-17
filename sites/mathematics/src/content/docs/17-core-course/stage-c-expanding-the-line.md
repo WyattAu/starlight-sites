@@ -196,7 +196,7 @@ holds, so both pairs name the same integer.
 **7.** The recognition rule demands $a + (b + k) = (a + k) + b$, true by commutativity of addition on $\mathbb{N}$.
 **8.** $[(3 \times 2 + 7 \times 4, 3 \times 4 + 7 \times 2)] = [(34, 26)]$, which is the class of $(8, 0)$: the integer $8$ (check: $34 + 0 = 8 + 26$).
 
-The trap is assuming the naive reading suffices: The naive reading is that algebra's expansion is just more notation; the mistake is forgetting that each structure change requires re-proving every theorem.
+The trap is computing on representatives without proving independence of the choice: arithmetic on $[(a, b)]$ is legitimate only because the recognition rule makes the outcome agree across every representative pair -- a calculation that works for $(3, 7)$ but not for $(4, 8)$ defines nothing.
 
 </div>
 </details>

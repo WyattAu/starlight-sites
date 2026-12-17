@@ -228,7 +228,7 @@ makes the two factors equal, and equal rows give determinant zero. **3.** The so
 the corresponding basis wedges: each output coefficient sums the
 products of matching inputs.
 
-The trap is assuming the naive reading suffices. The wrong path is plugging into the theorem without checking its hypotheses: the trap is that the theorem's conditions are the physics.
+The trap is commuting wedge factors: $dx^j \wedge dx^I$ picks up a sign under every swap, and any repeated covector kills the wedge outright -- a solver who shuffles the $dx$'s like commuting coordinates loses the antisymmetry and the vanishing that the whole calculus rests on.
 
 </div>
 </details>
@@ -364,7 +364,7 @@ Slot 5: differentiate the coefficient, then wedge the differential -- each parti
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** 2xy dx plus x squared dy. **2.** Mixed partials agree, and the antisymmetric pairing cancels the terms (Theorem 2.2, Clairaut). **3.** d of a wedge = d of the first wedge the second, plus minus one to the degree of the first, times the first wedge d of the second (Theorem 2.3). **4.** The dy-wedge-dx term and the dx-wedge-dy term cancel by antisymmetry. **5.** Sum over j of the j-th partial times dx^j wedge dx^I.
+**1.** 2xy dx plus x squared dy: apply $d = \sum_j \partial_j f\; dx^j$ to $f = x^2 y$ -- the $x$-partial contributes $2xy$, the $y$-partial contributes $x^2$, and each lands on its own differential. **2.** Mixed partials agree, and the antisymmetric pairing cancels the terms (Theorem 2.2, Clairaut). **3.** d of a wedge = d of the first wedge the second, plus minus one to the degree of the first, times the first wedge d of the second (Theorem 2.3). **4.** The dy-wedge-dx term and the dx-wedge-dy term cancel by antisymmetry. **5.** Sum over j of the j-th partial times dx^j wedge dx^I.
 
 The trap is computing $d$ without the wedge: $d(f \, dx) = df \wedge dx$ -- the wedge and the sign are what make $d^2 = 0$ true, not a convention to forget.
 

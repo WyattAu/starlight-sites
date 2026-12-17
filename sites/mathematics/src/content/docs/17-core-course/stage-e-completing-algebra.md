@@ -238,8 +238,8 @@ nonnegative, Stage D), so $z = 0$. $\blacksquare$
 6. Prove $\overline{z + w} = \overline{z} + \overline{w}$ from the
    rule.
 7. Why is the modulus well-defined (not just "take a root")?
-8. Which Stage D theorem is consumed by the definition of the
-   modulus?
+8. Identify the Stage D theorem that the definition of the
+   modulus consumes.
 9. (M) Compute $(1, 2) \times (4, -3)$ by the forced rule.
 10. (M) Prove $\overline{\overline{z}} = z$ from Section 2's conjugation
     definition.
@@ -377,7 +377,7 @@ consequence). **8.** The ledger bans silent assumptions: an undeclared
 use of an unproved theorem is exactly the failure mode the two-ledger
 design exists to prevent.
 
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+The trap is expecting the factorisation to stay linear over $\mathbb{R}$: only over $\mathbb{C}$ does every factor go linear -- over the reals the conjugate pairs merge into irreducible quadratics, and a solver who splits them anyway walks out with non-real coefficients.
 
 </div>
 </details>

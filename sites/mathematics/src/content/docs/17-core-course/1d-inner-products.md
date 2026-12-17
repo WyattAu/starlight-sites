@@ -292,7 +292,7 @@ the same successive spans. **4.** Otherwise $w_i$ would lie in the previous
 span, contradicting independence. **5.** The inner products $\langle v, e_i
 \rangle$ (Theorem 2.5).
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+The trap is running Gram-Schmidt on a dependent list: the normalising step divides by a zero norm exactly when independence fails, and the naive construction silently loses the successive-span guarantee it is meant to preserve.
 
 </div>
 </details>
@@ -349,9 +349,15 @@ exactly the part the basis cannot see.
 4. (H) Explain which lemma the best-approximation inequality uses, and where it enters.
 5. (H) When does $\|v - w\| = \|v - p_W(v)\|$ for $w \in W$?
 
-Slot 1: the key is the hypothesis that makes the theorem work -- check that every condition is satisfied before applying the result.
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 5)</summary>
+<div class="wn-spoiler-body">
 
-Slot 3: the proof uses the structure established in the earlier sections -- trace the argument through the definitions and theorems.
+Slot 4: Pythagoras does the work -- split $v - w$ along the
+decomposition of Theorem 3.1 and watch the cross term die.
+
+Slot 5: equality in the inequality forces one summand to vanish --
+read off the condition on $w$ from which summand.
 
 </div>
 </details>
@@ -361,8 +367,12 @@ Slot 3: the proof uses the structure established in the earlier sections -- trac
 <div class="wn-spoiler-body">
 
 **1.** The vectors orthogonal to every element of $W$; it is a
-kernel-like subspace by linearity. **2.** $V = W \oplus W^\perp$, unique
-decomposition (Theorem 3.1). **3.** The unique $W$-component of $v$.
+kernel-like subspace by linearity. **2.** $V = W \oplus W^\perp$ with a
+unique decomposition (Theorem 3.1): every $v$ splits into its $W$-part
+plus an orthogonal remainder, and the projection $p_W$ reads off the
+first summand. **3.** The unique $W$-component of $v$: $p_W(v)$ is the
+point of $W$ whose error $v - p_W(v)$ lies in $W^\perp$, orthogonal to
+every element of $W$.
 **4.** Pythagoras (Lemma 2.1) on the split $v - w = (v - p_W) + (p_W - w)$.
 **5.** Exactly when $w = p_W(v)$ (the second Pythagoras summand vanishes).
 
@@ -549,7 +559,9 @@ Slot 5: the principal axis decomposition is the spectral theorem restated for re
 **1.** $\lambda \langle v, v \rangle = \langle v, T v
 \rangle = \bar{\lambda} \langle v, v \rangle$ in the complexification,
 so $\lambda$ equals its conjugate (Lemma 5.1). **2.** $\langle u, w
-\rangle = \overline{\langle w, u \rangle}$. **3.** $\langle T y, x
+\rangle = \overline{\langle w, u \rangle}$: conjugate symmetry, and it
+is exactly what makes $\langle v, v \rangle$ real, so $\lambda$ can be
+equated with its conjugate. **3.** $\langle T y, x
 \rangle = \langle y, T x \rangle = \lambda \langle y, x \rangle = 0$
 for $x \in E_\lambda$, $y \perp E_\lambda$. **4.** It makes the
 characteristic polynomial split (via the declared fundamental theorem of

@@ -145,7 +145,7 @@ group on two generators: no relations except the group axioms,
 the first non-abelian example.
 **6.** The free group on two generators: every reduced word in the two loops and their inverses is a distinct class; "free" means no relations beyond the group axioms. **7.** Slide the turnaround along the path: the out-and-back segment shrinks through the straight-line homotopy of H5's interval argument. **8.** Classes depend on loops pinned at the base point; in a path-connected space, different base points give isomorphic groups, though not canonically (Section 3's reparametrisation chase).
 
-The trap is assuming the naive reading suffices: The naive reading is that topology is set theory with new names; the mistake is forgetting that open sets are the primitive.
+The trap is forgetting that the endpoints stay pinned: a homotopy of loops must hold the base point fixed at every instant -- sliding the base point while shrinking is not licensed, and the out-and-back cancellation of slot 7 dies the moment either end drifts.
 
 </div>
 </details>
@@ -222,7 +222,7 @@ measured. **5.** Without $d \circ d = 0$, images need not sit in
 kernels, and the quotient has no meaning.
 **6.** 0-cycles are formal sums of vertices with total coefficient zero across each component; boundaries are differences along edges; one quotient dimension per component. **7.** $H_1$ counts independent cycles: loops of edges not filled by faces; the graph's cycle rank, edges minus vertices plus components. **8.** $\mathbb{Z}/2$ as a $\mathbb{Z}$-module: $2x = 0$ with $x \neq 0$; Tor detects it because tensoring the exact sequence $0 \to \mathbb{Z} \xrightarrow{2} \mathbb{Z}$ with it breaks exactness.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+The trap is counting cycles without quotienting by boundaries: $H_n$ is cycles MODULO boundaries, and the quotient is only well-formed because $d \circ d = 0$ puts every boundary among the cycles -- a solver who skips that verification counts holes the boundaries would have cancelled.
 
 </div>
 </details>

@@ -141,7 +141,7 @@ $x^2 + 1$. The shift is unrescuable because its failure is structural
 (nonzero nilpotent), not arithmetic (missing roots).
 **6.** $(1, i)$: $R(1, i) = (-i, 1)$ and $-i(1, i) = (-i, -i^2) = (-i, 1)$: matches. **7.** $S^2(1, 0, 0) = (0, 1, 0) \neq 0$, so $S^2$ is not the zero operator. **8.** Only the rotation changes ($x^2 + 1$ splits over $\mathbb{C}$); the shift's failure is structural rather than arithmetic, so no field enlargement touches it.
 
-The trap is assuming the naive reading suffices: The naive reading is that one eigenvalue means one operator; the mistake is conflating nilpotent with zero.
+The trap is letting a sole eigenvalue stand in for the whole operator: the only diagonalisable operator with one eigenvalue is $\lambda I$ itself, so the nonzero nilpotent $S$ can never diagonalise -- no enlargement of the field rescues a structural failure, only an arithmetic one like $R$'s missing roots.
 
 </div>
 </details>

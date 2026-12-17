@@ -252,7 +252,7 @@ subadditivity of outer measure. **5.** $\lambda := \lambda^*|_\Sigma$
 satisfies the measure axioms on the sigma-algebra of audited sets.
 **6.** $[0, 1]$ is covered by itself at length $1$ and cannot be covered for less (compactness of honest covers), so $\lambda^* = 1$; a two-point set is covered by intervals of total length under any $\varepsilon$, so $\lambda^* = 0$. **7.** Every cover of $B$ is a cover of $A$, so $A$'s infimum runs over a larger family: $\lambda^*(A) \leq \lambda^*(B)$. **8.** $\lambda^*(E) = 2$; $E \cap (0, 1) = (0, 1)$ has outer measure $1$ and $E \setminus (0, 1) = {0} \cup [1, 2]$ has outer measure $1$; $1 + 1 = 2$: the test holds.
 
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+The trap is demanding additivity from outer measure on arbitrary sets: $\lambda^*$ is only subadditive until Carathéodory's test certifies the sets -- countable additivity lives on the audited sigma-algebra, and splitting an unaudited set is exactly where $\lambda^*(A \cup B) = \lambda^*(A) + \lambda^*(B)$ fails.
 
 </div>
 </details>
@@ -339,10 +339,11 @@ then the supremum over simple functions below. **2.** $\int \lim
 f_k = \lim \int f_k$ for increasing nonnegative sequences; it
 generalises Stage G's infinite sums as suprema of partial sums.
 **3.** Zero, by the supremum over simple functions below the
-indicator of a measure-zero set. **4.** Uniform implies the rest;
-a.e. plus domination implies $L^1$ implies in measure; in measure
-has an a.e.-convergent subsequence. Specimen: $t^k$, a.e. yes,
-uniform and $L^1$ no. **5.** A.e. convergence plus an integrable
+indicator of a measure-zero set. **4.** Uniform convergence forces
+the other two; a.e. convergence under an integrable dominator
+upgrades to $L^1$, and $L^1$ in turn forces convergence in measure;
+every in-measure sequence carries an a.e.-convergent subsequence.
+Specimen: $t^k$, a.e. yes, uniform and $L^1$ no. **5.** A.e. convergence plus an integrable
 dominator gives $L^1$ convergence; Fatou's lemma proves it.
 **6.** The irrationals' complement has measure zero, so the indicator equals $1$ almost everywhere and its integral is $1$ (every simple function below it can be raised on a full-measure piece). **7.** Every simple $s \leq f$ satisfies $s \leq g$, so the supremum defining $\int f$ is taken over a subfamily of the one defining $\int g$. **8.** Slide a box of width $1/n$ across $[0, 1]$ repeatedly: $\mu(\text{box at stage } k) \to 0$ gives convergence in measure, while every point is covered infinitely often, so pointwise limits fail everywhere.
 
@@ -425,13 +426,17 @@ Slot 4: a sequence is rapidly Cauchy when the Cauchy errors decay geometrically 
 **1.** The integral cannot see measure-zero differences
 ($\int |f - g| = 0$), so without the identification $\| \cdot \|_p$
 is a seminorm and Cauchy sequences converge to the wrong object.
-**2.** $\int |fg| \leq \|f\|_p \|g\|_q$ when $1/p + 1/q = 1$.
+**2.** $\int |fg| \leq \|f\|_p \|g\|_q$ when $1/p + 1/q = 1$,
+with equality in the proportional case -- the conjugate-exponent
+relation is precisely what lets Young's inequality close.
 **3.** $\|f + g\|_p^p \leq \|f\|_p \|f+g\|_p^{p-1} +
 \|g\|_p\|f+g\|_p^{p-1}$; divide by $\|f+g\|_p^{p-1}$. **4.** A
 subsequence with $\sum_k \|f_{k+1} - f_k\|_p < \infty$; extracted
 because Cauchy alone does not give a summable tail, and summability
 is what the monotone convergence step consumes. **5.** $(L^p)^*
-\cong L^q$ for $1 < p < \infty$; Stage M.
+\cong L^q$ for $1 < p < \infty$: functionals on $L^p$ all arise by
+pairing with an $L^q$ function, uniquely up to the almost-everywhere
+identification -- Stage M pays the duality's bill.
 **6.** $(\int \mathbf{1}_{[0,1]}^p)^{1/p} = 1^{1/p} = 1$ for every finite $p$: the indicator's norm is independent of $p$. **7.** $\int |f| = 0$ with $|f| \geq 0$ forces $|f| = 0$ off a null set: otherwise the set ${|f| > 1/n}$ would have positive measure for some $n$, contributing a positive integral. **8.** $|\int f g| \leq \|f\|_1 \|g\|_\infty$: $|g|$ is bounded by its essential supremum almost everywhere, so it factors out of the integral.
 
 The trap is reading Hölder's inequality as Cauchy-Schwarz with different letters: the conjugate-exponent relation $1/p + 1/q = 1$ is what makes the Young inequality close -- CS is the $p = q = 2$ special case.Slot 5: the dual of $L^p$ is $L^q$ -- every bounded linear functional on $L^p$ is integration against an $L^q$ function.
@@ -788,8 +793,10 @@ Slot 3: Chebyshev on the sample mean needs the variance of the mean -- independe
 <div class="wn-spoiler-body">
 
 **1.** $\mathbb{E}[X] \geq \mathbb{E}[X \cdot \mathbf{1}_{X \geq
-a}] \geq a \cdot P(X \geq a)$. **2.** Apply Markov to $(X -
-\mu)^2$ at level $a^2$. **3.** $\mathrm{Var}(S_n/n) =
+a}] \geq a \cdot P(X \geq a)$. **2.** Apply Markov to the
+nonnegative variable $(X - \mu)^2$ at level $a^2$: squaring folds
+the two-sided deviation into one tail, giving $P(|X - \mu| \geq a)
+\leq \mathrm{Var}(X)/a^2$. **3.** $\mathrm{Var}(S_n/n) =
 \mathrm{Var}(X_1)/(n)$ for the fair coin ($= 1/(4n)$), so
 $P(|S_n/n - 1/2| \geq a) \leq 1/(4na^2) \to 0$: convergence in
 probability. **4.** Independence kills the cross terms: $\mathrm{

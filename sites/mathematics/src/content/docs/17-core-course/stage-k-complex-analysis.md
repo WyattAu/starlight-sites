@@ -158,7 +158,7 @@ $\begin{pmatrix} a & -b \\ b & a \end{pmatrix}$: the matrix of
 $a + ib$, a rotation composed with a scaling.
 **6.** $z^3 = (x^3 - 3xy^2) + i(3x^2 y - y^3)$: $u_x = 3x^2 - 3y^2 = v_y$ and $u_y = -6xy = -v_x$: the equations hold everywhere, so $z^3$ is entire. **7.** $\frac{e^{z+h} - e^z}{h} = e^z \frac{e^h - 1}{h} \to e^z$ since $\frac{e^h - 1}{h} \to 1$ as $h \to 0$ (the exponential series' first two terms dominate; Stage G's limit laws close it). **8.** Only the polynomials in $z$ alone: any genuine $\bar{z}$ factor fails the equations (Section 1's $\bar{z}$ computation), and the equations are linear in the coefficients.
 
-The trap is assuming the naive reading suffices: The naive reading is that complex analysis is real analysis with complex numbers; the mistake is forgetting that holomorphic functions are infinitely differentiable.
+The trap is testing complex differentiability along a single path: the limit must agree along every approach, and a function whose real-axis and imaginary-axis quotients disagree (as $z \mapsto |z|^2$ does away from $0$) is differentiable nowhere else -- the Cauchy-Riemann equations are the gate, and one direction's success certifies nothing.
 
 </div>
 </details>
@@ -486,8 +486,10 @@ Slot 6: $z^3 - 1 = (z - 1)(z^2 + z + 1)$ -- the quadratic's roots are the two pr
 die); so $|p(z)| \geq \frac{1}{2} |z|^n$ past some radius: grows
 without bound. **2.** On the disk where $1/p$ is continuous, 2A's
 compactness plus the extreme value theorem bound it; outside, $p$'s
-growth bounds it. **3.** It tends to $0$ at infinity; constants do
-not. **4.** $p = c \prod (z - r_j)$ with exactly $n$ roots counted
+growth bounds it. **3.** It tends to $0$ at infinity -- the
+decisive extra boundedness no constant shares, since a constant's
+value never decays -- so Liouville forces $1/p$ to be constant,
+contradicting non-constancy. **4.** $p = c \prod (z - r_j)$ with exactly $n$ roots counted
 with multiplicity; algebraically closed: every non-constant
 polynomial has a root in the field. **5.** E3's FTA declaration,
 Stage F's spent instances (triangularisation, Jordan), and Stage

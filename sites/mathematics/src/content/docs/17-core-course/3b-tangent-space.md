@@ -380,7 +380,7 @@ Slot 4: the chain rule in coordinates -- the Jacobians of the transition maps co
 
 **1.** The derivations of the germ algebra at $p$: linear maps on germs satisfying the Leibniz rule. **2.** X maps to the list of X applied to the coordinate germs, an isomorphism onto R^n. **3.** A germ f maps to the i-th partial of f composed with phi inverse, at phi(p). **4.** By the Jacobian matrix of the transition map at $\varphi(p)$ -- the chain rule in coordinates.rem 2.2). **5.** n: the transport is a linear isomorphism.
 
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+The trap is comparing tangent vectors from different charts componentwise: components are chart-relative, and the transition Jacobian of Theorem 2.2 must conjugate them -- skipping that change-of-basis law silently mixes vectors from incompatible bases, and the dimension claim then rests on notation rather than on the transport isomorphism.
 
 </div>
 </details>is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
@@ -568,9 +568,9 @@ Slot 4: a local diffeomorphism is an OPEN map -- invariance of domain in charts,
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** An isomorphism df_p makes f a local diffeomorphism at p (Theorem 4.1). **2.** The Euclidean inverse function theorem; the chart transport isomorphism of Theorem 2.1. **3.** It is the identity on the tangent space. **4.** It is F applied to an open subset of its domain, and F is a homeomorphism there. **5.** An isomorphism: the chain rule on f composed with its inverse gives the identity matrices.
+**1.** An isomorphism df_p makes f a local diffeomorphism at p (Theorem 4.1). **2.** The Euclidean inverse function theorem; the chart transport isomorphism of Theorem 2.1. **3.** It is the identity map on the tangent space at p -- the chain-rule fixed point that makes $d(g \circ f)_p = dg_{f(p)} \circ df_p$ bookkeeping consistent. **4.** It is F applied to an open subset of its domain, and F is a homeomorphism there. **5.** An isomorphism: the chain rule on f composed with its inverse gives the identity matrices.
 
-The trap is reading the inverse function theorem as a global statement: it is LOCAL -- invertibility near $p$, guaranteed by a nonzero differential determinant, which charts transport verbatim.
+The trap is promising the inverse function theorem globally: a nonzero differential at $p$ buys a local inverse near $p$ ONLY -- once the differential degenerates elsewhere, the map can stop being injective, so "local diffeomorphism" never upgrades to "diffeomorphism" without extra hypotheses.
 
 </div>
 </details>

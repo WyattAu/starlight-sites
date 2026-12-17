@@ -138,7 +138,7 @@ coordinate plane by locally inverting an extended map. **5.** $Dg
 the horizontal plane.
 **6.** $g = xy$: $\nabla g = (y, x) = (1, 1)$ at $(1, 1)$, nonzero, so regular; the tangent line is $\ker (1, 1)$, the line through $(1, 1)$ in direction $(1, -1)$. **7.** $g := x_1$ has $\nabla g$ the first unit vector, never zero, so every level ${x_1 = c}$ is regular of dimension $n - 1$: a hyperplane. **8.** $n = 3$, $m = 1$: dimension $2$; the tangent plane at $(a, b, c)$ is $\ker (a, b, c)$, the set of $(h_1, h_2, h_3)$ with $a h_1 + b h_2 + c h_3 = 0$.
 
-The trap is assuming the naive reading suffices: The naive reading is that the crossing point is regular; the mistake is assuming smoothness of the parametrisation implies regularity of the image.
+The trap is trusting a defining equation to make its level set a manifold everywhere: regularity is a rank condition on $dF$ that dies at self-crossings -- the figure eight's crossing carries two branch tangent lines and no single normal, so the derivative must be computed before any dimension is declared.
 
 </div>
 </details>
@@ -293,8 +293,10 @@ Slot 7: the second fundamental form's determinant is the Gaussian curvature -- i
 <div class="wn-spoiler-body">
 
 **1.** The ambient derivative of $V$ along $U$, with its normal
-component discarded. **2.** $s(U) = -\nabla_U N$; $K$ is its
-determinant. **3.** $\nabla_{\gamma'} \gamma' = 0$: no tangential
+component discarded. **2.** $s(U) = -\nabla_U N$, the shape operator: it records the rate
+the unit normal rotates as one slides along $U$, and $K$ -- the
+determinant of that operator -- multiplies the two principal
+curvatures together. **3.** $\nabla_{\gamma'} \gamma' = 0$: no tangential
 acceleration; great circles. **4.** $K$ is computable from within
 the surface; rolling preserves $K = 0$, so a sphere ($K = 1$) is
 unreachable without stretching. **5.** Rolling is an isometry and

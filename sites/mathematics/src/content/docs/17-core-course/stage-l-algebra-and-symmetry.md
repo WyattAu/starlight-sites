@@ -258,7 +258,7 @@ differences by $f(ra) = 0$. **4.** $\mathbb{Z}/n$, the quotient of $\mathbb{Z}$ 
 multiplicative inverse; composite moduli have nonzero non-units.
 **6.** In $\mathbb{Z}/6$: $2 \times 3 = 6 = 0$, and no multiple of $2$ lands on $1$: not a unit. In $\mathbb{Z}/7$: $2 \times 4 = 8 = 1$: a unit with inverse $4$. **7.** Given an ideal $I$ with a smallest positive member $d$ (well-ordering), division with remainder writes every member as $qd + r$ with $r$ in $I$ and $0 \leq r < d$; minimality forces $r = 0$, so $I = d\mathbb{Z}$. **8.** No: any two rationals are $\mathbb{Z}$-dependent ($p/q$ and $p'/q'$ satisfy $q' p' - q p = 0$ scaled), so no linearly independent generating set exists; divisibility is the obstruction.
 
-The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+The trap is importing field intuition into general rings: "nonzero implies invertible" fails in $\mathbb{Z}/6$, where the class $2$ is a zero-divisor with no inverse -- and an additive subgroup without the absorption law $ra \in I$ is not an ideal, so kernels qualify while bare subgroups do not.
 
 </div>
 </details>

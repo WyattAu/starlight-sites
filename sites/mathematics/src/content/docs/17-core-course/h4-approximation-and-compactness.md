@@ -92,7 +92,7 @@ The trap is assuming the naive reading suffices: the mistake is treating a surfa
    equicontinuous?
 4. (M) Show ${t^k}$ is not equicontinuous by computing at which pair
    the common $\delta$ fails.
-5. (M) Which Stage G theorem does the failure chain consume?
+5. (M) Identify the Stage G theorem that the failure chain consumes.
 6. (H) Prove the family ${\sin(t + k)}$ is equicontinuous.
 7. (M) State Lipschitz's relation to equicontinuity.
 8. (H) Show a uniformly convergent family of continuous functions is
@@ -124,7 +124,7 @@ no common $\delta$ with $\varepsilon < 0.6$ survives. **5.** The
 theorem that uniform limits of continuous functions are continuous.
 **6.** $|\sin(t + k) - \sin(s + k)| \leq |t - s|$ for every $k$ by the mean-value bound $|\cos| \leq 1$: one $\delta = \varepsilon$ serves the whole family. **7.** One Lipschitz constant $L$ gives equicontinuity with $\delta = \varepsilon / L$: the Lipschitz inequality holds identically for every member. **8.** Finitely many members up to the convergence threshold handle $\delta$ individually; the tail members are within $\varepsilon/3$ of the limit, whose own continuity supplies the middle $\delta$.
 
-The trap is assuming the naive reading suffices: The naive shortcut is applying Stone-Weierstrass without checking separation; the mistake is assuming every closed subalgebra suffices.
+The trap is invoking Stone-Weierstrass on a subalgebra that has not been shown to separate points: density fails silently, and in this block the working substitute is compactness -- equicontinuity plus uniform boundedness gives a uniformly convergent subsequence even where no dense subalgebra is in sight.
 
 </div>
 </details>

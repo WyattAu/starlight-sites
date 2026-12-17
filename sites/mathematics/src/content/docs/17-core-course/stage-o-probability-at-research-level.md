@@ -145,7 +145,7 @@ boundedness fail, and the optional stopping conclusion does not
 apply.
 **6.** $\mathbb{E}[c \mid \mathcal{F}_t] = c$ for every $t$ (the conditional expectation of a constant is the constant): adapted and martingale. **7.** Conditional expectation is linear: $\mathbb{E}[aX_t + bY_t \mid \mathcal{F}_s] = a X_s + b Y_s$. **8.** The tower property is Stage I's iterated-projection identity (M2's projection geometry); applying it collapses the nested conditioning to the earliest sigma-algebra, which is exactly the martingale definition for every horizon.
 
-The trap is assuming the naive reading suffices: The naive reading is that probability at the research level is just more counting; the mistake is forgetting that measure theory's rigor is what makes the limit theorems work.
+The trap is applying optional stopping before checking its gate: the doubling strategy's stopping time is unbounded and its stakes grow without bound, so integrability fails -- a martingale stopped at an unlicensed time can carry positive expected gain, which is exactly why the hypothesis sits in the theorem.
 
 </div>
 </details>
@@ -240,7 +240,7 @@ $\sum (B_{t_{j+1}} - B_{t_j})^2$ over refining partitions; it is
 $t$. **5.** For differentiable paths the sum tends to $0$ (each
 increment is $O(h)$, its square $O(h^2)$, the total
 $O(h)$): the nonzero limit is the signature of roughness.
-**6.** Mean zero and variance $t$: normal with variance the elapsed time, by definition. **7.** Independent increments add variances, and variances add like the elapsed time: $B_{t+h} - B_t$ has variance $h$, so the natural magnitude is $\sqrt{h}$. **8.** The increment over $h$ is of size $\sqrt{h}$, so the difference quotient $\Delta B / h$ is of size $1/\sqrt{h}$, which diverges: no derivative survives. The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+**6.** Mean zero and variance $t$: normal with variance the elapsed time, by definition. **7.** Independent increments add variances, and variances add like the elapsed time: $B_{t+h} - B_t$ has variance $h$, so the natural magnitude is $\sqrt{h}$. **8.** The increment over $h$ is of size $\sqrt{h}$, so the difference quotient $\Delta B / h$ is of size $1/\sqrt{h}$, which diverges: no derivative survives. The trap is differentiating a Brownian path: the increments scale like $\sqrt{h}$, so the difference quotient blows up like $1/\sqrt{h}$ -- Brownian motion is continuous everywhere and differentiable nowhere, and any computation that treats $\mathrm{d}B_t$ as a small ordinary number inherits exactly that divergence.
 
 </div>
 </details>

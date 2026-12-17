@@ -208,7 +208,7 @@ needed.
 **1.** The unique linear $L$ with $\|f(a+h) - f(a) - Lh\| = o(\|h\|)$. The tempting shortcut is reading charts as global coordinates; the error is assuming a single atlas member covers the manifold, which fails the moment the topology demands nontrivial transitions. **2.** Yes, when the derivative exists: the entries are the partials (Proposition 1.1). **3.** No: the Caution's counterexample has every directional derivative and no derivative. **4.** $h(a)\, g'(a) + g(a)\, h'(a)$ (Proposition 1.2): the product rule
 lives in the algebra's derivation, independent of coordinates. **5.** Polynomials and rational functions on their domains (Corollary 1.3).
 
-The trap is assuming the naive reading suffices. The fallacy is reading the result as a fact about the system rather than a fact about the model's domain: the naive answer dies at the boundary.
+The trap is promoting the partial derivatives to a derivative: existence of every partial -- even of every directional derivative -- does not force the linear-approximation limit, and the Caution's $x^2 y/(x^4 + y^2)$ dies along the parabolic path $(t, t^2)$.
 
 </div>
 </details>
@@ -306,7 +306,7 @@ Slot 5: balls form a countable base for $\mathbb{R}^n$ -- intersect with the cha
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Hausdorff; second countable; locally Euclidean of dimension $n$. **2.** A base is opens whose unions give all opens; second countable means a countable base. **3.** It is not Hausdorff: the two origins cannot be separated -- every pair of neighbourhoods intersects. **4.** Yes, with the restricted charts (Proposition 2.2) -- intersections of chart images stay chart domains. **5.** Balls with rational centres and rational radii (Proposition 2.1). The trap is assuming the naive reading suffices: the mistake is treating the formula as a substitute for understanding why it applies here.
+**1.** Hausdorff; second countable; locally Euclidean of dimension $n$. **2.** A base is opens whose unions give all opens; second countable means a countable base. **3.** It is not Hausdorff: the two origins cannot be separated -- every pair of neighbourhoods intersects. **4.** Yes, with the restricted charts (Proposition 2.2) -- intersections of chart images stay chart domains. **5.** Balls with rational centres and rational radii (Proposition 2.1). The trap is verifying the manifold axioms selectively: the line with two origins passes locally Euclidean and second countable yet still fails Hausdorff, so a manifold claim stands only after ALL THREE axioms are checked -- pictures cannot certify the separation axiom.
 
 </div>
 </details>
@@ -743,7 +743,7 @@ Slot 5: a diffeomorphism transfers dimension both ways -- $n \neq m$ spaces cann
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Some chart at $p$ carries inside a chart at $f(p)$ with a smooth chart representation. **2.** Two lines: factor $f$ as $\psi^{-1}$ after representation after $\varphi$ on the chart domain (Proposition 5.1). **3.** Continuity lets domains shrink; transitions are smooth; the chain rule finishes (Proposition 5.2). **4.** A smooth bijection with smooth inverse. **5.** The chain rule gives $BA = I_n$ and $AB = I_m$; rank–nullity forces $n = m$ (Theorem 5.4).
+**1.** Some chart at $p$ carries inside a chart at $f(p)$ with a smooth chart representation. **2.** Two lines: factor $f$ as $\psi^{-1}$ after representation after $\varphi$ on the chart domain (Proposition 5.1). **3.** Continuity lets domains shrink; transitions are smooth; the chain rule finishes (Proposition 5.2). **4.** A bijection $f$ with both $f$ and $f^{-1}$ smooth: smoothness one way is cheap, since $t \mapsto t^3$ shows a smooth bijection whose inverse fails at the origin, so the working test is invertibility of the differential. **5.** The chain rule gives $BA = I_n$ and $AB = I_m$; rank–nullity forces $n = m$ (Theorem 5.4).
 
 The trap is calling a smooth bijection a diffeomorphism: the INVERSE must be smooth too -- $t \mapsto t^3$ on $\mathbb{R}$ is a smooth bijection whose inverse fails smoothness at the origin.
 

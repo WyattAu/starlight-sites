@@ -206,7 +206,7 @@ Slot 5: the manufactured number avoids every rational on the list -- digits in $
 
 **8.** $\omega = \sqrt{\det(g_{ij})} \, dx^1 \wedge dx^2$: the square root of the metric determinant is the Jacobian factor that makes the integral coordinate-independent.
 
-The trap is diagonalising against the rationals directly: Cantor's construction needs the LIST to enumerate candidates whose decimal expansions are unique -- diagonalise against the reals, not the fractions.
+The trap is writing $dx^1 \wedge \cdots \wedge dx^n$ as "the" volume element before an orientation is fixed: the defining normalisation picks a sign on oriented orthonormal frames, and without that choice $\omega$ and $-\omega$ both qualify -- uniqueness dies exactly as slot 5 shows.
 
 </div>
 </details>

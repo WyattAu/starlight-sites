@@ -201,7 +201,7 @@ lists; neither can be longer than the other, so their lengths agree.
 
 **1.** Associative commutative addition with identity and inverses; $1v = v$; $(\alpha\beta)v = \alpha(\beta v)$; two distributivities. The tempting shortcut is computing a basis and hoping the answer is basis-independent; the mistake is that a statement expressed through components must be re-checked under change of basis before it counts. **2.** A dependent member can be deleted while still spanning, contradicting minimality (Theorem 1.2). **3.** An independent list in a finitely spanned space has length at most the spanning list (Lemma 1.3). **4.** Lemma 1.3 applied in both directions between two bases (Corollary 1.4). **5.** Any independent list extends, using pieces of a spanning list, to a basis (Lemma 1.5).
 
-The trap is assuming the naive reading suffices. The tempting shortcut skips the structural step: the trap is treating the formula as a substitute for understanding why it applies here.
+The trap is assuming any two spanning lists automatically share a length: that equality is a theorem (Lemma 1.3 applied in both directions), and a solver who skips the dependency argument has dimension defined only for the basis they happened to pick.
 
 </div>
 </details>
@@ -321,9 +321,9 @@ Slot 3: precompose functionals with $T$ -- the map on duals runs the original ma
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Functionals $e^j$ with $e^j(e_i) = \delta_{ij}$: each reads off a single coordinate. **2.** $\operatorname{ev}$ uses no choice of basis; the isomorphism $V \cong V^*$ needs one. **3.** $T^*(\varphi) = \varphi \circ T$. **4.** $T^{**} \circ \operatorname{ev}_V = \operatorname{ev}_W \circ T$: the square commutes. **5.** $-1$: the third coordinate of $v$ survives the evaluation, with its sign.
+**1.** Functionals $e^j$ with $e^j(e_i) = \delta_{ij}$: each reads off a single coordinate. **2.** $\operatorname{ev}$ uses no choice of basis; the isomorphism $V \cong V^*$ needs one. **3.** $T^*(\varphi) = \varphi \circ T$: a functional on $W$ is pulled back to one on $V$ by precomposition, so $T^*$ runs arrows the opposite way. **4.** $T^{**} \circ \operatorname{ev}_V = \operatorname{ev}_W \circ T$: the square commutes. **5.** $-1$: the third coordinate of $v$ survives the evaluation, with its sign.
 
-The trap is applying the theorem without verifying its hypotheses: each condition is load-bearing -- dropping any one invalidates the conclusion.
+The trap is declaring $V \cong V^*$ canonical the way $V \cong V^{**}$ is: the first demands a chosen basis, and the error propagates when the dual map is composed on the wrong side instead of precomposing $\varphi$ with $T$.
 
 </div>
 </details>
@@ -869,7 +869,7 @@ Slot 6: the top wedge of an $n$-dimensional space is one-dimensional -- the wedg
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** The coset in $F/R$ of a tuple's symbol. **2.** Expand $(v+w) \wedge (v+w) = 0$ (Theorem 5.1). **3.** Substitute the dependence; every resulting term repeats a factor (Corollary 5.2). **4.** Alternating $k$-linear maps factor uniquely through the wedge (Theorem 5.3). **5.** $\binom{n}{k}$; and $\bigwedge^k V = 0$ (Theorem 5.4). **6.** $v_1 \wedge \cdots \wedge v_n = \det(B)\, e_1 \wedge \cdots \wedge e_n$ (Corollary 5.5).
+**1.** A pure wedge is the coset in $F/R$ of a tuple's symbol $v_1 \otimes \cdots \otimes v_k$: a single generator of the quotient, never a sum, and every element of $\bigwedge^k V$ is a combination of these. **2.** Expand $(v+w) \wedge (v+w) = 0$ (Theorem 5.1): the repeated factors $v \wedge v$ and $w \wedge w$ die, and bilinearity leaves $v \wedge w + w \wedge v = 0$. **3.** Substitute the dependence; every resulting term repeats a factor (Corollary 5.2). **4.** Alternating $k$-linear maps factor uniquely through the wedge (Theorem 5.3). **5.** $\binom{n}{k}$ -- the only surviving basis wedges have strictly increasing indices -- and $\bigwedge^k V = 0$ once $k > n$, since some index must repeat (Theorem 5.4). **6.** $v_1 \wedge \cdots \wedge v_n = \det(B)\, e_1 \wedge \cdots \wedge e_n$ (Corollary 5.5).
 
 The trap is commuting wedge factors: $v \wedge w = -w \wedge v$ is the DEFINING relation -- the exterior algebra is the free algebra modulo exactly that antisymmetry.
 

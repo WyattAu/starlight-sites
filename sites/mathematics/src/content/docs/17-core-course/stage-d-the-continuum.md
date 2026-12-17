@@ -299,11 +299,18 @@ Slot 5: Stage C's least-upper-bound theorem for rationals RETIRES -- the cuts pr
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** Nonempty, proper, downward closed, no greatest element.
+**1.** Nonempty, proper (never all of $\mathbb{Q}$), downward
+closed, and with no greatest element: the four conditions that keep
+a cut boundary-free, so each real has a unique cut and no cut
+degenerates into a rational with a tail.
 **2.** The cut ${r : r < q}$; every rational law holds in its cut, so the embedding is faithful.
-**3.** Every nonempty bounded-above set of cuts has a least upper bound; the supremum is the union of the set.
+**3.** Any nonempty family of cuts that is bounded above has a
+supremum -- and the proof CONSTRUCTS it as the union cut rather
+than assuming one exists.
 **4.** Dedekind's definition made "least upper bound" mean "the union of the cuts", and unions of downward-closed proper sets are themselves cuts.
-**5.** The crisis theorem: the diagonal now has a real measure.
+**5.** The crisis theorem: the diagonal now has a real measure --
+Stage C's unmeasurable diagonal becomes the $\sqrt{2}$-diagonal,
+measurable the moment the reals exist.
 **6.** $1.4 \times 1.4 = 1.96 < 2$, so $1.4 \in \alpha$; $1.5 \times 1.5 = 2.25 > 2$, so $1.5 \notin \alpha$.
 **7.** The union is $\{r \in \mathbb{Q} : r < 1/2\}$ (every member of a $q^*$ with $q < 1/2$ is itself below $1/2$, and every $r < 1/2$ lies in some $q^*$ by density): the cut $(1/2)^*$, the real we call one half.
 **8.** The union contains every member of the set by construction: $\sigma \supseteq \alpha$ for each $\alpha \in T$ is exactly what union means, so being an upper bound is not an extra fact to verify but the definition read aloud.
@@ -428,8 +435,14 @@ Slot 5: two decimals name one real exactly when one ends in trailing 9s -- the r
 
 **1.** The least upper bound of the finite partial sums, which exists by completeness.
 **2.** They are nondecreasing and bounded above by $\lfloor x \rfloor + 1$.
-**3.** The pigeonhole principle on the division remainders.
-**4.** It is the least upper bound of $1 - 10^{-k}$, which is $1$.
+**3.** The pigeonhole principle on the division remainders: long
+division by $n$ has at most $n - 1$ nonzero remainders, so some
+remainder recurs within $n$ steps and the digit cycle repeats
+forever.
+**4.** It is the least upper bound of the partial sums $1 -
+10^{-k}$: no smaller number bounds them, since each leaves a
+$10^{-k}$ gap that a later partial sum closes, so the supremum is
+exactly $1$.
 **5.** Only when one expansion ends in all $9$s and the other is its terminating twin; the diagonal argument of Section 4 must therefore avoid $9$s.
 **6.** $0.9$, $0.99$, $0.999$, at distances $10^{-1}$, $10^{-2}$, $10^{-3}$ from $1$: shrinking with no floor, which is the Archimedean squeeze.
 **7.** It illustrates the theorem: $1/3$ is rational and its expansion repeats with period $1$ (the remainders of $10^k$ upon division by $3$ are all $1$).
@@ -555,7 +568,9 @@ Slot 4: if the irrationals were countable, their union with the countable ration
 <div class="wn-spoiler-body">
 
 **1.** Countable: in bijection with some $[n]$ or with $\mathbb{N}$; uncountable: not.
-**2.** Schröder-Bernstein.
+**2.** Schröder-Bernstein: two mutual injections splice into a
+bijection, which is how equal-size claims get proved without
+exhibiting the bijection by hand.
 **3.** To dodge the dual-decimal expansion trap: a digit change outside ${0, 9}$ forces a genuinely different number.
 **4.** No: if the irrationals in $[0, 1]$ were countable, their union with the countable rationals would count $[0, 1]$, contradicting Cantor.
 **5.** Equal in size: $\mathbb{Q} \cong \mathbb{N}$ by the injection-and-Schröder-Bernstein argument.
@@ -656,7 +671,9 @@ Slot 3: a limit position has no immediate predecessor -- transfinite induction h
 **1.** Well-ordered: every nonempty subset has a least member; ordinal: the order type of a well-ordering.
 **2.** Base at the least member; at each $w$, truth on all smaller members gives truth at $w$; conclude truth everywhere.
 **3.** A position with no immediate predecessor; the "all smaller members" hypothesis covers it without a predecessor.
-**4.** The recursion principle; paid.
+**4.** The recursion principle -- "debt paid": transfinite
+recursion generalises the ordinary recursion whose promissory note
+Stage B's definitions borrowed, and this section discharges it.
 **5.** Both are least-counterexample arguments; the counterexample set is well-ordered so a least failure exists and contradicts the step hypothesis.
 **6.** Take $\mathbb{N}$ in its usual order and append one new point after all of them: every subset still has a least member, but the order type is past $\omega$ (the world calls it $\omega + 1$).
 **7.** The appended point: its smaller members are all the counting numbers, and it has no immediate predecessor, since no counting number is last.
@@ -795,7 +812,10 @@ Slot 3: the climb appends choice-selected strict upper bounds -- Hartogs' lemma 
 <div class="wn-spoiler-body">
 
 **1.** Every family of nonempty sets admits a choice function; equivalents: Zorn's lemma and the well-ordering principle.
-**2.** A subfamily whose members are pairwise comparable.
+**2.** A subfamily whose members are pairwise comparable: for any
+two members $x, y$ of the chain, $x \leq y$ or $y \leq x$ holds --
+exactly the condition Zorn's hypothesis demands of the chain it
+climbs.
 **3.** The climb uses choice-selected strict upper bounds at every ordinal position; the climb is stopped by the set-size barrier (it outruns the set).
 **4.** Any nonempty subset of the union lies within one member of the chain, which is well-ordered, so it has a least member.
 **5.** Spend: the basis theorem (Stage F), maximal ideals (Stage L), Tychonoff (Stage H). Cost: Banach-Tarski.

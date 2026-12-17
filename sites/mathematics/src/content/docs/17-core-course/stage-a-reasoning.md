@@ -209,7 +209,7 @@ definition, previously proved statement, rule-licensed consequence.
 **8.** Disprove: row (F, T) has $P \to Q$ true and $Q \to P$ false;
 the converse does not follow.
 
-The trap is assuming the naive reading suffices: The naive reading is that all reasoning is the same; the mistake is treating a definition's consequences as equivalent to its construction.
+The trap is affirming the converse: $P \to Q$ true together with $Q$ true says nothing about $P$, and row (F, T) is the exact counterexample that kills $(P \to Q) \to (Q \to P)$ -- validity demands every row of the table, never one satisfying assignment.
 
 </div>
 </details>
@@ -370,11 +370,14 @@ Slot 8: unrestricted comprehension builds $S = \{x : x \notin x\}$ -- Russell's 
 **1.** $S = T :\Longleftrightarrow \forall x\ (x \in S
 \leftrightarrow x \in T)$. **2.** Let $x \in S \cap T$; the $\land$
 rule gives $x \in S$; so $S \cap T \subseteq S$. **3.** True:
-$\mathcal{P}(\varnothing) = {\varnothing}$. **4.** $\supseteq$
+$\mathcal{P}(\varnothing) = {\varnothing}$ -- the empty set is a
+subset of every set vacuously, since no element exists to witness a
+failed membership. **4.** $\supseteq$
 direct; $\subseteq$: $x \in S \cup T$ is $x \in S \lor x \in T$;
 either branch gives $x \in T$. **5.** $\varnothing$, the three
 singletons, the three pairs, the whole set. **6.** ${a, c}$: the
-elements in exactly one of the two sets. **7.** The chase reduces to
+elements lying in exactly one of the two sets -- $a$ is in $S$
+only, $c$ is in $T$ only, and the shared element $b$ cancels. **7.** The chase reduces to
 $\land$ distributing over $\lor$, row-checked in Section 1. **8.**
 Russell's $R$: neither $R \in R$ nor $R \notin R$, violating the
 classical-logic axiom; bounded comprehension is the repair, the move Ernst Zermelo formalised in 1908 when he axiomatised set theory to cage exactly this monster.
@@ -561,14 +564,17 @@ b)$; transitive: $\forall a, b, c\ ((a \,R\, b \land b \,R\, c) \to
 a \,R\, c)$; total adds $\forall a, b\ (a \,R\, b \lor b \,R\, a)$.
 **2.** $(\varnothing, {a})$, $(\varnothing, {b})$,
 $(\varnothing, {a, b})$, $({a}, {a, b})$, $({b}, {a, b})$.
-**3.** Mutual containment is extensionality. **4.** Symmetric:
+**3.** Mutual containment is extensionality: both inclusions yield
+$x \in X \leftrightarrow x \in Y$ for every $x$, which is exactly
+the $\forall\,\leftrightarrow$ form that defines $X = Y$. **4.** Symmetric:
 $\forall a, b\ ((a \sim b) \to (b \sim a))$; transitive:
 $\forall a, b, c\ ((a \sim b \land b \sim c) \to (a \sim c))$.
 **5.** $x \sim y :\Longleftrightarrow$ born in the same month; the
 classes are the twelve birth-month groups. **6.** $w \in [x] \to w
 \sim x$; $x \sim y$ gives $w \sim y$; so $[x] \subseteq [y]$;
-symmetric argument gives the reverse inclusion. **7.** The disjoint
-cover the classes realize. **8.** Every class is nonempty: everyone
+symmetric argument gives the reverse inclusion. **7.** The converse
+rebuilds the set from its classes: the classes form a disjoint cover
+of it, and each element is recovered from exactly one class. **8.** Every class is nonempty: everyone
 lands in some group (the covering half of the correspondence).
 
 The trap is proving antisymmetry by obvious: without extensionality -- two sets equal when they contain the same elements -- subset in both directions means nothing.
@@ -689,9 +695,14 @@ $\forall t \in T\ \exists s \in S\ (f(s) = t)$. **3.** From $g(f(x)) = g(f(x'))$
 and injectivity of $f$ then forces $x = x'$.
 injective. **4.** Surjectivity: existence of the preimage;
 injectivity: its uniqueness. **5.** "$s \in D \leftrightarrow s
-\notin D$" is neither T nor F. **6.** $f(a) := \varnothing$; the
-unhit subset is ${a}$. **7.** $g(f(x)) = g(f(x'))$ gives $f(x) =
-f(x')$, then $x = x'$. **8.** Two functions with the same values on
+\notin D$" is neither T nor F: the biconditional contradicts
+itself, and a sentence holding no truth value violates the
+classical-logic axiom -- that violation IS the contradiction. **6.**
+$f(a) := \varnothing$; then $D = \{s : s \notin f(s)\} = {a}$,
+since $a \notin \varnothing$, and no fibre equals ${a}$. **7.**
+Cancelling $g$ by injectivity on the image turns $g(f(x)) =
+g(f(x'))$ into $f(x) = f(x')$; cancelling $f$ the same way ends at
+$x = x'$ -- each hypothesis is spent exactly once. **8.** Two functions with the same values on
 every input are the same set of pairs.
 
 The trap is hunting the missing subset in the image: it is not missing by accident -- the diagonal construction is a PROOF that no map $\mathcal{P}(S) \to S$ can be surjective.
