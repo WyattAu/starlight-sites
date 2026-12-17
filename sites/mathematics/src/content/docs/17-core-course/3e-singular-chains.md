@@ -151,8 +151,6 @@ Slot 5: Cantor's construction needs the LIST to enumerate candidates whose decim
 
 **8.** $\deg(f \circ g) = \deg(f) \cdot \deg(g)$: the signed preimage counts multiply, as the Jacobian determinants compose.
 
-
-
 The trap is reading the degree as a count of preimages: it is a SIGNED count -- the orientation signs are what make the degree a homotopy invariant.
 
 </div>
@@ -207,8 +205,6 @@ Slot 5: the manufactured number avoids every rational on the list -- digits in $
 **7.** $\int_M \omega$ is the Riemannian volume -- for the flat torus, $\int_{[0,2\pi] \times [0,2\pi]} dx \wedge dy = (2\pi)^2$.
 
 **8.** $\omega = \sqrt{\det(g_{ij})} \, dx^1 \wedge dx^2$: the square root of the metric determinant is the Jacobian factor that makes the integral coordinate-independent.
-
-
 
 The trap is diagonalising against the rationals directly: Cantor's construction needs the LIST to enumerate candidates whose decimal expansions are unique -- diagonalise against the reals, not the fractions.
 

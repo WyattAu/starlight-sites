@@ -479,9 +479,10 @@ construction.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** One 0-cell and one $n$-cell attached by the constant map $S^{n-1} \to
-\mathrm{pt}$, no intermediate cells; with no $(n-1)$-cells the only possible
-nonzero differential has nowhere to land, so all $d_k$ vanish.
+**1.** Two cells total: a lone vertex plus a single $n$-disk whose whole
+boundary crushes onto it; no $(n-1)$-cell exists anywhere in the skeleton
+tower, so the only candidate differential has an empty codomain and every
+$d_k$ vanishes before geometry is consulted.
 
 **2.** The chain groups are $\mathbb{Z}, 0, \mathbb{Z}$ in degrees $0, 1, 2$;
 both differentials are forced zero -- $d_1$ has zero domain, $d_2$ has zero

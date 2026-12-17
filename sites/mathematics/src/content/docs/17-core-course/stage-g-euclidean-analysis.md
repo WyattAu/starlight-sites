@@ -981,7 +981,7 @@ The trap is quoting the fixed-point theorem without checking the self-map condit
 To find the extrema of $f$ restricted to a constraint surface
 $g(\mathbf{x}) = c$, one uses Lagrange multipliers: at a constrained
 extremum, $
-abla f = \lambda 
+abla f = \lambda
 abla g$ for some scalar $\lambda$ (the
 multiplier). The proof uses the implicit function theorem to
 parametrise the constraint surface and the chain rule to express the
@@ -989,7 +989,7 @@ restricted derivative.
 
 The method reduces a constrained problem to an unconstrained system:
 solve $
-abla f = \lambda 
+abla f = \lambda
 abla g$ together with $g(\mathbf{x}) = c$.
 The multiplier $\lambda$ measures the sensitivity of the optimum to
 the constraint's tightness.
@@ -1001,7 +1001,7 @@ the constraint's tightness.
 2. (E) Find the extrema of $f(x, y) = xy$ on the circle
    $x^2 + y^2 = 1$.
 3. (M) Explain why $
-abla f = \lambda 
+abla f = \lambda
 abla g$ at a constrained
    extremum, using the implicit function theorem.
 4. (M) Compute the maximum of $f(x, y) = x + 2y$ on the ellipse
@@ -1034,7 +1034,7 @@ direction.
 <div class="wn-spoiler-body">
 
 **1.** $
-abla f(\mathbf{x}) = \lambda 
+abla f(\mathbf{x}) = \lambda
 abla g(\mathbf{x})$ and
 $g(\mathbf{x}) = c$, for some scalar $\lambda$.
 
@@ -1051,14 +1051,14 @@ locally a graph $y = h(x)$. The restricted function $    ilde{f}(x) =
 f(x, h(x))$ has $    ilde{f}'(x) = f_x + f_y h'(x) = 0$ at an extremum.
 Since $h'(x) = -g_x/g_y$, this gives $f_x/f_y = g_x/g_y$, which is
 $
-abla f = \lambda 
+abla f = \lambda
 abla g$.
 
 **4.** $
 abla f = (1, 2)$, $
 abla g = (x/2, y)$. Setting $
 abla f =
-\lambda 
+\lambda
 abla g$: $1 = \lambda x/2$ and $2 = \lambda y$, so $x =
 2/\lambda$ and $y = 4/\lambda$. Substituting into $x^2/4 + y^2 = 1$:
 $1/\lambda^2 + 4/\lambda^2 = 1$, so $\lambda = \pm\sqrt{5}$. The
@@ -1067,14 +1067,14 @@ maximum is at $(2/\sqrt{5}, 4/\sqrt{5})$ with $f = 2/\sqrt{5} + 8/\sqrt{5}
 
 **5.** By the rank theorem, the constraint surface $g(\mathbf{x}) = c$
 is locally a graph $x_{n} = h(x_1, \ldots, x_{n-1})$ when
-$\partial g/\partial x_n 
+$\partial g/\partial x_n
 eq 0$. The restricted function
 $    ilde{f} = f(x_1, \ldots, x_{n-1}, h(x_1, \ldots, x_{n-1}))$ has
 $\partial    ilde{f}/\partial x_i = \partial f/\partial x_i +
 (\partial f/\partial x_n)(\partial h/\partial x_i)$ for $i < n$. At an
 extremum, all these vanish. Setting $\lambda = -(\partial f/\partial
 x_n)/(\partial g/\partial x_n)$ gives $
-abla f = \lambda 
+abla f = \lambda
 abla g$.
 The implicit function theorem guarantees $h$ exists and is smooth.
 
@@ -1084,8 +1084,8 @@ the shadow price of the constraint.
 
 **7.** With two constraints $g_1 = c_1$ and $g_2 = c_2$, the condition
 becomes $
-abla f = \lambda_1 
-abla g_1 + \lambda_2 
+abla f = \lambda_1
+abla g_1 + \lambda_2
 abla g_2$ with
 two multipliers, provided $
 abla g_1$ and $
@@ -1274,7 +1274,7 @@ $\phi$ is $C^k$.
 **5.** Near $(1, 0)$ on the circle $x^2 + y^2 = 1$:
 $\partial F/\partial y = 2y = 0$ at $(1, 0)$, so the theorem does NOT
 apply with $y$ as the dependent variable. But $\partial F/\partial x =
-2x = 2 
+2x = 2
 eq 0$, so $x$ can be expressed as a function of $y$: $x =
 \sqrt{1 - y^2}$ near $(1, 0)$.
 
