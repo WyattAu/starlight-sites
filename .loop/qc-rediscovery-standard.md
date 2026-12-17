@@ -2683,3 +2683,18 @@ banks, 57/30/13 category split), theory test structure (50 Q / 43 pass,
 hazard perception 44/75, booking mechanics). Depth lint green, links
 green, em-dashes 0. Sites touched: gcse, alevel, ap, sat, civics-tests,
 driving-uk (all autogenerate sidebars -- no config edits needed).
+
+## PHASE 2 COMPLETE: GATE v1.4 -- SIX BLOCKING RULES (2026-12-17)
+
+All residual classes zero: echo 0, bare 0, recall overuse 0 across 268
+ladders. Audit exit condition widened from 3 mandatory layers to 6
+(tags/hint/trap + echo/bare/recall). Physics 29/29, maths 79/79 items.
+
+COSMETIC DEBT LOGGED (not gate failures; rendering-level, from the maths
+agent's post-scan): nested duplicate Answers div (stage-e block 2),
+truncated nudges div (h5 block 2), mismatched nudge slot texts (3e blk 3,
+stage-d blk 3/5/6), run-on "Slot N:" text glued after trap paragraphs
+(stage-d/i/m). Fix in a cosmetic pass.
+
+Spivak: 108/108 (100%) -- stage-g 13 authored (3 ladders), mapping doc
+closed. Book-parity headline complete for Spivak.
