@@ -654,6 +654,13 @@ teaches it explicitly -- a deliberate gap-filling for self-learners.
 | Out-and-back path deformation | ✅ | ✅ | ✅ | ❌ | ❌ |
 | Base point matters, when it doesn't | ✅ | ✅ | ✅ | ❌ | ❌ |
 
+**Parity**: the Hatcher column above reflects Stage N §1's survey coverage;
+Stage 3G (17-core-course/3g-fundamental-group) now covers Hatcher ch 1 at
+book-grade depth -- group axioms with reparametrisation homotopies, homotopy
+invariance with basepoint tracks, the winding number identified with 3E's
+degree, the torus van Kampen computation, the lifting criterion, and the
+universal-cover classification by subgroups.
+
 ### N.2 Homological Algebra
 
 | Topic | Hatcher | Lang | Dummit & Foote | Weibel | Rotman |

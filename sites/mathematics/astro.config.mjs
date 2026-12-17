@@ -89,6 +89,7 @@ export default defineConfig({
             { label: '3D: Stokes', slug: '17-core-course/3d-stokes' },
             { label: '3E: Singular Chains', slug: '17-core-course/3e-singular-chains' },
             { label: '3F: Homology Theorems', slug: '17-core-course/3f-homology-theorems' },
+            { label: '3G: Fundamental Group', slug: '17-core-course/3g-fundamental-group' },
             {
               label: 'J6-J7: Submanifolds and Curvature',
               slug: '17-core-course/j6-j7-geometry',
