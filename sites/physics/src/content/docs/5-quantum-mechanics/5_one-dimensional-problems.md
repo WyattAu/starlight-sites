@@ -5,7 +5,7 @@ title: "One-Dimensional Problems"
 tags:
   - Physics
   - University
-description: "One-dimensional quantum problems: the infinite square well, the harmonic oscillator, the free particle, parity, the virial theorem, the finite square well, the delta potential, and tunnelling. Each solved completely, with the boundary conditions doing the physics. With recall prompts, counterexamples by name and interleaving problems. Tier U."
+description: "One-dimensional quantum problems: the infinite square well, the harmonic oscillator, the free particle, parity, the virial theorem, the finite square"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

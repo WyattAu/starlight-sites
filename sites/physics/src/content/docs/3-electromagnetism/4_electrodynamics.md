@@ -5,7 +5,7 @@ title: "Electrodynamics"
 tags:
   - Physics
   - University
-description: "A changing magnetic field induces an electric field: Comprehensive educational content coverage with definitions, worked examples, and practice problems."
+description: "A changing magnetic field induces an electric field: Comprehensive educational content coverage with definitions, worked examples, and practice"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

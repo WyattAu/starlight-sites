@@ -1,6 +1,6 @@
 ---
 title: "F6: Heat Engines and Carnot's Bound"
-description: "The engine that tamed fire: Carnot's 1824 bound derived before the first law existed, the reversible cycle that no engine can beat, why heat pumps beat resistance heating, and the arithmetic that caps every power plant on Earth."
+description: "The engine that tamed fire: Carnot's 1824 bound derived before the first law existed, the reversible cycle that no engine can beat, why heat pumps"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

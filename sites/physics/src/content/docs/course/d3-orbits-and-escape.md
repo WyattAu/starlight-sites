@@ -1,6 +1,6 @@
 ---
 title: "D3: Orbits: Circles, Ellipses, and Escape"
-description: "One energy and one angular momentum sort every trajectory into four families, the two-burn transfer that moves between circular orbits for the least fuel, and the rocket equation that turns delta-v into a mass budget and forces staging."
+description: "One energy and one angular momentum sort every trajectory into four families, the two-burn transfer that moves between circular orbits for the least"
 date: 2026-11-29T00:00:00+00:00
 tags:
   - physics

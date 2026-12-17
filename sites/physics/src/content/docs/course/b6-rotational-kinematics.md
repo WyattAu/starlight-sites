@@ -1,6 +1,6 @@
 ---
 title: "B6: Rotational Kinematics and Angular Momentum"
-description: "Rotation is not new physics: the same calculus with angle in place of distance - theta, omega, alpha - and angular momentum as the conserved quantity behind the spinning skater and Kepler's equal areas."
+description: "Rotation is not new physics: the same calculus with angle in place of distance - theta, omega, alpha - and angular momentum as the conserved quantity"
 date: 2026-11-28T00:00:00+00:00
 tags:
   - physics

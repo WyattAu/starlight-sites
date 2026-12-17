@@ -1,6 +1,6 @@
 ---
 title: "J4: Spacetime Diagrams and Causality"
-description: "Minkowski's 1908 union of space and time: worldlines and light cones, the elsewhere that no signal can reach, the velocity-addition formula that keeps 0.8c plus 0.8c below c, and the tachyon telephone that shows why faster-than-light breaks before-and-after."
+description: "Minkowski's 1908 union of space and time: worldlines and light cones, the elsewhere that no signal can reach, the velocity-addition formula that"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

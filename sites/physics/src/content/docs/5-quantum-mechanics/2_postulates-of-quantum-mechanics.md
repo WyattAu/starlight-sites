@@ -5,7 +5,7 @@ title: Postulates of Quantum Mechanics
 tags:
   - Physics
   - University
-description: "The five postulates of quantum mechanics: state space, observables as self-adjoint operators, the Born rule and collapse, unitary time evolution, and composite systems as tensor products. Then the measurement problem, the density matrix formalism, and the four interpretations that disagree about what collapse means. With recall prompts, counterexamples by name and interleaving problems. Tier U-A."
+description: "The five postulates of quantum mechanics: state space, observables as self-adjoint operators, the Born rule and collapse, unitary time evolution, and"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

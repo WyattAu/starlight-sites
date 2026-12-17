@@ -1,6 +1,6 @@
 ---
 title: "C2: Work, Energy, and the First Great Conserved Quantity"
-description: "Work as force along displacement, the work-energy theorem as Newton's law integrated over space, potential energy as stored work that depends only on endpoints, and the caloric controversy that turned heat into motion."
+description: "Work as force along displacement, the work-energy theorem as Newton's law integrated over space, potential energy as stored work that depends only on"
 date: 2026-11-29T00:00:00+00:00
 tags:
   - physics

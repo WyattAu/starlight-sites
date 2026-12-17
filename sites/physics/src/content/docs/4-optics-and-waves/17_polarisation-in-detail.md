@@ -5,7 +5,7 @@ title: "Polarisation in Detail"
 tags:
   - Physics
   - University
-description: 'The represents the polarisation state of a monochromatic plane wave: Comprehensive educational content coverage with definitions and practice problems.'
+description: "The represents the polarisation state of a monochromatic plane wave: Comprehensive educational content coverage with definitions and practice"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

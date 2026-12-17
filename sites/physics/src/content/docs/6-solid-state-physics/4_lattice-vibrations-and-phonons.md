@@ -5,7 +5,7 @@ title: Lattice Vibrations and Phonons
 tags:
   - Physics
   - University
-description: 'Consider atoms of mass connected by springs of constant with equilibrium spacing Comprehensive educational content coverage with definitions and practice proble'
+description: "Consider atoms of mass connected by springs of constant with equilibrium spacing Comprehensive educational content coverage with definitions and"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

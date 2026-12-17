@@ -5,7 +5,7 @@ title: "Neutrino Physics"
 tags:
   - Physics
   - University
-description: "Neutrinos are produced and detected in flavour eigenstates But propagate As mass Comprehensive educational content coverage with definitions and practice proble"
+description: "Neutrinos are produced and detected in flavour eigenstates But propagate As mass Comprehensive educational content coverage with definitions and"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

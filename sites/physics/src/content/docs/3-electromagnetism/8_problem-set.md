@@ -5,7 +5,7 @@ title: "Problem Set -- Electromagnetism"
 tags:
   - Physics
   - University
-description: "Starting from Maxwell' s equations in differential form, derive the continuity Equation . Explain why this result Requires the displacement current term."
+description: "Starting from Maxwell' s equations in differential form, derive the continuity Equation ."
 ---
 
 <!-- Breadcrumb Schema for SEO -->

@@ -5,7 +5,7 @@ title: Wave Functions and the Schrodinger Equation
 tags:
   - Physics
   - University
-description: "Wave functions and the Schrodinger equation: the position representation, normalisation as membership of L-squared, the time-dependent equation as the generator of time translation, separation of variables and the eigenvalue problem, probability current and its conservation, unitarity, the infinite square well, expectation values, and time-dependent perturbation theory. With recall prompts, counterexamples by name and interleaving problems. Tier U."
+description: "Wave functions and the Schrodinger equation: the position representation, normalisation as membership of L-squared, the time-dependent equation as"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

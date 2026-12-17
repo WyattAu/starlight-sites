@@ -1,6 +1,6 @@
 ---
 title: "I1: Reflection, Refraction, and Fermat's Principle"
-description: "The law of reflection from Hero of Alexandria, Snell's law from a 1621 manuscript found only in 1703, Fermat's least-time principle that derives both from one sentence, and why the pool looks shallower than it is."
+description: "The law of reflection from Hero of Alexandria, Snell's law from a 1621 manuscript found only in 1703, Fermat's least-time principle that derives both"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

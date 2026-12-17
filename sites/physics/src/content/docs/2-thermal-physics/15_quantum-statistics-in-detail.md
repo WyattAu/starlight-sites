@@ -5,7 +5,7 @@ title: "Quantum Statistics in Detail"
 tags:
   - Physics
   - University
-description: 'Quantum Statistics in Detail: comprehensive educational content notes with precise definitions, worked examples, common pitfalls, and practice problems.'
+description: "Quantum Statistics in Detail: comprehensive educational content notes with precise definitions, worked examples, common pitfalls, and practice"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

@@ -5,7 +5,7 @@ title: Time-Dependent Perturbation Theory
 tags:
   - Physics
   - University
-description: "Time-dependent perturbation theory: first-order transition amplitudes, Fermi's Golden Rule and why the density of final states appears, energy conservation as a long-time limit, selection rules for electric dipole transitions, spontaneous emission and the Einstein coefficients, and when the Golden Rule does not apply. With recall prompts, counterexamples by name and interleaving problems. Tier U-A."
+description: "Time-dependent perturbation theory: first-order transition amplitudes, Fermi's Golden Rule and why the density of final states appears, energy"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

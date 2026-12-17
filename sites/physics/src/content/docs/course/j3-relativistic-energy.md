@@ -1,6 +1,6 @@
 ---
 title: "J3: Relativistic Energy: E Equals mc Squared"
-description: "Einstein's three-page 1905 sequel: the rest energy hiding in every mass, the mass defects that power stars and reactors, the Sun's four million tonnes a second, and why chemistry's energies barely dent the scale."
+description: "Einstein's three-page 1905 sequel: the rest energy hiding in every mass, the mass defects that power stars and reactors, the Sun's four million"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

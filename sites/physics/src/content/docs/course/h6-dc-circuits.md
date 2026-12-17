@@ -1,6 +1,6 @@
 ---
 title: "H6: DC Circuits: Kirchhoff's Laws"
-description: "Ohm's mocked 1827 book, Kirchhoff's network rules published at twenty-one, and the two conservation statements behind every circuit: charge at the junctions, energy around the loops, plus the emf and internal resistance that no battery escapes."
+description: "Ohm's mocked 1827 book, Kirchhoff's network rules published at twenty-one, and the two conservation statements behind every circuit: charge at the"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

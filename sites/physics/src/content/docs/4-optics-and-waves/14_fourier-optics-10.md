@@ -5,7 +5,7 @@ title: "Fourier Optics -- Optics And Waves (14_fourier optics 10)"
 tags:
   - Physics
   - University
-description: "The Fraunhofer diffraction pattern of an aperture with transmittance function illuminated by a plane wave is proportional to the 2D Fourier transform of the"
+description: "The Fraunhofer diffraction pattern of an aperture with transmittance function illuminated by a plane wave is proportional to the 2D Fourier transform"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

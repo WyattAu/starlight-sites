@@ -1,6 +1,6 @@
 ---
 title: "N4: Superconductivity: the Zero-Resistance State"
-description: "Onnes' 1911 surprise in mercury at 4.2 kelvin, the Meissner effect that made levitation physics, BCS's 1957 Cooper pairs riding lattice waves, the 1986 cuprates that broke the 30-kelvin ceiling, and the record now standing at 250 kelvin under crushing pressure."
+description: "Onnes' 1911 surprise in mercury at 4.2 kelvin, the Meissner effect that made levitation physics, BCS's 1957 Cooper pairs riding lattice waves, the"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

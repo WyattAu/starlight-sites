@@ -5,7 +5,7 @@ title: "Fourier Optics -- Optics And Waves (7_fourier optics)"
 tags:
   - Physics
   - University
-description: 'In the Fraunhofer limit, the diffraction pattern is the of the aperture function Comprehensive educational content coverage with definitions and practice problems.'
+description: "In the Fraunhofer limit, the diffraction pattern is the of the aperture function Comprehensive educational content coverage with definitions and"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

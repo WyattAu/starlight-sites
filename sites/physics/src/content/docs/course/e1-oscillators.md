@@ -1,6 +1,6 @@
 ---
 title: "E1: Oscillators: the Harmonic Model and Its Limits"
-description: "Why every potential near a minimum behaves like a spring, the derivation from F = -kx to sinusoidal motion, the pendulum's amplitude-dependent period that Galileo got wrong, and the small-oscillation approximation that built spectroscopy."
+description: "Why every potential near a minimum behaves like a spring, the derivation from F = -kx to sinusoidal motion, the pendulum's amplitude-dependent period"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

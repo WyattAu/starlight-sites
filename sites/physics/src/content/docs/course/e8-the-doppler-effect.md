@@ -1,6 +1,6 @@
 ---
 title: "E8: The Doppler Effect"
-description: "A moving source crams its wavefronts ahead and stretches them behind; a moving observer counts them faster or slower; the asymmetry between the two, Buys Ballot's trumpeters on a train, and the redshift that turned a sound effect into the universe's history."
+description: "A moving source crams its wavefronts ahead and stretches them behind; a moving observer counts them faster or slower; the asymmetry between the two,"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

@@ -1,6 +1,6 @@
 ---
 title: "H4: Maxwell's Displacement Current: the Synthesis"
-description: "The inconsistency in Ampere's law that a charging capacitor exposes, the one term Maxwell added in 1861 to close the equations, and the arithmetic that spits out the speed of light: electricity and magnetism complete, twenty-two years before Hertz."
+description: "The inconsistency in Ampere's law that a charging capacitor exposes, the one term Maxwell added in 1861 to close the equations, and the arithmetic"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

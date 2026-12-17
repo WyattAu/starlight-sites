@@ -1,6 +1,6 @@
 ---
 title: "H5: Light as an Electromagnetic Wave"
-description: "Maxwell's prediction stretched across eighteen orders of magnitude: Herschel's infrared thermometer past the red, Ritter's ultraviolet, Rontgen's hand photograph, Marconi's transatlantic spark - and the polarization that proves the wave is transverse."
+description: "Maxwell's prediction stretched across eighteen orders of magnitude: Herschel's infrared thermometer past the red, Ritter's ultraviolet, Rontgen's"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

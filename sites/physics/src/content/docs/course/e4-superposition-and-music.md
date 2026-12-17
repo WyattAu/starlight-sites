@@ -1,6 +1,6 @@
 ---
 title: "E4: Superposition, Standing Waves, and Music"
-description: "Waves pass through each other and add: beats as the difference frequency, standing waves as two travellers in opposite directions, instruments as resonators with harmonic recipes, and the Pythagorean comma that forced equal temperament."
+description: "Waves pass through each other and add: beats as the difference frequency, standing waves as two travellers in opposite directions, instruments as"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

@@ -1,6 +1,6 @@
 ---
 title: "N2: Semiconductors and the Band Gap"
-description: "Bell Labs' December 1947 point-contact transistor, doping silicon a millionfold with one part in a million, the p-n junction's built-in field, the diode equation, and Nakamura's blue LED that completed every colour and took the 2014 Nobel."
+description: "Bell Labs' December 1947 point-contact transistor, doping silicon a millionfold with one part in a million, the p-n junction's built-in field, the"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

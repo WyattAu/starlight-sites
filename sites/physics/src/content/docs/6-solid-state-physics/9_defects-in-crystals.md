@@ -5,7 +5,7 @@ title: "Defects in Crystals"
 tags:
   - Physics
   - University
-description: '- Missing atom at a lattice site. - Extra atom between lattice sites. - Foreign atom replacing a host atom. - Vacancy-interstitial pair (atom moves to interstitial site).'
+description: "- Missing atom at a lattice site. - Extra atom between lattice sites. - Foreign atom replacing a host atom."
 ---
 
 <!-- Breadcrumb Schema for SEO -->

@@ -1,6 +1,6 @@
 ---
 title: "N3: Magnetism in Matter"
-description: "Curie's 1895 law, Weiss's 1907 domains, the 770-degree temperature where iron forgets, Néel's antiferromagnets, and the zoo from diamagnetism's feeble repulsion to neodymium's record energy product - all of it electron spins wearing different arrangements."
+description: "Curie's 1895 law, Weiss's 1907 domains, the 770-degree temperature where iron forgets, Néel's antiferromagnets, and the zoo from diamagnetism's"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

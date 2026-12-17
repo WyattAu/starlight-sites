@@ -1,6 +1,6 @@
 ---
 title: "M4: Quantum Statistics: Bosons and Fermions"
-description: "Bose's 1924 counting of indistinguishable photons that Einstein extended to atoms, Fermi and Dirac's 1926 statistics, the condensate predicted in 1925 and made in 1995, and the white dwarf standing on the Pauli principle."
+description: "Bose's 1924 counting of indistinguishable photons that Einstein extended to atoms, Fermi and Dirac's 1926 statistics, the condensate predicted in"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

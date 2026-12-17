@@ -1,6 +1,6 @@
 ---
 title: "J1: The Two Postulates and What They Cost"
-description: "The 1905 paper from a patent clerk with no aether and no citations: the relativity principle, the constancy of light speed, the relativity of simultaneity that follows from them, and the Michelson-Morley null that physics spent eighteen years explaining."
+description: "The 1905 paper from a patent clerk with no aether and no citations: the relativity principle, the constancy of light speed, the relativity of"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

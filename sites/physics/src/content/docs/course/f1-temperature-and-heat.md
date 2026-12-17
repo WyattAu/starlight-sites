@@ -1,6 +1,6 @@
 ---
 title: "F1: Temperature, Heat, and the Zeroth Law"
-description: "Why a thermometer can be trusted: the zeroth law that had to be named two centuries late, Fahrenheit's 1724 scale and Celsius's inverted original, heat versus temperature, and the mixing arithmetic that prices every energy transfer."
+description: "Why a thermometer can be trusted: the zeroth law that had to be named two centuries late, Fahrenheit's 1724 scale and Celsius's inverted original,"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

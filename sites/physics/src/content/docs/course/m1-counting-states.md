@@ -1,6 +1,6 @@
 ---
 title: "M1: Counting States: Microstates and Multiplicity"
-description: "Boltzmann's 1877 combinatorics that founded statistical mechanics: microstates versus macrostates, the binomial peak that makes the even split inevitable, fluctuations that scale as root-N, and the fundamental postulate everything rests on."
+description: "Boltzmann's 1877 combinatorics that founded statistical mechanics: microstates versus macrostates, the binomial peak that makes the even split"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

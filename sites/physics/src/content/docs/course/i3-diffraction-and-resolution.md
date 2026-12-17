@@ -1,6 +1,6 @@
 ---
 title: "I3: Diffraction and Resolution Limits"
-description: "Grimaldi's 1665 edge-bending, Fraunhofer's 1821 gratings, Rayleigh's 1.22 lambda over D criterion that caps every telescope and eye, Abbe's lambda over 2 barrier that ruled microscopy for 140 years until the 2014 Nobel broke it."
+description: "Grimaldi's 1665 edge-bending, Fraunhofer's 1821 gratings, Rayleigh's 1."
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

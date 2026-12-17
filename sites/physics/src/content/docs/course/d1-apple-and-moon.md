@@ -1,6 +1,6 @@
 ---
 title: "D1: The Falling Apple and the Orbiting Moon, One Law"
-description: "Newton's moon test: the Moon falls 1.4 millimetres every second, the same fall as an apple scaled by the square of the distance, and the cannon thought experiment that turns falling into orbiting without changing the law."
+description: "Newton's moon test: the Moon falls 1.4 millimetres every second, the same fall as an apple scaled by the square of the distance, and the cannon"
 date: 2026-11-29T00:00:00+00:00
 tags:
   - physics

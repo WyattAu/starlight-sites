@@ -5,7 +5,7 @@ title: "Nonlinear Optics"
 tags:
   - Physics
   - University
-description: 'When the electric field is strong (e.g., laser), the polarisation develops nonli Comprehensive educational content coverage with definitions and practice proble'
+description: "When the electric field is strong (e.g., laser), the polarisation develops nonli Comprehensive educational content coverage with definitions and"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

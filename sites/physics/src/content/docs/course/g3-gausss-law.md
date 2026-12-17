@@ -1,6 +1,6 @@
 ---
 title: "G3: Gauss's Law: the Counting Tool"
-description: "Flux as the number of field lines through a surface, the law that makes total flux depend only on enclosed charge, and the symmetry tricks that compute the field of spheres, wires, and sheets in one line - plus why a car survives lightning."
+description: "Flux as the number of field lines through a surface, the law that makes total flux depend only on enclosed charge, and the symmetry tricks that"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

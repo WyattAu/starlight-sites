@@ -1,0 +1,6 @@
+[Unit]
+Description=Run crawlkit flagship audit (physics + mathematics)
+
+[Service]
+Type=oneshot
+ExecStart=%h/dev/src/github.com/WyattAu/starlight-sites/scripts/crawlkit-flagship-audit.sh

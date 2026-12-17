@@ -5,7 +5,7 @@ title: "Electromagnetic Waves -- Optics And Waves"
 tags:
   - Physics
   - University
-description: "From Maxwell' s equations, the following properties hold for plane EM waves: Comprehensive educational content coverage with definitions and practice problems."
+description: "From Maxwell' s equations, the following properties hold for plane EM waves: Comprehensive educational content coverage with definitions and practice"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

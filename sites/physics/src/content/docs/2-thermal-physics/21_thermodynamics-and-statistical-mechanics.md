@@ -1,7 +1,7 @@
 ---
 
 title: Thermodynamics and Statistical Mechanics
-description: "Thermodynamics and statistical mechanics: the four laws, thermodynamic potentials and the Legendre transform that interrelates them, Maxwell relations and their thermodynamic meaning, phase transitions and the Ehrenfest classification, Boltzmann distribution, partition functions, the Ising model and the thermodynamic limit, fluctuation-dissipation, blackbody radiation, kinetic theory, and nonequilibrium thermodynamics. With recall prompts, counterexamples by name, worked examples and interleaving problems. Tier U-A."
+description: "Thermodynamics and statistical mechanics: the four laws, thermodynamic potentials and the Legendre transform that interrelates them, Maxwell"
 date: 2026-04-24T00:00:00.000Z
 tags:
   - Physics

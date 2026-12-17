@@ -5,7 +5,7 @@ title: "Newtonian Mechanics Review"
 tags:
   - Physics
   - University
-description: "1. A body remains at rest or in uniform motion unless acted upon by a net force. 2. where . 3. For every action, there is an equal and opposite reaction."
+description: "1. A body remains at rest or in uniform motion unless acted upon by a net force. 2. where . 3."
 ---
 sources:
 - text: "Halliday, D., Resnick, R., & Walker, J. (2013). Fundamentals of Physics (10th ed.). Wiley."

@@ -5,7 +5,7 @@ title: "Diffraction -- Solid State Physics"
 tags:
   - Physics
   - University
-description: "X-ray diffraction from crystal planes produces constructive interference when: Comprehensive educational content coverage with definitions and practice problems"
+description: "X-ray diffraction from crystal planes produces constructive interference when: Comprehensive educational content coverage with definitions and"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

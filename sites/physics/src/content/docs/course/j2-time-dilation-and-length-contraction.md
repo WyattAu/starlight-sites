@@ -1,6 +1,6 @@
 ---
 title: "J2: Time Dilation and Length Contraction"
-description: "The muon that should have decayed 15 kilometres up and arrived anyway, Rossi and Hall's 1941 confirmation, Hafele-Keating's airliner clocks, GPS's 38 microseconds a day, the twin paradox resolved by asymmetry, and why length contraction is measured, not seen."
+description: "The muon that should have decayed 15 kilometres up and arrived anyway, Rossi and Hall's 1941 confirmation, Hafele-Keating's airliner clocks, GPS's 38"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

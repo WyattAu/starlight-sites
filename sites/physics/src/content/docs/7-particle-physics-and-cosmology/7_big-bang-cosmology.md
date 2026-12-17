@@ -5,7 +5,7 @@ title: "Big Bang Cosmology"
 tags:
   - Physics
   - University
-description: "The dynamics of a homogeneous, isotropic universe are described by the : Comprehensive educational content coverage with definitions and practice problems."
+description: "The dynamics of a homogeneous, isotropic universe are described by the : Comprehensive educational content coverage with definitions and practice"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

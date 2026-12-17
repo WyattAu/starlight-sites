@@ -1,6 +1,6 @@
 ---
 title: "B7: Rotational Dynamics, Moment of Inertia, and Rolling"
-description: "Why mass alone cannot predict rotation: the moment of inertia as the mass distribution's biography, the parallel-axis theorem, and the rolling constraint that makes a hoop, a disc, and a sphere race in a fixed order."
+description: "Why mass alone cannot predict rotation: the moment of inertia as the mass distribution's biography, the parallel-axis theorem, and the rolling"
 date: 2026-11-28T00:00:00+00:00
 tags:
   - physics

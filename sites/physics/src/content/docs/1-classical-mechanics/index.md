@@ -8,7 +8,7 @@ title: "Classical Mechanics"
 tags:
   - Physics
   - University
-description: "University-level classical mechanics: Newtonian mechanics, Lagrangian and Hamiltonian formulations, Noether's theorem, rigid body dynamics, and nonlinear dynamics - with every derivation shown."
+description: "University-level classical mechanics: Newtonian mechanics, Lagrangian and Hamiltonian formulations, Noether's theorem, rigid body dynamics, and"
 ---
 sources:
 - text: Halliday, Resnick, Walker - Fundamentals of Physics

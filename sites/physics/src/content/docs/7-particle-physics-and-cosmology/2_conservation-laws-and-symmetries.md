@@ -5,7 +5,7 @@ title: Conservation Laws and Symmetries
 tags:
   - Physics
   - University
-description: "The following are conserved in all known interactions: Comprehensive educational content coverage with definitions, worked examples, and practice problems."
+description: "The following are conserved in all known interactions: Comprehensive educational content coverage with definitions, worked examples, and practice"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

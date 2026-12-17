@@ -1,6 +1,6 @@
 ---
 title: "A2: Units, Dimensions, and Dimensional Analysis"
-description: "Units as a type system for physics: base dimensions, the homogeneity checksum, how dimensional analysis derives the form of laws before any experiment, and the Buckingham pi theorem - plus the Mars orbiter that died of a unit error."
+description: "Units as a type system for physics: base dimensions, the homogeneity checksum, how dimensional analysis derives the form of laws before any"
 date: 2026-11-28T00:00:00+00:00
 tags:
   - physics

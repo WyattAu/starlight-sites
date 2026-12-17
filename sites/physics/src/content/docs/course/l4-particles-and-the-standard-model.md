@@ -1,6 +1,6 @@
 ---
 title: "L4: Particles and the Standard Model's Inventory"
-description: "The particle zoo that Gell-Mann's eightfold way tamed, quarks proposed in 1964 and seen inside protons at SLAC, the W and Z in 1983, the Higgs field confirmed in 2012, and the surprising ledger that your mass is mostly gluon energy."
+description: "The particle zoo that Gell-Mann's eightfold way tamed, quarks proposed in 1964 and seen inside protons at SLAC, the W and Z in 1983, the Higgs field"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

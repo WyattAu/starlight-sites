@@ -1,6 +1,6 @@
 ---
 title: "L1: The Hydrogen Atom: Spectra and Quantisation"
-description: "Balmer's 1885 numerology from four visible lines, Rydberg's constant, Bohr's 1913 trilogy with its quantized orbits, the spectrum that reads stars and quasars, and the Lamb shift that demanded quantum electrodynamics."
+description: "Balmer's 1885 numerology from four visible lines, Rydberg's constant, Bohr's 1913 trilogy with its quantized orbits, the spectrum that reads stars"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

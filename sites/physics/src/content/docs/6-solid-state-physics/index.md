@@ -8,7 +8,7 @@ title: "Solid State Physics"
 tags:
   - Physics
   - University
-description: "1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. Comprehensive educational content coverage with definitions, worked examples, and practice problems."
+description: "1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. Comprehensive educational content coverage with definitions, worked examples, and practice"
 ---
 sources:
 - text: Halliday, Resnick, Walker - Fundamentals of Physics

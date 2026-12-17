@@ -1,6 +1,6 @@
 ---
 title: "C1: Momentum and Its Conservation, from Collisions"
-description: "Why a collision can be solved without knowing the forces: momentum as a vector, the impulse-momentum theorem behind airbags and crumple zones, and the third-law pairing that makes the total momentum of an isolated system fixed."
+description: "Why a collision can be solved without knowing the forces: momentum as a vector, the impulse-momentum theorem behind airbags and crumple zones, and"
 date: 2026-11-29T00:00:00+00:00
 tags:
   - physics

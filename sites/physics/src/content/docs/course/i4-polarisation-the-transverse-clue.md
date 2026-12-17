@@ -1,6 +1,6 @@
 ---
 title: "I4: Polarisation: the Transverse Clue"
-description: "Huygens' calcite mystery that defeated longitudinal waves for 130 years, Malus's 1808 sunset discovery through a Paris window, Brewster's fully-polarized glare angle, the three-filter puzzle that revives light by inserting glass, and the sky's hidden compass."
+description: "Huygens' calcite mystery that defeated longitudinal waves for 130 years, Malus's 1808 sunset discovery through a Paris window, Brewster's"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

@@ -1,6 +1,6 @@
 ---
 title: "E2: Damping and Forcing: Resonance"
-description: "Why damping sets both the decay and the peak, the Q factor as the resonator's biography, the driven-oscillator response with its width and height, and the honest physics behind Tacoma Narrows and the Millennium Bridge."
+description: "Why damping sets both the decay and the peak, the Q factor as the resonator's biography, the driven-oscillator response with its width and height,"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

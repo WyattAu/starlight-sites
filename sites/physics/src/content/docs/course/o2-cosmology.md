@@ -1,6 +1,6 @@
 ---
 title: "O2: Cosmology: the Expanding Universe"
-description: "Slipher's redshifts, Hubble's 1929 velocity-distance relation, Lemaitre's expanding solution, Hoyle's mocking name that stuck, the 1965 microwave background found under pigeon droppings, and the 1998 discovery that the expansion is accelerating."
+description: "Slipher's redshifts, Hubble's 1929 velocity-distance relation, Lemaitre's expanding solution, Hoyle's mocking name that stuck, the 1965 microwave"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

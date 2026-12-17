@@ -1,6 +1,6 @@
 ---
 title: "K4: The Schrodinger Equation and Probability Amplitudes"
-description: "Debye's after-colloquium remark, Schroedinger's Alpine Christmas and four papers in 1926, the wave equation whose amplitudes are probabilities, the particle in a box that quantizes by boundary conditions, and Born's rule for what the wavefunction means."
+description: "Debye's after-colloquium remark, Schroedinger's Alpine Christmas and four papers in 1926, the wave equation whose amplitudes are probabilities, the"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

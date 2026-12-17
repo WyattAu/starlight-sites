@@ -1,6 +1,6 @@
 ---
 title: "I5: Lenses, Mirrors, and Image Formation"
-description: "Alhazen's 1021 intromission theory and the camera obscura, Newton's 1668 reflecting telescope fleeing chromatic aberration, the thin-lens equation and its sign conventions, the eye's accommodation, and the Hubble mirror's 1.3-millimetre error."
+description: "Alhazen's 1021 intromission theory and the camera obscura, Newton's 1668 reflecting telescope fleeing chromatic aberration, the thin-lens equation"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

@@ -1,6 +1,6 @@
 ---
 title: "O3: Quantum Field Theory: Fields as the Substance"
-description: "From Dirac's 1928 positron prediction to the twelve-digit agreement of the electron's g-factor: fields as the universe's substance, particles as their quanta, virtual particles and vacuum fluctuations, and the Casimir effect that squeezes plates with empty space."
+description: "From Dirac's 1928 positron prediction to the twelve-digit agreement of the electron's g-factor: fields as the universe's substance, particles as"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

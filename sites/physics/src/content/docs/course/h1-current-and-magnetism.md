@@ -1,6 +1,6 @@
 ---
 title: "H1: Current and the Magnetic Interaction"
-description: "Oersted's 1820 lecture accident that joined electricity to magnetism, the compass needle that everyone had been stepping over: current as slow drift with fast signal, the perpendicular force on moving charges, and why parallel wires whisper."
+description: "Oersted's 1820 lecture accident that joined electricity to magnetism, the compass needle that everyone had been stepping over: current as slow drift"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

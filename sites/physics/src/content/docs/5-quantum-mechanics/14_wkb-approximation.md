@@ -5,7 +5,7 @@ title: "WKB Approximation"
 tags:
   - Physics
   - University
-description: "The WKB (Wentzel--Kramers--Brillouin) method provides approximate solutions to the one-dimensional Schrodinger equation when the potential varies slowly"
+description: "The WKB (Wentzel--Kramers--Brillouin) method provides approximate solutions to the one-dimensional Schrodinger equation when the potential varies"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

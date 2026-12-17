@@ -1,6 +1,6 @@
 ---
 title: "E3: Waves: the Travelling Disturbance"
-description: "A wave moves the pattern, not the medium: speed as elasticity over inertia, Newton's 16 percent sound-speed error and Laplace's adiabatic fix, why deep-water waves are dispersive, and what a surfer actually rides."
+description: "A wave moves the pattern, not the medium: speed as elasticity over inertia, Newton's 16 percent sound-speed error and Laplace's adiabatic fix, why"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

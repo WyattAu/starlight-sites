@@ -1,6 +1,6 @@
 ---
 title: "E7: Fluids in Motion: Bernoulli and Flow"
-description: "Mass conservation forces the speed and energy conservation prices it: continuity, Bernoulli derived from a fluid slug, Torricelli's efflux, the Venturi, Prandtl's boundary layer, and the equal-transit-time airfoil myth finally buried."
+description: "Mass conservation forces the speed and energy conservation prices it: continuity, Bernoulli derived from a fluid slug, Torricelli's efflux, the"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

@@ -1,6 +1,6 @@
 ---
 title: "The Course: Physics From Measurement to the Frontier"
-description: "A 78-chapter guided physics course in 15 dependency stages: measurement, mechanics, energy, orbits, waves, thermodynamics, electromagnetism, optics, relativity, quantum theory, nuclei, statistical mechanics, condensed matter, and the research frontier."
+description: "A 78-chapter guided physics course in 15 dependency stages: measurement, mechanics, energy, orbits, waves, thermodynamics, electromagnetism, optics,"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

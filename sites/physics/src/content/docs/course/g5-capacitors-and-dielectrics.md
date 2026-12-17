@@ -1,6 +1,6 @@
 ---
 title: "G5: Capacitors and Dielectrics"
-description: "The Leyden jar's terrible experiment tamed into a component: capacitance as geometry, the energy stored in the field itself, Faraday's dielectrics raising the constant, and the camera flash, DRAM bit, and touchscreen that live on C = Q/V."
+description: "The Leyden jar's terrible experiment tamed into a component: capacitance as geometry, the energy stored in the field itself, Faraday's dielectrics"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

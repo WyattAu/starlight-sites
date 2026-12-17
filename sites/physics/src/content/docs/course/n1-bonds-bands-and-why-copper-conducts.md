@@ -1,6 +1,6 @@
 ---
 title: "N1: Bonds, Bands, and Why Copper Conducts"
-description: "Drude's 1900 classical electron gas and its instructive failures, Bloch's 1928 waves in periodic lattices, the bands that split from atomic levels as atoms crowd together, and the filled-versus-partial distinction that makes copper a metal and diamond a rock."
+description: "Drude's 1900 classical electron gas and its instructive failures, Bloch's 1928 waves in periodic lattices, the bands that split from atomic levels as"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

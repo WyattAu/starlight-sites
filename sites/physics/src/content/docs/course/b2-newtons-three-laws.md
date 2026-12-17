@@ -1,6 +1,6 @@
 ---
 title: "B2: Newton's Three Laws, Constructed from Experiments"
-description: "The three laws as three distinct experimental claims: the first defines inertial frames, the second calibrates force against acceleration, the third enforces interaction bookkeeping - each with the experiments that built it and the failure each would suffer alone."
+description: "The three laws as three distinct experimental claims: the first defines inertial frames, the second calibrates force against acceleration, the third"
 date: 2026-11-28T00:00:00+00:00
 tags:
   - physics

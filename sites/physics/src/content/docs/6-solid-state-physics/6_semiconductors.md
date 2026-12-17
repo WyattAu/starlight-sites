@@ -5,7 +5,7 @@ title: "Semiconductors"
 tags:
   - Physics
   - University
-description: 'At The valence band is completely filled and the conduction band is completely e Comprehensive educational content coverage with definitions and practice proble'
+description: "At The valence band is completely filled and the conduction band is completely e Comprehensive educational content coverage with definitions and"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

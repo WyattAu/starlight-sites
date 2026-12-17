@@ -1,6 +1,6 @@
 ---
 title: "F5: The Second Law: Entropy and the Arrow of Time"
-description: "Carnot's 1824 insight built on the wrong theory and survived it: entropy from Clausius and Boltzmann's tombstone formula, Maxwell's demon and the price of information, the cooling cup's bookkeeping, and why the arrow of time is statistical rather than mechanical."
+description: "Carnot's 1824 insight built on the wrong theory and survived it: entropy from Clausius and Boltzmann's tombstone formula, Maxwell's demon and the"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

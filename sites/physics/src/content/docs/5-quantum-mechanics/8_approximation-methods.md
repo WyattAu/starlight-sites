@@ -5,7 +5,7 @@ title: "Approximation Methods"
 tags:
   - Physics
   - University
-description: "Approximation methods in quantum mechanics: time-independent perturbation theory, degenerate perturbation theory and why it is a separate case, the perturbed infinite square well, the variational principle and why its answer is always an upper bound, and the WKB approximation. With recall prompts, counterexamples by name and interleaving problems. Tier U."
+description: "Approximation methods in quantum mechanics: time-independent perturbation theory, degenerate perturbation theory and why it is a separate case, the"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

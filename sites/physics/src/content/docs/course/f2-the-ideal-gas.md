@@ -1,6 +1,6 @@
 ---
 title: "F2: The Ideal Gas: from Experiments to a Model"
-description: "Three seventeenth- and eighteenth-century regularities fused into one equation: Boyle's 1662 spring of air, the Charles-Gay-Lussac laws, Avogadro's 1811 hypothesis ignored for fifty years, and what the ideal model quietly assumes."
+description: "Three seventeenth- and eighteenth-century regularities fused into one equation: Boyle's 1662 spring of air, the Charles-Gay-Lussac laws, Avogadro's"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

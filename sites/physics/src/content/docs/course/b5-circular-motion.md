@@ -1,6 +1,6 @@
 ---
 title: "B5: Circular Motion and the Fictitious Forces"
-description: "Why steady circular motion is accelerated motion, the geometric derivation of v-squared-over-r, what the centrifugal force is and is not, the Coriolis deflection of hurricanes, and Einstein's happiest thought about accelerating frames."
+description: "Why steady circular motion is accelerated motion, the geometric derivation of v-squared-over-r, what the centrifugal force is and is not, the"
 date: 2026-11-28T00:00:00+00:00
 tags:
   - physics

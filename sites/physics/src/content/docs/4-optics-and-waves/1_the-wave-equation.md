@@ -5,7 +5,7 @@ title: "The Wave Equation"
 tags:
   - Physics
   - University
-description: "In vacuum, with no sources ( ), Maxwell' s equations give: Comprehensive educational content coverage with definitions, worked examples, and practice problems."
+description: "In vacuum, with no sources ( ), Maxwell' s equations give: Comprehensive educational content coverage with definitions, worked examples, and practice"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

@@ -5,7 +5,7 @@ title: "Problem Set -- Classical Mechanics"
 tags:
   - Physics
   - University
-description: "A particle of mass is placed on top of a smooth sphere of radius . It is given a tiny nudge so it begins to slide. At what angle does it leave the surface"
+description: "A particle of mass is placed on top of a smooth sphere of radius . It is given a tiny nudge so it begins to slide."
 ---
 
 <!-- Breadcrumb Schema for SEO -->

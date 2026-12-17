@@ -1,6 +1,6 @@
 ---
 title: "University Physics Practice Test, 30 Challenging Problems"
-description: "30 university-level physics problems covering Classical Mechanics, Thermodynamics, Electromagnetism, and Quantum Mechanics. Problem-solving with detailed solutions."
+description: "30 university-level physics problems covering Classical Mechanics, Thermodynamics, Electromagnetism, and Quantum Mechanics."
 date: 2026-07-24
 tags:
   - physics

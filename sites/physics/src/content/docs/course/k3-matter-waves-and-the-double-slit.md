@@ -1,6 +1,6 @@
 ---
 title: "K3: Matter Waves and the Double Slit"
-description: "de Broglie's 1923 thesis extending light's duality to everything, Davisson and Germer's broken-tube accident that scattered electrons off nickel crystals, the Thomson family's particle-and-wave Nobel pair, and the single electrons that build fringes one dot at a time."
+description: "de Broglie's 1923 thesis extending light's duality to everything, Davisson and Germer's broken-tube accident that scattered electrons off nickel"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

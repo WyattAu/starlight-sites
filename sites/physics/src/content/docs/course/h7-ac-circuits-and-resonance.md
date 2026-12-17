@@ -1,6 +1,6 @@
 ---
 title: "H7: AC Circuits and Resonance"
-description: "The war of the currents that Edison lost on I-squared-R arithmetic: rms values, reactances of coils and capacitors, the RLC resonance frequency, the power factor your utility bills, and the tuned circuit inside every radio."
+description: "The war of the currents that Edison lost on I-squared-R arithmetic: rms values, reactances of coils and capacitors, the RLC resonance frequency, the"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

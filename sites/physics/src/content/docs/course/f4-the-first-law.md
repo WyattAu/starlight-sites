@@ -1,6 +1,6 @@
 ---
 title: "F4: The First Law: Energy Conservation Extended"
-description: "Count Rumford's 1798 cannon and Joule's paddle wheel retire the caloric fluid: internal energy as a state function, heat and work as two currencies on a path, the diesel engine's adiabatic temperature, and why Cp minus Cv equals R."
+description: "Count Rumford's 1798 cannon and Joule's paddle wheel retire the caloric fluid: internal energy as a state function, heat and work as two currencies"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

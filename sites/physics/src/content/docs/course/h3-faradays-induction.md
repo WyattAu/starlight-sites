@@ -1,6 +1,6 @@
 ---
 title: "H3: Faraday's Induction: Changing Fields Make Fields"
-description: "The August 1831 iron ring that kicked once and went quiet: flux and its rate of change, Lenz's minus sign as energy conservation's police, motional emf, the generator's peak voltage arithmetic, and why transformers run on AC."
+description: "The August 1831 iron ring that kicked once and went quiet: flux and its rate of change, Lenz's minus sign as energy conservation's police, motional"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

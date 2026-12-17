@@ -5,7 +5,7 @@ title: "Spin | Physics - Wyatt's Notes"
 tags:
   - Physics
   - University
-description: "Spin: the spin operators, the Pauli matrices and their properties, deriving them from the commutation relations alone, spin-1/2 in a magnetic field, the Stern-Gerlach experiment, and why a spin-1/2 state returns to itself only after 720 degrees. With recall prompts, counterexamples by name and interleaving problems. Tier U."
+description: "Spin: the spin operators, the Pauli matrices and their properties, deriving them from the commutation relations alone, spin-1/2 in a magnetic field,"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

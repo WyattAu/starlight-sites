@@ -5,7 +5,7 @@ title: "Lasers | Physics - Wyatt's Notes -- Optics And Waves (9_lasers)"
 tags:
   - Physics
   - University
-description: "Einstein's coefficients: (spontaneous emission), (stimulated emission), (absorption). Comprehensive educational content coverage with definitions and practice problems."
+description: "Einstein's coefficients: (spontaneous emission), (stimulated emission), (absorption)."
 ---
 
 <!-- Breadcrumb Schema for SEO -->

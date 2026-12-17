@@ -3,7 +3,7 @@ date: 2026-07-23T21:57:32+01:00
 title: Superconductivity
 tags:
   - University Physics
-description: "Zero resistance, the Meissner effect, London and Ginzburg-Landau theory, BCS pairing, type I and II superconductors, and the Josephson effects: what each theory explains and what it cannot."
+description: "Zero resistance, the Meissner effect, London and Ginzburg-Landau theory, BCS pairing, type I and II superconductors, and the Josephson effects: what"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

@@ -5,7 +5,7 @@ title: "The Grand Canonical Ensemble"
 tags:
   - Physics
   - University
-description: "In many physical situations, a system exchanges both energy and particles with a reservoir. The describes such open systems. The macroscopic variables are"
+description: "In many physical situations, a system exchanges both energy and particles with a reservoir. The describes such open systems."
 ---
 
 <!-- Breadcrumb Schema for SEO -->

@@ -1,6 +1,6 @@
 ---
 title: "G4: Potential and Energy in the Field"
-description: "The scalar that made field bookkeeping possible: potential energy of charge pairs, the volt as work per charge, equipotentials crossing field lines, the electron-volt, and the energy ledger of assembling charges."
+description: "The scalar that made field bookkeeping possible: potential energy of charge pairs, the volt as work per charge, equipotentials crossing field lines,"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

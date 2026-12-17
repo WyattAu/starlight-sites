@@ -5,7 +5,7 @@ title: "Problem Set -- Particle Physics And Cosmology"
 tags:
   - Physics
   - University
-description: 'Using the Gell-Mann--Nishijima formula, determine the electric charge of the Comprehensive educational content coverage with definitions and practice problems.'
+description: "Using the Gell-Mann--Nishijima formula, determine the electric charge of the Comprehensive educational content coverage with definitions and practice"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

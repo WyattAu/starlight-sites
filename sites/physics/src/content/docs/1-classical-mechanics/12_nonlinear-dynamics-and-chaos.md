@@ -8,7 +8,7 @@ title: "Nonlinear Dynamics and Chaos"
 tags:
   - Physics
   - University
-description: "The logistic map is the simplest model of chaotic dynamics: Comprehensive educational content coverage with definitions, worked examples, and practice problems."
+description: "The logistic map is the simplest model of chaotic dynamics: Comprehensive educational content coverage with definitions, worked examples, and"
 ---
 sources:
 - text: "Halliday, D., Resnick, R., & Walker, J. (2013). Fundamentals of Physics (10th ed.). Wiley."

@@ -5,7 +5,7 @@ title: "Problem Set -- Thermal Physics"
 tags:
   - Physics
   - University
-description: 'Calculate the Fermi energy and Fermi temperature for sodium. Given: electron den Comprehensive educational content coverage with definitions and practice proble'
+description: "Calculate the Fermi energy and Fermi temperature for sodium. Given: electron den Comprehensive educational content coverage with definitions and"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

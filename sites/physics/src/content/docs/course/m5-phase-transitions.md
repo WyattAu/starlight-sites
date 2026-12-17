@@ -1,6 +1,6 @@
 ---
 title: "M5: Phase Transitions and the States of Matter"
-description: "Andrews' 1869 critical point where liquid and gas merge, the van der Waals loops that had to be replaced by straight lines, Gibbs' phase rule, Landau's order parameters, and the universality that gives wildly different systems identical exponents."
+description: "Andrews' 1869 critical point where liquid and gas merge, the van der Waals loops that had to be replaced by straight lines, Gibbs' phase rule,"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

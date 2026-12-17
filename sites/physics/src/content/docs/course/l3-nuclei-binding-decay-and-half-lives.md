@@ -1,6 +1,6 @@
 ---
 title: "L3: Nuclei: Binding, Decay, and Half-Lives"
-description: "Becquerel's 1896 fogged plates, the Curies' radium, Rutherford's alpha and the exponential half-life, Chadwick's 1932 neutron, the binding-energy curve with iron at the summit, and carbon dating's arithmetic that reads ages from atom counts."
+description: "Becquerel's 1896 fogged plates, the Curies' radium, Rutherford's alpha and the exponential half-life, Chadwick's 1932 neutron, the binding-energy"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

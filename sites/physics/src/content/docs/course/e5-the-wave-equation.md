@@ -1,6 +1,6 @@
 ---
 title: "E5: The Wave Equation, Derived"
-description: "Newton's second law on a curved string segment produces the wave equation and the speed with it; d'Alembert's 1747 general solution says any shape travels unchanged; and the fight over what counts as a solution forced mathematicians to invent the modern function."
+description: "Newton's second law on a curved string segment produces the wave equation and the speed with it; d'Alembert's 1747 general solution says any shape"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

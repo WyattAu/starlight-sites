@@ -1,6 +1,6 @@
 ---
 title: "G1: Charge: the Experimentally Invented Quantity"
-description: "From Thales' amber to Franklin's one-fluid convention that guessed wrong and still works: the two kinds of charge, quantization and Millikan's oil drops, induction versus conduction, and the polarized balloon."
+description: "From Thales' amber to Franklin's one-fluid convention that guessed wrong and still works: the two kinds of charge, quantization and Millikan's oil"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

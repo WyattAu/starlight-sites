@@ -1,6 +1,6 @@
 ---
 title: "D4: Tides and the Three-Body Problem's Door"
-description: "Tides are the gradient of gravity, not gravity: the difference in pull across a planet stretches it into two bulges, the same 1/r-cubed arithmetic that beats the Sun, spins down the Earth, locks the Moon's face, and tears comets at the Roche limit."
+description: "Tides are the gradient of gravity, not gravity: the difference in pull across a planet stretches it into two bulges, the same 1/r-cubed arithmetic"
 date: 2026-11-29T00:00:00+00:00
 tags:
   - physics

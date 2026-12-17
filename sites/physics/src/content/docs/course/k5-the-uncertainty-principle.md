@@ -1,6 +1,6 @@
 ---
 title: "K5: The Uncertainty Principle: not Ignorance, Structure"
-description: "Heisenberg's 1927 gamma-ray microscope, the Fourier origin of the uncertainty that preceded any measurement, tunnelling and the alpha particle that escapes a forbidden barrier, and the arithmetic that sets the atom's size before the forces are asked."
+description: "Heisenberg's 1927 gamma-ray microscope, the Fourier origin of the uncertainty that preceded any measurement, tunnelling and the alpha particle that"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

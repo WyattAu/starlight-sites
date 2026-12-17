@@ -1,6 +1,6 @@
 # Performance / SEO / AEO Audit Runbook
 
-Status: Phase 0 (instrumentation) shipping; Phase 1 (baseline) in progress.
+Status: Phase 1 COMPLETE -- baselines landed, CWV thresholds blocking (perf.yml), monthly flagship crawl scheduled (crawlkit-flagship.timer).
 Decisions locked: RUM via Cloudflare Web Analytics (token needed, see
 below), FULL crawl baseline (3,419 pages fleet), CWV-standard blocking
 thresholds once the baseline lands.
@@ -12,7 +12,7 @@ page, practice page (client:only island), diagnostic, flashcards.
 Every metric is measured per page class -- a landing page and a
 KaTeX-heavy chapter have different profiles by construction.
 
-## Thresholds (proposed; flip advisory -> blocking after baseline)
+## Thresholds (BLOCKING since 2026-12-17: LCP 2500ms, CLS 0.1, TBT 300ms fail; JS payload 150KB warn)
 
 | Metric | Threshold | Scope |
 | --- | --- | --- |

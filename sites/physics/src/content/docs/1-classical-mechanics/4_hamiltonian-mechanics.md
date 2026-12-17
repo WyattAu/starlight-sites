@@ -5,7 +5,7 @@ title: "Hamiltonian Mechanics"
 tags:
   - Physics
   - University
-description: "Hamiltonian mechanics: the Legendre transform, Hamilton's equations, phase space and Liouville's theorem, Poisson brackets and the Hamilton-Jacobi equation, with the oscillator and pendulum worked in full and multiple representations throughout. Tier U."
+description: "Hamiltonian mechanics: the Legendre transform, Hamilton's equations, phase space and Liouville's theorem, Poisson brackets and the Hamilton-Jacobi"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

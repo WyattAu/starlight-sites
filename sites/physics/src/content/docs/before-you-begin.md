@@ -3,7 +3,7 @@ date: 2026-10-18T00:00:00+01:00
 title: "Before You Begin: The Mathematics Physics Assumes"
 tags:
   - Physics
-description: "The transition into university physics: vectors, trigonometry, coordinate geometry and single-variable calculus rebuilt from first principles, every term defined before use, every rule proved -- so any exam-board background reaches the baseline track 1 assumes."
+description: "The transition into university physics: vectors, trigonometry, coordinate geometry and single-variable calculus rebuilt from first principles, every"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

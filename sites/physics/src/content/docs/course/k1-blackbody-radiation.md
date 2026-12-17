@@ -1,6 +1,6 @@
 ---
 title: "K1: Blackbody Radiation: the Ultraviolet Catastrophe"
-description: "Kirchhoff's 1859 challenge, Wien's displacement law, Rayleigh's classical answer that diverged to infinity, Planck's December 1900 act of desperation with quantized energy, and the constant that started quantum mechanics."
+description: "Kirchhoff's 1859 challenge, Wien's displacement law, Rayleigh's classical answer that diverged to infinity, Planck's December 1900 act of desperation"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

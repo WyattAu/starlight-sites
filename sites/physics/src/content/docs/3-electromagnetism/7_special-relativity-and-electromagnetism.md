@@ -5,7 +5,7 @@ title: Special Relativity and Electromagnetism -- Electromagnetism (7_special re
 tags:
   - Physics
   - University
-description: "The laws of electromagnetism are inherently relativistic. In fact, it was the inconsistency of Maxwell' s equations with Galilean relativity that motivated"
+description: "The laws of electromagnetism are inherently relativistic. In fact, it was the inconsistency of Maxwell' s equations with Galilean relativity that"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

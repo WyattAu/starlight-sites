@@ -1,6 +1,6 @@
 ---
 title: "O1: General Relativity: Gravity as Geometry"
-description: "Einstein's 1907 happiest thought grown into the 1915 field equations: curved spacetime replacing the force of gravity, the 43 arcseconds of Mercury, Eddington's 1919 eclipse headlines, Pound-Rebka's gravitational redshift, and LIGO's kilometre-scale ear."
+description: "Einstein's 1907 happiest thought grown into the 1915 field equations: curved spacetime replacing the force of gravity, the 43 arcseconds of Mercury,"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

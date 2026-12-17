@@ -1,6 +1,6 @@
 ---
 title: "A5: Vectors and Coordinate Freedom"
-description: "Vectors as geometric objects rather than coordinate tuples: the dot and cross products as geometry, why changing coordinates changes nothing physical, and the coordinate-free habit that makes later chapters readable."
+description: "Vectors as geometric objects rather than coordinate tuples: the dot and cross products as geometry, why changing coordinates changes nothing"
 date: 2026-11-28T00:00:00+00:00
 tags:
   - physics

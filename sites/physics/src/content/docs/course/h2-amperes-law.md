@@ -1,6 +1,6 @@
 ---
 title: "H2: Ampere's Law and Magnetic Fields"
-description: "The Biot-Savart law of October 1820 and Ampere's line integral that counts encircled current: straight wires, solenoids, and the iron multiplier, the magnetic field's closed loops with no monopoles, and the MRI magnet's superconducting arithmetic."
+description: "The Biot-Savart law of October 1820 and Ampere's line integral that counts encircled current: straight wires, solenoids, and the iron multiplier, the"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

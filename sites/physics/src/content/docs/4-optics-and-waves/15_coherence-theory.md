@@ -5,7 +5,7 @@ title: "Coherence Theory -- Optics And Waves (15_coherence theory)"
 tags:
   - Physics
   - University
-description: 'A source has finite if the emitted light has a finite bandwidth . The is . Comprehensive educational content coverage with definitions and practice problems.'
+description: "A source has finite if the emitted light has a finite bandwidth . The is ."
 ---
 
 <!-- Breadcrumb Schema for SEO -->

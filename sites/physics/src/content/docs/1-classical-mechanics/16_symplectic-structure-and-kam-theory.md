@@ -1,7 +1,7 @@
 ---
 date: 2026-10-07T00:00:00.000Z
 title: "Symplectic Structure and KAM Theory"
-description: "Symplectic geometry of Hamiltonian mechanics: Liouville's theorem, Poisson brackets, action-angle variables, the KAM theorem and Arnold diffusion. Research tier, with the four representations; words, pictures, equations, and phase portraits; used throughout."
+description: "Symplectic geometry of Hamiltonian mechanics: Liouville's theorem, Poisson brackets, action-angle variables, the KAM theorem and Arnold diffusion."
 tags:
   - Physics
   - University

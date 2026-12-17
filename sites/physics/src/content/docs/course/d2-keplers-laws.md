@@ -1,6 +1,6 @@
 ---
 title: "D2: Kepler's Laws from Newton's"
-description: "Three empirical regularities, each a conservation statement in disguise: the ellipse as the shape of a 1/r-squared orbit, equal areas as zero torque, and T-squared over r-cubed as the measurement that weighs the Sun - plus the vis-viva speed formula and Halley's comet."
+description: "Three empirical regularities, each a conservation statement in disguise: the ellipse as the shape of a 1/r-squared orbit, equal areas as zero torque,"
 date: 2026-11-29T00:00:00+00:00
 tags:
   - physics

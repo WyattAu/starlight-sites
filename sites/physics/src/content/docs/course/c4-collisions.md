@@ -1,6 +1,6 @@
 ---
 title: "C4: Collisions: Elastic, Inelastic, and What Each Conserves"
-description: "One conservation law always holds and one condition decides the rest: the coefficient of restitution, the kinetic energy lost to deformation, why Newton's cradle exchanges velocities, and the ballistic pendulum that measures a bullet with momentum and energy in sequence."
+description: "One conservation law always holds and one condition decides the rest: the coefficient of restitution, the kinetic energy lost to deformation, why"
 date: 2026-11-29T00:00:00+00:00
 tags:
   - physics

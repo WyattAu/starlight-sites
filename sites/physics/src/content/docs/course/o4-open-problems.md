@@ -1,6 +1,6 @@
 ---
 title: "O4: Open Problems: Dark Matter, Dark Energy, Quantum Gravity"
-description: "The ledger of what physics does not know: Zwicky's 1933 missing mass, Rubin's flat rotation curves, the 1998 acceleration, the 120-orders-of-magnitude vacuum energy problem, the Planck-scale wall quantum gravity cannot climb, and the measurement question still standing."
+description: "The ledger of what physics does not know: Zwicky's 1933 missing mass, Rubin's flat rotation curves, the 1998 acceleration, the"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

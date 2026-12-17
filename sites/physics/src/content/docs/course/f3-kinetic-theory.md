@@ -1,6 +1,6 @@
 ---
 title: "F3: Kinetic Theory: Bridging Micro and Macro"
-description: "Temperature is molecular motion made measurable: the wall-momentum derivation of the gas law, Maxwell's 1860 speed distribution, the rms speed that outruns sound, Loschmidt's 1876 paradox of irreversible laws, and Perrin's 1908 proof that atoms are real."
+description: "Temperature is molecular motion made measurable: the wall-momentum derivation of the gas law, Maxwell's 1860 speed distribution, the rms speed that"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

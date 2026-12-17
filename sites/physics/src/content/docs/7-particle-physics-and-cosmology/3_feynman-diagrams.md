@@ -5,7 +5,7 @@ title: "Feynman Diagrams"
 tags:
   - Physics
   - University
-description: "Feynman diagrams are a pictorial representation of perturbation theory in quantu Comprehensive educational content coverage with definitions and practice proble"
+description: "Feynman diagrams are a pictorial representation of perturbation theory in quantu Comprehensive educational content coverage with definitions and"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

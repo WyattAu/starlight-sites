@@ -1,6 +1,6 @@
 ---
 title: "C3: Potential Energy Diagrams: Reading Motion from a Picture"
-description: "The graph that solves problems before the algebra: force as minus the slope, turning points where the energy line meets the curve, stability read off the curvature, and the Lennard-Jones well that yields a bond length, a dissociation energy, and a vibrational frequency."
+description: "The graph that solves problems before the algebra: force as minus the slope, turning points where the energy line meets the curve, stability read off"
 date: 2026-11-29T00:00:00+00:00
 tags:
   - physics

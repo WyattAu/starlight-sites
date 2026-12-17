@@ -1,6 +1,6 @@
 ---
 title: "L2: Spin and the Pauli Principle"
-description: "The anomalous Zeeman effect that refused the orbit rules, Stern and Gerlach's 1922 two spots, Pauli's exclusion principle and his two-valuedness, Uhlenbeck and Goudsmit's spin that rotates faster than light, and the periodic table read as shell arithmetic."
+description: "The anomalous Zeeman effect that refused the orbit rules, Stern and Gerlach's 1922 two spots, Pauli's exclusion principle and his two-valuedness,"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

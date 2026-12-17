@@ -31,8 +31,7 @@ jobs:
       - name: Build physics
         run: cd sites/physics && bun run build
 
-      - name: Lighthouse (page classes x 3 runs, advisory)
-        continue-on-error: true
+      - name: Lighthouse (page classes x 3 runs, CWV thresholds blocking)
         run: |
           npx --yes @lhci/cli@0.14.x autorun \
             --collect.staticDistDir=sites/physics/dist \
@@ -41,7 +40,11 @@ jobs:
             --collect.url=http://localhost:4173/course/a1-models-not-truths/ \
             --collect.url=http://localhost:4173/3-electromagnetism/1_maxwell-s-equations/ \
             --collect.url=http://localhost:4173/practice-mechanics/ \
-            --collect.url=http://localhost:4173/diagnostics/diag-physics/
+            --collect.url=http://localhost:4173/diagnostics/diag-physics/ \
+            --assert.assertions.largest-contentful-paint=["error",{"maxNumericValue":2500}] \
+            --assert.assertions.cumulative-layout-shift=["error",{"maxNumericValue":0.1}] \
+            --assert.assertions.total-blocking-time=["error",{"maxNumericValue":300}] \
+            --assert.assertions.resource-summary.script.size=["warn",{"maxNumericValue":153600}]
 
       - name: Upload Lighthouse results
         uses: actions/upload-artifact@v4

@@ -1,6 +1,6 @@
 ---
 title: "B3: Force Inventories and Free-Body Diagrams"
-description: "The discipline that makes Newton's second law usable: isolate one body, inventory every force acting on it and nothing else, choose axes that make the bookkeeping light - and the classic errors (extra forces, cancelled pairs, invented centrifugal) that the diagram exists to kill."
+description: "The discipline that makes Newton's second law usable: isolate one body, inventory every force acting on it and nothing else, choose axes that make"
 date: 2026-11-28T00:00:00+00:00
 tags:
   - physics

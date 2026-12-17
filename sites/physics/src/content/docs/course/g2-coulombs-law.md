@@ -1,6 +1,6 @@
 ---
 title: "G2: Coulomb's Law and the Electric Field"
-description: "The inverse-square law measured with a torsion balance in 1785, verified to sixteen decimals since: the force between charges, the field as Faraday's invention that replaced action at a distance, and the 10-to-the-36 comparison with gravity."
+description: "The inverse-square law measured with a torsion balance in 1785, verified to sixteen decimals since: the force between charges, the field as Faraday's"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

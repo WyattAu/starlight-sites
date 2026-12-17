@@ -1,6 +1,6 @@
 ---
 title: "M3: Partition Functions: the Counting Machine"
-description: "Gibbs's 1902 machine that turns one sum into all of thermodynamics: the Boltzmann factor, the canonical ensemble, the partition function as thermodynamics' generator, and the two-level system that gives back K1's spectrum in one exponent."
+description: "Gibbs's 1902 machine that turns one sum into all of thermodynamics: the Boltzmann factor, the canonical ensemble, the partition function as"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

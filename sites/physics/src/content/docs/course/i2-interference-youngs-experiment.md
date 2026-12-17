@@ -1,6 +1,6 @@
 ---
 title: "I2: Interference: Young's Experiment"
-description: "The 1801 double slit that relaunched the wave theory against Newton's shadow, Brougham's ridicule, Poisson's spot argued as absurd and measured as real, fringe arithmetic, and the quarter-wave coating on every lens you own."
+description: "The 1801 double slit that relaunched the wave theory against Newton's shadow, Brougham's ridicule, Poisson's spot argued as absurd and measured as"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

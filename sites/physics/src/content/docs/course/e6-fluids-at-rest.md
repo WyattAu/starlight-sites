@@ -1,6 +1,6 @@
 ---
 title: "E6: Fluids at Rest: Pressure and Buoyancy"
-description: "Pressure is isotropic and depth rules it: the hydrostatic law, Torricelli's 1643 barometer against the horror vacui, Pascal's Puy-de-Dome proof, Archimedes' force derived from pressure differences rather than recited, and the crown that needs no melting."
+description: "Pressure is isotropic and depth rules it: the hydrostatic law, Torricelli's 1643 barometer against the horror vacui, Pascal's Puy-de-Dome proof,"
 date: 2026-11-30T00:00:00+00:00
 tags:
   - physics

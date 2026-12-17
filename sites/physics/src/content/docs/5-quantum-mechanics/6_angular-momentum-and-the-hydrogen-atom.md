@@ -5,7 +5,7 @@ title: Angular Momentum and the Hydrogen Atom
 tags:
   - Physics
   - University
-description: "Angular momentum and the hydrogen atom: the angular momentum operators, ladder operators and the eigenvalue spectrum from the commutation relations alone, spherical harmonics, the hydrogen atom solved completely, orbital shapes and quantum numbers, and where the Bohr model disagrees with quantum mechanics. With recall prompts, counterexamples by name and interleaving problems. Tier U."
+description: "Angular momentum and the hydrogen atom: the angular momentum operators, ladder operators and the eigenvalue spectrum from the commutation relations"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

@@ -1,6 +1,6 @@
 ---
 title: "B4: Friction and the Models of Contact"
-description: "Friction's two empirical laws, their three-century paper trail from Leonardo's notebooks to Bowden and Tabor's asperities, why the coefficient belongs to the pair rather than the material, and the sliding angle that measures it."
+description: "Friction's two empirical laws, their three-century paper trail from Leonardo's notebooks to Bowden and Tabor's asperities, why the coefficient"
 date: 2026-11-28T00:00:00+00:00
 tags:
   - physics

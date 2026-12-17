@@ -5,7 +5,7 @@ title: "Scattering Theory"
 tags:
   - Physics
   - University
-description: "Scattering theory: partial wave analysis, phase shifts and the scattering amplitude, the Born approximation, resonance scattering, and why the quantum cross-section of a hard sphere is four times the classical one. Scattering is how anything is known about the microscopic world. With recall prompts, counterexamples by name and interleaving problems. Tier U-A."
+description: "Scattering theory: partial wave analysis, phase shifts and the scattering amplitude, the Born approximation, resonance scattering, and why the"
 ---
 
 <!-- Breadcrumb Schema for SEO -->

@@ -5,7 +5,7 @@ title: Noether's Theorem and Conservation Laws
 tags:
   - Physics
   - University
-description: "Noether's theorem: every continuous symmetry of the action gives a conserved quantity. Proof, the symmetry-to-conservation dictionary, the Galilean boost subtlety, and applications from particle physics to general relativity. Tier U."
+description: "Noether's theorem: every continuous symmetry of the action gives a conserved quantity."
 ---
 
 <!-- Breadcrumb Schema for SEO -->

@@ -1,6 +1,6 @@
 ---
 title: "C5: Angular Momentum Conservation: Gyroscopes and Stability"
-description: "Why a spinning top refuses to fall and instead sweeps a slow cone, the precession rate tau over L, the three principal axes and the one that tumbles, and the honest physics of why a bicycle stays upright."
+description: "Why a spinning top refuses to fall and instead sweeps a slow cone, the precession rate tau over L, the three principal axes and the one that tumbles,"
 date: 2026-11-29T00:00:00+00:00
 tags:
   - physics

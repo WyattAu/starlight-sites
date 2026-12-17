@@ -1,6 +1,6 @@
 ---
 title: "M2: Boltzmann's Entropy and Temperature"
-description: "Temperature as the slope of entropy against energy: the two-state solid's thermometer, the negative temperatures hotter than infinity that lasers build, and entropy of mixing read off the same arithmetic."
+description: "Temperature as the slope of entropy against energy: the two-state solid's thermometer, the negative temperatures hotter than infinity that lasers"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

@@ -1,6 +1,6 @@
 ---
 title: "K2: The Photoelectric Effect: Light as Quanta"
-description: "Hertz's accidental sparks, Lenard's impossible 1902 thresholds, Einstein's 1905 light quanta, and Millikan's decade-long attempt to disprove the photon that ended by measuring h - the experiment the Nobel committee actually cited."
+description: "Hertz's accidental sparks, Lenard's impossible 1902 thresholds, Einstein's 1905 light quanta, and Millikan's decade-long attempt to disprove the"
 date: 2026-12-01T00:00:00+00:00
 tags:
   - physics

@@ -5,7 +5,7 @@ title: "Lagrangian Mechanics"
 tags:
   - Physics
   - University
-description: "Lagrangian mechanics: generalised coordinates, the Euler-Lagrange equation from d'Alembert's principle and from Hamilton's principle, cyclic coordinates and conserved momenta, with the pendulum, double pendulum, Atwood machine and rotating hoop worked in full. Tier U."
+description: "Lagrangian mechanics: generalised coordinates, the Euler-Lagrange equation from d'Alembert's principle and from Hamilton's principle, cyclic"
 ---
 sources:
 - text: "Goldstein, H., Poole, C., & Safko, J. (2002). Classical Mechanics (3rd ed.). Addison Wesley."
