@@ -2649,3 +2649,23 @@ biology, civics-tests us-citizenship, driving-uk theory-test, gcse
 biology/chemistry/english/maths/physics, sat mathematics.
 Recommendation FLIPPED: flat content should become the route (delete thin
 index, flat -> index.md), NOT consolidate into the thin pages.
+
+## AUTHORING COMPLETE: STAGE 1E + 3F (2026-12-17)
+
+Stage 1E (1e-category-theory.md, ~8.8K wc / ~6K prose): Mac Lane CWM ch III-V
+-- limits/colimits, adjunctions, GAFT/SAFT + Stone-Cech, sheaves +
+Grothendieck-site paragraph. 5 ladders. Subagent-authored, verified: audit
+265/265 exit 0, KaTeX 0 hard, em-dashes 0. Trim candidates flagged (S2
+answers, S5 monodromy) if a length pass is wanted.
+
+Stage 3F (3f-homology-theorems.md, ~6.2K wc): Hatcher ch 2 beyond basics --
+relative homology + LES, excision + Mayer-Vietoris + chain homotopy, cellular
+homology (RP^n boundary parity corrected: d_k = 1+(-1)^k), Euler char +
+surfaces + Eilenberg-Steenrod bridge to 3E degree. 4 ladders. Verified same.
+
+Sidebar: 1E after 1D; 3E orphan fixed + 3F after 3D (astro.config.mjs).
+CORPUS NOW: 265 QC ladders, all compliant under the blocking gate.
+
+Spivak mapping reconciled: 103/108 full + 5 partial (3.1-3.5 graph-rep
+ladders = the one remaining gap, 3 ladders, Stage G block 13 candidate).
+Prior "107/108" was inflated; honest recount in the doc.
