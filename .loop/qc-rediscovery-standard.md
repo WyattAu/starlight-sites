@@ -2712,3 +2712,23 @@ Rudin ch 9-11 audit (docs/comparisons/rudin-ch9-11-mapping.md): 34/81 full
 uncovered), Stage I change-of-variables route, Rudin pathology gallery +
 Hessian test. Delighters: our Stage G already uses Rudin's own ex 9.17;
 Stage I block 4 proves Rudin 11.1-11.2 verbatim.
+
+## RUDIN GAPS CLOSED + COSMETIC PASS (2026-12-18)
+
+Phase 3 ladder targets executed (3 subagents, disjoint files):
+- 3C 4: winding form, solid angle, Poincare lemma (homotopy operator),
+  period criterion, de Rham preview -- Rudin 10.22-10.27.
+- Stage I 5: primitive-mapping route, polar composition, Gaussian,
+  Gamma/Beta applications -- Rudin 10.2-10.4, 10.9-10.13. Bonus fixes:
+  mojibake (Caratheodory), stem corruptions, slot-payee mismatch.
+- Stage G 14: Clairaut counterexample computed both sides, Taylor
+  sharpness (t^(k+1) + e^(-1/t^2)), Hessian classification with
+  discriminant table -- Rudin 9.26-9.28, 9.31.
+
+Rudin mapping: 49/81 full (60%), 29 partial named, 0 uncovered, 3
+divergent. Cosmetic pass: nested Answers div (stage-e), stage-d glue +
+stray closers, 3e alien nudge texts (blocks 1-3), duplicate nudges
+details (stage-m), stage-d block-1 A3/A4 answer-question mismatch fixed.
+h5 truncation was already repaired earlier; 1d:379 verified canonical.
+
+CORPUS: 277 QC ladders, gate v1.4 six rules all zero, KaTeX 0 hard.

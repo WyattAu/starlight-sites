@@ -40,10 +40,10 @@ ledger). Statuses updated as phases land.
 2. Frontier topics where our column is partial and the books are full:
    propositional logic + quantifier discipline (Stage A depth), Russell's
    paradox / diagonal construction (Stage D).
-3. Next ladders from the Rudin audit: 3C block 4 (winding/solid-angle
-   forms, Poincare lemma, period criterion -- all four uncovered), Stage I
-   change-of-variables route (primitive-mapping proof + applications),
-   Rudin's pathology gallery (9.14-9.16, 9.26-9.28) + Hessian test (9.31).
+3. Rudin gap ladders: DONE (2026-12-18) -- 3C 4 (winding/solid-angle
+   forms, Poincare lemma, period criterion), Stage I 5 (primitive route,
+   polar/Gaussian/beta/Gamma), Stage G 14 (pathologies + Hessian test).
+   Coverage 49/81 full, 0 uncovered; remaining partials named in rows.
 4. Then per-book audits off `docs/comparisons/full-parity-matrix.md`
    (Folland 5+, algebra texts) -- audit, map, targeted ladders,
    gate-verified.
