@@ -1,6 +1,6 @@
 # Full Parity Matrix: Every Section of Our Mathematics Core Course Mapped to the 10 Canonical Texts
 
-Our corpus: 27 stages, 196 sections, 129 QC ladders, 141,461 words.
+Our corpus: 30 stage files, 157 QC ladders, 178,211 words (refreshed 2026-12-18).
 Mapped against: Spivak (CoM), Rudin (PMA), Rudin (RCA), Axler (LADR),
 Hoffman & Kunze, Lang (Algebra), Dummit & Foote, Munkres (Topology),
 Folland (RA), Lee (ISM), Brezis (FA), Ahlfors (CA), Durrett (Probability),

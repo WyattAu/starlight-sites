@@ -31,7 +31,7 @@ ledger). Statuses updated as phases land.
    6 blocking rules (tags/hint/trap + echo/bare/recall).
 4. Meta descriptions: DONE (170 trimmed); px residue re-checked on re-crawl.
 
-## Phase 3 -- Parity completion (1 book per session; Spivak CLOSED at 108/108)
+## Phase 3 -- Parity (maths PAUSED at a defensible state; PHYSICS FRONT OPENED)
 
 1. Spivak 3.1-3.5: DONE -- Stage G block 13 (graph-representation of solution sets,
    3 ladders). Rudin ch 9-11 audit: DONE (docs/comparisons/rudin-ch9-11-mapping.md:
@@ -44,9 +44,13 @@ ledger). Statuses updated as phases land.
    forms, Poincare lemma, period criterion), Stage I 5 (primitive route,
    polar/Gaussian/beta/Gamma), Stage G 14 (pathologies + Hessian test).
    Coverage 49/81 full, 0 uncovered; remaining partials named in rows.
-4. Then per-book audits off `docs/comparisons/full-parity-matrix.md`
-   (Folland 5+, algebra texts) -- audit, map, targeted ladders,
-   gate-verified.
+4. Maths parity PAUSED (2026-12-18): 49/81 Rudin-full, all uncovered rows
+   closed, remaining partials named in their rows. Revisit only on
+   demonstrated audience demand. Matrix header stats refreshed.
+5. PHYSICS PARITY FRONT (opened 2026-12-18): Taylor Classical Mechanics
+   audit in flight (docs/comparisons/taylor-mechanics-mapping.md); queue:
+   Griffiths Electrodynamics -> Schroeder Thermal -> Griffiths QM.
+   Pattern per book: audit -> map -> gap ladders -> gate-verified.
 5. Non-goal: topics ❌ in every book (e.g. intuitionistic logic) unless the
    course takes a documented divergent (🔄) position.
 
@@ -56,15 +60,17 @@ ledger). Statuses updated as phases land.
 monthly crawl pair shows what conversion did to physics practice pages
 (`crawlkit compare` across two scheduled runs).
 
-## Phase 5 -- Fleet posture (DECISIONS PENDING)
+## Phase 5 -- Fleet posture
 
-- Tiered standard (recommended): flagships get the full QC standard; other
-  sites keep the fleet gates (KaTeX, depth, landing, link-graph,
-  boilerplate). Zero new work -- formalizes the status quo.
-- astro7-reland DRAFT PR: land in a dedicated session or close; do not let
-  it drift.
-- zh translation cadence for new flagship stages: translate-on-ship vs
-  accepted lag.
+- Tiered standard: ADOPTED as policy (2026-12-18) -- flagships (physics,
+  mathematics) carry the full QC standard; all other sites keep the fleet
+  gates (KaTeX, depth, landing, link-graph, boilerplate).
+- astro7-reland: still parked; dedicated-session prep recorded -- (1)
+  rebase onto main (the branch's doc-gate em-dash failure predates main's
+  Dec 15 sweep and self-heals on rebase), (2) fix the npm EOVERRIDE
+  conflict: sharp@^0.35.5 override vs direct dependency, (3) re-run.
+- zh translation cadence: DECISION PENDING (translate-on-ship vs lag).
+- Stage A logic depth: DECISION PENDING (deepen vs mark divergent).
 
 ## Operating doctrine
 
