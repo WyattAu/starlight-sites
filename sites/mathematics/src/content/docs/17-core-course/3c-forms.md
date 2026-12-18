@@ -1,7 +1,7 @@
 ---
 date: 2026-11-07T00:00:00+00:00
 title: "Level 3C: Differential Forms – The Exterior Derivative"
-description: "Differential forms built from the determinant formula: the basis dx^I, the wedge product with associativity definitional, the exterior derivative with d^2 = 0 proved, the graded Leibniz rule, pullback-commutation, and the coordinate-independence of d on manifolds."
+description: "Differential forms built from the determinant formula: the basis dx^I, the wedge product with associativity definitional, the exterior derivative with d^2 = 0 proved, the graded Leibniz rule, pullback-commutation, the coordinate-independence of d on manifolds, and the winding form, Poincaré lemma, and periods as the first pay-off."
 ---
 
 <!-- Breadcrumb Schema for SEO -->
@@ -495,7 +495,373 @@ The trap is defining $d$ on manifolds chart by chart without proving coordinate-
 </details>
 
 :::
-## 4. Problems
+## 4. Winding Forms, the Poincaré Lemma, and Periods
+
+**The question.** Theorem 2.2 ($d^2 = 0$) makes every exact form closed.
+The converse -- is every closed form exact? -- is the first serious
+question of the theory, and the answer is no. On $\mathbb{R}^2$ minus the
+origin there is a closed 1-form with no primitive, and on $\mathbb{R}^3$
+minus the origin a closed 2-form with none; yet the same expressions turn
+exact when a larger set is removed. The obstruction is invisible to any
+local computation: it lives in the integrals of the form over closed loops
+and closed surfaces, its **periods**. This section builds the two canonical
+examples, proves the Poincaré lemma -- closed means exact on star-shaped
+domains -- and states the period criterion that organizes the phenomenon.
+
+**Definition (closed, exact, period).** A smooth $k$-form field $\omega$ on
+$U$ is **closed** if $d\omega = 0$, and **exact** if $\omega = d\eta$ for
+some $(k{-}1)$-form $\eta$ on the same domain $U$; by Theorem 2.2 every
+exact form is closed. For a smooth curve $\gamma: [a, b] \to U$ and a
+1-form $\omega = \sum_i a_i\, dx^i$, the **line integral** is
+
+$$
+\int_\gamma \omega \;:=\; \int_a^b \sum_i a_i(\gamma(t))\; \gamma_i'(t)\; dt,
+$$
+
+and for a loop, meaning $\gamma(a) = \gamma(b)$, the value is a **period**
+of $\omega$. An orientation-preserving reparametrization leaves the value
+unchanged (the chain rule converts one parametrization's integrand into the
+other's).
+
+**Lemma 4.1 (fundamental theorem for line integrals).** For smooth $f$ on
+$U$ and smooth $\gamma: [a, b] \to U$:
+
+$$
+\int_\gamma df = f(\gamma(b)) - f(\gamma(a)).
+$$
+
+In particular the period of an exact 1-form over every loop is $0$.
+
+**Proof.** The chain rule computes the $t$-derivative of the composite:
+$\frac{d}{dt} f(\gamma(t)) = \sum_i \partial_i f(\gamma(t))\, \gamma_i'(t)$,
+which is exactly the integrand defining $\int_\gamma df$. The single
+variable fundamental theorem finishes:
+$\int_a^b \frac{d}{dt} f(\gamma(t))\, dt = f(\gamma(b)) - f(\gamma(a))$.
+For a loop the two endpoint values coincide. $\blacksquare$
+
+**Theorem 4.2 (the winding form is closed but not exact).** On $U =
+\mathbb{R}^2 \setminus \{0\}$ define the **winding form**
+
+$$
+\omega := \frac{-y\, dx + x\, dy}{x^2 + y^2}.
+$$
+
+Then: $\omega$ is closed; the unit circle $\gamma(t) = (\cos t, \sin t)$
+has period $\int_\gamma \omega = 2\pi$, so $\omega$ is not exact; and more
+generally every loop in $U$ satisfies $\int_\gamma \omega = 2\pi\,
+\operatorname{ind}(\gamma)$ for a well-defined integer
+$\operatorname{ind}(\gamma)$, the **index** or winding number of $\gamma$
+about the origin.
+
+**Proof.** *Closedness.* Write $P = -y/\delta$ and $Q = x/\delta$ with
+$\delta = x^2 + y^2$, so $\omega = P\, dx + Q\, dy$. The insertion rules
+(Lemma 1.1) kill the diagonal terms of $dP \wedge dx$ and $dQ \wedge dy$,
+leaving
+
+$$
+d\omega = (Q_x - P_y)\, dx \wedge dy,
+\qquad\qquad
+Q_x = \frac{y^2 - x^2}{\delta^2},
+\qquad
+P_y = \frac{y^2 - x^2}{\delta^2},
+$$
+
+so $d\omega = 0$: the two coefficients cancel identically on $U$.
+
+*The period over the unit circle.* Along $\gamma$ we have $\delta = 1$, and
+the numerator read on the velocity is $(-\sin t)(-\sin t) + (\cos t)(\cos
+t) = 1$, so
+
+$$
+\int_\gamma \omega = \int_0^{2\pi} 1\; dt = 2\pi.
+$$
+
+*Not exact.* Suppose $\omega = df$ on $U$. The circle is a loop: it starts
+where it ends. Lemma 4.1 would force $2\pi = f(\gamma(2\pi)) -
+f(\gamma(0)) = 0$, a contradiction; no primitive exists on $U$.
+
+*All periods are integer multiples.* Let $\gamma$ be any loop in $U$. Along
+$\gamma$ one can track a smooth polar angle: there is a smooth $\theta: [a,
+b] \to \mathbb{R}$ with $\gamma(t) = r(t)(\cos\theta(t), \sin\theta(t))$,
+$r(t) > 0$ (the lift's existence is the covering argument of [Level 3G,
+Section 3](/17-core-course/3g-fundamental-group/)). Differentiating the
+polar form and substituting into $\omega$: the terms in $r'$ cancel and
+$\omega(\gamma') = \theta'(t)$, so $\int_\gamma \omega = \theta(b) -
+\theta(a)$. Since the loop closes, $\gamma(b) = \gamma(a)$ forces
+$\theta(b) - \theta(a) = 2\pi m$, an integer multiple: the period counts
+net turns. $\blacksquare$
+
+**Remark (an angle that does not exist globally).** In polar coordinates
+$\omega$ is $d\theta$ wherever a polar angle is defined: the form measures
+turning, not position. On the plane slit along a ray, $\theta$ is globally
+smooth and $\omega = d\theta$ is exact there -- the origin is the only
+obstruction, and every loop avoiding it can unwrap. The next theorem meets
+the same phenomenon again, one dimension up.
+
+**Theorem 4.3 (solid angle: the same phenomenon one dimension up).** On $V
+= \mathbb{R}^3 \setminus \{0\}$, with $\rho = (x^2 + y^2 + z^2)^{1/2}$,
+define the **solid-angle form**
+
+$$
+\eta := \frac{x\, dy \wedge dz + y\, dz \wedge dx + z\, dx \wedge
+dy}{\rho^3}.
+$$
+
+Then: $\eta$ is closed but not exact, and its period over the unit sphere
+is $4\pi$. On $V' = \mathbb{R}^3 \setminus L$, where $L$ is the entire
+z-axis, the same form *is* exact.
+
+**Proof.** *Closedness.* Write $\eta = A_1\, dy \wedge dz + A_2\, dz
+\wedge dx + A_3\, dx \wedge dy$ with $(A_1, A_2, A_3) = (x, y, z)/\rho^3$,
+the flux form of the radial field of strength $\rho^{-2}$. By the insertion
+rules (Lemma 1.1), in $dA_1 \wedge dy \wedge dz$ only the $\partial_1 A_1$
+term survives -- a repeated $dy$ or $dz$ kills the rest -- and similarly
+for the other two slots, so
+
+$$
+d\eta = \big( \partial_1 A_1 + \partial_2 A_2 + \partial_3 A_3 \big)\,
+dx \wedge dy \wedge dz,
+$$
+
+the divergence of the radial field. The quotient rule gives $\partial_1 A_1
+= \rho^{-3} - 3x^2 \rho^{-5}$ and its two coordinate siblings, so the sum
+is $3\rho^{-3} - 3\rho^2 \rho^{-5} = 0$ on $V$: the $1/\rho^3$ decay is
+exactly what balances the spreading of the flux. (Compare Theorem 4.2:
+there two coefficients cancel; here a divergence sums three to zero.)
+
+*The period over the unit sphere.* Let $S$ be the unit sphere, outward
+oriented. At $p \in S$ the radial vector is $p$ itself ($\rho = 1$), so
+$\eta$ evaluated on tangent vectors $u, w$ at $p$ is $\det(p, u, w) = p
+\cdot (u \times w)$: the signed area of the parallelogram the two tangents
+span at $p$. Restricted to $S$, $\eta$ is the sphere's own area form. In
+spherical coordinates on $\rho = 1$ ($x = \sin\varphi \cos\theta$, $y =
+\sin\varphi \sin\theta$, $z = \cos\varphi$), that area form is
+$\sin\varphi\, d\varphi \wedge d\theta$, so
+
+$$
+\int_S \eta = \int_0^{2\pi} \!\!\int_0^{\pi} \sin\varphi\; d\varphi\,
+d\theta = 2 \cdot 2 = 4\pi.
+$$
+
+*Not exact.* Suppose $\eta = d\zeta$ on $V$. The fundamental theorem for
+forms over chains -- $\int_C d\zeta = \int_{\partial C} \zeta$, the
+generalised Stokes theorem proved on the next page (the one input this
+section borrows forward; its $k = 1$ case is Lemma 4.1) -- applied to the
+boundaryless chain $C = S$ would give $4\pi = \int_S d\zeta = \int_{\partial
+S} \zeta = 0$. Contradiction.
+
+*Exact once the axis is deleted.* On $V' = \mathbb{R}^3 \setminus L$ the
+azimuthal angle $\theta$ is defined and smooth at every point (the axis is
+precisely where it would be ambiguous), and $\cos\varphi = z/\rho$ is
+smooth on $V'$. The spherical factorization $\eta = \sin\varphi\,
+d\varphi \wedge d\theta$ holds wherever the angles are defined -- the
+pullback computation is the $\rho$-scaled version of the sphere's, the
+$\rho^3$ denominator cancelling the $\rho^2$ area growth. Set $\zeta :=
+-\cos\varphi\, d\theta$; then, by the graded Leibniz rule (Theorem 2.3)
+and $d^2 = 0$,
+
+$$
+d\zeta = -\,d(\cos\varphi) \wedge d\theta - \cos\varphi\, d(d\theta) =
+\sin\varphi\, d\varphi \wedge d\theta = \eta
+$$
+
+on $V'$: the form acquires a primitive. $\blacksquare$
+
+**Remark (exactness belongs to the domain).** The expression $\eta$ is the
+same formula in both computations; what changed is the ambient set.
+Deleting the point leaves an unremovable $4\pi$ obstruction; deleting the
+whole axis lets the angle function exist globally and the obstruction
+dissolves into $-\cos\varphi\, d\theta$. Periods see holes, and holes are
+data about the domain, not the formula.
+
+**Theorem 4.4 (Poincaré lemma).** Let $U \subseteq \mathbb{R}^n$ be open
+and star-shaped with respect to $p$: for every $x \in U$ the segment
+$\{p + t(x - p) : t \in [0, 1]\}$ lies in $U$. Every convex open set is
+star-shaped (take any of its points), so the theorem covers balls, boxes,
+and intervals. Then every closed $k$-form on $U$ with $k \geq 1$ is exact.
+
+**Proof sketch (the homotopy operator).** Translate $p$ to the origin and
+expand $\omega = \sum_I a_I\, dx^I$ over increasing $I$, $|I| = k$. Define
+$H\omega$ by integrating each coefficient along the radius from the origin
+to $x$, with the radial coordinates wedged into the freed slots:
+
+$$
+(H\omega)(x) = \sum_{I} \sum_{q=1}^{k} (-1)^{q-1} \Big( \int_0^1 t^{k-1}\,
+a_I(tx)\; dt \Big) x_{i_q}\, dx^{i_1} \wedge \cdots \wedge
+\widehat{dx^{i_q}} \wedge \cdots \wedge dx^{i_k},
+$$
+
+where the hat omits the factor and $(-1)^{q-1}$ is the insertion sign
+sorting the radial coordinate into slot $q$ (Lemma 1.1). The operator
+serves the identity
+
+$$
+d(H\omega) + H(d\omega) = \omega - \omega_0,
+$$
+
+where $\omega_0$ is the pullback of $\omega$ along the constant map $x
+\mapsto 0$, vanishing for $k \geq 1$ because every basis factor $dx^i$
+pulls back to $0$. The verification is a term-by-term chase on one monomial
+$a_I\, dx^I$. Differentiating the coefficient inside $d(H\omega)$ produces
+$\int_0^1 t^{k-1} \sum_j \partial_j a_I(tx)\, x_j\; dt$ -- the radial
+portion of $H(d\omega)$ -- and adjoining $k t^{k-1} a_I(tx)$ makes a total
+$t$-derivative by the product rule,
+
+$$
+\frac{d}{dt}\big( t^k a_I(tx) \big) = k t^{k-1} a_I(tx) + t^k \sum_j
+\partial_j a_I(tx)\, x_j,
+$$
+
+whose integral over $[0, 1]$ telescopes to $a_I(x)$: that reproduces the
+$\omega$ on the identity's right side. What remains of $d(H\omega)$ lands
+on the wedge slots and cancels the wedge-slot terms of $H(d\omega)$ by the
+insertion rules, with the mixed partials equated by Clairaut's theorem --
+the same paired cancellation as in Theorem 2.2, with more indices to
+carry. (The full expansion is mechanical bookkeeping and a recommended
+self-test.) Now let $d\omega = 0$: the identity collapses to $\omega = d(H
+\omega) + H(0) = d(H\omega)$, and the primitive is exhibited.
+$\blacksquare$
+
+**Remark (closed is locally exact).** Every point of an arbitrary open $U$
+has a closed box inside it, and boxes are convex, hence star-shaped: the
+Poincaré lemma applies to any closed form restricted to that box. So a
+closed form is always locally exact; only the gluing of the local
+primitives can fail, and Theorem 4.2 shows it failing. The periods are
+exactly what the local primitives disagree about.
+
+**Theorem 4.5 (period criterion for 1-forms).** Let $U$ be open and
+connected. A closed 1-form $\omega$ on $U$ is exact if and only if
+$\int_\gamma \omega = 0$ for every loop $\gamma$ in $U$.
+
+**Proof.** *Only if:* Lemma 4.1. *If:* an open connected subset of
+$\mathbb{R}^n$ is smoothly path connected (chain overlapping small balls;
+round the polygonal path at the joins). Fix $p_0 \in U$ and define $f(x)$
+as the integral of $\omega$ along a smooth path from $p_0$ to $x$. The
+value is well defined: two paths, the second traversed in reverse,
+concatenate into a loop, and the two integrals differ by that loop's
+period, which is $0$ by hypothesis. For the differential, append to a fixed
+path from $p_0$ to $a$ the short segment from $a$ to $a + te_i$: for small
+$t$,
+
+$$
+\frac{f(a + te_i) - f(a)}{t} = \frac{1}{t} \int_0^t \omega(a + s e_i)(e_i)\;
+ds \;\longrightarrow\; \omega_i(a),
+$$
+
+by the one-variable fundamental theorem and continuity of the coefficient.
+All partials of $f$ exist, are continuous, and equal the coefficients:
+$df = \omega$. $\blacksquare$
+
+**Theorem 4.6 (periods classify closed forms: de Rham's theorem, named not
+proved).** For $k > 1$ the same criterion holds once integration over
+chains exists (next page): a closed $k$-form on an open set is exact if and
+only if its integral over every closed $k$-chain vanishes. Behind the
+criterion stands the classification: fixing one representative cycle per
+hole, the map sending a closed form to its list of periods is surjective,
+and two closed forms share all periods exactly when they differ by an
+exact form. The vector space of closed-mod-exact classes is the **de Rham
+cohomology**, and the statement that periods classify it is **de Rham's
+theorem** (Georges de Rham, 1931); it is named here, not proved. The
+winding form is the running prototype: the functional $\gamma \mapsto
+\frac{1}{2\pi} \int_\gamma \omega$ is precisely the information that
+survives on cohomology, one number per hole.
+
+**Remark (three views of one integer).** For a loop $\gamma$ about the
+origin, Theorem 4.2's integer $\operatorname{ind}(\gamma) = \frac{1}{2\pi}
+\int_\gamma \omega$ is the same integer that [Level 3E, Section
+2](/17-core-course/3e-singular-chains/) calls the **degree** of $\gamma$
+viewed as a map $S^1 \to S^1$ -- computed there by counting signed
+preimages of a regular value -- and the same integer whose loop class
+generates $\pi_1(S^1) \cong \mathbb{Z}$ in [Level 3G, Section
+3](/17-core-course/3g-fundamental-group/) -- computed there by the lifting
+argument quoted in Theorem 4.2's proof. The analytic period, the oriented
+preimage count, and the fundamental-group generator are three views of one
+integer. Homotopy invariance, available in each of the three languages, is
+what certifies that they agree on every loop; the period machinery of this
+page is the version that survives into cohomology.
+
+**Quick check.**
+:::note[Quick check]
+
+1. (E) Compute $d$ of the winding form in coordinates and name the two
+   quantities that cancel.
+2. (E) Evaluate the winding form on the unit circle's velocity and carry
+   out the period integral.
+3. (M) Why does the $2\pi$ period over the unit circle rule out a global
+   primitive?
+4. (M) Show the solid-angle form pulls back to the sphere's area form and
+   compute its $4\pi$ period.
+5. (M) Explain why deleting the z-axis makes the solid-angle form exact.
+6. (H) Formulate the homotopy-operator identity and how it yields the
+   Poincaré lemma.
+7. (H) Construct the primitive of a closed 1-form whose loop-periods all
+   vanish on a connected open set.
+8. (H) Connect the normalized winding period to 3E's degree and to 3G's
+   generator of $\pi_1(S^1)$.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: the radial field has strength one at $\rho = 1$, so the form reads
+off a three-row determinant -- position row, then the two tangent rows --
+which in spherical coordinates is the Jacobian factor of the sphere's
+parametrization.
+
+Slot 8: check agreement first on the identity loop, where every
+construction visibly returns $1$; each construction is homotopy-invariant
+in its own language, so agreement propagates from that one loop to all
+loops.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** With $P = -y/(x^2+y^2)$ and $Q = x/(x^2+y^2)$, the exterior
+derivative reduces to $(Q_x - P_y)\,dx \wedge dy$; differentiating each
+coefficient by the quotient rule produces the same value $(y^2 -
+x^2)/(x^2 + y^2)^2$ in both slots, so the difference vanishes identically
+-- closedness rests on that exact cancellation. **2.** Along $\gamma(t) =
+(\cos t, \sin t)$ the denominator is $1$ and the numerator on the velocity
+reads $\sin^2 t + \cos^2 t = 1$, so the pulled-back integrand is the
+constant $1$ and the integral over the full turn is $2\pi$. **3.** A
+primitive would force every loop integral to vanish, because the fundamental
+theorem evaluates it as a difference of endpoint values and a loop's
+endpoints coincide; the measured $2\pi$ contradicts that. **4.** At $\rho =
+1$ the form evaluates as the determinant with rows position, $u$, $w$,
+which is the parallelogram area at the point -- the sphere's own area
+element, $\sin\varphi$ per unit angle-pair -- and $\int_0^{\pi}
+\sin\varphi\, d\varphi = 2$ per azimuthal turn, giving $4\pi$. **5.** Away
+from the axis the azimuth $\theta$ is a globally well-defined smooth
+function, so $\eta = \sin\varphi\, d\varphi \wedge d\theta$ becomes $d$ of
+$-\cos\varphi\, d\theta$; near the origin no such global azimuth can exist,
+which is why deleting only the point keeps the form non-exact. **6.** $H$
+integrates coefficients along radii: in $d(H\omega)$ the $t$-derivative of
+$t^k a_I(tx)$ telescopes to $a_I(x)$, reproducing $\omega$, while the
+wedge-slot derivatives cancel the corresponding terms of $H(d\omega)$; with
+$d\omega = 0$ and the constant-map pullback zero, the identity collapses to
+$\omega = d(H\omega)$. **7.** Fix a basepoint and set $f(x)$ equal to the
+integral of $\omega$ along any smooth path from the basepoint to $x$;
+vanishing loop-periods make the path choice irrelevant, and differentiating
+along appended coordinate segments recovers each component, so $df =
+\omega$. **8.** On the identity loop all three return $1$: the period over
+$2\pi$, the regular-value degree of 3E Section 2, and the class generating
+$\pi_1(S^1) \cong \mathbb{Z}$ of 3G Section 3; homotopy invariance in each
+language then forces the agreement on every loop.
+
+The trap is concluding exactness from local evidence: closedness is a
+pointwise computation and the Poincaré lemma is a statement about
+star-shaped patches -- a form can be locally a differential everywhere on
+$U$ and still fail to be one on $U$ if a single period refuses to vanish.
+
+</div>
+</details>
+
+:::
+## 5. Problems
 
 1. Prove that $dx^I = 0$ as an alternating map whenever $I$ has a repeated
    index. (§1 – two rows of the determinant matrix coincide.)
