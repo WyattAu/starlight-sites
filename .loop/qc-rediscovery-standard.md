@@ -2732,3 +2732,26 @@ details (stage-m), stage-d block-1 A3/A4 answer-question mismatch fixed.
 h5 truncation was already repaired earlier; 1d:379 verified canonical.
 
 CORPUS: 277 QC ladders, gate v1.4 six rules all zero, KaTeX 0 hard.
+
+## PHYSICS PARITY FRONT: TAYLOR CLOSED TO 73% (2026-12-18)
+
+First physics-side book audit: Taylor Classical Mechanics
+(docs/comparisons/taylor-mechanics-mapping.md, 59 topic row-groups).
+Gap ladders same day: 17_drag-and-air-resistance (ch 2: linear/quadratic
+drag, terminal velocity, charged particle in B), 18_calculus-of-variations
+(ch 6: fundamental lemma PROVED retiring the 3.2 Ponder, brachistochrone,
+catenary, Euler-Lagrange -> Noether bridge, geodesics), 6_central-force 6.7
+(scattering: impact parameter, d(sigma)/d(Omega), Rutherford csc^4 law,
+forward divergence + screening), 8_rigid-body 8.10 (Foucault derivation,
+Omega cos(lambda), Pantheon numbers).
+
+Taylor coverage: 43/59 full (73%), 11 partial, 4 uncovered (Kepler
+time-of-flight, double-pendulum chaos, continuum elasticity, +1 row),
+1 divergent (chaos chapter leads logistic-map -- deliberate).
+Physics corpus: 78 chapters + 2 new + 2 extended. Fleet: 282 ladders
+gate v1.4 all zero, KaTeX 0 hard at 3,425 files.
+
+Notable: Bertrand's theorem PROVED in 9_problem-set P18 exceeds Taylor's
+statement; ch 12 chaos coverage stronger than assumed (Poincare sections,
+Feigenbaum, Lyapunov); 9.17's e^x cos y example doubles as Rudin ex 9.17.
+Queue: Griffiths E&M -> Schroeder Thermal -> Griffiths QM audits.

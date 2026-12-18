@@ -48,8 +48,12 @@ ledger). Statuses updated as phases land.
    closed, remaining partials named in their rows. Revisit only on
    demonstrated audience demand. Matrix header stats refreshed.
 5. PHYSICS PARITY FRONT (opened 2026-12-18): Taylor Classical Mechanics
-   audit in flight (docs/comparisons/taylor-mechanics-mapping.md); queue:
-   Griffiths Electrodynamics -> Schroeder Thermal -> Griffiths QM.
+   audit DONE + gap ladders DONE same day -- 43/59 full (73%), 11 partial,
+   4 uncovered (Kepler time-of-flight, double-pendulum chaos, continuum
+   elasticity, +1). New chapters: 17_drag-and-air-resistance,
+   18_calculus-of-variations; extensions: 6_central-force-problems 6.7
+   (scattering + Rutherford), 8_rigid-body-dynamics 8.10 (Foucault).
+   Queue: Griffiths Electrodynamics -> Schroeder Thermal -> Griffiths QM.
    Pattern per book: audit -> map -> gap ladders -> gate-verified.
 5. Non-goal: topics ❌ in every book (e.g. intuitionistic logic) unless the
    course takes a documented divergent (🔄) position.
