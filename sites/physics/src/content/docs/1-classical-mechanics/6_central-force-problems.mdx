@@ -225,9 +225,160 @@ $\blacksquare$
 
 </details>
 
+### 6.7 Scattering Cross-Sections and the Rutherford Formula
+
+Section 6.6 solved the orbit of a single scattered particle: given the impact parameter, the
+hyperbola geometry fixed the outgoing angle. A scattering experiment runs the inverse problem
+statistically. A uniform beam streams past the force centre, and a detector records how many
+particles arrive per unit solid angle at each scattering angle $\Theta$. The object connecting that
+count to the force law is the **differential cross-section**. Deriving it for the Coulomb force is
+among the most consequential calculations in physics: Rutherford used exactly this analysis to
+locate the atomic nucleus in 1911, and it remains the template for every scattering experiment
+since, from electron diffraction to collider physics.
+
+**The impact parameter.** Launch a particle of mass $m$ from far away with asymptotic speed
+$v_\infty$, aimed along a straight line parallel to the $z$-axis. The **impact parameter** $b$ is
+the perpendicular distance between that incoming line and a parallel axis through the force centre.
+Angular momentum conservation turns it into the single dial controlling the encounter:
+
+$$
+l = mv_\infty b
+$$
+
+So $b = 0$ is a head-on collision, while large $b$ is a distant fly-by that barely feels the force.
+
+**The deflection function.** Inverting the $\cot(\Theta/2)$ law of Section 6.6 expresses the
+scattering angle as a function of the aim offset:
+
+$$
+\Theta(b) = 2\arctan\left(\frac{k}{2Eb}\right)
+$$
+
+The map is monotonically decreasing for repulsive Coulomb scattering: $b \to 0$ backscatters the
+particle ($\Theta \to \pi$), while $b \to \infty$ leaves it nearly undisturbed ($\Theta \to 0$).
+Each annulus of aim offsets therefore maps onto one cone of outgoing angles. For potentials where
+$\Theta(b)$ is not monotone -- a hard-sphere shadow, or an attraction strong enough to loop the
+particle through $\Theta \gt \pi$ -- several branches $b_i(\Theta)$ contribute at once, and the
+cross-section below gains a sum over them. Coulomb repulsion has a single branch, which keeps the
+calculation clean.
+
+**From beam geometry to cross-section.** Let the beam cross a plane far upstream with flux $F$
+particles per unit area per unit time, aimed at a target foil carrying $n_t$ centres per unit area.
+The particles destined to scatter between $\Theta$ and $\Theta + d\Theta$ are exactly those
+launched through the annulus between $b$ and $b + db$, of area $d\sigma = 2\pi b\, db$. Axial
+symmetry spreads that annulus uniformly over the cone of solid angle
+$d\Omega = 2\pi \sin\Theta\, d\Theta$. Particle conservation equates the two counts, and dividing
+them gives an effective target area per unit solid angle:
+
+$$
+\frac{d\sigma}{d\Omega} = \frac{b}{\sin\Theta}\left\lvert\frac{db}{d\Theta}\right\rvert
+$$
+
+The measurable prediction follows at once: a detector subtending $\Delta\Omega$ at angle $\Theta$
+counts
+
+$$
+dN(\Theta) = F\, n_t\, \frac{d\sigma}{d\Omega}\, \Delta\Omega
+$$
+
+per unit time, so the differential cross-section is precisely what the experiment reads off. The
+formula assumes a **thin target**: each particle samples at most one centre, so the deflections are
+single-scattering. In a thick foil, many small forward deflections accumulate statistically
+(**multiple scattering**), broadening the forward peak without changing the single-event law.
+
+**A cross-check: the small-angle limit.** For $b \gg k/E$ the deflection is tiny, and the impulse
+approximation should reproduce $\Theta(b)$. The transverse impulse is the transverse force times
+the encounter time: $F_\perp \approx k/b^2$ acting over $\Delta t \approx 2b/v_\infty$, so
+$v_\perp \approx 2k/(mv_\infty b)$ and
+
+$$
+\Theta \approx \frac{v_\perp}{v_\infty} = \frac{2k}{mv_\infty^2 b} = \frac{k}{Eb}
+$$
+
+Expanding the exact result for small argument, $\Theta = 2\arctan(k/2Eb) \approx k/Eb$: the two
+agree. The strong-scattering regime is where the orbit analysis is irreplaceable -- the impulse
+picture fails badly near head-on, where the force never stays small.
+
+**The Rutherford cross-section.** Everything now follows from Section 6.6's relation
+$b = \frac{k}{2E}\cot(\Theta/2)$. Differentiating:
+
+$$
+\left\lvert\frac{db}{d\Theta}\right\rvert = \frac{k}{4E}\,\csc^2\frac{\Theta}{2}
+$$
+
+Substituting into the general definition and using $\sin\Theta = 2\sin(\Theta/2)\cos(\Theta/2)$:
+
+$$
+\frac{d\sigma}{d\Omega} = \left(\frac{k}{4E}\right)^2 \frac{1}{\sin^4(\Theta/2)}
+$$
+
+This is the **Rutherford cross-section**. Three features deserve attention. First, every trace of
+the orbit geometry has collapsed into the single angular factor $\csc^4(\Theta/2)$; the potential
+strength enters only through the length scale $k/4E$. Second, the result is proportional to $k^2$,
+so it is identical for repulsive and attractive inverse-square forces -- the same curve would
+describe a comet gravitationally scattered by a star. Third, every differential rate carries an
+$E^{-2}$: quadrupling the beam energy cuts each rate by a factor of sixteen.
+
+**Why the formula diverges forward.** As $\Theta \to 0$, $\sin^4(\Theta/2) \to 0$ and the
+differential cross-section blows up without bound. The divergence is physical, not a mathematical
+failure. An inverse-square force has infinite range: a particle flying past at $b = 10^9\,\mathrm{fm}$
+still absorbs a minute transverse impulse, and an ever-larger annulus of aim offsets feeds the
+ever-narrower forward cone. Integrating over angles down to a cutoff $\Theta_{\min}$ gives a total
+cross-section $\sigma \propto 1/\sin^2(\Theta_{\min}/2)$, which grows without limit as the cutoff
+recedes -- the signature of a force that never switches off. Real targets never diverge: in an
+atom, the nuclear charge is screened by the $Z$ electrons beyond roughly the atomic radius,
+$b \sim 10^5\,\mathrm{fm}$, so angles below about $k/(2Eb) \sim 0.01^\circ$ are suppressed and the
+forward divergence is capped.
+
+**Counting everything beyond a given angle.** Integrating the differential cross-section from
+$\Theta_0$ up to the backward direction gives the cumulative rate per target centre:
+
+$$
+\sigma(\Theta \gt \Theta_0) = \pi\left(\frac{k}{2E}\right)^2 \cot^2\frac{\Theta_0}{2}
+$$
+
+Every event with impact parameter below $b(\Theta_0) = (k/2E)\cot(\Theta_0/2)$ lands beyond
+$\Theta_0$ -- the disk of area $\pi b^2$ is the whole story, and the cotangent just re-expresses
+it. This formula quantifies the rarity the experimenters saw: raising the threshold angle sharply
+starves the backward hemisphere, while relaxing it toward $\Theta_0 \to 0$ recovers the divergent
+total. It is also the practical form for designing a detector: choose the angular threshold, and
+the predicted count per foil follows from the areal density $n_t$ alone.
+
+**When is the classical treatment valid?** The orbit picture treats the alpha as a point following
+a definite trajectory, which requires the de Broglie wavelength to be small against the geometric
+scales of the encounter. For a $5\,\mathrm{MeV}$ alpha,
+$\lambda = h/\sqrt{2mE} \approx 1\,\mathrm{fm}$, while the closest approaches that matter are tens
+of femtometres -- the wave nature is invisible, and the classical $\csc^4$ law holds exactly,
+verified by Geiger and Marsden to half a percent across the whole angular range in 1913.
+
+At the backward end the formula is well behaved: at $\Theta = \pi$ it reduces to the finite value
+$(k/4E)^2$. That finite backscatter is exactly what made the 1909 Geiger--Marsden experiment
+decisive. Most alphas passing through a gold foil emerged barely deflected, but of order one in ten
+thousand came back at $\Theta \gt 90^\circ$. In Thomson's plum-pudding model the encounters were
+predicted to accumulate to less than about a degree, making any measurable backward rate
+impossible. Rutherford's orbit analysis of Section 6.6 converts the measurement into a size: a
+$5\,\mathrm{MeV}$ alpha turned around head-on approaches to $r_{\min} = k/E \approx
+45\,\mathrm{fm}$ of the gold centre, so the positive charge must be packed within roughly that
+radius -- the first quantitative bound on the nuclear size.
+
+**A numerical check.** For a $5.0\,\mathrm{MeV}$ alpha on gold,
+$k = Z_1 Z_2 e^2/(4\pi\epsilon_0) = 2 \times 79 \times 1.44\,\mathrm{MeV\,fm} \approx
+227\,\mathrm{MeV\,fm}$, so $k/4E \approx 11.4\,\mathrm{fm}$. At $\Theta = 90^\circ$,
+$\sin^4(45^\circ) = 1/4$, giving
+
+$$
+\frac{d\sigma}{d\Omega} = 4 \times (11.4\,\mathrm{fm})^2 \approx 5.2 \times 10^2\,\mathrm{fm^2/sr}
+$$
+
+The backward rate falls slowly ($150^\circ$ is only weaker by the factor
+$\sin^4(75^\circ)/\sin^4(45^\circ) \approx 0.13$), while the $10^\circ$ forward rate is some four
+thousand times the $90^\circ$ rate. And a $150^\circ$ deflection demands aiming within
+$b = (k/2E)\cot(75^\circ) \approx 6\,\mathrm{fm}$ of head-on -- roughly one part in twenty-four
+thousand of an atomic radius, which is why backward events were so rare and so telling.
+
 ## Intuition
 
-Central force problems describe motion under forces that point toward or away from a fixed center. The key insight is that angular momentum is conserved, confining motion to a plane. The effective potential combines the real potential with the centrifugal barrier, creating an energy landscape that determines the orbit shape. For attractive inverse-square forces, the orbits are conic sections: circles, ellipses, parabolas, or hyperbolas. Rutherford scattering shows how alpha particles deflected by the Coulomb force reveal the atomic nucleus. The orbit equation transforms the problem from tracking position versus time to tracking the trajectory shape directly, eliminating time as a variable.
+Central force problems describe motion under forces that point toward or away from a fixed center. The key insight is that angular momentum is conserved, confining motion to a plane. The effective potential combines the real potential with the centrifugal barrier, creating an energy landscape that determines the orbit shape. For attractive inverse-square forces, the orbits are conic sections: circles, ellipses, parabolas, or hyperbolas. Rutherford scattering shows how alpha particles deflected by the Coulomb force reveal the atomic nucleus. The orbit equation transforms the problem from tracking position versus time to tracking the trajectory shape directly, eliminating time as a variable. The differential cross-section of Section 6.7 is the statistical bridge: it turns the single-orbit deflection law into the angular distribution of counts a detector actually records.
 
 ## Common Mistakes
 
@@ -239,6 +390,70 @@ Bertrand's theorem states that only the Kepler potential ($V \propto 1/r$) and t
 
 **Mistake 3: Mixing up the semi-latus rectum with the semi-major axis**
 The semi-latus rectum $p = l^2/(mk)$ determines the shape of the orbit, while the semi-major axis $a$ determines the energy via $E = -k/(2a)$. For a circular orbit $p = a$, but for eccentric orbits $p < a$. Using $p$ in place of $a$ in energy formulas gives incorrect results.
+
+:::note[Quick check]
+
+1. (E) Define the impact parameter for a beam particle aimed at a force centre, and connect it
+   to the conserved angular momentum of the orbit.
+2. (M) Justify the annulus-to-cone argument behind
+   $d\sigma/d\Omega = (b/\sin\Theta)\,\lvert db/d\Theta\rvert$, naming what plays the role of
+   target area and what plays the role of solid angle.
+3. (M) Derive $\lvert db/d\Theta\rvert$ for repulsive Coulomb scattering, starting from the
+   $\cot(\Theta/2)$ law of Section 6.6, and say why the sign does not survive.
+4. (H) Assemble the full Rutherford cross-section in terms of $k$, $E$, and $\Theta$, and state
+   how the rates scale when the beam energy doubles.
+5. (M) Show that the eccentricity of the scattering hyperbola fixes the deflection through
+   $\sin(\Theta/2) = 1/e$.
+6. (H) Explain the forward divergence at $\Theta \to 0$: which property of the force causes it,
+   and how a real atom caps it.
+7. (H) Estimate $d\sigma/d\Omega$ at $\Theta = 90^\circ$ for a $5\,\mathrm{MeV}$ alpha on gold
+   ($Z = 79$), quoting the single input constant needed besides $E$.
+8. (H) Predict where the classical Rutherford description breaks down at each end of the angular
+   range, naming the physics at both ends.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: start from $b = (k/2E)\cot(\Theta/2)$ and differentiate -- the derivative of cotangent is
+minus cosecant squared, and the modulus discards the sign. Slot 6: ask which annulus of aim offsets
+maps into a narrow forward cone, and what the electron cloud does to the force law once $b$ grows
+comparable to the atomic radius.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $b$ is the perpendicular distance between the incoming asymptote and a parallel line through
+the centre; the conserved angular momentum is $l = mv_\infty b$, so $b = l/(mv_\infty)$ and $b = 0$
+means head-on. **2.** The beam annulus of area $2\pi b\, db$ feeds the cone of solid angle
+$2\pi\sin\Theta\, d\Theta$; equating the counts and dividing one by the other turns the annulus
+area into an effective area per steradian. **3.** Inverting the Section 6.6 law gives
+$b = (k/2E)\cot(\Theta/2)$; differentiating yields $(k/4E)\csc^2(\Theta/2)$, negative before the
+modulus because bigger deflections come from smaller offsets. **4.**
+$d\sigma/d\Omega = (k/4E)^2\csc^4(\Theta/2)$; each rate carries $E^{-2}$, so doubling the beam
+speed quarters every differential rate. **5.** The orbit reaches infinity where
+$1 + e\cos\phi = 0$, so the two asymptotes sit at $\phi = \pi \pm \arccos(1/e)$; their opening
+angle, complementary to the deflection, gives $\sin(\Theta/2) = 1/e$. **6.** The inverse-square
+force never switches off, so an unbounded annulus of distant fly-bys drains into the forward cone
+and the integrated rate diverges; electron screening shuts the nuclear force down beyond the
+atomic radius and caps it. **7.** With $k = Z_1 Z_2 e^2/4\pi\epsilon_0 \approx
+227\,\mathrm{MeV\,fm}$, $k/4E \approx 11.4\,\mathrm{fm}$ and $\csc^4(45^\circ) = 4$, giving about
+$520\,\mathrm{fm^2}$ per steradian. **8.** Forward: screening by atomic electrons cuts the force
+off at large $b$. Backward: at small enough closest approach the alpha begins to probe nuclear
+structure and size effects beyond point-Coulomb.
+
+The recurring trap is reading $\Theta(b)$ backwards: $b$ is the aiming input handed to the force
+centre and $\Theta$ is the measured output, and swapping them mangles the formula instead of
+inverting it.
+
+</div>
+</details>
+
+:::
 
 ## Cross-References
 

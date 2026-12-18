@@ -280,7 +280,7 @@ $\blacksquare$
 
 ## Intuition
 
-Rigid body dynamics is the physics of how objects spin and tumble. The inertia tensor is like a map of how resistant an object is to rotation about different axes. A figure skater pulling in their arms speeds up because the same angular momentum must be conserved with a smaller moment of inertia. The truly counterintuitive result is the tennis racket theorem: a body spinning about its intermediate axis is unstable, while rotation about the largest or smallest axis is stable. Try flipping a phone end-over-end and then side-to-side and you will see this asymmetry. Gyroscopic precession is like a spinning top following the slope of a hill it cannot fall down: gravity tries to tilt the angular momentum vector, but the torque only rotates it around the vertical, creating that characteristic wobble.
+Rigid body dynamics is the physics of how objects spin and tumble. The inertia tensor is like a map of how resistant an object is to rotation about different axes. A figure skater pulling in their arms speeds up because the same angular momentum must be conserved with a smaller moment of inertia. The truly counterintuitive result is the tennis racket theorem: a body spinning about its intermediate axis is unstable, while rotation about the largest or smallest axis is stable. Try flipping a phone end-over-end and then side-to-side and you will see this asymmetry. Gyroscopic precession is like a spinning top following the slope of a hill it cannot fall down: gravity tries to tilt the angular momentum vector, but the torque only rotates it around the vertical, creating that characteristic wobble. Point the spinning frame at the Earth itself and the transport theorem yields the Foucault pendulum's slow plane precession, derived in Section 8.10.
 
 ### 8.9 Worked Example: Inertia Tensor of a Uniform Rod
 
@@ -325,6 +325,109 @@ $\blacksquare$
 
 </details>
 :::
+
+### 8.10 The Foucault Pendulum
+
+Every equation in this chapter was so far written in a frame rigidly attached to a spinning body.
+Turn the body into the Earth and the same machinery explains the most famous demonstration in
+experimental mechanics. A pendulum keeps its swing plane fixed with respect to inertial space
+while the ground rotates underneath it; to an Earth-bound observer the plane appears to precess.
+Leon Foucault hung a $67\,\mathrm{m}$ pendulum from the dome of the Panthéon in Paris in 1851 and
+watched it happen, giving the first tabletop-scale proof that the Earth turns.
+
+**Rotating-frame equations.** For any vector $\mathbf{A}$, the time derivative taken in a frame
+rotating with angular velocity $\boldsymbol{\omega}$ relates to the inertial derivative by the
+transport theorem that carried the proof of Euler's equations in Section 8.5:
+
+$$
+\left(\frac{d\mathbf{A}}{dt}\right)_{\mathrm{space}} =
+\left(\frac{d\mathbf{A}}{dt}\right)_{\mathrm{earth}} + \boldsymbol{\omega} \times \mathbf{A}
+$$
+
+Applying it twice to the bob's position and inserting Newton's second law gives the pendulum's
+equation in the Earth-fixed frame:
+
+$$
+m\ddot{\mathbf{r}} = \mathbf{T} + m\mathbf{g} - 2m\,\boldsymbol{\omega}\times\dot{\mathbf{r}}
+- m\,\boldsymbol{\omega}\times(\boldsymbol{\omega}\times\mathbf{r})
+$$
+
+Two fictitious forces appear. The centrifugal term is static in the Earth frame: it reduces
+apparent weight by up to $0.35\%$ at the equator (about half that in Paris) and merely defines the
+plumb-line vertical the pendulum hangs along; it cannot rotate anything. The Coriolis term is the
+entire effect: it is velocity-dependent and nudges the bob sideways on every pass.
+
+**Geometry at latitude.** Use local axes $x$ east, $y$ north, $z$ up, and let $\lambda$ be the
+angle between the local vertical and the Earth's rotation axis ($\lambda = 0$ at the pole,
+$\lambda = 90^\circ$ at the equator; the geographic latitude is $\phi = 90^\circ - \lambda$). The
+Earth's angular velocity then has components
+
+$$
+\boldsymbol{\omega} = \Omega\left(\cos\lambda\,\hat{y} + \sin\lambda\,\hat{z}\right), \qquad
+\Omega = \frac{2\pi}{86{,}164\,\mathrm{s}}
+$$
+
+For a pendulum of length $l$ in small oscillation, $\omega_0 = \sqrt{g/l} \gg \Omega$, the bob
+stays near $z \approx -l$ and the tension cancels the vertical terms to leading order. The
+horizontal Coriolis pieces of $-2\boldsymbol{\omega}\times\dot{\mathbf{r}}$ give
+
+$$
+\ddot{x} = -\omega_0^2 x + 2\Omega\cos\lambda\,\dot{y}, \qquad
+\ddot{y} = -\omega_0^2 y - 2\Omega\cos\lambda\,\dot{x}
+$$
+
+while the vertical piece $2\Omega\sin\lambda\,\dot{x}$ only modulates the tension, negligibly.
+
+**Solving by complex amplitude.** Combine the horizontal coordinates into the complex displacement
+$q = x + iy$; the two equations collapse to one:
+
+$$
+\ddot{q} + 2i\,\Omega\cos\lambda\,\dot{q} + \omega_0^2 q = 0
+$$
+
+Trying $q \propto e^{i\nu t}$ gives $\nu \approx -\Omega\cos\lambda \pm \omega_0$ to first order in
+$\Omega/\omega_0$, so
+
+$$
+q(t) = e^{-i\Omega\cos\lambda\, t}\left(Ae^{i\omega_0 t} + Be^{-i\omega_0 t}\right)
+$$
+
+The bracket is the ordinary planar swing at frequency $\omega_0$ -- a straight line for a pure
+back-and-forth release, a thin ellipse otherwise. The factor multiplying it rotates the entire
+pattern: the swing plane precesses about the vertical at rate
+
+$$
+\Omega_{\mathrm{prec}} = \Omega\cos\lambda = \Omega\sin\phi
+$$
+
+**Direction and limits.** The sign follows from the exponent. In the northern hemisphere
+($\cos\lambda \gt 0$) the plane rotates clockwise as seen from above; in the southern hemisphere
+it rotates counterclockwise; at the equator ($\lambda = 90^\circ$) it does not rotate at all. The
+pole checks the sign: there the swing plane is genuinely fixed in inertial space while the Earth
+turns counterclockwise beneath it, so an Earth-bound observer sees the plane sweep clockwise once
+per sidereal day, exactly as $\Omega\cos 0 = \Omega$ predicts. Note that this precession is
+kinematic -- a fictitious-force bookkeeping effect of the observer's rotating frame -- unlike the
+top precession of Section 8.7, which is driven by a real gravitational torque. Latitude encodes the
+whole geometry in one number: near the equator the effect dies out as $\cos\lambda \to 0$, which is
+why a pendulum in Quito barely drifts while one in Reykjavik nearly keeps pace with the sky, and a
+museum pendulum in the southern hemisphere simply runs the mirror image, counterclockwise.
+
+**Honest magnitudes.** The effect is real but small, and the numbers deserve care. The Panthéon
+pendulum had $l = 67\,\mathrm{m}$, giving the slow swing period
+$T = 2\pi\sqrt{l/g} \approx 16.4\,\mathrm{s}$. Paris sits at $\phi \approx 48.85^\circ$, so the
+plane turned at $\Omega\sin\phi \approx 5.5 \times 10^{-5}\,\mathrm{rad/s} \approx 11.3^\circ$ per
+hour, clockwise: a full circuit takes about $31.8\,\mathrm{h}$, roughly $271^\circ$ per day. Per
+swing the shift is only about $0.05^\circ$ -- invisible from one pass to the next, which is why the
+effect escaped notice for centuries. A bob moving at $0.4\,\mathrm{m/s}$ through the bottom of its
+arc feels a Coriolis acceleration $2\Omega v \approx 6 \times 10^{-5}\,\mathrm{m/s^2}$, roughly six
+millionths of $g$: the interest lies not in any single kick but in the relentless accumulation.
+Foucault's design insight was to make that accumulation visible -- a long wire for a slow,
+persistent swing and a heavy $28\,\mathrm{kg}$ bob to ride through air damping. Air resistance, not
+physics, was the engineering enemy: it kills an undriven pendulum within hours, which is why museum
+installations drive the swing electromagnetically. The full solution above also shows a subtlety
+the legend omits: unless the release is a perfectly straight back-and-forth ($B = 0$ after rotation
+to the swing axis), the path is a slowly rotating thin ellipse, and the Coriolis force pumps the
+minor axis on the same timescale as it turns the major one.
 
 ## Common Mistakes
 
