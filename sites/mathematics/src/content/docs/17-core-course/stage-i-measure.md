@@ -229,7 +229,7 @@ The Borel sets pass the audit, and the intervals price honestly.
 <summary>Nudges (slots 2 and 6)</summary>
 <div class="wn-spoiler-body">
 
-Slot 2: the CarathÃ©odory test says a set E is measurable when splitting ANY trial set T preserves outer measure: $\lambda^*(T) = \lambda^*(T \cap E) + \lambda^*(T \cap E^c)$.
+Slot 2: the Carathéodory test says a set E is measurable when splitting ANY trial set T preserves outer measure: $\lambda^*(T) = \lambda^*(T \cap E) + \lambda^*(T \cap E^c)$.
 
 Slot 6: $[0, 1]$ is covered by itself ($\lambda^* = 1$); a two-point set is covered by intervals of total length arbitrarily small, so its outer measure is $0$.
 
@@ -347,7 +347,14 @@ Specimen: $t^k$, a.e. yes, uniform and $L^1$ no. **5.** A.e. convergence plus an
 dominator gives $L^1$ convergence; Fatou's lemma proves it.
 **6.** The irrationals' complement has measure zero, so the indicator equals $1$ almost everywhere and its integral is $1$ (every simple function below it can be raised on a full-measure piece). **7.** Every simple $s \leq f$ satisfies $s \leq g$, so the supremum defining $\int f$ is taken over a subfamily of the one defining $\int g$. **8.** Slide a box of width $1/n$ across $[0, 1]$ repeatedly: $\mu(\text{box at stage } k) \to 0$ gives convergence in measure, while every point is covered infinitely often, so pointwise limits fail everywhere.
 
-The trap is reading the Dirichlet function's integral as an improper Riemann computation: Lebesgue's theory integrates it as zero because the rationals are a null set -- the machinery, not a trick, produces the value.Slot 8: the typewriter sequence -- indicator blocks marching across $[0, 1]$ -- converges in measure to $0$ yet equals $1$ at infinitely many points.
+Slot 8: the typewriter sequence -- indicator blocks marching across
+$[0, 1]$ -- converges in measure to $0$ yet equals $1$ at infinitely
+many points.
+
+The trap is reading the Dirichlet function's integral as an improper
+Riemann computation: Lebesgue's theory integrates it as zero because
+the rationals are a null set -- the machinery, not a trick, produces
+the value.
 
 </div>
 
@@ -439,7 +446,13 @@ pairing with an $L^q$ function, uniquely up to the almost-everywhere
 identification -- Stage M pays the duality's bill.
 **6.** $(\int \mathbf{1}_{[0,1]}^p)^{1/p} = 1^{1/p} = 1$ for every finite $p$: the indicator's norm is independent of $p$. **7.** $\int |f| = 0$ with $|f| \geq 0$ forces $|f| = 0$ off a null set: otherwise the set ${|f| > 1/n}$ would have positive measure for some $n$, contributing a positive integral. **8.** $|\int f g| \leq \|f\|_1 \|g\|_\infty$: $|g|$ is bounded by its essential supremum almost everywhere, so it factors out of the integral.
 
-The trap is reading Hölder's inequality as Cauchy-Schwarz with different letters: the conjugate-exponent relation $1/p + 1/q = 1$ is what makes the Young inequality close -- CS is the $p = q = 2$ special case.Slot 5: the dual of $L^p$ is $L^q$ -- every bounded linear functional on $L^p$ is integration against an $L^q$ function.
+Slot 5: the dual of $L^p$ is $L^q$ -- every bounded linear
+functional on $L^p$ is integration against an $L^q$ function.
+
+The trap is reading Hölder's inequality as Cauchy-Schwarz with
+different letters: the conjugate-exponent relation $1/p + 1/q = 1$
+is what makes the Young inequality close -- CS is the $p = q = 2$
+special case.
 
 </div>
 
@@ -476,21 +489,23 @@ product-measure's definition, then linearity), and books the full
 construction as Problem 5 with the machinery named. The
 **change-of-variables formula** ($\int g(\phi(x))
 |\det D\phi(x)|\, dx$ under a diffeomorphism $\phi$) is stated with
-Stage G's inverse function theorem as its engine and the full proof
-deferred to Stage J, where diffeomorphisms are native.
+Stage G's inverse function theorem as its engine; the
+primitive-route proof runs below in this section, and the
+manifold-level spending of the formula stays booked at Stage J,
+where diffeomorphisms are native.
 
 :::note[Quick check]
 
 1. (E) Define the product measure on rectangles, and name the
    sigma-algebra it lives on.
-2. (E) Formulate Tonelli's theorem, and explain why nonnegative measurability sufficesis.
+2. (E) Formulate Tonelli's theorem, and explain why nonnegative measurability suffices.
 3. (M) What does Fubini add over Tonelli?
 4. (M) Where does absolute integrability enter Fubini's proof route?
 5. (M) State the change-of-variables formula and the Stage G theorem it
    stands on.
 6. (M) Verify $(\lambda \otimes \lambda)((0, 1) \times (0, 2)) = 2$
    from the rectangle definition.
-7. (H) Derive Tonelli's line for indicators, and explain why one line sufficese line.
+7. (H) Derive Tonelli's line for indicators, and explain why one line suffices.
 8. (H) Compute $\int_0^1 \int_0^1 x y \, dy \, dx$ two ways.
 
 <details class="wn-spoiler">
@@ -518,9 +533,339 @@ commute. **5.** $\int g(\phi(x)) |\det D\phi(x)| dx = \int g(u) du$
 under a diffeomorphism; Stage G's inverse function theorem.
 **6.** The rectangle has product measure $\lambda((0,1)) \cdot \lambda((0,2)) = 1 \cdot 2 = 2$. **7.** $\int_X \int_Y \mathbf{1}_{A \times B} = \mu(A)\nu(B) = \int_{X \times Y} \mathbf{1}_{A \times B}$: the product-measure definition read as an integral identity, then extended by linearity and monotone convergence. **8.** Inner integral gives $x/2$, outer gives $1/4$; swapping the order gives $y/2$ then $1/4$: equal, as Fubini demands.
 
-The trap is swapping the iterated integrals without checking $\int\int |f| < \infty$: Tonelli applies to the absolute value first, and Fubini is the corollary -- the counterexamples live exactly where that step is skipped.Slot 3: Fubini's extra hypothesis is $\int\int |f| < \infty$ -- absolute integrability is what licenses reordering the iterated integrals.
+Slot 3: Fubini's extra hypothesis is $\int\int |f| < \infty$ --
+absolute integrability is what licenses reordering the iterated
+integrals.
+
+The trap is swapping the iterated integrals without checking
+$\int\int |f| < \infty$: Tonelli applies to the absolute value
+first, and Fubini is the corollary -- the counterexamples live
+exactly where that step is skipped.
 
 </div>
+
+:::
+
+**Ponder 2 (invent the one-coordinate reduction).** Proving the
+change-of-variables formula for an arbitrary diffeomorphism in one
+blow is hopeless: the map bends every direction at once. Attempt the
+reduction before reading on: which special maps should carry the
+proof first, and why should composing them recover the general case?
+
+<details class="wn-spoiler">
+<summary>The reduction</summary>
+<div class="wn-spoiler-body">
+
+Start with maps that change a single coordinate and pin the rest:
+their derivative matrices differ from the identity in one row, the
+Jacobian is then one partial derivative, and Stage G's
+one-dimensional substitution theorem does all the real work, one
+slice at a time. Add the simple linear maps: rescaling one
+coordinate by a nonzero constant, swapping two coordinates. Every
+invertible linear map is a product of elementary ones of these
+kinds, and the inverse function theorem flattens a general
+diffeomorphism, near each point, into a linear part followed by
+one-coordinate shears; composition multiplies Jacobian factors, so
+the special cases compose into the theorem.
+
+</div>
+</details>
+
+**Definition (primitive mapping; Rudin's 10.2).** A $C^1$ map
+$\Phi: \mathbb{R}^n \to \mathbb{R}^n$ of the form
+$\Phi(x_1, \ldots, x_n) = (u(x_1, \ldots, x_n), x_2, \ldots, x_n)$
+is **primitive**: one coordinate changes through $u$, the rest ride
+along unchanged.
+
+**Theorem (change of variables for primitives).** Let $K$ be a
+compact box and $u \in C^1$ on a neighbourhood of $K$ with
+$D_1 u \neq 0$ throughout $K$. Set $\Phi(x) = (u(x), x_2, \ldots,
+x_n)$. Then $\Phi$ is one-to-one on $K$, and for every continuous
+$f$ on $\Phi(K)$:
+$$
+\int_{\Phi(K)} f(y)\, dy = \int_K f(\Phi(x))\, |D_1 u(x)|\, dx.
+$$
+
+*Proof shape.* Injectivity: on a box $D_1 u$ keeps a constant sign
+(continuous and never zero), so each slice $x_1 \mapsto u(x_1, x_2,
+\ldots, x_n)$ moves strictly monotonically while the remaining
+coordinates are pinned -- distinct inputs give distinct outputs. The
+Jacobian collapses: rows $2$ through $n$ of $D\Phi$ are the pinned
+coordinate functionals $e_2^T, \ldots, e_n^T$, so expansion along
+that identity block leaves $D_1 u$ as the entire determinant. The
+identity is sliced: Fubini cuts both sides along the first
+coordinate; on each slice Stage G's substitution theorem applies to
+the strictly monotone $C^1$ function $u$; the chain rule matches the
+substituted weight with $|D_1 u|$; Tonelli reassembles, needing
+nothing beyond nonnegativity of the pieces. $\blacksquare$
+
+**From primitives to the general formula.** Three reductions
+compose into the full route.
+
+*Linear maps.* The elementary matrices of Gaussian elimination come
+in three kinds: swaps of two coordinates (Fubini's reordering),
+rescalings of one coordinate (one-dimensional substitution with
+weight $|c|$), and shears $x_1 \mapsto x_1 + c\,x_2$ -- which are
+themselves primitives, with unit weight. Elementary matrices
+generate every invertible linear operator, so the formula holds for
+each of them with the constant factor $|\det A|$: the linear case is
+exercise 10.3's content.
+
+*Factorisation.* The inverse function theorem (Stage G) flattens a
+$C^1$ map with nonvanishing Jacobian, near each point, into a linear
+part followed by primitive shears that rebuild the coordinates one
+at a time. Compactness of $K$ trims the resulting open cover to
+finitely many patches, and a partition of unity blends them -- the
+assembly exercise 10.4 walks.
+
+*Composition.* If the formula holds for $\Psi$ and for $\Phi$, it
+holds for $\Phi \circ \Psi$: the chain rule gives
+$D(\Phi \circ \Psi) = (D\Phi \circ \Psi) \cdot D\Psi$, and
+$\det(AB) = \det A \det B$ condenses the step weights into the
+single factor $|\det D\Phi|$. That telescoping product is exactly
+why one-coordinate pieces reproduce the general Jacobian.
+
+The identity, proved for continuous functions on boxes, climbs the
+monotone-class ladder from there: indicators of boxes, finite linear
+combinations of them, nonnegative integrable functions by monotone
+convergence, signed functions through their positive and negative
+parts, measurable domains by exhaustion. This closes the flat-space
+formula under Rudin's hypotheses ($C^1$, injective, nonvanishing
+Jacobian); what remains booked to Stage J is the manifold-level
+spending -- orientations, differential forms, curvature -- which is
+where diffeomorphisms are native.
+
+:::note[Quick check]
+
+1. (E) Define a primitive mapping, and compute its Jacobian
+   determinant.
+2. (E) Why is a primitive with $D_1 u \neq 0$ one-to-one on a box?
+3. (M) Reconstruct the slice-by-slice proof of the primitive
+   formula, naming each licence it consumes.
+4. (M) Where does $\det(AB) = \det A \det B$ earn its keep in the
+   composition step, and what stalls without it?
+5. (M) Explain how the elementary matrices of elimination cover the
+   linear case, and what each kind contributes.
+6. (M) State the monotone-class ladder that lifts the identity from
+   continuous functions on boxes to all integrable functions.
+7. (H) A map has $|\det D\Phi| \equiv 1$ everywhere: what does the
+   formula then assert, and give a non-orthogonal map with this
+   property.
+8. (H) Decide why finitely many factorisation patches suffice on a
+   compact set, and name the blending tool.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: elimination needs three move types -- swap two rows, rescale
+one row, add a multiple of one row to another -- and every one of
+them is already a proved case on this page.
+
+Slot 8: compactness shrinks the local cover to a finite one; the
+blending tool is the partition of unity, built properly in Stage J's
+opening chapters.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\Phi(x) = (u(x), x_2, \ldots, x_n)$ with $u$ continuously
+differentiable; rows $2$ through $n$ of the derivative are the
+pinned coordinate functionals, so expanding along that identity
+block collapses the determinant to the single entry $D_1 u$.
+**2.** The derivative's sign cannot change on a box, so every slice
+$x_1 \mapsto u(x_1, \cdot)$ moves strictly monotonically while all
+other coordinates stay pinned: two distinct inputs cannot land on
+one output. **3.** Injectivity from the fixed sign; Fubini slicing
+both sides along the first coordinate; Stage G's substitution on
+each strictly monotone slice; the chain rule identifying the weight
+as $|D_1 u|$; Tonelli reassembling the nonnegative pieces.
+**4.** It condenses the product of step weights along the
+factorisation chain into the single factor $|\det D\Phi|$; without
+the determinant's product rule the chain telescopes nowhere and the
+general Jacobian never appears. **5.** Swaps give Fubini's
+reordering, rescalings give the one-dimensional weight $|c|$, and
+shears are linear primitives with unit weight; elementary matrices
+generate every invertible operator, so the identity transfers with
+$|\det A|$ as the constant factor. **6.** Indicators of boxes
+first, then their finite linear combinations, then the
+monotone-limit step for all nonnegative integrands, then signed
+functions through their positive and negative parts; domains widen
+by exhaustion. **7.** Full integral invariance: the weight is one
+everywhere, so volumes and integrals survive the map unchanged; the
+shear $(x, y) \mapsto (x + y, y)$ has unit determinant and is far
+from orthogonal, which is why unit Jacobian is weaker than rigidity.
+**8.** The inverse function theorem's patches cover the compact set
+openly, and compactness trims to a finite subcover; a partition of
+unity blends the finitely many pieces into one global identity.
+
+The trap is attacking the general formula with a bare chain-rule
+computation on an arbitrary map: the argument only runs because each
+layer of the factorisation is a primitive or an elementary linear
+map -- drop the factorisation and the slice-wise substitution has
+nothing to grip.
+
+</div>
+</details>
+
+:::
+
+**Polar coordinates, the flagship composition.** The map
+$\Phi(r, \theta) = (r\cos\theta, r\sin\theta)$ is the standing
+instance of the whole route. The direct determinant: $D\Phi$ has
+columns $(\cos\theta, \sin\theta)$ and $(-r\sin\theta, r\cos\theta)$,
+so $\det D\Phi = r\cos^2\theta + r\sin^2\theta = r$, the familiar
+radius-weight of the area element $r\, dr\, d\theta$. It also
+decomposes into primitives. On the strip $\cos\theta > 0$, put
+$\Psi_1(r, \theta) = (r\cos\theta, \theta)$ (primitive in the first
+coordinate, weight $\cos\theta$) and $\Psi_2(s, t) = (s, s\tan t)$
+(primitive in the second, weight $s\sec^2 t$). The composite is
+$\Psi_2 \circ \Psi_1 (r, \theta) = (r\cos\theta,
+r\cos\theta\tan\theta) = (r\cos\theta, r\sin\theta)$, and the weight
+factors multiply: $\cos\theta \cdot r\cos\theta \cdot \sec^2\theta
+= r$. Injectivity needs care: the strip $-\pi < \theta \leq \pi$
+with $r > 0$ covers the punctured plane exactly once, the origin
+(where injectivity dies) is a single point of measure zero, and any
+narrower strip misses directions. Polar change of variables then
+reads:
+$$
+\iint_D f(x, y)\, dx\, dy = \int_{\Phi^{-1}(D)} f(r\cos\theta,
+r\sin\theta)\, r\, dr\, d\theta.
+$$
+
+**The Gaussian integral, computed for real.** Let $G = \int_{
+-\infty}^{\infty} e^{-x^2}\, dx$. The computation consumes three
+licences in order. First, Tonelli: the integrand is nonnegative, so
+$G^2 = \iint_{\mathbb{R}^2} e^{-(x^2 + y^2)}\, dx\, dy$, with the
+improper limits handled by exhausting the plane through disks and
+passing to the monotone limit. Second, polar substitution with
+weight $r$: the disk of radius $R$ contributes $\int_0^{2\pi}
+\int_0^R e^{-r^2} r\, dr\, d\theta = 2\pi \cdot \frac{1 - e^{-R^2}}{2}$.
+Third, the limit: $G^2 = \pi$, and nonnegativity selects the root,
+$G = \sqrt{\pi}$. Every licence is one of this stage's theorems --
+the Gaussian is the convergence machinery plus the Jacobian, nothing
+else.
+
+**Gamma and Beta, by substitution.** Define $\Gamma(a) = \int_0
+^\infty t^{a-1} e^{-t}\, dt$ for $a > 0$. Integration by parts
+telescopes $\Gamma(a + 1) = a\,\Gamma(a)$, so $n! = \Gamma(n + 1)$:
+the factorial becomes an integral. The substitution $t = x^2$ ties
+the half-factorial to the Gaussian: $\Gamma(1/2) = \int_0^\infty
+t^{-1/2} e^{-t}\, dt = 2\int_0^\infty e^{-x^2}\, dx = \sqrt{\pi}$.
+The even Gaussian moments follow: $\int_0^\infty t^{2m+1} e^{-t^2}\,
+dt = \frac{1}{2}\,\Gamma(m + 1) = \frac{m!}{2}$, and the same
+substitution gives $\int_0^1 (-\ln t)^n\, dt = n!$. These are the
+evaluations Rudin's exercises target. The **Beta function** is
+$B(a, b) = \int_0^1 t^{a-1} (1 - t)^{b-1}\, dt$ for $a, b > 0$, and
+the identity $B(a, b) = \frac{\Gamma(a)\Gamma(b)}{\Gamma(a + b)}$ is
+itself a change of variables: Tonelli splits the product
+$\Gamma(a)\Gamma(b)$ into a double integral over the positive
+quadrant, the map $(u, v) \mapsto (uv, u(1 - v))$ -- equivalently
+$u = x + y$, $v = x/(x + y)$ -- reshapes it with weight $u$, and the
+integral gathers as $\Gamma(a + b)\, B(a, b)$. Symmetry $B(a, b) =
+B(b, a)$ is the one-dimensional substitution $t \mapsto 1 - t$: a
+primitive with unit weight. The reflection identity
+$\Gamma(a)\Gamma(1 - a) = \frac{\pi}{\sin(\pi a)}$ for $0 < a < 1$
+descends from Beta at $b = 1 - a$, but its evaluation is
+complex-analytic at heart: booked to Stage K, the same ledger as the
+central limit theorem's characteristic functions.
+
+**Where the formula lies: folds and collapsed ranks.** The
+hypotheses are not decoration; drop either and the computation
+silently overcounts. Specimen one, the fold: $\phi(x) = x^2$ on
+$[-1, 1]$ is two-to-one onto $[0, 1]$, and $\phi'(x) = 2x$ dies at
+the crease $x = 0$. Feeding it in blindly gives $\int_{-1}^{1}
+g(x^2)\, |2x|\, dx = 2\int_0^1 g(u)\, du$ -- twice the image
+integral, because the two sheets are each counted once. Injectivity
+pins the sheet multiplicity at one: that is its entire role in the
+theorem. Specimen two, the wrap: run the polar angle over a doubled
+strip and every plane integral doubles, because each point of the
+plane is now covered by two parameter values. Specimen three, the
+collapsed rank: where $\det D\Phi = 0$, the slices stop being
+strictly monotone, Stage G's substitution loses its grip, and the
+image can drop a dimension entirely. The repair that tracks
+multiplicity honestly -- the area formula, counting folds with
+weight -- is Stage J's payee.
+
+:::note[Quick check]
+
+1. (E) Compute the Jacobian determinant of the polar map directly
+   from its two columns.
+2. (M) Verify that $\Psi_1(r, \theta) = (r\cos\theta, \theta)$ and
+   $\Psi_2(s, t) = (s, s\tan t)$ compose to the polar map on the
+   right half-strip, and multiply their weight factors.
+3. (M) Prove $\iint_{\mathbb{R}^2} e^{-(x^2 + y^2)}\, dx\, dy =
+   \pi$, naming every licence the computation consumes.
+4. (M) Deduce $\int_{-\infty}^{\infty} e^{-x^2}\, dx = \sqrt{\pi}$
+   from the plane value, and say what makes the square root honest.
+5. (M) Connect $\Gamma(1/2)$ to the Gaussian through the
+   substitution $t = x^2$.
+6. (M) Compute the Jacobian of $(u, v) \mapsto (uv, u(1 - v))$ and
+   explain how the Beta-Gamma identity factors through it.
+7. (H) Diagnose the overcount in $\int_{-1}^{1} g(x^2)\, |2x|\, dx$
+   read as $\int_0^1 g$, and name the missing licence.
+8. (H) Decide what dies where $\det D\Phi = 0$: the statement, the
+   proof route, or both.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: the integrand is nonnegative, so Tonelli runs on the disk
+exhaustion -- no absolute-convergence check appears anywhere.
+
+Slot 8: at a critical point the slices stop being strictly monotone,
+and the substitution engine loses its gear -- judge the proof route,
+not only the formula.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The columns are $(\cos\theta, \sin\theta)$ and $(-r\sin\theta,
+r\cos\theta)$; the determinant is $r\cos^2\theta + r\sin^2\theta =
+r$, the radius-weight of the area element, read off directly.
+**2.** $\Psi_1$ returns $(r\cos\theta, \theta)$ and $\Psi_2$ sends
+$(s, t)$ to $(s, s\tan t)$, so their composite is $(r\cos\theta,
+r\sin\theta)$; the factors $\cos\theta$ and $s\sec^2 t$, evaluated
+at $(s, t) = (r\cos\theta, \theta)$, multiply to $r$ -- the
+determinant product rule in numbers. **3.** Tonelli on the
+nonnegative integrand with the plane exhausted by disks, the polar
+substitution carrying weight $r$, the inner value $\int_0^\infty r
+e^{-r^2} dr = \frac{1}{2}$, and the angle contributing $2\pi$: the
+product is $\pi$. **4.** Tonelli factors the plane integral into the
+square of the line integral, and nonnegativity of $e^{-x^2}$ pins
+the root to its positive branch: no sign ambiguity survives.
+**5.** With $t = x^2$ the differential transforms as $dt = 2x\, dx$
+and $t^{-1/2} = 1/x$, so $\Gamma(1/2) = 2\int_0^\infty e^{-x^2}\,
+dx$: the half-factorial equals the Gaussian. **6.** The derivative
+has determinant $v(-u) - u(1 - v) = -u$, absolute value $u$; after
+the substitution the exponential pairs with $u^{a+b-1}$ (a Gamma)
+while $v^{a-1}(1 - v)^{b-1}$ remains (a Beta), and Tonelli splits
+the two apart. **7.** The square map folds the interval onto $[0,
+1]$ with multiplicity two, so the computed value lands at double the
+image integral; injectivity is the missing licence -- it is what
+pins multiplicity at one. **8.** Both suffer, but the route dies
+first: where the Jacobian vanishes the slices cease to be strictly
+monotone, Stage G's substitution is unavailable, and the image can
+drop a dimension -- the theorem's engine, not merely its hypothesis,
+fails there.
+
+The trap is feeding a folding map into the formula and trusting
+whatever number comes out: a two-to-one wrap counts its overlapping
+sheet twice, so the output is a multiple of the true integral --
+injectivity and the nonvanishing Jacobian are licences, not
+decoration.
+
+</div>
+</details>
 
 :::
 
@@ -627,7 +972,13 @@ convergence over arbitrary measurable events, not interval sums;
 Riemann's theory has no bridge to countable operations.
 **6.** $\mathbb{E} = \int 2 \cdot \mathbf{1}_{[0, 1/2]} = 2 \cdot (1/2) = 1$. **7.** $\nu(A) = \int_A f$: taking $A$ to be the whole space, $\nu(X) = \int f$; a probability density must satisfy $f \geq 0$ and $\int f = 1$. **8.** $\mathrm{Var}(X) := \mathbb{E}[(X - \mathbb{E}[X])^2]$; for the fair die, $\mathbb{E}[X] = 3.5$ and $\mathrm{Var} = 35/12$.
 
-The trap is treating a random variable as a number: it is a measurable FUNCTION on the sample space, and expectation is an integral against the measure -- which is why the Lebesgue machinery is not optional.Slot 6: linearity of expectation plus the indicator integral -- $\mathbb{E}[\mathbf{1}_A] = P(A)$.
+Slot 6: linearity of expectation plus the indicator integral --
+$\mathbb{E}[\mathbf{1}_A] = P(A)$.
+
+The trap is treating a random variable as a number: it is a
+measurable FUNCTION on the sample space, and expectation is an
+integral against the measure -- which is why the Lebesgue machinery
+is not optional.
 
 </div>
 
@@ -710,7 +1061,12 @@ multiplications by the frequency variable: differential operators
 act on coefficients, not on functions.
 **6.** $\hat{f}(0) = \frac{1}{2\pi} \int f$: the average of $f$ over the circle. **7.** The constants: uniqueness of Fourier series says a function whose coefficients all vanish equals zero in $L^2$, so only its average survives. **8.** The coefficients of $t \mapsto f(t + a)$ are $e^{ina} \hat{f}(n)$: a shift multiplies each coefficient by a unit complex number of modulus one.
 
-The trap is reading Fourier coefficients pointwise: they are integrals against the exponential basis, and the series converges to the function only in the mode the theorem provides.Slot 7: all nonzero coefficients vanish -- only the constant term survives, so the function is constant almost everywhere.
+Slot 7: all nonzero coefficients vanish -- only the constant term
+survives, so the function is constant almost everywhere.
+
+The trap is reading Fourier coefficients pointwise: they are
+integrals against the exponential basis, and the series converges to
+the function only in the mode the theorem provides.
 
 </div>
 
@@ -806,7 +1162,13 @@ standard normal; Stage K pays, via characteristic functions and
 Lévy continuity.
 **6.** Chebyshev at level $3\sigma$: $P \leq \mathrm{Var}/(9\sigma^2) = 1/9$: about eleven percent, whatever the distribution's shape. **7.** $\mathrm{Var}(\bar{X}_n) = \sigma^2/n$: independence kills cross terms, and the division by $n$ squares. **8.** Convergence in measure, which for probability spaces is called convergence in probability.
 
-The trap is confusing the weak law's convergence mode with the CLT's: convergence IN PROBABILITY of the frequency versus a DISTRIBUTIONAL limit of the centred scaled mean -- different modes, different limits.Slot 5: the CLT's payee is Stage M -- its normal approximation licenses every statistical test built on z-scores.
+Slot 5: the CLT's payee is Stage K -- its normal approximation
+licenses every statistical test built on z-scores.
+
+The trap is confusing the weak law's convergence mode with the
+CLT's: convergence IN PROBABILITY of the frequency versus a
+DISTRIBUTIONAL limit of the centred scaled mean -- different modes,
+different limits.
 
 </div>
 
