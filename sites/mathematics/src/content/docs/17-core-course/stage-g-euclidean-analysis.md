@@ -1662,6 +1662,309 @@ naive picture the manifold definition exists to replace.
 
 :::
 
+## 14. Where the Theorems Bite: Rudin's Pathologies and the Hessian Test
+
+Every theorem in this stage carries a hypothesis that was purchased with a
+counterexample. This section exhibits the classic ones from Rudin's
+Chapter 9 exercise machinery at full strength: mixed second partials that
+exist yet disagree (Exercises 9.14--9.16), functions that match every
+Taylor polynomial at a point while carrying no information
+(Exercises 9.26--9.28), and critical points where the second-derivative
+test falls silent (Exercise 9.31). The aim is calibration, not novelty:
+afterwards each hypothesis of Sections 5, 10, and 11 reads as a price tag,
+and the pathologies are what the money buys.
+
+**Clairaut, stripped of continuity.** Define
+
+$$f(x, y) = \begin{cases} \frac{xy(x^2 - y^2)}{x^2 + y^2} & (x, y) \neq (0, 0) \\ 0 & (x, y) = (0, 0) \end{cases}$$
+
+Both first partials of $f$ exist everywhere and are continuous everywhere
+-- the bounds $|f_x| \leq 2|y|$ and $|f_y| \leq 2|x|$ near the origin
+finish that check -- so Section 5's theorem makes $f$ differentiable, in
+particular at the origin. The pathology lives one floor up. Away from the
+origin $f$ is a rational function with nonvanishing denominator, so all
+second partials exist there too, and at the origin they exist as well --
+but two of them disagree. Fix the reading convention
+$f_{xy} := \partial_y(\partial_x f)$: differentiate in $x$ first, then in
+$y$. For $y \neq 0$, the $x$-direction difference quotient at $(0, y)$ is
+
+$$\frac{f(h, y) - f(0, y)}{h} = \frac{y(h^2 - y^2)}{h^2 + y^2}
+\;\longrightarrow\; -y \quad (h \to 0),$$
+
+so $f_x(0, y) = -y$, while $f_x(0, 0) = 0$. One more quotient gives
+$f_{xy}(0, 0) = \lim_{k \to 0} \frac{-k}{k} = -1$. The mirror computation
+gives $f_y(x, 0) = x$ for $x \neq 0$, hence
+$f_{yx}(0, 0) = \lim_{h \to 0} \frac{h}{h} = 1$: both iterated limits
+exist and land at different numbers. Section 5's own proof shows where
+agreement was supposed to come from -- the double difference $\Delta$
+equals $hk$ times a mixed second partial at an intermediate point, a
+different point on each route, and continuity is what collapses those
+points onto the origin carrying their values with them. Here the two
+routes converge to $-1$ and $1$ instead. Which continuity fails? Not the
+first partials': differentiate $f_x$ along the $x$-axis and the same
+quotient machinery gives $f_{xy}(x, 0) = 1$ for every $x \neq 0$, against
+$f_{xy}(0, 0) = -1$, so $f_{xy}$ is discontinuous at the origin -- and by
+symmetry so is $f_{yx}$. The cost accounting is the point: $f$ itself
+stays differentiable, since $|f(x, y)| \leq \frac{1}{2}(x^2 + y^2)$
+forces $f(p)/\|p\| \to 0$ there, so the counterexample costs exactly the
+equality of two second derivatives and nothing below. Bonus observation:
+the matrix of second partials at the origin is
+$\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, not symmetric -- Clairaut
+is also the theorem behind Hessian symmetry, which Section 11's
+definiteness vocabulary leans on.
+
+:::note[Quick check]
+
+1. (M) Compute $f_x(0, y)$ for the section's counterexample and deduce
+   the value of $f_{xy}(0, 0)$ under the convention
+   $f_{xy} = \partial_y \partial_x f$.
+2. (M) Compute $f_y(x, 0)$ and hence $f_{yx}(0, 0)$, and name the two
+   numbers the iterated derivatives land on.
+3. (E) Locate the exact continuity failure in the counterexample: which
+   second partial, sampled along which axis, betrays it?
+4. (M) Prove that $f$ itself is differentiable at the origin, and state
+   what the counterexample costs below the second floor.
+5. (E) Write the degree-$k$ Taylor polynomial of $g(t) = t^{k+1}$ at
+   $0$, together with its error term.
+6. (M) Explain how $e^{-1/t^2}$, extended by $0$ at the origin, defeats
+   every finite Taylor polynomial while staying $C^\infty$.
+7. (H) Diagnose where the Lagrange form's uniform control fails for the
+   flat function, and why that failure voids the estimate.
+8. (H) A student argues that matching a function to order $k$ at a point
+   pins the function down near that point. Diagnose the gap and repair
+   the claim.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: bound $|f|$ by half the squared distance at the origin, then
+divide by the distance itself; differentiability asks the remainder to
+die faster than first order.
+
+Slot 7: write the Lagrange remainder out and ask what bound on the
+$(k+1)$-st derivative over the interval would make it small; then ask
+whether the flat function's derivatives admit any such bound.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The $x$-quotient at $(0, y)$ simplifies to
+$\frac{y(h^2 - y^2)}{h^2 + y^2}$, tending to $-y$; so $f_x(0, y) = -y$
+off the axis and $f_x(0, 0) = 0$. The outer quotient is then
+$\frac{-k}{k} = -1$: the mixed derivative $f_{xy}(0, 0)$ equals $-1$.
+
+**2.** Mirror the computation: $f_y(x, 0) = x$ away from the axis and
+$f_y(0, 0) = 0$, so the outer quotient is $\frac{h}{h} = 1$. The two
+iterated derivatives exist and land on $-1$ and $1$: agreement fails at
+the origin.
+
+**3.** $f_{xy}$ takes the value $1$ at every nearby point of the
+$x$-axis but $-1$ at the origin itself, so the limit there does not
+exist: continuity of $f_{xy}$ -- and by symmetry of $f_{yx}$ -- fails
+exactly at $(0, 0)$. The first partials remain continuous; only the
+second floor breaks.
+
+**4.** $|f(x, y)| \leq \frac{1}{2}(x^2 + y^2)$, and dividing by the
+distance to the origin gives a quantity tending to $0$:
+differentiability holds with zero gradient. The loss stops at the
+equality of two second derivatives; first-order calculus is untouched.
+
+**5.** Every derivative of order at most $k$ vanishes at $0$, so the
+polynomial is $0$ and the error is $t^{k+1}$ itself -- of exact order
+$k + 1$, which shows the approximation order is tight rather than slack.
+
+**6.** All derivatives of the flat function vanish at the origin, so
+every Taylor polynomial is zero -- total agreement with the zero
+function -- while the function stays positive off the axis:
+infinite-order contact, zero information, and the series converges to
+the wrong function.
+
+**7.** The Lagrange form wants $\sup |g^{(k+1)}|$ over the interval; for
+the flat function those suprema outrun any fixed power of the interval's
+length as it shrinks toward the origin, so the formula holds pointwise
+yet controls nothing.
+
+**8.** Contact at one point binds the function only through a remainder
+that dies as you approach that point. Repaired: add a uniform bound on
+the next derivative -- then degree-$k$ contact becomes genuine
+approximation on a whole neighbourhood. The tempting shortcut reads
+order-$k$ contact as local identity: the flat function shares every
+coefficient with the zero function yet departs from it immediately --
+contact at a point is not control on a neighbourhood.
+
+</div>
+</details>
+
+:::
+
+**Taylor without the remainder.** Section 11's theorem has two halves: a
+polynomial and a remainder estimate. Delete the second half and the first
+becomes decoration. First, the order bookkeeping is tight: $g(t) =
+t^{k+1}$ at the origin has degree-$k$ Taylor polynomial $0$, matching $g$
+to order $k$ with error $t^{k+1}$, and no polynomial of degree $k$ gets
+below order $k + 1$ -- the exponent is not slack. Second, and sharper:
+the flat function $g(t) = e^{-1/t^2}$ for $t \neq 0$, extended by
+$g(0) = 0$, is $C^\infty$ with every derivative at the origin equal to
+$0$, so its Taylor polynomial of every degree is identically zero -- it
+matches the zero function to every order -- yet $g$ is strictly positive
+for every $t \neq 0$. Contact of infinite order carries no information
+away from the contact point: the series converges everywhere, to the
+wrong function. Where does the estimate break? The Lagrange form needs a
+uniform bound on $g^{(k+1)}$ across the interval between the two points,
+and the flat function's derivatives grow too fast near the origin for
+any power of the interval length to control them -- the theorem still
+holds pointwise, but the bound that makes it useful is gone. That is the
+direction of Rudin's Exercises 9.26--9.28: the polynomial side is
+bookkeeping, and the remainder estimate is the content; a Taylor
+polynomial without a controlled remainder approximates nothing.
+
+**The second-derivative test.** Let $f$ be $C^2$ near $p$ -- Section 5's
+Clairaut then makes the Hessian $H = H_f(p)$ symmetric -- and let
+$\nabla f(p) = 0$. Section 11's expansion to second order reads
+
+$$f(p + h) = f(p) + \tfrac{1}{2}\, h^T H h + r(h), \qquad r(h) = o(\|h\|^2),$$
+
+and the linear term is gone precisely because the gradient vanishes:
+that is what criticality buys. The quadratic form $h \mapsto h^T H h$
+now decides, and the remainder is exactly small enough not to overturn
+it as $\|h\| \to 0$. Symmetry makes $H$'s eigenvalues real. Negative
+definite -- all eigenvalues negative -- gives $h^T H h \leq -c\|h\|^2$
+for some $c > 0$, so for small $\|h\|$ the quadratic term dominates the
+remainder and $f(p + h) < f(p)$: a strict local maximum. Positive
+definite: the same argument upside down, a strict local minimum.
+Indefinite: eigenvectors $v_+$ and $v_-$ with
+$v_+^T H v_+ > 0 > v_-^T H v_-$, and along the two lines through $p$ in
+those directions the difference $f(p + h) - f(p)$ takes both signs
+arbitrarily close in -- a saddle, not an extremum at all. Degenerate
+-- $H$ singular or semidefinite -- and the test returns no verdict. In
+two variables the bookkeeping compresses to one number,
+$D = \det H = f_{xx} f_{yy} - f_{xy}^2$, read with the trace
+$f_{xx} + f_{yy}$: the eigenvalues share a sign exactly when $D > 0$,
+with $f_{xx}$ reporting that sign; they oppose exactly when $D < 0$; and
+$D = 0$ means a zero eigenvalue, the silent case. So $D > 0$ with
+$f_{xx} < 0$ is a maximum, $D > 0$ with $f_{xx} > 0$ a minimum,
+$D < 0$ a saddle, $D = 0$ nothing. The degenerate case is not a
+formality: $x^2 + y^4$, $x^2 - y^4$, and $x^2 + y^3$ all carry Hessian
+$\mathrm{diag}(2, 0)$ at the origin -- identical second-order data --
+yet the three critical points are a strict minimum and two non-extrema.
+The decision retreats to higher order, and no finite order settles it:
+the family $x^{2n}$ pushes the first informative term past any fixed
+battery of derivatives (Rudin 9.31). Section 10's machinery supplies the
+candidates for constrained problems: at an extremum of $f$ on $g = c$
+with multiplier $\lambda$, the test transfers to the Hessian of the
+Lagrangian $L := f - \lambda g$, evaluated on tangent directions of the
+constraint -- vectors $v$ with $\nabla g \cdot v = 0$ -- because
+directions off the constraint surface are invisible to the restricted
+problem. The free test above is the case where the tangent space is all
+of $\mathbb{R}^n$.
+
+**What the hypotheses buy.** The pathologies above are the boundaries of
+their theorems, drawn from the inside. Continuity of second partials is
+what forces the mixed ones to commute -- without it even Hessian symmetry
+dies, and with it the real-eigenvalue language the second-derivative
+test runs on. The remainder estimate is what turns order-$k$ contact
+into approximation; the flat function shows contact alone is empty.
+Strict definiteness is what lets a quadratic form outvote a remainder;
+degeneracy hands the decision to terms of unbounded order. The same
+ladder runs through the whole stage: partials existing is not
+differentiability (Section 4's $xy/(x^2 + y^2)$), differentiability is
+not $C^1$, $C^1$ is not commutation, contact is not control, criticality
+is not extremality. The pathologies are not exotic: each is the cheapest
+function its theorem's hypothesis excludes, and Rudin's exercise list is
+the price list.
+
+:::note[Quick check]
+
+1. (E) State the second-order expansion of a $C^2$ function at a
+   critical point, and identify what $\nabla f(p) = 0$ removes from it.
+2. (M) Prove that a negative definite Hessian at a critical point forces
+   a strict local maximum.
+3. (M) Show that an indefinite Hessian at a critical point produces
+   values of $f(p + h) - f(p)$ of both signs in every neighbourhood.
+4. (M) Classify the origin for $f(x, y) = x^2 - y^2 + xy$ via the
+   discriminant $D$.
+5. (E) Read off the verdict when $D > 0$ and $f_{xx} < 0$, and say what
+   $D = 0$ licenses.
+6. (M) Exhibit three functions sharing the Hessian
+   $\mathrm{diag}(2, 0)$ at the origin whose critical points behave
+   differently, and identify what decides each fate.
+7. (H) Explain why no test using finitely many derivatives settles every
+   degenerate critical point.
+8. (H) Transfer the test to Section 10's setting: what plays the
+   Hessian's role at a constrained extremum, and on which directions is
+   it evaluated?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: symmetry makes the eigenvalues real; the most negative one
+bounds the quadratic term below by a constant times $\|h\|^2$, and the
+remainder is $o(\|h\|^2)$ -- let $\|h\|$ shrink until the ordering is
+forced.
+
+Slot 7: a leading term can be pushed to arbitrarily high order -- the
+$x^{2n}$ families -- so any fixed battery of derivative tests leaves
+functions it cannot classify.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $f(p + h) = f(p) + \frac{1}{2} h^T H h + r(h)$ with
+$r(h) = o(\|h\|^2)$: the vanishing gradient removes the linear term,
+leaving the quadratic form and a remainder too small to overturn it.
+
+**2.** Symmetry gives real eigenvalues, all negative, so
+$h^T H h \leq -c\|h\|^2$ for some $c > 0$; then
+$f(p + h) - f(p) \leq -\frac{c}{2}\|h\|^2 + |r(h)|$, and the remainder
+is below $\frac{c}{4}\|h\|^2$ once $\|h\|$ is small enough: the
+difference is strictly negative, hence a strict maximum.
+
+**3.** Indefiniteness supplies eigenvectors $v_+$ and $v_-$ with
+$v^T H v$ of opposite signs; along the lines $p + t v_\pm$ the quadratic
+term signs the difference while $|r| = o(t^2)$ dies, so values above and
+below $f(p)$ occur arbitrarily close in: neither maximum nor minimum.
+
+**4.** $H = \begin{pmatrix} 2 & 1 \\ 1 & -2 \end{pmatrix}$, so
+$D = -4 - 1 = -5 < 0$: opposite eigenvalue signs, a saddle at the origin
+-- which qualifies for the test, since $\nabla f(0, 0) = (0, 0)$.
+
+**5.** $D > 0$ forces equal eigenvalue signs, and $f_{xx}$ reports them:
+a maximum here. $D = 0$ licenses no conclusion -- a zero eigenvalue
+hands the decision to higher-order terms the test never sees.
+
+**6.** $x^2 + y^4$, $x^2 - y^4$, and $x^2 + y^3$ share Hessian
+$\mathrm{diag}(2, 0)$ at the origin yet give a strict minimum and two
+non-extrema: higher-order terms decide, so no second-order table covers
+the degenerate case.
+
+**7.** The family $x^{2n}$ has all derivatives below order $2n$ vanishing
+at the origin, so any fixed finite battery of derivative tests meets a
+function whose first informative term lies beyond its reach:
+classification needs nondegeneracy, or every order at once.
+
+**8.** The Lagrangian $L = f - \lambda g$: its Hessian, tested on
+tangent directions of the constraint ($\nabla g \cdot v = 0$),
+classifies the constrained candidate, because directions off the surface
+never move the restricted problem. The free test is the case where every
+direction is tangent. The tempting move runs the free test on $f$'s raw
+Hessian instead: the constraint removes directions, and that naive
+transfer ignores them -- misclassifying constrained extrema.
+
+</div>
+</details>
+
+:::
+
 ## Stage Gate
 
 :::caution[Pass mark: four of five]
