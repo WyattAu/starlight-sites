@@ -139,9 +139,9 @@ by definition.
 
 **1.** Nonempty, proper, downward closed, and without a greatest element:
 the four clauses together rule out $\emptyset$, all of $\mathbb{Q}$,
-and any set that would fake a bound from above. **2.** The cut $q^* = {r : r < q}$; because each rational law translates into an identity between the corresponding cuts, the copy is faithful. **3.** Any nonempty family of cuts with an upper bound has a supremum, given by the union of its members. **4.** Dedekind's move turned the supremum into a set operation: uniting downward-closed proper sets that lack a greatest member yields another such set, so completeness becomes closure under unions. **5.** The tempting reading is that the reals' completeness was inherited from $\mathbb{Q}$, and that is the mistake: the least-upper-bound property of $\mathbb{Q}$ does not exist to be borrowed, and the construction's point is building completeness rather than assuming it. **6.** $1.4 \times 1.4 = 1.96 < 2$, so $1.4 \in \alpha$; $1.5 \times 1.5 = 2.25 > 2$, so $1.5 \notin \alpha$. **7.** The union collapses to $\{r \in \mathbb{Q} : r < 1/2\}$: membership below $1/2$ is downward closed inside any $q^*$ having $q < 1/2$, while density guarantees each rational under $1/2$ appears in one of them. The result is the cut $(1/2)^*$, the real named one half. **8.** $\sigma \supseteq \alpha$ for each $\alpha \in T$ holds by how unions work, not by a check: containing all members is the meaning of the union, so the upper-bound property arrives free with the construction.
+and any set that would fake a bound from above. **2.** The cut $q^* = {r : r < q}$; because each rational law translates into an identity between the corresponding cuts, the copy is faithful. **3.** The order is containment: $\alpha \leq \beta$ asserts $\alpha \subseteq \beta$ as sets of rationals, so the larger cut contains the smaller real. Every rational law survives because cuts inherit the arithmetic of their members. **4.** The cut carries only rationals strictly below $p$: if $p \in p^*$ then $p < p$, contradicting irreflexivity of the rational order. The definition by strict inequality excludes the label by construction. **5.** The tempting reading is that the reals' completeness was inherited from $\mathbb{Q}$, and that is the mistake: the least-upper-bound property of $\mathbb{Q}$ does not exist to be borrowed, and the construction's point is building completeness rather than assuming it. **6.** $1.4 \times 1.4 = 1.96 < 2$, so $1.4 \in \alpha$; $1.5 \times 1.5 = 2.25 > 2$, so $1.5 \notin \alpha$. **7.** The union collapses to $\{r \in \mathbb{Q} : r < 1/2\}$: membership below $1/2$ is downward closed inside any $q^*$ having $q < 1/2$, while density guarantees each rational under $1/2$ appears in one of them. The result is the cut $(1/2)^*$, the real named one half. **8.** $\sigma \supseteq \alpha$ for each $\alpha \in T$ holds by how unions work, not by a check: containing all members is the meaning of the union, so the upper-bound property arrives free with the construction.
 
-</div></div>
+</div>
 </details>
 
 :::
@@ -292,6 +292,8 @@ next stage's raw material.
 
 Slot 5: Stage C's least-upper-bound theorem for rationals RETIRES -- the cuts prove it rather than assume it.
 
+Slot 8: the union of the $q^*$ for $q < 1/2$ IS the cut $(1/2)^*$ -- the supremum construction cannot fail to contain its witnesses.
+
 </div>
 </details>
 
@@ -315,7 +317,7 @@ measurable the moment the reals exist.
 **7.** The union is $\{r \in \mathbb{Q} : r < 1/2\}$ (every member of a $q^*$ with $q < 1/2$ is itself below $1/2$, and every $r < 1/2$ lies in some $q^*$ by density): the cut $(1/2)^*$, the real we call one half.
 **8.** The union contains every member of the set by construction: $\sigma \supseteq \alpha$ for each $\alpha \in T$ is exactly what union means, so being an upper bound is not an extra fact to verify but the definition read aloud.
 
-The trap is treating cuts as notation for rationals: a cut is a SET of rationals with its own completeness -- the irrationals it admits are the entire point.Slot 8: the union of the $q^*$ for $q < 1/2$ IS the cut $(1/2)^*$ -- the supremum construction cannot fail to contain its witnesses.
+The trap is treating cuts as notation for rationals: a cut is a SET of rationals with its own completeness -- the irrationals it admits are the entire point.
 
 </div>
 </details>
@@ -426,6 +428,8 @@ dispute.
 
 Slot 5: two decimals name one real exactly when one ends in trailing 9s -- the recurring-9 twin is the only ambiguity.
 
+Slot 7: $1/3 = 0.333\ldots$ REPEATS, and repeating means rational -- consistency, not contradiction.
+
 </div>
 </details>
 
@@ -448,7 +452,7 @@ exactly $1$.
 **7.** It illustrates the theorem: $1/3$ is rational and its expansion repeats with period $1$ (the remainders of $10^k$ upon division by $3$ are all $1$).
 **8.** $0.5000\ldots$; the twin is $0.4999\ldots$, the recurring-$9$ form of the same real, which the canonical-expansion choice excludes.
 
-The trap is treating $0.999\ldots$ as approaching 1: the decimal notation names a least upper bound -- $0.999\ldots$ IS 1, by completeness, not by a limit process that never arrives.Slot 7: $1/3 = 0.333\ldots$ REPEATS, and repeating means rational -- consistency, not contradiction.
+The trap is treating $0.999\ldots$ as approaching 1: the decimal notation names a least upper bound -- $0.999\ldots$ IS 1, by completeness, not by a limit process that never arrives.
 
 </div>
 </details>
@@ -560,6 +564,8 @@ manufactured points, no listing survives.
 
 Slot 4: if the irrationals were countable, their union with the countable rationals would make $[0, 1]$ countable -- but the diagonal construction builds a missing real.
 
+Slot 7: the manufactured number avoids every rational on the list -- digits in $\{5, 6\}$ keep it off the terminating-decimal twins.
+
 </div>
 </details>
 
@@ -578,7 +584,7 @@ exhibiting the bijection by hand.
 **7.** Outside the rationals: the manufactured number's digits are $5$s and $6$s and need not repeat, so the argument exhibits an irrational the rational-only list never mentioned, with no contradiction.
 **8.** Yes: each terminating decimal is a fraction $m/10^k$; the pairs $(m, k)$ of counting numbers inject into $\mathbb{N}$ (Stage B's pairing bookkeeping), so the terminating decimals inject into a countable set and are countable.
 
-The trap is diagonalising against the rationals directly: Cantor's construction needs the LIST to enumerate candidates whose decimal expansions are unique -- diagonalise against the reals, not the fractions.Slot 7: the manufactured number avoids every rational on the list -- digits in $\{5, 6\}$ keep it off the terminating-decimal twins.
+The trap is diagonalising against the rationals directly: Cantor's construction needs the LIST to enumerate candidates whose decimal expansions are unique -- diagonalise against the reals, not the fractions.
 
 </div>
 </details>
@@ -661,6 +667,8 @@ accident of $\mathbb{N}$'s simple shape.
 
 Slot 3: a limit position has no immediate predecessor -- transfinite induction handles it by the all-smaller-members clause, which classical induction lacks.
 
+Slot 6: append one point after all of $\mathbb{N}$ -- the order type $\omega + 1$ is well-ordered and NOT isomorphic to $\omega$.
+
 </div>
 </details>
 
@@ -679,7 +687,7 @@ Stage B's definitions borrowed, and this section discharges it.
 **7.** The appended point: its smaller members are all the counting numbers, and it has no immediate predecessor, since no counting number is last.
 **8.** The whole set is a nonempty subset of itself with no least element (the reversed order runs $\ldots, 3, 2, 1, 0$ with no end).
 
-The trap is assuming every infinite well-order looks like $\omega$: appending a point gives a genuinely new order type -- the ordinals climb far beyond the counting numbers.Slot 6: append one point after all of $\mathbb{N}$ -- the order type $\omega + 1$ is well-ordered and NOT isomorphic to $\omega$.
+The trap is assuming every infinite well-order looks like $\omega$: appending a point gives a genuinely new order type -- the ordinals climb far beyond the counting numbers.
 
 </div>
 </details>
@@ -804,6 +812,8 @@ use.
 
 Slot 3: the climb appends choice-selected strict upper bounds -- Hartogs' lemma is what stops it before the set outruns itself.
 
+Slot 7: if Zorn delivered a maximal CHAIN rather than a maximal element, nothing would force that chain's union to cover $X$.
+
 </div>
 </details>
 
@@ -823,7 +833,7 @@ climbs.
 **7.** Nothing would force the element to cover $X$: a chain-bounded element can still miss members of $X$, and the append-one-point contradiction (the engine of maximality) would have nothing to contradict.
 **8.** Choice implies Zorn used transfinite recursion: the climb appends choice-selected strict upper bounds at successor positions and chain-upper-bounds at limit positions, until it outruns the set.
 
-The trap is quoting Zorn's lemma as if the chain's union were automatically a member of the chain: maximality of the CHAIN is not maximality of an ELEMENT -- the hypothesis does that work.Slot 7: if Zorn delivered a maximal CHAIN rather than a maximal element, nothing would force that chain's union to cover $X$.
+The trap is quoting Zorn's lemma as if the chain's union were automatically a member of the chain: maximality of the CHAIN is not maximality of an ELEMENT -- the hypothesis does that work.
 
 </div>
 </details>

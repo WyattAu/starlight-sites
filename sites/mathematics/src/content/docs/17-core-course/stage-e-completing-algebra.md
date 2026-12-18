@@ -361,10 +361,6 @@ Slot 8: the ledger's honesty rule -- a declaration names its payee and the tool,
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-<details class="wn-spoiler">
-<summary>Answers</summary>
-<div class="wn-spoiler-body">
-
 **1.** Root form: every nonconstant $f$ over $\mathbb{C}$
 has some $z$ with $f(z) = 0$; factor form: $f$ factors completely
 into linear factors. **2.** Exactly $n$, counted with multiplicity -- the root form's content, and the factorisation's bookkeeping.
@@ -381,10 +377,8 @@ The trap is expecting the factorisation to stay linear over $\mathbb{R}$: only o
 
 </div>
 </details>
-:::
 
-</div>
-</details>
+:::
 
 ## Stage Gate
 

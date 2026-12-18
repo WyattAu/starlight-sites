@@ -576,17 +576,6 @@ Slot 6: $\Delta(x^2 + y^2) = 4$ -- constant, so the right-hand side sits in the 
 </details>
 
 <details class="wn-spoiler">
-<summary>Nudges (slots 3 and 6)</summary>
-<div class="wn-spoiler-body">
-
-Slot 3: the inverse of $-\Delta$ gains a derivative -- bounded maps into Sobolev space compose with the Sobolev embedding into compactness.
-
-Slot 6: $\Delta(x^2 + y^2) = 4$ -- constant, so the right-hand side sits in the range regardless of the kernel question.
-
-</div>
-</details>
-
-<details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 

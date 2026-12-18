@@ -36,10 +36,10 @@ moot or supersedes it).
 | 9.22 | Partials of an implicit function | Stage G blocks 12-13 | ✓ |
 | 9.23 | Rank and range of a rational map | Stage G block 13 + 1B | ⚠ |
 | 9.24-9.25 | Projections, rank-nullity | 1B block 3 | ✓ |
-| 9.26-9.28 | Mixed partials that disagree | Stage G block 5 | ⚠ |
+| 9.26-9.28 | Mixed partials that disagree | Stage G blocks 5, 14 | ✓ |
 | 9.29 | C^k derivatives under index permutation | Stage G blocks 5, 11 | ✓ |
 | 9.30 | Taylor's theorem in n variables | Stage G block 11 | ✓ |
-| 9.31 | Second-derivative test from degree-2 Taylor | Stage G block 11 | ⚠ |
+| 9.31 | Second-derivative test from degree-2 Taylor | Stage G blocks 11, 14 | ✓ |
 
 **Coverage: 20/31 ✓, 11/31 ⚠, 0 ✗** -- the IFT pipeline (blocks 6,
 12-13) is fully laddered, and block 6's quick check uses Rudin's own
@@ -54,26 +54,26 @@ piece block 11 does not isolate.
 | Rudin # | Topic | Our ladder | Coverage |
 | --- | --- | --- | --- |
 | 10.1-10.2 | Cell integration, iterated-integral order | Stage I block 5 | 🔄 |
-| 10.3-10.4 | Primitive mappings, flips, the 10.7 proof route | Stage I block 5 | ⚠ |
+| 10.3-10.4 | Primitive mappings, flips, the 10.7 proof route | Stage I §5 (primitive route laddered) | ✓ |
 | 10.5-10.6 | Partition of unity: metric-space version, C^∞ | 3D block 3 | ⚠ |
 | 10.7-10.8 | Simplex convexity, affine maps, Jacobians | 3E block 1 + Stage I block 5 | ✓ |
-| 10.9-10.11 | Polar coordinates, Gaussian and beta integrals | Stage I block 5 | ⚠ |
-| 10.12-10.13 | Simplex sweep map, Gamma ratio | Stage I block 5 + Stage M | ⚠ |
+| 10.9-10.11 | Polar coordinates, Gaussian and beta integrals | Stage I §5 (polar, Gaussian, Gamma laddered) | ✓ |
+| 10.12-10.13 | Simplex sweep map, Gamma ratio | Stage I §5 + Stage M | ⚠ (Beta-Gamma and Gamma laddered; simplex sweep not) |
 | 10.14-10.15 | Wedge anticommutation and pairing | 3C blocks 1-2 | ✓ |
 | 10.16 | Boundary squared is zero | 3E block 1 | ✓ |
 | 10.17-10.20 | Unit square and unit cube as chains | 3E block 1 | ⚠ |
 | 10.21 | Integration by parts for forms | 3C block 2 + 3D block 5 | ✓ |
-| 10.22 | Winding form, index of a closed curve | 3E §2 | ⚠ |
-| 10.23 | Solid angle form on R^3 - {0} | -- | ✗ |
-| 10.24 | Poincaré lemma on convex sets | 3C block 2 | ⚠ |
-| 10.25-10.27 | Period criterion; exactness off R^3 - {0}; homotopy primitives | -- | ✗ |
+| 10.22 | Winding form, index of a closed curve | 3E §2 + 3C §4 | ✓ |
+| 10.23 | Solid angle form on R^3 - {0} | 3C §4 | ✓ |
+| 10.24 | Poincaré lemma on convex sets | 3C §4 (homotopy operator) | ✓ |
+| 10.25-10.27 | Period criterion; exactness off R^3 - {0}; homotopy primitives | 3C §4 | ✓ |
 | 10.28 | Stokes check on the annulus | 3D blocks 4-5 | ✓ |
 | 10.29 | The auxiliary function inside Theorem 10.38 | 3D block 3 | ⚠ |
 | 10.30 | Gram determinant equals \|N\|^2 | 3E §3 | ⚠ |
 | 10.31 | Green's identities, harmonic uniqueness | 3D block 6 | ⚠ |
 | 10.32 | The Möbius band: nonorientability | 3D block 2 | ⚠ |
 
-**Coverage: 7/32 ✓, 19/32 ⚠, 4/32 ✗, 2/32 🔄** -- the Stokes-side
+**Coverage: 18/32 ✓, 12/32 ⚠, 0/32 ✗, 2/32 🔄** (2026-12-18: 3C §4 and the Stage I change-of-variables route closed all four uncovered rows and seven partials) -- the Stokes-side
 machinery is strong: wedge algebra, ∂∂ = 0, Stokes on chains, and
 integration by parts are laddered at proof level. Two thin spots.
 First, the change-of-variables route: we state and apply the formula
@@ -117,7 +117,12 @@ integrands, not for f ∈ L.
 
 ---
 
-## TOTAL: 34/81 fully covered (42%), 40 partial, 4 uncovered, 3 divergent
+## TOTAL: 49/81 fully covered (60%), 29 partial, 0 uncovered, 3 divergent
+
+2026-12-18: 3C §4 (winding/solid-angle forms, Poincaré lemma, period
+criterion), the Stage I change-of-variables route, and Stage G §14
+(pathologies + Hessian test) closed every uncovered row and 11 partials.
+The remaining partials are named in their rows.
 
 81 exercises mapped (31 + 32 + 18). The ✓ share is honest for a course
 whose centre of gravity is this material: the IFT pipeline, Stokes, and

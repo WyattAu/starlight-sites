@@ -56,9 +56,9 @@ is the $k$-th **singular homology group**.
 <summary>Nudges (slots 5 and 8)</summary>
 <div class="wn-spoiler-body">
 
-Slot 5: Stage C's least-upper-bound theorem for rationals RETIRES -- the cuts prove it rather than assume it.
+Slot 5: pair each face's two appearances -- the alternating signs make the two copies of $\iota_j^{k-1} \circ \iota_i^k$ cancel term by term.
 
-Slot 8: the union of the $q^*$ for $q < 1/2$ IS the cut $(1/2)^*$ -- the supremum construction cannot fail to contain its witnesses.
+Slot 8: ask what would happen if every face entered with a plus sign -- the alternating convention is what makes the pairwise cancellation possible.
 
 </div>
 </details>
@@ -124,9 +124,9 @@ Every non-constant polynomial $p(z)$ has a root. Suppose not: then $p: \mathbb{C
 <summary>Nudges (slots 4 and 5)</summary>
 <div class="wn-spoiler-body">
 
-Slot 4: the diagonal construction builds a number that avoids every element on the list -- the self-reference is the proof.
+Slot 4: a missed regular value would make the preimage empty -- the signed count is then zero, contradicting a nonzero degree.
 
-Slot 5: Cantor's construction needs the LIST to enumerate candidates whose decimal expansions are unique -- diagonalise against the reals, not the fractions.
+Slot 5: extend $p$ over $S^2$ using $|p(z)| \to \infty$ -- a positive-degree map is surjective, so some point must land on $0$.
 
 </div>
 </details>
@@ -179,9 +179,9 @@ The integral $\int_M \omega$ is the volume of $M$ -- the globally defined analog
 <summary>Nudges (slots 4 and 5)</summary>
 <div class="wn-spoiler-body">
 
-Slot 4: the rank theorem gives coordinates where $f$ is a projection -- the preimage becomes a coordinate subspace, and the smooth structure descends.
+Slot 4: existence comes from defining $\omega$ on oriented orthonormal frames pointwise -- uniqueness because two candidates agreeing on every frame are identical.
 
-Slot 5: the manufactured number avoids every rational on the list -- digits in $\{5, 6\}$ keep it off the terminating-decimal twins.
+Slot 5: test the normalisation on a reversed frame -- without a chosen orientation both $\omega$ and $-\omega$ qualify, and uniqueness dies.
 
 </div>
 </details>
