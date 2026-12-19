@@ -67,12 +67,16 @@ the 1979 Nobel; the model's ledger has resisted every test since.
 
 ## 1. The Inventory, and Why It Is Complete
 
+<div class="table-wrap">
+
 | Family | Members | Charge | Notes |
 |---|---|---|---|
 | Quarks | up, down; charm, strange; top, bottom | $+2/3, -1/3\,e$ | confined in threes |
 | Leptons | electron, muon, tau; 3 neutrinos | $-1\,e$, $0$ | neutrinos nearly massless |
 | Force carriers | photon, $W^\pm$, $Z$, gluon | $0$ | the forces' messengers |
 | Higgs boson | one | $0$ | the field's ripple |
+
+</div>
 
 Three generations repeat the same pattern at increasing mass: the
 muon is a fat electron, the charm a fat strange, and nobody knows

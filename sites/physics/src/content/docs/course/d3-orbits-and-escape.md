@@ -64,11 +64,15 @@ worked, put to a use nobody should celebrate.
 With $E = \tfrac{1}{2}mv^2 - GMm/r$ and angular momentum $L$, the
 trajectory's shape follows from the sign of $E$:
 
+<div class="table-wrap">
+
 | Energy | Eccentricity | Shape | Fate |
 |---|---|---|---|
 | $E < 0$ | $0 \le e < 1$ | ellipse | bound, returns |
 | $E = 0$ | $e = 1$ | parabola | just escapes, arrives at rest at infinity |
 | $E > 0$ | $e > 1$ | hyperbola | escapes with speed to spare |
+
+</div>
 
 For the ellipse, $E = -GMm/(2a)$, so the semi-major axis measures the
 binding energy; a circular orbit at $r$ has $E = -GMm/(2r)$. Setting

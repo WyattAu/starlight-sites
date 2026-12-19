@@ -463,11 +463,15 @@ others, each with its own symmetry group.
 **The three geometries, one table.** The parallel postulate is a
 curvature statement:
 
+<div class="table-wrap">
+
 | Geometry | Curvature | Through a point | Angle sum | Symmetry group |
 |---|---|---|---|---|
 | Euclidean | $K = 0$ | exactly one parallel | two right angles | the Euclidean motions |
 | Spherical | $K > 0$ | none (great circles meet) | more than two right angles | the rotations $SO(3)$ |
 | Hyperbolic | $K < 0$ | infinitely many | fewer than two right angles | the hyperbolic motions $PSL_2(\mathbb{R})$ |
+
+</div>
 
 **Theorem (consistency, stated).** The hyperbolic plane admits a
 model inside the Euclidean plane (the Poincaré disk) in which all

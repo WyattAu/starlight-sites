@@ -82,6 +82,8 @@ per second.
 
 ## 2. The Spectrum: One Substance, Eighteen Decades of Scale
 
+<div class="table-wrap">
+
 | Band | Wavelength | Discovery | Typical source |
 |---|---|---|---|
 | Radio | $> 1\,\text{m}$ | Hertz 1887, Marconi 1901 | antennas |
@@ -91,6 +93,8 @@ per second.
 | Ultraviolet | $10$-$400\,\text{nm}$ | Ritter 1801 | the Sun |
 | X-ray | $0.01$-$10\,\text{nm}$ | Röntgen 1895 | fast electrons on metal |
 | Gamma | $< 0.01\,\text{nm}$ | Villard 1900 | nuclei |
+
+</div>
 
 Every band travels at $c$ in vacuum; what changes with wavelength is
 *how matter answers*. Microwaves rotate polar molecules (the oven);

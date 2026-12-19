@@ -220,6 +220,8 @@ Certification preparation for language proficiency and professional IT qualifica
 The study network is one half of the estate. The other half is the open-source
 tooling that builds and audits it, each with its own documentation site:
 
+<div class="table-wrap">
+
 | Project | Site | What it is |
 |---|---|---|
 | Aileron | [aileron.wyattau.com](https://aileron.wyattau.com/) | Keyboard-driven web environment for developers, native tiling |
@@ -241,6 +243,8 @@ tooling that builds and audits it, each with its own documentation site:
 | OmniLaTeX Template | [omnilatex-template.wyattau.com](https://omnilatex-template.wyattau.com/) | LaTeX thesis and paper template |
 | Engineering Standards | [engineering-standards.wyattau.com](https://engineering-standards.wyattau.com/) | The estate engineering contract and gates |
 | Clawdius | [clawdius.co.uk](https://clawdius.co.uk/) | Agentic Rust workspace |
+
+</div>
 
 ---
 

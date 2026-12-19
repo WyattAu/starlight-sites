@@ -44,6 +44,8 @@ arithmetic.
 
 ## The Fifteen Stages
 
+<div class="table-wrap">
+
 | Stage | Title | Chapters |
 |---|---|---|
 | A | Measurement and Modelling | 5 |
@@ -61,6 +63,8 @@ arithmetic.
 | M | Statistical Mechanics | 5 |
 | N | Condensed Matter | 4 |
 | O | The Research Frontier | 4 |
+
+</div>
 
 ## Where to Enter
 

@@ -590,6 +590,8 @@ $a_1, \ldots, a_k$, and one 2-cell attached along $a_1^2 \cdots a_k^2$: the
 differential sends the 2-cell to $2(a_1 + \cdots + a_k)$, and Smith normal
 form extracts $H_1 \cong \mathbb{Z}^{k-1} \oplus \mathbb{Z}/2$.
 
+<div class="table-wrap">
+
 | Surface | $H_0$ | $H_1$ | $H_2$ | $\chi$ |
 |---------|-------|-------|-------|--------|
 | $S^2$ | $\mathbb{Z}$ | $0$ | $\mathbb{Z}$ | $2$ |
@@ -597,6 +599,8 @@ form extracts $H_1 \cong \mathbb{Z}^{k-1} \oplus \mathbb{Z}/2$.
 | $\mathbb{RP}^2 = N_1$ | $\mathbb{Z}$ | $\mathbb{Z}/2$ | $0$ | $1$ |
 | Klein bottle $= N_2$ | $\mathbb{Z}$ | $\mathbb{Z} \oplus \mathbb{Z}/2$ | $0$ | $0$ |
 | $N_k$, $k \geq 1$ | $\mathbb{Z}$ | $\mathbb{Z}^{k-1} \oplus \mathbb{Z}/2$ | $0$ | $2 - k$ |
+
+</div>
 
 Reading the table: $H_2 \cong \mathbb{Z}$ detects orientability; the free rank
 of $H_1$ reads the genus ($2g$ orientable, $k - 1$ nonorientable); the

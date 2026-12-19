@@ -392,11 +392,15 @@ $\blacksquare$
 size $1$: $w_1 - w_2 = 1$; of size $2$: $w_2 - w_3 = 2$; total $1
 \times 1 + 2 \times 2 = 5$ dimensions, check:
 
+<div class="table-wrap">
+
 | Block size | Count ($w_s - w_{s+1}$) | Contribution to $\dim V$ |
 |---|---|---|
 | $1$ | $3 - 2 = 1$ | $1$ |
 | $2$ | $2 - 0 = 2$ | $4$ |
 | $3$ or more | $0$ | $0$ |
+
+</div>
 
 :::note[Quick check]
 
@@ -498,11 +502,15 @@ $\blacksquare$
 **The landscape, once and for all.** The classification is now a
 table you can carry:
 
+<div class="table-wrap">
+
 | Field of scalars | Canonical shape | What drives it |
 |---|---|---|
 | $\mathbb{C}$ | Jordan blocks $J_s(\lambda)$ | FTA: every polynomial splits |
 | $\mathbb{R}$ | Jordan blocks for real eigenvalues, plus $2 \times 2$ rotation blocks for conjugate pairs $a \pm bi$ | the real analogue of splitting: pairs packaged as planar rotations |
 | any field | rational canonical form (companion blocks, Section 6) | invariant factors; no splitting assumed |
+
+</div>
 
 :::note[Quick check]
 

@@ -257,6 +257,180 @@ The block-specific trap is the vacuum carry-over: reusing the symmetric parabola
 
 :::
 
+### 17.9 From Point Masses to Continua: Elasticity and Viscosity
+
+Every force law this course has used acted on ideal point particles or rigid lumps. Real bodies
+deform, and the spring constant $k$ that chapter after chapter took as given is not a property
+of any material -- it is a continuum property compressed into a lump. One short bridge connects
+the point-mass course to that continuum, and it runs through the same two characters this
+chapter has been chasing: the elastic response that stores energy and the viscous response that
+dissipates it.
+
+**Stress and strain in one dimension.** Pull a rod of length $L$ and cross-sectional area $A$
+with a force $F$ along its axis. Divide out the geometry: the **stress** is the force per area,
+$\sigma = F/A$, measured in $\mathrm{N/m^2}$ (pascals); the **strain** is the fractional
+stretch, $\varepsilon = \Delta L/L$, dimensionless. Hooke's law generalises from "force
+proportional to extension" to a statement independent of the specimen's size:
+
+$$
+\sigma = Y\,\varepsilon
+$$
+
+The proportionality constant $Y$ is **Young's modulus**, a property of the material alone
+(steel sits near $2 \times 10^{11}\,\mathrm{Pa}$; aluminium near a third of that). The linear
+law holds up to the yield point, past which deformation turns plastic and permanent. Hooke
+himself published the relation in 1676 as the anagram *ut tensio, sic vis* -- as the stretch,
+so the force -- to hold the priority claim until he could reveal the sentence.
+
+**The spring constant as a continuum limit.** Multiply the stress back by the area and the
+strain back by the length:
+
+$$
+F = \sigma A = \frac{YA}{L}\,\Delta L
+\quad\Longrightarrow\quad
+k = \frac{YA}{L}
+$$
+
+Every introductory spring constant is this expression in disguise: $Y$ carries the material,
+$A/L$ carries the geometry, and the two are cleanly separable. The energy story checks too.
+Integrating the work done per unit volume gives the elastic energy density
+$u = \tfrac12 Y\varepsilon^2$, which spreads over the rod to the familiar
+$\tfrac12 k(\Delta L)^2$ -- the continuum statement contains the discrete one exactly.
+
+**A number to anchor the bridge.** Take a steel rod a metre long with a one-square-centimetre
+cross-section carrying a ten-kilonewton load. The stress is
+$\sigma = 10^4\,\mathrm{N}/10^{-4}\,\mathrm{m^2} = 10^8\,\mathrm{Pa}$; with
+$Y = 2\times10^{11}\,\mathrm{Pa}$ the strain is $\varepsilon = 5\times10^{-4}$, so the rod
+stretches half a millimetre. The same rod read as a spring has
+$k = YA/L = 2\times10^7\,\mathrm{N/m}$ -- twenty million newtons per metre, six orders of
+magnitude beyond a laboratory spring. That gap is why buildings read as rigid while springs
+read as soft, although both obey the same law: the difference is geometry times modulus, never
+a different physics.
+
+**Generalised Hooke's law, in one line each.** In three dimensions stress and strain become
+symmetric tensors related linearly, and an isotropic solid needs two moduli rather than one: a
+**shear modulus** $G$ answering twists and tangential tractions, and a **bulk modulus** $B$
+answering uniform compression. Young's modulus is a derived combination of the two (with
+Poisson's ratio fixing the lateral contraction). The one-dimensional law above is the diagonal,
+rod-axis slice of that tensor relation.
+
+**Viscosity as the dissipative analogue.** Replace the elastic rod with a fluid layer of
+thickness $d$ sheared between two plates moving at relative speed $v$. The stress the fluid
+demands is proportional not to the deformation but to its rate:
+
+$$
+\sigma = \eta\,\frac{v}{d}
+$$
+
+with $\eta$ the dynamic viscosity in $\mathrm{Pa\cdot s}$ (air near $2\times10^{-5}$, water
+$10^{-3}$, honey around $10$). The contrast with elasticity is the whole story: an elastic
+stress stores work and hands it back on unloading, while a viscous stress converts the work of
+deformation into heat at rate $\sigma\dot\varepsilon$ -- the fluid remembers nothing and
+returns nothing. This is the molecular origin of the chapter's lumped constants: the Stokes
+coefficient $b = 6\pi\eta r$ of Section 17.1 is continuum viscosity dressed as a force law,
+and the Reynolds number of Section 17.3 is a stress ratio -- inertial stress $\rho v^2$
+measured against viscous stress $\eta v/L$:
+
+$$
+\mathrm{Re} = \frac{\rho v L}{\eta} = \frac{\text{inertial stress}}{\text{viscous stress}}
+$$
+
+so the regime selector this chapter leaned on throughout was a continuum statement all along.
+
+**Real materials mix both.** Polymers, flesh, and solder sit between the two ideal responses:
+their stress depends on strain and strain rate together, the simplest model being
+$\sigma = Y\varepsilon + \eta\,\dot\varepsilon$. Loaded quickly such a material responds
+elastically; held under load it creeps as the viscous term bleeds the stored energy away. The
+pairing this chapter has drawn -- storage against dissipation -- is therefore not a dichotomy
+but a mixing ratio, with the elastic solid and the Newtonian fluid as its two ideal ends.
+
+**The honest boundary.** Continuum mechanics is its own field: elasticity theory owns stress
+fields, fracture, and elastic waves; fluid dynamics owns the Navier-Stokes equation, boundary
+layers -- the very pitfall Section 17.6's modelling loop inherits from e7 -- and turbulence.
+The shared language of both successor fields is dimensionless numbers: this chapter's
+$\mathrm{Re}$ is the first of a family (Froude, Mach, Cauchy follow) in which every member is a
+ratio of stresses or forces and each one a regime selector in the mould of Section 17.3.
+None of that is expressible in point-mass language, and this course stops at the hand-off.
+What the bridge buys is interpretability: every spring constant, drag coefficient, and load
+limit met so far is a continuum answer seen from outside, and a student who can pass between
+$\sigma = Y\varepsilon$ and $k = YA/L$ in both directions owns the connection rather than
+memorising either end.
+
+:::note[Quick check]
+
+1. (E) Define stress and strain for a stretched rod, including units, and write the
+   one-dimensional Hooke law that links them.
+2. (M) Show how the spring constant emerges from the continuum law as $k = YA/L$, and separate
+   the material property from the geometric factor.
+3. (M) Two rods share length and material, but one has twice the cross-sectional area of the
+   other. Compare their stresses under equal load, their strains, and their stored elastic
+   energy densities.
+4. (M) Attempt the dimensional bridge: express the Reynolds number as a ratio of two stresses,
+   and name which regime each stress dominates.
+5. (H) Contrast elastic and viscous response to the same shearing deformation: what each does
+   with the work done on it, and where that work ends up.
+6. (H) Explain why viscosity, not elasticity, fixes the Stokes drag constant of Section 17.1,
+   and which regime assumption sits behind that choice.
+7. (M) State the honest boundary of this course at the continuum hand-off: name the two fields
+   that take over and one phenomenon each owns that point-mass language cannot express.
+8. (H) Predict where the linear Hooke law fails for a steel rod under rising load and what
+   replaces it beyond that point.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: equal load spread over twice the area halves one quantity directly, and everything else
+follows through the chain stress, strain, energy density -- keep the algebra ordered. Slot 5:
+ask the memory question -- which medium gives the work back on unloading, and which one has
+already turned it into molecular motion before the unloading happens.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Stress is the axial force per cross-sectional area, $\sigma = F/A$ in $\mathrm{N/m^2}$;
+strain is the fractional elongation, $\varepsilon = \Delta L/L$, dimensionless. The elastic law
+binds them as $\sigma = Y\varepsilon$ with $Y$ the Young's modulus of the material. **2.**
+Multiply the continuum law through by the area and substitute into the definition of stress:
+$F = \sigma A = (YA/L)\Delta L$, so the lumped stiffness is $k = YA/L$. Young's modulus holds
+the material content while the slenderness ratio $A/L$ holds the geometry -- a fat short rod is
+stiff because of $A/L$, not because its steel differs. **3.** The thicker rod carries half the
+stress ($\sigma = F/A$), so its strain halves too through $\sigma = Y\varepsilon$. Energy
+density goes as $\tfrac12 Y\varepsilon^2$, so it falls to one quarter -- halving the strain
+squares the effect, which is why slender members store more energy per volume at the same load.
+**4.** Write $\mathrm{Re} = \rho v L/\eta$ as $\rho v^2/(\eta v/L)$: the numerator is the
+inertial stress -- momentum flux scale -- and the denominator is the viscous stress from
+Newton's shear law. At $\mathrm{Re} \ll 1$ the viscous stress rules and Stokes' linear drag
+holds; at $\mathrm{Re} \gg 1$ the inertial stress rules and the quadratic law takes over. **5.**
+The elastic solid parks the work in reversible strain energy and returns it fully on unloading,
+like a spring. The viscous fluid has no restoring reference: the work of shearing becomes heat
+at rate $\sigma\dot\varepsilon$, warming the fluid, and nothing mechanical comes back. That
+asymmetry -- storage versus dissipation -- is the dividing line between the two stress laws.
+**6.** A slowly moving sphere drags a creeping flow whose resistance comes from internal shear,
+so the force is assembled from the viscosity and the geometry, giving $b = 6\pi\eta r$. The
+hidden assumption is $\mathrm{Re} \ll 1$: inertia is neglected entirely, and at ordinary speeds
+for everyday objects that assumption fails fast, handing the drag law to the quadratic regime.
+**7.** Elasticity theory inherits stress fields, fracture, and elastic waves; fluid dynamics
+inherits Navier-Stokes, boundary layers, and turbulence. Point-mass mechanics can express
+neither a stress field nor a boundary layer, which is why the course closes with the hand-off
+rather than a final formula. **8.** Beyond the yield point the linear relation
+$\sigma = Y\varepsilon$ stops holding: deformation turns plastic, the rod takes a permanent
+set, and the stress-strain curve bends over -- hardening at first, then failing at the ultimate
+stress. None of the elastic formulas, including $k = YA/L$, describe anything past that point.
+
+The block-specific trap is quoting a spring constant as if it were a material property: $k$
+mixes Young's modulus with the geometry $A/L$, so comparing rods by their $k$ values alone says
+nothing about which material is stiffer.
+
+</div>
+</details>
+
+:::
+
 ## Cross-References
 
 - **[Newtonian Mechanics Review](/1-classical-mechanics/1_newtonian-mechanics-review/)**: The modelling loop invoked here (propose, state the domain of validity, measure, revise) is introduced with Newton's second law in the course's opening chapter.

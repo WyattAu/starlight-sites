@@ -65,12 +65,16 @@ sentence that is exactly one of true (T) or false (F). For
 propositions $P, Q$, the connectives are the four rules you just
 built, named:
 
+<div class="table-wrap">
+
 | $P$ | $Q$ | $\neg P$ | $P \land Q$ | $P \lor Q$ | $P \to Q$ | $P \leftrightarrow Q$ |
 |-----|-----|----------|-------------|------------|-----------|------------------------|
 | T | T | F | T | T | T | T |
 | T | F | F | F | T | F | F |
 | F | T | T | F | T | T | F |
 | F | F | T | F | F | T | T |
+
+</div>
 
 $\neg$ not; $\land$ both; $\lor$ at least one; $\to$ if-then;
 $\leftrightarrow$ same truth value.
@@ -153,12 +157,16 @@ carries exactly the information of the first. This is the
 
 *Proof.* The table with two computed columns:
 
+<div class="table-wrap">
+
 | $P$ | $Q$ | $P \to Q$ | $\neg Q$ | $\neg P$ | $\neg Q \to \neg P$ |
 |-----|-----|-----------|----------|----------|----------------------|
 | T | T | T | F | F | T |
 | T | F | F | T | F | F |
 | F | T | T | F | T | T |
 | F | F | T | T | T | T |
+
+</div>
 
 The columns $P \to Q$ and $\neg Q \to \neg P$ agree in all four rows:
 the two sentences carry the same information in every possible world.
@@ -744,10 +752,14 @@ never $\exists y\ \forall x\ R(x, y)$.
 **The counterexample (representation).** Domain ${a, b}$; relation
 $L := {(a, a), (b, b)}$:
 
+<div class="table-wrap">
+
 | $L$ | $a$ | $b$ |
 |---|---|---|
 | $a$ | ✓ | |
 | $b$ | | ✓ |
+
+</div>
 
 $\forall x\ \exists y,\ L(x, y)$ holds ($y := x$);
 $\exists y\ \forall x,\ L(x, y)$ fails: $a$ is not loved by $b$ and

@@ -261,12 +261,16 @@ that is the entire justification of the construction.
 **The tower so far.** One table holds the whole climb; each row is the
 construction move this course spent a stage proving:
 
+<div class="table-wrap">
+
 | System | Built from | Defining rule | New power |
 |---|---|---|---|
 | $\mathbb{N}$ (Stage B) | five declarations | the induction licence | counting, induction, well-ordering |
 | $\mathbb{Z}$ (Stage C) | pairs of counting numbers | $a + d = c + b$ | subtraction total |
 | $\mathbb{Q}$ (Stage C) | pairs of integers, denominator nonzero | $p \times q' = p' \times q$ | division total |
 | $\mathbb{R}$ (this stage) | cuts of rationals | downward closed, no greatest element | completeness |
+
+</div>
 
 Every embedding in the tower is faithful (the old arithmetic is
 unchanged inside the new system), and each stage's hard theorem is the
@@ -782,11 +786,15 @@ the axiom table keeps the purchase visible.
 
 **The circle of equivalents, one engine per implication:**
 
+<div class="table-wrap">
+
 | From | To | The proof's engine |
 |---|---|---|
 | choice | Zorn's lemma | choice-selected strict upper bounds, climbed by transfinite recursion |
 | Zorn's lemma | well-ordering | Zorn applied to the poset of well-ordered subsets of $X$ |
 | well-ordering | choice | pick each set's least member in a well-ordering of the union |
+
+</div>
 
 Adopting one adopts all three; the course adopts choice and flags every
 use.

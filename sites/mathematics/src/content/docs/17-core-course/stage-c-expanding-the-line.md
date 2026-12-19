@@ -247,6 +247,8 @@ $\mathbb{Z}$'s distributivity, which Section 1 just built).
 **The move, side by side.** One construction, run twice; the table is
 the honest representation of the parallel:
 
+<div class="table-wrap">
+
 | | Integers (Section 1) | Rationals (Section 2) |
 |---|---|---|
 | Old objects | pairs $(a, b)$ of counting numbers | pairs $(p, q)$ of integers, $q \neq 0_{\mathbb{Z}}$ |
@@ -254,6 +256,8 @@ the honest representation of the parallel:
 | Recognition rule | $a + d = c + b$ | $p \times q' = p' \times q$ |
 | New law gained | additive inverses: subtraction total | multiplicative inverses: division total |
 | What is inherited | every law of $\mathbb{N}$ | every law of $\mathbb{Z}$ |
+
+</div>
 
 **Theorem (inverses exist).** Every nonzero rational has a
 multiplicative inverse: $[(p, q)]^{-1} := [(q, p)]$ for $p \neq
@@ -613,6 +617,8 @@ representative bookkeeping. Cancellation fails: in $\mathbb{Z}/6$, $2
 systems are exactly which rows hold; a table is the honest
 representation:
 
+<div class="table-wrap">
+
 | Law | $\mathbb{N}$ | $\mathbb{Z}$ | $\mathbb{Q}$ | $\mathbb{Z}/p$, prime | $\mathbb{Z}/6$ |
 |---|---|---|---|---|---|
 | addition: associative, commutative, identity | yes | yes | yes | yes | yes |
@@ -621,6 +627,8 @@ representation:
 | multiplicative inverses for every nonzero element | no | no | yes | yes | no |
 | cancellation for multiplication | yes | yes | yes | yes | no |
 | a compatible order | yes | yes | yes | no (it would wrap into a cycle) | no |
+
+</div>
 
 No single column is "the best": each system trades one law for another,
 and the algebra stages read systems exactly by this table.

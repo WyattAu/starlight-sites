@@ -66,11 +66,15 @@ Prize and whose $a$ and $b$ are every real-gas correction since.
 
 Each law holds one quantity fixed:
 
+<div class="table-wrap">
+
 | Fixed | Law | Statement |
 |---|---|---|
 | $T, n$ | Boyle (1662) | $P \propto 1/V$ |
 | $P, n$ | Charles (1787) | $V \propto T$ |
 | $V, n$ | Gay-Lussac (1802) | $P \propto T$ |
+
+</div>
 
 with $T$ in kelvin, the scale F1 built. Any two imply the third, and
 the full fusion is

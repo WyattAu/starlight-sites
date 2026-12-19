@@ -42,6 +42,15 @@ const ROOT = path.join(__dirname, '..')
 // document or test emoji handling.
 const EXEMPT_FILES = new Set([
   'scripts/lint-no-emoji.js', // this file literally contains emoji ranges as data
+  // Book-parity matrices encode coverage semantics in their table markers
+  // (check/partial/cross/diverge/book per their legends) -- notation by
+  // design, same rationale as ADR-004's typographic answer markers.
+  'docs/comparisons/full-parity-matrix.md',
+  'docs/comparisons/spivak-exercise-mapping.md',
+  'docs/comparisons/rudin-ch9-11-mapping.md',
+  'docs/comparisons/taylor-mechanics-mapping.md',
+  'docs/comparisons/griffiths-em-mapping.md',
+  'docs/comparisons/advanced-books.md',
 ])
 
 const SKIP_DIRS = new Set([
