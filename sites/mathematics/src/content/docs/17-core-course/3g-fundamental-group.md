@@ -30,7 +30,8 @@ both endpoints equal to $x_0$. Two paths $\alpha$, $\beta$ with common
 endpoints are **path-homotopic rel endpoints**, written $\alpha \simeq \beta$,
 when a continuous map
 $$F: [0,1] \times [0,1] \to X \quad \text{with} \quad F(s, 0) = \alpha(s),
-\quad F(s, 1) = \beta(s)$$
+\quad F(s, 1) = \beta(s)
+$$
 also satisfies $F(0, t) = \alpha(0) = \beta(0)$ and $F(1, t) = \alpha(1) =
 \beta(1)$ for every $t$: the left and right edges of the homotopy square are
 frozen for the entire deformation. Write $[\alpha]$ for the resulting class.
@@ -170,7 +171,9 @@ rel-endpoints homotopy.
 
 A continuous map $f: X \to Y$ carrying $x_0$ to $y_0$ sends loops to loops:
 define
-$$f_*: \pi_1(X, x_0) \to \pi_1(Y, y_0), \qquad f_*[\alpha] = [f \circ \alpha].$$
+$$
+f_*: \pi_1(X, x_0) \to \pi_1(Y, y_0), \qquad f_*[\alpha] = [f \circ \alpha].
+$$
 The definition is legitimate because composing a rel-endpoints homotopy with
 $f$ stays rel-endpoints. The map is a homomorphism for a literal reason: $f$
 rides along both factors, so $f \circ (\alpha \cdot \beta)$ *is* $f \circ
@@ -187,7 +190,9 @@ bookkeeping, realised spatially.
 **Theorem.** Let $F: X \times [0,1] \to Y$ deform $f$ to $g$ (neither map
 assumed basepoint-preserving), and let $h(t) = F(x_0, t)$ be the track of the
 basepoint. Then
-$$g_* = \beta_h \circ f_*$$
+$$
+g_* = \beta_h \circ f_*
+$$
 as maps $\pi_1(X, x_0) \to \pi_1(Y, g(x_0))$, with $\beta_h$ section 1.2's
 basepoint-change isomorphism.
 
@@ -341,7 +346,9 @@ of $[0,1]$:
   of the initial path.
 
 **Theorem (the winding number).** The map
-$$w: \pi_1(S^1, 1) \to \mathbb{Z}, \qquad w([\gamma]) = \tilde{\gamma}(1),$$
+$$
+w: \pi_1(S^1, 1) \to \mathbb{Z}, \qquad w([\gamma]) = \tilde{\gamma}(1),
+$$
 where $\tilde{\gamma}$ is the lift of $\gamma$ starting at $0$, is a group
 isomorphism.
 
@@ -402,7 +409,8 @@ with $n \geq 1$ has a complex zero.
 *Proof.* Suppose $p(z) \neq 0$ everywhere. On the circle $|z| = R$ with $R >
 1 + \max_k |a_k|$, the leading term dominates every member of the family
 $$f_t(z) = \frac{p_t(z)}{|p_t(z)|}, \qquad p_t(z) = z^n + t\,(a_{n-1}z^{n-1}
-+ \cdots + a_0),$$
++ \cdots + a_0),
+$$
 so no $p_t$ vanishes on that circle and the $f_t$ form a homotopy of maps
 $S^1 \to S^1$. The end map $f_1$ is $z \mapsto z^n/|z|^n$, of winding $n$.
 Because $p$ has no zero *anywhere*, sweeping the radius from $R$ down to $0$
@@ -524,7 +532,8 @@ group-theoretic rather than additive.
 all three of $U$, $V$, $U \cap V$ path-connected, and let $x_0 \in U \cap
 V$. Then $\pi_1(X, x_0)$ is the pushout (Stage 1A) of the diagram
 $$\pi_1(U, x_0) \;\longleftarrow\; \pi_1(U \cap V, x_0) \;\longrightarrow\;
-\pi_1(V, x_0):$$
+\pi_1(V, x_0):
+$$
 the quotient of the free product $\pi_1(U, x_0) * \pi_1(V, x_0)$ -- Stage L's
 amalgamated construction -- by the normal closure of the words
 $i_*(\gamma)\, j_*(\gamma)^{-1}$ as $\gamma$ runs over the overlap's group.
@@ -563,7 +572,8 @@ figure-eight being a wedge of two circles. The annulus's core loop, read
 inside $U$ along the retraction, spells the rim: once around the puncture is
 once around the square's boundary. Hence
 $$\pi_1(T^2) = \langle a, b \mid a b a^{-1} b^{-1} = e \rangle \;\cong\;
-\mathbb{Z} \times \mathbb{Z},$$
+\mathbb{Z} \times \mathbb{Z},
+$$
 the lone relator asserting exactly that the two generators commute.
 
 The bridge to 3F: $H_1(T^2) \cong \mathbb{Z}^2$ there, and the answers
@@ -597,7 +607,9 @@ Three structural facts govern the theory:
 - **Lifting criterion.** For $Y$ path-connected and locally path-connected, a
   map $f: (Y, y_0) \to (X, x_0)$ lifts to $\tilde{f}: (Y, y_0) \to
   (\tilde{X}, \tilde{x}_0)$ if and only if
-  $$f_*(\pi_1(Y, y_0)) \subseteq p_*(\pi_1(\tilde{X}, \tilde{x}_0)).$$
+  $$
+  f_*(\pi_1(Y, y_0)) \subseteq p_*(\pi_1(\tilde{X}, \tilde{x}_0)).
+  $$
   Instance: the identity map of $S^1$ does not lift through the 2-fold cover
   $z \mapsto z^2$ -- the criterion would demand $\mathbb{Z} \subseteq
   2\mathbb{Z}$, false.

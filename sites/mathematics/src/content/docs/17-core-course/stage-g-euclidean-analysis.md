@@ -1112,9 +1112,12 @@ partials and the multi-index notation for higher-order terms.
 
 The first-order approximation is
 $$f(\mathbf{a} + \mathbf{h}) \pprox f(\mathbf{a}) + Df(\mathbf{a})
-\cdot \mathbf{h},$$
+\cdot \mathbf{h},
+$$
 and the second-order approximation adds
-$$\rac{1}{2} \mathbf{h}^T H_f(\mathbf{a}) \mathbf{h},$$
+$$
+\rac{1}{2} \mathbf{h}^T H_f(\mathbf{a}) \mathbf{h},
+$$
 where $H_f$ is the Hessian matrix of second partials.
 
 :::note[Quick check]
@@ -1676,7 +1679,9 @@ and the pathologies are what the money buys.
 
 **Clairaut, stripped of continuity.** Define
 
-$$f(x, y) = \begin{cases} \frac{xy(x^2 - y^2)}{x^2 + y^2} & (x, y) \neq (0, 0) \\ 0 & (x, y) = (0, 0) \end{cases}$$
+$$
+f(x, y) = \begin{cases} \frac{xy(x^2 - y^2)}{x^2 + y^2} & (x, y) \neq (0, 0) \\ 0 & (x, y) = (0, 0) \end{cases}
+$$
 
 Both first partials of $f$ exist everywhere and are continuous everywhere
 -- the bounds $|f_x| \leq 2|y|$ and $|f_y| \leq 2|x|$ near the origin
@@ -1689,7 +1694,8 @@ $f_{xy} := \partial_y(\partial_x f)$: differentiate in $x$ first, then in
 $y$. For $y \neq 0$, the $x$-direction difference quotient at $(0, y)$ is
 
 $$\frac{f(h, y) - f(0, y)}{h} = \frac{y(h^2 - y^2)}{h^2 + y^2}
-\;\longrightarrow\; -y \quad (h \to 0),$$
+\;\longrightarrow\; -y \quad (h \to 0),
+$$
 
 so $f_x(0, y) = -y$, while $f_x(0, 0) = 0$. One more quotient gives
 $f_{xy}(0, 0) = \lim_{k \to 0} \frac{-k}{k} = -1$. The mirror computation
@@ -1827,7 +1833,9 @@ polynomial without a controlled remainder approximates nothing.
 Clairaut then makes the Hessian $H = H_f(p)$ symmetric -- and let
 $\nabla f(p) = 0$. Section 11's expansion to second order reads
 
-$$f(p + h) = f(p) + \tfrac{1}{2}\, h^T H h + r(h), \qquad r(h) = o(\|h\|^2),$$
+$$
+f(p + h) = f(p) + \tfrac{1}{2}\, h^T H h + r(h), \qquad r(h) = o(\|h\|^2),
+$$
 
 and the linear term is gone precisely because the gradient vanishes:
 that is what criticality buys. The quadratic form $h \mapsto h^T H h$

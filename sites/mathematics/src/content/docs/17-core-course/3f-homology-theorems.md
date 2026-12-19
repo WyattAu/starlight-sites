@@ -21,7 +21,9 @@ Stage 3E built $H_k(X)$ from the singular chain complex of $X$ alone. Most
 spaces, though, are best understood through a distinguished subspace: the disk
 through its boundary circle, a cell complex through its skeleta, a manifold
 through its boundary. The **relative chain group** is the quotient
-$$C_n(X, A) = C_n(X)\,/\,C_n(A),$$
+$$
+C_n(X, A) = C_n(X)\,/\,C_n(A),
+$$
 which is legal because $C_n(A)$ is a subcomplex of $C_n(X)$: the boundary of a
 chain lying in $A$ still lies in $A$, so $\partial$ descends to the quotient.
 Write $j: C_n(X) \to C_n(X, A)$ for the quotient projection.
@@ -34,7 +36,9 @@ by a chain of $A$. The asymmetry with absolute homology is the whole point: a
 relative cycle need not avoid $A$ at all. It may wander through the subspace
 freely, and only the part of its boundary that survives outside $A$ must
 vanish. The group
-$$H_n(X, A) = \frac{\ker\big(C_n(X,A) \xrightarrow{\partial} C_{n-1}(X,A)\big)}{\operatorname{im}\big(C_{n+1}(X,A) \xrightarrow{\partial} C_n(X,A)\big)}$$
+$$
+H_n(X, A) = \frac{\ker\big(C_n(X,A) \xrightarrow{\partial} C_{n-1}(X,A)\big)}{\operatorname{im}\big(C_{n+1}(X,A) \xrightarrow{\partial} C_n(X,A)\big)}
+$$
 measures features of $X$ that close up only after excusing whatever happens
 inside $A$.
 
@@ -42,12 +46,15 @@ inside $A$.
 
 For each $n$ the quotient construction gives a short exact sequence of chain
 complexes, commuting with $\partial$:
-$$0 \to C_n(A) \xrightarrow{\;i\;} C_n(X) \xrightarrow{\;j\;} C_n(X, A) \to 0.$$
+$$
+0 \to C_n(A) \xrightarrow{\;i\;} C_n(X) \xrightarrow{\;j\;} C_n(X, A) \to 0.
+$$
 
 **Theorem (long exact sequence of a pair).** For every pair $(X, A)$ there is
 an exact sequence, natural in the pair:
 $$\cdots \to H_n(A) \xrightarrow{i_*} H_n(X) \xrightarrow{j_*} H_n(X, A)
-\xrightarrow{\;\partial\;} H_{n-1}(A) \xrightarrow{i_*} H_{n-1}(X) \to \cdots$$
+\xrightarrow{\;\partial\;} H_{n-1}(A) \xrightarrow{i_*} H_{n-1}(X) \to \cdots
+$$
 
 *Construction of $\partial$.* Let $[c] \in H_n(X, A)$ be represented by a
 relative cycle $c$. Then $\partial c$ is a cycle and $\partial c \in
@@ -62,7 +69,9 @@ The geometric reading: a class in $H_n(X, A)$ is a chain whose boundary is
 trapped in $A$, and the connecting homomorphism $\partial$ *records that
 trapped boundary*. The essential single example is $(D^n, S^{n-1})$: since
 $H_n(D^n) = H_{n-1}(D^n) = 0$, exactness forces
-$$\partial:\; H_n(D^n, S^{n-1}) \xrightarrow{\;\cong\;} H_{n-1}(S^{n-1}),$$
+$$
+\partial:\; H_n(D^n, S^{n-1}) \xrightarrow{\;\cong\;} H_{n-1}(S^{n-1}),
+$$
 an isomorphism $\mathbb{Z} \to \mathbb{Z}$ carrying the disk's relative
 fundamental class to the sphere's. Remember this computation; cellular homology
 is it industrialized.
@@ -185,7 +194,9 @@ demanding avoidance collapses the group to something it is not.
 
 **Theorem (excision).** Let $Z \subset A \subset X$ with
 $\bar{Z} \subset \operatorname{int} A$. Then the inclusion
-$$(X \setminus Z,\; A \setminus Z) \;\hookrightarrow\; (X, A)$$
+$$
+(X \setminus Z,\; A \setminus Z) \;\hookrightarrow\; (X, A)
+$$
 induces isomorphisms on $H_n$ for all $n$. Equivalently: homology of a pair
 cannot see inside $\operatorname{int} A$, provided the deleted set stays
 safely away from the fringe.
@@ -216,7 +227,9 @@ that chops each singular simplex along its faces -- the face maps
 $\iota_i^k$ of Stage 3E compose to produce the subdivision's vertices.
 Subdivision is a chain map, $\partial S = S \partial$, and it is chain
 homotopic to the identity: there is an operator $T$ with
-$$\partial T + T \partial = S - \mathrm{id}.$$
+$$
+\partial T + T \partial = S - \mathrm{id}.
+$$
 Passing to homology kills both composite terms, so $S$ induces the identity:
 how finely a cycle is chopped cannot change its class. Iterating $S$ shrinks
 the mesh geometrically (each round scales it by at most $\tfrac{2}{3}$ on the
@@ -231,12 +244,14 @@ Suppose $X = \operatorname{int} A \cup \operatorname{int} B$ (or $A$, $B$ are
 subcomplexes covering $X$). The quotient trick of section 1.2, played on the
 decomposition rather than a subspace, gives a short exact sequence
 $$0 \to C_n(A \cap B) \xrightarrow{\;\Phi\;} C_n(A) \oplus C_n(B)
-\xrightarrow{\;\Psi\;} C_n(X) \to 0$$
+\xrightarrow{\;\Psi\;} C_n(X) \to 0
+$$
 with $\Phi(x) = (i_* x, -j_* x)$ and $\Psi(a, b) = k_*(a) + l_*(b)$; the small
 chains of 2.2 identify the last term with the honest complex. The resulting
 **Mayer-Vietoris sequence** reads
 $$\cdots \to H_n(A \cap B) \to H_n(A) \oplus H_n(B) \to H_n(X)
-\xrightarrow{\;\Delta\;} H_{n-1}(A \cap B) \to \cdots$$
+\xrightarrow{\;\Delta\;} H_{n-1}(A \cap B) \to \cdots
+$$
 and $\Delta$ has a concrete description: cut a cycle of $X$ into pieces living
 in $A$ and in $B$; the two pieces' boundaries differ by a cycle in the
 overlap, and that difference is $\Delta$ of the class. Standard application:
@@ -257,7 +272,9 @@ smoothness at all. Given $f, g: X \to Y$ and a homotopy $F$, triangulate the
 prism $\Delta^n \times I$ into $n+1$ simplices -- the same face-combinatorics
 as 3E's boundary formula -- and assemble the **prism operator** $P: C_n(X) \to
 C_{n+1}(Y)$. Directly from the triangulation:
-$$\partial P + P \partial = g_\sharp - f_\sharp,$$
+$$
+\partial P + P \partial = g_\sharp - f_\sharp,
+$$
 a **chain homotopy** between the two induced chain maps. On homology both
 composite terms die, so $f_\sharp$ and $g_\sharp$ agree. For a self-map of
 $S^n$, the map induced on $H_n(S^n) \cong \mathbb{Z}$ is multiplication by one
@@ -366,7 +383,9 @@ carries a natural CW structure with one cell per combinatorial feature.
 ### 3.2 The Cellular Chain Complex
 
 The cellular groups are relative groups of skeleta:
-$$C_n^{CW}(X) = H_n(X^n, X^{n-1}),$$
+$$
+C_n^{CW}(X) = H_n(X^n, X^{n-1}),
+$$
 with differential $d_n$ induced by the singular $\partial$.
 
 **Proposition.** $C_n^{CW}(X) \cong \bigoplus_\alpha \mathbb{Z}$, one
@@ -388,11 +407,14 @@ conversion table.
 
 **Theorem (cellular boundary formula).** Under the generator-per-cell
 identification,
-$$d_n(e^n_\alpha) = \sum_\beta d_{\alpha\beta}\, e^{n-1}_\beta$$
+$$
+d_n(e^n_\alpha) = \sum_\beta d_{\alpha\beta}\, e^{n-1}_\beta
+$$
 where $d_{\alpha\beta}$ is the degree of the composite
 $$S^{n-1} \xrightarrow{\;\varphi_\alpha\;} X^{n-1} \xrightarrow{\;q\;}
 X^{n-1}/X^{n-2} = \bigvee_\beta S^{n-1}_\beta \xrightarrow{\;q_\beta\;}
-S^{n-1},$$
+S^{n-1},
+$$
 $q$ collapsing $X^{n-2}$ and $q_\beta$ collapsing all wedge summands except
 the $\beta$-th.
 
@@ -543,7 +565,8 @@ asserted $V - E + F = 2$ for convex polyhedra; a note of Descartes from around
 
 **Theorem (Euler-Poincaré).** For a finite CW complex,
 $$\chi \;=\; \sum_k (-1)^k c_k \;=\; \sum_k (-1)^k b_k, \qquad b_k =
-\operatorname{rank} H_k(X; \mathbb{Z}).$$
+\operatorname{rank} H_k(X; \mathbb{Z}).
+$$
 
 *Proof.* Rank-nullity on $d_n: C_n \to C_{n-1}$ gives $\operatorname{rank}
 C_n = \operatorname{rank} \ker d_n + \operatorname{rank} \operatorname{im}

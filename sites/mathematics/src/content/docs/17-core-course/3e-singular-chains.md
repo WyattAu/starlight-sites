@@ -10,7 +10,9 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 ### 1.1 The Standard Simplex
 
 The $k$-standard simplex is
-$$\Delta^k = \left\{(t_0, \ldots, t_k) \in \mathbb{R}^{k+1} : t_i \geq 0, \sum t_i = 1\right\}.$$
+$$
+\Delta^k = \left\{(t_0, \ldots, t_k) \in \mathbb{R}^{k+1} : t_i \geq 0, \sum t_i = 1\right\}.
+$$
 A **singular $k$-simplex** in a space $X$ is a continuous map $\sigma: \Delta^k \to X$.
 The free abelian group $C_k(X)$ on all singular $k$-simplices is the group of
 singular $k$-chains; elements are finite sums $\sum n_i \sigma_i$ with
@@ -19,7 +21,9 @@ $n_i \in \mathbb{Z}$.
 ### 1.2 The Boundary Operator
 
 Define $\partial_k: C_k(X) \to C_{k-1}(X)$ by
-$$\partial_k \sigma = \sum_{i=0}^{k} (-1)^i \sigma \circ \iota_i^k,$$
+$$
+\partial_k \sigma = \sum_{i=0}^{k} (-1)^i \sigma \circ \iota_i^k,
+$$
 where $\iota_i^k: \Delta^{k-1} \to \Delta^k$ omits the $i$-th coordinate.
 This is the alternating sum of the $k+1$ face maps.
 
@@ -35,10 +39,14 @@ signs and identical compositions: they cancel pairwise. $\blacksquare$
 
 Since $\partial \circ \partial = 0$, the groups $C_k(X)$ with the boundary maps
 form a **chain complex**:
-$$\cdots \to C_{k+1}(X) \xrightarrow{\partial_{k+1}} C_k(X) \xrightarrow{\partial_k} C_{k-1}(X) \to \cdots$$
+$$
+\cdots \to C_{k+1}(X) \xrightarrow{\partial_{k+1}} C_k(X) \xrightarrow{\partial_k} C_{k-1}(X) \to \cdots
+$$
 Elements of $\ker \partial_k$ are **$k$-cycles**; elements of $\operatorname{im} \partial_{k+1}$ are
 **$k$-boundaries**. The quotient
-$$H_k(X) = \frac{\ker \partial_k}{\operatorname{im} \partial_{k+1}}$$
+$$
+H_k(X) = \frac{\ker \partial_k}{\operatorname{im} \partial_{k+1}}
+$$
 is the $k$-th **singular homology group**.
 
 :::note[Quick check]
@@ -91,7 +99,9 @@ Slot 8: ask what would happen if every face entered with a plus sign -- the alte
 ### 2.1 Degree for Maps $S^n \to S^n$
 
 For a smooth map $f: S^n \to S^n$ and a regular value $y$:
-$$\deg(f) = \sum_{x \in f^{-1}(y)} \operatorname{sign}(\det Df_x),$$
+$$
+\deg(f) = \sum_{x \in f^{-1}(y)} \operatorname{sign}(\det Df_x),
+$$
 where $\operatorname{sign}(\det Df_x) = \pm 1$ depending on whether $Df_x$
 preserves or reverses orientation. This is independent of the choice of
 regular value $y$.
