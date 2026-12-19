@@ -144016,7 +144016,7 @@ Given $(r, \theta)$ The Cartesian coordinates are $(r\cos\theta, r\sin\theta)$.
 **Example.** Convert $(4, \pi/3)$ to Cartesian.
 
 $x = 4\cos(\pi/3) = 4 \cdot \frac\{1\}\{2\} = 2$
-y = 4\sin(\pi/3) = 4 \cdot \frac{\sqrt{3}}{2} = 2\sqrt{3}.
+$y = 4\sin(\pi/3) = 4 \cdot \frac{\sqrt{3}}{2} = 2\sqrt{3}$.
 
 The Cartesian coordinates are $(2, 2\sqrt\{3\})$.
 
@@ -145116,7 +145116,7 @@ $= \dfrac\{1\}\{2\}\displaystyle\int_\{2\pi/3\}^\{4\pi/3\} (1+4\cos\theta+4\cos^
 
 $= \dfrac\{1\}\{2\}\!\left[3\theta+4\sin\theta+\sin 2\theta\right]_\{2\pi/3\}^\{4\pi/3\}$
 
-= \dfrac{1}{2}\!\left[(4\pi-2\pi)+4\!\left(-\dfrac{\sqrt{3}}{2}-\dfrac{\sqrt{3}}{2}\right)+\!\left(\dfrac{\sqrt{3}}{2}-\dfrac{\sqrt{3}}{2}\right)\right] = \dfrac{1}{2}(2\pi-4\sqrt{3}) = \boxed{\pi-2\sqrt{3}}
+$= \dfrac{1}{2}\!\left[(4\pi-2\pi)+4\!\left(-\dfrac{\sqrt{3}}{2}-\dfrac{\sqrt{3}}{2}\right)+\!\left(\dfrac{\sqrt{3}}{2}-\dfrac{\sqrt{3}}{2}\right)\right] = \dfrac{1}{2}(2\pi-4\sqrt{3}) = \boxed{\pi-2\sqrt{3}}$
 
 </details>
 
