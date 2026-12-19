@@ -1,4 +1,8 @@
-
+---
+title: "Mathematics"
+description: "This section covers Mathematics concepts, definitions, and applications with worked examples and practice problems."
+date: 2026-12-17T00:00:00Z
+---
 
 **Full study guide:** [Mathematics](/mathematics/study-guide/) -- the complete notes, worked examples, and practice for this topic.
 ---

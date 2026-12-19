@@ -55,8 +55,8 @@ ledger). Statuses updated as phases land.
    (scattering + Rutherford), 8_rigid-body-dynamics 8.10 (Foucault).
    Queue: Griffiths Electrodynamics -> Schroeder Thermal -> Griffiths QM.
    Pattern per book: audit -> map -> gap ladders -> gate-verified.
-5. Non-goal: topics ❌ in every book (e.g. intuitionistic logic) unless the
-   course takes a documented divergent (🔄) position.
+5. Non-goal: topics marked none in every book (e.g. intuitionistic logic) unless the
+   course takes a documented divergent (divergent) position.
 
 ## Phase 4 -- Interactive layer (HELD, gated on data)
 

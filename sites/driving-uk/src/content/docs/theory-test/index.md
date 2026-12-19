@@ -1,4 +1,8 @@
-
+---
+title: "Theory Test | driving-uk"
+description: "This section covers Theory Test | driving-uk concepts, definitions, and applications with worked examples and practice problems."
+date: 2026-12-17T00:00:00Z
+---
 
 **Full study guide:** [Theory Test | Driving (UK)](/theory-test/study-guide/) -- the complete notes, worked examples, and practice for this topic.
 ---
