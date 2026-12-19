@@ -135,6 +135,93 @@ At $r = 3.2$: the solutions are $x^* = 0.5130$ and $x^* = 0.7995$ Matching our n
 
 </details>
 
+### 11.4 The Double Pendulum: Chaos in Two Coordinates
+
+The driven damped pendulum of Section 11.3 needed forcing and damping to leave periodicity
+behind. The double pendulum -- a mass $m$ hanging from a massless rod of length $\ell$, with a
+second mass $m$ hanging from that one on a second rod -- needs neither. Its motion follows from
+a conservative Lagrangian in two coordinates $\theta_1, \theta_2$ (Section 3.5 of the
+Lagrangian-mechanics chapter carries the full derivation), total energy is exactly conserved,
+and at ordinary swing energies the motion is genuinely chaotic. It is the canonical mechanical
+specimen of deterministic chaos: buildable on a desk, and for most students the first system in
+which unpredictability is watched rather than computed.
+
+**Where the chaos hides.** With both angles measured from the vertical:
+
+$$
+T = m\ell^2\dot\theta_1^2 + \tfrac{1}{2}m\ell^2\dot\theta_2^2
++ m\ell^2\dot\theta_1\dot\theta_2\cos(\theta_1 - \theta_2), \qquad
+V = -mg\ell(2\cos\theta_1 + \cos\theta_2)
+$$
+
+The kinetic energy is off-diagonal: the two angular velocities couple through the factor
+$\cos(\theta_1 - \theta_2)$, and that factor is where the nonlinearity concentrates. The
+Euler-Lagrange equations are two coupled second-order nonlinear ODEs with no closed-form
+solution. At small amplitude the coupling linearises ($\cos \to 1$, $\sin\theta \to \theta$)
+and the two normal modes of the small-oscillation chapter emerge; at large amplitude nothing
+linearises, and the machinery of Sections 11.1 and 11.2 takes over.
+
+**Energy exchange.** Equal masses and lengths give the cleanest picture: energy sloshes between
+the bobs. Launch the upper bob gently and the lower one can whip into full rotations while the
+upper barely stirs; a few swings later the roles have swapped. The exchange is mediated by the
+off-diagonal kinetic term, which transfers energy between the coordinates at a rate set by the
+angle between the rods. The total is conserved throughout -- what is not conserved is which bob
+happens to be carrying it, and that bookkeeping is what no formula tracks.
+
+**Reading a demonstration honestly.** The bench experiment measures flip periods: the times
+between successive rotations of the lower bob. Under nominally identical releases the flip
+times scatter wildly and never repeat -- with launch precision of a degree or so, the
+logarithm in $t_h$ grants only a couple of seconds of determinism before prediction decays to
+noise. The scatter is not sloppy hands. It is the phenomenon: the same equations run twice
+from digital initial conditions differing in the last stored digit reproduce the scatter
+exactly, which is the cleanest laboratory statement that determinism and predictability are
+different properties.
+
+**Sensitivity and the Lyapunov exponent.** Section 11.2's definition applies unchanged: chaos
+means the largest Lyapunov exponent $\lambda_1$ is positive, and two trajectories launched a
+hair apart separate like $e^{\lambda_1 t}$ until the folding of phase space returns them to the
+same geometry. The prediction horizon is
+$t_h \approx \lambda_1^{-1}\ln(\Delta_{\mathrm{tol}}/\Delta_0)$, so better measurements buy only
+logarithmic gains. Bench-top experiments with metre-scale rods measure $\lambda_1$ of order a
+few per second at energetic swings: a fraction-of-a-degree uncertainty in the release angle
+destroys any prediction of flip times within a couple of seconds, which is why the classroom
+demonstration never repeats itself no matter how carefully it is launched.
+
+**Basins of attraction.** Strictly, attraction requires dissipation -- with energy conserved
+there is no attractor to settle onto. Add light damping at the pivots and two long-lived
+outcomes compete: continued flipping versus decayed libration about the hanging state. Each
+initial condition $(\theta_1, \dot\theta_1, \theta_2, \dot\theta_2)$ lands in exactly one basin,
+but the basins interleave fractally: zooming into their common boundary reveals nested
+structure at every scale, and numerical studies find boundaries with the Wada property, where a
+single boundary point touches every basin at once. The practical consequence is sharper than
+"hard to predict": at a given energy the outcome of a real release is effectively random, for
+the finite precision of any laboratory launch falls amid boundary interleaving so fine that
+outcome assignment is statistical. In a Poincare slice the boundary's dimension sits strictly
+between one and two -- smooth enough to trace locally, fractal enough never to resolve.
+
+**Why two coordinates are enough.** The pitfall list above notes that chaos needs phase space
+with room to stretch and fold. A one-degree-of-freedom conservative system is integrable, and
+the driven pendulum of Section 11.3 cheats by borrowing the forcing clock as a second
+dimension. The double pendulum needs no such borrowing: two coordinates and their velocities
+span a four-dimensional phase space, and the single conserved energy confines the motion to a
+three-dimensional shell -- ample room for the horseshoe folding that produces a positive
+$\lambda_1$. This is why the double pendulum, not the simple pendulum pushed to large
+amplitude, is the minimal autonomous mechanical chaos specimen.
+
+**The conservative counterpart.** Without damping the corresponding structure is the Poincare
+section: at fixed energy the section shows regular islands -- quasiperiodic motion on invariant
+tori -- immersed in a chaotic sea. Initial conditions in the sea diverge exponentially;
+islands carry smooth quasiperiodic motion forever. The symplectic-structure chapter develops
+this KAM picture in full; the double pendulum is its most concrete two-degree-of-freedom
+example.
+
+**The honest connection to small oscillations.** Chapter 7 derives two normal modes for this
+very system. Those modes are the regular limit: at amplitudes where $\sin\theta \approx \theta$
+and $\cos(\theta_1 - \theta_2) \approx 1$ hold, the linearised system is integrable, its motion
+quasiperiodic on two fixed frequencies, all of its Lyapunov exponents zero. Chaos lives where
+that linearisation fails. Both statements are true of the same apparatus; they apply at
+different energies.
+
 ## Common Pitfalls (Additional)
 
 1. **Euler angles have gimbal lock:** When $\theta = 0$ (or $\pi$), the angles $\phi$ and $\psi$
@@ -285,6 +372,86 @@ Nonlinear dynamics reveals that deterministic systems can produce unpredictable 
 <div class="wn-spoiler-body">
 
 **1.** Define the Lyapunov exponent, and its meaning for prediction. The tempting shortcut is reading sensitive dependence as numerical error; the mistake is that the Lyapunov exponent is a property of the flow, so refining the integrator cannot remove the divergence. **2.** The exponential rate lambda at which nearby trajectories separate; positive lambda means any finite-precision prediction dies after the Lyapunov time.
+
+</div>
+</details>
+
+:::
+
+:::note[Quick check]
+
+1. (E) Locate the nonlinearity: which factor of the double pendulum's Lagrangian makes its
+   equations nonlinear, and what becomes of that factor at small amplitude?
+2. (M) Explain why the double pendulum goes chaotic with no driving and no damping, while the
+   Section 11.3 pendulum needed both to leave its periodic regime.
+3. (M) Interpret the off-diagonal kinetic term
+   $m\ell^2\dot\theta_1\dot\theta_2\cos(\theta_1 - \theta_2)$: what physical exchange does it
+   mediate, and what sets its rate?
+4. (M) Connect the Lyapunov time $1/\lambda_1$ to the prediction horizon of a real bench-top
+   demonstration, including what improved measurements actually buy.
+5. (H) Justify why basins of attraction require dissipation, and translate the conservative
+   system's counterpart into Poincare-section language.
+6. (H) Explain the fractal-boundary consequence: why is the outcome of a fixed-energy release
+   from a real apparatus effectively random even though the equations are deterministic?
+7. (M) Attempt the reconciliation: the small-oscillation chapter derives two normal modes for
+   this same system. Identify the limit in which both that statement and the chaos claim hold.
+8. (H) Predict the structural change when the energy scale is raised: what happens to the
+   islands and the sea of the Poincare section, and why?
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: write the horizon as a logarithm of the tolerance over the initial uncertainty, then ask
+how many extra digits of launch precision translate into extra seconds of prediction.
+
+Slot 5: an attractor is a set that draws volume in; ask what conservation of phase-space volume
+(this file's own pitfall list cites Liouville) does to any candidate for such a set.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The culprit is the coupling factor $\cos(\theta_1 - \theta_2)$ multiplying the product of
+the two angular velocities in the kinetic energy, together with the sine terms the potential
+contributes to the equations of motion. At small amplitude the cosine rounds to unity and the
+sines turn linear, so the system collapses to the two-mode linear oscillator. **2.** Nonlinearity
+alone suffices in a system with enough degrees of freedom: the double pendulum carries two
+coupled coordinates with energy conserved, and its phase-space flow stretches and folds anyway.
+The driven pendulum is a one-dimensional system, so it needs periodic forcing to supply the
+extra dimension and damping to contract the flow onto an attractor. **3.** It moves energy
+between the two bobs at a rate governed by the angle between the rods: when the rods cross, the
+coupling peaks and the lower bob can absorb nearly everything, later handing it back. That
+sloshing is the visible face of the exchange, and no formula tracks which bob holds the energy
+at a given moment. **4.** The horizon is $t_h \approx \lambda_1^{-1}\ln(\Delta_{\mathrm{tol}}/
+\Delta_0)$: shrinking the launch uncertainty by a factor of ten adds only
+$\ln 10/\lambda_1$ seconds. With $\lambda_1$ of order a few per second on metre-scale rods, each
+extra digit of release precision buys roughly a second -- logarithmic, never proportional,
+returns. **5.** A basin is the set of initial conditions flowing onto an attractor, and
+dissipation is what creates attractors in the first place; a conservative flow preserves
+phase-space volume, so it can compress trajectories onto a lower-dimensional attracting set.
+The conservative analogue is the fixed-energy Poincare section's split between regular islands
+(quasiperiodic tori) and the chaotic sea, with exponential divergence playing the role the
+attractor's contraction plays. **6.** Determinism fixes the outcome only to infinite precision.
+The basin boundary is fractal -- numerically even Wada, every boundary point touching all
+basins -- so any real launch, uncertain by however small an amount, straddles interleaved
+territories, and which basin captures it is decided at scales no laboratory controls. The
+physics is deterministic; the outcome assignment is statistical. **7.** Small amplitude is the
+shared regime: there the coupling cosine rounds to one and the sines linearise, the system is
+integrable, motion is quasiperiodic on the two normal-mode frequencies, and every Lyapunov
+exponent vanishes. At energetic swings the linearisation fails, $\lambda_1$ turns positive, and
+the same two-rod apparatus behaves chaotically -- the two descriptions differ by energy, not by
+contradiction. **8.** Raised energy enlarges the chaotic sea and erodes the islands: resonances
+between the two degrees of freedom overlap (the Chirikov mechanism the symplectic chapter
+quantifies), destroying tori one by one until a connected chaotic region spans the section. The
+last surviving islands sit around the most robust resonances before they too fragment.
+
+The block-specific trap is importing the driven pendulum's intuition wholesale: the double
+pendulum owns no attractor at zero damping, so its chaos lives in islands-and-sea geometry
+rather than in convergence onto a strange attractor.
 
 </div>
 </details>

@@ -376,6 +376,204 @@ thousand times the $90^\circ$ rate. And a $150^\circ$ deflection demands aiming 
 $b = (k/2E)\cot(75^\circ) \approx 6\,\mathrm{fm}$ of head-on -- roughly one part in twenty-four
 thousand of an atomic radius, which is why backward events were so rare and so telling.
 
+### 6.8 Kepler's Equation, the Eccentric Anomaly, and Time-of-Flight
+
+Sections 6.4 through 6.7 answer "where" but not "when": the orbit equation $r(\phi)$ fixes the
+shape, yet time was eliminated on the way to it. Ask when the Section 6.5 satellite crosses
+apogee, or how long it needs to travel from perigee to a marked point of the orbit, and
+$r(\phi)$ is silent. The missing piece is Kepler's equation, the first transcendental equation
+of mathematical physics and still the computational core of every ephemeris, satellite-tracking
+run, and interplanetary transfer design.
+
+**The eccentric anomaly.** Draw the auxiliary circle: the circle of radius $a$ concentric with
+the elliptical orbit. Given a point $P$ on the ellipse, project it perpendicularly onto that
+circle, and let $E$ be the angle at the centre measured from perigee to the projection. This
+**eccentric anomaly** parametrises the orbit without square roots:
+
+$$
+r = a\,(1 - e\cos E), \qquad \cos\phi = \frac{\cos E - e}{1 - e\cos E}
+$$
+
+The landmarks check out: $E = 0$ returns $r = a(1-e) = r_p$ and $E = \pi$ returns
+$r = a(1+e) = r_a$.
+
+**The mean anomaly.** Section 6.2's areal velocity -- Kepler's second law -- says the radius
+vector sweeps equal areas in equal times, so elapsed time is representable by a uniformly
+advancing angle. Define the **mean anomaly** $M$ as that uniform angle measured since perigee
+passage:
+
+$$
+M = n\,(t - t_p), \qquad n = \frac{2\pi}{T} = \sqrt{\frac{k}{m a^3}}
+$$
+
+where $n$ is the **mean motion** and $t_p$ the perigee time. The mean anomaly is the angle a
+fictitious body would carry if it ran around the auxiliary circle at constant rate. The task is
+to connect that uniformly running clock to the true position on the ellipse.
+
+**Deriving Kepler's equation.** The area swept from perigee up to eccentric anomaly $E$ follows
+from the projection geometry (a two-line integral in $x = a(\cos E - e)$, $y = b\sin E$ gives
+the same result):
+
+$$
+A(E) = \tfrac{1}{2}\,a b\,(E - e\sin E)
+$$
+
+Dividing by the total area $\pi a b$ and multiplying by the period:
+
+$$
+\frac{t - t_p}{T} = \frac{E - e\sin E}{2\pi}
+\quad\Longrightarrow\quad
+M = E - e\sin E
+$$
+
+This is **Kepler's equation** (*Astronomia Nova*, 1609).
+
+**Why it is transcendental.** The unknown $E$ sits both outside and inside the sine, so no
+sequence of algebraic operations can isolate it. Newton, pressed by Halley in 1686 on how a
+comet's place is to be computed, allowed the problem no finite algebraic construction and
+prescribed approximation instead -- one of the earliest recognitions that an equation of physics
+is intrinsically transcendental. Every ephemeris since has iterated for its positions.
+
+**Solving by Newton-Raphson.** Define $f(E) = E - e\sin E - M$. Its derivative
+$f'(E) = 1 - e\cos E$ is strictly positive for $e \lt 1$, so $f$ is monotone and the root is
+unique; the iteration
+
+$$
+E_{n+1} = E_n - \frac{E_n - e\sin E_n - M}{1 - e\cos E_n}
+$$
+
+typically doubles the count of correct digits on every pass.
+
+A closed alternative exists as an infinite series: inverting the equation gives
+$E = M + 2\sum_{n\ge1} J_n(ne)\sin(nM)/n$, with $J_n$ a Bessel function, but the series
+converges only below the Laplace limit $e \approx 0.6627$. Beyond that eccentricity iteration
+is not merely convenient but unavoidable. For small $e$ and small $M$ a two-term expansion
+$E \approx M + e\sin M$ already lands within a degree -- a useful hand check on any numerical
+run.
+
+**Worked example: reading the clock at a quarter period.** Take the Section 6.5 satellite
+($a = 24500\,\mathrm{km}$, $e \approx 0.714$, $T \approx 38170\,\mathrm{s}$) one eighth of a
+period past perigee, so $M = 2\pi/8 = \pi/4$. Starting from the crude guess $E_0 = M$, the
+iteration produces
+
+$$
+E_1 = 1.8059, \quad E_2 = 1.5265, \quad E_3 = 1.4981, \quad E_4 = 1.4978
+$$
+
+-- four passes and the residual is below $10^{-7}$ rad. The true anomaly follows from the
+projection relation: $\phi = \arccos[(\cos E - e)/(1 - e\cos E)] = 132.6^\circ$. Read the
+ordering with care: $M = 45^\circ$, $E = 85.8^\circ$, $\phi = 132.6^\circ$. The satellite runs
+ahead of the uniform clock, as it must while sweeping area fastest near perigee; past apogee the
+ordering reverses. All three anomalies agree only at the two landmarks.
+
+Two anchors discipline the numerics. At the landmarks the equation solves itself: $M = 0$ and
+$M = \pi$ return $E = 0$ and $E = \pi$ exactly, the sine dying at both. And $E \gt M$ holds
+throughout the first quadrant of the orbit -- early sweeping is fast, so any iteration that
+drifts below the mean anomaly on the outbound leg has gone wrong and should be restarted from
+a corrected guess.
+
+**Time-of-flight between two points.** Given true anomalies $\phi_1$ and $\phi_2$, convert each
+to its eccentric anomaly through the projection relation, then subtract two instances of the
+area law:
+
+$$
+\Delta t = \frac{T}{2\pi}\Big[(E_2 - E_1) - e\,(\sin E_2 - \sin E_1)\Big]
+$$
+
+Worked: perigee to $\phi = 90^\circ$. There $\cos\phi = 0$ forces $\cos E = e$, so
+$E = \arccos(0.714) = 0.7752$ rad and
+$\Delta t = (T/2\pi)(E - e\sin E) = 6075\,\mathrm{s} \times 0.2753 \approx 1670\,\mathrm{s}$ --
+about 28 minutes. Cross-check: the radius there is
+$r = a(1 - e\cos E) = a(1 - e^2) = 12000\,\mathrm{km}$, exactly the semi-latus rectum $p$ of
+Section 6.4 -- at $\phi = 90^\circ$ the orbit sits at $p$, as the definition requires.
+
+The ellipse is not the whole story. The parabolic limit ($e = 1$, where $E$ degenerates) is
+answered in closed form by Barker's equation,
+$t - t_p \propto \tan(\nu/2) + \tfrac{1}{3}\tan^3(\nu/2)$ -- solvable by a cubic. Hyperbolic
+fly-bys use the hyperbolic anomaly $H$ with $M = e\sinh H - H$, iterated exactly as above.
+Universal-variable formulations unify the three conic families in one scheme, but the
+bookkeeping never changes: a uniform clock, an anomaly, and one transcendental bridge between
+them.
+
+**Where this runs in practice.** Mission-design software lives inside this equation. Universal-
+variable formulations stretch the same idea beyond the ellipse to parabolic and hyperbolic
+transfers, but the pattern built here -- uniform clock in, converged anomaly out -- is the one
+flying on every spacecraft.
+
+:::note[Quick check]
+
+1. (E) Relate the eccentric anomaly $E$ to the orbit geometry: which constructed point defines
+   it, and which two landmarks of the ellipse make $E = 0$ and $E = \pi$?
+2. (M) Show how Kepler's equation follows from uniform areal velocity: identify what the mean
+   anomaly counts, then derive $M = E - e\sin E$ from the swept-area expression
+   $\tfrac12 ab(E - e\sin E)$.
+3. (M) Explain why $M = E - e\sin E$ admits no closed-form solution while the orbit equation
+   $r(\phi)$ does, and identify the numerical method of choice for the root.
+4. (M) Carry out one Newton-Raphson pass symbolically: from the crude start $E_0 = M$, express
+   $E_1$ in terms of $e$ and $M$, and say why the iteration's derivative never vanishes.
+5. (H) The Section 6.5 satellite sits one eighth of a period past perigee. Justify why its true
+   anomaly then exceeds $130^\circ$ rather than the $45^\circ$ of its mean anomaly, and what the
+   ordering of the three anomalies reveals about where it is on the ellipse.
+6. (H) Derive the time-of-flight formula between two orbit points specified by true anomalies,
+   laying out the conversion sequence from $\phi$ to elapsed time.
+7. (E) For the $\phi = 90^\circ$ point of any elliptical orbit, show that $\cos E = e$ holds and
+   that the radius there equals the semi-latus rectum.
+8. (H) Attempt the failure analysis: at which orbit landmarks do all three anomalies coincide
+   exactly, and why does monotonicity of $f(E)$ guarantee the iteration cannot latch onto a
+   second root?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 5)</summary>
+
+Slot 2: divide the swept area by the total area $\pi ab$ so the fraction of the period matches
+the fraction of the ellipse; what remains is the equation itself.
+
+Slot 5: near perigee the real body sweeps area fastest while the fictitious clock runs at one
+fixed rate -- ask which of the three angles runs ahead early and which definition each angle
+actually carries.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** Drop a perpendicular from the orbit point onto the auxiliary circle of radius $a$
+concentric with the ellipse; $E$ is the central angle from perigee to that projected point.
+Perigee carries $E = 0$ and apogee carries $E = \pi$, which the radius formula confirms by
+returning $r_p$ and $r_a$. **2.** The mean anomaly is elapsed time since perigee expressed as a
+fraction of the period. The swept area is $\tfrac12 ab(E - e\sin E)$, the total area is
+$\pi ab$, so the elapsed fraction equals $(E - e\sin E)/2\pi$; equating that fraction to
+$M/2\pi$ and clearing denominators leaves $M = E - e\sin E$. **3.** The orbit equation is
+algebraic in $r$ once $\phi$ is given, but Kepler's equation has the unknown both alone on one
+side and trapped inside a sine on the other, and no finite algebraic sequence frees it -- Newton
+said as much to Halley. Iterate Newton-Raphson on $f(E) = E - e\sin E - M$, whose derivative
+$1 - e\cos E$ stays positive. **4.** Substituting $E_0 = M$ gives
+$E_1 = M + \dfrac{e\sin M}{1 - e\cos M}$; the denominator $1 - e\cos E$ is bounded below by
+$1 - e \gt 0$ for every $E$, so the derivative never vanishes and the pass is always well
+defined. **5.** Just past perigee the satellite moves fastest and sweeps area fastest, so the
+true position races ahead of both the uniform clock and the auxiliary-circle angle; the
+computed order $M \lt E \lt \phi$ marks the satellite on the outward leg before apogee, where
+it has already covered more than a third of its path by angle while the clock reads only an
+eighth of the period. **6.** Convert each true anomaly to its eccentric anomaly via
+$\cos E = (\cos\phi + e)/(1 + e\cos\phi)$, evaluate both sides of the area law at the two
+anomalies, subtract, and rescale by the mean motion:
+$\Delta t = (T/2\pi)[(E_2 - E_1) - e(\sin E_2 - \sin E_1)]$; the perigee-to-apogee leg serves
+as the sanity check, since it must come out at $T/2$. **7.** The projection relation gives
+$\cos E = (\cos\phi + e)/(1 + e\cos\phi)$; setting $\cos\phi = 0$ collapses it to
+$\cos E = e$, so $E = \arccos e$, and the radius formula then reads
+$r = a(1 - e^2) = p$, the semi-latus rectum from Section 6.4. **8.** At perigee and apogee all
+three reduce to $0$ and $\pi$ respectively, the only coincidence points; monotonicity holds
+because $f'(E) = 1 - e\cos E \ge 1 - e \gt 0$ everywhere, so the function crosses zero exactly
+once and no secondary root exists for the iteration to find.
+
+The block-specific trap is treating the eccentric anomaly as an angle measurable on the sky: $E$
+is a construction angle on the auxiliary circle, and substituting it for the true anomaly
+misplaces the body by tens of degrees at moderate eccentricity.
+
+</details>
+
+:::
+
 ## Intuition
 
 Central force problems describe motion under forces that point toward or away from a fixed center. The key insight is that angular momentum is conserved, confining motion to a plane. The effective potential combines the real potential with the centrifugal barrier, creating an energy landscape that determines the orbit shape. For attractive inverse-square forces, the orbits are conic sections: circles, ellipses, parabolas, or hyperbolas. Rutherford scattering shows how alpha particles deflected by the Coulomb force reveal the atomic nucleus. The orbit equation transforms the problem from tracking position versus time to tracking the trajectory shape directly, eliminating time as a variable. The differential cross-section of Section 6.7 is the statistical bridge: it turns the single-orbit deflection law into the angular distribution of counts a detector actually records.
@@ -411,23 +609,19 @@ The semi-latus rectum $p = l^2/(mk)$ determines the shape of the orbit, while th
 8. (H) Predict where the classical Rutherford description breaks down at each end of the angular
    range, naming the physics at both ends.
 
-:::
-
 <details class="wn-spoiler">
-<summary>Nudge</summary>
-<div class="wn-spoiler-body">
+<summary>Nudges (slots 3 and 6)</summary>
 
 Slot 3: start from $b = (k/2E)\cot(\Theta/2)$ and differentiate -- the derivative of cotangent is
-minus cosecant squared, and the modulus discards the sign. Slot 6: ask which annulus of aim offsets
-maps into a narrow forward cone, and what the electron cloud does to the force law once $b$ grows
-comparable to the atomic radius.
+minus cosecant squared, and the modulus discards the sign.
 
-</div>
+Slot 6: ask which annulus of aim offsets maps into a narrow forward cone, and what the electron
+cloud does to the force law once $b$ grows comparable to the atomic radius.
+
 </details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
-<div class="wn-spoiler-body">
 
 **1.** $b$ is the perpendicular distance between the incoming asymptote and a parallel line through
 the centre; the conserved angular momentum is $l = mv_\infty b$, so $b = l/(mv_\infty)$ and $b = 0$
@@ -452,8 +646,9 @@ The recurring trap is reading $\Theta(b)$ backwards: $b$ is the aiming input han
 centre and $\Theta$ is the measured output, and swapping them mangles the formula instead of
 inverting it.
 
-</div>
 </details>
+
+:::
 
 ## Cross-References
 
