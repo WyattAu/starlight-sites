@@ -1,7 +1,6 @@
 ---
-
 title: "Scottish Highers Mathematics"
-description: "Higher Mathematics develops algebraic, trigonometric, and calculus skills essential for STEM subjects and university entry. The course covers functions,"
+description: "SQA Higher Mathematics (C847 76) revision notes: course structure, exam format, and topic-by-topic notes for algebra, calculus, trigonometry, vectors, and statistics."
 date: 2026-04-14
 tags:
   - highers
@@ -21,30 +20,51 @@ categories:
 
 ## Scottish Highers Mathematics
 
-Higher Mathematics develops algebraic, trigonometric, and calculus skills essential for STEM
-subjects and university entry. The course covers functions, calculus, trigonometry, vectors, and
-statistics, assessed through an SQA examination and coursework.
+Higher Mathematics is the SQA level 6 course (SCQF) taken by Scottish students after National 5
+Mathematics, typically in S5. It develops algebraic, trigonometric, and calculus skills essential
+for STEM subjects and university entry.
+
+**Quick facts (Higher Mathematics, course code C847 76):**
+
+| Fact | Detail |
+| --- | --- |
+| Course code | C847 76 (assessment: X847 76) |
+| SCQF level | 6 (24 credit points, 160 notional hours) |
+| Assessment | Two question papers, 120 marks total, no coursework |
+| Paper 1 | 55 marks, 1 hour 15 minutes, calculator NOT allowed |
+| Paper 2 | 65 marks, 1 hour 30 minutes, calculator allowed |
+| Grading | A to D, based on total marks across both papers |
+| Awarding body | Qualifications Scotland (formerly SQA) |
+
+Both papers contain short-answer and extended-response questions and sample the whole course:
+numerical, algebraic, geometric, trigonometric, calculus, and reasoning skills. Roughly two thirds
+of the available marks target grade C performance, and about 65 percent of marks assess operational
+skills with the rest combining operational and reasoning skills. Grade boundaries are set each year
+after marking, so there is no fixed pass mark.
 
 ## Topics
 
 ### Algebra & Functions
 
 Functions, notation, domain/range, quadratic functions, composite and inverse functions, graph
-transformations, and polynomial algebra.
+transformations, and polynomial algebra. Algebra carries the largest mark share in the exam
+(30 to 45 percent across the papers).
 
 → **[Full notes](/maths/1-algebra-functions/1_algebra-functions/)**
 
 ### Trigonometry & Geometry
 
 Trigonometric functions, identities, equations, addition formulae, wave functions, and geometric
-applications.
+applications. Geometry contributes roughly 15 to 35 percent of marks, trigonometry 10 to 25
+percent.
 
 → **[Full notes](/maths/2-trigonometry/2_trigonometry/)**
 
 ### Calculus
 
 Differentiation and integration of polynomial, trigonometric, and exponential functions,
-applications to rates of change and areas.
+applications to rates of change and areas. Calculus contributes roughly 15 to 40 percent of marks
+and is usually the discriminator between grades.
 
 → **[Full notes](/maths/3-calculus/3_calculus/)**
 
@@ -60,25 +80,29 @@ Probability distributions, statistical analysis, data interpretation, and hypoth
 
 → **[Full notes](/maths/5-statistics/5_statistics/)**
 
+## Does Higher Maths include mechanics?
+
+No. Mechanics is not part of Higher Mathematics. It appears in the separate SQA course **Advanced
+Higher Mathematics of Mechanics**, which is a progression route after Higher Maths alongside
+Advanced Higher Mathematics and Advanced Higher Statistics. If you are searching for "Scottish
+Highers mechanics" content, you are most likely looking for that Advanced Higher course; the
+Higher Maths papers themselves test algebra, geometry, trigonometry, calculus, and reasoning only.
+The applied-physics side of mechanics (kinematics, forces, momentum) belongs to Higher Physics.
+
+## Entry requirements and progression
+
+Entry is at the discretion of the centre; candidates normally have National 5 Mathematics or
+equivalent. Successful candidates progress to Advanced Higher Mathematics, Advanced Higher
+Mathematics of Mechanics, Advanced Higher Statistics, further study, or employment and training.
+Achieving the course gives automatic certification of Numeracy at SCQF level 6.
+
 ## Study Tips
 
 Focus on understanding function notation early, as it underpins calculus and trigonometry topics.
 Practice graph sketching regularly. SQA exams frequently test integration of multiple topic areas in
 single questions.
 
-## Exam Information
-
-These notes are aligned with the official SQA syllabus and cover Higher and Advanced Higher
-material. Each topic includes worked examples, common pitfalls, and practice problems to reinforce
-understanding.
-
-### Assessment Structure
-
-The examination commonly consists of a written paper testing knowledge, understanding, and
-problem-solving across all topics. Coursework or project components may also contribute to the final
-grade, depending on the subject and level.
-
-### How to Use These Notes
+## How to Use These Notes
 
 1. Start with the topic you find most challenging and work through systematically
 2. Complete all worked examples before moving on. They reinforce key concepts
@@ -87,62 +111,23 @@ grade, depending on the subject and level.
 5. Attempt practice problems under timed conditions to build exam confidence
 
 :::tip
-most recent SQA documentation for definitive syllabus and assessment requirements.
-
-## Intuition
-
-**Mathematics is the toolbox for modelling reality:** From calculating compound interest to predicting planetary orbits, mathematics provides precise language and tools for describing patterns, relationships, and change. It is not about memorising formulas, it is about thinking logically.
-
-**Why it matters:** Mathematical literacy is essential for science, engineering, finance, and informed citizenship. Even everyday decisions (best buy, probability of events) benefit from mathematical reasoning.
-
-**The key insight:** Mathematics is cumulative, each concept builds on previous ones. Gaps in foundational knowledge (algebra, functions) will cascade into difficulties with advanced topics.
-
-## Summary
-
-## Worked Examples
+Check the most recent Qualifications Scotland documentation for definitive syllabus and assessment
+requirements. The course specification (May 2023, version 3.0) remains current after the SQA to
+Qualifications Scotland transition on 1 February 2026.
+:::
 
 ## Common Pitfalls
 
-- Confusing terminology or concepts that appear similar but have distinct meanings.
-- Overlooking key assumptions or boundary conditions that limit applicability.
+- Revising with outdated paper formats: the 55/65 mark split and timings date from the 2023
+  course revision, and plenty of older revision resources still show the pre-revision figures.
+- Leaving calculator practice to Paper 2 only: Paper 1 requires fluent non-calculator arithmetic
+  and algebraic manipulation, which needs its own practice.
+- Ignoring command words: "show", "prove", "determine", and "calculate" carry different
+  expectations for working and justification in the marking instructions.
 
-## Overview
+## Cross-References
 
-This section provides comprehensive Qualifications Highers content, covering all specification points with detailed explanations, worked examples, and practice questions.
-
-## Content Structure
-
-Each page in this section includes:
-
-- **Definitions**: Clear, precise explanations of key concepts
-- **Worked Examples**: Step-by-step solutions with annotations
-- **Practice Questions**: Examination-style questions with detailed solutions
-- **Common Pitfalls**: Errors to avoid and how to fix them
-- **Exam Tips**: Strategies for maximising marks
-
-## How to Use These Notes
-
-1. Read the introductory page to understand the topic overview
-2. Work through each sub-topic in order
-3. Attempt the practice questions before checking solutions
-4. Use the flashcards to revise key terminology
-5. Complete the diagnostic test to identify remaining gaps
-
-## Key Topics
-
-- Core definitions and principles
-- Application to examination-style questions
-- Links to related topics across the specification
-- Assessment objective alignment
-
-## Revision Strategies
-
-- **Active Recall**: Test yourself regularly rather than re-reading notes
-- **Spaced Practice**: Revisit this topic at increasing intervals
-- **Interleaving**: Mix with other topics during revision sessions
-- **Elaboration**: Explain concepts in your own words
-
-## Exam Preparation
-
-Focus on command word interpretation and mark scheme analysis. Practice timing yourself on questions to build speed and accuracy. Review examiner reports for this topic to understand common student errors.
-:::
+- National 5 Mathematics (entry level): see the [GCSE Maths notes](https://gcse.wyattau.com/) for
+  the English-system equivalent of pre-Higher algebra and geometry work.
+- [Mathematics site](https://mathematics.wyattau.com/): university-level notes including linear
+  algebra and analysis, for students continuing past Advanced Higher.
