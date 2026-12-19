@@ -996,7 +996,7 @@ $\Lambda(x) = \frac{p_{\theta_1}(x)}{p_{\theta_0}(x)} > k$; with randomisation
 on the boundary $\Lambda = k$ to hit the level exactly; is most powerful among
 all level-$\alpha$ tests.
 
-*Proof.* Let $R^* = \{\Lambda > k\}$ be the likelihood-ratio region, with
+*Proof.* Let $R^* = {\Lambda > k}$ be the likelihood-ratio region, with
 $P_{\theta_0}(R^*) = \alpha$ (choosing $k$ and the boundary randomisation to make
 this hold). Let $R$ be any other region with $P_{\theta_0}(R) \leq \alpha$. Then
 
@@ -1118,7 +1118,7 @@ $R(\theta_0)$ be the acceptance region of a level-$\alpha$ test of
 $H_0: \theta = \theta_0$. Then
 
 $$
-C(X) = \{\theta_0 : X \notin R(\theta_0)\}
+C(X) = {\theta_0 : X \notin R(\theta_0)}
 $$
 
 is a $1 - \alpha$ **confidence set**: $P_\theta(\theta \in C(X)) \geq 1 - \alpha$ for every $\theta$.
@@ -1704,10 +1704,10 @@ axiom that makes limits work; finiteness of total mass is what allows
 complementation $P(A^c) = 1 - P(A)$, which the infinite-measure theory cannot
 do.
 
-**Example.** For $n$ independent coin flips, $\Omega = \{0,1\}^n$,
+**Example.** For $n$ independent coin flips, $\Omega = {0,1}^n$,
 $\mathcal{F} = 2^\Omega$, $P(A) = 2^{-n}|A|$. For infinitely many flips,
-$\Omega = \{0,1\}^{\mathbb{N}}$ and $\mathcal{F}$ must be *generated* by the
-cylinder events; the product σ-algebra; because $2^{\{0,1\}^{\mathbb{N}}}$ is
+$\Omega = {0,1}^{\mathbb{N}}$ and $\mathcal{F}$ must be *generated* by the
+cylinder events; the product σ-algebra; because $2^{{0,1}^{\mathbb{N}}}$ is
 too large to support a countably additive extension consistently. That is
 Carathéodory's theorem in action, and it is why the infinite case is not merely
 $n \to \infty$.
@@ -1785,7 +1785,7 @@ and independently $X_n \xrightarrow{L^p} X \Rightarrow X_n \xrightarrow{P} X$.
 
 **Definitions.**
 
-- **Almost sure:** $P(\{\omega : X_n(\omega) \to X(\omega)\}) = 1$; a
+- **Almost sure:** $P({\omega : X_n(\omega) \to X(\omega)}) = 1$; a
   statement about one probability measure on the *sequence* space.
 - **In probability:** $\forall \varepsilon > 0$, $P(|X_n - X| > \varepsilon) \to 0$: a statement about each $n$ separately.
 - **In $L^p$:** $\mathbb{E}|X_n - X|^p \to 0$; the strongest, and the one that
@@ -1799,9 +1799,9 @@ almost surely, then $X_n \to X$ in probability.
 *Proof.* For $L^p$: Markov's inequality gives
 $P(|X_n - X| > \varepsilon) \leq \varepsilon^{-p}\,\mathbb{E}|X_n - X|^p \to 0$.
 For a.s.: fix $\varepsilon > 0$ and let
-$A_n = \{|X_n - X| > \varepsilon\}$, $A = \limsup_n A_n$. On
+$A_n = {|X_n - X| > \varepsilon}$, $A = \limsup_n A_n$. On
 $A^c = \liminf A_n^c$, $X_n \to X$ eventually within $\varepsilon$, so
-$A \subseteq \{X_n \not\to X\}$, which has measure zero; hence $P(A) = 0$. By
+$A \subseteq {X_n \not\to X}$, which has measure zero; hence $P(A) = 0$. By
 continuity from above (total mass finite; the axiom that makes this work),
 $P(\limsup A_n) = \lim_{m} P(\bigcup_{n \geq m} A_n)$, so
 $\lim_m P(\bigcup_{n\geq m} A_n) = 0$. Since $A_n \subseteq \bigcup_{k \geq n}A_k$,
@@ -2177,14 +2177,14 @@ one assumption: the data are exchangeable.
 
 **The theorem-level statement.** Given a calibration set of exchangeable pairs
 and any scoring function; however arbitrary, however fitted; define the
-prediction set at level $\alpha$ as $\{y : s(x, y) \leq \hat q_\alpha\}$ where
+prediction set at level $\alpha$ as ${y : s(x, y) \leq \hat q_\alpha}$ where
 $\hat q_\alpha$ is the $1 - \alpha$ quantile of the calibration scores. Then
 $P(y_{\text{new}} \in \text{set}) \geq 1 - \alpha$, *exactly*, for any
 underlying distribution and any fitted scorer.
 
 *Why it works (the exchangeability argument).* Under exchangeability, the rank
 of the new point's score among the calibration-plus-new scores is uniform on
-$\{1, \dots, n+1\}$; the same argument as a permutation test, whose null
+${1, \dots, n+1}$; the same argument as a permutation test, whose null
 distribution is exact by symmetry rather than by asymptotics. No model, no
 asymptotics, no smoothness: the validity is combinatorial.
 
@@ -2474,7 +2474,7 @@ using that the law of $T$ has density proportional to $g(t,\theta)\eta(t)$ where
 $\eta(t) = \int_{T = t} h$ is $\theta$-free. The $\theta$-dependence cancels, so
 the conditional law does not involve $\theta$: $T$ is sufficient. (For discrete
 $X$ this is exact; for continuous $X$ the same argument runs with the co-area
-measure on the level set $\{T = t\}$.)
+measure on the level set ${T = t}$.)
 
 ($\Rightarrow$) If $T$ is sufficient, $p_\theta(x) = p_\theta(T(x))\, p(x \mid T(x))$ by the definition of conditional density, which is the
 factorisation with $g = p_\theta(T(x))$ and $h = p(x \mid T(x))$, the latter
@@ -2687,7 +2687,7 @@ fitting noise, and the bound will say so.
 
 ## 1. The learning setting
 
-**Definition.** Let $\mathcal{X}$ be an input space, $\mathcal{Y} = \{-1, +1\}$
+**Definition.** Let $\mathcal{X}$ be an input space, $\mathcal{Y} = {-1, +1}$
 for classification, and let $(X, Y) \sim P$ be drawn i.i.d. from an unknown
 distribution $P$. A hypothesis is a function $h : \mathcal{X} \to \mathcal{Y}$;
 a hypothesis class $\mathcal{H}$ is the set of candidates. The **true risk** of
@@ -2766,7 +2766,7 @@ VC theory's contribution.
 
 ## 3. VC dimension and Sauer's lemma
 
-**Definition.** A set of points $\{x_1, \dots, x_m\}$ is **shattered** by
+**Definition.** A set of points ${x_1, \dots, x_m}$ is **shattered** by
 $\mathcal{H}$ if $\mathcal{H}$ realises all $2^m$ labellings of them. The **VC
 dimension** $\mathrm{VC}(\mathcal{H})$ is the largest $m$ for which some
 $m$-point set is shattered.
@@ -2791,7 +2791,7 @@ $\Pi(1) = 1 = (em/0)^0$ interpreted as 1.
 
 For the step, fix a set $S$ of $m$ points shattered to the maximum and let
 $\Pi(m)$ count dichotomies on it. Call a dichotomy's restriction to
-$S' = S \setminus \{x_m\}$ *ambiguous* if both extensions to $x_m$ occur among
+$S' = S \setminus {x_m}$ *ambiguous* if both extensions to $x_m$ occur among
 the dichotomies of $S$. The dichotomies on $S$ are: ambiguous ones (each
 counting twice) plus unambiguous ones. The ambiguous restrictions are shattered
 by $\mathcal{H}$ *on $S'$* in the strong sense; both labels achievable on
@@ -4948,7 +4948,7 @@ Machine learning algorithms identify patterns in data and use those patterns to 
 
 ### The Learning Problem
 
-Given a dataset $\mathcal{D} = \{(x_i, y_i)\}_{i=1}^{n}$ where $x_i \in \mathbb{R}^d$ are features and $y_i$ are labels, find a function $h: \mathbb{R}^d \rightarrow \mathcal{Y}$ that generalizes to unseen data.
+Given a dataset $\mathcal{D} = {(x_i, y_i)}_{i=1}^{n}$ where $x_i \in \mathbb{R}^d$ are features and $y_i$ are labels, find a function $h: \mathbb{R}^d \rightarrow \mathcal{Y}$ that generalizes to unseen data.
 
 The fundamental trade-off is between:
 

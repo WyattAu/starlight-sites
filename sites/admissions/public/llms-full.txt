@@ -481,7 +481,7 @@ This contradicts the assumption that $p_1, \ldots, p_n$ are all primes of the fo
 > Show that among any $n + 1$ integers, there exist two whose difference is divisible by $n$.
 
 **Solution.** Consider the residues of the $n + 1$ integers modulo $n$. The residues are in
-$\{0, 1, 2, \ldots, n - 1\}$ Giving $n$ residue classes.
+${0, 1, 2, \ldots, n - 1}$ Giving $n$ residue classes.
 
 By the pigeonhole principle, since we have $n + 1$ integers and $n$ residue classes, at least two
 Integers share the same residue. If these are $a$ and $b$ Then $n \mid (a - b)$.
@@ -1588,7 +1588,7 @@ BMO level. Key features include:
 
 ### 2.1 Euler's Theorem and the Totient Function
 
-Euler's totient function $\phi(n)$ counts the integers in $\{1, 2, \ldots, n\}$ that are coprime to
+Euler's totient function $\phi(n)$ counts the integers in ${1, 2, \ldots, n}$ that are coprime to
 $n$. For prime $p$: $\phi(p) = p - 1$. For $n = p_1^{a_1} \cdots p_k^{a_k}$:
 
 \phi(n) = n \prod_{p \mid n}\left(1 - \frac{1}{p}\right)
@@ -2443,6 +2443,15 @@ University admissions at competitive institutions are highly selective, Oxford, 
 - Cross-references to related topics
 
 ## Study Tips
+
+## Explore the site
+
+- [About This Site](/about/)
+- [BMO Preparation](/bmo-preparation/)
+- [University Admissions Flashcards](/flashcards-admissions/)
+- [University Admissions Glossary, Key Terms and Definitions](/glossary/)
+- [University Admissions Guide, Applications, Essays, Interviews](/hub/)
+- [IMO Preparation](/imo-preparation/)
 
 ---
 

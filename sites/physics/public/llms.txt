@@ -6,8 +6,10 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 
 ## Classical-Mechanics
 
+- [Calculus Of Variations](https://physics.wyattau.com/1-classical-mechanics/18_calculus-of-variations/)
 - [Central Force Problems](https://physics.wyattau.com/1-classical-mechanics/6_central-force-problems/)
 - [Classical Field Theory](https://physics.wyattau.com/1-classical-mechanics/13_classical-field-theory/)
+- [Drag And Air Resistance](https://physics.wyattau.com/1-classical-mechanics/17_drag-and-air-resistance/)
 - [Flashcards Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/14_flashcards-classical-mechanics/)
 - [Generalised Coordinates And Constraints](https://physics.wyattau.com/1-classical-mechanics/2_generalised-coordinates-and-constraints/)
 - [Hamiltonian Mechanics](https://physics.wyattau.com/1-classical-mechanics/4_hamiltonian-mechanics/)

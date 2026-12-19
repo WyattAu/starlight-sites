@@ -1074,613 +1074,6 @@ A) O(n)  B) O(log n)  C) O(n²)  D) O(1)
 
 ---
 
-## Biology
-URL: https://ap.wyattau.com/biology/
-
-<!-- Breadcrumb Schema for SEO -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Biology", "url": "https://ap.wyattau.com/biology"}]
-}
-</script>
-
-## AP Biology Study Guide
-
-Comprehensive study guide for AP Biology, aligned with the College Board Course and Exam
-Description. Covers the full curriculum organised around the four Big Ideas: evolution, energetics,
-information transfer, and systems interactions.
-
-## 1. Chemistry of Life
-
-### Water Properties
-
-Water's polarity gives it unique properties essential for life:
-
-1. **Cohesion and adhesion:** Hydrogen bonds between water molecules (cohesion) and between water
-   and other surfaces (adhesion) enable capillary action and the transpiration stream in plants.
-2. **High specific heat capacity:** $4.18\ \text{J/(g·°C)}$. Water absorbs and releases large
-   amounts of energy with minimal temperature change, moderating climate and stabilising organism
-   temperature.
-3. **High heat of vaporisation:** Significant energy is required to evaporate water, providing
-   evaporative cooling (e.g., sweating).
-4. **Lower density as a solid:** Hydrogen bonds in ice create an open lattice, so ice is less dense
-   than liquid water and floats, insulating aquatic habitats in winter.
-5. **Universal solvent:** Polar molecules and ions dissolve readily, enabling biochemical reactions
-   in aqueous solution.
-6. **High surface tension:** Cohesion at the air-water interface creates a surface film supporting
-   small organisms.
-
-### Macromolecules
-
-All biological macromolecules are polymers built from monomers via dehydration synthesis
-(condensation) and broken down by hydrolysis.
-
-**Carbohydrates:**
-
-- Monomers: monosaccharides (glucose, fructose, galactose)
-- Polymers: polysaccharides (starch, glycogen, cellulose, chitin)
-- Functions: energy storage (starch in plants, glycogen in animals), structural support (cellulose
-  in plant cell walls)
-- All have the general formula $(\text{CH}_2\text{O})_n$
-
-**Lipids:**
-
-- Not true polymers; assembled from glycerol and fatty acids
-- Triglycerides: one glycerol + three fatty acids; primary energy storage molecule
-- Phospholipids: glycerol + two fatty acids + phosphate group; form cell membranes
-- Steroids: four fused carbon rings (cholesterol, testosterone, oestrogen)
-- Saturated fatty acids: no double bonds (solid at room temperature); unsaturated: one or more
-  double bonds (liquid at room temperature)
-
-**Proteins:**
-
-- Monomers: 20 amino acids, each with an amino group, carboxyl group, and variable R group
-- Polypeptides: amino acids linked by peptide bonds (formed by dehydration synthesis)
-- Four levels of structure:
-  - **Primary:** linear sequence of amino acids
-  - **Secondary:** alpha-helices and beta-pleated sheets (hydrogen bonding)
-  - **Tertiary:** 3D folding of a single polypeptide (R-group interactions: H-bonds, ionic bonds,
-    disulphide bridges, hydrophobic interactions)
-  - **Quaternary:** assembly of multiple polypeptide subunits (e.g., haemoglobin)
-- Functions: enzymes, transport, structural support, signalling, defence, movement
-
-**Nucleic Acids:**
-
-- Monomers: nucleotides (phosphate group, pentose sugar, nitrogenous base)
-- DNA: double-stranded helix; deoxyribose sugar; bases A, T, G, C
-- RNA: single-stranded; ribose sugar; bases A, U, G, C
-- ATP: adenosine triphosphate, the energy currency of the cell
-- Functions: information storage (DNA), protein synthesis (mRNA, tRNA, rRNA), energy transfer (ATP)
-
-### Enzymes
-
-- Enzymes are biological catalysts (in most cases proteins) that lower the activation energy of
-  reactions without being consumed
-- **Active site:** specific region that binds the substrate (lock-and-key or induced-fit model)
-- **Induced fit:** binding of the substrate causes a conformational change in the enzyme that
-  tightens the fit
-- **Factors affecting enzyme activity:**
-  - Temperature: rate increases with temperature until the enzyme denatures
-  - pH: each enzyme has an optimal pH range
-  - Substrate concentration: rate increases until all active sites are saturated ($V_{\max}$)
-  - Enzyme concentration: rate increases with more enzyme at fixed substrate concentration
-- **Inhibition:**
-  - Competitive inhibitors: bind to the active site, competing with the substrate
-  - Non-competitive (allosteric) inhibitors: bind to a different site, changing the enzyme's shape
-  - Feedback inhibition: the end product of a metabolic pathway inhibits an enzyme earlier in the
-    pathway
-
-## 2. Cell Structure and Function
-
-### Prokaryotic vs Eukaryotic Cells
-
-<div class="table-wrap">
-
-| Feature                   | Prokaryotic              | Eukaryotic                         |
-| ------------------------- | ------------------------ | ---------------------------------- |
-| Nucleus                   | No (nucleoid region)     | Yes (membrane-bound)               |
-| Membrane-bound organelles | No                       | Yes                                |
-| Size                      | In most cases 0.1--5 µm  | In most cases 10--100 µm           |
-| DNA                       | Circular                 | Linear (in nucleus)                |
-| Ribosomes                 | 70S (smaller)            | 80S (larger)                       |
-| Cell wall                 | Peptidoglycan (bacteria) | Cellulose (plants), chitin (fungi) |
-| Examples                  | Bacteria, archaea        | Animals, plants, fungi, protists   |
-
-</div>
-
-### Organelles
-
-<div class="table-wrap">
-
-| Organelle       | Function                                                                                                          |
-| --------------- | ----------------------------------------------------------------------------------------------------------------- |
-| Nucleus         | Stores DNA, controls gene expression, site of transcription                                                       |
-| Nucleolus       | Ribosomal RNA (rRNA) synthesis, ribosome assembly                                                                 |
-| Rough ER        | Protein synthesis (ribosomes attached), folding and modification                                                  |
-| Smooth ER       | Lipid synthesis, detoxification, calcium storage                                                                  |
-| Golgi apparatus | Modifies, sorts, and packages proteins and lipids for transport                                                   |
-| Mitochondria    | Cellular respiration (Krebs cycle, ETC), ATP production                                                           |
-| Chloroplasts    | Photosynthesis (light reactions, Calvin cycle), plants only                                                      |
-| Lysosomes       | Intracellular digestion (contain hydrolytic enzymes)                                                              |
-| Peroxisomes     | Break down fatty acids, detoxify harmful substances                                                               |
-| Vacuoles        | Storage, turgor pressure (large central vacuole in plants)                                                        |
-| Ribosomes       | Protein synthesis (free in cytoplasm or on rough ER)                                                              |
-| Cytoskeleton    | Structural support, cell movement, intracellular transport (microfilaments, intermediate filaments, microtubules) |
-
-</div>
-
-### Cell Membrane
-
-The fluid mosaic model: phospholipid bilayer with embedded proteins that can drift laterally.
-
-- **Phospholipid bilayer:** hydrophilic phosphate heads face outward; hydrophobic fatty acid tails
-  face inward, selectively permeable
-- **Transport proteins:** channel proteins and carrier proteins facilitate movement of specific
-  molecules across the membrane
-- **Cholesterol:** modulates membrane fluidity in animal cells
-
-### Membrane Transport
-
-<div class="table-wrap">
-
-| Type                  | Direction                                     | Energy Required?        | Examples                                 |
-| --------------------- | --------------------------------------------- | ----------------------- | ---------------------------------------- |
-| Simple diffusion      | High to low concentration                     | No                      | O$_2$, CO$_2$, small non-polar molecules |
-| Facilitated diffusion | High to low concentration                     | No (protein-assisted)   | Glucose, ions, amino acids               |
-| Osmosis               | Water across selectively permeable membrane   | No                      | Water movement                           |
-| Active transport      | Low to high concentration                     | Yes (ATP)               | Na$^+$/K$^+$ pump, proton pump           |
-| Cotransport           | Uses gradient established by active transport | Yes (indirect)          | Glucose-Na$^+$ symporter                 |
-| Bulk transport        | Endocytosis/exocytosis                        | Yes (vesicle formation) | Large molecules, particles               |
-
-</div>
-
-**Tonicity:**
-
-- **Hypotonic:** lower solute concentration outside, water enters cell (cell swells)
-- **Hypertonic:** higher solute concentration outside, water leaves cell (cell shrinks)
-- **Isotonic:** equal solute concentrations, no net water movement
-
-### Cell Cycle and Mitosis
-
-**Interphase** ($\text{G}_1 \to \text{S} \to \text{G}_2$): cell growth, DNA replication ($\text{S}$
-phase), preparation for division.
-
-**Mitosis** (PMAT):
-
-1. **Prophase:** chromatin condenses into chromosomes, spindle fibres form, nucleolus disappears
-2. **Metaphase:** chromosomes align at the cell equator (metaphase plate)
-3. **Anaphase:** sister chromatids separate and move to opposite poles
-4. **Telophase:** nuclear membranes reform, chromosomes decondense, spindle fibres break down
-
-**Cytokinesis:** cytoplasm divides. Animal cells form a cleavage furrow; plant cells form a cell
-plate.
-
-### Meiosis
-
-Two rounds of division producing four genetically distinct haploid ($n$) cells from one diploid
-($2n$) cell:
-
-- **Meiosis I:** homologous chromosomes separate (crossing over occurs in prophase I, increases
-  genetic variation)
-- **Meiosis II:** sister chromatids separate (similar to mitosis)
-
-Sources of genetic variation:
-
-1. Crossing over (recombination)
-2. Independent assortment of homologous chromosomes
-3. Random fertilisation
-
-## 3. Cellular Energetics
-
-### Photosynthesis
-
-Overall equation:
-
-$$
-6\text{CO}_2 + 6\text{H}_2\text{O} + \text{light energy} \to \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2
-$$
-
-**Light reactions** (in thylakoid membranes):
-
-- Photosystems I and II absorb light energy, exciting electrons
-- Water is split (photolysis): $2\text{H}_2\text{O} \to 4\text{H}^+ + 4\text{e}^- + \text{O}_2$
-- Electrons pass through an electron transport chain (ETC), generating a proton gradient
-- ATP synthase uses the proton gradient to produce ATP (chemiosmosis)
-- NADP$^+$ is reduced to NADPH
-- Outputs: ATP, NADPH, O$_2$
-
-**Calvin cycle** (in stroma):
-
-- CO$_2$ is fixed by RuBisCO, combining with RuBP to form a 6-carbon intermediate that splits into
-  two molecules of 3-PGA
-- 3-PGA is reduced to G3P using ATP and NADPH
-- G3P is used to build glucose and regenerate RuBP
-- For every 3 CO$_2$ fixed, one G3P net gain (6 G3P produced, 5 used to regenerate 3 RuBP)
-- Input: 3 CO$_2$, 9 ATP, 6 NADPH per turn
-
-### Cellular Respiration
-
-Overall equation:
-
-$$
-\text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2 \to 6\text{CO}_2 + 6\text{H}_2\text{O} + \text{ATP}
-$$
-
-**Glycolysis** (cytoplasm):
-
-- Glucose (6C) is split into two pyruvate (3C) molecules
-- Net yield: 2 ATP (substrate-level phosphorylation), 2 NADH
-- Does not require oxygen (occurs in both aerobic and anaerobic conditions)
-
-**Pyruvate oxidation** (matrix of mitochondria):
-
-- Each pyruvate (3C) is converted to acetyl-CoA (2C) + CO$_2$
-- Produces 1 NADH per pyruvate (2 total per glucose)
-
-**Krebs cycle (Citric Acid Cycle)** (matrix of mitochondria):
-
-- Acetyl-CoA (2C) combines with oxaloacetate (4C) to form citrate (6C)
-- Series of redox reactions regenerate oxaloacetate; 2 CO$_2$ released per turn
-- Per turn: 3 NADH, 1 FADH$_2$, 1 ATP (GTP)
-- Per glucose (2 turns): 6 NADH, 2 FADH$_2$, 2 ATP
-
-**Electron Transport Chain** (inner mitochondrial membrane):
-
-- NADH and FADH$_2$ donate electrons to the ETC
-- Electrons pass through protein complexes, pumping protons into the intermembrane space
-- Proton gradient drives ATP synthase (chemiosmosis)
-- Oxygen is the final electron acceptor, forming water
-- Approximate ATP yield: ~26--28 ATP from oxidative phosphorylation
-
-**Total ATP yield per glucose:** approximately 30--32 ATP (varies by cell type and shuttle
-mechanisms).
-
-### Fermentation
-
-When oxygen is unavailable, pyruvate undergoes fermentation to regenerate NAD$^+$ for glycolysis:
-
-- **Lactic acid fermentation:** pyruvate $\to$ lactate (occurs in animal muscle cells)
-- **Alcoholic fermentation:** pyruvate $\to$ ethanol + CO$_2$ (occurs in yeast)
-
-Net yield: 2 ATP per glucose (only from glycolysis).
-
-## 4. Cell Communication and Cell Cycle
-
-### Signal Transduction
-
-1. **Reception:** a signalling molecule (ligand) binds to a receptor protein on (or inside) the
-   target cell
-   - Cell-surface receptors (G-protein coupled receptors, receptor tyrosine kinases) for hydrophilic
-     ligands
-   - Intracellular receptors (steroid hormone receptors) for hydrophobic ligands
-2. **Transduction:** the signal is relayed and amplified through a signalling cascade (often
-   involving phosphorylation by protein kinases and second messengers such as cAMP, Ca$^{2+}$,
-   IP$_3$)
-3. **Response:** the signal triggers a specific cellular response (gene expression, enzyme
-   activation, cytoskeletal rearrangement)
-
-Apoptosis (programmed cell death) is a controlled process essential for development and removing
-damaged cells.
-
-### Cell Cycle Regulation
-
-**Checkpoints:**
-
-- **G$_1$ checkpoint:** cell size, nutrients, growth factors, DNA damage
-- **G$_2$ checkpoint:** DNA replication complete and accurate
-- **M checkpoint (spindle assembly):** all chromosomes attached to spindle fibres
-
-**Cyclins and CDKs (cyclin-dependent kinases):** Cyclin concentrations rise and fall throughout the
-cell cycle, binding to CDKs to form active complexes that drive the cycle forward.
-
-### Cancer
-
-Cancer results from uncontrolled cell division caused by mutations in genes that regulate the cell
-cycle:
-
-- **Proto-oncogenes:** normal genes that promote cell division; mutations convert them to
-  **oncogenes** that cause excessive division
-- **Tumour suppressor genes** (e.g., p53): normal genes that inhibit cell division or trigger
-  apoptosis; mutations disable these safeguards
-
-## 5. Heredity
-
-### Mendelian Genetics
-
-**Law of Segregation:** Each individual carries two alleles for each trait; gametes receive one
-allele at random.
-
-**Law of Independent Assortment:** Genes on different chromosomes assort independently during
-meiosis (provided they are not linked).
-
-**Genetic crosses:**
-
-<div class="table-wrap">
-
-| Cross                  | Ratio (phenotype) | Ratio (genotype) |
-| ---------------------- | ----------------- | ---------------- |
-| Monohybrid (Aa × Aa)   | 3:1               | 1:2:1            |
-| Dihybrid (AaBb × AaBb) | 9:3:3:1           |,                |
-| Test cross (Aa × aa)   | 1:1               | 1:1              |
-
-</div>
-
-**Probability rules:**
-
-- Multiplication rule: $P(A \text{ and } B) = P(A) \times P(B)$ (independent events)
-- Addition rule: $P(A \text{ or } B) = P(A) + P(B) - P(A \text{ and } B)$
-
-### Non-Mendelian Genetics
-
-- **Incomplete dominance:** heterozygote has an intermediate phenotype (e.g., red × white = pink)
-- **Codominance:** both alleles are fully expressed (e.g., blood type AB)
-- **Multiple alleles:** more than two alleles exist for a gene (e.g., I$^\text{A}$, I$^\text{B}$, i
-  for blood type)
-- **Polygenic inheritance:** one trait is controlled by multiple genes (e.g., height, skin colour)
-- **Epistasis:** one gene masks the expression of another (e.g., Labrador retriever coat colour)
-- **Pleiotropy:** one gene affects multiple phenotypic traits (e.g., sickle cell anaemia)
-- **Sex-linked traits:** genes on the X chromosome; males are more likely to express recessive
-  X-linked traits (e.g., colour blindness, haemophilia)
-
-### Linked Genes and Chromosomal Inheritance
-
-- Genes on the same chromosome are **linked** and tend to be inherited together
-- **Crossing over** during meiosis can separate linked genes, the frequency of recombination
-  indicates the distance between genes (1% recombination = 1 map unit)
-- **Nondisjunction:** failure of chromosomes to separate properly during meiosis, resulting in
-  aneuploidy (e.g., Down syndrome = trisomy 21)
-
-### Molecular Genetics
-
-**DNA Replication (semi-conservative):**
-
-1. Helicase unwinds the double helix at the origin of replication
-2. Single-strand binding proteins prevent re-annealing
-3. Primase synthesises RNA primers
-4. DNA polymerase III adds nucleotides in the 5' to 3' direction
-5. Leading strand: continuous synthesis; lagging strand: Okazaki fragments (joined by DNA ligase)
-6. DNA polymerase I removes RNA primers
-
-**Transcription (DNA → mRNA):**
-
-1. RNA polymerase binds to the promoter region of the gene
-2. RNA polymerase synthesises mRNA in the 5' to 3' direction using the DNA template strand (3' to
-   5')
-3. In eukaryotes: pre-mRNA is processed. 5' cap added, poly-A tail added, introns removed by
-   splicing (exons joined)
-4. Mature mRNA exits the nucleus through nuclear pores
-
-**Translation (mRNA → protein):**
-
-1. mRNA binds to a ribosome
-2. The start codon (AUG) establishes the reading frame
-3. tRNA molecules bring amino acids matching each codon (anticodon-codon pairing)
-4. Peptide bonds form between adjacent amino acids at the ribosome's P site
-5. Translation ends at a stop codon (UAA, UAG, UGA); polypeptide is released
-6. In eukaryotes: translation occurs at free ribosomes (cytoplasmic proteins) or rough ER
-   (membrane/secreted proteins)
-
-### Gene Regulation
-
-- **Operons (prokaryotes):** the lac operon is inducible (turned on by lactose); the trp operon is
-  repressible (turned off by tryptophan)
-- **Eukaryotic regulation:** transcription factors, enhancers, silencers, histone acetylation
-  (activates), DNA methylation (represses), RNA interference (miRNA, siRNA)
-
-## 6. Evolution
-
-### Natural Selection
-
-Darwin's theory rests on four observations:
-
-1. **Variation:** individuals in a population differ in their traits
-2. **Inheritance:** traits are heritable (passed from parent to offspring)
-3. **Overproduction:** more offspring are produced than can survive
-4. **Differential survival and reproduction:** individuals with advantageous traits are more likely
-   to survive and reproduce (fitness)
-
-**Types of selection:**
-
-- **Directional:** favours one extreme phenotype
-- **Stabilising:** favours the intermediate phenotype
-- **Disruptive:** favours both extremes over the intermediate
-
-### Hardy-Weinberg Equilibrium
-
-For a population in Hardy-Weinberg equilibrium (no evolution), allele and genotype frequencies
-remain constant from generation to generation:
-
-$$
-p^2 + 2pq + q^2 = 1
-$$
-
-where $p$ = frequency of dominant allele, $q$ = frequency of recessive allele, and $p + q = 1$.
-
-**Conditions for Hardy-Weinberg equilibrium:**
-
-- No mutations
-- Random mating
-- No natural selection
-- Extremely large population (no genetic drift)
-- No gene flow (no migration)
-
-### Genetic Drift
-
-Random changes in allele frequencies, more pronounced in small populations:
-
-- **Bottleneck effect:** population size is drastically reduced (disaster), reducing genetic
-  diversity
-- **Founder effect:** a small group establishes a new population, carrying only a subset of alleles
-
-### Gene Flow
-
-Movement of individuals (and their alleles) between populations. Gene flow tends to reduce
-differences between populations and can introduce new alleles.
-
-### Speciation
-
-- **Allopatric speciation:** geographic separation of populations leads to reproductive isolation
-- **Sympatric speciation:** new species arise without geographic isolation (e.g., polyploidy in
-  plants)
-- **Prezygotic barriers:** habitat isolation, temporal isolation, behavioural isolation, mechanical
-  isolation, gametic isolation
-- **Postzygotic barriers:** hybrid inviability, hybrid sterility, hybrid breakdown
-
-### Phylogeny
-
-Phylogenetic trees represent evolutionary relationships among species. Closely related species share
-more recent common ancestors. Molecular data (DNA, protein sequences) provide quantitative measures
-of evolutionary relatedness through sequence similarity.
-
-### Evidence for Evolution
-
-1. **Fossil record:** shows gradual change over time and transitional forms
-2. **Comparative anatomy:**
-   - Homologous structures: similar anatomy, different function (e.g., forelimbs of vertebrates),
-     evidence of common ancestry
-   - Analogous structures: similar function, different anatomy (e.g., wings of birds vs insects),
-     convergent evolution
-   - Vestigial structures: remnants of structures that had a function in ancestors (e.g., appendix,
-     pelvic bones in whales)
-3. **Molecular biology:** similarities in DNA and protein sequences across species reflect
-   evolutionary relatedness
-4. **Biogeography:** geographic distribution of species reflects evolutionary history (e.g.,
-   Darwin's finches on the Galápagos Islands)
-5. **Direct observation:** evolution occurs on observable timescales (e.g., antibiotic resistance in
-   bacteria, pesticide resistance in insects)
-
-## 7. Key Terms
-
-<div class="table-wrap">
-
-| Term                   | Definition                                                                             |
-| ---------------------- | -------------------------------------------------------------------------------------- |
-| ADP/ATP                | Adenosine diphosphate/triphosphate; energy currency of the cell                        |
-| Allele                 | Alternative form of a gene                                                             |
-| Apoptosis              | Programmed cell death                                                                  |
-| Carrier protein        | Membrane protein that transports specific molecules across the membrane                |
-| Catalase               | Enzyme that breaks down hydrogen peroxide                                              |
-| Chemiosmosis           | ATP synthesis driven by a proton gradient across a membrane                            |
-| Chromatin              | DNA-protein complex in non-dividing cells                                              |
-| Codon                  | Three-nucleotide sequence on mRNA that specifies an amino acid                         |
-| Denaturation           | Loss of protein structure due to heat, pH, or chemical disruption                      |
-| Endocytosis            | Cellular uptake of substances by vesicle formation                                     |
-| Exocytosis             | Release of substances from the cell via vesicle fusion with the membrane               |
-| Fitness                | Relative ability of an organism to survive and reproduce                               |
-| Gene pool              | All alleles present in a population                                                    |
-| Genotype               | Genetic makeup of an organism                                                          |
-| Heterozygous           | Having two different alleles for a gene                                                |
-| Homologous chromosomes | Pair of chromosomes with the same genes but potentially different alleles              |
-| Induced fit            | Conformational change in enzyme upon substrate binding                                 |
-| Kinase                 | Enzyme that phosphorylates other molecules (often proteins)                            |
-| Ligand                 | Molecule that binds to a receptor                                                      |
-| Ligase                 | Enzyme that joins DNA fragments (e.g., DNA ligase)                                     |
-| Oncogene               | Mutated gene that promotes uncontrolled cell division                                  |
-| Phenotype              | Observable physical characteristics of an organism                                     |
-| Phospholipid           | Molecule with hydrophilic head and hydrophobic tails; main component of cell membranes |
-| Pleiotropy             | Single gene affecting multiple traits                                                  |
-| Point mutation         | Change in a single nucleotide                                                          |
-| Polysaccharide         | Polymer of monosaccharides                                                             |
-| Ribosome               | Complex of rRNA and proteins; site of translation                                      |
-| Spliceosome            | Complex that removes introns from pre-mRNA                                             |
-| Taxon                  | Named group of organisms at any level of classification                                |
-| Transcription factor   | Protein that regulates gene expression by binding to DNA                               |
-
-</div>
-
-## 8. Exam Tips
-
-1. **Practise writing clear, sequential descriptions.** The AP Biology free-response section rewards
-   precise explanations of biological processes. Describe steps in order and use correct
-   terminology.
-2. **Connect concepts across units.** The AP exam tests Big Ideas that span multiple topics. For
-   example, understand how enzymes (Unit 1) relate to metabolic pathways (Unit 3) and gene
-   regulation (Unit 5).
-3. **Use the Claim-Evidence-Reasoning (CER) framework.** State your claim, support it with evidence
-   from the question, and provide biological reasoning to connect them.
-4. **Know your experimental design.** Be prepared to identify the independent variable, dependent
-   variable, controlled variables, and controls in an experiment. Understand the difference between
-   a control group and a controlled variable.
-5. **Pay attention to directional words.** Words like "compare", "contrast", "predict", "justify",
-   and "describe" each require a specific type of response. Read the question carefully.
-6. **Practise with data.** The exam frequently provides graphs, tables, and experimental results. Be
-   comfortable interpreting data, identifying trends, and drawing conclusions.
-7. **Memorise the key processes step-by-step.** Photosynthesis, cellular respiration, DNA
-   replication, transcription, and translation are all high-yield. Know the inputs and outputs at
-   each stage.
-
-## 9. Common Mistakes
-
-1. **Confusing mitosis and meiosis.** Mitosis produces two identical diploid cells (growth, repair);
-   meiosis produces four genetically distinct haploid cells (gametes). Know the key differences in
-   purpose, outcome, and mechanism.
-2. **Omitting water in photosynthesis and respiration equations.** Water is a reactant in
-   photosynthesis and a product in cellular respiration. These details frequently appear in
-   multiple-choice questions.
-3. **Confusing active and passive transport.** Passive transport (diffusion, osmosis, facilitated
-   diffusion) requires no energy and moves molecules down the concentration gradient. Active
-   transport requires ATP and moves molecules against the gradient.
-4. **Misidentifying the template and coding strands.** The template strand is read 3' to 5' during
-   transcription; the coding (sense) strand has the same sequence as the mRNA (except T → U).
-5. **Applying Hardy-Weinberg incorrectly.** $p^2 + 2pq + q^2 = 1$ only holds when all five
-   conditions are met. In real populations, evolution occurs precisely because at least one
-   condition is violated. Do not confuse allele frequency ($p, q$) with genotype frequency
-   ($p^2, 2pq, q^2$).
-6. **Confusing analogous and homologous structures.** Homologous structures share a common ancestor
-   (divergent evolution); analogous structures have similar function but different evolutionary
-   origin (convergent evolution).
-7. **Forgetting the role of enzymes as catalysts.** Enzymes lower activation energy but do not
-   change the direction of a reaction or the free energy change ($\Delta G$). They are not consumed
-   by the reaction.
-
-## 10. Summary
-
-<div class="table-wrap">
-
-| Topic                             | Key Ideas                                                                                                |
-| --------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| Chemistry of Life                 | Water properties, macromolecules, enzymes and regulation                                                 |
-| Cell Structure and Function       | Prokaryotic/eukaryotic cells, organelles, membrane transport, mitosis, meiosis                           |
-| Cellular Energetics               | Photosynthesis (light reactions, Calvin cycle), cellular respiration, fermentation                       |
-| Cell Communication and Cell Cycle | Signal transduction, checkpoints, cyclins/CDKs, cancer                                                   |
-| Heredity                          | Mendelian genetics, non-Mendelian patterns, DNA replication, transcription, translation, gene regulation |
-| Evolution                         | Natural selection, Hardy-Weinberg, genetic drift, gene flow, speciation, evidence                        |
-
-</div>
-
-AP Biology tests your ability to connect concepts across scales, from molecules to ecosystems.
-Focus on understanding _why_ biological processes work the way they do, not just memorising facts.
-Practise explaining processes in your own words and applying biological principles to novel
-scenarios. Combine these notes with regular past paper practice for the best results.
-
-## Worked Examples
-
-## Common Pitfalls
-
-- Confusing terminology or concepts that appear similar but have distinct meanings.
-- Overlooking key assumptions or boundary conditions that limit applicability.
-
-## Intuition
-
-Living systems maintain order through energy flow and information transfer. Cells convert nutrients into usable energy, genes encode the instructions for building proteins, and organisms interact through predator-prey relationships, competition, and cooperation. Understanding biology reveals the elegant solutions evolution has produced for the challenges of survival and reproduction.
-
-## Cross-References
-
-- [Cell Structure and Function](/biology/2-cell-structure-and-function/2_cell-structure-and-function/)
-- [Heredity](/biology/4-heredity/4_heredity/)
-- [Natural Selection](/biology/5-natural-selection/5_natural-selection/)
-
-## Related in this track
-
-- [AP Calculus AB Study Guide](/calculus-ab/)
-- [AP Computer Science A](/ap-computer-science-a/)
-- [AP Computer Science Principles](/ap-computer-science-principles/)
-- [AP Exam Glossary, Key Terms Across All Subjects](/glossary/)
-
----
-
 ## Calculus Ab
 URL: https://ap.wyattau.com/calculus-ab/
 
@@ -9032,6 +8425,8 @@ URL: https://ap.wyattau.com/biology/
 }
 </script>
 
+**Full study guide:** [AP Biology Study Guide](/biology/study-guide/) -- the complete notes, worked examples, and practice for this topic.
+
 ## AP Biology
 
 Comprehensive revision notes for AP Biology, aligned with the College Board Course and Exam
@@ -10168,6 +9563,613 @@ Step 6: $1.92 < 3.84$, so we **fail to reject** the null hypothesis. The data ar
 - **[Cell Structure](/biology/2-cell-structure-and-function/2_cell-structure-and-function/):** Cell organelles, membrane transport, and surface-area-to-volume ratio.
 - **[Heredity](/biology/4-heredity/4_heredity/):** Mendelian genetics, Punnett squares, and chi-square tests.
 
+---
+
+## Study Guide
+URL: https://ap.wyattau.com/biology/study-guide/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Biology", "url": "https://ap.wyattau.com/biology/study-guide"}]
+}
+</script>
+
+## AP Biology Study Guide
+
+Comprehensive study guide for AP Biology, aligned with the College Board Course and Exam
+Description. Covers the full curriculum organised around the four Big Ideas: evolution, energetics,
+information transfer, and systems interactions.
+
+## 1. Chemistry of Life
+
+### Water Properties
+
+Water's polarity gives it unique properties essential for life:
+
+1. **Cohesion and adhesion:** Hydrogen bonds between water molecules (cohesion) and between water
+   and other surfaces (adhesion) enable capillary action and the transpiration stream in plants.
+2. **High specific heat capacity:** $4.18\ \text{J/(g·°C)}$. Water absorbs and releases large
+   amounts of energy with minimal temperature change, moderating climate and stabilising organism
+   temperature.
+3. **High heat of vaporisation:** Significant energy is required to evaporate water, providing
+   evaporative cooling (e.g., sweating).
+4. **Lower density as a solid:** Hydrogen bonds in ice create an open lattice, so ice is less dense
+   than liquid water and floats, insulating aquatic habitats in winter.
+5. **Universal solvent:** Polar molecules and ions dissolve readily, enabling biochemical reactions
+   in aqueous solution.
+6. **High surface tension:** Cohesion at the air-water interface creates a surface film supporting
+   small organisms.
+
+### Macromolecules
+
+All biological macromolecules are polymers built from monomers via dehydration synthesis
+(condensation) and broken down by hydrolysis.
+
+**Carbohydrates:**
+
+- Monomers: monosaccharides (glucose, fructose, galactose)
+- Polymers: polysaccharides (starch, glycogen, cellulose, chitin)
+- Functions: energy storage (starch in plants, glycogen in animals), structural support (cellulose
+  in plant cell walls)
+- All have the general formula $(\text{CH}_2\text{O})_n$
+
+**Lipids:**
+
+- Not true polymers; assembled from glycerol and fatty acids
+- Triglycerides: one glycerol + three fatty acids; primary energy storage molecule
+- Phospholipids: glycerol + two fatty acids + phosphate group; form cell membranes
+- Steroids: four fused carbon rings (cholesterol, testosterone, oestrogen)
+- Saturated fatty acids: no double bonds (solid at room temperature); unsaturated: one or more
+  double bonds (liquid at room temperature)
+
+**Proteins:**
+
+- Monomers: 20 amino acids, each with an amino group, carboxyl group, and variable R group
+- Polypeptides: amino acids linked by peptide bonds (formed by dehydration synthesis)
+- Four levels of structure:
+  - **Primary:** linear sequence of amino acids
+  - **Secondary:** alpha-helices and beta-pleated sheets (hydrogen bonding)
+  - **Tertiary:** 3D folding of a single polypeptide (R-group interactions: H-bonds, ionic bonds,
+    disulphide bridges, hydrophobic interactions)
+  - **Quaternary:** assembly of multiple polypeptide subunits (e.g., haemoglobin)
+- Functions: enzymes, transport, structural support, signalling, defence, movement
+
+**Nucleic Acids:**
+
+- Monomers: nucleotides (phosphate group, pentose sugar, nitrogenous base)
+- DNA: double-stranded helix; deoxyribose sugar; bases A, T, G, C
+- RNA: single-stranded; ribose sugar; bases A, U, G, C
+- ATP: adenosine triphosphate, the energy currency of the cell
+- Functions: information storage (DNA), protein synthesis (mRNA, tRNA, rRNA), energy transfer (ATP)
+
+### Enzymes
+
+- Enzymes are biological catalysts (in most cases proteins) that lower the activation energy of
+  reactions without being consumed
+- **Active site:** specific region that binds the substrate (lock-and-key or induced-fit model)
+- **Induced fit:** binding of the substrate causes a conformational change in the enzyme that
+  tightens the fit
+- **Factors affecting enzyme activity:**
+  - Temperature: rate increases with temperature until the enzyme denatures
+  - pH: each enzyme has an optimal pH range
+  - Substrate concentration: rate increases until all active sites are saturated ($V_{\max}$)
+  - Enzyme concentration: rate increases with more enzyme at fixed substrate concentration
+- **Inhibition:**
+  - Competitive inhibitors: bind to the active site, competing with the substrate
+  - Non-competitive (allosteric) inhibitors: bind to a different site, changing the enzyme's shape
+  - Feedback inhibition: the end product of a metabolic pathway inhibits an enzyme earlier in the
+    pathway
+
+## 2. Cell Structure and Function
+
+### Prokaryotic vs Eukaryotic Cells
+
+<div class="table-wrap">
+
+| Feature                   | Prokaryotic              | Eukaryotic                         |
+| ------------------------- | ------------------------ | ---------------------------------- |
+| Nucleus                   | No (nucleoid region)     | Yes (membrane-bound)               |
+| Membrane-bound organelles | No                       | Yes                                |
+| Size                      | In most cases 0.1--5 µm  | In most cases 10--100 µm           |
+| DNA                       | Circular                 | Linear (in nucleus)                |
+| Ribosomes                 | 70S (smaller)            | 80S (larger)                       |
+| Cell wall                 | Peptidoglycan (bacteria) | Cellulose (plants), chitin (fungi) |
+| Examples                  | Bacteria, archaea        | Animals, plants, fungi, protists   |
+
+</div>
+
+### Organelles
+
+<div class="table-wrap">
+
+| Organelle       | Function                                                                                                          |
+| --------------- | ----------------------------------------------------------------------------------------------------------------- |
+| Nucleus         | Stores DNA, controls gene expression, site of transcription                                                       |
+| Nucleolus       | Ribosomal RNA (rRNA) synthesis, ribosome assembly                                                                 |
+| Rough ER        | Protein synthesis (ribosomes attached), folding and modification                                                  |
+| Smooth ER       | Lipid synthesis, detoxification, calcium storage                                                                  |
+| Golgi apparatus | Modifies, sorts, and packages proteins and lipids for transport                                                   |
+| Mitochondria    | Cellular respiration (Krebs cycle, ETC), ATP production                                                           |
+| Chloroplasts    | Photosynthesis (light reactions, Calvin cycle), plants only                                                      |
+| Lysosomes       | Intracellular digestion (contain hydrolytic enzymes)                                                              |
+| Peroxisomes     | Break down fatty acids, detoxify harmful substances                                                               |
+| Vacuoles        | Storage, turgor pressure (large central vacuole in plants)                                                        |
+| Ribosomes       | Protein synthesis (free in cytoplasm or on rough ER)                                                              |
+| Cytoskeleton    | Structural support, cell movement, intracellular transport (microfilaments, intermediate filaments, microtubules) |
+
+</div>
+
+### Cell Membrane
+
+The fluid mosaic model: phospholipid bilayer with embedded proteins that can drift laterally.
+
+- **Phospholipid bilayer:** hydrophilic phosphate heads face outward; hydrophobic fatty acid tails
+  face inward, selectively permeable
+- **Transport proteins:** channel proteins and carrier proteins facilitate movement of specific
+  molecules across the membrane
+- **Cholesterol:** modulates membrane fluidity in animal cells
+
+### Membrane Transport
+
+<div class="table-wrap">
+
+| Type                  | Direction                                     | Energy Required?        | Examples                                 |
+| --------------------- | --------------------------------------------- | ----------------------- | ---------------------------------------- |
+| Simple diffusion      | High to low concentration                     | No                      | O$_2$, CO$_2$, small non-polar molecules |
+| Facilitated diffusion | High to low concentration                     | No (protein-assisted)   | Glucose, ions, amino acids               |
+| Osmosis               | Water across selectively permeable membrane   | No                      | Water movement                           |
+| Active transport      | Low to high concentration                     | Yes (ATP)               | Na$^+$/K$^+$ pump, proton pump           |
+| Cotransport           | Uses gradient established by active transport | Yes (indirect)          | Glucose-Na$^+$ symporter                 |
+| Bulk transport        | Endocytosis/exocytosis                        | Yes (vesicle formation) | Large molecules, particles               |
+
+</div>
+
+**Tonicity:**
+
+- **Hypotonic:** lower solute concentration outside, water enters cell (cell swells)
+- **Hypertonic:** higher solute concentration outside, water leaves cell (cell shrinks)
+- **Isotonic:** equal solute concentrations, no net water movement
+
+### Cell Cycle and Mitosis
+
+**Interphase** ($\text{G}_1 \to \text{S} \to \text{G}_2$): cell growth, DNA replication ($\text{S}$
+phase), preparation for division.
+
+**Mitosis** (PMAT):
+
+1. **Prophase:** chromatin condenses into chromosomes, spindle fibres form, nucleolus disappears
+2. **Metaphase:** chromosomes align at the cell equator (metaphase plate)
+3. **Anaphase:** sister chromatids separate and move to opposite poles
+4. **Telophase:** nuclear membranes reform, chromosomes decondense, spindle fibres break down
+
+**Cytokinesis:** cytoplasm divides. Animal cells form a cleavage furrow; plant cells form a cell
+plate.
+
+### Meiosis
+
+Two rounds of division producing four genetically distinct haploid ($n$) cells from one diploid
+($2n$) cell:
+
+- **Meiosis I:** homologous chromosomes separate (crossing over occurs in prophase I, increases
+  genetic variation)
+- **Meiosis II:** sister chromatids separate (similar to mitosis)
+
+Sources of genetic variation:
+
+1. Crossing over (recombination)
+2. Independent assortment of homologous chromosomes
+3. Random fertilisation
+
+## 3. Cellular Energetics
+
+### Photosynthesis
+
+Overall equation:
+
+$$
+6\text{CO}_2 + 6\text{H}_2\text{O} + \text{light energy} \to \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2
+$$
+
+**Light reactions** (in thylakoid membranes):
+
+- Photosystems I and II absorb light energy, exciting electrons
+- Water is split (photolysis): $2\text{H}_2\text{O} \to 4\text{H}^+ + 4\text{e}^- + \text{O}_2$
+- Electrons pass through an electron transport chain (ETC), generating a proton gradient
+- ATP synthase uses the proton gradient to produce ATP (chemiosmosis)
+- NADP$^+$ is reduced to NADPH
+- Outputs: ATP, NADPH, O$_2$
+
+**Calvin cycle** (in stroma):
+
+- CO$_2$ is fixed by RuBisCO, combining with RuBP to form a 6-carbon intermediate that splits into
+  two molecules of 3-PGA
+- 3-PGA is reduced to G3P using ATP and NADPH
+- G3P is used to build glucose and regenerate RuBP
+- For every 3 CO$_2$ fixed, one G3P net gain (6 G3P produced, 5 used to regenerate 3 RuBP)
+- Input: 3 CO$_2$, 9 ATP, 6 NADPH per turn
+
+### Cellular Respiration
+
+Overall equation:
+
+$$
+\text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2 \to 6\text{CO}_2 + 6\text{H}_2\text{O} + \text{ATP}
+$$
+
+**Glycolysis** (cytoplasm):
+
+- Glucose (6C) is split into two pyruvate (3C) molecules
+- Net yield: 2 ATP (substrate-level phosphorylation), 2 NADH
+- Does not require oxygen (occurs in both aerobic and anaerobic conditions)
+
+**Pyruvate oxidation** (matrix of mitochondria):
+
+- Each pyruvate (3C) is converted to acetyl-CoA (2C) + CO$_2$
+- Produces 1 NADH per pyruvate (2 total per glucose)
+
+**Krebs cycle (Citric Acid Cycle)** (matrix of mitochondria):
+
+- Acetyl-CoA (2C) combines with oxaloacetate (4C) to form citrate (6C)
+- Series of redox reactions regenerate oxaloacetate; 2 CO$_2$ released per turn
+- Per turn: 3 NADH, 1 FADH$_2$, 1 ATP (GTP)
+- Per glucose (2 turns): 6 NADH, 2 FADH$_2$, 2 ATP
+
+**Electron Transport Chain** (inner mitochondrial membrane):
+
+- NADH and FADH$_2$ donate electrons to the ETC
+- Electrons pass through protein complexes, pumping protons into the intermembrane space
+- Proton gradient drives ATP synthase (chemiosmosis)
+- Oxygen is the final electron acceptor, forming water
+- Approximate ATP yield: ~26--28 ATP from oxidative phosphorylation
+
+**Total ATP yield per glucose:** approximately 30--32 ATP (varies by cell type and shuttle
+mechanisms).
+
+### Fermentation
+
+When oxygen is unavailable, pyruvate undergoes fermentation to regenerate NAD$^+$ for glycolysis:
+
+- **Lactic acid fermentation:** pyruvate $\to$ lactate (occurs in animal muscle cells)
+- **Alcoholic fermentation:** pyruvate $\to$ ethanol + CO$_2$ (occurs in yeast)
+
+Net yield: 2 ATP per glucose (only from glycolysis).
+
+## 4. Cell Communication and Cell Cycle
+
+### Signal Transduction
+
+1. **Reception:** a signalling molecule (ligand) binds to a receptor protein on (or inside) the
+   target cell
+   - Cell-surface receptors (G-protein coupled receptors, receptor tyrosine kinases) for hydrophilic
+     ligands
+   - Intracellular receptors (steroid hormone receptors) for hydrophobic ligands
+2. **Transduction:** the signal is relayed and amplified through a signalling cascade (often
+   involving phosphorylation by protein kinases and second messengers such as cAMP, Ca$^{2+}$,
+   IP$_3$)
+3. **Response:** the signal triggers a specific cellular response (gene expression, enzyme
+   activation, cytoskeletal rearrangement)
+
+Apoptosis (programmed cell death) is a controlled process essential for development and removing
+damaged cells.
+
+### Cell Cycle Regulation
+
+**Checkpoints:**
+
+- **G$_1$ checkpoint:** cell size, nutrients, growth factors, DNA damage
+- **G$_2$ checkpoint:** DNA replication complete and accurate
+- **M checkpoint (spindle assembly):** all chromosomes attached to spindle fibres
+
+**Cyclins and CDKs (cyclin-dependent kinases):** Cyclin concentrations rise and fall throughout the
+cell cycle, binding to CDKs to form active complexes that drive the cycle forward.
+
+### Cancer
+
+Cancer results from uncontrolled cell division caused by mutations in genes that regulate the cell
+cycle:
+
+- **Proto-oncogenes:** normal genes that promote cell division; mutations convert them to
+  **oncogenes** that cause excessive division
+- **Tumour suppressor genes** (e.g., p53): normal genes that inhibit cell division or trigger
+  apoptosis; mutations disable these safeguards
+
+## 5. Heredity
+
+### Mendelian Genetics
+
+**Law of Segregation:** Each individual carries two alleles for each trait; gametes receive one
+allele at random.
+
+**Law of Independent Assortment:** Genes on different chromosomes assort independently during
+meiosis (provided they are not linked).
+
+**Genetic crosses:**
+
+<div class="table-wrap">
+
+| Cross                  | Ratio (phenotype) | Ratio (genotype) |
+| ---------------------- | ----------------- | ---------------- |
+| Monohybrid (Aa × Aa)   | 3:1               | 1:2:1            |
+| Dihybrid (AaBb × AaBb) | 9:3:3:1           |,                |
+| Test cross (Aa × aa)   | 1:1               | 1:1              |
+
+</div>
+
+**Probability rules:**
+
+- Multiplication rule: $P(A \text{ and } B) = P(A) \times P(B)$ (independent events)
+- Addition rule: $P(A \text{ or } B) = P(A) + P(B) - P(A \text{ and } B)$
+
+### Non-Mendelian Genetics
+
+- **Incomplete dominance:** heterozygote has an intermediate phenotype (e.g., red × white = pink)
+- **Codominance:** both alleles are fully expressed (e.g., blood type AB)
+- **Multiple alleles:** more than two alleles exist for a gene (e.g., I$^\text{A}$, I$^\text{B}$, i
+  for blood type)
+- **Polygenic inheritance:** one trait is controlled by multiple genes (e.g., height, skin colour)
+- **Epistasis:** one gene masks the expression of another (e.g., Labrador retriever coat colour)
+- **Pleiotropy:** one gene affects multiple phenotypic traits (e.g., sickle cell anaemia)
+- **Sex-linked traits:** genes on the X chromosome; males are more likely to express recessive
+  X-linked traits (e.g., colour blindness, haemophilia)
+
+### Linked Genes and Chromosomal Inheritance
+
+- Genes on the same chromosome are **linked** and tend to be inherited together
+- **Crossing over** during meiosis can separate linked genes, the frequency of recombination
+  indicates the distance between genes (1% recombination = 1 map unit)
+- **Nondisjunction:** failure of chromosomes to separate properly during meiosis, resulting in
+  aneuploidy (e.g., Down syndrome = trisomy 21)
+
+### Molecular Genetics
+
+**DNA Replication (semi-conservative):**
+
+1. Helicase unwinds the double helix at the origin of replication
+2. Single-strand binding proteins prevent re-annealing
+3. Primase synthesises RNA primers
+4. DNA polymerase III adds nucleotides in the 5' to 3' direction
+5. Leading strand: continuous synthesis; lagging strand: Okazaki fragments (joined by DNA ligase)
+6. DNA polymerase I removes RNA primers
+
+**Transcription (DNA → mRNA):**
+
+1. RNA polymerase binds to the promoter region of the gene
+2. RNA polymerase synthesises mRNA in the 5' to 3' direction using the DNA template strand (3' to
+   5')
+3. In eukaryotes: pre-mRNA is processed. 5' cap added, poly-A tail added, introns removed by
+   splicing (exons joined)
+4. Mature mRNA exits the nucleus through nuclear pores
+
+**Translation (mRNA → protein):**
+
+1. mRNA binds to a ribosome
+2. The start codon (AUG) establishes the reading frame
+3. tRNA molecules bring amino acids matching each codon (anticodon-codon pairing)
+4. Peptide bonds form between adjacent amino acids at the ribosome's P site
+5. Translation ends at a stop codon (UAA, UAG, UGA); polypeptide is released
+6. In eukaryotes: translation occurs at free ribosomes (cytoplasmic proteins) or rough ER
+   (membrane/secreted proteins)
+
+### Gene Regulation
+
+- **Operons (prokaryotes):** the lac operon is inducible (turned on by lactose); the trp operon is
+  repressible (turned off by tryptophan)
+- **Eukaryotic regulation:** transcription factors, enhancers, silencers, histone acetylation
+  (activates), DNA methylation (represses), RNA interference (miRNA, siRNA)
+
+## 6. Evolution
+
+### Natural Selection
+
+Darwin's theory rests on four observations:
+
+1. **Variation:** individuals in a population differ in their traits
+2. **Inheritance:** traits are heritable (passed from parent to offspring)
+3. **Overproduction:** more offspring are produced than can survive
+4. **Differential survival and reproduction:** individuals with advantageous traits are more likely
+   to survive and reproduce (fitness)
+
+**Types of selection:**
+
+- **Directional:** favours one extreme phenotype
+- **Stabilising:** favours the intermediate phenotype
+- **Disruptive:** favours both extremes over the intermediate
+
+### Hardy-Weinberg Equilibrium
+
+For a population in Hardy-Weinberg equilibrium (no evolution), allele and genotype frequencies
+remain constant from generation to generation:
+
+$$
+p^2 + 2pq + q^2 = 1
+$$
+
+where $p$ = frequency of dominant allele, $q$ = frequency of recessive allele, and $p + q = 1$.
+
+**Conditions for Hardy-Weinberg equilibrium:**
+
+- No mutations
+- Random mating
+- No natural selection
+- Extremely large population (no genetic drift)
+- No gene flow (no migration)
+
+### Genetic Drift
+
+Random changes in allele frequencies, more pronounced in small populations:
+
+- **Bottleneck effect:** population size is drastically reduced (disaster), reducing genetic
+  diversity
+- **Founder effect:** a small group establishes a new population, carrying only a subset of alleles
+
+### Gene Flow
+
+Movement of individuals (and their alleles) between populations. Gene flow tends to reduce
+differences between populations and can introduce new alleles.
+
+### Speciation
+
+- **Allopatric speciation:** geographic separation of populations leads to reproductive isolation
+- **Sympatric speciation:** new species arise without geographic isolation (e.g., polyploidy in
+  plants)
+- **Prezygotic barriers:** habitat isolation, temporal isolation, behavioural isolation, mechanical
+  isolation, gametic isolation
+- **Postzygotic barriers:** hybrid inviability, hybrid sterility, hybrid breakdown
+
+### Phylogeny
+
+Phylogenetic trees represent evolutionary relationships among species. Closely related species share
+more recent common ancestors. Molecular data (DNA, protein sequences) provide quantitative measures
+of evolutionary relatedness through sequence similarity.
+
+### Evidence for Evolution
+
+1. **Fossil record:** shows gradual change over time and transitional forms
+2. **Comparative anatomy:**
+   - Homologous structures: similar anatomy, different function (e.g., forelimbs of vertebrates),
+     evidence of common ancestry
+   - Analogous structures: similar function, different anatomy (e.g., wings of birds vs insects),
+     convergent evolution
+   - Vestigial structures: remnants of structures that had a function in ancestors (e.g., appendix,
+     pelvic bones in whales)
+3. **Molecular biology:** similarities in DNA and protein sequences across species reflect
+   evolutionary relatedness
+4. **Biogeography:** geographic distribution of species reflects evolutionary history (e.g.,
+   Darwin's finches on the Galápagos Islands)
+5. **Direct observation:** evolution occurs on observable timescales (e.g., antibiotic resistance in
+   bacteria, pesticide resistance in insects)
+
+## 7. Key Terms
+
+<div class="table-wrap">
+
+| Term                   | Definition                                                                             |
+| ---------------------- | -------------------------------------------------------------------------------------- |
+| ADP/ATP                | Adenosine diphosphate/triphosphate; energy currency of the cell                        |
+| Allele                 | Alternative form of a gene                                                             |
+| Apoptosis              | Programmed cell death                                                                  |
+| Carrier protein        | Membrane protein that transports specific molecules across the membrane                |
+| Catalase               | Enzyme that breaks down hydrogen peroxide                                              |
+| Chemiosmosis           | ATP synthesis driven by a proton gradient across a membrane                            |
+| Chromatin              | DNA-protein complex in non-dividing cells                                              |
+| Codon                  | Three-nucleotide sequence on mRNA that specifies an amino acid                         |
+| Denaturation           | Loss of protein structure due to heat, pH, or chemical disruption                      |
+| Endocytosis            | Cellular uptake of substances by vesicle formation                                     |
+| Exocytosis             | Release of substances from the cell via vesicle fusion with the membrane               |
+| Fitness                | Relative ability of an organism to survive and reproduce                               |
+| Gene pool              | All alleles present in a population                                                    |
+| Genotype               | Genetic makeup of an organism                                                          |
+| Heterozygous           | Having two different alleles for a gene                                                |
+| Homologous chromosomes | Pair of chromosomes with the same genes but potentially different alleles              |
+| Induced fit            | Conformational change in enzyme upon substrate binding                                 |
+| Kinase                 | Enzyme that phosphorylates other molecules (often proteins)                            |
+| Ligand                 | Molecule that binds to a receptor                                                      |
+| Ligase                 | Enzyme that joins DNA fragments (e.g., DNA ligase)                                     |
+| Oncogene               | Mutated gene that promotes uncontrolled cell division                                  |
+| Phenotype              | Observable physical characteristics of an organism                                     |
+| Phospholipid           | Molecule with hydrophilic head and hydrophobic tails; main component of cell membranes |
+| Pleiotropy             | Single gene affecting multiple traits                                                  |
+| Point mutation         | Change in a single nucleotide                                                          |
+| Polysaccharide         | Polymer of monosaccharides                                                             |
+| Ribosome               | Complex of rRNA and proteins; site of translation                                      |
+| Spliceosome            | Complex that removes introns from pre-mRNA                                             |
+| Taxon                  | Named group of organisms at any level of classification                                |
+| Transcription factor   | Protein that regulates gene expression by binding to DNA                               |
+
+</div>
+
+## 8. Exam Tips
+
+1. **Practise writing clear, sequential descriptions.** The AP Biology free-response section rewards
+   precise explanations of biological processes. Describe steps in order and use correct
+   terminology.
+2. **Connect concepts across units.** The AP exam tests Big Ideas that span multiple topics. For
+   example, understand how enzymes (Unit 1) relate to metabolic pathways (Unit 3) and gene
+   regulation (Unit 5).
+3. **Use the Claim-Evidence-Reasoning (CER) framework.** State your claim, support it with evidence
+   from the question, and provide biological reasoning to connect them.
+4. **Know your experimental design.** Be prepared to identify the independent variable, dependent
+   variable, controlled variables, and controls in an experiment. Understand the difference between
+   a control group and a controlled variable.
+5. **Pay attention to directional words.** Words like "compare", "contrast", "predict", "justify",
+   and "describe" each require a specific type of response. Read the question carefully.
+6. **Practise with data.** The exam frequently provides graphs, tables, and experimental results. Be
+   comfortable interpreting data, identifying trends, and drawing conclusions.
+7. **Memorise the key processes step-by-step.** Photosynthesis, cellular respiration, DNA
+   replication, transcription, and translation are all high-yield. Know the inputs and outputs at
+   each stage.
+
+## 9. Common Mistakes
+
+1. **Confusing mitosis and meiosis.** Mitosis produces two identical diploid cells (growth, repair);
+   meiosis produces four genetically distinct haploid cells (gametes). Know the key differences in
+   purpose, outcome, and mechanism.
+2. **Omitting water in photosynthesis and respiration equations.** Water is a reactant in
+   photosynthesis and a product in cellular respiration. These details frequently appear in
+   multiple-choice questions.
+3. **Confusing active and passive transport.** Passive transport (diffusion, osmosis, facilitated
+   diffusion) requires no energy and moves molecules down the concentration gradient. Active
+   transport requires ATP and moves molecules against the gradient.
+4. **Misidentifying the template and coding strands.** The template strand is read 3' to 5' during
+   transcription; the coding (sense) strand has the same sequence as the mRNA (except T → U).
+5. **Applying Hardy-Weinberg incorrectly.** $p^2 + 2pq + q^2 = 1$ only holds when all five
+   conditions are met. In real populations, evolution occurs precisely because at least one
+   condition is violated. Do not confuse allele frequency ($p, q$) with genotype frequency
+   ($p^2, 2pq, q^2$).
+6. **Confusing analogous and homologous structures.** Homologous structures share a common ancestor
+   (divergent evolution); analogous structures have similar function but different evolutionary
+   origin (convergent evolution).
+7. **Forgetting the role of enzymes as catalysts.** Enzymes lower activation energy but do not
+   change the direction of a reaction or the free energy change ($\Delta G$). They are not consumed
+   by the reaction.
+
+## 10. Summary
+
+<div class="table-wrap">
+
+| Topic                             | Key Ideas                                                                                                |
+| --------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| Chemistry of Life                 | Water properties, macromolecules, enzymes and regulation                                                 |
+| Cell Structure and Function       | Prokaryotic/eukaryotic cells, organelles, membrane transport, mitosis, meiosis                           |
+| Cellular Energetics               | Photosynthesis (light reactions, Calvin cycle), cellular respiration, fermentation                       |
+| Cell Communication and Cell Cycle | Signal transduction, checkpoints, cyclins/CDKs, cancer                                                   |
+| Heredity                          | Mendelian genetics, non-Mendelian patterns, DNA replication, transcription, translation, gene regulation |
+| Evolution                         | Natural selection, Hardy-Weinberg, genetic drift, gene flow, speciation, evidence                        |
+
+</div>
+
+AP Biology tests your ability to connect concepts across scales, from molecules to ecosystems.
+Focus on understanding _why_ biological processes work the way they do, not just memorising facts.
+Practise explaining processes in your own words and applying biological principles to novel
+scenarios. Combine these notes with regular past paper practice for the best results.
+
+## Worked Examples
+
+## Common Pitfalls
+
+- Confusing terminology or concepts that appear similar but have distinct meanings.
+- Overlooking key assumptions or boundary conditions that limit applicability.
+
+## Intuition
+
+Living systems maintain order through energy flow and information transfer. Cells convert nutrients into usable energy, genes encode the instructions for building proteins, and organisms interact through predator-prey relationships, competition, and cooperation. Understanding biology reveals the elegant solutions evolution has produced for the challenges of survival and reproduction.
+
+## Cross-References
+
+- [Cell Structure and Function](/biology/2-cell-structure-and-function/2_cell-structure-and-function/)
+- [Heredity](/biology/4-heredity/4_heredity/)
+- [Natural Selection](/biology/5-natural-selection/5_natural-selection/)
+
+## Related in this track
+
+- [AP Calculus AB Study Guide](/calculus-ab/)
+- [AP Computer Science A](/ap-computer-science-a/)
+- [AP Computer Science Principles](/ap-computer-science-principles/)
+- [AP Exam Glossary, Key Terms Across All Subjects](/glossary/)
+
 ## Chemistry
 
 ---
@@ -10307,7 +10309,7 @@ Wave function (orbital) and spin state.
 
 For $n = 3$, $\ell = 2$ (d orbital):
 
-$m_\ell \in \{-2, -1, 0, 1, 2\}$ (5 orbitals, 10 electrons maximum)
+$m_\ell \in {-2, -1, 0, 1, 2}$ (5 orbitals, 10 electrons maximum)
 
 Each electron also has $m_s = \pm\frac{1}{2}$.
 
@@ -16098,7 +16100,7 @@ public static boolean isPalindrome(String s) {
 **Proof of correctness.** The loop compares characters at symmetric positions: position 0 with
 Position n-1, position 1 with position n-2, etc. If any pair differs, the string is not a palindrome
 and the method returns false. If all pairs match, the string reads the same forwards and backwards,
-So it is a palindrome. $lacksquare$
+So it is a palindrome. $\lacksquare$
 
 **String reversal (iterative):**
 
@@ -18129,7 +18131,7 @@ it can actually reduce their lifespan.
 
 4. Explain three differences between BIOS and UEFI.
 
-5. Design a truth table for the Boolean expression $(A \cdot B) + (ar{A} \cdot C)$.
+5. Design a truth table for the Boolean expression $(A \cdot B) + (\ar{A} \cdot C)$.
 
 6. Explain the difference between contiguous and linked file allocation methods.
 
@@ -23975,13 +23977,13 @@ width={800} height={500} />
 Adjust the parameters in the graph above to explore the relationships between variables.
 
 $$
-F'(a) = \lim_\{h \to 0\} \frac\{f(a+h) - f(a)\}\{h\}
+F'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}
 $$
 
 Equivalently, using an alternate form:
 
 $$
-F'(a) = \lim_\{x \to a\} \frac\{f(x) - f(a)\}\{x - a\}
+F'(a) = \lim_{x \to a} \frac{f(x) - f(a)}{x - a}
 $$
 
 If this limit exists, $f$ is said to be **differentiable** at $a$.
@@ -24003,11 +24005,11 @@ $f$ at the point $(a, f(a))$.
 Find $f'(2)$ for $f(x) = x^2 - 3x + 1$ using the limit definition.
 
 $$
-F'(2) = \lim_\{h \to 0\} \frac\{f(2+h) - f(2)\}\{h\} = \lim_\{h \to 0\} \frac\{(2+h)^2 - 3(2+h) + 1 - (-1)\}\{h\}
+F'(2) = \lim_{h \to 0} \frac{f(2+h) - f(2)}{h} = \lim_{h \to 0} \frac{(2+h)^2 - 3(2+h) + 1 - (-1)}{h}
 $$
 
 $$
-= \lim_\{h \to 0\} \frac\{4 + 4h + h^2 - 6 - 3h + 1 + 1\}\{h\} = \lim_\{h \to 0\} \frac\{h^2 + h\}\{h\} = \lim_\{h \to 0\}(h + 1) = 1
+= \lim_{h \to 0} \frac{4 + 4h + h^2 - 6 - 3h + 1 + 1}{h} = \lim_{h \to 0} \frac{h^2 + h}{h} = \lim_{h \to 0}(h + 1) = 1
 $$
 </Aside>
 
@@ -24015,7 +24017,7 @@ $$
 Find $f'(x)$ for $f(x) = \frac{1}{x}$ using the limit definition.
 
 $$
-F'(x) = \lim_\{h \to 0\} \frac\{\frac\{1\}\{x+h\} - \frac\{1\}\{x\}\}\{h\} = \lim_\{h \to 0\} \frac\{x - (x+h)\}\{h \cdot x(x+h)\} = \lim_\{h \to 0\} \frac\{-h\}\{h \cdot x(x+h)\} = \lim_\{h \to 0\} \frac\{-1\}\{x(x+h)\} = -\frac\{1\}\{x^2\}
+F'(x) = \lim_{h \to 0} \frac{\frac{1}{x+h} - \frac{1}{x}}{h} = \lim_{h \to 0} \frac{x - (x+h)}{h \cdot x(x+h)} = \lim_{h \to 0} \frac{-h}{h \cdot x(x+h)} = \lim_{h \to 0} \frac{-1}{x(x+h)} = -\frac{1}{x^2}
 $$
 </Aside>
 
@@ -24023,13 +24025,13 @@ $$
 Find $f'(x)$ for $f(x) = \sqrt{x}$ using the limit definition.
 
 $$
-F'(x) = \lim_\{h \to 0\} \frac\{\sqrt\{x+h\} - \sqrt\{x\}\}\{h\}
+F'(x) = \lim_{h \to 0} \frac{\sqrt{x+h} - \sqrt{x}}{h}
 $$
 
 Multiply numerator and denominator by $\sqrt{x+h} + \sqrt{x}$:
 
 $$
-= \lim_\{h \to 0\} \frac\{x + h - x\}\{h(\sqrt\{x+h\} + \sqrt\{x\})\} = \lim_\{h \to 0\} \frac\{1\}\{\sqrt\{x+h\} + \sqrt\{x\}\} = \frac\{1\}\{2\sqrt\{x\}\}
+= \lim_{h \to 0} \frac{x + h - x}{h(\sqrt{x+h} + \sqrt{x})} = \lim_{h \to 0} \frac{1}{\sqrt{x+h} + \sqrt{x}} = \frac{1}{2\sqrt{x}}
 $$
 
 This confirms the power rule for $n = \frac{1}{2}$:
@@ -24042,7 +24044,7 @@ $\frac{d}{dx}[x^{1/2}] = \frac{1}{2}x^{-1/2} = \frac{1}{2\sqrt{x}}$. $\blacksqua
 **Proof.** We need to show $\displaystyle\lim_{x \to a} f(x) = f(a)$. Consider:
 
 $$
-\lim_\{x \to a\} [f(x) - f(a)] = \lim_\{x \to a\} \frac\{f(x) - f(a)\}\{x - a\} \cdot (x - a) = f'(a) \cdot 0 = 0
+\lim_{x \to a} [f(x) - f(a)] = \lim_{x \to a} \frac{f(x) - f(a)}{x - a} \cdot (x - a) = f'(a) \cdot 0 = 0
 $$
 
 Therefore, $\displaystyle\lim_{x \to a} f(x) = f(a)$ So $f$ is continuous at $a$. $\blacksquare$
@@ -24072,7 +24074,7 @@ Since $-1 \neq 1$ The derivative does not exist. $\blacksquare$
 **Proof that $f(x) = x^{2/3}$ has a cusp at $x = 0$.**
 
 $$
-F'(x) = \frac\{2\}\{3\}x^\{-1/3\} = \frac\{2\}\{3\sqrt[3]\{x\}\}
+F'(x) = \frac{2}{3}x^{-1/3} = \frac{2}{3\sqrt[3]{x}}
 $$
 
 As $x \to 0^+$$f'(x) \to +\infty$. As $x \to 0^-$$f'(x) \to -\infty$.
@@ -24094,14 +24096,14 @@ Let $c$ be a constant and $n$ a real number:
 ### Product Rule
 
 $$
-\frac\{d\}\{dx\}[f(x) \cdot g(x)] = f'(x)g(x) + f(x)g'(x)
+\frac{d}{dx}[f(x) \cdot g(x)] = f'(x)g(x) + f(x)g'(x)
 $$
 
 **Proof sketch.** Write $F(x) = f(x)g(x)$ and expand the difference quotient
 $\frac{F(x+h) - F(x)}{h}$ by adding and subtracting $f(x+h)g(x)$:
 
 $$
-\frac\{f(x+h)g(x+h) - f(x)g(x)\}\{h\} = f(x+h)\frac\{g(x+h) - g(x)\}\{h\} + g(x)\frac\{f(x+h) - f(x)\}\{h\}
+\frac{f(x+h)g(x+h) - f(x)g(x)}{h} = f(x+h)\frac{g(x+h) - g(x)}{h} + g(x)\frac{f(x+h) - f(x)}{h}
 $$
 
 Taking limits as $h \to 0$ gives the result. $\blacksquare$
@@ -24109,7 +24111,7 @@ Taking limits as $h \to 0$ gives the result. $\blacksquare$
 ### Quotient Rule
 
 $$
-\frac\{d\}\{dx\}\!\left[\frac\{f(x)\}\{g(x)\}\right] = \frac\{g(x)f'(x) - f(x)g'(x)\}\{[g(x)]^2\}
+\frac{d}{dx}\!\left[\frac{f(x)}{g(x)}\right] = \frac{g(x)f'(x) - f(x)g'(x)}{[g(x)]^2}
 $$
 
 **Proof.** Let $F(x) = \frac{f(x)}{g(x)}$ So $f(x) = F(x)g(x)$. Differentiating using the product
@@ -24120,11 +24122,11 @@ F'(x) = F'(x)g(x) + F(x)g'(x)
 $$
 
 $$
-F'(x)g(x) = f'(x) - F(x)g'(x) = f'(x) - \frac\{f(x)\}\{g(x)\}g'(x)
+F'(x)g(x) = f'(x) - F(x)g'(x) = f'(x) - \frac{f(x)}{g(x)}g'(x)
 $$
 
 $$
-F'(x) = \frac\{f'(x)\}\{g(x)\} - \frac\{f(x)g'(x)\}\{[g(x)]^2\} = \frac\{f'(x)g(x) - f(x)g'(x)\}\{[g(x)]^2\}
+F'(x) = \frac{f'(x)}{g(x)} - \frac{f(x)g'(x)}{[g(x)]^2} = \frac{f'(x)g(x) - f(x)g'(x)}{[g(x)]^2}
 $$
 
 $\blacksquare$
@@ -24134,7 +24136,7 @@ $\blacksquare$
 ### Chain Rule
 
 $$
-\frac\{d\}\{dx\}[f(g(x))] = f'(g(x)) \cdot g'(x)
+\frac{d}{dx}[f(g(x))] = f'(g(x)) \cdot g'(x)
 $$
 
 **Why the chain rule works.** If $y = f(u)$ and $u = g(x)$ Then
@@ -24144,7 +24146,7 @@ $\frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx}$. This is a cancellation of t
 **Proof of the chain rule.** Let $u = g(x)$ and define:
 
 $$
-K(h) = \frac\{f(u + h) - f(u)\}\{h\} - f'(u) \quad \mathrm\{when  h \ne 0, \quad k(0) = 0
+K(h) = \frac{f(u + h) - f(u)}{h} - f'(u) \quad \mathrm{when  h \ne 0, \quad k(0) = 0
 $$
 
 Then $\displaystyle\lim_{h \to 0} k(h) = 0$ and $f(u+h) - f(u) = [f'(u) + k(h)] \cdot h$ for all
@@ -24153,7 +24155,7 @@ $h$.
 Let $\Delta u = g(x+h) - g(x)$. Then:
 
 $$
-\frac\{f(g(x+h)) - f(g(x))\}\{h\} = \frac\{f(u + \Delta u) - f(u)\}\{h\} = [f'(u) + k(\Delta u)] \cdot \frac\{\Delta u\}\{h\}
+\frac{f(g(x+h)) - f(g(x))}{h} = \frac{f(u + \Delta u) - f(u)}{h} = [f'(u) + k(\Delta u)] \cdot \frac{\Delta u}{h}
 $$
 
 Taking $h \to 0$: $\Delta u \to 0$ (since $g$ is differentiable, hence continuous), so
@@ -24172,7 +24174,7 @@ Find $\displaystyle\frac{d}{dx}\left[(3x^2 + 1)^5\right]$.
 Let $u = 3x^2 + 1$ So $y = u^5$.
 
 $$
-\frac\{dy\}\{dx\} = 5u^4 \cdot \frac\{du\}\{dx\} = 5(3x^2 + 1)^4 \cdot 6x = 30x(3x^2 + 1)^4
+\frac{dy}{dx} = 5u^4 \cdot \frac{du}{dx} = 5(3x^2 + 1)^4 \cdot 6x = 30x(3x^2 + 1)^4
 $$
 </Aside>
 
@@ -24182,7 +24184,7 @@ Find $\displaystyle\frac{d}{dx}\left[\sin^3(2x)\right]$.
 Apply the chain rule twice:
 
 $$
-\frac\{d\}\{dx\}\left[\sin^3(2x)\right] = 3\sin^2(2x) \cdot \cos(2x) \cdot 2 = 6\sin^2(2x)\cos(2x)
+\frac{d}{dx}\left[\sin^3(2x)\right] = 3\sin^2(2x) \cdot \cos(2x) \cdot 2 = 6\sin^2(2x)\cos(2x)
 $$
 </Aside>
 
@@ -24192,7 +24194,7 @@ Find $\displaystyle\frac{d}{dx}\left[\ln(\sin x)\right]$.
 Let $u = \sin x$ So $y = \ln u$.
 
 $$
-\frac\{dy\}\{dx\} = \frac\{1\}\{\sin x\} \cdot \cos x = \cot x
+\frac{dy}{dx} = \frac{1}{\sin x} \cdot \cos x = \cot x
 $$
 </Aside>
 
@@ -24202,37 +24204,37 @@ Find $\displaystyle\frac{d}{dx}\left[e^{\sqrt{3x+1}}\right]$.
 Apply the chain rule twice:
 
 $$
-\frac\{d\}\{dx\}\left[e^\{\sqrt\{3x+1\}\}\right] = e^\{\sqrt\{3x+1\}\} \cdot \frac\{d\}\{dx\}\!\left[(3x+1)^\{1/2\}\right] = e^\{\sqrt\{3x+1\}\} \cdot \frac\{1\}\{2\}(3x+1)^\{-1/2\} \cdot 3 = \frac\{3e^\{\sqrt\{3x+1\}\}\}\{2\sqrt\{3x+1\}\}
+\frac{d}{dx}\left[e^{\sqrt{3x+1}}\right] = e^{\sqrt{3x+1}} \cdot \frac{d}{dx}\!\left[(3x+1)^{1/2}\right] = e^{\sqrt{3x+1}} \cdot \frac{1}{2}(3x+1)^{-1/2} \cdot 3 = \frac{3e^{\sqrt{3x+1}}}{2\sqrt{3x+1}}
 $$
 
 ## Derivatives of Trigonometric Functions
 
 $$
-\frac\{d\}\{dx\}[\sin x] = \cos x \qquad \frac\{d\}\{dx\}[\cos x] = -\sin x
+\frac{d}{dx}[\sin x] = \cos x \qquad \frac{d}{dx}[\cos x] = -\sin x
 $$
 
 $$
-\frac\{d\}\{dx\}[\tan x] = \sec^2 x \qquad \frac\{d\}\{dx\}[\cot x] = -\csc^2 x
+\frac{d}{dx}[\tan x] = \sec^2 x \qquad \frac{d}{dx}[\cot x] = -\csc^2 x
 $$
 
 $$
-\frac\{d\}\{dx\}[\sec x] = \sec x \tan x \qquad \frac\{d\}\{dx\}[\csc x] = -\csc x \cot x
+\frac{d}{dx}[\sec x] = \sec x \tan x \qquad \frac{d}{dx}[\csc x] = -\csc x \cot x
 $$
 
 ### Proof that $\displaystyle\frac{d}{dx}[\sin x] = \cos x$
 
 $$
-\frac\{d\}\{dx\}[\sin x] = \lim_\{h \to 0\} \frac\{\sin(x+h) - \sin x\}\{h\} = \lim_\{h \to 0\} \frac\{\sin x \cos h + \cos x \sin h - \sin x\}\{h\}
+\frac{d}{dx}[\sin x] = \lim_{h \to 0} \frac{\sin(x+h) - \sin x}{h} = \lim_{h \to 0} \frac{\sin x \cos h + \cos x \sin h - \sin x}{h}
 $$
 
 $$
-= \lim_\{h \to 0\}\!\left[\sin x \cdot \frac\{\cos h - 1\}\{h\} + \cos x \cdot \frac\{\sin h\}\{h\}\right] = \sin x \cdot 0 + \cos x \cdot 1 = \cos x
+= \lim_{h \to 0}\!\left[\sin x \cdot \frac{\cos h - 1}{h} + \cos x \cdot \frac{\sin h}{h}\right] = \sin x \cdot 0 + \cos x \cdot 1 = \cos x
 $$
 
 ### Proof that $\displaystyle\frac{d}{dx}[\tan x] = \sec^2 x$
 
 $$
-\frac\{d\}\{dx\}[\tan x] = \frac\{d\}\{dx\}\!\left[\frac\{\sin x\}\{\cos x\}\right] = \frac\{\cos x \cdot \cos x - \sin x \cdot (-\sin x)\}\{\cos^2 x\} = \frac\{\cos^2 x + \sin^2 x\}\{\cos^2 x\} = \frac\{1\}\{\cos^2 x\} = \sec^2 x
+\frac{d}{dx}[\tan x] = \frac{d}{dx}\!\left[\frac{\sin x}{\cos x}\right] = \frac{\cos x \cdot \cos x - \sin x \cdot (-\sin x)}{\cos^2 x} = \frac{\cos^2 x + \sin^2 x}{\cos^2 x} = \frac{1}{\cos^2 x} = \sec^2 x
 $$
 
 $\blacksquare$
@@ -24240,17 +24242,17 @@ $\blacksquare$
 ## Derivatives of Exponential and Logarithmic Functions
 
 $$
-\frac\{d\}\{dx\}[e^x] = e^x \qquad \frac\{d\}\{dx\}[a^x] = a^x \ln a
+\frac{d}{dx}[e^x] = e^x \qquad \frac{d}{dx}[a^x] = a^x \ln a
 $$
 
 $$
-\frac\{d\}\{dx\}[\ln x] = \frac\{1\}\{x\} \qquad \frac\{d\}\{dx\}[\log_a x] = \frac\{1\}\{x \ln a\}
+\frac{d}{dx}[\ln x] = \frac{1}{x} \qquad \frac{d}{dx}[\log_a x] = \frac{1}{x \ln a}
 $$
 
 ### Proof that $\displaystyle\frac{d}{dx}[e^x] = e^x$
 
 $$
-\frac\{d\}\{dx\}[e^x] = \lim_\{h \to 0\} \frac\{e^\{x+h\} - e^x\}\{h\} = e^x \lim_\{h \to 0\} \frac\{e^h - 1\}\{h\} = e^x \cdot 1 = e^x
+\frac{d}{dx}[e^x] = \lim_{h \to 0} \frac{e^{x+h} - e^x}{h} = e^x \lim_{h \to 0} \frac{e^h - 1}{h} = e^x \cdot 1 = e^x
 $$
 
 Where we used $\displaystyle\lim_{h \to 0} \frac{e^h - 1}{h} = 1$.
@@ -24265,7 +24267,7 @@ $\frac{dy}{dx} = \frac{1}{e^y} = \frac{1}{x}$. $\blacksquare$
 Write $a^x = e^{x \ln a}$. Then:
 
 $$
-\frac\{d\}\{dx\}[a^x] = \frac\{d\}\{dx\}[e^\{x \ln a\}] = e^\{x \ln a\} \cdot \ln a = a^x \ln a
+\frac{d}{dx}[a^x] = \frac{d}{dx}[e^{x \ln a}] = e^{x \ln a} \cdot \ln a = a^x \ln a
 $$
 
 $\blacksquare$
@@ -24273,11 +24275,11 @@ $\blacksquare$
 ## Inverse Trigonometric Derivatives
 
 $$
-\frac\{d\}\{dx\}[\arcsin x] = \frac\{1\}\{\sqrt\{1 - x^2\}\} \qquad \frac\{d\}\{dx\}[\arccos x] = \frac\{-1\}\{\sqrt\{1 - x^2\}\}
+\frac{d}{dx}[\arcsin x] = \frac{1}{\sqrt{1 - x^2}} \qquad \frac{d}{dx}[\arccos x] = \frac{-1}{\sqrt{1 - x^2}}
 $$
 
 $$
-\frac\{d\}\{dx\}[\arctan x] = \frac\{1\}\{1 + x^2\}
+\frac{d}{dx}[\arctan x] = \frac{1}{1 + x^2}
 $$
 
 **Derivation of $\arcsin x$.** Let $y = \arcsin x$ So $x = \sin y$. Differentiating:
@@ -24304,7 +24306,7 @@ Find $\displaystyle\frac{dy}{dx}$ for $x^2 + y^2 = 25$.
 Differentiate both sides with respect to $x$:
 
 $$
-2x + 2y\frac\{dy\}\{dx\} = 0 \implies \frac\{dy\}\{dx\} = -\frac\{x\}\{y\}
+2x + 2y\frac{dy}{dx} = 0 \implies \frac{dy}{dx} = -\frac{x}{y}
 $$
 </Aside>
 
@@ -24314,7 +24316,7 @@ Find the equation of the tangent line to $x^2 + y^2 = 25$ at the point $(3, 4)$.
 From the previous example, $\displaystyle\frac{dy}{dx} = -\frac{x}{y}$. At $(3, 4)$:
 
 $$
-\left.\frac\{dy\}\{dx\}\right|_\{(3,4)\} = -\frac\{3\}\{4\}
+\left.\frac{dy}{dx}\right|_{(3,4)} = -\frac{3}{4}
 $$
 
 The tangent line is $y - 4 = -\frac{3}{4}(x - 3)$ Or $3x + 4y = 25$.
@@ -24326,19 +24328,19 @@ Find $\displaystyle\frac{dy}{dx}$ for $x^3 + y^3 = 6xy$.
 Differentiate implicitly:
 
 $$
-3x^2 + 3y^2\frac\{dy\}\{dx\} = 6y + 6x\frac\{dy\}\{dx\}
+3x^2 + 3y^2\frac{dy}{dx} = 6y + 6x\frac{dy}{dx}
 $$
 
 $$
-3y^2\frac\{dy\}\{dx\} - 6x\frac\{dy\}\{dx\} = 6y - 3x^2
+3y^2\frac{dy}{dx} - 6x\frac{dy}{dx} = 6y - 3x^2
 $$
 
 $$
-\frac\{dy\}\{dx\}(3y^2 - 6x) = 6y - 3x^2
+\frac{dy}{dx}(3y^2 - 6x) = 6y - 3x^2
 $$
 
 $$
-\frac\{dy\}\{dx\} = \frac\{6y - 3x^2\}\{3y^2 - 6x\} = \frac\{2y - x^2\}\{y^2 - 2x\}
+\frac{dy}{dx} = \frac{6y - 3x^2}{3y^2 - 6x} = \frac{2y - x^2}{y^2 - 2x}
 $$
 </Aside>
 
@@ -24350,7 +24352,7 @@ We have $\frac{dy}{dx} = -\frac{x}{y}$.
 Differentiating again:
 
 $$
-\frac\{d^2y\}\{dx^2\} = \frac\{d\}\{dx\}\!\left(-\frac\{x\}\{y\}\right) = -\frac\{y - x\frac\{dy\}\{dx\}\}\{y^2\} = -\frac\{y - x(-x/y)\}\{y^2\} = -\frac\{y^2 + x^2\}\{y^3\} = -\frac\{25\}\{y^3\}
+\frac{d^2y}{dx^2} = \frac{d}{dx}\!\left(-\frac{x}{y}\right) = -\frac{y - x\frac{dy}{dx}}{y^2} = -\frac{y - x(-x/y)}{y^2} = -\frac{y^2 + x^2}{y^3} = -\frac{25}{y^3}
 $$
 </Aside>
 
@@ -24360,19 +24362,19 @@ Find $\displaystyle\frac{dy}{dx}$ for $e^{xy} + y = x^2$.
 Differentiate implicitly with respect to $x$:
 
 $$
-E^\{xy\}\!\left(y + x\frac\{dy\}\{dx\}\right) + \frac\{dy\}\{dx\} = 2x
+E^{xy}\!\left(y + x\frac{dy}{dx}\right) + \frac{dy}{dx} = 2x
 $$
 
 $$
-E^\{xy\} \cdot y + e^\{xy\} \cdot x \frac\{dy\}\{dx\} + \frac\{dy\}\{dx\} = 2x
+E^{xy} \cdot y + e^{xy} \cdot x \frac{dy}{dx} + \frac{dy}{dx} = 2x
 $$
 
 $$
-\frac\{dy\}\{dx\}(xe^\{xy\} + 1) = 2x - ye^\{xy\}
+\frac{dy}{dx}(xe^{xy} + 1) = 2x - ye^{xy}
 $$
 
 $$
-\frac\{dy\}\{dx\} = \frac\{2x - ye^\{xy\}\}\{xe^\{xy\} + 1\}
+\frac{dy}{dx} = \frac{2x - ye^{xy}}{xe^{xy} + 1}
 $$
 
 ## Higher-Order Derivatives
@@ -24380,7 +24382,7 @@ $$
 The second derivative is the derivative of the first derivative:
 
 $$
-F''(x) = \frac\{d\}\{dx\}[f'(x)] = \frac\{d^2y\}\{dx^2\}
+F''(x) = \frac{d}{dx}[f'(x)] = \frac{d^2y}{dx^2}
 $$
 
 Similarly, $f'''(x)$$f^{(4)}(x)$ Etc. Denote higher-order derivatives.
@@ -24420,13 +24422,13 @@ Let $x$ = distance from wall to bottom, $y$ = height of top on wall. Then $x^2 +
 Differentiate with respect to $t$:
 
 $$
-2x\frac\{dx\}\{dt\} + 2y\frac\{dy\}\{dt\} = 0
+2x\frac{dx}{dt} + 2y\frac{dy}{dt} = 0
 $$
 
 When $x = 6$: $y = \sqrt{100 - 36} = 8$. Given $\frac{dx}{dt} = 1$:
 
 $$
-2(6)(1) + 2(8)\frac\{dy\}\{dt\} = 0 \implies \frac\{dy\}\{dt\} = -\frac\{12\}\{16\} = -\frac\{3\}\{4\} \mathrm\{ ft/s
+2(6)(1) + 2(8)\frac{dy}{dt} = 0 \implies \frac{dy}{dt} = -\frac{12}{16} = -\frac{3}{4} \mathrm{ ft/s
 $$
 
 The negative sign confirms the top is sliding down.
@@ -24437,11 +24439,11 @@ A spherical balloon is inflated at a rate of $10 \mathrm{ cm^3/\mathrm{s}}$. How
 Increasing when the radius is 5 cm? ($V = \frac{4}{3}\pi r^3$)
 
 $$
-\frac\{dV\}\{dt\} = 4\pi r^2 \frac\{dr\}\{dt\}
+\frac{dV}{dt} = 4\pi r^2 \frac{dr}{dt}
 $$
 
 $$
-10 = 4\pi(25)\frac\{dr\}\{dt\} \implies \frac\{dr\}\{dt\} = \frac\{10\}\{100\pi\} = \frac\{1\}\{10\pi\} \mathrm\{ cm/s
+10 = 4\pi(25)\frac{dr}{dt} \implies \frac{dr}{dt} = \frac{10}{100\pi} = \frac{1}{10\pi} \mathrm{ cm/s
 $$
 </Aside>
 
@@ -24455,17 +24457,17 @@ $x = 15\cos\theta$.
 Differentiating with respect to $t$:
 
 $$
-\frac\{dx\}\{dt\} = -15\sin\theta \frac\{d\theta\}\{dt\}
+\frac{dx}{dt} = -15\sin\theta \frac{d\theta}{dt}
 $$
 
 When $x = 9$: $\cos\theta = \frac{9}{15} = \frac{3}{5}$ So $\sin\theta = \frac{4}{5}$.
 
 $$
-2 = -15 \cdot \frac\{4\}\{5\} \cdot \frac\{d\theta\}\{dt\} = -12 \frac\{d\theta\}\{dt\}
+2 = -15 \cdot \frac{4}{5} \cdot \frac{d\theta}{dt} = -12 \frac{d\theta}{dt}
 $$
 
 $$
-\frac\{d\theta\}\{dt\} = -\frac\{2\}\{12\} = -\frac\{1\}\{6\} \mathrm\{ rad/s
+\frac{d\theta}{dt} = -\frac{2}{12} = -\frac{1}{6} \mathrm{ rad/s
 $$
 
 The angle is decreasing at $\frac{1}{6}$ rad/s.
@@ -24487,11 +24489,11 @@ Use linear approximation to estimate $\sqrt{4.1}$.
 Let $f(x) = \sqrt{x}$$a = 4$.
 
 $$
-F'(x) = \frac\{1\}\{2\sqrt\{x\}\} \implies f(4) = 2, \quad f'(4) = \frac\{1\}\{4\}
+F'(x) = \frac{1}{2\sqrt{x}} \implies f(4) = 2, \quad f'(4) = \frac{1}{4}
 $$
 
 $$
-\sqrt\{4.1\} \approx 2 + \frac\{1\}\{4\}(4.1 - 4) = 2 + 0.025 = 2.025
+\sqrt{4.1} \approx 2 + \frac{1}{4}(4.1 - 4) = 2 + 0.025 = 2.025
 $$
 
 (The actual value is approximately 2.02485.)
@@ -24507,7 +24509,7 @@ F'(x) = 10x^9 \implies f(1) = 1, \quad f'(1) = 10
 $$
 
 $$
-(1.02)^\{10\} \approx 1 + 10(0.02) = 1.20
+(1.02)^{10} \approx 1 + 10(0.02) = 1.20
 $$
 
 (The actual value is approximately 1.21899, showing that linear approximation is less accurate when
@@ -24519,7 +24521,7 @@ If $f$ is continuous on $[a, b]$ and differentiable on $(a, b)$ Then there exist
 $c \in (a, b)$ such that:
 
 $$
-F'(c) = \frac\{f(b) - f(a)\}\{b - a\}
+F'(c) = \frac{f(b) - f(a)}{b - a}
 $$
 
 This means the instantaneous rate of change equals the average rate of change at some interior
@@ -24615,11 +24617,11 @@ A = xy = x(100 - x) = 100x - x^2
 $$
 
 $$
-\frac\{dA\}\{dx\} = 100 - 2x = 0 \implies x = 50
+\frac{dA}{dx} = 100 - 2x = 0 \implies x = 50
 $$
 
 $$
-\frac\{d^2A\}\{dx^2\} = -2 \lt 0 \quad \mathrm\{(confirms maximum)
+\frac{d^2A}{dx^2} = -2 \lt 0 \quad \mathrm{(confirms maximum)
 $$
 
 So $x = 50$$y = 50$ And the maximum area is $2500 \mathrm{ ft^2}$.
@@ -24629,7 +24631,7 @@ So $x = 50$$y = 50$ And the maximum area is $2500 \mathrm{ ft^2}$.
 Find the minimum value of $f(x) = x + \frac{4}{x}$ for $x \gt 0$.
 
 $$
-F'(x) = 1 - \frac\{4\}\{x^2\} = 0 \implies x^2 = 4 \implies x = 2 \mathrm\{ (since  x \gt 0)
+F'(x) = 1 - \frac{4}{x^2} = 0 \implies x^2 = 4 \implies x = 2 \mathrm{ (since  x \gt 0)
 $$
 
 $$
@@ -24637,7 +24639,7 @@ F(2) = 2 + 2 = 4
 $$
 
 $$
-F''(2) = \frac\{8\}\{8\} = 1 \gt 0 \quad \mathrm\{(confirms minimum)
+F''(2) = \frac{8}{8} = 1 \gt 0 \quad \mathrm{(confirms minimum)
 $$
 
 The minimum value is $4$ at $x = 2$.
@@ -24656,15 +24658,15 @@ Cost:
 $C = 2c \cdot x^2 + 4c \cdot xh = 2cx^2 + 4cx \cdot \frac{500}{x^2} = 2cx^2 + \frac{2000c}{x}$.
 
 $$
-\frac\{dC\}\{dx\} = 4cx - \frac\{2000c\}\{x^2\} = 0
+\frac{dC}{dx} = 4cx - \frac{2000c}{x^2} = 0
 $$
 
 $$
-4x^3 = 2000 \implies x^3 = 500 \implies x = \sqrt[3]\{500\} \approx 7.937 \mathrm\{ cm
+4x^3 = 2000 \implies x^3 = 500 \implies x = \sqrt[3]{500} \approx 7.937 \mathrm{ cm
 $$
 
 $$
-H = \frac\{500\}\{500^\{2/3\}\} = 500^\{1/3\} = \sqrt[3]\{500\} \approx 7.937 \mathrm\{ cm
+H = \frac{500}{500^{2/3}} = 500^{1/3} = \sqrt[3]{500} \approx 7.937 \mathrm{ cm
 $$
 
 The cost is minimised when the box is a cube. $\frac{d^2C}{dx^2} = 4c + \frac{4000c}{x^3} \gt 0$
@@ -26665,7 +26667,7 @@ starting from $n = 1$.
 Start from $n = 2$ instead:
 $b_2 = \dfrac{1}{\sqrt{2} + 1} \approx 0.414$$b_3 = \dfrac{1}{\sqrt{3} - 1} \approx 1.366$$b_4 = \dfrac{1}{2 + 1} \approx 0.333$.
 
-Since $b_3 > b_2$ The sequence $\{b_n\}$ is **not decreasing**, so the alternating series test does
+Since $b_3 > b_2$ The sequence ${b_n}$ is **not decreasing**, so the alternating series test does
 not apply.
 
 To determine convergence, rewrite:
@@ -28371,7 +28373,7 @@ $$
 
 ### Sequences and Series (BC only)
 
-A **sequence** is an ordered list of numbers $\{a_n\}_{n=1}^{\infty}$. A **series** is the sum of a sequence: $\sum_{n=1}^{\infty} a_n$.
+A **sequence** is an ordered list of numbers ${a_n}_{n=1}^{\infty}$. A **series** is the sum of a sequence: $\sum_{n=1}^{\infty} a_n$.
 
 **Key convergence tests:**
 
@@ -28720,7 +28722,7 @@ Where $C$ is the constant of integration.
 ### The Power Rule for Integration
 
 $$
-\int x^n\, dx = \frac\{x^\{n+1\}\}\{n+1\} + C, \quad n \ne -1
+\int x^n\, dx = \frac{x^{n+1}}{n+1} + C, \quad n \ne -1
 $$
 
 **Why the power rule excludes $n = -1$.** Substituting $n = -1$ gives $\frac{x^0}{0}$ Which is
@@ -28735,7 +28737,7 @@ Antiderivative of $\frac{1}{x}$ on any interval not containing $0$ is $\ln|x| + 
 Evaluate $\displaystyle\int (3x^4 - 2x^2 + 5x - 1)\, dx$.
 
 $$
-\int (3x^4 - 2x^2 + 5x - 1)\, dx = \frac\{3x^5\}\{5\} - \frac\{2x^3\}\{3\} + \frac\{5x^2\}\{2\} - x + C
+\int (3x^4 - 2x^2 + 5x - 1)\, dx = \frac{3x^5}{5} - \frac{2x^3}{3} + \frac{5x^2}{2} - x + C
 $$
 </Aside>
 
@@ -28758,7 +28760,7 @@ $\displaystyle\int (2x^{5/2} - x^{1/2} + 4x^{-1/2})\, dx = \frac{4x^{7/2}}{7} - 
 A **Riemann sum** approximates the area under a curve by dividing the region into rectangles:
 
 $$
-\sum_\{i=1\}^\{n\} f(x_i^*) \Delta x
+\sum_{i=1}^{n} f(x_i^*) \Delta x
 $$
 
 Where $\Delta x = \frac{b - a}{n}$ and $x_i^*$ is a sample point in the $i$ Th subinterval.
@@ -28785,7 +28787,7 @@ Regardless of the choice of sample points $x_i^*$.
 The **definite integral** of $f$ from $a$ to $b$ is:
 
 $$
-\int_a^b f(x)\, dx = \lim_\{n \to \infty\} \sum_\{i=1\}^\{n\} f(x_i^*) \Delta x
+\int_a^b f(x)\, dx = \lim_{n \to \infty} \sum_{i=1}^{n} f(x_i^*) \Delta x
 $$
 
 Provided this limit exists. When it does, $f$ is said to be **integrable** on $[a, b]$.
@@ -28829,15 +28831,15 @@ Find the total area between $f(x) = x^2 - 4$ and the $x$-axis on $[-3, 3]$.
 Find the zeros: $x^2 - 4 = 0 \implies x = \pm 2$.
 
 $$
-\mathrm\{Total Area = \int_\{-3\}^\{-2\} (x^2 - 4)\, dx + \int_\{-2\}^\{2\} (4 - x^2)\, dx + \int_\{2\}^\{3\} (x^2 - 4)\, dx
+\mathrm{Total Area = \int_{-3}^{-2} (x^2 - 4)\, dx + \int_{-2}^{2} (4 - x^2)\, dx + \int_{2}^{3} (x^2 - 4)\, dx
 $$
 
 $$
-= \left[\frac\{x^3\}\{3\} - 4x\right]_\{-3\}^\{-2\} + \left[4x - \frac\{x^3\}\{3\}\right]_\{-2\}^\{2\} + \left[\frac\{x^3\}\{3\} - 4x\right]_\{2\}^\{3\}
+= \left[\frac{x^3}{3} - 4x\right]_{-3}^{-2} + \left[4x - \frac{x^3}{3}\right]_{-2}^{2} + \left[\frac{x^3}{3} - 4x\right]_{2}^{3}
 $$
 
 $$
-= \frac\{-8 - (-27)\}\{3\} - \frac\{-8\}\{3\} + \frac\{8 - (-8)\}\{3\} + \frac\{27 - 8\}\{3\} = \frac\{19\}\{3\} + \frac\{16\}\{3\} + \frac\{19\}\{3\} = \frac\{54\}\{3\} = 18
+= \frac{-8 - (-27)}{3} - \frac{-8}{3} + \frac{8 - (-8)}{3} + \frac{27 - 8}{3} = \frac{19}{3} + \frac{16}{3} + \frac{19}{3} = \frac{54}{3} = 18
 $$
 
 ## The Fundamental Theorem of Calculus (CED Unit 6)
@@ -28859,7 +28861,7 @@ $$
 More generally, by the chain rule:
 
 $$
-\frac\{d\}\{dx\}\!\left[\int_a^\{u(x)\} f(t)\, dt\right] = f(u(x)) \cdot u'(x)
+\frac{d}{dx}\!\left[\int_a^{u(x)} f(t)\, dt\right] = f(u(x)) \cdot u'(x)
 $$
 
 **Intuition.** FTC Part 1 says: the rate at which the accumulated area changes is just the height of
@@ -28873,7 +28875,7 @@ Find $\displaystyle\frac{d}{dx}\!\left[\int_1^{x^2} \sin(t^2)\, dt\right]$.
 By FTC Part 1 and the chain rule:
 
 $$
-\frac\{d\}\{dx\}\!\left[\int_1^\{x^2\} \sin(t^2)\, dt\right] = \sin\!\left((x^2)^2\right) \cdot 2x = 2x \sin(x^4)
+\frac{d}{dx}\!\left[\int_1^{x^2} \sin(t^2)\, dt\right] = \sin\!\left((x^2)^2\right) \cdot 2x = 2x \sin(x^4)
 $$
 </Aside>
 
@@ -28881,7 +28883,7 @@ $$
 Find $\displaystyle\frac{d}{dx}\!\left[\int_0^{\sqrt{x}} e^{t^2}\, dt\right]$.
 
 $$
-\frac\{d\}\{dx\}\!\left[\int_0^\{\sqrt\{x\}\} e^\{t^2\}\, dt\right] = e^\{(\sqrt\{x\})^2\} \cdot \frac\{1\}\{2\sqrt\{x\}\} = \frac\{e^x\}\{2\sqrt\{x\}\}
+\frac{d}{dx}\!\left[\int_0^{\sqrt{x}} e^{t^2}\, dt\right] = e^{(\sqrt{x})^2} \cdot \frac{1}{2\sqrt{x}} = \frac{e^x}{2\sqrt{x}}
 $$
 </Aside>
 
@@ -28891,13 +28893,13 @@ Find $\displaystyle\frac{d}{dx}\!\left[\int_x^{x^2} \frac{1}{1+t^2}\, dt\right]$
 Split the integral at a constant (say $0$):
 
 $$
-\int_x^\{x^2\} \frac\{1\}\{1+t^2\}\, dt = \int_0^\{x^2\} \frac\{1\}\{1+t^2\}\, dt - \int_0^x \frac\{1\}\{1+t^2\}\, dt
+\int_x^{x^2} \frac{1}{1+t^2}\, dt = \int_0^{x^2} \frac{1}{1+t^2}\, dt - \int_0^x \frac{1}{1+t^2}\, dt
 $$
 
 Differentiating:
 
 $$
-\frac\{1\}\{1+x^4\} \cdot 2x - \frac\{1\}\{1+x^2\} = \frac\{2x\}\{1+x^4\} - \frac\{1\}\{1+x^2\}
+\frac{1}{1+x^4} \cdot 2x - \frac{1}{1+x^2} = \frac{2x}{1+x^4} - \frac{1}{1+x^2}
 $$
 
 ### FTC Part 2
@@ -28915,7 +28917,7 @@ This is the evaluation theorem. We write $F(x)\Big|_a^b$ to denote $F(b) - F(a)$
 Evaluate $\displaystyle\int_1^3 \left(x^2 + \frac{1}{x}\right) dx$.
 
 $$
-\int_1^3 \left(x^2 + \frac\{1\}\{x\}\right) dx = \left[\frac\{x^3\}\{3\} + \ln x\right]_1^3 = \left(\frac\{27\}\{3\} + \ln 3\right) - \left(\frac\{1\}\{3\} + 0\right) = \frac\{26\}\{3\} + \ln 3
+\int_1^3 \left(x^2 + \frac{1}{x}\right) dx = \left[\frac{x^3}{3} + \ln x\right]_1^3 = \left(\frac{27}{3} + \ln 3\right) - \left(\frac{1}{3} + 0\right) = \frac{26}{3} + \ln 3
 $$
 
 ### Proof of FTC Part 2 using the MVT
@@ -28954,7 +28956,7 @@ Evaluate $\displaystyle\int 2x e^{x^2}\, dx$.
 Let $u = x^2$, $du = 2x\, dx$:
 
 $$
-\int 2x e^\{x^2\}\, dx = \int e^u\, du = e^u + C = e^\{x^2\} + C
+\int 2x e^{x^2}\, dx = \int e^u\, du = e^u + C = e^{x^2} + C
 $$
 </Aside>
 
@@ -28964,7 +28966,7 @@ Evaluate $\displaystyle\int \frac{x}{x^2 + 1}\, dx$.
 Let $u = x^2 + 1$, $du = 2x\, dx$ Giving $\frac{1}{2}du = x\, dx$:
 
 $$
-\int \frac\{x\}\{x^2 + 1\}\, dx = \frac\{1\}\{2\}\int \frac\{1\}\{u\}\, du = \frac\{1\}\{2\}\ln|u| + C = \frac\{1\}\{2\}\ln(x^2 + 1) + C
+\int \frac{x}{x^2 + 1}\, dx = \frac{1}{2}\int \frac{1}{u}\, du = \frac{1}{2}\ln|u| + C = \frac{1}{2}\ln(x^2 + 1) + C
 $$
 </Aside>
 
@@ -28974,7 +28976,7 @@ Evaluate $\displaystyle\int \frac{\ln x}{x}\, dx$.
 Let $u = \ln x$, $du = \frac{1}{x}\, dx$:
 
 $$
-\int \frac\{\ln x\}\{x\}\, dx = \int u\, du = \frac\{u^2\}\{2\} + C = \frac\{(\ln x)^2\}\{2\} + C
+\int \frac{\ln x}{x}\, dx = \int u\, du = \frac{u^2}{2} + C = \frac{(\ln x)^2}{2} + C
 $$
 
 ### $u$-Substitution with Definite Integrals
@@ -28982,7 +28984,7 @@ $$
 When using $u$-substitution for definite integrals, change the limits of integration:
 
 $$
-\int_a^b f(g(x))g'(x)\, dx = \int_\{g(a)\}^\{g(b)\} f(u)\, du
+\int_a^b f(g(x))g'(x)\, dx = \int_{g(a)}^{g(b)} f(u)\, du
 $$
 </Aside>
 
@@ -28992,7 +28994,7 @@ Evaluate $\displaystyle\int_0^1 x\sqrt{1 + x^2}\, dx$.
 Let $u = 1 + x^2$$du = 2x\, dx$. When $x = 0$$u = 1$. When $x = 1, u = 2$.
 
 $$
-\int_0^1 x\sqrt\{1 + x^2\}\, dx = \frac\{1\}\{2\}\int_1^2 \sqrt\{u\}\, du = \frac\{1\}\{2\}\left[\frac\{2u^\{3/2\}\}\{3\}\right]_1^2 = \frac\{1\}\{3\}(2\sqrt\{2\} - 1)
+\int_0^1 x\sqrt{1 + x^2}\, dx = \frac{1}{2}\int_1^2 \sqrt{u}\, du = \frac{1}{2}\left[\frac{2u^{3/2}}{3}\right]_1^2 = \frac{1}{3}(2\sqrt{2} - 1)
 $$
 </Aside>
 
@@ -29002,7 +29004,7 @@ Evaluate $\displaystyle\int_0^1 \frac{2x}{\sqrt{1 + x^2}}\, dx$.
 Let $u = 1 + x^2$$du = 2x\, dx$. When $x = 0$$u = 1$. When $x = 1$$u = 2$.
 
 $$
-\int_0^1 \frac\{2x\}\{\sqrt\{1 + x^2\}\}\, dx = \int_1^2 u^\{-1/2\}\, du = \left[2\sqrt\{u\}\right]_1^2 = 2\sqrt\{2\} - 2
+\int_0^1 \frac{2x}{\sqrt{1 + x^2}}\, dx = \int_1^2 u^{-1/2}\, du = \left[2\sqrt{u}\right]_1^2 = 2\sqrt{2} - 2
 $$
 
 ### Integration by Parts (CED BC Unit 6.11)
@@ -29076,7 +29078,7 @@ Evaluate $\displaystyle\int \ln x\, dx$.
 Let $u = \ln x$$dv = dx$. Then $du = \frac{1}{x}dx$$v = x$.
 
 $$
-\int \ln x\, dx = x\ln x - \int x \cdot \frac\{1\}\{x\}\, dx = x\ln x - x + C
+\int \ln x\, dx = x\ln x - \int x \cdot \frac{1}{x}\, dx = x\ln x - x + C
 $$
 </Aside>
 
@@ -29086,7 +29088,7 @@ Evaluate $\displaystyle\int_0^{\pi/2} x\sin x\, dx$.
 Let $u = x$$dv = \sin x\, dx$$du = dx$$v = -\cos x$.
 
 $$
-= [-x\cos x]_0^\{\pi/2\} - \int_0^\{\pi/2\} (-\cos x)\, dx = \left(0 + \frac\{\pi\}\{2\}\cos 0\right) - [-\sin x]_0^\{\pi/2\} = \frac\{\pi\}\{2\} - 1
+= [-x\cos x]_0^{\pi/2} - \int_0^{\pi/2} (-\cos x)\, dx = \left(0 + \frac{\pi}{2}\cos 0\right) - [-\sin x]_0^{\pi/2} = \frac{\pi}{2} - 1
 $$
 
 ### Partial Fractions (CED BC Unit 6.12)
@@ -29100,7 +29102,7 @@ Evaluate $\displaystyle\int \frac{1}{x^2 - 1}\, dx$.
 Factor: $x^2 - 1 = (x-1)(x+1)$.
 
 $$
-\frac\{1\}\{(x-1)(x+1)\} = \frac\{A\}\{x-1\} + \frac\{B\}\{x+1\}
+\frac{1}{(x-1)(x+1)} = \frac{A}{x-1} + \frac{B}{x+1}
 $$
 
 $$
@@ -29110,7 +29112,7 @@ $$
 At $x = 1$: $1 = 2A \implies A = \frac{1}{2}$. At $x = -1$: $1 = -2B \implies B = -\frac{1}{2}$.
 
 $$
-\int \frac\{1\}\{x^2 - 1\}\, dx = \frac\{1\}\{2\}\int \frac\{1\}\{x-1\}\, dx - \frac\{1\}\{2\}\int \frac\{1\}\{x+1\}\, dx = \frac\{1\}\{2\}\ln|x-1| - \frac\{1\}\{2\}\ln|x+1| + C = \frac\{1\}\{2\}\ln\!\left|\frac\{x-1\}\{x+1\}\right| + C
+\int \frac{1}{x^2 - 1}\, dx = \frac{1}{2}\int \frac{1}{x-1}\, dx - \frac{1}{2}\int \frac{1}{x+1}\, dx = \frac{1}{2}\ln|x-1| - \frac{1}{2}\ln|x+1| + C = \frac{1}{2}\ln\!\left|\frac{x-1}{x+1}\right| + C
 $$
 
 ### Improper Integrals
@@ -29121,13 +29123,13 @@ in the interval.
 **Type 1: Infinite interval:**
 
 $$
-\int_a^\{\infty\} f(x)\, dx = \lim_\{b \to \infty\} \int_a^b f(x)\, dx
+\int_a^{\infty} f(x)\, dx = \lim_{b \to \infty} \int_a^b f(x)\, dx
 $$
 
 **Type 2: Infinite discontinuity at $a$:**
 
 $$
-\int_a^b f(x)\, dx = \lim_\{t \to a^+\} \int_t^b f(x)\, dx
+\int_a^b f(x)\, dx = \lim_{t \to a^+} \int_t^b f(x)\, dx
 $$
 </Aside>
 
@@ -29137,7 +29139,7 @@ Determine whether $\displaystyle\int_1^{\infty} \frac{1}{x^p}\, dx$ converges fo
 If $p \ne 1$:
 
 $$
-= \lim_\{b \to \infty\} \left[\frac\{x^\{1-p\}\}\{1-p\}\right]_1^b = \lim_\{b \to \infty\} \frac\{b^\{1-p\} - 1\}\{1-p\}
+= \lim_{b \to \infty} \left[\frac{x^{1-p}}{1-p}\right]_1^b = \lim_{b \to \infty} \frac{b^{1-p} - 1}{1-p}
 $$
 
 This converges to $\frac{1}{p-1}$ when $p \gt 1$ and diverges when $p \lt 1$.
@@ -29145,7 +29147,7 @@ This converges to $\frac{1}{p-1}$ when $p \gt 1$ and diverges when $p \lt 1$.
 If $p = 1$:
 
 $$
-\lim_\{b \to \infty\} [\ln x]_1^b = \lim_\{b \to \infty\} \ln b = \infty \quad \mathrm\{(diverges)
+\lim_{b \to \infty} [\ln x]_1^b = \lim_{b \to \infty} \ln b = \infty \quad \mathrm{(diverges)
 $$
 </Aside>
 
@@ -29155,7 +29157,7 @@ Evaluate $\displaystyle\int_0^{\infty} xe^{-x^2}\, dx$.
 Let $u = x^2$$du = 2x\, dx$:
 
 $$
-\int_0^\{\infty\} xe^\{-x^2\}\, dx = \frac\{1\}\{2\}\int_0^\{\infty\} e^\{-u\}\, du = \frac\{1\}\{2\}\left[-e^\{-u\}\right]_0^\{\infty\} = \frac\{1\}\{2\}(0 + 1) = \frac\{1\}\{2\}
+\int_0^{\infty} xe^{-x^2}\, dx = \frac{1}{2}\int_0^{\infty} e^{-u}\, du = \frac{1}{2}\left[-e^{-u}\right]_0^{\infty} = \frac{1}{2}(0 + 1) = \frac{1}{2}
 $$
 
 **The Gaussian integral.** The integral
@@ -29172,7 +29174,7 @@ $\displaystyle\int_0^{\infty} e^{-x^2}\, dx = \frac{\sqrt{\pi}}{2}$.
 Evaluate $\displaystyle\int_0^{\infty} e^{-x}\, dx$.
 
 $$
-\lim_\{b \to \infty\} \left[-e^\{-x\}\right]_0^b = \lim_\{b \to \infty\}(-e^\{-b\} + 1) = 1
+\lim_{b \to \infty} \left[-e^{-x}\right]_0^b = \lim_{b \to \infty}(-e^{-b} + 1) = 1
 $$
 
 The integral converges to $1$.
@@ -29198,7 +29200,7 @@ Find intersections: $x^2 = 2x$ So $x^2 - 2x = 0$ Giving $x = 0$ and $x = 2$.
 Between $x = 0$ and $x = 2$$2x \ge x^2$.
 
 $$
-A = \int_0^2 (2x - x^2)\, dx = \left[x^2 - \frac\{x^3\}\{3\}\right]_0^2 = 4 - \frac\{8\}\{3\} = \frac\{4\}\{3\}
+A = \int_0^2 (2x - x^2)\, dx = \left[x^2 - \frac{x^3}{3}\right]_0^2 = 4 - \frac{8}{3} = \frac{4}{3}
 $$
 
 ### Volumes of Solids of Revolution
@@ -29231,7 +29233,7 @@ Find the volume of the solid obtained by rotating $y = \sqrt{x}$$y = 0$$x = 4$ a
 Using the disk method:
 
 $$
-V = \pi \int_0^4 (\sqrt\{x\})^2\, dx = \pi \int_0^4 x\, dx = \pi\left[\frac\{x^2\}\{2\}\right]_0^4 = 8\pi
+V = \pi \int_0^4 (\sqrt{x})^2\, dx = \pi \int_0^4 x\, dx = \pi\left[\frac{x^2}{2}\right]_0^4 = 8\pi
 $$
 </Aside>
 
@@ -29242,7 +29244,7 @@ the $y$-axis.
 The curves intersect at $x = 0$ and $x = 1$. Using the shell method:
 
 $$
-V = 2\pi \int_0^1 x(x - x^2)\, dx = 2\pi \int_0^1 (x^2 - x^3)\, dx = 2\pi\left[\frac\{x^3\}\{3\} - \frac\{x^4\}\{4\}\right]_0^1 = 2\pi\left(\frac\{1\}\{3\} - \frac\{1\}\{4\}\right) = 2\pi \cdot \frac\{1\}\{12\} = \frac\{\pi\}\{6\}
+V = 2\pi \int_0^1 x(x - x^2)\, dx = 2\pi \int_0^1 (x^2 - x^3)\, dx = 2\pi\left[\frac{x^3}{3} - \frac{x^4}{4}\right]_0^1 = 2\pi\left(\frac{1}{3} - \frac{1}{4}\right) = 2\pi \cdot \frac{1}{12} = \frac{\pi}{6}
 $$
 </Aside>
 
@@ -29253,7 +29255,7 @@ $x = 0$$x = 1$ about the $x$-axis.
 Using the disk method:
 
 $$
-V = \pi \int_0^1 (e^\{-x\})^2\, dx = \pi \int_0^1 e^\{-2x\}\, dx = \pi\left[-\frac\{e^\{-2x\}\}\{2\}\right]_0^1 = \pi\left(-\frac\{e^\{-2\}\}\{2\} + \frac\{1\}\{2\}\right) = \frac\{\pi\}\{2\}\!\left(1 - \frac\{1\}\{e^2\}\right)
+V = \pi \int_0^1 (e^{-x})^2\, dx = \pi \int_0^1 e^{-2x}\, dx = \pi\left[-\frac{e^{-2x}}{2}\right]_0^1 = \pi\left(-\frac{e^{-2}}{2} + \frac{1}{2}\right) = \frac{\pi}{2}\!\left(1 - \frac{1}{e^2}\right)
 $$
 
 ### Average Value of a Function
@@ -29261,7 +29263,7 @@ $$
 The average value of $f$ on $[a, b]$ is:
 
 $$
-F_\{\mathrm\{avg\} = \frac\{1\}\{b - a\}\int_a^b f(x)\, dx
+F_{\mathrm{avg} = \frac{1}{b - a}\int_a^b f(x)\, dx
 $$
 
 By the MVT for integrals, there exists $c \in [a, b]$ such that $f(c) = f_{\mathrm{avg}}$.
@@ -29271,7 +29273,7 @@ By the MVT for integrals, there exists $c \in [a, b]$ such that $f(c) = f_{\math
 Find the average value of $f(x) = \sin x$ on $[0, \pi]$.
 
 $$
-F_\{\mathrm\{avg\} = \frac\{1\}\{\pi\}\int_0^\{\pi\} \sin x\, dx = \frac\{1\}\{\pi\}[-\cos x]_0^\{\pi\} = \frac\{1\}\{\pi\}(1 - (-1)) = \frac\{2\}\{\pi\}
+F_{\mathrm{avg} = \frac{1}{\pi}\int_0^{\pi} \sin x\, dx = \frac{1}{\pi}[-\cos x]_0^{\pi} = \frac{1}{\pi}(1 - (-1)) = \frac{2}{\pi}
 $$
 
 ### Arc Length
@@ -29279,7 +29281,7 @@ $$
 The arc length of $y = f(x)$ from $x = a$ to $x = b$ is:
 
 $$
-L = \int_a^b \sqrt\{1 + [f'(x)]^2\}\, dx
+L = \int_a^b \sqrt{1 + [f'(x)]^2}\, dx
 $$
 </Aside>
 
@@ -29289,13 +29291,13 @@ Find the arc length of $y = \frac{2}{3}x^{3/2}$ from $x = 0$ to $x = 3$.
 $f'(x) = x^{1/2} = \sqrt{x}$.
 
 $$
-L = \int_0^3 \sqrt\{1 + x\}\, dx
+L = \int_0^3 \sqrt{1 + x}\, dx
 $$
 
 Let $u = 1 + x$$du = dx$:
 
 $$
-L = \int_1^4 \sqrt\{u\}\, du = \left[\frac\{2u^\{3/2\}\}\{3\}\right]_1^4 = \frac\{2\}\{3\}(8 - 1) = \frac\{14\}\{3\}
+L = \int_1^4 \sqrt{u}\, du = \left[\frac{2u^{3/2}}{3}\right]_1^4 = \frac{2}{3}(8 - 1) = \frac{14}{3}
 $$
 </Aside>
 
@@ -30476,9 +30478,9 @@ URL: https://ap.wyattau.com/maths/5-sequences-and-series/5_sequences-and-series/
 
 A **sequence** is an ordered list of numbers: $a_1, a_2, a_3, \ldots$. Formally, a sequence is a
 function from the positive integers (or a subset thereof) to the real numbers:
-$a \colon \mathbb{N} \to \mathbb{R}$ Written as $\{a_n\}_{n=1}^{\infty}$ or $\{a_n\}$.
+$a \colon \mathbb{N} \to \mathbb{R}$ Written as ${a_n}_{n=1}^{\infty}$ or ${a_n}$.
 
-A sequence $\{a_n\}$ **converges** to a limit $L$ if:
+A sequence ${a_n}$ **converges** to a limit $L$ if:
 
 $$
 \lim_{n \to \infty} a_n = L
@@ -30556,13 +30558,13 @@ $$
 ### Partial Sums
 
 The $n$ Th partial sum is $S_n = \sum_{k=1}^{n} a_k$. The series converges if and only if the
-sequence of partial sums $\{S_n\}$ converges:
+sequence of partial sums ${S_n}$ converges:
 
 $$
 \sum_{n=1}^{\infty} a_n = L \iff \lim_{n \to \infty} S_n = L
 $$
 
-If $\{S_n\}$ diverges, the series diverges.
+If ${S_n}$ diverges, the series diverges.
 
 ### The $n$ Th-Term Test (Divergence Test)
 
@@ -30827,7 +30829,7 @@ Since $L = 0 \lt 1$ The series converges absolutely.
 
 ## The Alternating Series Test (Leibniz Test)
 
-If $\{a_n\}$ is a sequence that satisfies:
+If ${a_n}$ is a sequence that satisfies:
 
 1. $a_n \gt 0$ for all $n$ (eventually),
 2. $a_{n+1} \le a_n$ for all $n$ (eventually) -- the terms decrease, and
@@ -30913,7 +30915,7 @@ convergence**:
 
 | Case                 | Interval of Convergence             |
 | -------------------- | ----------------------------------- |
-| $R = 0$              | Single point $\{a\}$                |
+| $R = 0$              | Single point ${a}$                |
 | $R = \infty$         | $(-\infty, \infty)$                 |
 | $0 \lt R \lt \infty$ | Check endpoints of $(a - R, a + R)$ |
 
@@ -33241,21 +33243,21 @@ Kinematics describes the motion of objects without considering the forces that c
 For position $\vec{r}(t)$:
 
 $$
-\vec\{v\}(t) = \frac\{d\vec\{r\}\}\{dt\}
+\vec{v}(t) = \frac{d\vec{r}}{dt}
 $$
 
 $$
-\vec\{a\}(t) = \frac\{d\vec\{v\}\}\{dt\} = \frac\{d^2\vec\{r\}\}\{dt^2\}
+\vec{a}(t) = \frac{d\vec{v}}{dt} = \frac{d^2\vec{r}}{dt^2}
 $$
 
 Conversely, by integration:
 
 $$
-\vec\{v\}(t) = \vec\{v\}_0 + \int_0^t \vec\{a\}(t')\, dt'
+\vec{v}(t) = \vec{v}_0 + \int_0^t \vec{a}(t')\, dt'
 $$
 
 $$
-\vec\{r\}(t) = \vec\{r\}_0 + \int_0^t \vec\{v\}(t')\, dt'
+\vec{r}(t) = \vec{r}_0 + \int_0^t \vec{v}(t')\, dt'
 $$
 
 ### Why Calculus Is the Natural Language of Kinematics
@@ -33279,7 +33281,7 @@ V(t) = v_0 + at
 $$
 
 $$
-X(t) = x_0 + v_0 t + \frac\{1\}\{2\}at^2
+X(t) = x_0 + v_0 t + \frac{1}{2}at^2
 $$
 
 $$
@@ -33287,7 +33289,7 @@ V^2 = v_0^2 + 2a(x - x_0)
 $$
 
 $$
-X - x_0 = \frac\{v_0 + v\}\{2\} t
+X - x_0 = \frac{v_0 + v}{2} t
 $$
 
 ### Derivation from Calculus
@@ -33295,13 +33297,13 @@ $$
 Starting from $a = \frac{dv}{dt} = \mathrm{const}$:
 
 $$
-\int_\{v_0\}^\{v\} dv' = \int_0^t a\, dt' \implies v - v_0 = at \implies v = v_0 + at
+\int_{v_0}^{v} dv' = \int_0^t a\, dt' \implies v - v_0 = at \implies v = v_0 + at
 $$
 
 Then $v = \frac{dx}{dt}$:
 
 $$
-\int_\{x_0\}^\{x\} dx' = \int_0^t (v_0 + at')\, dt' \implies x - x_0 = v_0 t + \frac\{1\}\{2\}at^2
+\int_{x_0}^{x} dx' = \int_0^t (v_0 + at')\, dt' \implies x - x_0 = v_0 t + \frac{1}{2}at^2
 $$
 
 ### Eliminating Time: The $v^2$ Equation
@@ -33310,11 +33312,11 @@ To eliminate $t$ from the first two equations, substitute $t = (v - v_0)/a$ into
 Equation:
 
 $$
-X - x_0 = v_0 \frac\{v - v_0\}\{a\} + \frac\{1\}\{2\}a\left(\frac\{v - v_0\}\{a\}\right)^2
+X - x_0 = v_0 \frac{v - v_0}{a} + \frac{1}{2}a\left(\frac{v - v_0}{a}\right)^2
 $$
 
 $$
-X - x_0 = \frac\{v_0 v - v_0^2\}\{a\} + \frac\{v^2 - 2v_0 v + v_0^2\}\{2a\}
+X - x_0 = \frac{v_0 v - v_0^2}{a} + \frac{v^2 - 2v_0 v + v_0^2}{2a}
 $$
 
 $$
@@ -33331,7 +33333,7 @@ This equation is useful because it relates velocity and displacement without req
 A car accelerates uniformly from rest at $3.0 \mathrm{ m/s^2}$ for 5.0 s. Find the distance traveled.
 
 $$
-X = 0 + 0 \cdot 5.0 + \frac\{1\}\{2\}(3.0)(5.0)^2 = \frac\{1\}\{2\}(3.0)(25) = 37.5 \mathrm\{ m
+X = 0 + 0 \cdot 5.0 + \frac{1}{2}(3.0)(5.0)^2 = \frac{1}{2}(3.0)(25) = 37.5 \mathrm{ m
 $$
 
 ### When to Use Each Equation
@@ -33370,7 +33372,7 @@ V = v_0 - gt
 $$
 
 $$
-Y = y_0 + v_0 t - \frac\{1\}\{2\}gt^2
+Y = y_0 + v_0 t - \frac{1}{2}gt^2
 $$
 
 $$
@@ -33393,13 +33395,13 @@ Height and the total time in the air.
 **Maximum height:** At the peak, $v = 0$.
 
 $$
-V^2 = v_0^2 - 2g(y - y_0) \implies 0 = (20)^2 - 2(9.8)y \implies y = \frac\{400\}\{19.6\} \approx 20.4 \mathrm\{ m
+V^2 = v_0^2 - 2g(y - y_0) \implies 0 = (20)^2 - 2(9.8)y \implies y = \frac{400}{19.6} \approx 20.4 \mathrm{ m
 $$
 
 **Time in air:** The ball returns to $y = 0$:
 
 $$
-0 = 20t - \frac\{1\}\{2\}(9.8)t^2 \implies t(20 - 4.9t) = 0 \implies t = \frac\{20\}\{4.9\} \approx 4.08 \mathrm\{ s
+0 = 20t - \frac{1}{2}(9.8)t^2 \implies t(20 - 4.9t) = 0 \implies t = \frac{20}{4.9} \approx 4.08 \mathrm{ s
 $$
 
 ## Two-Dimensional Kinematics (Projectile Motion) (CED Unit 1)
@@ -33417,7 +33419,7 @@ Kinematic equations.
 ### Horizontal Motion (constant velocity, no acceleration)
 
 $$
-X(t) = x_0 + v_\{0x\} t = x_0 + (v_0 \cos\theta) t
+X(t) = x_0 + v_{0x} t = x_0 + (v_0 \cos\theta) t
 $$
 
 $$
@@ -33427,7 +33429,7 @@ $$
 ### Vertical Motion (free fall)
 
 $$
-Y(t) = y_0 + v_\{0y\} t - \frac\{1\}\{2\}gt^2 = y_0 + (v_0 \sin\theta) t - \frac\{1\}\{2\}gt^2
+Y(t) = y_0 + v_{0y} t - \frac{1}{2}gt^2 = y_0 + (v_0 \sin\theta) t - \frac{1}{2}gt^2
 $$
 
 $$
@@ -33447,13 +33449,13 @@ $$
 The projectile lands when $y = 0$:
 
 $$
-0 = (v_0 \sin\theta) T - \frac\{1\}\{2\}gT^2 \implies T = \frac\{2v_0 \sin\theta\}\{g\}
+0 = (v_0 \sin\theta) T - \frac{1}{2}gT^2 \implies T = \frac{2v_0 \sin\theta}{g}
 $$
 
 The horizontal distance at time $T$:
 
 $$
-R = (v_0 \cos\theta) T = (v_0 \cos\theta) \cdot \frac\{2v_0 \sin\theta\}\{g\} = \frac\{v_0^2 \cdot 2\sin\theta \cos\theta\}\{g\} = \frac\{v_0^2 \sin 2\theta\}\{g\}
+R = (v_0 \cos\theta) T = (v_0 \cos\theta) \cdot \frac{2v_0 \sin\theta}{g} = \frac{v_0^2 \cdot 2\sin\theta \cos\theta}{g} = \frac{v_0^2 \sin 2\theta}{g}
 $$
 
 Using the double-angle identity $\sin 2\theta = 2\sin\theta \cos\theta$.
@@ -33471,11 +33473,11 @@ Launch goes higher and stays in the air longer.
 Eliminating $t$ from the horizontal and vertical equations:
 
 $$
-T = \frac\{x\}\{v_0 \cos\theta\}
+T = \frac{x}{v_0 \cos\theta}
 $$
 
 $$
-Y = x\tan\theta - \frac\{gx^2\}\{2v_0^2\cos^2\theta\}
+Y = x\tan\theta - \frac{gx^2}{2v_0^2\cos^2\theta}
 $$
 
 This is a quadratic in $x$ So the trajectory is a parabola. The negative coefficient of $x^2$
@@ -33491,13 +33493,13 @@ $\cos 37^\circ \approx 0.8$, $\sin 37^\circ \approx 0.6$.
 **Range:**
 
 $$
-R = \frac\{(50)^2 \sin 74^\circ\}\{9.8\} = \frac\{2500 \times 0.9613\}\{9.8\} \approx 245.2 \mathrm\{ m
+R = \frac{(50)^2 \sin 74^\circ}{9.8} = \frac{2500 \times 0.9613}{9.8} \approx 245.2 \mathrm{ m
 $$
 
 **Maximum height:**
 
 $$
-H = \frac\{(50 \times 0.6)^2\}\{2 \times 9.8\} = \frac\{900\}\{19.6\} \approx 45.9 \mathrm\{ m
+H = \frac{(50 \times 0.6)^2}{2 \times 9.8} = \frac{900}{19.6} \approx 45.9 \mathrm{ m
 $$
 
 ### Projectile from a Height
@@ -33542,11 +33544,11 @@ An object moving in a circle of radius $r$ at constant speed $v$ has:
 ### Angular Quantities
 
 $$
-\omega = \frac\{d\theta\}\{dt\} = \frac\{v\}\{r\}
+\omega = \frac{d\theta}{dt} = \frac{v}{r}
 $$
 
 $$
-A_c = \omega^2 r = \frac\{v^2\}\{r\}
+A_c = \omega^2 r = \frac{v^2}{r}
 $$
 
 ### Derivation of Centripetal Acceleration
@@ -33558,19 +33560,19 @@ Magnitude $v$.
 The change in velocity $\Delta\vec{v}$ is perpendicular to $\vec{v}$ and has magnitude:
 
 $$
-|\Delta\vec\{v\}| = v \cdot \Delta\theta
+|\Delta\vec{v}| = v \cdot \Delta\theta
 $$
 
 Since $\Delta\theta = \frac{v \Delta t}{r}$:
 
 $$
-|\Delta\vec\{v\}| = v \cdot \frac\{v \Delta t\}\{r\} = \frac\{v^2 \Delta t\}\{r\}
+|\Delta\vec{v}| = v \cdot \frac{v \Delta t}{r} = \frac{v^2 \Delta t}{r}
 $$
 
 The centripetal acceleration is:
 
 $$
-A_c = \lim_\{\Delta t \to 0\} \frac\{|\Delta\vec\{v\}|\}\{\Delta t\} = \frac\{v^2\}\{r\}
+A_c = \lim_{\Delta t \to 0} \frac{|\Delta\vec{v}|}{\Delta t} = \frac{v^2}{r}
 $$
 
 ### Why Centripetal Acceleration Does Not Change Speed
@@ -33586,7 +33588,7 @@ toward the center, never along the velocity.
 A car rounds a curve of radius 50 m at $15 \mathrm{ m/s}$. What is its centripetal acceleration?
 
 $$
-A_c = \frac\{v^2\}\{r\} = \frac\{(15)^2\}\{50\} = \frac\{225\}\{50\} = 4.5 \mathrm\{ m/s^2
+A_c = \frac{v^2}{r} = \frac{(15)^2}{50} = \frac{225}{50} = 4.5 \mathrm{ m/s^2
 $$
 
 ## Non-Uniform Acceleration (AP Physics C)
@@ -33625,7 +33627,7 @@ $$
 **Acceleration:**
 
 $$
-A(t) = \frac\{dv\}\{dt\} = 6t - 6 \implies a(2) = 6(2) - 6 = 6 \mathrm\{ m/s^2
+A(t) = \frac{dv}{dt} = 6t - 6 \implies a(2) = 6(2) - 6 = 6 \mathrm{ m/s^2
 $$
 
 ### Worked Example: Reversing the Problem
@@ -33647,7 +33649,7 @@ In one dimension with two reference frames $S$ and $S'$ Where $S'$ moves with ve
 Relative to $S$:
 
 $$
-\vec\{v\}_\{P/S\} = \vec\{v\}_\{P/S'\} + \vec\{v\}_\{S'/S\}
+\vec{v}_{P/S} = \vec{v}_{P/S'} + \vec{v}_{S'/S}
 $$
 
 This is the **Galilean velocity addition** formula.
@@ -33657,11 +33659,11 @@ This is the **Galilean velocity addition** formula.
 In two dimensions, the velocity addition is done component by component:
 
 $$
-V_\{P/x\} = v_\{P/S'\}\cos\alpha + v_\{S'/S\}\cos\beta
+V_{P/x} = v_{P/S'}\cos\alpha + v_{S'/S}\cos\beta
 $$
 
 $$
-V_\{P/y\} = v_\{P/S'\}\sin\alpha + v_\{S'/S\}\sin\beta
+V_{P/y} = v_{P/S'}\sin\alpha + v_{S'/S}\sin\beta
 $$
 
 Where $\alpha$ is the angle of the particle's velocity in frame $S'$ and $\beta$ is the angle of
@@ -33690,7 +33692,7 @@ its velocity relative to the water cancels the river current. If the boat has sp
 River flows at $v_r$:
 
 $$
-\sin\theta = \frac\{v_r\}\{v_b\}
+\sin\theta = \frac{v_r}{v_b}
 $$
 
 Where $\theta$ is the angle upstream from the perpendicular. This requires $v_b \gt v_r$; otherwise,
@@ -35029,7 +35031,7 @@ The linear momentum of an object is:
 <PhetSimulation client:only="solid-js" simulationId="collision-lab" title="Collision Lab" />
 
 $$
-\vec\{p\} = m\vec\{v\}
+\vec{p} = m\vec{v}
 $$
 
 Momentum is a vector quantity with SI units of $\mathrm{kg \cdot \mathrm{m/s}}$.
@@ -35037,7 +35039,7 @@ Momentum is a vector quantity with SI units of $\mathrm{kg \cdot \mathrm{m/s}}$.
 ### Newton's Second Law in Terms of Momentum
 
 $$
-\vec\{F\}_\{\mathrm\{net\} = \frac\{d\vec\{p\}\}\{dt\}
+\vec{F}_{\mathrm{net} = \frac{d\vec{p}}{dt}
 $$
 
 When mass is constant: $\vec{F}_{\mathrm{net}} = m\vec{a}$.
@@ -35055,19 +35057,19 @@ Mechanics.
 Impulse is the change in momentum:
 
 $$
-\vec\{J\} = \vec\{F\}_\{\mathrm\{net\} \Delta t = \Delta\vec\{p\} = m\vec\{v\}_f - m\vec\{v\}_i
+\vec{J} = \vec{F}_{\mathrm{net} \Delta t = \Delta\vec{p} = m\vec{v}_f - m\vec{v}_i
 $$
 
 For a variable force:
 
 $$
-\vec\{J\} = \int_\{t_i\}^\{t_f\} \vec\{F\}(t)\, dt
+\vec{J} = \int_{t_i}^{t_f} \vec{F}(t)\, dt
 $$
 
 ### Impulse-Momentum Theorem
 
 $$
-\vec\{J\} = \Delta\vec\{p\}
+\vec{J} = \Delta\vec{p}
 $$
 
 The impulse delivered to an object equals its change in momentum.
@@ -35083,7 +35085,7 @@ Counting squares.
 The average force during an interaction of duration $\Delta t$ is:
 
 $$
-F_\{\mathrm\{avg\} = \frac\{J\}\{\Delta t\} = \frac\{\Delta p\}\{\Delta t\}
+F_{\mathrm{avg} = \frac{J}{\Delta t} = \frac{\Delta p}{\Delta t}
 $$
 
 This is the constant force that would produce the same impulse over the same time interval.
@@ -35100,7 +35102,7 @@ J = \Delta p = m(v_f - v_i) = 0.15(-50 - 40) = 0.15(-90) = -13.5 \mathrm\{ kg \c
 $$
 
 $$
-F_\{\mathrm\{avg\} = \frac\{J\}\{\Delta t\} = \frac\{-13.5\}\{0.002\} = -6750 \mathrm\{ N
+F_{\mathrm{avg} = \frac{J}{\Delta t} = \frac{-13.5}{0.002} = -6750 \mathrm{ N
 $$
 
 The magnitude is $6750 \mathrm{ N}$ Directed opposite to the initial pitch.
@@ -35117,7 +35119,7 @@ reducing the peak force on the body.
 If the net external force on a system is zero, the total momentum of the system is conserved:
 
 $$
-\sum \vec\{p\}_\{\mathrm\{initial\} = \sum \vec\{p\}_\{\mathrm\{final\}
+\sum \vec{p}_{\mathrm{initial} = \sum \vec{p}_{\mathrm{final}
 $$
 
 ### Proof from Newton's Second and Third Laws
@@ -35125,7 +35127,7 @@ $$
 For a system of $n$ particles, Newton's second law gives:
 
 $$
-\frac\{d\vec\{P\}_\{\mathrm\{total\}\}\{dt\} = \sum_\{i=1\}^\{n\} \vec\{F\}_i = \sum \vec\{F\}_\{\mathrm\{ext\} + \sum \vec\{F\}_\{\mathrm\{int\}
+\frac{d\vec{P}_{\mathrm{total}}{dt} = \sum_{i=1}^{n} \vec{F}_i = \sum \vec{F}_{\mathrm{ext} + \sum \vec{F}_{\mathrm{int}
 $$
 
 By Newton's third law, all internal forces cancel in pairs: $\sum \vec{F}_{\mathrm{int}} = 0$.
@@ -35169,7 +35171,7 @@ is approximately conserved during the collision even though the system is not Tr
 The coefficient of restitution $e$ measures the elasticity of a collision:
 
 $$
-E = \frac\{v_\{2f\} - v_\{1f\}\}\{v_\{1i\} - v_\{2i\}\} = \frac\{\mathrm\{relative speed of separation\}\{\mathrm\{relative speed of approach\}
+E = \frac{v_{2f} - v_{1f}}{v_{1i} - v_{2i}} = \frac{\mathrm{relative speed of separation}{\mathrm{relative speed of approach}
 $$
 
 - $e = 1$: perfectly elastic
@@ -35181,7 +35183,7 @@ $$
 Objects stick together after the collision.
 
 $$
-M_1 v_\{1i\} + m_2 v_\{2i\} = (m_1 + m_2) v_f
+M_1 v_{1i} + m_2 v_{2i} = (m_1 + m_2) v_f
 $$
 </Aside>
 
@@ -35201,7 +35203,7 @@ $$
 $$
 
 $$
-V_f = \frac\{-7500\}\{4000\} = -1.875 \mathrm\{ m/s
+V_f = \frac{-7500}{4000} = -1.875 \mathrm{ m/s
 $$
 
 The combined wreckage moves west at $1.875 \mathrm{ m/s}$.
@@ -35211,11 +35213,11 @@ The combined wreckage moves west at $1.875 \mathrm{ m/s}$.
 Both momentum and kinetic energy are conserved:
 
 $$
-M_1 v_\{1i\} + m_2 v_\{2i\} = m_1 v_\{1f\} + m_2 v_\{2f\}
+M_1 v_{1i} + m_2 v_{2i} = m_1 v_{1f} + m_2 v_{2f}
 $$
 
 $$
-\frac\{1\}\{2\}m_1 v_\{1i\}^2 + \frac\{1\}\{2\}m_2 v_\{2i\}^2 = \frac\{1\}\{2\}m_1 v_\{1f\}^2 + \frac\{1\}\{2\}m_2 v_\{2f\}^2
+\frac{1}{2}m_1 v_{1i}^2 + \frac{1}{2}m_2 v_{2i}^2 = \frac{1}{2}m_1 v_{1f}^2 + \frac{1}{2}m_2 v_{2f}^2
 $$
 
 ### Elastic Collision Formulas
@@ -35223,11 +35225,11 @@ $$
 When $m_2$ is initially at rest ($v_{2i} = 0$):
 
 $$
-V_\{1f\} = \frac\{m_1 - m_2\}\{m_1 + m_2\} v_\{1i\}
+V_{1f} = \frac{m_1 - m_2}{m_1 + m_2} v_{1i}
 $$
 
 $$
-V_\{2f\} = \frac\{2m_1\}\{m_1 + m_2\} v_\{1i\}
+V_{2f} = \frac{2m_1}{m_1 + m_2} v_{1i}
 $$
 
 ### Derivation of the Elastic Collision Formulas
@@ -35239,7 +35241,7 @@ From momentum: $m_1 v_{1i} = m_1 v_{1f} + m_2 v_{2f}$ So $v_{2f} = \frac{m_1}{m_
 Substitute into the KE equation and simplify:
 
 $$
-V_\{1f\} = \frac\{m_1 - m_2\}\{m_1 + m_2\} v_\{1i\}, \qquad v_\{2f\} = \frac\{2m_1\}\{m_1 + m_2\} v_\{1i\}
+V_{1f} = \frac{m_1 - m_2}{m_1 + m_2} v_{1i}, \qquad v_{2f} = \frac{2m_1}{m_1 + m_2} v_{1i}
 $$
 
 ### Special Cases of Elastic Collisions
@@ -35255,11 +35257,11 @@ A $2.0 \mathrm{ kg}$ ball moving at $5.0 \mathrm{ m/s}$ collides elastically wit
 $3.0 \mathrm{ kg}$ ball. Find the velocities after the collision.
 
 $$
-V_\{1f\} = \frac\{2.0 - 3.0\}\{2.0 + 3.0\}(5.0) = \frac\{-1\}\{5\}(5.0) = -1.0 \mathrm\{ m/s
+V_{1f} = \frac{2.0 - 3.0}{2.0 + 3.0}(5.0) = \frac{-1}{5}(5.0) = -1.0 \mathrm{ m/s
 $$
 
 $$
-V_\{2f\} = \frac\{2(2.0)\}\{2.0 + 3.0\}(5.0) = \frac\{4\}\{5\}(5.0) = 4.0 \mathrm\{ m/s
+V_{2f} = \frac{2(2.0)}{2.0 + 3.0}(5.0) = \frac{4}{5}(5.0) = 4.0 \mathrm{ m/s
 $$
 
 **Verification -- Momentum:** $(2.0)(5.0) + 0 = (2.0)(-1.0) + (3.0)(4.0) = -2.0 + 12.0 = 10.0$.
@@ -35272,17 +35274,17 @@ $\frac{1}{2}(2.0)(1) + \frac{1}{2}(3.0)(16) = 1 + 24 = 25$ J. Conserved.
 For 2D collisions, apply conservation of momentum separately in the $x$ and $y$ directions:
 
 $$
-M_1 v_\{1ix\} + m_2 v_\{2ix\} = m_1 v_\{1fx\} + m_2 v_\{2fx\}
+M_1 v_{1ix} + m_2 v_{2ix} = m_1 v_{1fx} + m_2 v_{2fx}
 $$
 
 $$
-M_1 v_\{1iy\} + m_2 v_\{2iy\} = m_1 v_\{1fy\} + m_2 v_\{2fy\}
+M_1 v_{1iy} + m_2 v_{2iy} = m_1 v_{1fy} + m_2 v_{2fy}
 $$
 
 For elastic 2D collisions, kinetic energy is also conserved:
 
 $$
-\frac\{1\}\{2\}m_1 v_\{1i\}^2 + \frac\{1\}\{2\}m_2 v_\{2i\}^2 = \frac\{1\}\{2\}m_1 v_\{1f\}^2 + \frac\{1\}\{2\}m_2 v_\{2f\}^2
+\frac{1}{2}m_1 v_{1i}^2 + \frac{1}{2}m_2 v_{2i}^2 = \frac{1}{2}m_1 v_{1f}^2 + \frac{1}{2}m_2 v_{2f}^2
 $$
 
 ### Why 2D Elastic Collisions of Equal Masses Produce 90-Degree Scattering
@@ -35305,19 +35307,19 @@ $\cos\theta\cos\phi = \sin\theta\sin\phi \implies \cos(\theta + \phi) = 0 \impli
 The center of mass of a system of particles is:
 
 $$
-\vec\{r\}_\{\mathrm\{cm\} = \frac\{\sum m_i \vec\{r\}_i\}\{\sum m_i\} = \frac\{\sum m_i \vec\{r\}_i\}\{M\}
+\vec{r}_{\mathrm{cm} = \frac{\sum m_i \vec{r}_i}{\sum m_i} = \frac{\sum m_i \vec{r}_i}{M}
 $$
 
 For a continuous object:
 
 $$
-\vec\{r\}_\{\mathrm\{cm\} = \frac\{1\}\{M\}\int \vec\{r\}\, dm
+\vec{r}_{\mathrm{cm} = \frac{1}{M}\int \vec{r}\, dm
 $$
 
 ### Motion of the Center of Mass
 
 $$
-M\vec\{a\}_\{\mathrm\{cm\} = \sum \vec\{F\}_\{\mathrm\{ext\}
+M\vec{a}_{\mathrm{cm} = \sum \vec{F}_{\mathrm{ext}
 $$
 
 The center of mass of a system moves as if all external forces were applied to a single particle of
@@ -35329,7 +35331,7 @@ In any collision, the velocity of the center of mass does not change (since ther
 Forces during the brief collision):
 
 $$
-\vec\{v\}_\{\mathrm\{cm\} = \frac\{m_1 \vec\{v\}_1 + m_2 \vec\{v\}_2\}\{m_1 + m_2\} = \mathrm\{constant
+\vec{v}_{\mathrm{cm} = \frac{m_1 \vec{v}_1 + m_2 \vec{v}_2}{m_1 + m_2} = \mathrm{constant
 $$
 
 ### Center of Mass Frame
@@ -35344,13 +35346,13 @@ A rocket expels mass at a rate $\frac{dm}{dt} = -\alpha$ (where $\alpha \gt 0$) 
 Velocity $v_e$ relative to the rocket. By conservation of momentum:
 
 $$
-M\frac\{dv\}\{dt\} = -v_e \frac\{dm\}\{dt\} = \alpha v_e
+M\frac{dv}{dt} = -v_e \frac{dm}{dt} = \alpha v_e
 $$
 
 This is the **Tsiolkovsky rocket equation**. Integrating gives:
 
 $$
-\Delta v = v_e \ln\frac\{m_0\}\{m_f\}
+\Delta v = v_e \ln\frac{m_0}{m_f}
 $$
 
 Where $m_0$ is the initial mass and $m_f$ is the final mass.
@@ -36021,7 +36023,7 @@ one-sixth the weight.
 The net external force on an object equals the product of its mass and acceleration:
 
 $$
-\vec\{F\}_\{\mathrm\{net\} = m\vec\{a\}
+\vec{F}_{\mathrm{net} = m\vec{a}
 $$
 
 In component form:
@@ -36038,7 +36040,7 @@ $$
 ### Weight vs Mass
 
 $$
-\vec\{W\} = m\vec\{g\}
+\vec{W} = m\vec{g}
 $$
 
 - **Weight** is a force (measured in N) that depends on the local gravitational field.
@@ -36060,7 +36062,7 @@ does: given the forces, we can predict the motion, and given the motion, we can 
 For every action, there is an equal and opposite reaction:
 
 $$
-\vec\{F\}_\{A \mathrm\{ on  B\} = -\vec\{F\}_\{B \mathrm\{ on  A\}
+\vec{F}_{A \mathrm{ on  B} = -\vec{F}_{B \mathrm{ on  A}
 $$
 
 ### Key Points About Action-Reaction Pairs
@@ -36196,7 +36198,7 @@ Since $mg\sin\theta = 24.5 \mathrm{ N \gt f_{s,\max}} = 17.0 \mathrm{ N}$ The bl
 **Acceleration down the incline:**
 
 $$
-A = \frac\{mg\sin\theta - f_k\}\{m\} = \frac\{24.5 - 12.7\}\{5.0\} = \frac\{11.8\}\{5.0\} = 2.36 \mathrm\{ m/s^2
+A = \frac{mg\sin\theta - f_k}{m} = \frac{24.5 - 12.7}{5.0} = \frac{11.8}{5.0} = 2.36 \mathrm{ m/s^2
 $$
 
 ## Applications of Newton's Laws
@@ -36213,11 +36215,11 @@ For mass $m_2$ (taking up as positive): $m_2 g - T = m_2 a$
 Adding: $(m_2 - m_1)g = (m_1 + m_2)a$
 
 $$
-A = \frac\{(m_2 - m_1)g\}\{m_1 + m_2\}
+A = \frac{(m_2 - m_1)g}{m_1 + m_2}
 $$
 
 $$
-T = \frac\{2m_1 m_2 g\}\{m_1 + m_2\}
+T = \frac{2m_1 m_2 g}{m_1 + m_2}
 $$
 
 ### Derivation of Tension in the Atwood Machine
@@ -36231,7 +36233,7 @@ $$
 Substituting the expression for $a$:
 
 $$
-T = m_1\left(g + \frac\{(m_2 - m_1)g\}\{m_1 + m_2\}\right) = m_1 g \cdot \frac\{m_1 + m_2 + m_2 - m_1\}\{m_1 + m_2\} = \frac\{2m_1 m_2 g\}\{m_1 + m_2\}
+T = m_1\left(g + \frac{(m_2 - m_1)g}{m_1 + m_2}\right) = m_1 g \cdot \frac{m_1 + m_2 + m_2 - m_1}{m_1 + m_2} = \frac{2m_1 m_2 g}{m_1 + m_2}
 $$
 
 Note that $T$ is always between $m_1 g$ and $m_2 g$: it must be greater than $m_1 g$ to accelerate
@@ -36243,11 +36245,11 @@ An Atwood machine has $m_1 = 3.0 \mathrm{ kg}$ and $m_2 = 5.0 \mathrm{ kg}$. Fin
 Tension.
 
 $$
-A = \frac\{(5.0 - 3.0)(9.8)\}\{3.0 + 5.0\} = \frac\{2.0 \times 9.8\}\{8.0\} = 2.45 \mathrm\{ m/s^2
+A = \frac{(5.0 - 3.0)(9.8)}{3.0 + 5.0} = \frac{2.0 \times 9.8}{8.0} = 2.45 \mathrm{ m/s^2
 $$
 
 $$
-T = \frac\{2(3.0)(5.0)(9.8)\}\{3.0 + 5.0\} = \frac\{294\}\{8.0\} = 36.75 \mathrm\{ N
+T = \frac{2(3.0)(5.0)(9.8)}{3.0 + 5.0} = \frac{294}{8.0} = 36.75 \mathrm{ N
 $$
 
 ### Connected Bodies (Systems)
@@ -36275,7 +36277,7 @@ A person of mass $m$ stands on a scale in an elevator. The scale reads the norma
 For an object moving in a circle, the net force toward the center provides the centripetal force:
 
 $$
-\sum F_\{\mathrm\{radial\} = \frac\{mv^2\}\{r\}
+\sum F_{\mathrm{radial} = \frac{mv^2}{r}
 $$
 
 ### Banked Curves
@@ -36284,7 +36286,7 @@ On a banked curve of angle $\theta$ and radius $r$ The ideal speed (at which no 
 is:
 
 $$
-V_\{\mathrm\{ideal\} = \sqrt\{rg\tan\theta\}
+V_{\mathrm{ideal} = \sqrt{rg\tan\theta}
 $$
 
 At this speed, the horizontal component of the normal force provides exactly the required
@@ -36297,18 +36299,18 @@ A $1200 \mathrm{ kg}$ car rounds a flat curve of radius 80 m at $15 \mathrm{ m/s
 Coefficient of static friction is required?
 
 $$
-F_s = \frac\{mv^2\}\{r\} = \mu_s N = \mu_s mg
+F_s = \frac{mv^2}{r} = \mu_s N = \mu_s mg
 $$
 
 $$
-\mu_s = \frac\{v^2\}\{rg\} = \frac\{(15)^2\}\{80 \times 9.8\} = \frac\{225\}\{784\} \approx 0.287
+\mu_s = \frac{v^2}{rg} = \frac{(15)^2}{80 \times 9.8} = \frac{225}{784} \approx 0.287
 $$
 </Aside>
 
 ## Newton's Law of Universal Gravitation (CED Unit 3)
 
 $$
-F = \frac\{Gm_1 m_2\}\{r^2\}
+F = \frac{Gm_1 m_2}{r^2}
 $$
 
 Where $G = 6.674 \times 10^{-11} \mathrm{ N \cdot \mathrm{m^2/\mathrm{kg^2}}}$.
@@ -36318,13 +36320,13 @@ Where $G = 6.674 \times 10^{-11} \mathrm{ N \cdot \mathrm{m^2/\mathrm{kg^2}}}$.
 The gravitational field strength at a distance $r$ from mass $M$ is:
 
 $$
-G = \frac\{GM\}\{r^2\}
+G = \frac{GM}{r^2}
 $$
 
 ### Gravitational Potential Energy
 
 $$
-U = -\frac\{GMm\}\{r\}
+U = -\frac{GMm}{r}
 $$
 
 The negative sign indicates that work must be done against gravity to move masses apart. The
@@ -36335,11 +36337,11 @@ Reference point ($U = 0$) is at infinity.
 For a circular orbit of radius $r$ around mass $M$:
 
 $$
-\frac\{GMm\}\{r^2\} = \frac\{mv^2\}\{r\} \implies v = \sqrt\{\frac\{GM\}\{r\}\}
+\frac{GMm}{r^2} = \frac{mv^2}{r} \implies v = \sqrt{\frac{GM}{r}}
 $$
 
 $$
-T = \frac\{2\pi r\}\{v\} = 2\pi\sqrt\{\frac\{r^3\}\{GM\}\}
+T = \frac{2\pi r}{v} = 2\pi\sqrt{\frac{r^3}{GM}}
 $$
 
 These are Kepler's Third Law: $T^2 \propto r^3$.
@@ -37974,7 +37976,7 @@ Work is the energy transferred to or from an object by a force acting through a 
 For a constant force $\vec{F}$ acting through displacement $\vec{d}$:
 
 $$
-W = \vec\{F\} \cdot \vec\{d\} = Fd\cos\theta
+W = \vec{F} \cdot \vec{d} = Fd\cos\theta
 $$
 
 Where $\theta$ is the angle between the force and the displacement.
@@ -38035,7 +38037,7 @@ The kinetic energy of an object of mass $m$ moving with speed $v$ is:
 <PhetSimulation client:only="solid-js" simulationId="energy-skate-park-basics" title="Energy Skate Park: Basics" />
 
 $$
-K = \frac\{1\}\{2\}mv^2
+K = \frac{1}{2}mv^2
 $$
 
 ### Work-Energy Theorem
@@ -38043,19 +38045,19 @@ $$
 The net work done on an object equals its change in kinetic energy:
 
 $$
-W_\{\mathrm\{net\} = \Delta K = K_f - K_i = \frac\{1\}\{2\}mv_f^2 - \frac\{1\}\{2\}mv_i^2
+W_{\mathrm{net} = \Delta K = K_f - K_i = \frac{1}{2}mv_f^2 - \frac{1}{2}mv_i^2
 $$
 
 ### Proof of the Work-Energy Theorem (AP Physics C)
 
 $$
-W_\{\mathrm\{net\} = \int_\{x_i\}^\{x_f\} F_\{\mathrm\{net\}\, dx = \int_\{x_i\}^\{x_f\} ma\, dx = m\int_\{x_i\}^\{x_f\} \frac\{dv\}\{dt\}\, dx
+W_{\mathrm{net} = \int_{x_i}^{x_f} F_{\mathrm{net}\, dx = \int_{x_i}^{x_f} ma\, dx = m\int_{x_i}^{x_f} \frac{dv}{dt}\, dx
 $$
 
 Using the chain rule $\frac{dv}{dt} = \frac{dv}{dx}\frac{dx}{dt} = v\frac{dv}{dx}$:
 
 $$
-W_\{\mathrm\{net\} = m\int_\{v_i\}^\{v_f\} v\, dv = m\left[\frac\{v^2\}\{2\}\right]_\{v_i\}^\{v_f\} = \frac\{1\}\{2\}mv_f^2 - \frac\{1\}\{2\}mv_i^2
+W_{\mathrm{net} = m\int_{v_i}^{v_f} v\, dv = m\left[\frac{v^2}{2}\right]_{v_i}^{v_f} = \frac{1}{2}mv_f^2 - \frac{1}{2}mv_i^2
 $$
 
 $\blacksquare$
@@ -38074,11 +38076,11 @@ A $2.0 \mathrm{ kg}$ block initially at rest is pushed by a $12 \mathrm{ N}$ hor
 frictionless surface for $5.0 \mathrm{ m}$. Find its final speed.
 
 $$
-W_\{\mathrm\{net\} = 12 \times 5.0 = 60 \mathrm\{ J
+W_{\mathrm{net} = 12 \times 5.0 = 60 \mathrm{ J
 $$
 
 $$
-\Delta K = \frac\{1\}\{2\}mv_f^2 - 0 = 60 \implies v_f = \sqrt\{\frac\{120\}\{2.0\}\} = \sqrt\{60\} \approx 7.75 \mathrm\{ m/s
+\Delta K = \frac{1}{2}mv_f^2 - 0 = 60 \implies v_f = \sqrt{\frac{120}{2.0}} = \sqrt{60} \approx 7.75 \mathrm{ m/s
 $$
 
 ## Potential Energy (CED Unit 4)
@@ -38096,7 +38098,7 @@ Where $h$ is the height above an arbitrary reference level.
 ### Elastic (Spring) Potential Energy
 
 $$
-U_s = \frac\{1\}\{2\}kx^2
+U_s = \frac{1}{2}kx^2
 $$
 
 Where $k$ is the spring constant and $x$ is the displacement from equilibrium.
@@ -38104,7 +38106,7 @@ Where $k$ is the spring constant and $x$ is the displacement from equilibrium.
 ### Gravitational Potential Energy (General)
 
 $$
-U = -\frac\{GMm\}\{r\}
+U = -\frac{GMm}{r}
 $$
 
 ### Why Gravitational PE Is Negative
@@ -38126,7 +38128,7 @@ Negative total energy; an unbound trajectory has positive total energy. The boun
 A force $\vec{F}$ is conservative if and only if:
 
 $$
-\oint \vec\{F\} \cdot d\vec\{r\} = 0
+\oint \vec{F} \cdot d\vec{r} = 0
 $$
 
 For every closed path. Equivalently, the curl of $\vec{F}$ is zero: $\nabla \times \vec{F} = 0$. For
@@ -38142,7 +38144,7 @@ Energy cannot be created or destroyed, only transformed from one form to another
 ### Mechanical Energy
 
 $$
-E = K + U = \frac\{1\}\{2\}mv^2 + U
+E = K + U = \frac{1}{2}mv^2 + U
 $$
 
 When only conservative forces do work:
@@ -38154,7 +38156,7 @@ $$
 ### Work-Energy Principle (with Non-Conservative Forces)
 
 $$
-W_\{\mathrm\{nc\} = \Delta K + \Delta U = E_f - E_i
+W_{\mathrm{nc} = \Delta K + \Delta U = E_f - E_i
 $$
 
 Where $W_{\mathrm{nc}}$ is the work done by non-conservative forces (like friction).
@@ -38168,15 +38170,15 @@ the loop (neglecting friction).
 Using conservation of energy from the start to the top of the loop (height $= 2R = 12 \mathrm{ m}$):
 
 $$
-Mgh_i = \frac\{1\}\{2\}mv_f^2 + mgh_f
+Mgh_i = \frac{1}{2}mv_f^2 + mgh_f
 $$
 
 $$
-(9.8)(20) = \frac\{1\}\{2\}v_f^2 + (9.8)(12)
+(9.8)(20) = \frac{1}{2}v_f^2 + (9.8)(12)
 $$
 
 $$
-196 = \frac\{1\}\{2\}v_f^2 + 117.6 \implies \frac\{1\}\{2\}v_f^2 = 78.4 \implies v_f = \sqrt\{156.8\} \approx 12.5 \mathrm\{ m/s
+196 = \frac{1}{2}v_f^2 + 117.6 \implies \frac{1}{2}v_f^2 = 78.4 \implies v_f = \sqrt{156.8} \approx 12.5 \mathrm{ m/s
 $$
 </Aside>
 
@@ -38203,7 +38205,7 @@ $1.5v_f^2 = 48.05 \implies v_f = \sqrt{32.03} \approx 5.66 \mathrm{ m/s}$
 Power is the rate at which work is done:
 
 $$
-P = \frac\{dW\}\{dt\}
+P = \frac{dW}{dt}
 $$
 
 For a constant force: $P = Fv\cos\theta$.
@@ -38239,7 +38241,7 @@ $$
 At constant speed, the driving force equals the component of weight down the slope plus friction:
 
 $$
-P = F_\{\mathrm\{drive\} v = (mg\sin\theta + f)v
+P = F_{\mathrm{drive} v = (mg\sin\theta + f)v
 $$
 
 ## Potential Energy Diagrams and Stability
@@ -38258,19 +38260,19 @@ Consider a one-dimensional conservative force $F(x)$. The work done by this forc
 $x_2$ is:
 
 $$
-W = \int_\{x_1\}^\{x_2\} F(x)\, dx
+W = \int_{x_1}^{x_2} F(x)\, dx
 $$
 
 By definition, the potential energy change is the negative of this work:
 
 $$
-\Delta U = U(x_2) - U(x_1) = -W = -\int_\{x_1\}^\{x_2\} F(x)\, dx
+\Delta U = U(x_2) - U(x_1) = -W = -\int_{x_1}^{x_2} F(x)\, dx
 $$
 
 Differentiating with respect to $x_2$:
 
 $$
-\frac\{dU\}\{dx\} = -F(x)
+\frac{dU}{dx} = -F(x)
 $$
 
 ### Total Energy on a Potential Energy Diagram
@@ -38285,7 +38287,7 @@ The minimum speed needed for an object to escape a gravitational field (reach in
 Speed):
 
 $$
-\frac\{1\}\{2\}mv_e^2 - \frac\{GMm\}\{R\} = 0 \implies v_e = \sqrt\{\frac\{2GM\}\{R\}\}
+\frac{1}{2}mv_e^2 - \frac{GMm}{R} = 0 \implies v_e = \sqrt{\frac{2GM}{R}}
 $$
 
 For Earth: $v_e \approx 11.2 \mathrm{ km/s}$.

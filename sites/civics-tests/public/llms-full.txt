@@ -2274,116 +2274,6 @@ Good luck with your studies!
 - [Bill Of Rights](/bill-of-rights/)
 - [Branches Of Government](/branches-of-government/)
 
----
-
-## Us Citizenship
-URL: https://civics-tests.wyattau.com/us-citizenship/
-
-# Us Citizenship
-
-This section covers us citizenship concepts and provides practice questions for civics tests preparation.
-
-## Key Concepts
-
-Understanding us citizenship is essential for civics tests success. This guide covers the fundamental principles and practical applications.
-
-## Practice Questions
-
-Test your knowledge with these practice questions:
-
-1. What are the main principles of us citizenship?
-2. How do you apply us citizenship in practice?
-3. What are common mistakes to avoid?
-
-## Study Tips
-
-- Review the key concepts thoroughly
-- Practice with sample questions
-- Focus on understanding, not memorisation
-- Use visual aids where available
-
-## Related Topics
-
-## Detailed Content
-
-### Core Concepts
-
-### Worked Examples
-
-### Common Mistakes
-
-- Rushing through foundational material
-- Not practising problems after reading
-- Failing to connect concepts across topics
-
-### Further Reading
-
-## Detailed Explanation
-
-### Core Concepts
-
-### Worked Examples
-
-### Common Mistakes
-
-- Rushing through foundational material
-- Not practising problems after reading
-- Failing to connect concepts across topics
-
-### Further Reading
-
-### Study Tips
-
-1. Start with the basics before moving to advanced topics
-2. Practice problems after reading each section
-3. Connect this material to related topics
-4. Review regularly to reinforce learning
-
-## Advanced Topics
-
-This section covers advanced concepts that build on the foundational material.
-
-### Key Relationships
-
-Understanding how this topic connects to other areas of study helps develop a comprehensive perspective.
-
-### Real-World Applications
-
-These concepts have practical applications in everyday life and professional settings.
-
-### Assessment Preparation
-
-Focus on these areas when preparing for assessments and examinations.
-
-### Additional Resources
-
-- Review related topics in other sections
-- Consult recommended textbooks
-- Practice with sample questions
-
-## Summary
-
-### Key Takeaways
-
-- Understanding core principles is essential
-- Practice and application reinforce learning
-- Connect concepts across related topics
-
-### Next Steps
-
-1. Review the worked examples
-2. Complete the practice problems
-3. Explore related topics in other sections
-
-Good luck with your studies!
-
-## Related in this track
-
-- [About This Site | civics-tests](/about/)
-- [Amendments | Civics Tests](/amendments/)
-- [Bill Of Rights](/bill-of-rights/)
-- [Branches Of Government](/branches-of-government/)
-
 ## Us-Citizenship
 
 ---
@@ -2839,64 +2729,6 @@ The English test has three parts: speaking, reading, and writing. You must demon
 
 ---
 
-## Index
-URL: https://civics-tests.wyattau.com/us-citizenship/
-
-This section covers civic knowledge, governance structures, and responsible citizenship. Understanding these concepts is essential for informed participation in democratic societies.
-
-# Us Citizenship
-
-**Prerequisites:** Review the prerequisite topics before attempting this section.
-
-## Topics
-
-- [Civics Questions](/us-citizenship/civics-questions/)
-- [English Test](/us-citizenship/english-test/)
-
-## Learning Objectives
-
-- Understand the core principles and definitions covered in this section
-- Apply key concepts to solve problems and answer exam-style questions
-- Connect this material to prerequisite topics and related sections
-
-## Study Approach
-
-Work through the Civics Tests sections in order, starting with Practice and Us Citizenship and building toward Practice and Us Citizenship, then check yourself with the practice problems for each topic.
-Use the cross-references to link related concepts across subjects where applicable.
-
-## Key Concepts
-
-This section introduces fundamental concepts that form the foundation for advanced study. Understanding these core ideas is essential before progressing to more complex topics.
-
-## Common Mistakes
-
-- Skipping prerequisite material before attempting this section
-- Not practising problems after reading the theory
-- Failing to connect concepts across different topics
-
-## Further Reading
-
-For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
-
-## Overview
-
-This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
-
-## Key Topics
-
-- Core concepts and definitions
-- Worked examples with step-by-step solutions
-- Practice problems for self-assessment
-- Cross-references to related topics
-
-## Study Tips
-
-Begin with the introductory material before progressing to advanced topics. Use the practice problems to test your understanding and identify areas for further study.
-
-Keep practising and reviewing to master this topic.
-
----
-
 ## Practice Test
 URL: https://civics-tests.wyattau.com/us-citizenship/practice-test/
 
@@ -3042,3 +2874,209 @@ covers all 100 questions organised by category.
 - [US Citizenship English Test | civics-tests](/us-citizenship/english-test/)
 - [US Citizenship Process](/us-citizenship/citizenship-process/)
 - [US Civics Questions | civics-tests](/us-citizenship/civics-questions/)
+
+---
+
+## Study Guide
+URL: https://civics-tests.wyattau.com/us-citizenship/study-guide/
+
+# Us Citizenship
+
+This section covers us citizenship concepts and provides practice questions for civics tests preparation.
+
+## Key Concepts
+
+Understanding us citizenship is essential for civics tests success. This guide covers the fundamental principles and practical applications.
+
+## Practice Questions
+
+Test your knowledge with these practice questions:
+
+1. What are the main principles of us citizenship?
+2. How do you apply us citizenship in practice?
+3. What are common mistakes to avoid?
+
+## Study Tips
+
+- Review the key concepts thoroughly
+- Practice with sample questions
+- Focus on understanding, not memorisation
+- Use visual aids where available
+
+## Related Topics
+
+## Detailed Content
+
+### Core Concepts
+
+### Worked Examples
+
+### Common Mistakes
+
+- Rushing through foundational material
+- Not practising problems after reading
+- Failing to connect concepts across topics
+
+### Further Reading
+
+## Detailed Explanation
+
+### Core Concepts
+
+### Worked Examples
+
+### Common Mistakes
+
+- Rushing through foundational material
+- Not practising problems after reading
+- Failing to connect concepts across topics
+
+### Further Reading
+
+### Study Tips
+
+1. Start with the basics before moving to advanced topics
+2. Practice problems after reading each section
+3. Connect this material to related topics
+4. Review regularly to reinforce learning
+
+## Advanced Topics
+
+This section covers advanced concepts that build on the foundational material.
+
+### Key Relationships
+
+Understanding how this topic connects to other areas of study helps develop a comprehensive perspective.
+
+### Real-World Applications
+
+These concepts have practical applications in everyday life and professional settings.
+
+### Assessment Preparation
+
+Focus on these areas when preparing for assessments and examinations.
+
+### Additional Resources
+
+- Review related topics in other sections
+- Consult recommended textbooks
+- Practice with sample questions
+
+## Summary
+
+### Key Takeaways
+
+- Understanding core principles is essential
+- Practice and application reinforce learning
+- Connect concepts across related topics
+
+### Next Steps
+
+1. Review the worked examples
+2. Complete the practice problems
+3. Explore related topics in other sections
+
+Good luck with your studies!
+
+## What the Civics Test Actually Asks
+
+The 2008 naturalisation civics test draws from a fixed bank of 100
+questions. At the interview the officer asks up to 10 of them orally;
+you need 6 correct to pass. Study the bank in its three official
+categories rather than as one long list.
+
+### The three categories
+
+1. **American Government** (57 questions): the Constitution, the
+   branches of government, checks and balances, and how officials are
+   elected. The highest-yield category -- the early questions usually
+   come from here.
+2. **American History** (30 questions): the colonial period,
+   Independence, the Civil War and its amendments, and
+   twentieth-century movements.
+3. **Integrated Civics** (13 questions): geography, symbols, and
+   holidays -- the smallest bank and the easiest marks.
+
+### Exam-day mechanics
+
+- Answers are oral; there is no writing component on the civics test
+  itself.
+- Some answers have official variations (the number of amendments,
+  justices, or representatives changes with appointments); either
+  current form counts.
+- Check with USCIS which version of the test applies to your
+  application date -- the 2008 bank (10 of 100, 6 to pass) and the
+  2020 bank (20 of 128, 12 to pass) have different rules.
+
+## Related in this track
+
+- [About This Site | civics-tests](/about/)
+- [Amendments | Civics Tests](/amendments/)
+- [Bill Of Rights](/bill-of-rights/)
+- [Branches Of Government](/branches-of-government/)
+
+---
+
+## Us Citizenship -- Civics Tests (Overview)
+URL: https://civics-tests.wyattau.com/us-citizenship/
+
+**Full study guide:** [Us Citizenship](/us-citizenship/study-guide/) -- the complete notes, worked examples, and practice for this topic.
+---
+
+title: "Us Citizenship -- Civics Tests (Overview)"
+description: "This section covers us citizenship concepts, definitions, and applications with worked examples and practice problems."
+date: 2026-01-01T00:00:00Z
+---
+
+This section covers civic knowledge, governance structures, and responsible citizenship. Understanding these concepts is essential for informed participation in democratic societies.
+
+# Us Citizenship
+
+**Prerequisites:** Review the prerequisite topics before attempting this section.
+
+## Topics
+
+- [Civics Questions](/us-citizenship/civics-questions/)
+- [English Test](/us-citizenship/english-test/)
+
+## Learning Objectives
+
+- Understand the core principles and definitions covered in this section
+- Apply key concepts to solve problems and answer exam-style questions
+- Connect this material to prerequisite topics and related sections
+
+## Study Approach
+
+Work through the Civics Tests sections in order, starting with Practice and Us Citizenship and building toward Practice and Us Citizenship, then check yourself with the practice problems for each topic.
+Use the cross-references to link related concepts across subjects where applicable.
+
+## Key Concepts
+
+This section introduces fundamental concepts that form the foundation for advanced study. Understanding these core ideas is essential before progressing to more complex topics.
+
+## Common Mistakes
+
+- Skipping prerequisite material before attempting this section
+- Not practising problems after reading the theory
+- Failing to connect concepts across different topics
+
+## Further Reading
+
+For deeper understanding, consult the recommended textbooks and additional resources linked throughout the topic pages.
+
+## Overview
+
+This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
+
+## Key Topics
+
+- Core concepts and definitions
+- Worked examples with step-by-step solutions
+- Practice problems for self-assessment
+- Cross-references to related topics
+
+## Study Tips
+
+Begin with the introductory material before progressing to advanced topics. Use the practice problems to test your understanding and identify areas for further study.
+
+Keep practising and reviewing to master this topic.

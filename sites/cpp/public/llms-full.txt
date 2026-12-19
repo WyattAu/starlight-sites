@@ -18137,7 +18137,7 @@ Headers using their file content (not preprocessor output). It falls back to pre
 Detects macros that might affect the output (e.g., `#define` in the including file).
 
 $$
-\mathrm\{hash = H(\mathrm\{source, \\{H(\mathrm\{header_1), H(\mathrm\{header_2), \ldots\\}, \mathrm\{flags)
+\mathrm{hash = H(\mathrm{source, {H(\mathrm{header_1), H(\mathrm{header_2), \ldots}, \mathrm{flags)
 $$
 
 Direct mode is significantly faster but can produce false positives (cache hits when the output
@@ -28853,7 +28853,7 @@ Define the propagation function $P(T, S)$ where $T$ is a target and $S$ is a sco
 
 The `INTERFACE_LINK_LIBRARIES` of a target $T$ is the transitive closure of all `PUBLIC` and
 `INTERFACE` edges reachable from $T$. When consumer $C$ links against $T$ with scope `S`CMake Merges
-`T`'s `INTERFACE_LINK_LIBRARIES` into $C$'s link list if $S \in \{PUBLIC, INTERFACE\}$.
+`T`'s `INTERFACE_LINK_LIBRARIES` into $C$'s link list if $S \in {PUBLIC, INTERFACE}$.
 
 $\therefore$ A `PRIVATE` dependency creates a dead end in the propagation graph. Only `PUBLIC` and
 `INTERFACE` edges allow information flow to downstream consumers. $\blacksquare$
@@ -39229,7 +39229,7 @@ and only if all of the following hold:
 ### Formal Statement of the Best Viable Function
 
 Let $V \subseteq C$ be the set of viable functions. A function $f \in V$ is the **best viable
-Function** if and only if for every other $g \in V \setminus \{f\}$:
+Function** if and only if for every other $g \in V \setminus {f}$:
 
 - $\mathrm{ICS_f(i) \preceq \mathrm{ICS_g(i)}}$ for all argument positions $i$ (not worse).
 - $\mathrm{ICS_f(j) \prec \mathrm{ICS_g(j)}}$ for at least one argument position $j$ (strictly
@@ -39741,7 +39741,7 @@ Argument and no worse for any argument, then $f_1$ is selected.
 
 **Proof:**
 
-1. Let $k$ be the number of arguments. For each argument $i \in \{1, \ldots, k\}$ Let
+1. Let $k$ be the number of arguments. For each argument $i \in {1, \ldots, k}$ Let
    $\mathrm{ICS_{f_1}(i)}$ and $\mathrm{ICS_{f_2}(i)}$ be the implicit conversion sequences for $f_1$
    and $f_2$ respectively.
 
@@ -61905,7 +61905,7 @@ Left-to-right evaluation. This is possible for all partitionings only if `op` is
 does not change the result).
 
 ($\Leftarrow$) If `op` is associative and commutative, then any binary tree of `op` applications
-over the multiset $\{init, a_1, \ldots, a_n\}$ produces the same result. Since `reduce` may apply
+over the multiset ${init, a_1, \ldots, a_n}$ produces the same result. Since `reduce` may apply
 `op` in any tree structure and `accumulate` applies it in one specific left-associative tree, and
 both operate on the same multiset, they must produce the same result. QED.
 
@@ -63013,7 +63013,7 @@ int main() {
 `std::ranges::sort` [N4950 §25.7.7] accepts an optional projection parameter. The signature is:
 
 $$
-\mathrm{sort(r, comp} = \\{\\}, proj = \\{\\})
+\mathrm{sort(r, comp} = {}, proj = {})
 $$
 
 Where `comp` compares the **projected** values, and `proj` maps each element to the value used for
@@ -85597,7 +85597,7 @@ the underlying type.
 Given a pointer `T* ptr`. The operation `ptr + N` resolves to:
 
 $$
-\mathrm\{Address_\{new\} = \mathrm\{Address_\{old\} + (N \times \mathrm\{sizeof(T))
+\mathrm{Address_{new} = \mathrm{Address_{old} + (N \times \mathrm{sizeof(T))
 $$
 
 ### Architectural Implications

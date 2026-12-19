@@ -7,6 +7,398 @@
 
 ---
 
+## Calculus Of Variations
+URL: https://physics.wyattau.com/1-classical-mechanics/18_calculus-of-variations/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "18 Calculus Of Variations", "url": "https://physics.wyattau.com/1-classical-mechanics/18_calculus-of-variations"}]
+}
+</script>
+
+## Recall prompts
+
+Attempt these from memory before reading.
+
+- What does the fundamental lemma of the calculus of variations assert, and why does its proof need a bump function?
+- Which curve solves the brachistochrone problem, and which functional does it minimize?
+- Why is a hanging chain a catenary but a suspension-bridge cable a parabola?
+- How does Hamilton's principle turn mechanics into a variational problem?
+
+## Motivation: problems where the unknown is a whole curve
+
+Ordinary calculus finds the point where a function has a minimum: you vary a
+number, the output is a number. The calculus of variations varies a whole
+function: the unknown is a curve $y(x)$, the output is a number such as the
+time of descent or the potential energy of a hanging chain, and you seek the
+curve that makes that number stationary. The number is a *functional*, a map
+from functions to reals written as an integral,
+
+$$
+S[y] = \int_{x_1}^{x_2} F(y, y', x)\, dx,
+$$
+
+and a curve $y(x)$ is stationary when the change $\delta S$ vanishes to first
+order for every allowed wiggle $\eta(x)$ that keeps the endpoints fixed. This
+chapter builds that statement from the ground up. The fundamental lemma is the
+engine (proved in full here, retiring the Ponder item on it in §3.2 of the
+Lagrangian Mechanics chapter), the brachistochrone and the catenary are the two
+classic problems that show the engine working, and the Euler-Lagrange equation
+is the machine itself. Chapter 6 of Taylor's *Classical Mechanics* covers the
+same ground; this page carries the derivation history and the traps the
+textbook exercises assume you already know.
+
+### 18.1 The Fundamental Lemma, proved
+
+**Lemma (fundamental lemma of the calculus of variations).** Let $h(x)$ be
+continuous on $[x_1, x_2]$. If
+
+$$
+\int_{x_1}^{x_2} h(x)\, \eta(x)\, dx = 0
+$$
+
+for *every* smooth function $\eta(x)$ with $\eta(x_1) = \eta(x_2) = 0$, then
+$h(x)$ is identically zero on the interval.
+
+_Proof._ Suppose the conclusion fails: since $h$ is continuous, some interior
+point $x_0$ has $h(x_0) \neq 0$; take the case $h(x_0) > 0$. Continuity gives
+a neighbourhood $(x_0 - \epsilon, x_0 + \epsilon)$, kept strictly inside
+$(x_1, x_2)$, on which $h(x) > h(x_0)/2 > 0$. Now choose $\eta$ to be a *bump
+function*: smooth, non-negative, equal to $1$ at $x_0$, and supported entirely
+inside that neighbourhood, so it vanishes at both endpoints as required. Then
+
+$$
+\int_{x_1}^{x_2} h\, \eta\, dx
+= \int_{x_0 - \epsilon}^{x_0 + \epsilon} h\, \eta\, dx
+\geq \frac{h(x_0)}{2} \int_{x_0 - \epsilon}^{x_0 + \epsilon} \eta\, dx > 0,
+$$
+
+contradicting the hypothesis that the integral vanishes for every such
+$\eta$. The case $h(x_0) < 0$ is identical with the signs flipped. Hence
+$h \equiv 0$. $\blacksquare$
+
+The bump is the whole trick: the lemma holds for *all* admissible $\eta$, so
+you are free to choose one that isolates any suspected nonzero spot of $h$ and
+forces the integral to notice it. No smoothness of $h$ beyond continuity is
+needed, and the proof shows why the hypothesis must quantify over every
+$\eta$: a single unlucky test function would miss a nonzero $h$ that is
+orthogonal to it. This is the step that upgrades "first-order variation
+vanishes" into an equation the curve must satisfy pointwise, and it is what
+retires the chapter-3 Ponder: the proof lives here, complete.
+
+### 18.2 The brachistochrone: the fastest slide
+
+**Problem.** A bead starts at rest at $A$ and slides without friction along a
+wire to a lower point $B$. Which wire shape gives the shortest travel time?
+Time is the functional: with $y$ measured *downward* from $A$, energy
+conservation gives $v = \sqrt{2gy}$ and $ds = \sqrt{1 + y'^2}\, dx$, so
+
+$$
+T[y] = \int_A^B \frac{ds}{v} = \int_{x_A}^{x_B} \sqrt{\frac{1 + y'^2}{2gy}}\; dx.
+$$
+
+Galileo argued in his 1638 *Dialogo* that the arc of a circle is the fastest
+connector between two points at different heights. The instinct is natural --
+a circle is the roundest curve on offer -- but it is wrong: an appropriately
+placed arc of a *cycloid* beats every circle, and beats the straight line too.
+The straight chord is the shortest path in length, yet a bead on a cycloid,
+which drops steeply at first to buy speed early, arrives sooner.
+
+The problem became a public challenge in 1696 when Johann Bernoulli posted it
+in the *Acta Eruditorum*, addressed to "the sharpest mathematicians of all the
+world." Leibniz, l'Hopital, and both Bernoullis solved it within months.
+Isaac Newton, provoked by a copy forwarded from Brussels, solved it the same
+night after a day at the Royal Mint and had the answer published anonymously
+in the *Philosophical Transactions*; Bernoulli recognized the author
+instantly, writing that he knew the lion by its claw (*tanquam ex ungue
+leonem*). The episode is the founding spectacle of the calculus of variations:
+one problem, one new subject.
+
+**The solution.** Applying the machinery of §18.4 to the integrand
+$F = \sqrt{(1 + y'^2)/y}$ (the constant $2g$ is immaterial) yields the first
+integral $y(1 + y'^2) = 2a$ for some constant $a$. This is solved
+parametrically by the cycloid generated by a circle of radius $a$ rolling
+under the starting point:
+
+$$
+x = a(\theta - \sin\theta), \qquad y = a(1 - \cos\theta),
+$$
+
+since then $y' = \cot(\theta/2)$ and $y(1+y'^2) = 2a$ identically. Descending
+along the arc takes $t = \theta \sqrt{a/g}$, so a bead released from *any*
+point on an inverted cycloid reaches the bottom in the same time
+$\pi\sqrt{a/g}$ -- Huygens had found this tautochrone in 1659, two decades
+before Bernoulli's challenge, and used it to design a pendulum that keeps
+isochronous swings.
+
+### 18.3 The catenary: the hanging chain
+
+**Problem.** A chain of fixed length $L$ hangs from two pegs. The chain
+settles into the shape that minimizes gravitational potential energy, which
+puts the chain's mass elements as low as possible:
+
+$$
+V[y] = w \int y \, ds = w \int_{x_1}^{x_2} y \sqrt{1 + y'^2}\, dx,
+\qquad
+\int_{x_1}^{x_2} \sqrt{1 + y'^2}\, dx = L.
+$$
+
+The fixed-length condition is a *constraint*, handled by a Lagrange
+multiplier $\lambda$: minimize $\int (wy + \lambda)\sqrt{1 + y'^2}\, dx$.
+There is no explicit $x$ in the integrand, so the Beltrami first integral of
+§18.4 applies and gives $(wy + \lambda)/\sqrt{1 + y'^2} = C$. Solving this
+first-order equation by separating variables produces
+
+$$
+y = a \cosh\frac{x - x_0}{a} + y_0,
+$$
+
+the **catenary**, where $a = C/w$ sets the width-to-droop ratio. It is not a
+parabola. The parabola appears when the load is uniform *per horizontal
+metre*, as for a suspension-bridge cable carrying a heavy deck; the free
+chain's load is uniform per *arc length*, and that difference reshapes cosh
+out of a quadratic. Near the lowest point a catenary and its parabola
+approximation nearly coincide, which is why the naked eye cannot separate
+them -- a power line sagging between pylons is a catenary, a bridge cable is
+a parabola, and the distinction is a standard exam trap.
+
+Flip the catenary upside down and it becomes the strongest arch: an inverted
+catenary transfers load purely as compression along the arch, with no bending
+stress. Robert Hooke stated the correspondence in 1675 as a Latin anagram,
+unveiled after his death: *as hangs the flexible line, so but inverted will
+stand the rigid arch*. Antoni Gaudi drew the inverted catenary ropes for the
+Colonia Guell chapel before building in stone, and Eero Saarinen's Gateway
+Arch in St. Louis is a flattened inverted catenary in stainless steel.
+
+### 18.4 The Euler-Lagrange equation: the machine
+
+Both solved problems were produced by one derivation. Consider the functional
+$S[y] = \int F(y, y', x)\, dx$ with endpoints fixed, and wiggle the curve to
+first order: $y \to y + \epsilon\, \eta$, where $\eta$ is smooth and vanishes
+at both ends. Expanding to first order in $\epsilon$,
+
+$$
+\delta S = \epsilon \int_{x_1}^{x_2}
+\left( \frac{\partial F}{\partial y}\, \eta
++ \frac{\partial F}{\partial y'}\, \eta' \right) dx.
+$$
+
+Integrate the $\eta'$ term by parts:
+
+$$
+\int \frac{\partial F}{\partial y'}\, \eta'\, dx
+= \left[ \frac{\partial F}{\partial y'} \eta \right]_{x_1}^{x_2}
+- \int \frac{d}{dx}\left( \frac{\partial F}{\partial y'} \right) \eta\, dx,
+$$
+
+and the boundary bracket dies because $\eta$ vanishes at both endpoints.
+What survives is $\int \big( \partial F/\partial y -
+\frac{d}{dx}(\partial F/\partial y') \big) \eta\, dx$. Stationarity means
+this vanishes for *every* admissible $\eta$, and the fundamental lemma of
+§18.1 converts that into the pointwise statement
+
+$$
+\boxed{\;\frac{\partial F}{\partial y}
+- \frac{d}{dx}\left( \frac{\partial F}{\partial y'} \right) = 0,\;}
+$$
+
+the **Euler-Lagrange equation**. It is a second-order ordinary differential
+equation for the optimal curve, and the two examples above are exactly its
+outputs: the brachistochrone integrand yields $y(1+y'^2) = 2a$ and the
+cycloid; the catenary integrand yields cosh. When $F$ has no explicit $x$,
+multiplying the Euler-Lagrange equation by $y'$ and rearranging gives the
+**Beltrami identity**,
+
+$$
+F - y' \frac{\partial F}{\partial y'} = \text{const},
+$$
+
+which is the first integral both solutions above used to descend to a
+first-order equation.
+
+The same derivation with $x \to t$ and $F \to L(q, \dot q, t)$ is the
+derivation of Lagrangian mechanics: Hamilton's principle $\delta \int L\, dt
+= 0$ states that the physical path makes the action stationary, and the lemma
+turns that into the Euler-Lagrange equations of motion used throughout
+chapter 3. The two halves of the track are therefore one subject viewed from
+two sides. The action principle is the *variational statement*: nature
+chooses the stationary curve. Noether's theorem (chapter 5) is the *symmetry
+consequence*: each continuous symmetry of the action integrand yields a
+conserved quantity. The Beltrami identity is even the pattern in miniature --
+no explicit $x$ in $F$ is a symmetry under shifts of the independent
+variable, and the constant it pays out is the analogue of energy
+conservation, exactly as time-translation symmetry pays out the Hamiltonian
+in §5.5.
+
+### 18.5 Geodesics on a sphere: shortest paths that curve
+
+**Problem.** Find the shortest paths on a sphere of radius $R$. Arc length is
+the functional; with spherical angles and a general parameter $\lambda$,
+
+$$
+S[\theta, \phi] = R \int \sqrt{\dot\theta^2 + \sin^2\theta\, \dot\phi^2}\; d\lambda,
+$$
+
+where dots now mean $d/d\lambda$. The coordinate $\phi$ is absent from the
+integrand, so $\partial S/\partial \dot\phi =
+R \sin^2\theta\, \dot\phi / \sqrt{\dot\theta^2 + \sin^2\theta \dot\phi^2}$ is
+conserved along the path -- Clairaut's relation in embryonic form, and the
+same cyclic-coordinate mechanism that gave momentum conservation in chapter
+3. Its consequences: the extremal paths are arcs of **great circles**,
+circles whose centre is the sphere's centre. Meridians of longitude are great
+circle arcs, as is the equator.
+
+The **latitude trap** is the instructive failure. A parallel of latitude
+$\theta = \theta_0$ looks straight on a Mercator chart and runs at constant
+height, but it is a geodesic only at the equator. Test it: on the parallel
+$\dot\theta = 0$, the $\theta$ Euler-Lagrange equation demands
+$\sin\theta \cos\theta\, \dot\phi^2 = 0$, which fails for any
+$0 < \theta_0 < \pi/2$. A flight from Madrid to New York does not follow the
+constant-latitude line the flat map suggests; it arcs toward the pole,
+because that great circle is shorter. The flat map is a projection, not the
+geometry, and reading geodesics off a chart repeats Galileo's circle error in
+a new costume: trusting the wrong representation of the space. The rhumb
+line of constant compass bearing, the sailor's classic, is likewise not the
+shortest sea route.
+
+## Intuition
+
+Variational problems feel strange because you are never told what to
+differentiate: the unknown is a curve and every point of it is a decision.
+The resolution is the same three-step loop every time. Write the quantity as
+an integral. Wiggle the unknown curve slightly and compute the first-order
+change. Observe that the change factors into $\eta$ times some expression,
+and let the fundamental lemma set that expression to zero pointwise. The
+lemma is the transfer of power from "vanishes for all wiggles" to "vanishes
+at every point," and everything else -- brachistochrone, catenary,
+geodesics, and all of Lagrangian mechanics -- is that one transfer applied to
+a new integrand.
+
+## Common Mistakes
+
+**Mistake 1: Minimizing the wrong functional.** The brachistochrone minimizes
+*time*, not distance; the shortest chord loses to the cycloid. Before
+computing, ask what physical quantity the integral represents. Writing
+$\int ds$ where the problem says $\int ds/v$ produces a plausible-looking,
+completely different extremal -- usually the straight line, which is exactly
+the answer intuition already suggested and exactly the wrong one.
+
+**Mistake 2: Catenary versus parabola.** A free-hanging chain carries load
+uniformly along its own arc length and hangs in a cosh curve; a
+suspension-bridge cable carries the deck's weight uniformly per horizontal
+metre and hangs in a parabola. Both curves sag, both pass through the same
+endpoints, and they differ by a few percent near the bottom -- enough to pass
+a visual inspection, not enough to pass a derivation.
+
+**Mistake 3: Treating the endpoints as optional.** The derivation integrates
+the $\eta'$ term by parts and discards the boundary bracket *because* $\eta$
+vanishes at both endpoints. If an endpoint is free to slide -- along a curve,
+say, as in soap-film problems -- the boundary term survives and contributes a
+separate *natural boundary condition*. Forcing fixed endpoints on a problem
+with sliding endpoints silently drops half the equations of motion.
+
+## Interleaving problems
+
+Mix these with material from Lagrangian mechanics, Noether's theorem and the
+Hamiltonian chapters.
+
+1. (Lagrangian.) Derive the equations of motion for a pendulum from Hamilton's
+   principle, and identify which step is the fundamental lemma.
+2. (Noether.) For the spherical geodesic functional, exhibit the cyclic
+   coordinate, name the symmetry responsible, and match it to a row of the
+   chapter-5 correspondence table.
+3. (Hamiltonian.) Show that the Beltrami identity is the $x$-analogue of the
+   energy first integral $h = \dot q\, \partial L/\partial \dot q - L$.
+4. (Catenary.) Set up the soap film between two coaxial rings as a variational
+   problem with area as the functional, and show the extremal is a catenoid,
+   the surface of revolution of the catenary.
+5. (Geodesics.) Show that on a flat plane the geodesic functional reproduces
+   the straight line, and explain why every straight line on the plane is a
+   great circle in the limiting sense.
+
+:::note[Quick check]
+
+1. (E) State the conclusion of the fundamental lemma in one sentence.
+2. (E) In the lemma's proof, what role does the bump function play?
+3. (M) Write the time functional for the frictionless brachistochrone, with $y$ measured downward from the start.
+4. (M) Why did Galileo's circular-arc instinct fail for the fastest-descent problem?
+5. (M) Reduce the brachistochrone Euler-Lagrange equation to its first integral using the absence of explicit $x$.
+6. (H) Why is a free hanging chain a cosh curve while a suspension-bridge cable hangs as a parabola?
+7. (H) How does the Lagrange multiplier enter the catenary problem, and what does the constraint enforce?
+8. (H) Attempt the tautochrone claim: compute the descent time along the cycloid parametrization and confirm it is release-point independent.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slots 4 and 8: for slot 4, compare how much speed each curve buys in the first stretch of the drop, before comparing total lengths. For slot 8, substitute $\theta$ as the parameter, use $v = \sqrt{2gy}$, and watch $\sqrt{a/g}$ come out front.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** A continuous function whose integral against every smooth endpoint-vanishing test function is zero must vanish identically on the interval. **2.** It isolates any suspected nonzero spot of the integrand: smooth, compactly supported inside the neighbourhood where the function keeps its sign, it turns the integral strictly positive or negative there, contradicting the hypothesis. **3.** $T = \int ds/v$ with $ds = \sqrt{1+y'^2}\,dx$ and $v = \sqrt{2gy}$, so the integrand is $\sqrt{(1+y'^2)/(2gy)}$; the functional rewards early speed, not short length. **4.** The circle buys speed too slowly near the top; dropping steeply at the start converts height into velocity sooner, and the extra path length is repaid with interest, so the cycloid beats every circular arc. **5.** No explicit $x$ means the Beltrami combination $F - y' \partial F/\partial y'$ is constant; for $\sqrt{(1+y'^2)/y}$ it evaluates to $1/\sqrt{y(1+y'^2)} = \text{const}$, i.e. $y(1+y'^2) = 2a$. **6.** Load placement differs: chain weight is uniform per arc length, deck weight per horizontal metre; the first variation then produces cosh in one case and a quadratic in the other. **7.** The multiplier $\lambda$ adjoins the fixed-arc-length constraint to the energy functional, making the augmented integrand $(wy + \lambda)\sqrt{1+y'^2}$; the constraint enforces inextensibility of the chain. **8.** With $y = a(1-\cos\theta)$ the speed is $\sqrt{2ga(1-\cos\theta)}$ and $ds = 2a\sin(\theta/2)\,d\theta$, so $dt = \sqrt{a/g}\, d\theta$ and the total is $\pi\sqrt{a/g}$, no matter the release point -- adapted from Taylor's ch. 6 treatment.
+
+The trap on this block is optimizing the wrong currency: the brachistochrone minimizes time and the catenary minimizes energy, and each curve is the fingerprint of its own integrand -- swap them and every derivation quietly dies.
+
+</div>
+</details>
+
+:::
+
+:::note[Quick check]
+
+1. (E) Write the Euler-Lagrange equation for a functional $S[y] = \int F(y, y', x)\, dx$.
+2. (E) Derive the Beltrami identity's conservation claim from the absence of explicit $x$.
+3. (M) Show how integration by parts plus the fundamental lemma turns stationarity into a pointwise equation.
+4. (M) Match each of the three variational problems to its conserved quantity: geodesic on a sphere, brachistochrone, catenary.
+5. (M) Explain how Hamilton's principle makes Lagrangian mechanics a variational theory.
+6. (H) Why are parallels of latitude not geodesics on a sphere, and why is the equator the exception?
+7. (H) How do the action principle and Noether's theorem divide the labour between them?
+8. (H) Attempt the great-circle claim for Madrid-New York: explain why the flight path arcs poleward rather than following constant latitude, after Mercator's chart is ruled out as a guide.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slots 3 and 6: for slot 3, track where the boundary terms die and what survives to meet the test functions. For slot 6, evaluate the $\theta$ equation on a curve of constant $\theta_0$ and see which factor refuses to vanish.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\partial F/\partial y - \frac{d}{dx}(\partial F/\partial y') = 0$: a second-order equation for the stationary curve, holding at every point between the fixed ends. **2.** If $x$ is absent, multiply the Euler-Lagrange equation by $y'$ and recognize a total derivative: $\frac{d}{dx}(F - y' \partial F/\partial y') = 0$, so that combination is conserved along the optimal curve. **3.** The first-order change is $\int (\partial F/\partial y)\,\eta + (\partial F/\partial y')\,\eta'\, dx$; parts moves the derivative onto the $y'$-term, the boundary bracket dies because $\eta$ vanishes at the ends, and the lemma reads off the integrand as zero pointwise. **4.** Sphere: the Clairaut-type combination $\sin^2\theta\,\dot\phi/\sqrt{\dot\theta^2+\sin^2\theta\,\dot\phi^2}$ from the cyclic longitude. Brachistochrone: $y(1+y'^2)$, from the Beltrami identity. Catenary: $(wy+\lambda)/\sqrt{1+y'^2}$, likewise from Beltrami. **5.** Hamilton asserts the physical trajectory makes $\int L\,dt$ stationary among curves with fixed endpoints; the variational machine of this chapter then emits exactly the Euler-Lagrange equations of chapter 3. **6.** On $\theta = \theta_0$ the $\theta$ equation reduces to $\sin\theta_0\cos\theta_0\,\dot\phi^2 = 0$, which fails for any interior latitude; only $\theta_0 = \pi/2$ (or a pole) kills the factor, so the equator alone qualifies -- the governing relation, named after Clairaut, blocks every interior latitude. **7.** The action principle selects the motion: among all admissible paths, the stationary one is physical. Noether handles its symmetries: each continuous invariance of the action converts into a conserved quantity, per chapter 5. **8.** The chart's straight lines are rhumb lines of constant bearing, an artifact of Mercator's conformal projection; the metric's true minimizers are great circles, which on that route bend toward the pole to cut the chord through higher latitudes -- the naive error is trusting the map over the manifold.
+
+The trap here is the model mistaking the representation for the space: a flat chart, a local sketch, or a power-line sag all look straight, but each variational problem answers only to its own metric and integrand -- Mercator flattery is not geometry.
+
+</div>
+</details>
+
+:::
+
+## Cross-References
+
+- **[Lagrangian Mechanics](/1-classical-mechanics/3_lagrangian-mechanics/)**: Hamilton's principle is this chapter's machine applied to $L = T - V$; §3.2's Ponder on the lemma is retired here.
+- **[Noether's Theorem and Conservation Laws](/1-classical-mechanics/5_noether-s-theorem-and-conservation-laws/)**: Every continuous symmetry of the action integrand is a conserved quantity.
+- **[Generalised Coordinates and Constraints](/1-classical-mechanics/2_generalised-coordinates-and-constraints/)**: Lagrange multipliers for the catenary's fixed-length constraint.
+
+## Related in this track
+
+- [Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/)
+- [Small Oscillations and Normal Modes](/1-classical-mechanics/7_small-oscillations-and-normal-modes/)
+- [Classical Field Theory](/1-classical-mechanics/13_classical-field-theory/)
+
+---
+
 ## Central Force Problems
 URL: https://physics.wyattau.com/1-classical-mechanics/6_central-force-problems/
 
@@ -227,9 +619,160 @@ $\blacksquare$
 
 </details>
 
+### 6.7 Scattering Cross-Sections and the Rutherford Formula
+
+Section 6.6 solved the orbit of a single scattered particle: given the impact parameter, the
+hyperbola geometry fixed the outgoing angle. A scattering experiment runs the inverse problem
+statistically. A uniform beam streams past the force centre, and a detector records how many
+particles arrive per unit solid angle at each scattering angle $\Theta$. The object connecting that
+count to the force law is the **differential cross-section**. Deriving it for the Coulomb force is
+among the most consequential calculations in physics: Rutherford used exactly this analysis to
+locate the atomic nucleus in 1911, and it remains the template for every scattering experiment
+since, from electron diffraction to collider physics.
+
+**The impact parameter.** Launch a particle of mass $m$ from far away with asymptotic speed
+$v_\infty$, aimed along a straight line parallel to the $z$-axis. The **impact parameter** $b$ is
+the perpendicular distance between that incoming line and a parallel axis through the force centre.
+Angular momentum conservation turns it into the single dial controlling the encounter:
+
+$$
+l = mv_\infty b
+$$
+
+So $b = 0$ is a head-on collision, while large $b$ is a distant fly-by that barely feels the force.
+
+**The deflection function.** Inverting the $\cot(\Theta/2)$ law of Section 6.6 expresses the
+scattering angle as a function of the aim offset:
+
+$$
+\Theta(b) = 2\arctan\left(\frac{k}{2Eb}\right)
+$$
+
+The map is monotonically decreasing for repulsive Coulomb scattering: $b \to 0$ backscatters the
+particle ($\Theta \to \pi$), while $b \to \infty$ leaves it nearly undisturbed ($\Theta \to 0$).
+Each annulus of aim offsets therefore maps onto one cone of outgoing angles. For potentials where
+$\Theta(b)$ is not monotone -- a hard-sphere shadow, or an attraction strong enough to loop the
+particle through $\Theta \gt \pi$ -- several branches $b_i(\Theta)$ contribute at once, and the
+cross-section below gains a sum over them. Coulomb repulsion has a single branch, which keeps the
+calculation clean.
+
+**From beam geometry to cross-section.** Let the beam cross a plane far upstream with flux $F$
+particles per unit area per unit time, aimed at a target foil carrying $n_t$ centres per unit area.
+The particles destined to scatter between $\Theta$ and $\Theta + d\Theta$ are exactly those
+launched through the annulus between $b$ and $b + db$, of area $d\sigma = 2\pi b\, db$. Axial
+symmetry spreads that annulus uniformly over the cone of solid angle
+$d\Omega = 2\pi \sin\Theta\, d\Theta$. Particle conservation equates the two counts, and dividing
+them gives an effective target area per unit solid angle:
+
+$$
+\frac{d\sigma}{d\Omega} = \frac{b}{\sin\Theta}\left\lvert\frac{db}{d\Theta}\right\rvert
+$$
+
+The measurable prediction follows at once: a detector subtending $\Delta\Omega$ at angle $\Theta$
+counts
+
+$$
+dN(\Theta) = F\, n_t\, \frac{d\sigma}{d\Omega}\, \Delta\Omega
+$$
+
+per unit time, so the differential cross-section is precisely what the experiment reads off. The
+formula assumes a **thin target**: each particle samples at most one centre, so the deflections are
+single-scattering. In a thick foil, many small forward deflections accumulate statistically
+(**multiple scattering**), broadening the forward peak without changing the single-event law.
+
+**A cross-check: the small-angle limit.** For $b \gg k/E$ the deflection is tiny, and the impulse
+approximation should reproduce $\Theta(b)$. The transverse impulse is the transverse force times
+the encounter time: $F_\perp \approx k/b^2$ acting over $\Delta t \approx 2b/v_\infty$, so
+$v_\perp \approx 2k/(mv_\infty b)$ and
+
+$$
+\Theta \approx \frac{v_\perp}{v_\infty} = \frac{2k}{mv_\infty^2 b} = \frac{k}{Eb}
+$$
+
+Expanding the exact result for small argument, $\Theta = 2\arctan(k/2Eb) \approx k/Eb$: the two
+agree. The strong-scattering regime is where the orbit analysis is irreplaceable -- the impulse
+picture fails badly near head-on, where the force never stays small.
+
+**The Rutherford cross-section.** Everything now follows from Section 6.6's relation
+$b = \frac{k}{2E}\cot(\Theta/2)$. Differentiating:
+
+$$
+\left\lvert\frac{db}{d\Theta}\right\rvert = \frac{k}{4E}\,\csc^2\frac{\Theta}{2}
+$$
+
+Substituting into the general definition and using $\sin\Theta = 2\sin(\Theta/2)\cos(\Theta/2)$:
+
+$$
+\frac{d\sigma}{d\Omega} = \left(\frac{k}{4E}\right)^2 \frac{1}{\sin^4(\Theta/2)}
+$$
+
+This is the **Rutherford cross-section**. Three features deserve attention. First, every trace of
+the orbit geometry has collapsed into the single angular factor $\csc^4(\Theta/2)$; the potential
+strength enters only through the length scale $k/4E$. Second, the result is proportional to $k^2$,
+so it is identical for repulsive and attractive inverse-square forces -- the same curve would
+describe a comet gravitationally scattered by a star. Third, every differential rate carries an
+$E^{-2}$: quadrupling the beam energy cuts each rate by a factor of sixteen.
+
+**Why the formula diverges forward.** As $\Theta \to 0$, $\sin^4(\Theta/2) \to 0$ and the
+differential cross-section blows up without bound. The divergence is physical, not a mathematical
+failure. An inverse-square force has infinite range: a particle flying past at $b = 10^9\,\mathrm{fm}$
+still absorbs a minute transverse impulse, and an ever-larger annulus of aim offsets feeds the
+ever-narrower forward cone. Integrating over angles down to a cutoff $\Theta_{\min}$ gives a total
+cross-section $\sigma \propto 1/\sin^2(\Theta_{\min}/2)$, which grows without limit as the cutoff
+recedes -- the signature of a force that never switches off. Real targets never diverge: in an
+atom, the nuclear charge is screened by the $Z$ electrons beyond roughly the atomic radius,
+$b \sim 10^5\,\mathrm{fm}$, so angles below about $k/(2Eb) \sim 0.01^\circ$ are suppressed and the
+forward divergence is capped.
+
+**Counting everything beyond a given angle.** Integrating the differential cross-section from
+$\Theta_0$ up to the backward direction gives the cumulative rate per target centre:
+
+$$
+\sigma(\Theta \gt \Theta_0) = \pi\left(\frac{k}{2E}\right)^2 \cot^2\frac{\Theta_0}{2}
+$$
+
+Every event with impact parameter below $b(\Theta_0) = (k/2E)\cot(\Theta_0/2)$ lands beyond
+$\Theta_0$ -- the disk of area $\pi b^2$ is the whole story, and the cotangent just re-expresses
+it. This formula quantifies the rarity the experimenters saw: raising the threshold angle sharply
+starves the backward hemisphere, while relaxing it toward $\Theta_0 \to 0$ recovers the divergent
+total. It is also the practical form for designing a detector: choose the angular threshold, and
+the predicted count per foil follows from the areal density $n_t$ alone.
+
+**When is the classical treatment valid?** The orbit picture treats the alpha as a point following
+a definite trajectory, which requires the de Broglie wavelength to be small against the geometric
+scales of the encounter. For a $5\,\mathrm{MeV}$ alpha,
+$\lambda = h/\sqrt{2mE} \approx 1\,\mathrm{fm}$, while the closest approaches that matter are tens
+of femtometres -- the wave nature is invisible, and the classical $\csc^4$ law holds exactly,
+verified by Geiger and Marsden to half a percent across the whole angular range in 1913.
+
+At the backward end the formula is well behaved: at $\Theta = \pi$ it reduces to the finite value
+$(k/4E)^2$. That finite backscatter is exactly what made the 1909 Geiger--Marsden experiment
+decisive. Most alphas passing through a gold foil emerged barely deflected, but of order one in ten
+thousand came back at $\Theta \gt 90^\circ$. In Thomson's plum-pudding model the encounters were
+predicted to accumulate to less than about a degree, making any measurable backward rate
+impossible. Rutherford's orbit analysis of Section 6.6 converts the measurement into a size: a
+$5\,\mathrm{MeV}$ alpha turned around head-on approaches to $r_{\min} = k/E \approx
+45\,\mathrm{fm}$ of the gold centre, so the positive charge must be packed within roughly that
+radius -- the first quantitative bound on the nuclear size.
+
+**A numerical check.** For a $5.0\,\mathrm{MeV}$ alpha on gold,
+$k = Z_1 Z_2 e^2/(4\pi\epsilon_0) = 2 \times 79 \times 1.44\,\mathrm{MeV\,fm} \approx
+227\,\mathrm{MeV\,fm}$, so $k/4E \approx 11.4\,\mathrm{fm}$. At $\Theta = 90^\circ$,
+$\sin^4(45^\circ) = 1/4$, giving
+
+$$
+\frac{d\sigma}{d\Omega} = 4 \times (11.4\,\mathrm{fm})^2 \approx 5.2 \times 10^2\,\mathrm{fm^2/sr}
+$$
+
+The backward rate falls slowly ($150^\circ$ is only weaker by the factor
+$\sin^4(75^\circ)/\sin^4(45^\circ) \approx 0.13$), while the $10^\circ$ forward rate is some four
+thousand times the $90^\circ$ rate. And a $150^\circ$ deflection demands aiming within
+$b = (k/2E)\cot(75^\circ) \approx 6\,\mathrm{fm}$ of head-on -- roughly one part in twenty-four
+thousand of an atomic radius, which is why backward events were so rare and so telling.
+
 ## Intuition
 
-Central force problems describe motion under forces that point toward or away from a fixed center. The key insight is that angular momentum is conserved, confining motion to a plane. The effective potential combines the real potential with the centrifugal barrier, creating an energy landscape that determines the orbit shape. For attractive inverse-square forces, the orbits are conic sections: circles, ellipses, parabolas, or hyperbolas. Rutherford scattering shows how alpha particles deflected by the Coulomb force reveal the atomic nucleus. The orbit equation transforms the problem from tracking position versus time to tracking the trajectory shape directly, eliminating time as a variable.
+Central force problems describe motion under forces that point toward or away from a fixed center. The key insight is that angular momentum is conserved, confining motion to a plane. The effective potential combines the real potential with the centrifugal barrier, creating an energy landscape that determines the orbit shape. For attractive inverse-square forces, the orbits are conic sections: circles, ellipses, parabolas, or hyperbolas. Rutherford scattering shows how alpha particles deflected by the Coulomb force reveal the atomic nucleus. The orbit equation transforms the problem from tracking position versus time to tracking the trajectory shape directly, eliminating time as a variable. The differential cross-section of Section 6.7 is the statistical bridge: it turns the single-orbit deflection law into the angular distribution of counts a detector actually records.
 
 ## Common Mistakes
 
@@ -241,6 +784,70 @@ Bertrand's theorem states that only the Kepler potential ($V \propto 1/r$) and t
 
 **Mistake 3: Mixing up the semi-latus rectum with the semi-major axis**
 The semi-latus rectum $p = l^2/(mk)$ determines the shape of the orbit, while the semi-major axis $a$ determines the energy via $E = -k/(2a)$. For a circular orbit $p = a$, but for eccentric orbits $p < a$. Using $p$ in place of $a$ in energy formulas gives incorrect results.
+
+:::note[Quick check]
+
+1. (E) Define the impact parameter for a beam particle aimed at a force centre, and connect it
+   to the conserved angular momentum of the orbit.
+2. (M) Justify the annulus-to-cone argument behind
+   $d\sigma/d\Omega = (b/\sin\Theta)\,\lvert db/d\Theta\rvert$, naming what plays the role of
+   target area and what plays the role of solid angle.
+3. (M) Derive $\lvert db/d\Theta\rvert$ for repulsive Coulomb scattering, starting from the
+   $\cot(\Theta/2)$ law of Section 6.6, and say why the sign does not survive.
+4. (H) Assemble the full Rutherford cross-section in terms of $k$, $E$, and $\Theta$, and state
+   how the rates scale when the beam energy doubles.
+5. (M) Show that the eccentricity of the scattering hyperbola fixes the deflection through
+   $\sin(\Theta/2) = 1/e$.
+6. (H) Explain the forward divergence at $\Theta \to 0$: which property of the force causes it,
+   and how a real atom caps it.
+7. (H) Estimate $d\sigma/d\Omega$ at $\Theta = 90^\circ$ for a $5\,\mathrm{MeV}$ alpha on gold
+   ($Z = 79$), quoting the single input constant needed besides $E$.
+8. (H) Predict where the classical Rutherford description breaks down at each end of the angular
+   range, naming the physics at both ends.
+
+:::
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: start from $b = (k/2E)\cot(\Theta/2)$ and differentiate -- the derivative of cotangent is
+minus cosecant squared, and the modulus discards the sign. Slot 6: ask which annulus of aim offsets
+maps into a narrow forward cone, and what the electron cloud does to the force law once $b$ grows
+comparable to the atomic radius.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $b$ is the perpendicular distance between the incoming asymptote and a parallel line through
+the centre; the conserved angular momentum is $l = mv_\infty b$, so $b = l/(mv_\infty)$ and $b = 0$
+means head-on. **2.** The beam annulus of area $2\pi b\, db$ feeds the cone of solid angle
+$2\pi\sin\Theta\, d\Theta$; equating the counts and dividing one by the other turns the annulus
+area into an effective area per steradian. **3.** Inverting the Section 6.6 law gives
+$b = (k/2E)\cot(\Theta/2)$; differentiating yields $(k/4E)\csc^2(\Theta/2)$, negative before the
+modulus because bigger deflections come from smaller offsets. **4.**
+$d\sigma/d\Omega = (k/4E)^2\csc^4(\Theta/2)$; each rate carries $E^{-2}$, so doubling the beam
+speed quarters every differential rate. **5.** The orbit reaches infinity where
+$1 + e\cos\phi = 0$, so the two asymptotes sit at $\phi = \pi \pm \arccos(1/e)$; their opening
+angle, complementary to the deflection, gives $\sin(\Theta/2) = 1/e$. **6.** The inverse-square
+force never switches off, so an unbounded annulus of distant fly-bys drains into the forward cone
+and the integrated rate diverges; electron screening shuts the nuclear force down beyond the
+atomic radius and caps it. **7.** With $k = Z_1 Z_2 e^2/4\pi\epsilon_0 \approx
+227\,\mathrm{MeV\,fm}$, $k/4E \approx 11.4\,\mathrm{fm}$ and $\csc^4(45^\circ) = 4$, giving about
+$520\,\mathrm{fm^2}$ per steradian. **8.** Forward: screening by atomic electrons cuts the force
+off at large $b$. Backward: at small enough closest approach the alpha begins to probe nuclear
+structure and size effects beyond point-Coulomb.
+
+The recurring trap is reading $\Theta(b)$ backwards: $b$ is the aiming input handed to the force
+centre and $\Theta$ is the measured output, and swapping them mangles the formula instead of
+inverting it.
+
+</div>
+</details>
 
 ## Cross-References
 
@@ -490,6 +1097,278 @@ Classical field theory extends mechanics from particles to continuous media. A f
 </details>
 
 :::
+
+---
+
+## Drag And Air Resistance
+URL: https://physics.wyattau.com/1-classical-mechanics/17_drag-and-air-resistance/
+
+sources:
+- text: "Taylor, J. R. (2005). Classical Mechanics. University Science Books."
+- text: "Stokes, G. G. (1851). On the effect of the internal friction of fluids on the motion of pendulums. Transactions of the Cambridge Philosophical Society."
+- text: "Reynolds, O. (1883). An experimental investigation of the circumstances which determine whether the motion of water shall be direct or sinuous. Philosophical Transactions of the Royal Society."
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "17_drag And Air Resistance", "url": "https://physics.wyattau.com/1-classical-mechanics/17_drag-and-air-resistance"}]
+}
+</script>
+
+**History.** Newton himself opened the study of air resistance: Book II of the *Principia* reports pendulum-swing decay measurements in air and water, from which he argued that resistance grows roughly as the square of the speed. The linear law came 150 years later, when George Gabriel Stokes (1851) solved the friction-dominated flow around a slow sphere and found a force strictly proportional to velocity. Osborne Reynolds (1883) then showed that a single dimensionless number, now bearing his name, decides which of the two laws a moving body actually feels. Taylor pairs drag with the charged particle in a magnetic field in his second chapter: both forces depend on velocity rather than position, and the pairing exposes what each does to the particle's energy.
+
+**Ponder (attempt the classification).** Before reading: a raindrop, a falling leaf, and a steel bearing all descend through the same air. Attempt to classify which of them could plausibly feel a drag force proportional to $v$, which one proportional to $v^2$, and what measurement would settle the question.
+
+<details class="wn-spoiler">
+<summary>The resolution</summary>
+<div class="wn-spoiler-body">
+
+The naive instinct is to assign the laws by object type (drop, leaf, bearing). The classification is actually by regime: speed and size combine into a Reynolds number, and the Reynolds number -- not the kind of object -- selects the law.
+
+</div>
+</details>
+
+## Intuition
+
+Drag is friction with the air, and it is the first force most students meet that cannot be switched off by choosing a better surface. Drop a feather and a coin: the coin wins, but not because gravity pulls it harder -- gravity accelerates every freely falling object identically. The coin wins because drag, which grows with speed, has far less effect on a heavy compact object than on a light spread-out one. Every drag problem is therefore a contest between a constant force (gravity, set by the object's weight) and a velocity-dependent force (drag, set by the object's speed and shape). The contest always settles into one of three stories: the object reaches a steady terminal speed, or it is still climbing toward one when it lands, or it was launched so fast that drag, not gravity, wrote most of the trajectory. The chapter's second force, the magnetic push on a moving charge, is the mirror image of drag: it also grows with speed, but it never slows the particle down -- it only bends the path. Comparing the two is the fastest way to see what "dissipative" really means.
+
+### 17.1 Linear Drag: The Equation of Motion
+
+Linear drag models the resistance of a body moving slowly through a viscous fluid as a force directly opposed to the velocity:
+
+$$
+\mathbf{f}_{\mathrm{drag}} = -b\,\mathbf{v}
+$$
+
+where the constant $b$ carries units of force per unit speed ($\mathrm{N}{\cdot}\mathrm{s}/\mathrm{m}$). Stokes' solution for a sphere of radius $r$ creeping through a fluid of viscosity $\eta$ fixes the constant:
+
+$$
+b = 6\pi\eta r
+$$
+
+For vertical fall with the $y$-axis pointing up, Newton's second law reads
+
+$$
+m\dot{v} = -mg - bv
+$$
+
+This is a first-order linear equation, and its structure is worth seeing explicitly. There is one special velocity at which the two forces cancel, $v = -mg/b$, and whenever the velocity sits exactly there nothing changes. Away from it, the difference between $v$ and that special value decays exponentially. Writing the solution for a body released from rest:
+
+$$
+v(t) = -v_{\mathrm{ter}}\left(1 - e^{-t/\tau}\right)
+$$
+
+with the two derived quantities
+
+$$
+v_{\mathrm{ter}} = \frac{mg}{b}, \qquad \tau = \frac{m}{b}
+$$
+
+The speed therefore climbs from zero and flattens onto $v_{\mathrm{ter}}$ within a few multiples of $\tau$. Position follows by one more integration, and the entire trajectory is a pair of elementary functions. No approximation was made along the way: for the linear law, the problem is exactly solvable in any number of dimensions, because the components of the equation never couple to each other.
+
+### 17.2 Terminal Velocity as an Attracting Fixed Point
+
+The velocity $v_{\mathrm{ter}}$ is not merely the final speed of one solution -- it is a fixed point of the equation of motion, and an attracting one. Substitute $v = -v_{\mathrm{ter}} + u$ into the equation of motion and the disturbance $u$ obeys
+
+$$
+\dot{u} = -\frac{b}{m}\,u = -\frac{1}{\tau}\,u
+$$
+
+so every initial velocity, whatever its direction or magnitude, relaxes onto terminal descent with the same time constant $\tau$. Three consequences follow.
+
+First, terminal velocity is an equilibrium in the ordinary sense of Chapter 7's stability language: displacing the velocity from it produces a restoring trend, here an exponential one. Second, the relaxation time $\tau = m/b$ is the single timescale of the whole problem -- light objects with strong drag have small $\tau$ and are effectively at terminal speed almost immediately, while heavy sleek objects have large $\tau$ and may never reach it during a fall of practical interest. Third, the exponential shape is universal for linear drag: a body launched downward faster than $v_{\mathrm{ter}}$ decelerates toward it along the same $e^{-t/\tau}$ curve that a dropped body accelerates along. That universality is exactly why the linear case is the solvable one: linearity buys superposition, superposition reduces every solution to one transient plus one steady state, and one number ($\tau$) controls the transient. A raindrop of radius $0.5\,\mathrm{mm}$ in air has $\tau \approx 0.03\,\mathrm{s}$ -- it reaches terminal speed within a few centimetres of release, which is why rain arrives at a steady pace set by its size rather than by the height of the cloud.
+
+### 17.3 Quadratic Drag and the Reynolds Number
+
+At higher speeds the flow around the object separates and becomes turbulent, and the resistance stops being proportional to $v$. The inertial law is
+
+$$
+f_{\mathrm{drag}} = \tfrac{1}{2}\,C_D\,\rho\,A\,v^2 \equiv c\,v^2
+$$
+
+where $\rho$ is the fluid density, $A$ the frontal area, $C_D$ a dimensionless drag coefficient, and $c = \tfrac{1}{2}C_D\rho A$ collects the object's properties into one constant with units $\mathrm{kg}/\mathrm{m}$. Which law applies is decided by the Reynolds number,
+
+$$
+\mathrm{Re} = \frac{\rho\,v\,L}{\eta}
+$$
+
+the ratio of inertial to viscous effects, with $L$ a characteristic size. At $\mathrm{Re} \ll 1$ viscosity dominates and Stokes' linear law holds. At $\mathrm{Re} \gg 1$ inertia dominates and the quadratic law holds. The crossover between the regimes is broad, but for a millimetre-scale object in air it sits at ordinary falling speeds -- which is why raindrops leave the linear regime almost immediately after release.
+
+For pure vertical fall from rest, the quadratic equation of motion $m\dot{v} = mg - cv^2$ is still integrable by separation of variables:
+
+$$
+v(t) = v_{\mathrm{ter}}\,\tanh\!\left(\frac{g\,t}{v_{\mathrm{ter}}}\right), \qquad v_{\mathrm{ter}} = \sqrt{\frac{mg}{c}}
+$$
+
+The motion has two regimes rather than one timescale: early on ($v \ll v_{\mathrm{ter}}$) it is indistinguishable from free fall, and only after the crossover does it bend over and saturate. Note what changed for terminal velocity: under the quadratic law $v_{\mathrm{ter}} \propto \sqrt{m}$, so heavier objects again fall faster, but more weakly than the linear law's direct proportion.
+
+The genuine difficulty arrives with two-dimensional projectile motion. Because the drag magnitude involves the total speed,
+
+$$
+\dot{v}_x = -\frac{c}{m}\,v\,v_x, \qquad \dot{v}_y = -g - \frac{c}{m}\,v\,v_y, \qquad v = \sqrt{v_x^2 + v_y^2}
+$$
+
+the two component equations are coupled through $v$, the coupling is nonlinear, and no superposition exists. The full trajectory has no closed-form solution. Two honest tools replace the lost formula. Numerical integration steps the coupled pair directly and is the method of record for real projectiles. Analytic understanding survives in limiting regimes: for purely horizontal motion ($g$ neglected over a short time), $v_x$ obeys an exactly separable equation with solution
+
+$$
+v_x(t) = \frac{v_{x0}}{1 + \frac{c\,v_{x0}}{m}\,t}
+$$
+
+a hyperbolic, inverse-in-time decay rather than an exponential -- and that algebraic tail persists for the horizontal component even in the full two-dimensional problem, as the vertical motion approaches terminal descent. Perturbative expansions in the small parameter $v_0/v_{\mathrm{ter}} \ll 1$ cover the weak-drag regime. Between "small enough to expand" and "large enough to need a computer" lies the regime where physical judgement, not formula memorisation, does the work.
+
+### 17.4 Projectiles with Drag
+
+The dimensionless number that organises projectile-with-drag behaviour is the drag ratio: the drag force at launch measured against the weight,
+
+$$
+R_f = \frac{c\,v_0^2}{mg} = \left(\frac{v_0}{v_{\mathrm{ter}}}\right)^2
+$$
+
+Three regimes follow. If $R_f \ll 1$, drag is a small correction and vacuum ballistics hold: the range is nearly the vacuum parabola's, with leading corrections of order $R_f$. If $R_f \sim 1$, drag and gravity compete throughout the flight and the trajectory must be computed numerically. If $R_f \gg 1$ the vacuum parabola is qualitatively wrong from the first moments.
+
+Drag reshapes the trajectory in two visible ways. Because drag bleeds the horizontal velocity continuously while gravity and drag together steepen the descent, the flight is asymmetric: the descending branch is steeper than the ascending one, the impact angle exceeds the launch angle, and both the range and the maximum height fall short of vacuum values. Taylor's worked examples make the magnitudes concrete. A hard-hit baseball leaves the bat at roughly twice its terminal speed, so $R_f$ is of order four: its range collapses to roughly half the vacuum value, and the vacuum-parabola estimate is not a small error but a fantasy. A raindrop released from a cloud, by contrast, spends almost its entire fall at terminal speed, so its impact energy is set by $v_{\mathrm{ter}}$ alone and is independent of how far it fell -- the practical content of the attracting fixed point.
+
+### 17.5 The Mirror Problem: Charged Particle in a Magnetic Field
+
+Taylor's chapter title pairs projectiles with charged particles, because the magnetic force is the second great velocity-dependent force of mechanics:
+
+$$
+\mathbf{F} = q\,\mathbf{v}\times\mathbf{B}
+$$
+
+In a uniform field $\mathbf{B}$ pointing in the $z$-direction, the components of $\mathbf{F} = m\mathbf{a}$ decouple cleanly: $v_z$ never changes, while $v_x$ and $v_y$ rotate. The transverse motion is uniform circular motion with the magnetic force playing the centripetal role:
+
+$$
+|q|\,v_{\perp}B = \frac{m\,v_{\perp}^2}{r_c} \quad\Longrightarrow\quad r_c = \frac{m\,v_{\perp}}{|q|B}, \qquad \omega_c = \frac{|q|B}{m}
+$$
+
+The radius $r_c$ grows with speed, but the cyclotron frequency $\omega_c$ does not: the speed cancels, so every particle of a given charge-to-mass ratio circles at the same rate regardless of how fast it moves -- the property that makes cyclotron accelerators and mass spectrometers possible. With a velocity component along the field the circle becomes a helix wound around $\mathbf{B}$.
+
+The structural contrast with drag is the physics lesson of the pairing. The magnetic force is perpendicular to the velocity at every instant, so its power vanishes identically:
+
+$$
+P = \mathbf{F}\cdot\mathbf{v} = q(\mathbf{v}\times\mathbf{B})\cdot\mathbf{v} = 0
+$$
+
+No work is done, the kinetic energy is constant, and the field steers without slowing. Drag is also velocity-dependent, but it is antiparallel to the motion: it drains kinetic energy monotonically and drives the speed toward the attracting fixed point. So the pairing isolates the real meaning of "dissipative": not "velocity-dependent", but "velocity-dependent with negative power". It also explains why the charged-particle problem is exactly solvable despite its curved trajectories -- the force is linear in $\mathbf{v}$ -- while quadratic drag resists every analytic attempt.
+
+### 17.6 Real Drag and the Modelling Loop
+
+The honest summary is that no object obeys either law globally. Real drag interpolates the two regimes: the same sphere feels Stokes' law at low Reynolds number, the inertial quadratic law at high Reynolds number, and a broad crossover in between where the effective drag coefficient $C_D$ itself drifts with $\mathrm{Re}$. A raindrop begins its fall in one regime and ends in another; a badminton shuttlecock operates deep in the quadratic regime while a sedimenting cell operates deep in the linear one. Choosing a drag law is therefore not a fact to recall but a decision with a stated domain of validity -- precisely the modelling loop the course opened with in Chapter 1: propose a model, state the regime where it claims to hold, measure, and revise. In practice the loop runs on the Reynolds number. Compute $\mathrm{Re}$ at the speeds of interest; if it is small, use $-b\mathbf{v}$ and enjoy the exponential relaxation; if it is large, use $c v^2$ and accept the numerical integration or a perturbative regime. If the measurements refuse to fit either, that refusal is the result: the model's domain of validity has been found, and a better one is owed.
+
+### 17.7 Common Mistakes
+
+**Mistake 1: Treating terminal velocity as a force balance that "turns on" at terminal speed.** The drag force exists at every speed; the balance $mg = bv_{\mathrm{ter}}$ is simply the state where it equals the weight. Before that state is reached, the body accelerates at less than $g$, not at zero.
+
+**Mistake 2: Carrying the vacuum parabola into drag problems.** With drag the flight is asymmetric and the range formulas of vacuum ballistics do not apply, even as approximations, once $R_f \sim 1$. Estimating a baseball's range from the vacuum formula is wrong by a factor of two.
+
+**Mistake 3: Crediting the magnetic field with work.** A charged particle moving in a circle in a uniform field has constant kinetic energy even though its direction changes continuously. The force is always perpendicular to the velocity, so the power is exactly zero at every instant.
+
+### 17.8 Key Results Summary
+
+<div class="table-wrap">
+
+| Result | Statement |
+| --- | --- |
+| Linear drag law | $\mathbf{f} = -b\mathbf{v}$, with $b = 6\pi\eta r$ for a Stokes sphere |
+| Terminal speed (linear) | $v_{\mathrm{ter}} = mg/b$, an attracting fixed point |
+| Relaxation time | $\tau = m/b$; velocity transients decay as $e^{-t/\tau}$ |
+| Quadratic drag law | $f = c v^2$ with $c = \tfrac{1}{2}C_D\rho A$; holds at $\mathrm{Re} \gg 1$ |
+| Terminal speed (quadratic) | $v_{\mathrm{ter}} = \sqrt{mg/c}$; fall profile $v_{\mathrm{ter}}\tanh(gt/v_{\mathrm{ter}})$ |
+| Horizontal velocity tail | $v_x \propto 1/t$ at late times; no closed form for the full 2D trajectory |
+| Drag ratio | $R_f = (v_0/v_{\mathrm{ter}})^2$ selects vacuum, perturbative, or numerical treatment |
+| Cyclotron motion | $r_c = m v_{\perp}/|q|B$, $\omega_c = |q|B/m$ independent of speed; no work done |
+
+</div>
+
+:::note[Quick check]
+
+1. (E) For vertical fall with linear drag, how does the terminal speed depend on the mass, the drag constant $b$, and $g$?
+2. (E) Interpret the relaxation time $\tau = m/b$: what does it set, and what does a small value imply about the fall?
+3. (M) Two raindrops of the same material have radii $a$ and $2a$. Compare their terminal speeds under Stokes (linear) drag, then under quadratic drag.
+4. (M) Explain why the linear drag problem is exactly solvable while the quadratic one is not, given that both equations of motion are first order.
+5. (M) In vertical fall under quadratic drag, how does the approach to terminal speed differ structurally from the linear case's exponential relaxation?
+6. (M) Show the functional shape of $v_x(t)$ after a horizontal launch under quadratic drag, and give the physical reason for that shape.
+7. (H) Define the drag ratio that organises projectile behaviour, and state its small and large limits.
+8. (H) Attempt the diagnosis: a coffee filter reaches terminal speed within a few centimetres of release while a steel ball bearing of equal diameter needs metres. Diagnose the regime each obeys.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 7: write the ratio as a comparison of two forces at the instant of launch, then rewrite it using the terminal-speed formula for whichever law you assume.
+
+Slot 8: compare each object's weight to the drag it feels at the observed speeds -- the area-to-weight ratio, not the material, is what separates them.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $v_{\mathrm{ter}} = mg/b$: the weight grows with mass while drag grows only with speed, so doubling the mass doubles the terminal speed and also stretches the relaxation time by the same factor. **2.** It sets the timescale on which the velocity forgets how it started: after a few multiples of $\tau$ the descent is indistinguishable from steady terminal motion, and a small $\tau$ means the transient dies almost at once, so effectively the whole fall happens at terminal speed. **3.** Stokes: $b \propto a$ but $m \propto a^3$, so $v_{\mathrm{ter}} \propto a^2$ and the larger drop falls four times faster. Quadratic: $c \propto a^2$, so $v_{\mathrm{ter}} \propto \sqrt{a}$ and it is only about $\sqrt{2}$ times faster -- the scaling test discriminates the regimes. **4.** Linearity makes superposition available: general solution equals one transient exponential plus the steady state, and in two dimensions the components decouple entirely. Quadratic drag multiplies the components together through the total speed, so they re-couple and no superposition principle exists to rebuild solutions. **5.** The quadratic profile has two regimes rather than one timescale: early on ($v \ll v_{\mathrm{ter}}$) the motion mimics free fall, and only after crossing over does it saturate; the linear case instead has a single exponential with one universal time constant from the first instant. **6.** $v_x(t) = v_{x0}\,m/(m + c\,v_{x0}t)$: a hyperbolic inverse-in-time decay, not an exponential. The deceleration is proportional to $v_x$ times the total speed, so as $v_x$ shrinks the braking weakens only partly, leaving a long algebraic tail (and a logarithmic horizontal displacement). **7.** $R_f = c v_0^2/(mg) = (v_0/v_{\mathrm{ter}})^2$: the drag force at launch measured against the weight. As $R_f \to 0$ vacuum ballistics hold with corrections of that order; at $R_f \gtrsim 1$ drag dominates the flight shape and the vacuum parabola fails qualitatively. A hard-hit baseball sits near or above unity, which is why its range is roughly half the vacuum estimate. **8.** The filter is light with large frontal area: its drag ratio is large immediately, its terminal speed is small, and it sits squarely in the quadratic regime, saturating within centimetres. The bearing is dense: gravity outruns drag over the whole observed distance ($R_f \ll 1$), so it falls near-free-fall and its terminal speed is unreachable in a room-sized drop.
+
+The block-specific trap is mixing the regimes: applying the exponential relaxation formula to a quadratic-drag fall, or reading the inverse-time horizontal tail as exponential, is the error that throws terminal speeds off by factors set by the object's size.
+
+</div>
+</details>
+
+:::
+
+:::note[Quick check]
+
+1. (E) Describe how a projectile's trajectory under drag differs in shape from the vacuum parabola.
+2. (E) Explain why a uniform magnetic field changes a charged particle's direction but never its speed.
+3. (M) Derive the cyclotron frequency from the circular-orbit condition, and identify the physical quantity it does not depend on.
+4. (M) Explain, in terms of the two velocity components, why the horizontal range under drag falls short of the vacuum range at the same launch speed and angle.
+5. (M) Taylor treats the charged particle in a magnetic field in the same chapter as drag. Attempt the structural pairing: what do the two problems genuinely share?
+6. (M) State where Stokes' linear drag law holds and where the quadratic law takes over, in terms of the Reynolds number.
+7. (H) Attempt the modelling loop: given a measured $v(t)$ curve for an unknown sphere descending in air, decide which drag law applies and how.
+8. (H) What does the no-closed-form lesson prescribe for choosing between perturbation theory and numerical integration?
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 7: the Reynolds number is computable straight from the recorded speeds -- start there, and let the shape of the relaxation curve confirm what it suggests.
+
+Slot 8: ask what each method assumes about the size of the drag-to-weight ratio, and which assumption survives when that ratio approaches unity.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Symmetry is lost: the peak migrates toward the launch side, the way down is steeper than the way up was, the particle lands at a sharper angle than it was fired at, and both range and peak height come in below the drag-free numbers at equal launch speed. **2.** The force $q\mathbf{v}\times\mathbf{B}$ stands perpendicular to $\mathbf{v}$ at every instant, so its power, the dot product $\mathbf{F}\cdot\mathbf{v}$, vanishes identically: zero work is done, the kinetic energy is fixed, and the field only steers the motion. **3.** Setting the magnetic force equal to the mass times centripetal acceleration gives $|q|v_{\perp}B = m v_{\perp}^2/r_c$, so $r_c = m v_{\perp}/(|q|B)$ and $\omega_c = v_{\perp}/r_c = |q|B/m$. The speed cancels in the ratio: the frequency is independent of how fast the particle travels. **4.** Drag bleeds $v_x$ without pause while gravity plus drag steepen the descent, so the projectile both advances more slowly and stays aloft for less time; the two losses multiply, compounding the range shortfall beyond what either factor alone would predict. **5.** Both forces depend on velocity rather than position, so energy bookkeeping alone cannot deliver the trajectory -- the equations of motion must be integrated in time. Both couple the velocity components to each other, and both hand the problem a characteristic scale (the relaxation time $\tau$, the inverse cyclotron frequency) that organises the solution. **6.** Stokes' law holds at $\mathrm{Re} \ll 1$, the creeping-flow limit where viscosity beats inertia. The quadratic law describes $\mathrm{Re} \gg 1$, where separated, turbulent flow makes resistance scale with the square of the speed. For millimetre-scale objects in air the crossover sits at everyday falling speeds, so raindrops abandon the linear regime almost at once. **7.** Compute the Reynolds number at the observed speeds first -- it is the regime selector. Then test the curve's shape: a single-exponential relaxation with one time constant indicates the linear law, while early free-fall behaviour bending into a plateau identifies the quadratic law, with the plateau itself fixing $v_{\mathrm{ter}} = \sqrt{mg/c}$ as a consistency check. **8.** Perturbation theory earns its keep when the drag ratio is small: expand range and height in powers of $R_f \ll 1$, keep the leading corrections, and the results stay interpretable. Numerical integration takes over once $R_f$ reaches order unity: the expansion drifts from the true trajectory, and stepping the coupled equations is cheaper than pretending the series still converges to anything useful.
+
+The block-specific trap is the vacuum carry-over: reusing the symmetric parabola once $R_f \sim 1$, or crediting the magnetic field with work because the particle curves, is the mistake this chapter exists to break.
+
+</div>
+</details>
+
+:::
+
+## Cross-References
+
+- **[Newtonian Mechanics Review](/1-classical-mechanics/1_newtonian-mechanics-review/)**: The modelling loop invoked here (propose, state the domain of validity, measure, revise) is introduced with Newton's second law in the course's opening chapter.
+- **[Small Oscillations and Normal Modes](/1-classical-mechanics/7_small-oscillations-and-normal-modes/)**: Terminal velocity is an attracting fixed point in velocity space, the same equilibrium-and-stability language used there for potentials.
+- **[Nonlinear Dynamics and Chaos](/1-classical-mechanics/12_nonlinear-dynamics-and-chaos/)**: The coupled quadratic-drag equations are a concrete nonlinear system where fixed-point language and numerical integration pay off.
+
+- [Calculus](https://mathematics.wyattau.com/docs/calculus)
+- [Vector Calculus](https://mathematics.wyattau.com/2-linear-algebra/)
+- [Differential Equations](https://mathematics.wyattau.com/docs/differential-equations)
+
+## Related in this track
+
+- [Newtonian Mechanics Review](/1-classical-mechanics/1_newtonian-mechanics-review/)
+- [Nonlinear Dynamics and Chaos](/1-classical-mechanics/12_nonlinear-dynamics-and-chaos/)
+- [Classical Field Theory](/1-classical-mechanics/13_classical-field-theory/)
+- [Small Oscillations and Normal Modes](/1-classical-mechanics/7_small-oscillations-and-normal-modes/)
 
 ---
 
@@ -1095,19 +1974,19 @@ space. This underlies the ergodic hypothesis of statistical mechanics.
 **Definition.** The **Poisson bracket** of two functions $f(q, p, t)$ and $g(q, p, t)$ is:
 
 $$
-\{f, g\} = \sum_{j=1}^n \left(\frac{\partial f}{\partial q_j}\frac{\partial g}{\partial p_j} - \frac{\partial f}{\partial p_j}\frac{\partial g}{\partial q_j}\right)
+{f, g} = \sum_{j=1}^n \left(\frac{\partial f}{\partial q_j}\frac{\partial g}{\partial p_j} - \frac{\partial f}{\partial p_j}\frac{\partial g}{\partial q_j}\right)
 $$
 
 **Theorem 4.3 (Equations of Motion via Poisson Brackets).** For any function $f(q, p, t)$:
 
 $$
-\frac{df}{dt} = \frac{\partial f}{\partial t} + \{f, H\}
+\frac{df}{dt} = \frac{\partial f}{\partial t} + {f, H}
 $$
 
 In particular, Hamilton's equations become:
 
 $$
-\dot{q}_j = \{q_j, H\}, \quad \dot{p}_j = \{p_j, H\}
+\dot{q}_j = {q_j, H}, \quad \dot{p}_j = {p_j, H}
 $$
 
 _Proof._ Using the chain rule:
@@ -1119,7 +1998,7 @@ $$
 Substituting Hamilton's equations:
 
 $$
-\frac{df}{dt} = \frac{\partial f}{\partial t} + \sum_j \left(\frac{\partial f}{\partial q_j}\frac{\partial H}{\partial p_j} - \frac{\partial f}{\partial p_j}\frac{\partial H}{\partial q_j}\right) = \frac{\partial f}{\partial t} + \{f, H\}
+\frac{df}{dt} = \frac{\partial f}{\partial t} + \sum_j \left(\frac{\partial f}{\partial q_j}\frac{\partial H}{\partial p_j} - \frac{\partial f}{\partial p_j}\frac{\partial H}{\partial q_j}\right) = \frac{\partial f}{\partial t} + {f, H}
 $$
 
 $\blacksquare$
@@ -1128,31 +2007,31 @@ $\blacksquare$
 
 **Theorem 4.4.** The Poisson bracket satisfies:
 
-1. **Antisymmetry:** $\{f, g\} = -\{g, f\}$
-2. **Linearity:** $\{af + bg, h\} = a\{f, h\} + b\{g, h\}$ for constants $a, b$
-3. **Leibniz rule:** $\{fg, h\} = f\{g, h\} + \{f, h\}g$
-4. **Jacobi identity:** $\{f, \{g, h\}\} + \{g, \{h, f\}\} + \{h, \{f, g\}\} = 0$
+1. **Antisymmetry:** ${f, g} = -{g, f}$
+2. **Linearity:** ${af + bg, h} = a{f, h} + b{g, h}$ for constants $a, b$
+3. **Leibniz rule:** ${fg, h} = f{g, h} + {f, h}g$
+4. **Jacobi identity:** ${f, {g, h}} + {g, {h, f}} + {h, {f, g}} = 0$
 
 _Proof._ Properties (1)--(3) follow directly from the definition. For the Jacobi identity, write out
 the terms explicitly:
 
 $$
-\{f, \{g, h\}\} = \sum_j \frac{\partial f}{\partial q_j}\frac{\partial}{\partial p_j}\sum_k \left(\frac{\partial g}{\partial q_k}\frac{\partial h}{\partial p_k} - \frac{\partial g}{\partial p_k}\frac{\partial h}{\partial q_k}\right) - \sum_j \frac{\partial f}{\partial p_j}\frac{\partial}{\partial q_j}\sum_k \left(\frac{\partial g}{\partial q_k}\frac{\partial h}{\partial p_k} - \frac{\partial g}{\partial p_k}\frac{\partial h}{\partial q_k}\right)
+{f, {g, h}} = \sum_j \frac{\partial f}{\partial q_j}\frac{\partial}{\partial p_j}\sum_k \left(\frac{\partial g}{\partial q_k}\frac{\partial h}{\partial p_k} - \frac{\partial g}{\partial p_k}\frac{\partial h}{\partial q_k}\right) - \sum_j \frac{\partial f}{\partial p_j}\frac{\partial}{\partial q_j}\sum_k \left(\frac{\partial g}{\partial q_k}\frac{\partial h}{\partial p_k} - \frac{\partial g}{\partial p_k}\frac{\partial h}{\partial q_k}\right)
 $$
 
 Expanding and collecting terms, the second-order mixed partial derivatives cancel in groups of three
 (by equality of mixed partials), yielding the Jacobi identity. $\blacksquare$
 
 **Theorem 4.5.** A quantity $f$ is a constant of motion if and only if
-$\partial f/\partial t + \{f, H\} = 0$. If $f$ does not depend explicitly on time, $f$ is conserved
-if and only if $\{f, H\} = 0$.
+$\partial f/\partial t + {f, H} = 0$. If $f$ does not depend explicitly on time, $f$ is conserved
+if and only if ${f, H} = 0$.
 
 _Proof._ Immediate from Theorem 4.3 with $df/dt = 0$. $\blacksquare$
 
 **Fundamental Poisson Brackets:**
 
 $$
-\{q_j, q_k\} = 0, \quad \{p_j, p_k\} = 0, \quad \{q_j, p_k\} = \delta_{jk}
+{q_j, q_k} = 0, \quad {p_j, p_k} = 0, \quad {q_j, p_k} = \delta_{jk}
 $$
 
 ## Counterexamples worth knowing by name
@@ -1181,11 +2060,11 @@ statistical mechanics module.
 1. (Lagrangian.) Show that the Legendre transform is an involution: applying it
    twice returns the original Lagrangian. Where is convexity used?
 2. (Noether.) For a particle in a central potential, show that rotational
-   symmetry gives $\{L_z, H\} = 0$ and hence $L_z$ is conserved.
+   symmetry gives ${L_z, H} = 0$ and hence $L_z$ is conserved.
 3. (Statistical mechanics.) Show that the microcanonical measure on the energy
    surface $H = E$ is invariant under the flow, using Liouville's theorem.
 4. (Symplectic structure.) Show that the Poisson bracket can be written
-   $\{f, g\} = \omega(X_f, X_g)$ where $\omega$ is the symplectic form.
+   ${f, g} = \omega(X_f, X_g)$ where $\omega$ is the symplectic form.
 5. (Hamilton-Jacobi.) Show that if $S(q, \alpha, t)$ is a complete integral
    depending on constants $\alpha$, then the $p = \partial S/\partial q$ and
    $\beta = \partial S/\partial \alpha$ are constant along solutions.
@@ -1300,7 +2179,7 @@ The trap is assuming the naive reading suffices: the mistake is treating a surfa
 4. (M) Prove Liouville's theorem's consequence for phase-space volume, and sketch the picture it supports.
 5. (M) Derive $dH/dt = 0$ when the Lagrangian has no explicit time dependence, and decide whether the converse holds.
 6. (M) Derive Hamilton's equations for the harmonic oscillator, and name the phase-space curves.
-7. (H) Compute the Poisson bracket $\{F, G\}$ of two quantities, and derive what it computes: the rate of change of $F$ under $G$'s generated flow.
+7. (H) Compute the Poisson bracket ${F, G}$ of two quantities, and derive what it computes: the rate of change of $F$ under $G$'s generated flow.
 8. (H) Contrast the Lagrangian and Hamiltonian pictures: derive which variables each uses, and decide which formulation makes conserved quantities visible.
 
 <details class="wn-spoiler">
@@ -1323,10 +2202,15 @@ special case $G = H$.
 
 **1.** Momentum conjugate to a coordinate is $\partial L/\partial\dot{q}$, and Hamilton's pair reads $\dot{q} = \partial H/\partial p$, $\dot{p} = -\partial H/\partial q$. The tempting shortcut is reading H as just the total energy; the error is that the Legendre transform's invertibility is what makes the formulation work, and H equals E only when the constraints are time-independent. **2.** H = p^2/(2m) + V(x): the total energy, conserved when V has no explicit time dependence. **3.** H(q, p) = p v - L with v solved from p = partial L / partial v; invertible when L is convex in v. **4.** The phase-space flow preserves volumes: the density of states moving through phase space is constant. **5.** No explicit time dependence makes H itself the conserved quantity: dH/dt = partial H / partial t = 0. **6.** q-dot = p/m and p-dot = -k q: ellipses in phase space, clockwise, centred at the origin. **7.** The rate of change of any quantity F along the flow: dF/dt = the Poisson bracket of F with H. **8.** Lagrangian: positions and velocities, second-order equations; Hamiltonian: positions and momenta, doubled first-order equations with phase-space geometry.
 
+The trap is reading $H$ as $T + V$ and conjugate momentum as plain
+$mv$ in every system: the error is that both identifications fail for
+velocity-dependent potentials and rheonomic constraints, and ignoring
+the Poisson bracket's antisymmetry flips the sign of every bracket
+you compute.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Cross-References
@@ -1349,7 +2233,7 @@ The Hamiltonian equals the total energy $H = T + V$ only when the potential is v
 Canonical momentum $p_j = \partial L/\partial \dot{q}_j$ is not always equal to mechanical momentum $m\dot{q}_j$. For a charged particle in a magnetic field, the canonical momentum includes the vector potential: $\mathbf{p} = m\mathbf{v} + q\mathbf{A}$. Always derive canonical momentum from the Lagrangian, not from $m\mathbf{v}$.
 
 **Mistake 3: Misapplying Poisson brackets**
-The Poisson bracket $\{f, g\}$ is antisymmetric: $\{f, g\} = -\{g, f\}$. A common error is forgetting this sign when computing brackets of position and momentum. The fundamental brackets are $\{q_j, p_k\} = \delta_{jk}$, $\{q_j, q_k\} = 0$, and $\{p_j, p_k\} = 0$. Mixing up the order changes the sign.
+The Poisson bracket ${f, g}$ is antisymmetric: ${f, g} = -{g, f}$. A common error is forgetting this sign when computing brackets of position and momentum. The fundamental brackets are ${q_j, p_k} = \delta_{jk}$, ${q_j, q_k} = 0$, and ${p_j, p_k} = 0$. Mixing up the order changes the sign.
 
 ## Related in this track
 
@@ -1401,7 +2285,7 @@ $$
 $$
 
 **Poisson bracket invariance.** Canonical transformations preserve the Poisson bracket:
-$\{F, G\}_{q,p} = \{F, G\}_{Q,P}$.
+${F, G}_{q,p} = {F, G}_{Q,P}$.
 
 **Example.** The point transformation $Q_i = q_i$ (just relabelling coordinates) with
 $P_i = p_i$ is canonical (the transformation is the identity on phase space). A non-trivial example: the rotation
@@ -1500,7 +2384,7 @@ constant over many periods.
 trajectories:
 
 $$
-\frac{d\rho}{dt} = \frac{\partial\rho}{\partial t} + \{\rho, H\} = 0
+\frac{d\rho}{dt} = \frac{\partial\rho}{\partial t} + {\rho, H} = 0
 $$
 
 This means phase space volume is conserved: a region of phase space evolves like an incompressible
@@ -2946,14 +3830,14 @@ The action-reaction pair in Newton's third law always acts on different objects.
 
 :::note[Quick check]
 
-1. (E) (E) State Newton's three laws, and give the form of the second law
+1. (E) State Newton's three laws, and give the form of the second law
    that survives variable mass.
 2. (E) In polar coordinates, which extra acceleration terms appear, and
    which motion produces them?
 3. (M) For a block on an incline with friction, attempt the failure
    condition: at which angle does the block begin to slide?
-4. (M) State the conical pendulum's geometry, and what determines its
-   period.
+4. (M) Explain the conical pendulum's geometry, and derive what
+   determines its period.
 5. (M) Derive momentum conservation for two interacting bodies from the
    third law in two lines.
 6. (M) A ball dropped from height $h$ rebounds to $h/2$. What fraction
@@ -3340,7 +4224,7 @@ the symplectic structure page.
 1. (Lagrangian.) Show that for a central potential $V(r)$ the Lagrangian is
    invariant under rotations, and recover conservation of $L_z$ from Noether's
    theorem.
-2. (Hamiltonian.) Show that if $G$ generates a symmetry then $\{G, H\} = 0$,
+2. (Hamiltonian.) Show that if $G$ generates a symmetry then ${G, H} = 0$,
    connecting the Poisson-bracket statement of conservation to Noether's.
 3. (Relativity.) Show that the Lagrangian of a free relativistic particle,
    $L = -mc^2\sqrt{1 - v^2/c^2}$, is invariant under Lorentz boosts up to a
@@ -3354,7 +4238,7 @@ the symplectic structure page.
 :::note[Quick check]
 
 1. (E) Define a representation and a character of a group.
-2. (E) State Noether's theorem in one sentence.
+2. (E) Formulate Noether's theorem in one sentence.
 3. (M) Prove energy conservation from time-translation symmetry.
 4. (M) Why does the minus sign in L = T - V matter? Attempt L = T + V.
 5. (M) Derive the Euler-Lagrange equation from Hamilton's principle.
@@ -3376,6 +4260,8 @@ See the chapter's content for the mechanism behind each answer; the trap vocabul
 <div class="wn-spoiler-body">
 
 **1.** A representation is a homomorphism into GL(V); the character is its trace function, constant on conjugacy classes. **2.** Every continuous symmetry of the action produces one conserved quantity, one-to-one. **3.** The chain rule with the Euler-Lagrange equation turns dL/dt into d/dt (q-dot partial L / partial q-dot - L) = 0: the energy E is conserved. **4.** The force term flips: particles accelerate up potential gradients instead of down them, contradicting experiment. The minus sign is physics, not convention. **5.** Stationary action plus integration by parts plus the fundamental lemma gives the Euler-Lagrange equation for every coordinate. **6.** Symmetric: both swing together at sqrt(g/l); antisymmetric: opposite swing at sqrt(g/l + 2k/m) for coupling strength k. **7.** Rotation about the intermediate principal axis is unstable, small wobbles growing exponentially; Dzhanibekov's 1985 wing-nut flips aboard Salyut 7 demonstrated it. **8.** d'Alembert's virtual-work principle and Hamilton's stationary action; Noether's theorem links every continuous symmetry to a conservation law.
+
+The trap is treating Noether's theorem as a physics-only result: it is a statement about GROUP ACTIONS on Lagrangian systems -- the same theorem applies to any variational problem with a symmetry group.
 
 </div>
 </details>
@@ -3509,7 +4395,7 @@ $$
 x_4 = 3.2 \times 0.513 \times 0.487 = 0.799
 $$
 
-The system settles into the cycle $\{0.513, 0.799\}$. The period-2 orbit has
+The system settles into the cycle ${0.513, 0.799}$. The period-2 orbit has
 $f(x^*) = f(f(x^*)) = x^*$ with $f(x) = rx(1-x)$.
 
 To find the period-2 points analytically: solve $f(f(x)) = x$ while excluding the fixed points of
@@ -3536,7 +4422,7 @@ At $r = 3.2$: the solutions are $x^* = 0.5130$ and $x^* = 0.7995$ Matching our n
 2. **Canonical transformations are not coordinate transformations:** A canonical transformation
    changes both coordinates and momenta in a way that preserves Hamilton's equations. Not every
    coordinate transformation $(q, p) \to (Q, P)$ is canonical. The test is whether the Poisson
-   brackets $\{Q_i, Q_j\} = \{P_i, P_j\} = 0$ and $\{Q_i, P_j\} = \delta_{ij}$ are preserved.
+   brackets ${Q_i, Q_j} = {P_i, P_j} = 0$ and ${Q_i, P_j} = \delta_{ij}$ are preserved.
 
 3. **The adiabatic theorem requires slowness:** The adiabatic invariant $E/\omega$ is conserved only
    when $\dot{\omega}/\omega^2 \ll 1$ (the parameter changes slowly compared to the period). For
@@ -3960,20 +4846,20 @@ theorem), assuming neither quantity depends explicitly on time.
 <details>
 <summary>Solution</summary>
 
-Let $f$ and $g$ be conserved, so $\{f, H\} = 0$ and $\{g, H\} = 0$. Using the Jacobi identity:
+Let $f$ and $g$ be conserved, so ${f, H} = 0$ and ${g, H} = 0$. Using the Jacobi identity:
 
 $$
-\{f, \{g, H\}\} + \{g, \{H, f\}\} + \{H, \{f, g\}\} = 0
+{f, {g, H}} + {g, {H, f}} + {H, {f, g}} = 0
 $$
 
-The first term vanishes since $\{g, H\} = 0$. The second term:
-$\{g, \{H, f\}\} = \{g, -\{f, H\}\} = -\{g, 0\} = 0$. Therefore:
+The first term vanishes since ${g, H} = 0$. The second term:
+${g, {H, f}} = {g, -{f, H}} = -{g, 0} = 0$. Therefore:
 
 $$
-\{H, \{f, g\}\} = 0 \implies \frac{d}{dt}\{f, g\} = \{f, g\} = 0
+{H, {f, g}} = 0 \implies \frac{d}{dt}{f, g} = {f, g} = 0
 $$
 
-(since neither depends explicitly on time). So $\{f, g\}$ is conserved. $\blacksquare$
+(since neither depends explicitly on time). So ${f, g}$ is conserved. $\blacksquare$
 
 **If you get this wrong, revise:** Section 4.8 (Poisson brackets, properties, and Jacobi identity).
 
@@ -4182,7 +5068,7 @@ mass).
 
 ### Problem 12
 
-Show that the Poisson brackets $\{L_x, L_y\} = L_z$ and its cyclic permutations hold, where
+Show that the Poisson brackets ${L_x, L_y} = L_z$ and its cyclic permutations hold, where
 $\mathbf{L} = \mathbf{r} \times \mathbf{p}$ is the angular momentum.
 
 <details>
@@ -4191,7 +5077,7 @@ $\mathbf{L} = \mathbf{r} \times \mathbf{p}$ is the angular momentum.
 $L_x = yp_z - zp_y$, $L_y = zp_x - xp_z$, $L_z = xp_y - yp_x$.
 
 $$
-\{L_x, L_y\} = \frac{\partial L_x}{\partial x}\frac{\partial L_y}{\partial p_x} - \frac{\partial L_x}{\partial p_x}\frac{\partial L_y}{\partial x} + \frac{\partial L_x}{\partial y}\frac{\partial L_y}{\partial p_y} - \frac{\partial L_x}{\partial p_y}\frac{\partial L_y}{\partial y} + \frac{\partial L_x}{\partial z}\frac{\partial L_y}{\partial p_z} - \frac{\partial L_x}{\partial p_z}\frac{\partial L_y}{\partial z}
+{L_x, L_y} = \frac{\partial L_x}{\partial x}\frac{\partial L_y}{\partial p_x} - \frac{\partial L_x}{\partial p_x}\frac{\partial L_y}{\partial x} + \frac{\partial L_x}{\partial y}\frac{\partial L_y}{\partial p_y} - \frac{\partial L_x}{\partial p_y}\frac{\partial L_y}{\partial y} + \frac{\partial L_x}{\partial z}\frac{\partial L_y}{\partial p_z} - \frac{\partial L_x}{\partial p_z}\frac{\partial L_y}{\partial z}
 $$
 
 Computing each term:
@@ -4204,7 +5090,7 @@ Computing each term:
 - $\partial L_x/\partial p_z = y$, $\partial L_y/\partial z = p_x$: contributes $-y p_x$
 
 $$
-\{L_x, L_y\} = xp_y - yp_x = L_z \quad \blacksquare
+{L_x, L_y} = xp_y - yp_x = L_z \quad \blacksquare
 $$
 
 The cyclic permutations follow by the same method.
@@ -4403,25 +5289,25 @@ diverges (without damping).
 
 ### Problem 17
 
-Compute $\{H, H\}$ and $\{q_j, p_k\}$ directly from the definition of the Poisson bracket. Show that
-$\{q_j, p_k\} = \delta_{jk}$.
+Compute ${H, H}$ and ${q_j, p_k}$ directly from the definition of the Poisson bracket. Show that
+${q_j, p_k} = \delta_{jk}$.
 
 <details>
 <summary>Solution</summary>
 
-For $\{H, H\}$:
+For ${H, H}$:
 
 $$
-\{H, H\} = \sum_j \left(\frac{\partial H}{\partial q_j}\frac{\partial H}{\partial p_j} - \frac{\partial H}{\partial p_j}\frac{\partial H}{\partial q_j}\right) = 0
+{H, H} = \sum_j \left(\frac{\partial H}{\partial q_j}\frac{\partial H}{\partial p_j} - \frac{\partial H}{\partial p_j}\frac{\partial H}{\partial q_j}\right) = 0
 $$
 
 By antisymmetry of the Poisson bracket. (Also follows from Theorem 4.5 since $H$ is conserved when
 $\partial H/\partial t = 0$.)
 
-For $\{q_j, p_k\}$:
+For ${q_j, p_k}$:
 
 $$
-\{q_j, p_k\} = \sum_l \left(\frac{\partial q_j}{\partial q_l}\frac{\partial p_k}{\partial p_l} - \frac{\partial q_j}{\partial p_l}\frac{\partial p_k}{\partial q_l}\right)
+{q_j, p_k} = \sum_l \left(\frac{\partial q_j}{\partial q_l}\frac{\partial p_k}{\partial p_l} - \frac{\partial q_j}{\partial p_l}\frac{\partial p_k}{\partial q_l}\right)
 $$
 
 $$
@@ -4795,7 +5681,7 @@ $\blacksquare$
 
 ## Intuition
 
-Rigid body dynamics is the physics of how objects spin and tumble. The inertia tensor is like a map of how resistant an object is to rotation about different axes. A figure skater pulling in their arms speeds up because the same angular momentum must be conserved with a smaller moment of inertia. The truly counterintuitive result is the tennis racket theorem: a body spinning about its intermediate axis is unstable, while rotation about the largest or smallest axis is stable. Try flipping a phone end-over-end and then side-to-side and you will see this asymmetry. Gyroscopic precession is like a spinning top following the slope of a hill it cannot fall down: gravity tries to tilt the angular momentum vector, but the torque only rotates it around the vertical, creating that characteristic wobble.
+Rigid body dynamics is the physics of how objects spin and tumble. The inertia tensor is like a map of how resistant an object is to rotation about different axes. A figure skater pulling in their arms speeds up because the same angular momentum must be conserved with a smaller moment of inertia. The truly counterintuitive result is the tennis racket theorem: a body spinning about its intermediate axis is unstable, while rotation about the largest or smallest axis is stable. Try flipping a phone end-over-end and then side-to-side and you will see this asymmetry. Gyroscopic precession is like a spinning top following the slope of a hill it cannot fall down: gravity tries to tilt the angular momentum vector, but the torque only rotates it around the vertical, creating that characteristic wobble. Point the spinning frame at the Earth itself and the transport theorem yields the Foucault pendulum's slow plane precession, derived in Section 8.10.
 
 ### 8.9 Worked Example: Inertia Tensor of a Uniform Rod
 
@@ -4841,6 +5727,109 @@ $\blacksquare$
 </details>
 :::
 
+### 8.10 The Foucault Pendulum
+
+Every equation in this chapter was so far written in a frame rigidly attached to a spinning body.
+Turn the body into the Earth and the same machinery explains the most famous demonstration in
+experimental mechanics. A pendulum keeps its swing plane fixed with respect to inertial space
+while the ground rotates underneath it; to an Earth-bound observer the plane appears to precess.
+Leon Foucault hung a $67\,\mathrm{m}$ pendulum from the dome of the Panthéon in Paris in 1851 and
+watched it happen, giving the first tabletop-scale proof that the Earth turns.
+
+**Rotating-frame equations.** For any vector $\mathbf{A}$, the time derivative taken in a frame
+rotating with angular velocity $\boldsymbol{\omega}$ relates to the inertial derivative by the
+transport theorem that carried the proof of Euler's equations in Section 8.5:
+
+$$
+\left(\frac{d\mathbf{A}}{dt}\right)_{\mathrm{space}} =
+\left(\frac{d\mathbf{A}}{dt}\right)_{\mathrm{earth}} + \boldsymbol{\omega} \times \mathbf{A}
+$$
+
+Applying it twice to the bob's position and inserting Newton's second law gives the pendulum's
+equation in the Earth-fixed frame:
+
+$$
+m\ddot{\mathbf{r}} = \mathbf{T} + m\mathbf{g} - 2m\,\boldsymbol{\omega}\times\dot{\mathbf{r}}
+- m\,\boldsymbol{\omega}\times(\boldsymbol{\omega}\times\mathbf{r})
+$$
+
+Two fictitious forces appear. The centrifugal term is static in the Earth frame: it reduces
+apparent weight by up to $0.35\%$ at the equator (about half that in Paris) and merely defines the
+plumb-line vertical the pendulum hangs along; it cannot rotate anything. The Coriolis term is the
+entire effect: it is velocity-dependent and nudges the bob sideways on every pass.
+
+**Geometry at latitude.** Use local axes $x$ east, $y$ north, $z$ up, and let $\lambda$ be the
+angle between the local vertical and the Earth's rotation axis ($\lambda = 0$ at the pole,
+$\lambda = 90^\circ$ at the equator; the geographic latitude is $\phi = 90^\circ - \lambda$). The
+Earth's angular velocity then has components
+
+$$
+\boldsymbol{\omega} = \Omega\left(\cos\lambda\,\hat{y} + \sin\lambda\,\hat{z}\right), \qquad
+\Omega = \frac{2\pi}{86{,}164\,\mathrm{s}}
+$$
+
+For a pendulum of length $l$ in small oscillation, $\omega_0 = \sqrt{g/l} \gg \Omega$, the bob
+stays near $z \approx -l$ and the tension cancels the vertical terms to leading order. The
+horizontal Coriolis pieces of $-2\boldsymbol{\omega}\times\dot{\mathbf{r}}$ give
+
+$$
+\ddot{x} = -\omega_0^2 x + 2\Omega\cos\lambda\,\dot{y}, \qquad
+\ddot{y} = -\omega_0^2 y - 2\Omega\cos\lambda\,\dot{x}
+$$
+
+while the vertical piece $2\Omega\sin\lambda\,\dot{x}$ only modulates the tension, negligibly.
+
+**Solving by complex amplitude.** Combine the horizontal coordinates into the complex displacement
+$q = x + iy$; the two equations collapse to one:
+
+$$
+\ddot{q} + 2i\,\Omega\cos\lambda\,\dot{q} + \omega_0^2 q = 0
+$$
+
+Trying $q \propto e^{i\nu t}$ gives $\nu \approx -\Omega\cos\lambda \pm \omega_0$ to first order in
+$\Omega/\omega_0$, so
+
+$$
+q(t) = e^{-i\Omega\cos\lambda\, t}\left(Ae^{i\omega_0 t} + Be^{-i\omega_0 t}\right)
+$$
+
+The bracket is the ordinary planar swing at frequency $\omega_0$ -- a straight line for a pure
+back-and-forth release, a thin ellipse otherwise. The factor multiplying it rotates the entire
+pattern: the swing plane precesses about the vertical at rate
+
+$$
+\Omega_{\mathrm{prec}} = \Omega\cos\lambda = \Omega\sin\phi
+$$
+
+**Direction and limits.** The sign follows from the exponent. In the northern hemisphere
+($\cos\lambda \gt 0$) the plane rotates clockwise as seen from above; in the southern hemisphere
+it rotates counterclockwise; at the equator ($\lambda = 90^\circ$) it does not rotate at all. The
+pole checks the sign: there the swing plane is genuinely fixed in inertial space while the Earth
+turns counterclockwise beneath it, so an Earth-bound observer sees the plane sweep clockwise once
+per sidereal day, exactly as $\Omega\cos 0 = \Omega$ predicts. Note that this precession is
+kinematic -- a fictitious-force bookkeeping effect of the observer's rotating frame -- unlike the
+top precession of Section 8.7, which is driven by a real gravitational torque. Latitude encodes the
+whole geometry in one number: near the equator the effect dies out as $\cos\lambda \to 0$, which is
+why a pendulum in Quito barely drifts while one in Reykjavik nearly keeps pace with the sky, and a
+museum pendulum in the southern hemisphere simply runs the mirror image, counterclockwise.
+
+**Honest magnitudes.** The effect is real but small, and the numbers deserve care. The Panthéon
+pendulum had $l = 67\,\mathrm{m}$, giving the slow swing period
+$T = 2\pi\sqrt{l/g} \approx 16.4\,\mathrm{s}$. Paris sits at $\phi \approx 48.85^\circ$, so the
+plane turned at $\Omega\sin\phi \approx 5.5 \times 10^{-5}\,\mathrm{rad/s} \approx 11.3^\circ$ per
+hour, clockwise: a full circuit takes about $31.8\,\mathrm{h}$, roughly $271^\circ$ per day. Per
+swing the shift is only about $0.05^\circ$ -- invisible from one pass to the next, which is why the
+effect escaped notice for centuries. A bob moving at $0.4\,\mathrm{m/s}$ through the bottom of its
+arc feels a Coriolis acceleration $2\Omega v \approx 6 \times 10^{-5}\,\mathrm{m/s^2}$, roughly six
+millionths of $g$: the interest lies not in any single kick but in the relentless accumulation.
+Foucault's design insight was to make that accumulation visible -- a long wire for a slow,
+persistent swing and a heavy $28\,\mathrm{kg}$ bob to ride through air damping. Air resistance, not
+physics, was the engineering enemy: it kills an undriven pendulum within hours, which is why museum
+installations drive the swing electromagnetically. The full solution above also shows a subtlety
+the legend omits: unless the release is a perfectly straight back-and-forth ($B = 0$ after rotation
+to the swing axis), the path is a slowly rotating thin ellipse, and the Coriolis force pumps the
+minor axis on the same timescale as it turns the major one.
+
 ## Common Mistakes
 
 **Mistake 1: Treating the moment of inertia as a scalar instead of a tensor**
@@ -4854,9 +5843,9 @@ The parallel axis theorem for the inertia tensor is $I_{jk}' = I_{jk}^{(\mathrm{
 
 :::note[Quick check]
 
-1. (E) (E) Define the inertia tensor and the role of its eigenvectors.
-2. (E) State Euler's equations of motion for torque-free rotation.
-3. (M) What are the principal axes, and why are they useful?
+1. (E) Define the inertia tensor and the role of its eigenvectors.
+2. (E) Formulate Euler's equations of motion for torque-free rotation.
+3. (M) Explain what the principal axes are, and why diagonalising into them simplifies the inertia tensor.
 4. (M) State the intermediate-axis theorem, and give its modern
    demonstration.
 5. (M) Describe the spinning top's precession and what drives it.
@@ -4892,6 +5881,8 @@ angles parameterising orientation: they locate the body frame
 relative to the lab frame. **8.** Omega = m g l / (I3 omega3):
 proportional to the weight times the lever arm, inversely to the
 spin angular momentum.
+
+The trap is reading Euler's equations as describing the body's orientation: they describe the ANGULAR VELOCITY in the body frame -- the orientation is the integral of the velocity, not the equations' output.
 
 </div>
 </details>
@@ -5439,10 +6430,10 @@ Normal modes are like the natural hum of a system. When you pluck a guitar strin
 
 :::note[Quick check]
 
-1. (E) (E) Define equilibrium and its stability in terms of the potential.
+1. (E) Define equilibrium and its stability in terms of the potential.
 2. (E) Write the matrix formulation for two coupled oscillators.
 3. (M) Define the secular equation.
-4. (M) State the orthogonality of normal modes and what it enables.
+4. (M) Explain the orthogonality of normal modes and what it enables.
 5. (M) Describe the symmetric and antisymmetric modes of two identical
    coupled pendulums, with their frequencies.
 6. (M) For the double pendulum in the small-oscillation limit, how many
@@ -5643,18 +6634,18 @@ dissipative chaos qualitatively different.
 **As equations.**
 
 $$
-\{f, g\} = \sum_{i=1}^n \left( \frac{\partial f}{\partial q_i}\frac{\partial g}{\partial p_i}
+{f, g} = \sum_{i=1}^n \left( \frac{\partial f}{\partial q_i}\frac{\partial g}{\partial p_i}
 - \frac{\partial f}{\partial p_i}\frac{\partial g}{\partial q_i} \right)
 $$
 
 and then Hamilton's equations read, for any observable $f$,
 
 $$
-\dot f = \{f, H\}.
+\dot f = {f, H}.
 $$
 
 **Why this matters for research.** The bracket makes the observables into a Lie
-algebra, and $\{q_i, p_j\} = \delta_{ij}$ is exactly the canonical
+algebra, and ${q_i, p_j} = \delta_{ij}$ is exactly the canonical
 commutation relation of quantum mechanics with $i\hbar$ times the bracket. The
 direction of quantisation runs from this structure, not from the Schrödinger
 equation; which is why deformation quantisation is formulated as a deformation
@@ -5678,7 +6669,7 @@ $n$ independent conserved quantities in involution. Then the motion is
 confined to an $n$-torus and is quasi-periodic: the system is solvable, in a
 strong sense.
 
-**As equations.** If $I = (I_1, \dots, I_n)$ satisfy $\{I_i, I_j\} = 0$ and the
+**As equations.** If $I = (I_1, \dots, I_n)$ satisfy ${I_i, I_j} = 0$ and the
 Hessian $\det(\partial^2 H/\partial I_i \partial I_j) \neq 0$, there are angle
 coordinates $\theta_i$ on the tori with
 
@@ -5727,7 +6718,7 @@ as $\varepsilon \to 0$, on which the motion remains quasi-periodic with
 frequencies satisfying a Diophantine condition
 
 $$
-|\omega \cdot k| \geq \gamma |k|^{-\tau} \quad \text{for all } k \in \mathbb{Z}^n \setminus \{0\}.
+|\omega \cdot k| \geq \gamma |k|^{-\tau} \quad \text{for all } k \in \mathbb{Z}^n \setminus {0}.
 $$
 
 **Why the Diophantine condition.** Perturbation theory produces series whose
@@ -5802,7 +6793,7 @@ ergodic; common in statistical mechanics reasoning; is unjustified.
 1. (Hamiltonian mechanics.) Verify the pendulum's separatrix has energy
    $2mg\ell$ and compute the period near it, showing the logarithmic divergence.
 2. (Noether's theorem.) Show that a symmetry of $H$ generated by $G$ implies
-   $\{G, H\} = 0$, and connect this to $G$ being an integral.
+   ${G, H} = 0$, and connect this to $G$ being an integral.
 3. (Measure theory.) Show the set of Diophantine frequencies has full measure
    for any $\tau > n - 1$, and that the set of *rationally dependent* frequency
    vectors has measure zero.
@@ -7621,7 +8612,7 @@ $\blacksquare$
 
 1. (M) Show that the time-domain fluctuation-dissipation theorem expresses the response function as a derivative of an equilibrium autocorrelation.
 2. (M) Extract the Einstein relation from the Brownian velocity correlation $\langle v(t) v(0) \rangle = (k_B T/m) e^{-t/\tau}$, and name the memory time's role.
-3. (E) State the Johnson-Nyquist spectrum and the frequency range of its whiteness.
+3. (E) Formulate the Johnson-Nyquist spectrum and the frequency range of its whiteness.
 4. (E) Write the Jarzynski equality and define its average.
 5. (M) Derive the second law from Jarzynski's equality in one line, diagnose the apparent single-trajectory violation, and give the quasi-static limit.
 6. (E) Decide where the equality was verified experimentally, and on what systems.
@@ -7701,7 +8692,7 @@ Write $T(\sigma, \sigma') = \exp[\beta J \sigma \sigma' + \beta h (\sigma + \sig
 ### 12.1 The Ising Model
 
 The Ising model is the simplest model of interacting spins on a lattice. Each site $i$ has a spin
-variable $\sigma_i \in \{-1, +1\}$.
+variable $\sigma_i \in {-1, +1}$.
 
 $$
 \mathcal{H} = -J\sum_{\langle i,j \rangle}\sigma_i\sigma_j - h\sum_i \sigma_i
@@ -7713,7 +8704,7 @@ and $h$ is the external magnetic field.
 **Partition function** (in 1D with periodic boundary conditions, $N$ spins):
 
 $$
-Z = \sum_{\{\sigma\}} \exp\!\left(\beta J \sum_i \sigma_i \sigma_{i+1} + \beta h \sum_i \sigma_i\right)
+Z = \sum_{{\sigma}} \exp\!\left(\beta J \sum_i \sigma_i \sigma_{i+1} + \beta h \sum_i \sigma_i\right)
 $$
 
 This can be evaluated using the **transfer matrix** method. Define:
@@ -7958,12 +8949,17 @@ microscopic details are precisely the coordinates it does not list.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $\mathcal{H} = -J \sum_{\langle i,j \rangle} \sigma_i \sigma_j - h \sum_i \sigma_i$ with $\sigma_i \in \{-1, +1\}$: the $J$ term rewards aligned neighbours ($J > 0$ ferromagnetic, $J < 0$ antiferromagnetic) and $h$ is the external field biasing spins one way. The tempting shortcut is replacing every spin by the mean field and calling it exact; the error is that fluctuations are the mechanism of the transition, and mean field gets the critical exponents wrong in low dimensions. **2.** $Z = \mathrm{Tr}\, \mathbf{T}^N = \lambda_+^N + \lambda_-^N$ with $\mathbf{T}$ the 2 by 2 bond matrix; in the thermodynamic limit $Z = \lambda_+^N$. The verdict: solving $m = \tanh(\beta h)$ at $h \to 0^+$ gives $m = 0$ for every finite $T$, so the 1D chain never orders: thermal fluctuations destroy long-range order in one dimension at any nonzero temperature. **3.** Add and subtract the product: $\sigma_i\sigma_j = \sigma_i\langle\sigma_j\rangle + \langle\sigma_i\rangle\sigma_j - \langle\sigma_i\rangle\langle\sigma_j\rangle + (\sigma_i - \langle\sigma_i\rangle)(\sigma_j - \langle\sigma_j\rangle)$. The decoupling drops the last (fluctuation) term: each spin now interacts with the field created by the *average*, not with individual neighbours. The trade: fluctuations vanish, correlations die, and the exponents become classical. **4.** Under the decoupling every spin feels $h_\text{eff} = h + zJm$, so $m = \tanh[\beta(zJm + h)]$; at $h = 0$, $m = 0$ solves it because $\tanh(0) = 0$: the paramagnetic solution exists at every temperature, and the question is only whether an ordered solution also exists. **5.** Wrong twice. First, mean-field is *exact* above the upper critical dimension $d_c = 4$: the discarded fluctuations are weak when each spin has many neighbours, so the "overestimate" is a theorem in high dimensions, not an approximation to apologise for. Second, the quantitative failure concentrates in the exponents ($\beta = 1/2$ against $1/8$; $\gamma = 1$ against $7/4$): what mean-field gets wrong is the *size* of fluctuations near $T_c$, and that is where the real physics of low dimensions lives. The right reading: keep mean-field as the $d > 4$ truth and the fluctuation corrections as the low-dimensional story. **6.** For $\beta zJm < 1$ the linear term dominates and only $m = 0$ solves $m = \tanh(\beta zJm)$; for $\beta zJm > 1$ the linear coefficient exceeds unity and a nonzero fixed point appears continuously, so $T_c^{\text{MF}} = zJ/k_B$ is exactly where the expansion's coefficient passes through one: the transition is the loss of stability of the paramagnetic solution. **7.** From $m \propto (T_c - T)^{1/2}$: $\beta^{\text{MF}} = 1/2$; from the susceptibility's divergence $\gamma^{\text{MF}} = 1$; from the specific heat's jump $\alpha^{\text{MF}} = 0$; from the correlation length $\nu^{\text{MF}} = 1/2$. Onsager's exact values: $\beta = 1/8$, $\gamma = 7/4$, $\nu = 1$. The largest failure is $\beta$: the order parameter's approach to zero is four times slower than mean-field claims, because critical fluctuations (droplets of flipped spins at every scale, M5's opalescence) eat most of the ordered moment. **8.** Universality: the critical exponents depend only on the dimension of space and the symmetry of the order parameter, not on lattice structure, coupling constants, or microscopic chemistry. So iron and a nearest-neighbour Ising lattice on different geometries share exponents (same symmetry class), while changing the symmetry class (Ising to XY to Heisenberg) moves them. What two ferromagnets cannot change about each other: their shared exponents; what they can: their $T_c$, their $\gamma$-amplitudes, and everything away from the critical point.
+**1.** $\mathcal{H} = -J \sum_{\langle i,j \rangle} \sigma_i \sigma_j - h \sum_i \sigma_i$ with $\sigma_i \in {-1, +1}$: the $J$ term rewards aligned neighbours ($J > 0$ ferromagnetic, $J < 0$ antiferromagnetic) and $h$ is the external field biasing spins one way. The tempting shortcut is replacing every spin by the mean field and calling it exact; the error is that fluctuations are the mechanism of the transition, and mean field gets the critical exponents wrong in low dimensions. **2.** $Z = \mathrm{Tr}\, \mathbf{T}^N = \lambda_+^N + \lambda_-^N$ with $\mathbf{T}$ the 2 by 2 bond matrix; in the thermodynamic limit $Z = \lambda_+^N$. The verdict: solving $m = \tanh(\beta h)$ at $h \to 0^+$ gives $m = 0$ for every finite $T$, so the 1D chain never orders: thermal fluctuations destroy long-range order in one dimension at any nonzero temperature. **3.** Add and subtract the product: $\sigma_i\sigma_j = \sigma_i\langle\sigma_j\rangle + \langle\sigma_i\rangle\sigma_j - \langle\sigma_i\rangle\langle\sigma_j\rangle + (\sigma_i - \langle\sigma_i\rangle)(\sigma_j - \langle\sigma_j\rangle)$. The decoupling drops the last (fluctuation) term: each spin now interacts with the field created by the *average*, not with individual neighbours. The trade: fluctuations vanish, correlations die, and the exponents become classical. **4.** Under the decoupling every spin feels $h_\text{eff} = h + zJm$, so $m = \tanh[\beta(zJm + h)]$; at $h = 0$, $m = 0$ solves it because $\tanh(0) = 0$: the paramagnetic solution exists at every temperature, and the question is only whether an ordered solution also exists. **5.** Wrong twice. First, mean-field is *exact* above the upper critical dimension $d_c = 4$: the discarded fluctuations are weak when each spin has many neighbours, so the "overestimate" is a theorem in high dimensions, not an approximation to apologise for. Second, the quantitative failure concentrates in the exponents ($\beta = 1/2$ against $1/8$; $\gamma = 1$ against $7/4$): what mean-field gets wrong is the *size* of fluctuations near $T_c$, and that is where the real physics of low dimensions lives. The right reading: keep mean-field as the $d > 4$ truth and the fluctuation corrections as the low-dimensional story. **6.** For $\beta zJm < 1$ the linear term dominates and only $m = 0$ solves $m = \tanh(\beta zJm)$; for $\beta zJm > 1$ the linear coefficient exceeds unity and a nonzero fixed point appears continuously, so $T_c^{\text{MF}} = zJ/k_B$ is exactly where the expansion's coefficient passes through one: the transition is the loss of stability of the paramagnetic solution. **7.** From $m \propto (T_c - T)^{1/2}$: $\beta^{\text{MF}} = 1/2$; from the susceptibility's divergence $\gamma^{\text{MF}} = 1$; from the specific heat's jump $\alpha^{\text{MF}} = 0$; from the correlation length $\nu^{\text{MF}} = 1/2$. Onsager's exact values: $\beta = 1/8$, $\gamma = 7/4$, $\nu = 1$. The largest failure is $\beta$: the order parameter's approach to zero is four times slower than mean-field claims, because critical fluctuations (droplets of flipped spins at every scale, M5's opalescence) eat most of the ordered moment. **8.** Universality: the critical exponents depend only on the dimension of space and the symmetry of the order parameter, not on lattice structure, coupling constants, or microscopic chemistry. So iron and a nearest-neighbour Ising lattice on different geometries share exponents (same symmetry class), while changing the symmetry class (Ising to XY to Heisenberg) moves them. What two ferromagnets cannot change about each other: their shared exponents; what they can: their $T_c$, their $\gamma$-amplitudes, and everything away from the critical point.
+
+The trap is discarding mean field as a crude overestimate: the
+mistake is that above the upper critical dimension it is exact, and
+its real failure is quantitative, concentrated in the critical
+exponents that low-dimensional fluctuations drive away from the
+classical values.
 
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Cross-References
@@ -8572,12 +9568,12 @@ For indistinguishable particles, the phase space volume must be divided by $N!$ 
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that all microstates are equally important; the mistake is forgetting that only the accessible ones at fixed energy contribute.
 :::note[Quick check]
 
-1. (E) (E) Define the microcanonical state count $\Omega(E, V, N)$ and the entropy built on it.
+1. (E) Define the microcanonical state count $\Omega(E, V, N)$ and the entropy built on it.
 2. (E) How is temperature defined inside the microcanonical ensemble?
 3. (M) State the ideal-gas entropy's large-$N$ form (Sackur-Tetrode) and the mean energy it implies.
 4. (M) State the classical virial theorem's consequence for a power-law potential $U \propto r^n$.
 5. (M) What mechanism drives ensemble equivalence in the thermodynamic limit?
-6. (M) Write the Legendre-transform relation between microcanonical entropy and canonical free energy.
+6. (M) Derive the Legendre-transform relation between microcanonical entropy and canonical free energy.
 7. (H) What does the microcanonical picture give for the third law?
 8. (H) For the two-state paramagnet, give the multiplicity, the equation of state, and where $T \to \infty$.
 
@@ -8596,10 +9592,14 @@ Slot 1: the microcanonical ensemble is the isolated system's fixed-energy counti
 
 **1.** $\Omega(E, V, N) = \int_{E < \mathcal{H} < E + \delta E} \frac{d^{3N} q\, d^{3N} p}{N!\, h^{3N}}$, and $S = k_B \ln \Omega$. The tempting shortcut is maximising the entropy of one subsystem alone; the error is that equilibrium maximises the total entropy subject to the constraint, so the Lagrange multiplier is where temperature comes from. **2.** Through $1/T = \partial S / \partial E$: temperature is the inverse slope of the entropy versus energy. **3.** $S = N k_B [\ln(V/N) + \tfrac{3}{2} \ln(4 \pi m E / 3 N h^2) + 5/2]$; differentiating gives $E = \tfrac{3}{2} N k_B T$, equipartition recovered. **4.** $\langle K \rangle = \tfrac{n}{2} \langle U \rangle$; for the harmonic oscillator ($n = 2$) the kinetic and potential energies are equal on average. **5.** Canonical energy fluctuations scale as $\Delta E / E \sim 1/\sqrt{N}$: the energy distribution sharpens onto a delta function as $N \to \infty$, so every ensemble agrees. **6.** $F(\beta) = \inf_E [E - \beta^{-1} S(E)]$: the canonical free energy is the Legendre-Fenchel transform of the microcanonical entropy. **7.** Nernst's theorem: as $T \to 0$ the system sits in its ground state(s), so $S \to k_B \ln g_0$, zero for a non-degenerate ground state ($g_0 = 1$). **8.** $\Omega = \binom{N}{N_\uparrow}$ with $E = (2 N_\uparrow - N) \mu B$; the equation of state is $M = N \mu \tanh(\mu B / k_B T)$ (the spin-1/2 Brillouin function). $T \to \infty$ at $M = 0$, where the entropy is maximal and $1/T = 0$.
 
+The trap is defining temperature by a thermometer's response instead
+of the entropy slope: the error is that only $1/T = \partial S/\partial E$
+extends to paramagnets with negative temperature and to ensembles
+that disagree until the thermodynamic limit erases the difference.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Cross-References
@@ -11171,7 +12171,7 @@ URL: https://physics.wyattau.com/2-thermal-physics/6_the-ising-model/
 ### 6.1 Definition
 
 The **Ising model** is the simplest model of a phase transition. On a lattice of $N$ sites, each
-site $i$ has a spin variable $s_i \in \{+1, -1\}$. The Hamiltonian is
+site $i$ has a spin variable $s_i \in {+1, -1}$. The Hamiltonian is
 
 $$
 H = -J\sum_{\langle i,j\rangle} s_i s_j - h\sum_i s_i
@@ -11191,7 +12191,7 @@ _Proof (Transfer matrix method)._ Consider a chain of $N$ spins with periodic bo
 ($s_{N+1} = s_1$). The partition function is:
 
 $$
-Z = \sum_{\{s_i\}} \prod_{i=1}^{N} e^{\beta J s_i s_{i+1}}
+Z = \sum_{{s_i}} \prod_{i=1}^{N} e^{\beta J s_i s_{i+1}}
 $$
 
 Define the **transfer matrix** $\mathbf{T}$ with elements
@@ -12136,12 +13136,12 @@ Thermodynamic response functions measure how a system reacts to small changes in
 
 :::note[Quick check]
 
-1. (E) (E) Define the three canonical response functions $C_X$, $\kappa_T$, and $\alpha$.
+1. (E) Define the three canonical response functions $C_X$, $\kappa_T$, and $\alpha$.
 2. (E) State the identity linking $C_P$ and $C_V$, and evaluate it for the ideal gas.
 3. (M) Why is $C_P$ never smaller than $C_V$?
 4. (M) Generate the Maxwell relation from the Helmholtz potential $F(T,V)$.
 5. (M) Generate the Maxwell relation from the Gibbs potential $G(T,P)$.
-6. (M) State the Jacobian conversion rule for a constrained partial derivative.
+6. (M) Explain the Jacobian conversion rule for a constrained partial derivative.
 7. (H) What is the triple-product rule and its sign?
 8. (H) Use the worked example to give $C_P/C_V$ for a monatomic and a diatomic gas at room temperature.
 
@@ -13857,7 +14857,7 @@ This matches the measured solar luminosity to within a few percent, validating b
 
 ### 14.1 Definition
 
-The **Ising model** is a lattice of $N$ spin-1/2 variables $s_i \in \\{+1, -1\\}$ with Hamiltonian:
+The **Ising model** is a lattice of $N$ spin-1/2 variables $s_i \in {+1, -1}$ with Hamiltonian:
 
 $$
 H = -J \sum_{\langle i,j \rangle} s_i s_j - h \sum_i s_i
@@ -14978,7 +15978,7 @@ This is the basis for isotope separation by gaseous diffusion.
 
 ### 15.1 Shannon Entropy
 
-The **Shannon entropy** of a probability distribution $\{p_i\}$:
+The **Shannon entropy** of a probability distribution ${p_i}$:
 
 $$
 S_{\text{Shannon} = -\sum_i p_i\ln p_i}
@@ -15019,7 +16019,7 @@ the gas. The second law is upheld: $dS_{\text{gas} + dS_{\text{demon} \geq 0}}$.
 <details>
 <summary>Worked Example 15.1: Maximum Entropy Distribution</summary>
 
-Find the probability distribution on $\{1, 2, 3, \ldots\}$ that maximises $S = -\sum_n p_n\ln p_n$
+Find the probability distribution on ${1, 2, 3, \ldots}$ that maximises $S = -\sum_n p_n\ln p_n$
 subject to the constraint $\sum_n n\,p_n = \mu$ (fixed mean).
 
 Using Lagrange multipliers:
@@ -15224,7 +16224,7 @@ points.
 
 **RG flow diagram:**
 
-1. Start with a Hamiltonian $H_0$ with coupling constants $\{K_i\}$.
+1. Start with a Hamiltonian $H_0$ with coupling constants ${K_i}$.
 2. Integrate out short-wavelength modes (thin out the lattice).
 3. Rescale lengths: $x' = x/b$ ($b > 1$).
 4. Rescale spins: $\sigma' = b^{(d-2+\eta)/2}\sigma$.
@@ -15546,7 +16546,7 @@ restore the input tape.
 
 ### 20.3 Information-Theoretic Formulation
 
-The Shannon entropy of a probability distribution $\{p_i\}$ over microstates is:
+The Shannon entropy of a probability distribution ${p_i}$ over microstates is:
 
 $$
 H = -\sum_i p_i \log_2 p_i
@@ -15811,7 +16811,7 @@ URL: https://physics.wyattau.com/3-electromagnetism/11_advanced-electrodynamics/
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "11_advanced Electrodynamics", "url": "https://physics.wyattau.com/3-electromagnetism/11_advanced-electrodynamics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "11_advanced Electrodynamics", "url": "https://physics.wyattau.com/3-electromagnetism/11_advanced-electrodynamics"}]}
 
 </script>
 
@@ -18270,7 +19270,7 @@ URL: https://physics.wyattau.com/3-electromagnetism/13_plasma-physics-brief-over
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "13_plasma Physics Brief Overview", "url": "https://physics.wyattau.com/3-electromagnetism/13_plasma-physics-brief-overview"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "13_plasma Physics Brief Overview", "url": "https://physics.wyattau.com/3-electromagnetism/13_plasma-physics-brief-overview"}]}
 
 </script>
 
@@ -20227,7 +21227,7 @@ URL: https://physics.wyattau.com/3-electromagnetism/12_special-relativity-and-el
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "12_special Relativity And Electromagnetism 12", "url": "https://physics.wyattau.com/3-electromagnetism/12_special-relativity-and-electromagnetism-12"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "12_special Relativity And Electromagnetism 12", "url": "https://physics.wyattau.com/3-electromagnetism/12_special-relativity-and-electromagnetism-12"}]}
 
 </script>
 
@@ -22843,7 +23843,7 @@ If the aperture is a product $t(x, y) = t_1(x, y) \cdot t_2(x, y)$ the diffracti
 convolution of their individual transforms:
 
 $$
-\mathcal{F}\{t_1 \cdot t_2\} = \mathcal{F}\{t_1\} * \mathcal{F}\{t_2\}
+\mathcal{F}{t_1 \cdot t_2} = \mathcal{F}{t_1} * \mathcal{F}{t_2}
 $$
 
 Where $*$ denotes convolution. This explains, for example, why the double-slit pattern with finite
@@ -22869,7 +23869,7 @@ The **optical transfer function (OTF)** characterizes how an imaging system tran
 frequencies. It is the Fourier transform of the point spread function (PSF):
 
 $$
-H(f_x, f_y) = \mathcal{F}\{h(x, y)\}
+H(f_x, f_y) = \mathcal{F}{h(x, y)}
 $$
 
 The **modulation transfer function (MTF)** is the magnitude $|H(f_x, f_y)|$. For a diffraction-limited
@@ -22897,7 +23897,7 @@ $$
 U_{\mathrm{out}}(x, y) = \mathcal{F}^{-1}\{F(u, v) \cdot \mathcal{F}\{U_{\mathrm{in}}\}\}
 $$
 
-This is a convolution: $U_{\mathrm{out}} = U_{\mathrm{in}} * \mathcal{F}^{-1}\{F\}$.
+This is a convolution: $U_{\mathrm{out}} = U_{\mathrm{in}} * \mathcal{F}^{-1}{F}$.
 
 ### 7.6 Spatial Filtering
 
@@ -22926,7 +23926,7 @@ $\pi/2$ relative to the diffracted light. This is achieved with a phase ring at 
 that alters the phase of the central spot.
 
 If the input field is $U_{\mathrm{in}}(x) = e^{i\phi(x)} \approx 1 + i\phi(x)$ (for small phase
-$\phi$), the Fourier plane has a DC term $\delta(u)$ and diffracted terms $\mathcal{F}\{\phi\}$.
+$\phi$), the Fourier plane has a DC term $\delta(u)$ and diffracted terms $\mathcal{F}{\phi}$.
 The phase ring multiplies the DC term by $e^{i\pi/2}$, giving:
 
 $$
@@ -22962,7 +23962,7 @@ $$
 Wiener filtering adds a regularization term to handle noise.
 
 **Application 2: Matched Filtering.** To detect a known pattern $g(x, y)$ in an image, use a filter
-$F(u, v) = \mathcal{F}\{g\}^*$ at the Fourier plane. The output shows correlation peaks at
+$F(u, v) = \mathcal{F}{g}^*$ at the Fourier plane. The output shows correlation peaks at
 locations where the pattern appears.
 
 **Application 3: Optical Pattern Recognition.** VanderLugt filters store complex filter functions
@@ -22976,7 +23976,7 @@ $t(x) = (1 + m\cos(2\pi f_0 x))/2$.
 *Solution.* The Fourier transform of $t(x)$ is:
 
 $$
-\mathcal{F}\{t\}(u) = \frac{1}{2}\delta(u) + \frac{m}{4}\delta(u - f_0) + \frac{m}{4}\delta(u + f_0)
+\mathcal{F}{t}(u) = \frac{1}{2}\delta(u) + \frac{m}{4}\delta(u - f_0) + \frac{m}{4}\delta(u + f_0)
 $$
 
 The diffraction pattern consists of a central order at $u = 0$ and two side orders at $u = \pm f_0$,
@@ -22996,7 +23996,7 @@ Fourier optics treats lenses as analog computers that perform Fourier transforms
 ## Common Mistakes
 
 **Mistake 1: Confusing the convolution theorem for products and convolutions**
-If the aperture function is a product $t = t_1 \cdot t_2$, the diffraction pattern is the *convolution* of their Fourier transforms: $\mathcal{F}\{t_1 \cdot t_2\} = \mathcal{F}\{t_1\} * \mathcal{F}\{t_2\}$. Students often apply the theorem backwards, assuming that a product in real space gives a product in Fourier space. The correct statement is that convolution in real space corresponds to multiplication in Fourier space.
+If the aperture function is a product $t = t_1 \cdot t_2$, the diffraction pattern is the *convolution* of their Fourier transforms: $\mathcal{F}{t_1 \cdot t_2} = \mathcal{F}{t_1} * \mathcal{F}{t_2}$. Students often apply the theorem backwards, assuming that a product in real space gives a product in Fourier space. The correct statement is that convolution in real space corresponds to multiplication in Fourier space.
 
 **Mistake 2: Assuming a lens performs an exact Fourier transform without considering the paraxial approximation**
 A thin lens adds a quadratic phase factor $\exp(-ik(x^2+y^2)/(2f))$. The Fourier transform relationship at the back focal plane holds only in the paraxial approximation (small angles). For high-NA lenses or large off-axis distances, aberrations and non-paraxial effects distort the transform. Students sometimes assume the Fourier relationship is exact for all configurations.
@@ -23039,7 +24039,7 @@ The Fraunhofer diffraction pattern of an aperture with transmittance function $t
 by a plane wave is proportional to the 2D Fourier transform of the aperture function:
 
 $$
-E(u, v) \propto \iint t(x,y)\, e^{-2\pi i(ux + vy)}\, dx\, dy = \mathcal{F}\{t(x,y)\}(u, v)
+E(u, v) \propto \iint t(x,y)\, e^{-2\pi i(ux + vy)}\, dx\, dy = \mathcal{F}{t(x,y)}(u, v)
 $$
 
 Where $u = \sin\theta_x/\lambda$ and $v = \sin\theta_y/\lambda$ are the spatial frequencies.
@@ -23050,7 +24050,7 @@ $$
 I(u,v) = I_0\,|\tilde{t}(u,v)|^2
 $$
 
-Where $\tilde{t}(u,v) = \mathcal{F}\{t(x,y)\}(u,v)$ is the Fourier transform of the aperture
+Where $\tilde{t}(u,v) = \mathcal{F}{t(x,y)}(u,v)$ is the Fourier transform of the aperture
 function.
 
 _Proof._ The Huygens-Fresnel principle in the far field gives:
@@ -23068,14 +24068,14 @@ the Fourier transform. $\blacksquare$
 $t = t_1 * t_2$ The diffraction pattern is the product of the individual diffraction patterns:
 
 $$
-\mathcal{F}\{t_1 * t_2\} = \mathcal{F}\{t_1\} \cdot \mathcal{F}\{t_2\}
+\mathcal{F}{t_1 * t_2} = \mathcal{F}{t_1} \cdot \mathcal{F}{t_2}
 $$
 
 **Corollary.** If an aperture is the product $t = t_1 \cdot t_2$ The diffraction pattern is the
 convolution of the individual patterns:
 
 $$
-\mathcal{F}\{t_1 \cdot t_2\} = \mathcal{F}\{t_1\} * \mathcal{F}\{t_2\}
+\mathcal{F}{t_1 \cdot t_2} = \mathcal{F}{t_1} * \mathcal{F}{t_2}
 $$
 
 ### 10.3 Worked Example: Diffraction Grating via Fourier Transform
@@ -23277,7 +24277,7 @@ Where $(x', y')$ are coordinates in the observation plane at distance $z$ from t
 Defining spatial frequencies $f_x = x'/(\lambda z)$, $f_y = y'/(\lambda z)$:
 
 $$
-U(f_x, f_y) \propto \mathcal{F}\{t(x,y)\}(f_x, f_y)
+U(f_x, f_y) \propto \mathcal{F}{t(x,y)}(f_x, f_y)
 $$
 
 This correspondence between diffraction and Fourier transforms is the foundation of Fourier optics
@@ -23322,7 +24322,7 @@ mask (spatial filter) in this plane modifies the image:
 | Optical concept        | Fourier correspondence                    | Application              |
 | ---------------------- | ----------------------------------------- | ------------------------ |
 | Aperture function      | Input signal $t(x,y)$                    | Diffraction pattern      |
-| Fraunhofer pattern     | Fourier transform $\mathcal{F}\{t\}$      | Far-field imaging        |
+| Fraunhofer pattern     | Fourier transform $\mathcal{F}{t}$      | Far-field imaging        |
 | Lens back focal plane  | Fourier plane                             | Spatial filtering        |
 | Image plane            | Inverse Fourier transform                 | 4f imaging system        |
 | Optical transfer func  | Normalised FT of PSF                      | Resolution characterisation |
@@ -27329,7 +28329,7 @@ import { flashcards1, flashcards2, flashcards3, flashcards4 } from '@/data/flash
 
 - **Schrödinger Equation**: iℏ ∂ψ/∂t = Ĥψ. The time-dependent form governs wavefunction evolution; the time-independent form Ĥψ = Eψ gives stationary states and energy eigenvalues.
 
-- **Quantum Tunneling**: particles can penetrate classically forbidden potential barriers. The transmission coefficient T ≈ e^\{-2κL\} where κ = √(2m(V₀-E))/ℏ. Tunneling explains alpha decay, scanning tunneling microscopy, and nuclear fusion in stars.
+- **Quantum Tunneling**: particles can penetrate classically forbidden potential barriers. The transmission coefficient `T ≈ e^{-2κL}` where κ = √(2m(V₀-E))/ℏ. Tunneling explains alpha decay, scanning tunneling microscopy, and nuclear fusion in stars.
 
 - **Superposition Principle**: if ψ₁ and ψ₂ are solutions, so is αψ₁ + βψ₂. Measurement collapses the superposition to one eigenstate. This is the essence of quantum interference and entanglement.
 
@@ -29939,8 +30939,8 @@ $$
 
 Bosons: $[a_i, a_j^\dagger] = \delta_{ij}$, $[a_i, a_j] = 0$, $[a_i^\dagger, a_j^\dagger] = 0$
 
-Fermions: $\{a_i, a_j^\dagger\} = \delta_{ij}$, $\{a_i, a_j\} = 0$,
-$\{a_i^\dagger, a_j^\dagger\} = 0$
+Fermions: ${a_i, a_j^\dagger} = \delta_{ij}$, ${a_i, a_j} = 0$,
+${a_i^\dagger, a_j^\dagger} = 0$
 
 The many-body Hamiltonian for interacting fermions:
 
@@ -30153,7 +31153,7 @@ $$
 $$
 
 where $\gamma^0 = \beta$, $\gamma^i = \beta\alpha_i$, and
-$\{ \gamma^\mu, \gamma^\nu \} = 2g^{\mu\nu}$.
+${ \gamma^\mu, \gamma^\nu } = 2g^{\mu\nu}$.
 
 There are two positive-energy spinors ($E = +\sqrt{p^2c^2 + m^2c^4}$, spin up/down) and two
 negative-energy spinors ($E = -\sqrt{p^2c^2 + m^2c^4}$). The negative-energy solutions are
@@ -30421,7 +31421,7 @@ not from irreversible logic.
 
 ### 8.4 The Deutsch–Jozsa Algorithm
 
-**Problem:** Given a function $f: \{0,1\}^n \to \{0,1\}$ promised to be either constant (all 0s or
+**Problem:** Given a function $f: {0,1}^n \to {0,1}$ promised to be either constant (all 0s or
 all 1s) or balanced (exactly half 0s, half 1s), determine which.
 
 **Classical:** Requires $2^{n-1} + 1$ queries in the worst case.
@@ -33619,7 +34619,7 @@ A plane with Miller indices $(hkl)$ intersects the crystallographic axes at $a/h
 (3) Reduce to smallest integers.
 
 Negative indices are written with a bar: $(\bar{h}kl)$. Families of equivalent planes are denoted
-$\{hkl\}$.
+${hkl}$.
 
 Directions are written as $[hkl]$; families of equivalent directions as $\langle hkl \rangle$.
 
@@ -37970,7 +38970,7 @@ The dynamics of a homogeneous, isotropic universe are described by the
 
 ds^2 = -c^2 dt^2 + a(t)^2\left[\frac{dr^2}{1 - kr^2} + r^2(d\theta^2 + \sin^2\theta\,d\phi^2)\right]
 
-Where $a(t)$ is the scale factor and $k \in \{-1, 0, +1\}$ is the curvature parameter.
+Where $a(t)$ is the scale factor and $k \in {-1, 0, +1}$ is the curvature parameter.
 
 The **Friedmann equation** (from Einstein's equations with the FLRW metric):
 
@@ -45243,7 +46243,7 @@ number, not just in the final answer, is the discipline. **5.** The
 method proves the form $T = C\sqrt{L/g}$ and the absence of mass; it
 cannot reach the constant $C = 2\pi$, cannot tell you that amplitude
 dependence exists (the small-angle domain of A1), and cannot guarantee
-the input list $\{m, L, g\}$ was complete. **6.** Two quantities
+the input list ${m, L, g}$ was complete. **6.** Two quantities
 $(m, k)$, two dimensions $(M, T)$: one group, zero in fact, so the form
 is forced up to a constant: $\omega = C\sqrt{k/m}$, and $C = 2\pi/T$
 by experiment. **7.** A dimensionless number is written in nature's own
@@ -47021,6 +48021,8 @@ unbonded, moderate load and speed, no lubricant film. Regime changes
 it ignores: lubrication (a fluid film replaces junction shearing,
 $\mu$ drops a hundredfold) and ultrahigh vacuum clean-metal contact
 (junctions weld outright, seizure instead of sliding).
+
+The trap is treating friction as always opposing motion: STATIC friction opposes the TENDENCY to move -- its direction is whatever prevents sliding, not necessarily opposite to the velocity.
 
 </div>
 </details>
@@ -49721,7 +50723,7 @@ and you have weighed its primary.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that Kepler's laws are three independent rules; the mistake is forgetting that the first and second are consequences of the inverse-square law.
 :::note[Quick check]
 
-1. (E) (E) An orbit has $a = 4.0\,\text{AU}$ and $e = 0.5$. Compute the
+1. (E) An orbit has $a = 4.0\,\text{AU}$ and $e = 0.5$. Compute the
    perihelion and aphelion distances, and the period in years.
 2. (E) Compute the ratio of speeds at perihelion and aphelion for the orbit
    in item 1.
@@ -49784,10 +50786,14 @@ why a comet with angular momentum swings around rather than falling
 into the Sun, and why the effective well's shape (not the bare $1/r$)
 sets the orbit's radial motion.
 
+The trap is reading Kepler's laws as unit-free numerology: the
+mistake is dropping the $4\pi^2/GM$ from the third law, circularising
+orbits so the equal-areas speed variation vanishes, and treating the
+second focus as a physical body rather than empty geometry.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Worked Example: Halley's Comet
@@ -56879,7 +57885,7 @@ demand the experiment.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that Maxwell's equations are independent; the mistake is forgetting that the displacement current was needed to make them consistent.
 :::note[Quick check]
 
-1. (E) (E) Compute $1/\sqrt{\varepsilon_0\mu_0}$ and compare with the exact
+1. (E) Compute $1/\sqrt{\varepsilon_0\mu_0}$ and compare with the exact
    $c = 299{,}792{,}458\,\text{m/s}$.
 2. (E) A $100\,\text{pF}$ capacitor charges at $dV/dt = 2\times10^5\,
    \text{V/s}$. Compute the conduction current in the wire and the
@@ -56941,10 +57947,15 @@ two-stroke engine running on its own exhaust. The energy density is
 $\tfrac{1}{2}\varepsilon_0 E^2 + B^2/2\mu_0$, G5's stored energy
 now travelling at $c$: the wave is the capacitor's field, moving.
 
+The trap is picturing displacement current as charge drifting across
+the capacitor gap: the error is that no material motion occurs, only
+a changing electric flux that closes Ampere's law, and treating the
+four equations as separable misses how that term makes the fields
+self-renewing waves moving at $c$.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Worked Example: Reading the Speed Off the Table
@@ -58994,7 +60005,7 @@ fixture is worth microns of destiny.
 
 :::note[Quick check]
 
-1. (E) (E) An object sits $30\,\text{cm}$ from a $10\,\text{cm}$ converging
+1. (E) An object sits $30\,\text{cm}$ from a $10\,\text{cm}$ converging
    lens. Compute the image distance, magnification, and image type.
 2. (E) The same lens with the object at $5\,\text{cm}$ (inside $f$):
    compute the image distance and state the type and use.
@@ -59336,7 +60347,7 @@ rather than accumulating.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is the trap: the mistake is assuming the obvious answer survives the standard's scrutiny.
 :::note[Quick check]
 
-1. (E) (E) State both postulates, and which one contradicts Galilean speed
+1. (E) State both postulates, and which one contradicts Galilean speed
    addition.
 2. (E) A passenger moving at $0.9c$ chases a light beam. Compute the
    light's speed in the passenger's frame, and what Galileo would
@@ -59403,10 +60414,14 @@ foreshadow) needed general relativity. H4's synthesis already
 implied the constancy: Maxwell's $c = 1/\sqrt{\varepsilon_0\mu_0}$
 named no frame, and the second postulate takes that seriously.
 
+The trap is summarising the theory as everything is relative: the
+mistake is overlooking its invariants, the speed $c$ and the
+spacetime interval, and patching light's speed alone while keeping
+absolute simultaneity, which the second postulate forbids.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Worked Example: The Light Clock Preview
@@ -59681,6 +60696,8 @@ rotations preserve length: time and space are coordinates of one
 object. The twin's bent worldline accumulates less proper time the
 way the skater's pulled-in arms raised spin: geometry's
 bookkeeping, in spacetime now instead of on the stool.
+
+The trap is reading time dilation as a clock malfunction: the dilation is a property of SPACETIME itself -- two observers disagree about elapsed time because they disagree about simultaneity, not because one clock runs slow.
 
 </div>
 </details>
@@ -61235,11 +62252,11 @@ rather than asserted.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is the trap: the mistake is assuming the obvious answer survives the standard's scrutiny.
 :::note[Quick check]
 
-1. (E) (E) Compute the ground-state energy of an electron confined to a
+1. (E) Compute the ground-state energy of an electron confined to a
    $1\,\text{Å}$ box, and compare with hydrogen's $13.6\,\text{eV}$.
 2. (E) The same box, level $n = 3$: compute the energy, and the number
    of nodes in $\psi_3$.
-3. (M) State the two boundary conditions the box imposes, and why the
+3. (M) Identify the two boundary conditions the box imposes, and why the
    levels must be discrete.
 4. (M) Write the time-independent Schrödinger equation for the box, and
    verify $\psi_n$ satisfies it with $E_n$.
@@ -61303,10 +62320,15 @@ adds that the eigenfunction's square is a probability, a meaning
 no classical mode ever carried: the mathematics is old, the
 ontology is new.
 
+The trap is reading quantization as a decree forbidding other
+energies: the mistake is missing that discreteness is a boundary
+consequence, only wavelengths fitting integer half-periods survive
+the walls, and the wavefunction's value is an amplitude whose square,
+not itself, carries probability.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Worked Example: The Atom-Sized Box
@@ -62074,7 +63096,7 @@ architecture, only symmetry and shells.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is the trap: the mistake is assuming the obvious answer survives the standard's scrutiny.
 :::note[Quick check]
 
-1. (E) (E) State the electron's spin magnitude and its measured components,
+1. (E) State the electron's spin magnitude and its measured components,
    and what Stern-Gerlach displayed.
 2. (E) Compute the classical spinning-ball surface speed for a
    $2.8\times10^{-15}\,\text{m}$ electron carrying $\hbar/2$
@@ -62088,8 +63110,8 @@ The trap is assuming the naive reading suffices: the mistake is treating a surfa
    up.
 6. (M) Decide why two electrons in the same orbital must have opposite
    spins, and what quantum numbers distinguish them.
-7. (H) State what degeneracy pressure is, and compute nothing: explain
-   it in one sentence from K5's confinement energy.
+7. (H) Explain what degeneracy pressure is, computing nothing: one
+   sentence from K5's confinement energy.
 8. (H) Synthesise with L1 and K5: state which quantum numbers L1's
    treatment already had, what spin adds, and which K5 principle
    the degeneracy pressure of white dwarfs cashes.
@@ -62141,10 +63163,15 @@ adds the fourth number and the exclusion that fills shells in
 order; white dwarfs cash K5's confinement-energy currency at
 stellar density: the atom's lesson repeated at a star's gravity.
 
+The trap is modelling spin as a classical ball's rotation: the error
+is that the model demands surface speeds beyond light and misses the
+two-turn return of spin-1/2, and calling exclusion a repulsive force
+cannot explain white dwarfs, which stand on degeneracy pressure
+instead.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Worked Example: The First Three Periods
@@ -62608,14 +63635,14 @@ scale, and the Higgs's role in your mass is the one per cent.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is the trap: the mistake is assuming the obvious answer survives the standard's scrutiny.
 :::note[Quick check]
 
-1. (E) (E) List the standard model's twelve matter particles by generation,
+1. (E) List the standard model's twelve matter particles by generation,
    and state what repeats.
 2. (E) Compute a proton's charge from its $uud$ quarks ($+2/3$,
    $+2/3$, $-1/3$), and a neutron's from $udd$.
 3. (M) State the four forces, their carriers, and their relative
    strengths at femtometre scale.
-4. (M) State what beta decay's $d \to u$ conversion means for the
-   nucleus, and which carrier does it.
+4. (M) Explain what beta decay's $d \to u$ conversion means for the
+   nucleus, and name the carrier that does it.
 5. (M) Trap: "the LHC found the particle that gives everything mass."
    Decide the two half-truths.
 6. (M) Compute the energy a free quark pair would need: attempt to
@@ -62679,10 +63706,15 @@ ledger weighs the confined field: the strong field's energy is
 mass, the same accounting that made the Sun lose four million
 tonnes a second.
 
+The trap is crediting the Higgs with all mass: the mistake is that it
+sets only the elementary particles' masses, while protons and nuclei
+draw nearly all of theirs from confined QCD field energy, and reading
+the particle generations as arbitrary hides the multiplet pattern
+that predicted the discoveries.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Worked Example: Reading a Collision
@@ -63140,7 +64172,7 @@ the industry's strangest temperature requirement.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is the trap: the mistake is assuming the obvious answer survives the standard's scrutiny.
 :::note[Quick check]
 
-1. (E) (E) Compute the slope definition's reading for the ideal gas: show
+1. (E) Compute the slope definition's reading for the ideal gas: show
    $1/T = 3Nk/2E$, and recover F3's energy.
 2. (E) State which entropy changes when heat flows, and why the second
    law picks the direction.
@@ -63203,10 +64235,15 @@ the exact move (multiply the count, take the log): entropy and
 temperature are counting's slope, in every system from spin solid
 to star.
 
+The trap is ranking negative temperature below absolute zero: the
+mistake is reading the wrong axis, since hotness wraps through
+infinity and a population-inverted spectrum, possible only behind a
+bounded energy ceiling, dumps heat into every positive-temperature
+system.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Worked Example: The Spin System's Thermometer
@@ -63683,7 +64720,7 @@ the next floor, held by the same principle with a heavier fermion.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is the trap: the mistake is assuming the obvious answer survives the standard's scrutiny.
 :::note[Quick check]
 
-1. (E) (E) State the occupancy formulas for bosons and fermions, and what
+1. (E) State the occupancy formulas for bosons and fermions, and what
    the $+1$ versus $-1$ encodes.
 2. (E) Compute the Bose-Einstein condensation temperature for
    rubidium-87 ($n = 10^{14}\,\text{cm}^{-3}$, $m = 1.44\times
@@ -63754,10 +64791,15 @@ rule L2's fermions obeyed and M4's bosons obey inversely; and K1's
 blackbody spectrum is precisely Bose counting plus mode density:
 Planck's law stated as a photon occupancy curve.
 
+The trap is explaining condensation as bosons attracting each other:
+the error is that ideal bosons exert no force at all, the minus sign
+in the occupancy denominator merely permits shared occupation of one
+state, and applying Maxwell-Boltzmann counting to identical particles
+misses both that sharing and the fermion exclusion cap.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Worked Example: Planck's Law, Bose's Way
@@ -63961,7 +65003,7 @@ microscopic chemistry, is one of physics' deepest verified claims.
 
 :::note[Quick check]
 
-1. (E) (E) State water's triple point conditions, and why the kelvin is
+1. (E) State water's triple point conditions, and why the kelvin is
    anchored near it.
 2. (E) Compute the pressure at which water boils on Everest's summit
    ($P \approx 0.35\,\text{atm}$), from the Clausius-Clapeyron
@@ -64224,7 +65266,7 @@ continuous by repetition.
 
 :::note[Quick check]
 
-1. (E) (E) State the three bond families and their representative solids.
+1. (E) State the three bond families and their representative solids.
 2. (E) Compute the density of states argument: how many electron states
    fit in copper's $4s$ band if copper has $10^{23}$ atoms, and how
    many conduction electrons it has.
@@ -64495,7 +65537,7 @@ was the bottleneck that no circuit design could route around.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that doping adds charge; the mistake is forgetting that doping shifts the Fermi level, which changes the carrier populations.
 :::note[Quick check]
 
-1. (E) (E) Compute silicon's intrinsic carrier density's ratio to its atom
+1. (E) Compute silicon's intrinsic carrier density's ratio to its atom
    density ($5\times10^{22}\,\text{cm}^{-3}$), and what a
    $10^{16}$ doping does to it.
 2. (E) State what n-type and p-type doping contribute, and which
@@ -64566,10 +65608,15 @@ carrier populations at the junction's local band edges, the
 same exponential that becomes the diode equation's
 $e^{qV/kT}$.
 
+The trap is calling a doped crystal a metal because the carrier count
+rose: the mistake is that dopants set carrier type, not conduction
+alone, the junction's majority-minority balance gates every current,
+and guessing diode current linearly instead of through the
+exponential $e^{qV/kT}$ misses thresholds by orders of magnitude.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Worked Example: The Blue LED's Colour
@@ -64766,7 +65813,7 @@ exchange rate measured.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is the trap: the mistake is assuming the obvious answer survives the standard's scrutiny.
 :::note[Quick check]
 
-1. (E) (E) List the five magnetic behaviours with one material each, and
+1. (E) List the five magnetic behaviours with one material each, and
    rank them by strength.
 2. (E) Compute iron's Curie temperature in kelvin, and state what
    happens to a magnetized screwdriver heated past it in a bonfire.
@@ -64776,7 +65823,7 @@ The trap is assuming the naive reading suffices: the mistake is treating a surfa
    atomic density ($8.5\times10^{28}\,\text{m}^{-3}$).
 5. (M) Trap: "all metals are attracted to magnets." Decide which
    families the claim covers and what copper and gold do.
-6. (M) State what hysteresis means for a transformer core, and why
+6. (M) Explain what hysteresis means for a transformer core, and why
    laminations and soft iron are chosen.
 7. (H) Decide why diamagnetism is called "universal and invisible
    in normal settings," and which famous demonstration made it
@@ -64837,10 +65884,15 @@ aligns domains, and the domains' alignment builds fields a
 thousandfold, the amplifier that made electromagnets, motors, and
 recording possible.
 
+The trap is assuming every metal is attracted to a magnet: the error
+is that copper, gold, and water are diamagnetic and feebly repelled,
+the exchange alignment is quantum rather than dipolar, and heating
+past the Curie point erases ferromagnetic order the metal's chemistry
+cannot restore.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Worked Example: The Induction Cooktop's Secret
@@ -65043,7 +66095,7 @@ mirror image of Onnes' discovery.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that superconductors are perfect conductors; the mistake is forgetting that the Meissner effect is the defining property.
 :::note[Quick check]
 
-1. (E) (E) Compute the magnetic pressure supporting a levitated
+1. (E) Compute the magnetic pressure supporting a levitated
    superconductor under a $0.1\,\text{T}$ field, and the mass it
    can hold per square metre.
 2. (E) State the Meissner effect, and why it distinguishes
@@ -65117,10 +66169,15 @@ sum to an integer, making it bosonic, so M4's Bose counting and
 condensation run the state: L2's fermion arithmetic pairing into
 M4's statistics, with the lattice as the matchmaker.
 
+The trap is equating a superconductor with a perfect conductor: the
+error is that zero resistance alone would freeze interior flux in
+place where the Meissner effect expels it, and ignoring the critical
+temperature, field, and current quenches any magnet design however
+impressive the material.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Worked Example: The Levitating Cube
@@ -65334,7 +66391,7 @@ cloudy the analysis) chose the geometry.
    from being.
 2. (E) Compute the Schwarzschild radius of Earth ($M = 6\times
    10^{24}\,\text{kg}$) and of the Sun, and state what it marks.
-3. (M) State why an orbiting astronaut is weightless (J2's answer) and
+3. (M) Explain why an orbiting astronaut is weightless (J2's answer) and
    how general relativity rewords it.
 4. (M) Compute how much slower GPS satellite clocks run per day from
    gravitational redshift alone ($r = 2.66\times10^7\,\text{m}$).
@@ -65621,7 +66678,7 @@ needed before the debate closed.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that galaxies fly through space; the mistake is forgetting that space itself expands, carrying the galaxies with it.
 :::note[Quick check]
 
-1. (E) (E) Compute the recession velocity of a galaxy at $100\,\text{Mpc}$
+1. (E) Compute the recession velocity of a galaxy at $100\,\text{Mpc}$
    with $H_0 = 70\,\text{km/s/Mpc}$, and its redshift at small
    distances.
 2. (E) State what Hubble's law says happens at every point, and why
@@ -65686,10 +66743,15 @@ Friedmann's expanding metrics; and K1's Planck law identifies the
 microwave background as thermal radiation from a hot origin: the
 blackbody curve is the birth certificate.
 
+The trap is locating the big bang at a point in space: the mistake is
+reading the past as a place instead of every point's compressed
+state, which manufactures a preferred direction that the
+everywhere-equal Hubble flow and the isotropic microwave background
+both rule out.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Worked Example: The Universe's Age
@@ -65891,7 +66953,7 @@ mechanics predicted from empty space.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that virtual particles are real particles; the mistake is forgetting that they are calculation bookkeeping, not observable objects.
 :::note[Quick check]
 
-1. (E) (E) State the field-first inversion in one sentence, and what it
+1. (E) State the field-first inversion in one sentence, and what it
    explains about identical particles.
 2. (E) Compute the minimum photon energy for electron-positron pair
    creation, and state what must supply it.
@@ -65956,10 +67018,15 @@ L4 entry (electron field, quark fields, gluon fields, Higgs field)
 is a field whose quanta are the chart's particles: the standard
 model is the fields' rulebook.
 
+The trap is picturing virtual particles as short-lived real ones
+borrowing energy: the mistake is that internal lines are off-shell
+perturbation bookkeeping no detector can register, and calling
+renormalization cheating misses that absorbing divergences into
+measured parameters is what makes the theory's predictions finite.
+
 </div>
 </details>
 
-The trap is assuming the naive reading suffices: The naive reading is the trap: the mistake is assuming the obvious answer survives scrutiny.
 :::
 
 ## Worked Example: Empty Space Squeezes

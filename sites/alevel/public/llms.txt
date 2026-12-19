@@ -75,14 +75,14 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 - [Halogenoalkanes](https://alevel.wyattau.com/chemistry/organic-chemistry/halogenoalkanes/)
 - [Index](https://alevel.wyattau.com/chemistry/diagnostics/)
 - [Index](https://alevel.wyattau.com/chemistry/)
-- [Index](https://alevel.wyattau.com/chemistry/organic-chemistry/)
 - [Index](https://alevel.wyattau.com/chemistry/physical-chemistry-extra/)
 - [Introduction](https://alevel.wyattau.com/chemistry/organic-chemistry/introduction/)
 - [Kinetics](https://alevel.wyattau.com/chemistry/kinetics/)
-- [Organic Chemistry](https://alevel.wyattau.com/chemistry/organic-chemistry/)
+- [Organic Chemistry -- Chemistry (Overview)](https://alevel.wyattau.com/chemistry/organic-chemistry/): This section covers organic chemistry concepts, definitions, and applications with worked examples and practice problems.
 - [Physical Chemistry](https://alevel.wyattau.com/chemistry/physical-chemistry/)
 - [Practice Physical Chemistry](https://alevel.wyattau.com/chemistry/practice-physical-chemistry/)
 - [Quantitative Chemistry](https://alevel.wyattau.com/chemistry/quantitative-chemistry/)
+- [Study Guide](https://alevel.wyattau.com/chemistry/organic-chemistry/study-guide/)
 - [Thermodynamics](https://alevel.wyattau.com/chemistry/thermodynamics/)
 - [Transition Metals](https://alevel.wyattau.com/chemistry/transition-metals/)
 

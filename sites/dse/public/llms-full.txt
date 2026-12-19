@@ -92424,12 +92424,12 @@ Chebyshev gives the guaranteed minimum of $75\%$.
 
 **Question:**
 
-All possible samples of size 2 are drawn with replacement from the population $\\{2, 4, 6\\}$. Find
+All possible samples of size 2 are drawn with replacement from the population ${2, 4, 6}$. Find
 the mean and variance of the sampling distribution of the sample mean.
 
 **Solution:**
 
-Population: $\\{2, 4, 6\\}$$\mu = 4$$\sigma^2 = \dfrac{(4+0+4)}{3} = \dfrac{8}{3}$.
+Population: ${2, 4, 6}$$\mu = 4$$\sigma^2 = \dfrac{(4+0+4)}{3} = \dfrac{8}{3}$.
 
 All samples of size 2 with replacement (9 samples):
 
@@ -92650,7 +92650,7 @@ consistency.
 
 **Question:**
 
-A data set is $\{5, 8, 10, 12, 15, 18, 45\}$. The value $45$ is suspected to be an outlier.
+A data set is ${5, 8, 10, 12, 15, 18, 45}$. The value $45$ is suspected to be an outlier.
 
 (a) Calculate the mean and standard deviation of all 7 values. (b) Calculate the mean and standard
 deviation after removing $45$. (c) Comment on the effect of the outlier.
@@ -93732,7 +93732,7 @@ $$
 
 (b) $\mathrm{dom}(f^{-1}) = \mathrm{ran}(f)$. Since
 $f(x) = \dfrac{3x - 1}{x + 2} = 3 - \dfrac{7}{x + 2}$ and $\dfrac{7}{x+2}$ takes all non-zero real
-values, $\mathrm{ran}(f) = \mathbb{R} \setminus \{3\}$.
+values, $\mathrm{ran}(f) = \mathbb{R} \setminus {3}$.
 
 $\mathrm{dom}(f^{-1}) = \{x \in \mathbb{R} : x \neq 3\}$.
 
@@ -95261,7 +95261,7 @@ Sign chart:
 
 The expression is non-positive when $x \leq -1$ or $x = 1$.
 
-Solution: $x \in (-\infty,\; -1] \cup \{1\}$.
+Solution: $x \in (-\infty,\; -1] \cup {1}$.
 
 ---
 
@@ -100937,7 +100937,7 @@ A measure of central tendency identifies a single value that is representative o
 
 ### Mean
 
-The **mean** (arithmetic average) of a dataset $\{x_1, x_2, \ldots, x_n\}$ is defined as:
+The **mean** (arithmetic average) of a dataset ${x_1, x_2, \ldots, x_n}$ is defined as:
 
 $$
 \begin{aligned}
@@ -100966,9 +100966,9 @@ The median is robust to outliers since only on the position of data points, not 
 
 </details>
 <summary>Examples</summary>
-- Dataset: $\{3, 7, 1, 9, 5\}$. Sorted: $\{1, 3, 5, 7, 9\}$. Median = $5$ (position $3$ of $5$).
-- Dataset: $\{2, 4, 6, 8, 10, 12\}$. Median = $\frac{6+8}{2} = 7$ (average of positions $3$ and $4$).
-- Salaries: $\{18000, 20000, 22000, 25000, 150000\}$. Median = $22000$ Which is far more representative than the mean of $47000$.
+- Dataset: ${3, 7, 1, 9, 5}$. Sorted: ${1, 3, 5, 7, 9}$. Median = $5$ (position $3$ of $5$).
+- Dataset: ${2, 4, 6, 8, 10, 12}$. Median = $\frac{6+8}{2} = 7$ (average of positions $3$ and $4$).
+- Salaries: ${18000, 20000, 22000, 25000, 150000}$. Median = $22000$ Which is far more representative than the mean of $47000$.
 
 ### Mode
 
@@ -100979,9 +100979,9 @@ The mode is the only measure of central tendency applicable to nominal (categori
 
 <details>
 <summary>Examples</summary>
-- $\{4, 2, 7, 4, 3, 4, 8\}$: mode = $4$ (appears $3$ times).
-- $\{5, 5, 8, 8, 10\}$: bimodal, modes are $5$ and $8$.
-- $\{1, 2, 3, 4, 5\}$: no mode.
+- ${4, 2, 7, 4, 3, 4, 8}$: mode = $4$ (appears $3$ times).
+- ${5, 5, 8, 8, 10}$: bimodal, modes are $5$ and $8$.
+- ${1, 2, 3, 4, 5}$: no mode.
 
 ### Comparison of the Three Measures
 
@@ -101013,8 +101013,8 @@ outliers.
 
 </details>
 <summary>Examples</summary>
-- $\{12, 15, 18, 22, 25\}$: range $= 25 - 12 = 13$.
-- $\{5, 10, 10, 10, 10, 100\}$: range $= 95$ Heavily distorted by the single outlier.
+- ${12, 15, 18, 22, 25}$: range $= 25 - 12 = 13$.
+- ${5, 10, 10, 10, 10, 100}$: range $= 95$ Heavily distorted by the single outlier.
 
 ### Interquartile Range (IQR)
 
@@ -101034,10 +101034,10 @@ The IQR is resistant to outliers since it ignores the most extreme $50\%$ of dat
 
 <details>
 <summary>Examples</summary>
-- Dataset: $\{3, 5, 7, 8, 12, 14, 18, 20, 25\}$ ($n=9$ Odd).
- - Lower half: $\{3, 5, 7, 8\}$, $Q_1 = \frac{5+7}{2} = 6$.
+- Dataset: ${3, 5, 7, 8, 12, 14, 18, 20, 25}$ ($n=9$ Odd).
+ - Lower half: ${3, 5, 7, 8}$, $Q_1 = \frac{5+7}{2} = 6$.
  - $Q_2 = 12$.
- - Upper half: $\{14, 18, 20, 25\}$, $Q_3 = \frac{18+20}{2} = 19$.
+ - Upper half: ${14, 18, 20, 25}$, $Q_3 = \frac{18+20}{2} = 19$.
  - IQR $= 19 - 6 = 13$.
 
 ### Variance
@@ -101079,7 +101079,7 @@ $n$) is expected.
 
 </details>
 <summary>Examples</summary>
-- Dataset: $\{2, 4, 4, 4, 5, 5, 7, 9\}$ ($n=8$).
+- Dataset: ${2, 4, 4, 4, 5, 5, 7, 9}$ ($n=8$).
  - $\bar{x} = \frac{40}{8} = 5$.
  - $\sum(x_i - \bar{x})^2 = 9 + 1 + 1 + 1 + 0 + 0 + 4 + 16 = 32$.
  - Population variance: $\sigma^2 = \frac{32}{8} = 4$.
@@ -101294,10 +101294,10 @@ $Q_1 - 1.5 \times \mathrm{IQR}$ or above $Q_3 + 1.5 \times \mathrm{IQR}$.
 
 </details>
 <summary>Examples</summary>
-- Dataset: $\{5, 8, 12, 15, 18, 20, 24, 28, 35, 42, 58\}$ ($n=11$).
+- Dataset: ${5, 8, 12, 15, 18, 20, 24, 28, 35, 42, 58}$ ($n=11$).
  - $Q_2 = 18$.
- - Lower half: $\{5, 8, 12, 15, 18\}$$Q_1 = 12$.
- - Upper half: $\{18, 20, 24, 28, 35, 42, 58\}$$Q_3 = 28$.
+ - Lower half: ${5, 8, 12, 15, 18}$$Q_1 = 12$.
+ - Upper half: ${18, 20, 24, 28, 35, 42, 58}$$Q_3 = 28$.
  - IQR $= 28 - 12 = 16$.
  - Lower fence: $12 - 1.5(16) = -12$.
  - Upper fence: $28 + 1.5(16) = 52$.
@@ -101327,7 +101327,7 @@ While not computed algebraically in the compulsory syllabus, students should rec
 1. **Question:** The marks of $7$ students are $56, 62, 45, 78, 83, 71, 65$. Find the mean, median, and mode.
 ### Details
 <summary>Answer</summary>
-- Sorted: $\{45, 56, 62, 65, 71, 78, 83\}$.
+- Sorted: ${45, 56, 62, 65, 71, 78, 83}$.
 - Mean: $\bar{x} = \frac{460}{7} \approx 65.7$.
 - Median (position $4$ of $7$): $65$.
 - Mode: none (all values are distinct).
@@ -101394,11 +101394,11 @@ Outliers.
 <details>
 <summary>Answer</summary>
 
-- Sorted: $\{780, 790, 795, 800, 805, 810, 815, 820, 830, 855\}$.
+- Sorted: ${780, 790, 795, 800, 805, 810, 815, 820, 830, 855}$.
 - Range $= 855 - 780 = 75$.
 - $Q_2 = \frac{805+810}{2} = 807.5$.
-- Lower half: $\{780, 790, 795, 800, 805\}$$Q_1 = 795$.
-- Upper half: $\{810, 815, 820, 830, 855\}$$Q_3 = 820$.
+- Lower half: ${780, 790, 795, 800, 805}$$Q_1 = 795$.
+- Upper half: ${810, 815, 820, 830, 855}$$Q_3 = 820$.
 - IQR $= 820 - 795 = 25$.
 - Lower fence: $795 - 1.5(25) = 757.5$. Upper fence: $820 + 1.5(25) = 857.5$.
 - No outliers (all values lie within $[757.5, 857.5]$).
@@ -101414,7 +101414,7 @@ Which variety has more consistent yield?
 - CV$_B = \frac{9}{60} \times 100\% = 15.0\%$.
 - Since CV$_A <$ CV$_B$Variety A has more consistent (less variable) yield relative to its mean.
 
-1. **Question:** Given the dataset $\{a, b, c\}$ with mean $10$ and variance $8$ Find the value of
+1. **Question:** Given the dataset ${a, b, c}$ with mean $10$ and variance $8$ Find the value of
 $a^2 + b^2 + c^2$.
 
 <details>
@@ -101467,7 +101467,7 @@ Estimate the median weight from the cumulative frequency distribution.
   $,
   $
 
-1. **Question:** For the dataset $\{3, 7, 7, 2, 9, 5, 1, 8, 6, 4\}$ Find $\sum x_i$$\sum x_i^2$ The
+1. **Question:** For the dataset ${3, 7, 7, 2, 9, 5, 1, 8, 6, 4}$ Find $\sum x_i$$\sum x_i^2$ The
 mean, and the population variance. Verify your variance using both the definition formula and The
 computational formula.
 
@@ -101501,7 +101501,7 @@ dispersion.
 <summary>Answer</summary>
 
 - Mean: $\bar{x} = \frac{41200}{8} = 5150$. The owner's figure is arithmetically correct.
-- Sorted: $\{3200, 3500, 3800, 4200, 4500, 4800, 5200, 12000\}$.
+- Sorted: ${3200, 3500, 3800, 4200, 4500, 4800, 5200, 12000}$.
 - Median: $\frac{4200+4500}{2} = 4350$.
 - The median ($4350$) is a far more representative measure here. The single extreme value of
   `USD 12000` (likely the owner's own salary or a manager's) inflates the mean by `USD 800`. The
@@ -101595,7 +101595,7 @@ otherwise. Exact fractions are preferred when they arise .
 
 **Worked Example 13: Effect of adding a data point**
 
-A dataset $\{2, 5, 8, 11, 14\}$ has mean $\bar{x} = 8$ and variance $\sigma^2 = 20$. Find the new
+A dataset ${2, 5, 8, 11, 14}$ has mean $\bar{x} = 8$ and variance $\sigma^2 = 20$. Find the new
 mean and variance if the value $20$ is added.
 
 <details>
@@ -101641,31 +101641,31 @@ $\sum x_i = 30$ and $\dfrac{\sum x_i^2}{5} - 36 = 4 \implies \sum x_i^2 = 200$.
 
 We need five positive integers summing to 30 with squares summing to 200.
 
-If the data is symmetric around 6: try $\{4, 5, 6, 7, 8\}$.
+If the data is symmetric around 6: try ${4, 5, 6, 7, 8}$.
 
 Sum $= 30$. $\sum x_i^2 = 16 + 25 + 36 + 49 + 64 = 190 \neq 200$.
 
-Try $\{2, 6, 6, 6, 10\}$: sum $= 30$$\sum x_i^2 = 4 + 36 + 36 + 36 + 100 = 212 \neq 200$.
+Try ${2, 6, 6, 6, 10}$: sum $= 30$$\sum x_i^2 = 4 + 36 + 36 + 36 + 100 = 212 \neq 200$.
 
-Try $\{4, 4, 6, 8, 8\}$: sum $= 30$$\sum x_i^2 = 16 + 16 + 36 + 64 + 64 = 196 \neq 200$.
+Try ${4, 4, 6, 8, 8}$: sum $= 30$$\sum x_i^2 = 16 + 16 + 36 + 64 + 64 = 196 \neq 200$.
 
-Try $\{3, 5, 7, 7, 8\}$: sum $= 30$$\sum x_i^2 = 9 + 25 + 49 + 49 + 64 = 196 \neq 200$.
+Try ${3, 5, 7, 7, 8}$: sum $= 30$$\sum x_i^2 = 9 + 25 + 49 + 49 + 64 = 196 \neq 200$.
 
-Try $\{4, 4, 8, 6, 8\}$: sum $= 30$$\sum x_i^2 = 16 + 16 + 64 + 36 + 64 = 196$.
+Try ${4, 4, 8, 6, 8}$: sum $= 30$$\sum x_i^2 = 16 + 16 + 64 + 36 + 64 = 196$.
 
-Try $\{2, 6, 6, 8, 8\}$: sum $= 30$$\sum x_i^2 = 4 + 36 + 36 + 64 + 64 = 204$.
+Try ${2, 6, 6, 8, 8}$: sum $= 30$$\sum x_i^2 = 4 + 36 + 36 + 64 + 64 = 204$.
 
-Try $\{4, 6, 6, 6, 8\}$: sum $= 30$$\sum x_i^2 = 16 + 36 + 36 + 36 + 64 = 188$.
+Try ${4, 6, 6, 6, 8}$: sum $= 30$$\sum x_i^2 = 16 + 36 + 36 + 36 + 64 = 188$.
 
-There may be no solution with 5 positive integers. Let me try $\{2, 5, 7, 7, 9\}$: sum
+There may be no solution with 5 positive integers. Let me try ${2, 5, 7, 7, 9}$: sum
 $= 30$$\sum x_i^2 = 4 + 25 + 49 + 49 + 81 = 208$.
 
-$\{3, 5, 6, 8, 8\}$: sum $= 30$$\sum x_i^2 = 9 + 25 + 36 + 64 + 64 = 198$.
+${3, 5, 6, 8, 8}$: sum $= 30$$\sum x_i^2 = 9 + 25 + 36 + 64 + 64 = 198$.
 
-$\{4, 5, 6, 7, 8\}$: $\sum x_i^2 = 190$. Need 200. The deficit is 10. If we change 5 to 6 and 6 to
-5: $\{4, 6, 5, 7, 8\}$: same sum of squares.
+${4, 5, 6, 7, 8}$: $\sum x_i^2 = 190$. Need 200. The deficit is 10. If we change 5 to 6 and 6 to
+5: ${4, 6, 5, 7, 8}$: same sum of squares.
 
-If we change 4 to 5 and 8 to 7: $\{5, 5, 6, 7, 7\}$: $\sum x_i^2 = 25 + 25 + 36 + 49 + 49 = 184$.
+If we change 4 to 5 and 8 to 7: ${5, 5, 6, 7, 7}$: $\sum x_i^2 = 25 + 25 + 36 + 49 + 49 = 184$.
 
 The minimum $\sum x_i^2$ for sum 30 with 5 positive integers is achieved by values closest to 6.
 
@@ -101786,7 +101786,7 @@ $\sigma_Y = 0.03281 \times 6.647 \approx 0.2181$ ft.
 
 </details>
 
-**DSE Practice 3.** For the dataset $\{1, 3, 5, 7, 9, 11, 13\}$ Find the mean deviation (mean
+**DSE Practice 3.** For the dataset ${1, 3, 5, 7, 9, 11, 13}$ Find the mean deviation (mean
 absolute deviation) and compare it with the standard deviation.
 
 <details>
@@ -101929,7 +101929,7 @@ $\blacksquare$
 
 $\bar{x} = \frac{3(5) + 7(15) + 5(25)}{15} = \frac{15 + 105 + 125}{15} = \frac{245}{15} = \frac{49}{3}$.
 
-$\sigma^2 = \frac{\sum fx^2}{n} - \bar{x}^2 = \frac{3(25) + 7(225) + 5(625)}{15} - \left(\frac{49}{3}\right)^2 = \frac{4655}{15} - \frac{2401}{9} = \frac{931}{3} - \frac{2401}{9} = \frac{2793 - 2401}{9} = \frac{392}{9} pprox 43.6$.
+$\sigma^2 = \frac{\sum fx^2}{n} - \bar{x}^2 = \frac{3(25) + 7(225) + 5(625)}{15} - \left(\frac{49}{3}\right)^2 = \frac{4655}{15} - \frac{2401}{9} = \frac{931}{3} - \frac{2401}{9} = \frac{2793 - 2401}{9} = \frac{392}{9} \pprox 43.6$.
 
 $\blacksquare$
 
@@ -102031,7 +102031,7 @@ under $f$ Written $y = f(x)$.
 
 - The set $A$ is called the **domain** of $f$.
 - The set $B$ is called the **codomain** of $f$.
-- The set of all images $\{f(x) : x \in A\}$ is called the **range** of $f$. The range is always a
+- The set of all images ${f(x) : x \in A}$ is called the **range** of $f$. The range is always a
   subset of the codomain: $\mathrm{range}(f) \subseteq B$.
 
 A **relation** is any subset of $A \times B$. A function is a special type of relation where each
@@ -102063,7 +102063,7 @@ A function $f \colon A \to B$ is:
 - $f(x) = 2x + 1$ with domain $\mathbb{R}$ is injective (linear, non-constant) and surjective onto $\mathbb{R}$ Hence bijective.
 - $f(x) = x^2$ with domain $\mathbb{R}$ is neither injective ($f(2) = f(-2) = 4$) nor surjective onto $\mathbb{R}$ (range is $[0, \infty)$).
 - $f(x) = x^2$ with domain $[0, \infty)$ and codomain $[0, \infty)$ is bijective.
-- $f(x) = \dfrac{1}{x}$ with domain $\mathbb{R} \setminus \{0\}$ is injective but not surjective onto $\mathbb{R}$ (range is $\mathbb{R} \setminus \{0\}$).
+- $f(x) = \dfrac{1}{x}$ with domain $\mathbb{R} \setminus {0}$ is injective but not surjective onto $\mathbb{R}$ (range is $\mathbb{R} \setminus {0}$).
 
 ---
 
@@ -102124,11 +102124,11 @@ Injective.
 - Set $y = \dfrac{2x + 1}{x - 3}$
 - $y(x - 3) = 2x + 1 \implies yx - 3y = 2x + 1$
 - $x(y - 2) = 3y + 1 \implies x = \dfrac{3y + 1}{y - 2}$
-- Therefore $f^{-1}(x) = \dfrac{3x + 1}{x - 2}$ With domain $\mathbb{R} \setminus \{2\}$.
+- Therefore $f^{-1}(x) = \dfrac{3x + 1}{x - 2}$ With domain $\mathbb{R} \setminus {2}$.
 
 - Let $f(x) = \sqrt{x - 1}$ and $g(x) = x^2 + 1$. Find the domain of $f \circ g$:
 - $\mathrm{dom}(g) = \mathbb{R}$
-- $\mathrm{dom}(f) = \{x : x \geq 1\}$ So we require $g(x) \geq 1$ I.e.
+- $\mathrm{dom}(f) = {x : x \geq 1}$ So we require $g(x) \geq 1$ I.e.
   $x^2 + 1 \geq 1 \implies x^2 \geq 0$ Which holds for all real $x$.
 - Therefore $\mathrm{dom}(f \circ g) = \mathbb{R}$.
 
@@ -102229,13 +102229,13 @@ Where $a$ is called the **base**.
 For $a, b > 0$ and $m, n \in \mathbb{R}$:
 
 $$
-\begin\{aligned\}
-A^m \times a^n &= a^\{m + n\} \\
-\frac\{a^m\}\{a^n\} &= a^\{m - n\} \\
-(a^m)^n &= a^\{mn\} \\
+\begin{aligned}
+A^m \times a^n &= a^{m + n} \\
+\frac{a^m}{a^n} &= a^{m - n} \\
+(a^m)^n &= a^{mn} \\
 A^0 &= 1 \\
-A^\{-n\} &= \frac\{1\}\{a^n\}
-\end\{aligned\}
+A^{-n} &= \frac{1}{a^n}
+\end{aligned}
 $$
 
 ### Graphs
@@ -102305,7 +102305,7 @@ $$
 To evaluate a logarithm with any base:
 
 $$
-\log_a b = \frac\{\log_c b\}\{\log_c a\} = \frac\{\ln b\}\{\ln a\}
+\log_a b = \frac{\log_c b}{\log_c a} = \frac{\ln b}{\ln a}
 $$
 
 For any positive base $c \neq 1$.
@@ -102575,11 +102575,11 @@ Multiplying through, use a sign chart.
 A **rational function** is any function of the form:
 
 $$
-F(x) = \frac\{P(x)\}\{Q(x)\}
+F(x) = \frac{P(x)}{Q(x)}
 $$
 
 Where $P(x)$ and $Q(x)$ are polynomials and $Q(x) \neq 0$. The domain is
-$\mathbb{R} \setminus \{x : Q(x) = 0\}$.
+$\mathbb{R} \setminus {x : Q(x) = 0}$.
 
 ### Asymptotes
 
@@ -102604,7 +102604,7 @@ Degrees of $P$ and $Q$:
 $Q(x) = b_n x^n + \cdots$. Then:
 
 $$
-\lim_\{x \to \pm\infty\} \frac\{P(x)\}\{Q(x)\} = \lim_\{x \to \pm\infty\} \frac\{a_n x^n \left(1 + \frac\{c_1\}\{x\} + \cdots\right)\}\{b_n x^n \left(1 + \frac\{d_1\}\{x\} + \cdots\right)\} = \frac\{a_n\}\{b_n\} \qed
+\lim_{x \to \pm\infty} \frac{P(x)}{Q(x)} = \lim_{x \to \pm\infty} \frac{a_n x^n \left(1 + \frac{c_1}{x} + \cdots\right)}{b_n x^n \left(1 + \frac{d_1}{x} + \cdots\right)} = \frac{a_n}{b_n} \qed
 $$
 
 ### Behaviour Near Vertical Asymptotes
@@ -102830,7 +102830,7 @@ Key observations:
 
 - Set $y = \dfrac{x}{x - 2}$.
 - $y(x - 2) = x \implies yx - 2y = x \implies yx - x = 2y \implies x(y - 1) = 2y \implies x = \dfrac{2y}{y - 1}$.
-- $f^{-1}(x) = \dfrac{2x}{x - 1}$ With domain $\mathbb{R} \setminus \{1\}$.
+- $f^{-1}(x) = \dfrac{2x}{x - 1}$ With domain $\mathbb{R} \setminus {1}$.
 - $f^{-1}(3) = \dfrac{2(3)}{3 - 1} = 3$.
 - $f(3) = \dfrac{3}{3 - 2} = 3$.
 - $f^{-1}(3) + f(3) = 3 + 3 = 6$.
@@ -102944,7 +102944,7 @@ whether $f$ is injective.
 
 <summary>Solution</summary>
 
-Domain: $x \neq 1$ So $\mathrm{dom}(f) = \mathbb{R} \setminus \{1\}$.
+Domain: $x \neq 1$ So $\mathrm{dom}(f) = \mathbb{R} \setminus {1}$.
 
 $f(x) = 2 + \dfrac{5}{x - 1}$.
 
@@ -102954,7 +102954,7 @@ $(2, +\infty)$.
 For $x < 1$: as $x \to 1^-$f(x) \to -\infty$; as $x \to -\infty$f(x) \to 2^-$. Range:
 $(-\infty, 2)$.
 
-Combined range: $\mathbb{R} \setminus \{2\}$.
+Combined range: $\mathbb{R} \setminus {2}$.
 
 $f$ is injective: for $x > 1$f$ is strictly decreasing (derivative $-5/(x-1)^2 < 0$); for
 $x < 1$f$ is also strictly decreasing. And no value from $(2, +\infty)$ overlaps with
@@ -103064,7 +103064,7 @@ Expression is defined. Restrictions arise from:
 
 | Restriction      | Condition              | Example                                                                   |
 | ---------------- | ---------------------- | ------------------------------------------------------------------------- |
-| Division by zero | Denominator $\neq 0$   | $f(x) = \dfrac{1}{x - 2}$: $\mathrm{dom}(f) = \mathbb{R} \setminus \{2\}$ |
+| Division by zero | Denominator $\neq 0$   | $f(x) = \dfrac{1}{x - 2}$: $\mathrm{dom}(f) = \mathbb{R} \setminus {2}$ |
 | Even root        | Radicand $\geqslant 0$ | $f(x) = \sqrt{x - 3}$: $\mathrm{dom}(f) = [3, \infty)$                    |
 | Logarithm        | Argument $\gt 0$       | $f(x) = \ln(x + 1)$: $\mathrm{dom}(f) = (-1, \infty)$                     |
 
@@ -103132,10 +103132,10 @@ $$
 Let $f(x) = \dfrac{1}{x}$ and $g(x) = x + 1$. Find $f \circ g$, $g \circ f$ And their domains.
 
 $(f \circ g)(x) = f(g(x)) = f(x + 1) = \dfrac{1}{x + 1}$
-$\mathrm{dom} = \mathbb{R} \setminus \{-1\}$.
+$\mathrm{dom} = \mathbb{R} \setminus {-1}$.
 
 $(g \circ f)(x) = g(f(x)) = g\!\left(\dfrac{1}{x}\right) = \dfrac{1}{x} + 1$
-$\mathrm{dom} = \mathbb{R} \setminus \{0\}$.
+$\mathrm{dom} = \mathbb{R} \setminus {0}$.
 
 ---
 
@@ -103179,7 +103179,7 @@ $$
 x = \frac{-(y + 3)}{y - 2} = \frac{y + 3}{2 - y}
 $$
 
-Therefore $f^{-1}(x) = \dfrac{x + 3}{2 - x}$ With domain $\mathbb{R} \setminus \{2\}$.
+Therefore $f^{-1}(x) = \dfrac{x + 3}{2 - x}$ With domain $\mathbb{R} \setminus {2}$.
 
 ---
 
@@ -103328,16 +103328,16 @@ $f(-2) = (-2)^2 = 4$$f(0) = 2(0) + 1 = 1$$f(3) = 2(3) + 1 = 7$$f(5) = 10 - 5 = 5
 
 $(f \circ g)(x) = f(2x - 3) = \dfrac{2x - 3 + 2}{2x - 3 - 1} = \dfrac{2x - 1}{2x - 4}$.
 
-$\mathrm{dom}(g) = \mathbb{R}$. $\mathrm{dom}(f) = \mathbb{R} \setminus \{1\}$ So $g(x) \neq 1$:
+$\mathrm{dom}(g) = \mathbb{R}$. $\mathrm{dom}(f) = \mathbb{R} \setminus {1}$ So $g(x) \neq 1$:
 $2x - 3 \neq 1 \implies x \neq 2$. Also $2x - 4 \neq 0 \implies x \neq 2$.
-$\mathrm{dom}(f \circ g) = \mathbb{R} \setminus \{2\}$.
+$\mathrm{dom}(f \circ g) = \mathbb{R} \setminus {2}$.
 
 1. **Question:** Find $f^{-1}$ for $f(x) = \dfrac{3x + 1}{x - 2}$ ($x \neq 2$).
 
 Set $y = \dfrac{3x + 1}{x - 2}$. Then
 $y(x - 2) = 3x + 1 \implies yx - 2y = 3x + 1 \implies x(y - 3) = 2y + 1$.
 
-$f^{-1}(x) = \dfrac{2x + 1}{x - 3}$$\mathrm{dom}(f^{-1}) = \mathbb{R} \setminus \{3\}$.
+$f^{-1}(x) = \dfrac{2x + 1}{x - 3}$$\mathrm{dom}(f^{-1}) = \mathbb{R} \setminus {3}$.
 
 1. **Question:** Let $f(x) = x^2 - 4x + 3$ with domain $[1, \infty)$. Find $f^{-1}(0)$.
 
@@ -103424,13 +103424,13 @@ $\mathrm{dom}(g \circ f)$.
 <details>
 <summary>Solution</summary>
 
-$\mathrm{dom}(g) = [3, \infty)$. $\mathrm{dom}(f) = \mathbb{R} \setminus \{2\}$.
+$\mathrm{dom}(g) = [3, \infty)$. $\mathrm{dom}(f) = \mathbb{R} \setminus {2}$.
 
 **For $f \circ g$:** We need $g(x) \in \mathrm{dom}(f)$ I.e., $\sqrt{x-3} \neq 2$.
 
 $\sqrt{x-3} = 2 \implies x = 7$. So exclude $x = 7$.
 
-$\mathrm{dom}(f \circ g) = [3, \infty) \setminus \{7\}$.
+$\mathrm{dom}(f \circ g) = [3, \infty) \setminus {7}$.
 
 **For $g \circ f$:** We need $x \in \mathrm{dom}(f)$ and $f(x) \geq 3$.
 
@@ -103535,7 +103535,7 @@ $\mathrm{dom}(g) = \mathbb{R}$, $\mathrm{dom}(f) = (1, \infty)$.
 
 Domain: need $g(x) \in \mathrm{dom}(f)$ I.e., $x^2 + 1 \gt 1 \implies x^2 \gt 0 \implies x \neq 0$.
 
-$\mathrm{dom}(f \circ g) = \mathbb{R} \setminus \{0\}$.
+$\mathrm{dom}(f \circ g) = \mathbb{R} \setminus {0}$.
 
 **$(g \circ f)(x) = g(f(x)) = [\ln(x-1)]^2 + 1$.**
 
@@ -103636,7 +103636,7 @@ $$
 (f \circ g)(x) = f(\sqrt{x+2}) = \frac{2\sqrt{x+2} + 3}{\sqrt{x+2} - 1}
 $$
 
-$\mathrm{dom}(g) = [-2, \infty)$. $\mathrm{dom}(f) = \mathbb{R} \setminus \{1\}$.
+$\mathrm{dom}(g) = [-2, \infty)$. $\mathrm{dom}(f) = \mathbb{R} \setminus {1}$.
 
 Need $\sqrt{x+2} \neq 1 \implies x + 2 \neq 1 \implies x \neq -1$.
 
@@ -103736,7 +103736,7 @@ Domain: need $x + 1 \neq 0 \implies x \neq -1$ And $\dfrac{1}{(x+1)^2} + 1 \neq 
 Since $\dfrac{1}{(x+1)^2} \geq 0$ for all $x \neq -1$ The second expression is always at least
 $1 > 0$.
 
-$\mathrm{dom}(f \circ g \circ f) = \mathbb{R} \setminus \{-1\}$.
+$\mathrm{dom}(f \circ g \circ f) = \mathbb{R} \setminus {-1}$.
 
 </details>
 
@@ -104061,9 +104061,9 @@ the domain of $h$.
 <details>
 <summary>Solution</summary>
 
-$\mathrm{dom}(f) = \mathbb{R}$$\mathrm{dom}(g) = \mathbb{R} \setminus \{1\}$.
+$\mathrm{dom}(f) = \mathbb{R}$$\mathrm{dom}(g) = \mathbb{R} \setminus {1}$.
 
-$\mathrm{dom}(h) = \mathrm{dom}(f) \cap \mathrm{dom}(g) = \mathbb{R} \setminus \{1\}$.
+$\mathrm{dom}(h) = \mathrm{dom}(f) \cap \mathrm{dom}(g) = \mathbb{R} \setminus {1}$.
 
 </details>
 
@@ -105665,7 +105665,7 @@ Solution: $(-\infty, -4] \cup [3, \infty)$.
 
 3x - 6 \neq 0 \implies x \neq 2
 
-Solution: $\mathbb{R} \setminus \{2\}$.
+Solution: $\mathbb{R} \setminus {2}$.
 
 - Solve $|x^2 - 4| < 5$:
 
@@ -106329,25 +106329,25 @@ logarithm is only defined for positive arguments.
 Several special values follow immediately from the definition:
 
 $$
-\log_a 1 = 0 \quad \mathrm\{since \} a^0 = 1
+\log_a 1 = 0 \quad \mathrm{since } a^0 = 1
 $$
 
 $$
-\log_a a = 1 \quad \mathrm\{since \} a^1 = a
+\log_a a = 1 \quad \mathrm{since } a^1 = a
 $$
 
 $$
-\log_a a^k = k \quad \mathrm\{since \} a^k = a^k
+\log_a a^k = k \quad \mathrm{since } a^k = a^k
 $$
 
 Additionally, for any base $a \gt 0$ with $a \neq 1$:
 
 $$
-A^\{\log_a x\} = x \quad (x \gt 0)
+A^{\log_a x} = x \quad (x \gt 0)
 $$
 
 $$
-\log_a(a^y) = y \quad (y \in \mathbb\{R\})
+\log_a(a^y) = y \quad (y \in \mathbb{R})
 $$
 
 These two identities express the fact that the logarithmic and exponential functions are
@@ -106381,7 +106381,7 @@ $$
 **Derivation.** Let $m = \log_a x$ and $n = \log_a y$ So that $a^m = x$ and $a^n = y$. Then:
 
 $$
-Xy = a^m \cdot a^n = a^\{m+n\}
+Xy = a^m \cdot a^n = a^{m+n}
 $$
 
 By the definition of logarithms, $\log_a(xy) = m + n = \log_a x + \log_a y$.
@@ -106389,13 +106389,13 @@ By the definition of logarithms, $\log_a(xy) = m + n = \log_a x + \log_a y$.
 ### Quotient Rule
 
 $$
-\log_a \frac\{x\}\{y\} = \log_a x - \log_a y
+\log_a \frac{x}{y} = \log_a x - \log_a y
 $$
 
 **Derivation.** Similarly, let $m = \log_a x$ and $n = \log_a y$:
 
 $$
-\frac\{x\}\{y\} = \frac\{a^m\}\{a^n\} = a^\{m-n\}
+\frac{x}{y} = \frac{a^m}{a^n} = a^{m-n}
 $$
 
 Therefore $\log_a \dfrac{x}{y} = m - n = \log_a x - \log_a y$.
@@ -106409,7 +106409,7 @@ $$
 **Derivation.** Let $m = \log_a x$ So that $a^m = x$. Then:
 
 $$
-X^n = (a^m)^n = a^\{mn\}
+X^n = (a^m)^n = a^{mn}
 $$
 
 Therefore $\log_a(x^n) = mn = n \log_a x$.
@@ -106419,7 +106419,7 @@ Therefore $\log_a(x^n) = mn = n \log_a x$.
 For any positive $c \neq 1$:
 
 $$
-\log_a b = \frac\{\log_c b\}\{\log_c a\}
+\log_a b = \frac{\log_c b}{\log_c a}
 $$
 
 **Derivation.** Let $y = \log_a b$ So that $a^y = b$. Taking logarithms base $c$ of both sides:
@@ -106431,13 +106431,13 @@ $$
 By the power rule, $y \log_c a = \log_c b$ Hence:
 
 $$
-Y = \frac\{\log_c b\}\{\log_c a\}
+Y = \frac{\log_c b}{\log_c a}
 $$
 
 A commonly used special case is the change to base 10:
 
 $$
-\log_a b = \frac\{\log_\{10\} b\}\{\log_\{10\} a\}
+\log_a b = \frac{\log_{10} b}{\log_{10} a}
 $$
 
 <details>
@@ -106481,7 +106481,7 @@ The **natural logarithm** of $x$ Written $\ln x = \log_e x$ Uses the base $e \ap
 Number $e$ is defined as:
 
 $$
-E = \lim_\{n \to \infty\} \left(1 + \frac\{1\}\{n\}\right)^n
+E = \lim_{n \to \infty} \left(1 + \frac{1}{n}\right)^n
 $$
 
 The natural logarithm arises in calculus and in continuous growth models. Its importance Stems from
@@ -106627,7 +106627,7 @@ Change of base formula to bring all logarithms to a common base.
 The pH of a solution is defined as:
 
 $$
-\mathrm\{pH\} = -\log_\{10\}[\mathrm H^+]
+\mathrm{pH} = -\log_{10}[\mathrm H^+]
 $$
 
 Where $[\mathrm H^+]$ is the concentration of hydrogen ions (in mol/L). A lower pH means a higher
@@ -106644,7 +106644,7 @@ Concentration of hydrogen ions and therefore a more acidic solution.
 A solution has $[\mathrm H^+] = 2.5 \times 10^{-4}$ mol/L. Find its pH.
 
 $$
-\mathrm\{pH\} = -\log(2.5 \times 10^\{-4\}) = -\left(\log 2.5 + \log 10^\{-4\}\right) = -(\log 2.5 - 4) = 4 - \log 2.5 \approx 3.60
+\mathrm{pH} = -\log(2.5 \times 10^{-4}) = -\left(\log 2.5 + \log 10^{-4}\right) = -(\log 2.5 - 4) = 4 - \log 2.5 \approx 3.60
 $$
 
 </details>
@@ -106654,7 +106654,7 @@ $$
 The Richter magnitude $M$ of an earthquake is defined as:
 
 $$
-M = \log_\{10\} \frac\{I\}\{I_0\}
+M = \log_{10} \frac{I}{I_0}
 $$
 
 Where $I$ is the amplitude of seismic waves and $I_0$ is a reference amplitude (the amplitude of a
@@ -106669,7 +106669,7 @@ than one of magnitude 5, and one hundred times more powerful than one of magnitu
 An earthquake has amplitude $5000$ times the reference. Its magnitude is:
 
 $$
-M = \log_\{10\} 5000 = \log_\{10\}(5 \times 10^3) = 3 + \log_\{10\} 5 \approx 3.70
+M = \log_{10} 5000 = \log_{10}(5 \times 10^3) = 3 + \log_{10} 5 \approx 3.70
 $$
 
 </details>
@@ -106681,17 +106681,17 @@ The compound interest formula is closely related to logarithms and
 compounded $n$ times per year for $t$ years, the accumulated amount $A$ is:
 
 $$
-A = P\left(1 + \frac\{r\}\{100n\}\right)^\{nt\}
+A = P\left(1 + \frac{r}{100n}\right)^{nt}
 $$
 
 To find the time $t$ required to reach a target amount $A$ Take logarithms of both sides:
 
 $$
-\begin\{aligned\}
-A &= P\left(1 + \frac\{r\}\{100n\}\right)^\{nt\} \\
-\log A &= \log P + nt \cdot \log\left(1 + \frac\{r\}\{100n\}\right) \\
-T &= \frac\{\log A - \log P\}\{n \cdot \log\left(1 + \frac\{r\}\{100n\}\right)\}
-\end\{aligned\}
+\begin{aligned}
+A &= P\left(1 + \frac{r}{100n}\right)^{nt} \\
+\log A &= \log P + nt \cdot \log\left(1 + \frac{r}{100n}\right) \\
+T &= \frac{\log A - \log P}{n \cdot \log\left(1 + \frac{r}{100n}\right)}
+\end{aligned}
 $$
 
 <details>
@@ -106719,13 +106719,13 @@ The **half-life** $T$ of a decaying quantity is the time for the quantity to red
 Initial value. For $N(t) = N_0 \cdot a^t$:
 
 $$
-\frac\{1\}\{2\} = a^T \implies T = \frac\{\log(1/2)\}\{\log a\} = -\frac\{\log 2\}\{\log a\}
+\frac{1}{2} = a^T \implies T = \frac{\log(1/2)}{\log a} = -\frac{\log 2}{\log a}
 $$
 
 For continuous decay with rate $k$: $N(t) = N_0 e^{-kt}$ And the half-life is:
 
 $$
-T = \frac\{\ln 2\}\{k\}
+T = \frac{\ln 2}{k}
 $$
 
 <details>
@@ -106760,7 +106760,7 @@ $$
 When $0 < a < 1$$\log_a x$ is strictly decreasing, so the inequality sign is **reversed**:
 
 $$
-\log_a x \gt\{\} \log_a y \iff x \lt\{\} y
+\log_a x \gt{} \log_a y \iff x \lt{} y
 $$
 
 <details>
@@ -108420,10 +108420,10 @@ Hands with at least one ace: $2598960 - 1712304 = 886656$.
 
 $\binom{12}{4} = \dfrac{12!}{4!\, 8!} = \dfrac{12 \times 11 \times 10 \times 9}{4 \times 3 \times 2 \times 1} = \dfrac{11880}{24} = 495$.
 
-1. **Question:** How many 3-digit even numbers can be formed from the digits $\{1, 2, 3, 4, 5, 6\}$
+1. **Question:** How many 3-digit even numbers can be formed from the digits ${1, 2, 3, 4, 5, 6}$
    if each digit can be used at most once?
 
-Last digit (units) must be even: choose from $\{2, 4, 6\}$ -- 3 ways.
+Last digit (units) must be even: choose from ${2, 4, 6}$ -- 3 ways.
 
 First digit cannot be zero (not an issue here) and must differ from the last digit: 5 remaining
 Digits.
@@ -108572,7 +108572,7 @@ $$
 
 **Worked Example 13: Password with digit constraint**
 
-A password consists of 4 distinct characters chosen from $\{A, B, C, D, E, 1, 2, 3\}$. How many
+A password consists of 4 distinct characters chosen from ${A, B, C, D, E, 1, 2, 3}$. How many
 passwords contain at least one digit?
 
 <details>
@@ -108694,7 +108694,7 @@ $$
 </details>
 
 **Problem 2.** How many 5-digit numbers greater than $40000$ can be formed from
-$\{1, 2, 3, 4, 5, 6, 7\}$ if no digit is repeated?
+${1, 2, 3, 4, 5, 6, 7}$ if no digit is repeated?
 
 <details>
 <summary>Solution</summary>
@@ -110533,7 +110533,7 @@ probability distributions.
 **Event**: a subset of the sample space. Events that consist of exactly one outcome are called
 **elementary events** (or simple events).
 
-**Exhaustive events**: a collection of events $\{E_1, E_2, \ldots, E_n\}$ is exhaustive if
+**Exhaustive events**: a collection of events ${E_1, E_2, \ldots, E_n}$ is exhaustive if
 $E_1 \cup E_2 \cup \cdots \cup E_n = S$. Every possible outcome is covered.
 
 **Partition**: a collection of events is a partition of $S$ if they are pairwise mutually exclusive
@@ -110555,11 +110555,11 @@ This definition reduces probability to a counting problem and directly connects 
 <details>
 <summary>Example</summary>
 
-A fair six-sided die is rolled. The sample space is $S = \\{1, 2, 3, 4, 5, 6\\}$.
+A fair six-sided die is rolled. The sample space is $S = {1, 2, 3, 4, 5, 6}$.
 
-- $P(\mathrm{even}) = \frac{|\\{2, 4, 6\\}|}{|S|} = \frac{3}{6} = \frac{1}{2}$.
-- $P(\mathrm{prime}) = \frac{|\\{2, 3, 5\\}|}{|S|} = \frac{3}{6} = \frac{1}{2}$.
-- $P(\mathrm{even AND prime}) = \frac{|\\{2\\}|}{|S|} = \frac{1}{6}$.
+- $P(\mathrm{even}) = \frac{|{2, 4, 6}|}{|S|} = \frac{3}{6} = \frac{1}{2}$.
+- $P(\mathrm{prime}) = \frac{|{2, 3, 5}|}{|S|} = \frac{3}{6} = \frac{1}{2}$.
+- $P(\mathrm{even AND prime}) = \frac{|{2}|}{|S|} = \frac{1}{6}$.
 
 ### Frequentist Interpretation
 
@@ -110641,8 +110641,8 @@ $P(\emptyset) \leq P(A) \leq P(S)$ I.e., $0 \leq P(A) \leq 1$. $\square$
 </details>
 <summary>Example</summary>
 
-Let $S = \\{1, 2, 3, 4, 5, 6\\}$ with uniform probability. Let $A = \\{1, 2\\}$ and
-$B = \\{1, 2, 3, 4\\}$.
+Let $S = {1, 2, 3, 4, 5, 6}$ with uniform probability. Let $A = {1, 2}$ and
+$B = {1, 2, 3, 4}$.
 
 - $A \subseteq B$: confirmed since every element of $A$ is in $B$.
 - $P(A) = \frac{2}{6} = \frac{1}{3}$, $P(B) = \frac{4}{6} = \frac{2}{3}$.
@@ -110810,12 +110810,12 @@ This is equivalent to $\frac{P(A \cap B)}{P(B)}$ when all outcomes are equally l
 
 A fair die is rolled. Given that the result is even, find the probability that it is greater than 4.
 
-- $B$ = "even" = $\\{2, 4, 6\\}$ So $P(B) = \frac{3}{6} = \frac{1}{2}$.
-- $A$ = "greater than 4" = $\\{5, 6\\}$.
-- $A \cap B = \\{6\\}$ So $P(A \cap B) = \frac{1}{6}$.
+- $B$ = "even" = ${2, 4, 6}$ So $P(B) = \frac{3}{6} = \frac{1}{2}$.
+- $A$ = "greater than 4" = ${5, 6}$.
+- $A \cap B = {6}$ So $P(A \cap B) = \frac{1}{6}$.
 - $P(A \mid B) = \frac{1/6}{1/2} = \frac{1}{3}$.
 
-Verification by shrinking: within $\\{2, 4, 6\\}$ Only $6$ is greater than $4$ So $\frac{1}{3}$.
+Verification by shrinking: within ${2, 4, 6}$ Only $6$ is greater than $4$ So $\frac{1}{3}$.
 $\checkmark$
 
 ### Fundamental Properties
@@ -111088,7 +111088,7 @@ A factory has three machines producing items. Machine $M_1$ produces 50% of item
 Machine $M_2$ produces 30% with 3% defective. Machine $M_3$ produces 20% with 5% defective. An item
 is randomly selected and found to be defective. What is the probability it came from $M_3$?
 
-Let $D$ = defective. The partition is $\{M_1, M_2, M_3\}$.
+Let $D$ = defective. The partition is ${M_1, M_2, M_3}$.
 
 $$
 \begin{aligned}
@@ -111214,8 +111214,8 @@ Sample space has $2^3 = 8$ equally likely outcomes.
 
 At least two heads means 2 or 3 heads:
 
-- 2 heads: $\\{HHT, HTH, THH\\}$3 outcomes.
-- 3 heads: $\\{HHH\\}$1 outcome.
+- 2 heads: ${HHT, HTH, THH}$3 outcomes.
+- 3 heads: ${HHH}$1 outcome.
 
 $$
 \begin{aligned}
@@ -111388,7 +111388,7 @@ Bayes' theorem to find the probability it was produced by Machine $X$.
 <details>
 <summary>Answer</summary>
 
-Let $D$ = defective. The partition is $\{X, Y\}$.
+Let $D$ = defective. The partition is ${X, Y}$.
 
 $$
 \begin{aligned}
@@ -111413,7 +111413,7 @@ Sample space: $6 \times 6 = 36$ equally likely outcomes.
 
 $|B| = 4 \times 6 = 24$ (first die shows 3, 4, 5, or 6).
 
-$A \cap B$ = outcomes with first $\geq$ 3 and sum 8: $\\{(3,5), (4,4), (5,3), (6,2)\\}$ So
+$A \cap B$ = outcomes with first $\geq$ 3 and sum 8: ${(3,5), (4,4), (5,3), (6,2)}$ So
 $|A \cap B| = 4$.
 
 $$
@@ -111912,7 +111912,7 @@ Factor pairs of 4: $(1,4)$, $(2,2)$, $(4,1)$$(-1,-4)$$(-2,-2)$$(-4,-1)$.
 
 These give $(\alpha, \beta) = (2,5)$$(3,3)$$(5,2)$$(0,-3)$$(-1,-1)$$(-3,0)$.
 
-Corresponding $k$ values: $7, 6, 7, -3, -2, -3$. Integer values of $k$: $\{-3, -2, 6, 7\}$.
+Corresponding $k$ values: $7, 6, 7, -3, -2, -3$. Integer values of $k$: ${-3, -2, 6, 7}$.
 
 </details>
 
@@ -112645,7 +112645,7 @@ Covers arithmetic and geometric progressions, sigma notation manipulation, and r
 ### Sequences
 
 A **sequence** is a function $a: \mathbb{N} \to \mathbb{R}$ (or a subset of $\mathbb{N}$). We write
-the sequence as $a_1, a_2, a_3, \ldots$ Or $\{a_n\}$. Each $a_n$ is called a **term** of the
+the sequence as $a_1, a_2, a_3, \ldots$ Or ${a_n}$. Each $a_n$ is called a **term** of the
 Sequence. The expression $a_n$ giving the $n$-th term in terms of $n$ is the **general term** or
 **formula for the $n$-th term**.
 
@@ -112657,14 +112657,14 @@ $$
 S_n = a_1 + a_2 + \cdots + a_n
 $$
 
-$S_n$ is called the **$n$-th partial sum**. If the sequence of partial sums $\{S_n\}$ converges to a
+$S_n$ is called the **$n$-th partial sum**. If the sequence of partial sums ${S_n}$ converges to a
 Limit $S$ as $n \to \infty$ We write $S = \sum_{n=1}^{\infty} a_n$ and call $S$ the **sum to
 Infinity**.
 
 ### Sigma Notation
 
 $$
-\sum_\{k=1\}^\{n\} a_k = a_1 + a_2 + \cdots + a_n
+\sum_{k=1}^{n} a_k = a_1 + a_2 + \cdots + a_n
 $$
 
 The variable $k$ is the **index of summation** (a dummy variable -- its name does not matter). The
@@ -112685,7 +112685,7 @@ An **arithmetic sequence** (or arithmetic progression, AP) is a sequence where t
 between consecutive terms is constant. This constant difference is denoted $d$:
 
 $$
-A_\{n+1\} - a_n = d \quad \mathrm\{for all \} n
+A_{n+1} - a_n = d \quad \mathrm{for all } n
 $$
 
 The first term is $a_1$. The sequence is: $a_1, \; a_1 + d, \; a_1 + 2d, \; \ldots$
@@ -112704,7 +112704,7 @@ $$
 - **Inductive step:** Assume $a_k = a_1 + (k-1)d$ for some $k \geq 1$. Then
 
 $$
-A_\{k+1\} = a_k + d = a_1 + (k-1)d + d = a_1 + kd
+A_{k+1} = a_k + d = a_1 + (k-1)d + d = a_1 + kd
 $$
 
 Which matches the formula for $n = k+1$. $\blacksquare$
@@ -112728,13 +112728,13 @@ Subtracting: $7d = 21 \implies d = 3$. Then $a_1 = 17 - 12 = 5$.
 **Theorem.** In an arithmetic sequence, terms equidistant from the ends sum to the same constant:
 
 $$
-A_k + a_\{n-k+1\} = a_1 + a_n \quad \mathrm\{for all \} k = 1, 2, \ldots, n
+A_k + a_{n-k+1} = a_1 + a_n \quad \mathrm{for all } k = 1, 2, \ldots, n
 $$
 
 **Proof.**
 
 $$
-A_k + a_\{n-k+1\} = [a_1 + (k-1)d] + [a_1 + (n-k)d] = 2a_1 + (n-1)d = a_1 + a_n
+A_k + a_{n-k+1} = [a_1 + (k-1)d] + [a_1 + (n-k)d] = 2a_1 + (n-1)d = a_1 + a_n
 $$
 
 $\blacksquare$
@@ -112750,7 +112750,7 @@ This is the structural reason why the arithmetic series sum formula works (pairi
 **Theorem.** For an arithmetic sequence,
 
 $$
-S_n = \frac\{n\}\{2\}(a_1 + a_n) = \frac\{n\}\{2\}[2a_1 + (n-1)d]
+S_n = \frac{n}{2}(a_1 + a_n) = \frac{n}{2}[2a_1 + (n-1)d]
 $$
 
 **Proof (pairing equidistant terms).**
@@ -112758,17 +112758,17 @@ $$
 Write the sum forwards and backwards:
 
 $$
-\begin\{aligned\}
+\begin{aligned}
 S_n &= a_1 + a_2 + \cdots + a_n \\
-S_n &= a_n + a_\{n-1\} + \cdots + a_1
-\end\{aligned\}
+S_n &= a_n + a_{n-1} + \cdots + a_1
+\end{aligned}
 $$
 
 Adding term by term, each pair sums to $a_1 + a_n$ by the equidistant-terms property. There are $n$
 such pairs:
 
 $$
-2S_n = n(a_1 + a_n) \implies S_n = \frac\{n\}\{2\}(a_1 + a_n)
+2S_n = n(a_1 + a_n) \implies S_n = \frac{n}{2}(a_1 + a_n)
 $$
 
 Substituting $a_n = a_1 + (n-1)d$ gives the second form. $\blacksquare$
@@ -112778,7 +112778,7 @@ Substituting $a_n = a_1 + (n-1)d$ gives the second form. $\blacksquare$
 Setting $a_1 = 1$, $d = 1$, $a_n = n$:
 
 $$
-\sum_\{k=1\}^\{n\} k = \frac\{n(n+1)\}\{2\}
+\sum_{k=1}^{n} k = \frac{n(n+1)}{2}
 $$
 
 <details>
@@ -112805,7 +112805,7 @@ A **geometric sequence** (or geometric progression, GP) is a sequence where the 
 Terms is constant. This constant ratio is denoted $r$:
 
 $$
-\frac\{a_\{n+1\}\}\{a_n\} = r \quad \mathrm\{for all \} n, \quad r \neq 0
+\frac{a_{n+1}}{a_n} = r \quad \mathrm{for all } n, \quad r \neq 0
 $$
 
 The sequence is: $a_1, \; a_1 r, \; a_1 r^2, \; \ldots$
@@ -112815,7 +112815,7 @@ The sequence is: $a_1, \; a_1 r, \; a_1 r^2, \; \ldots$
 **Theorem.** For a geometric sequence with first term $a_1$ and common ratio $r$:
 
 $$
-A_n = a_1 r^\{n-1\}
+A_n = a_1 r^{n-1}
 $$
 
 **Proof (by induction).**
@@ -112824,7 +112824,7 @@ $$
 - **Inductive step:** Assume $a_k = a_1 r^{k-1}$. Then
 
 $$
-A_\{k+1\} = a_k \cdot r = a_1 r^\{k-1\} \cdot r = a_1 r^k
+A_{k+1} = a_k \cdot r = a_1 r^{k-1} \cdot r = a_1 r^k
 $$
 
 $\blacksquare$
@@ -112853,22 +112853,22 @@ $r \gt 0$): $r = 2$. Then $a_1 = \frac{12}{4} = 3$.
 **Theorem.** For a geometric sequence with $r \neq 1$:
 
 $$
-S_n = \frac\{a_1(1 - r^n)\}\{1 - r\}
+S_n = \frac{a_1(1 - r^n)}{1 - r}
 $$
 
 **Proof.** Write out the sum and multiply by $r$:
 
 $$
-\begin\{aligned\}
-S_n &= a_1 + a_1 r + a_1 r^2 + \cdots + a_1 r^\{n-1\} \\
-R S_n &= \phantom\{a_1 + \}\, a_1 r + a_1 r^2 + \cdots + a_1 r^\{n-1\} + a_1 r^n
-\end\{aligned\}
+\begin{aligned}
+S_n &= a_1 + a_1 r + a_1 r^2 + \cdots + a_1 r^{n-1} \\
+R S_n &= \phantom{a_1 + }\, a_1 r + a_1 r^2 + \cdots + a_1 r^{n-1} + a_1 r^n
+\end{aligned}
 $$
 
 Subtracting: $(1-r)S_n = a_1 - a_1 r^n = a_1(1 - r^n)$.
 
 $$
-S_n = \frac\{a_1(1 - r^n)\}\{1 - r\}
+S_n = \frac{a_1(1 - r^n)}{1 - r}
 $$
 
 $\blacksquare$
@@ -112880,14 +112880,14 @@ For $r = 1$ The sequence is constant and $S_n = n a_1$.
 **Theorem.** If $|r| \lt 1$ Then:
 
 $$
-S_\infty = \sum_\{n=1\}^\{\infty\} a_1 r^\{n-1\} = \frac\{a_1\}\{1 - r\}
+S_\infty = \sum_{n=1}^{\infty} a_1 r^{n-1} = \frac{a_1}{1 - r}
 $$
 
 **Proof.** Since $|r| \lt 1$ We have $\lim_{n \to \infty} r^n = 0$. Applying this to the finite sum
 Formula:
 
 $$
-S_\infty = \lim_\{n \to \infty\} \frac\{a_1(1 - r^n)\}\{1 - r\} = \frac\{a_1(1 - 0)\}\{1 - r\} = \frac\{a_1\}\{1 - r\}
+S_\infty = \lim_{n \to \infty} \frac{a_1(1 - r^n)}{1 - r} = \frac{a_1(1 - 0)}{1 - r} = \frac{a_1}{1 - r}
 $$
 
 $\blacksquare$
@@ -112933,11 +112933,11 @@ M.
 Sigma notation is linear:
 
 $$
-\sum_\{k=1\}^\{n\} (a_k + b_k) = \sum_\{k=1\}^\{n\} a_k + \sum_\{k=1\}^\{n\} b_k
+\sum_{k=1}^{n} (a_k + b_k) = \sum_{k=1}^{n} a_k + \sum_{k=1}^{n} b_k
 $$
 
 $$
-\sum_\{k=1\}^\{n\} c \cdot a_k = c \sum_\{k=1\}^\{n\} a_k
+\sum_{k=1}^{n} c \cdot a_k = c \sum_{k=1}^{n} a_k
 $$
 
 Where $c$ is a constant (does not depend on $k$).
@@ -112947,7 +112947,7 @@ Where $c$ is a constant (does not depend on $k$).
 The index variable is a dummy. We can shift it:
 
 $$
-\sum_\{k=m\}^\{n\} a_k = \sum_\{k=m+1\}^\{n+1\} a_\{k-1\} = \sum_\{j=0\}^\{n-m\} a_\{j+m\}
+\sum_{k=m}^{n} a_k = \sum_{k=m+1}^{n+1} a_{k-1} = \sum_{j=0}^{n-m} a_{j+m}
 $$
 
 This is essential for re-indexing series to match known formulas.
@@ -112955,7 +112955,7 @@ This is essential for re-indexing series to match known formulas.
 ### Standard Sums
 
 $$
-\sum_\{k=1\}^\{n\} 1 = n, \qquad \sum_\{k=1\}^\{n\} k = \frac\{n(n+1)\}\{2\}, \qquad \sum_\{k=1\}^\{n\} k^2 = \frac\{n(n+1)(2n+1)\}\{6\}
+\sum_{k=1}^{n} 1 = n, \qquad \sum_{k=1}^{n} k = \frac{n(n+1)}{2}, \qquad \sum_{k=1}^{n} k^2 = \frac{n(n+1)(2n+1)}{6}
 $$
 
 </details>
@@ -112992,7 +112992,7 @@ A **recurrence relation** defines each term of a sequence in terms of preceding 
 Form is a **first-order recurrence**:
 
 $$
-A_\{n+1\} = f(a_n), \quad a_1 \mathrm\{ given\}
+A_{n+1} = f(a_n), \quad a_1 \mathrm{ given}
 $$
 
 Arithmetic and geometric sequences are special cases:
@@ -113627,10 +113627,10 @@ $$
 To convert between the two units:
 
 $$
-\begin\{aligned\}
- \theta_\{\mathrm\{rad\}\} &= \theta_\{\mathrm\{deg\}\} \times \frac\{\pi\}\{180\} \\[4pt]
- \theta_\{\mathrm\{deg\}\} &= \theta_\{\mathrm\{rad\}\} \times \frac\{180\}\{\pi\}
-\end\{aligned\}
+\begin{aligned}
+ \theta_{\mathrm{rad}} &= \theta_{\mathrm{deg}} \times \frac{\pi}{180} \\[4pt]
+ \theta_{\mathrm{deg}} &= \theta_{\mathrm{rad}} \times \frac{180}{\pi}
+\end{aligned}
 $$
 
 The radian measure of a positive angle is the ratio of the arc length to the radius. Radians are a

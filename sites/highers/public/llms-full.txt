@@ -17685,7 +17685,7 @@ Where the vertex is at $(p, q)$. The axis of symmetry is the vertical line $x = 
 **Derivation.** Starting from $ax^2 + bx + c$:
 
 $$
-Ax^2 + bx + c = a\!\left(x^2 + \frac\{b\}\{a\}x\right) + c = a\!\left(x + \frac\{b\}\{2a\}\right)^2 - \frac\{b^2\}\{4a\} + c
+Ax^2 + bx + c = a\!\left(x^2 + \frac{b}{a}x\right) + c = a\!\left(x + \frac{b}{2a}\right)^2 - \frac{b^2}{4a} + c
 $$
 
 So $p = -\frac{b}{2a}$ and $q = c - \frac{b^2}{4a}$.
@@ -17766,7 +17766,7 @@ $$
 **Change of Base:**
 
 $$
-\log_a b = \frac\{\log_c b\}\{\log_c a\}
+\log_a b = \frac{\log_c b}{\log_c a}
 $$
 
 **Proof of change of base.** Let $y = \log_a b$ So $a^y = b$. Taking $\log_c$ of both sides:
@@ -17783,7 +17783,7 @@ $$
 $$
 
 $$
-X = \frac\{1\}\{2\}\left(1 + \frac\{\ln 7\}\{\ln 3\}\right) \approx 1.389
+X = \frac{1}{2}\left(1 + \frac{\ln 7}{\ln 3}\right) \approx 1.389
 $$
 
 **Example:** Solve $\log_2(x + 3) + \log_2(x - 1) = 4$.
@@ -17821,17 +17821,17 @@ Where $N_0$ is the initial quantity and $k$ is the growth ($k > 0$) or decay ($k
 **Half-life:** For decay with half-life $t_{1/2}$:
 
 $$
-T_\{1/2\} = \frac\{\ln 2\}\{|k|\}
+T_{1/2} = \frac{\ln 2}{|k|}
 $$
 
 **Proof of the half-life formula.** Set $N(t_{1/2}) = \frac{N_0}{2}$:
 
 $$
-\frac\{N_0\}\{2\} = N_0 e^\{kt_\{1/2\}\} \implies \frac\{1\}\{2\} = e^\{kt_\{1/2\}\} \implies \ln\!\left(\frac\{1\}\{2\}\right) = kt_\{1/2\}
+\frac{N_0}{2} = N_0 e^{kt_{1/2}} \implies \frac{1}{2} = e^{kt_{1/2}} \implies \ln\!\left(\frac{1}{2}\right) = kt_{1/2}
 $$
 
 $$
--\ln 2 = kt_\{1/2\} \implies t_\{1/2\} = \frac\{-\ln 2\}\{k\} = \frac\{\ln 2\}\{|k|\}
+-\ln 2 = kt_{1/2} \implies t_{1/2} = \frac{-\ln 2}{k} = \frac{\ln 2}{|k|}
 $$
 
 $\blacksquare$
@@ -17840,11 +17840,11 @@ $\blacksquare$
 G, how much remains after 25 days?
 
 $$
-K = \frac\{\ln 2\}\{8\} \approx 0.0866
+K = \frac{\ln 2}{8} \approx 0.0866
 $$
 
 $$
-N(25) = 200e^\{-0.0866 \times 25\} = 200e^\{-2.165\} \approx 200 \times 0.1147 \approx 22.9 \mathrm\{ g
+N(25) = 200e^{-0.0866 \times 25} = 200e^{-2.165} \approx 200 \times 0.1147 \approx 22.9 \mathrm{ g
 $$
 
 ### Polynomials
@@ -17852,7 +17852,7 @@ $$
 A polynomial of degree $n$ has the form:
 
 $$
-P(x) = a_n x^n + a_\{n-1\} x^\{n-1\} + \cdots + a_1 x + a_0
+P(x) = a_n x^n + a_{n-1} x^{n-1} + \cdots + a_1 x + a_0
 $$
 
 **Factor Theorem:**
@@ -17949,7 +17949,7 @@ The **derivative** of $f(x)$ measures the instantaneous rate of change of $f$ wi
 Geometrically, it gives the gradient of the tangent to the curve $y = f(x)$.
 
 $$
-F'(x) = \lim_\{h \to 0\} \frac\{f(x + h) - f(x)\}\{h\}
+F'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h}
 $$
 
 **Standard Derivatives:**
@@ -17979,17 +17979,17 @@ Chain Rule: If $y = f(g(x))$ Then $\dfrac{dy}{dx} = f'(g(x)) \cdot g'(x)$
 **Proof of the product rule.** Define $u(x) = f(x)g(x)$. Then:
 
 $$
-U'(x) = \lim_\{h \to 0\} \frac\{f(x+h)g(x+h) - f(x)g(x)\}\{h\}
+U'(x) = \lim_{h \to 0} \frac{f(x+h)g(x+h) - f(x)g(x)}{h}
 $$
 
 Add and subtract $f(x)g(x+h)$ in the numerator:
 
 $$
-= \lim_\{h \to 0\} \frac\{f(x+h)g(x+h) - f(x)g(x+h) + f(x)g(x+h) - f(x)g(x)\}\{h\}
+= \lim_{h \to 0} \frac{f(x+h)g(x+h) - f(x)g(x+h) + f(x)g(x+h) - f(x)g(x)}{h}
 $$
 
 $$
-= \lim_\{h \to 0\} \left[g(x+h) \cdot \frac\{f(x+h) - f(x)\}\{h\} + f(x) \cdot \frac\{g(x+h) - g(x)\}\{h\}\right]
+= \lim_{h \to 0} \left[g(x+h) \cdot \frac{f(x+h) - f(x)}{h} + f(x) \cdot \frac{g(x+h) - g(x)}{h}\right]
 $$
 
 $$
@@ -18017,7 +18017,7 @@ Let $u = e^{2x}$, $v = x + 1$.
 $u' = 2e^{2x}$, $v' = 1$.
 
 $$
-F'(x) = \frac\{2e^\{2x\}(x + 1) - e^\{2x\}\}\{(x + 1)^2\} = \frac\{e^\{2x\}(2x + 2 - 1)\}\{(x + 1)^2\} = \frac\{e^\{2x\}(2x + 1)\}\{(x + 1)^2\}
+F'(x) = \frac{2e^{2x}(x + 1) - e^{2x}}{(x + 1)^2} = \frac{e^{2x}(2x + 2 - 1)}{(x + 1)^2} = \frac{e^{2x}(2x + 1)}{(x + 1)^2}
 $$
 
 **Example:** Differentiate $f(x) = \dfrac{x^2 + 1}{e^{3x}}$.
@@ -18027,7 +18027,7 @@ Let $u = x^2 + 1$, $v = e^{3x}$.
 $u' = 2x$, $v' = 3e^{3x}$.
 
 $$
-F'(x) = \frac\{2x \cdot e^\{3x\} - (x^2 + 1) \cdot 3e^\{3x\}\}\{e^\{6x\}\} = \frac\{e^\{3x\}(2x - 3x^2 - 3)\}\{e^\{6x\}\} = \frac\{2x - 3x^2 - 3\}\{e^\{3x\}\}
+F'(x) = \frac{2x \cdot e^{3x} - (x^2 + 1) \cdot 3e^{3x}}{e^{6x}} = \frac{e^{3x}(2x - 3x^2 - 3)}{e^{6x}} = \frac{2x - 3x^2 - 3}{e^{3x}}
 $$
 
 Setting $f'(x) = 0$: $2x - 3x^2 - 3 = 0$ I.e., $3x^2 - 2x + 3 = 0$. Since
@@ -18106,13 +18106,13 @@ Volume: $x^2 h = 128$ So $h = \dfrac{128}{x^2}$.
 Cost: $C = 5x^2 + 4 \times 3xh = 5x^2 + 12x \cdot \dfrac{128}{x^2} = 5x^2 + \dfrac{1536}{x}$.
 
 $$
-\frac\{dC\}\{dx\} = 10x - \frac\{1536\}\{x^2\}
+\frac{dC}{dx} = 10x - \frac{1536}{x^2}
 $$
 
 Setting $\dfrac{dC}{dx} = 0$:
 
 $$
-10x = \frac\{1536\}\{x^2\}
+10x = \frac{1536}{x^2}
 $$
 
 $$
@@ -18124,11 +18124,11 @@ X^3 = 153.6
 $$
 
 $$
-X = \sqrt[3]\{153.6\} \approx 5.35 \mathrm\{ cm
+X = \sqrt[3]{153.6} \approx 5.35 \mathrm{ cm
 $$
 
 $$
-H = \frac\{128\}\{5.35^2\} \approx 4.47 \mathrm\{ cm
+H = \frac{128}{5.35^2} \approx 4.47 \mathrm{ cm
 $$
 
 **Verification:** $\frac{d^2C}{dx^2} = 10 + \frac{3072}{x^3} > 0$ for all $x > 0$ Confirming a
@@ -18144,15 +18144,15 @@ Volume: $\pi r^2 h = 500$ So $h = \dfrac{500}{\pi r^2}$.
 Surface area: $S = 2\pi r^2 + 2\pi rh = 2\pi r^2 + \frac{1000}{r}$.
 
 $$
-\frac\{dS\}\{dr\} = 4\pi r - \frac\{1000\}\{r^2\} = 0
+\frac{dS}{dr} = 4\pi r - \frac{1000}{r^2} = 0
 $$
 
 $$
-4\pi r^3 = 1000 \implies r^3 = \frac\{250\}\{\pi\} \implies r = \sqrt[3]\{\frac\{250\}\{\pi\}\} \approx 4.30 \mathrm\{ cm
+4\pi r^3 = 1000 \implies r^3 = \frac{250}{\pi} \implies r = \sqrt[3]{\frac{250}{\pi}} \approx 4.30 \mathrm{ cm
 $$
 
 $$
-H = \frac\{500\}\{\pi \times 4.30^2\} \approx 8.60 \mathrm\{ cm
+H = \frac{500}{\pi \times 4.30^2} \approx 8.60 \mathrm{ cm
 $$
 
 Note that $h = 2r$ So the optimal can has height equal to diameter.
@@ -18163,11 +18163,11 @@ $\frac{d^2S}{dr^2} = 4\pi + \frac{2000}{r^3} > 0$ Confirming a minimum.
 Integration is the reverse of differentiation.
 
 $$
-\int x^n \, dx = \frac\{x^\{n+1\}\}\{n+1\} + C \quad (n \neq -1)
+\int x^n \, dx = \frac{x^{n+1}}{n+1} + C \quad (n \neq -1)
 $$
 
 $$
-\int e^\{kx\} \, dx = \frac\{e^\{kx\}\}\{k\} + C
+\int e^{kx} \, dx = \frac{e^{kx}}{k} + C
 $$
 
 **Definite Integration:**
@@ -18207,15 +18207,15 @@ A = \int_1^3 |x^2 - 4x + 3| \, dx = \int_1^3 (4x - x^2 - 3) \, dx
 $$
 
 $$
-= \left[2x^2 - \frac\{x^3\}\{3\} - 3x\right]_1^3
+= \left[2x^2 - \frac{x^3}{3} - 3x\right]_1^3
 $$
 
 $$
-= \left(18 - 9 - 9\right) - \left(2 - \frac\{1\}\{3\} - 3\right)
+= \left(18 - 9 - 9\right) - \left(2 - \frac{1}{3} - 3\right)
 $$
 
 $$
-= 0 - \left(-\frac\{4\}\{3\}\right) = \frac\{4\}\{3\}
+= 0 - \left(-\frac{4}{3}\right) = \frac{4}{3}
 $$
 
 ### Area Between Curves
@@ -18233,7 +18233,7 @@ Find intersections: $x^2 = 2x$ So $x^2 - 2x = 0$ Giving $x = 0$ and $x = 2$.
 Between $x = 0$ and $x = 2$, $2x > x^2$.
 
 $$
-A = \int_0^2 (2x - x^2) \, dx = \left[x^2 - \frac\{x^3\}\{3\}\right]_0^2 = 4 - \frac\{8\}\{3\} = \frac\{4\}\{3\}
+A = \int_0^2 (2x - x^2) \, dx = \left[x^2 - \frac{x^3}{3}\right]_0^2 = 4 - \frac{8}{3} = \frac{4}{3}
 $$
 
 **Example:** Find the area enclosed by the curves $y = x^3$ and $y = x$.
@@ -18246,7 +18246,7 @@ and $x = 1$: $x^3 \ge x$.
 By symmetry of the two regions:
 
 $$
-A = 2\int_0^1 (x^3 - x)\, dx = 2\left[\frac\{x^4\}\{4\} - \frac\{x^2\}\{2\}\right]_0^1 = 2\!\left(\frac\{1\}\{4\} - \frac\{1\}\{2\}\right) = 2\!\left(-\frac\{1\}\{4\}\right) = \frac\{1\}\{2\}
+A = 2\int_0^1 (x^3 - x)\, dx = 2\left[\frac{x^4}{4} - \frac{x^2}{2}\right]_0^1 = 2\!\left(\frac{1}{4} - \frac{1}{2}\right) = 2\!\left(-\frac{1}{4}\right) = \frac{1}{2}
 $$
 
 ### Integration by Substitution (Advanced Higher)
@@ -18260,7 +18260,7 @@ $$
 Let $u = x^2 + 1$ So $du = 2x\,dx$.
 
 $$
-\int \sqrt\{u\}\, du = \frac\{2\}\{3\}u^\{3/2\} + C = \frac\{2\}\{3\}(x^2 + 1)^\{3/2\} + C
+\int \sqrt{u}\, du = \frac{2}{3}u^{3/2} + C = \frac{2}{3}(x^2 + 1)^{3/2} + C
 $$
 
 **Example:** Evaluate $\int_0^2 \frac{x}{x^2 + 1}\,dx$.
@@ -18268,7 +18268,7 @@ $$
 Let $u = x^2 + 1$$du = 2x\,dx$. When $x = 0$$u = 1$. When $x = 2$$u = 5$.
 
 $$
-\int_0^2 \frac\{x\}\{x^2 + 1\}\,dx = \frac\{1\}\{2\}\int_1^5 \frac\{1\}\{u\}\,du = \frac\{1\}\{2\}\left[\ln u\right]_1^5 = \frac\{1\}\{2\}\ln 5
+\int_0^2 \frac{x}{x^2 + 1}\,dx = \frac{1}{2}\int_1^5 \frac{1}{u}\,du = \frac{1}{2}\left[\ln u\right]_1^5 = \frac{1}{2}\ln 5
 $$
 
 ### Integration by Parts (Advanced Higher)
@@ -18294,7 +18294,7 @@ A first-order differential equation relates a function to its first derivative.
 **Separable equations.** If $\dfrac{dy}{dx} = f(x)g(y)$ Separate the variables:
 
 $$
-\frac\{1\}\{g(y)\}\,dy = f(x)\,dx
+\frac{1}{g(y)}\,dy = f(x)\,dx
 $$
 
 Integrate both sides.
@@ -19601,30 +19601,51 @@ URL: https://highers.wyattau.com/maths/
 
 ## Scottish Highers Mathematics
 
-Higher Mathematics develops algebraic, trigonometric, and calculus skills essential for STEM
-subjects and university entry. The course covers functions, calculus, trigonometry, vectors, and
-statistics, assessed through an SQA examination and coursework.
+Higher Mathematics is the SQA level 6 course (SCQF) taken by Scottish students after National 5
+Mathematics, typically in S5. It develops algebraic, trigonometric, and calculus skills essential
+for STEM subjects and university entry.
+
+**Quick facts (Higher Mathematics, course code C847 76):**
+
+| Fact | Detail |
+| --- | --- |
+| Course code | C847 76 (assessment: X847 76) |
+| SCQF level | 6 (24 credit points, 160 notional hours) |
+| Assessment | Two question papers, 120 marks total, no coursework |
+| Paper 1 | 55 marks, 1 hour 15 minutes, calculator NOT allowed |
+| Paper 2 | 65 marks, 1 hour 30 minutes, calculator allowed |
+| Grading | A to D, based on total marks across both papers |
+| Awarding body | Qualifications Scotland (formerly SQA) |
+
+Both papers contain short-answer and extended-response questions and sample the whole course:
+numerical, algebraic, geometric, trigonometric, calculus, and reasoning skills. Roughly two thirds
+of the available marks target grade C performance, and about 65 percent of marks assess operational
+skills with the rest combining operational and reasoning skills. Grade boundaries are set each year
+after marking, so there is no fixed pass mark.
 
 ## Topics
 
 ### Algebra & Functions
 
 Functions, notation, domain/range, quadratic functions, composite and inverse functions, graph
-transformations, and polynomial algebra.
+transformations, and polynomial algebra. Algebra carries the largest mark share in the exam
+(30 to 45 percent across the papers).
 
 → **[Full notes](/maths/1-algebra-functions/1_algebra-functions/)**
 
 ### Trigonometry & Geometry
 
 Trigonometric functions, identities, equations, addition formulae, wave functions, and geometric
-applications.
+applications. Geometry contributes roughly 15 to 35 percent of marks, trigonometry 10 to 25
+percent.
 
 → **[Full notes](/maths/2-trigonometry/2_trigonometry/)**
 
 ### Calculus
 
 Differentiation and integration of polynomial, trigonometric, and exponential functions,
-applications to rates of change and areas.
+applications to rates of change and areas. Calculus contributes roughly 15 to 40 percent of marks
+and is usually the discriminator between grades.
 
 → **[Full notes](/maths/3-calculus/3_calculus/)**
 
@@ -19640,25 +19661,29 @@ Probability distributions, statistical analysis, data interpretation, and hypoth
 
 → **[Full notes](/maths/5-statistics/5_statistics/)**
 
+## Does Higher Maths include mechanics?
+
+No. Mechanics is not part of Higher Mathematics. It appears in the separate SQA course **Advanced
+Higher Mathematics of Mechanics**, which is a progression route after Higher Maths alongside
+Advanced Higher Mathematics and Advanced Higher Statistics. If you are searching for "Scottish
+Highers mechanics" content, you are most likely looking for that Advanced Higher course; the
+Higher Maths papers themselves test algebra, geometry, trigonometry, calculus, and reasoning only.
+The applied-physics side of mechanics (kinematics, forces, momentum) belongs to Higher Physics.
+
+## Entry requirements and progression
+
+Entry is at the discretion of the centre; candidates normally have National 5 Mathematics or
+equivalent. Successful candidates progress to Advanced Higher Mathematics, Advanced Higher
+Mathematics of Mechanics, Advanced Higher Statistics, further study, or employment and training.
+Achieving the course gives automatic certification of Numeracy at SCQF level 6.
+
 ## Study Tips
 
 Focus on understanding function notation early, as it underpins calculus and trigonometry topics.
 Practice graph sketching regularly. SQA exams frequently test integration of multiple topic areas in
 single questions.
 
-## Exam Information
-
-These notes are aligned with the official SQA syllabus and cover Higher and Advanced Higher
-material. Each topic includes worked examples, common pitfalls, and practice problems to reinforce
-understanding.
-
-### Assessment Structure
-
-The examination commonly consists of a written paper testing knowledge, understanding, and
-problem-solving across all topics. Coursework or project components may also contribute to the final
-grade, depending on the subject and level.
-
-### How to Use These Notes
+## How to Use These Notes
 
 1. Start with the topic you find most challenging and work through systematically
 2. Complete all worked examples before moving on. They reinforce key concepts
@@ -19667,65 +19692,26 @@ grade, depending on the subject and level.
 5. Attempt practice problems under timed conditions to build exam confidence
 
 :::tip
-most recent SQA documentation for definitive syllabus and assessment requirements.
-
-## Intuition
-
-**Mathematics is the toolbox for modelling reality:** From calculating compound interest to predicting planetary orbits, mathematics provides precise language and tools for describing patterns, relationships, and change. It is not about memorising formulas, it is about thinking logically.
-
-**Why it matters:** Mathematical literacy is essential for science, engineering, finance, and informed citizenship. Even everyday decisions (best buy, probability of events) benefit from mathematical reasoning.
-
-**The key insight:** Mathematics is cumulative, each concept builds on previous ones. Gaps in foundational knowledge (algebra, functions) will cascade into difficulties with advanced topics.
-
-## Summary
-
-## Worked Examples
+Check the most recent Qualifications Scotland documentation for definitive syllabus and assessment
+requirements. The course specification (May 2023, version 3.0) remains current after the SQA to
+Qualifications Scotland transition on 1 February 2026.
+:::
 
 ## Common Pitfalls
 
-- Confusing terminology or concepts that appear similar but have distinct meanings.
-- Overlooking key assumptions or boundary conditions that limit applicability.
+- Revising with outdated paper formats: the 55/65 mark split and timings date from the 2023
+  course revision, and plenty of older revision resources still show the pre-revision figures.
+- Leaving calculator practice to Paper 2 only: Paper 1 requires fluent non-calculator arithmetic
+  and algebraic manipulation, which needs its own practice.
+- Ignoring command words: "show", "prove", "determine", and "calculate" carry different
+  expectations for working and justification in the marking instructions.
 
-## Overview
+## Cross-References
 
-This section provides comprehensive Qualifications Highers content, covering all specification points with detailed explanations, worked examples, and practice questions.
-
-## Content Structure
-
-Each page in this section includes:
-
-- **Definitions**: Clear, precise explanations of key concepts
-- **Worked Examples**: Step-by-step solutions with annotations
-- **Practice Questions**: Examination-style questions with detailed solutions
-- **Common Pitfalls**: Errors to avoid and how to fix them
-- **Exam Tips**: Strategies for maximising marks
-
-## How to Use These Notes
-
-1. Read the introductory page to understand the topic overview
-2. Work through each sub-topic in order
-3. Attempt the practice questions before checking solutions
-4. Use the flashcards to revise key terminology
-5. Complete the diagnostic test to identify remaining gaps
-
-## Key Topics
-
-- Core definitions and principles
-- Application to examination-style questions
-- Links to related topics across the specification
-- Assessment objective alignment
-
-## Revision Strategies
-
-- **Active Recall**: Test yourself regularly rather than re-reading notes
-- **Spaced Practice**: Revisit this topic at increasing intervals
-- **Interleaving**: Mix with other topics during revision sessions
-- **Elaboration**: Explain concepts in your own words
-
-## Exam Preparation
-
-Focus on command word interpretation and mark scheme analysis. Practice timing yourself on questions to build speed and accuracy. Review examiner reports for this topic to understand common student errors.
-:::
+- National 5 Mathematics (entry level): see the [GCSE Maths notes](https://gcse.wyattau.com/) for
+  the English-system equivalent of pre-Higher algebra and geometry work.
+- [Mathematics site](https://mathematics.wyattau.com/): university-level notes including linear
+  algebra and analysis, for students continuing past Advanced Higher.
 
 ---
 

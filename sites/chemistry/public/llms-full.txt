@@ -769,7 +769,6 @@ URL: https://chemistry.wyattau.com/1-physical-chemistry/practice-chemical-kineti
 
 import PracticeProblem from "@components/PracticeProblem";
 
-
 <PracticeProblem client:only="solid-js" question={"For a first-order reaction, the integrated rate law is $\\ln[A] = -kt + \\ln[A]_0$. What is the half-life in terms of the rate constant $k$?"} options={["$t_{1/2} = \\ln 2 / k = 0.693/k$", "$t_{1/2} = [A]_0 / 2k$", "$t_{1/2} = 1/k[A]_0$", "$t_{1/2} = 1/k$"]} correctAnswer={0} explanation={"At half-life: $[A] = [A]_0/2$, so $\\ln([A]_0/2) = -kt_{1/2} + \\ln[A]_0$, giving $-\\ln 2 = -kt_{1/2}$, thus $t_{1/2} = \\ln 2/k$. For a first-order reaction, the half-life is independent of the initial concentration. For zero-order: $t_{1/2} = [A]_0/2k$ (depends on $[A]_0$). For second-order: $t_{1/2} = 1/k[A]_0$."} difficulty="hard" />
 
 <PracticeProblem client:only="solid-js" question={"A plot of $\\ln[A]$ versus time yields a straight line with slope $-0.0231\\,\\text{s}^{-1}$. What is the order of the reaction and the rate constant?"} options={["First order; $k = 0.0231\\,\\text{s}^{-1}$", "Zero order; $k = -0.0231\\,\\text{s}^{-1}$", "Second order; $k = 0.0231\\,\\text{s}^{-1}$", "First order; $k = 2.31\\,\\text{s}^{-1}$"]} correctAnswer={0} explanation={"A straight line of $\\ln[A]$ vs. time indicates a first-order reaction, since $\\ln[A] = -kt + \\ln[A]_0$ is linear with slope $-k$. Here $k = 0.0231$ s$^{-1}$ and $t_{1/2} = 0.693/0.0231 = 30.0$ s. For second-order, a plot of $1/[A]$ vs. time would be linear. For zero-order, $[A]$ vs. time is linear."} difficulty="medium" />
@@ -7033,7 +7032,6 @@ URL: https://chemistry.wyattau.com/3-inorganic-chemistry/practice-atomic-structu
 
 import PracticeProblem from "@components/PracticeProblem";
 
-
 <PracticeProblem client:only="solid-js" question={"How many orbitals are there in the $n = 3$ shell, and what is the maximum number of electrons it can hold?"} options={["9 orbitals ($1 \\times s + 3 \\times p + 5 \\times d$); maximum 18 electrons", "3 orbitals; maximum 6 electrons", "5 orbitals; maximum 10 electrons", "7 orbitals; maximum 14 electrons"]} correctAnswer={0} explanation={"The $n=3$ shell has $s$ ($\\ell=0$, 1 orbital), $p$ ($\\ell=1$, 3 orbitals), and $d$ ($\\ell=2$, 5 orbitals), totaling 9 orbitals. Each orbital holds 2 electrons (Pauli principle), so maximum capacity = 18 electrons. For $n$: total orbitals = $n^2 = 9$; max electrons = $2n^2 = 18$."} difficulty="medium" />
 
 <PracticeProblem client:only="solid-js" question={"What is the electron configuration of $\\text{Cr}$ (atomic number 24) and why does it deviate from the expected $[\\text{Ar}]\\,3d^4\\,4s^2$?"} options={["$[\\text{Ar}]\\,3d^5\\,4s^1$: half-filled $d$ subshell provides extra exchange energy stabilization", "$[\\text{Ar}]\\,3d^4\\,4s^2$: no deviation occurs", "$[\\text{Ar}]\\,3d^6$: the $4s$ orbital is completely empty", "$[\\text{Ar}]\\,4s^2\\,3d^4$: no deviation; the order $4s$ before $3d$ is always followed"]} correctAnswer={0} explanation={"Cr has $[\\text{Ar}]\\,3d^5\\,4s^1$ instead of $[\\text{Ar}]\\,3d^4\\,4s^2$. The half-filled $d^5$ configuration ($d$ orbitals each with one electron, maximizing exchange energy) provides extra stability. Similarly, Cu ($Z=29$) is $[\\text{Ar}]\\,3d^{10}\\,4s^1$ (fully filled $d$). These are the two main exceptions to the Aufbau order in the first transition series."} difficulty="hard" />
@@ -8811,6 +8809,12 @@ Chemical intuition is the ability to predict properties and behaviour of molecul
 - Cross-references to related topics
 
 ## Study Tips
+
+## Explore the site
+
+- [Chemical Kinetics](/1-physical-chemistry/chemical-kinetics/)
+- [Organic Chemistry](/2-organic-chemistry//)
+- [Atomic Structure and Periodicity](/3-inorganic-chemistry/atomic-structure-and-periodicity/)
 
 ---
 

@@ -15,7 +15,6 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 - [Hub](https://sat.wyattau.com/hub/)
 - [Index](https://sat.wyattau.com/)
 - [Intro](https://sat.wyattau.com/intro/)
-- [Mathematics](https://sat.wyattau.com/mathematics/)
 - [Practice Math](https://sat.wyattau.com/practice-math/)
 - [Practice Reading](https://sat.wyattau.com/practice-reading/)
 - [Practice Test Mega](https://sat.wyattau.com/practice-test-mega/)
@@ -27,7 +26,8 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 - [Algebra](https://sat.wyattau.com/mathematics/algebra/)
 - [Data Analysis](https://sat.wyattau.com/mathematics/data-analysis/)
 - [Geometry](https://sat.wyattau.com/mathematics/geometry/)
-- [Index](https://sat.wyattau.com/mathematics/)
+- [Mathematics -- Sat (Overview)](https://sat.wyattau.com/mathematics/): This section covers mathematics concepts, definitions, and applications with worked examples and practice problems.
+- [Study Guide](https://sat.wyattau.com/mathematics/study-guide/)
 
 ## Reading
 

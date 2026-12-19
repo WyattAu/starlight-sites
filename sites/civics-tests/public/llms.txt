@@ -24,12 +24,12 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 - [Political System](https://civics-tests.wyattau.com/political-system/)
 - [Rights And Responsibilities](https://civics-tests.wyattau.com/rights-and-responsibilities/)
 - [State Government](https://civics-tests.wyattau.com/state-government/)
-- [Us Citizenship](https://civics-tests.wyattau.com/us-citizenship/)
 
 ## Us-Citizenship
 
 - [Citizenship Process](https://civics-tests.wyattau.com/us-citizenship/citizenship-process/)
 - [Civics Questions](https://civics-tests.wyattau.com/us-citizenship/civics-questions/)
 - [English Test](https://civics-tests.wyattau.com/us-citizenship/english-test/)
-- [Index](https://civics-tests.wyattau.com/us-citizenship/)
 - [Practice Test](https://civics-tests.wyattau.com/us-citizenship/practice-test/)
+- [Study Guide](https://civics-tests.wyattau.com/us-citizenship/study-guide/)
+- [Us Citizenship -- Civics Tests (Overview)](https://civics-tests.wyattau.com/us-citizenship/): This section covers us citizenship concepts, definitions, and applications with worked examples and practice problems.

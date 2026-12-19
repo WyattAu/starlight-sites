@@ -645,6 +645,14 @@ The Higher School Certificate is the primary qualification for students completi
 
 ## Study Tips
 
+## Explore the site
+
+- [Mathematics](/mathematics//)
+- [Physics](/physics//)
+- [Chemistry](/chemistry//)
+- [English](/english//)
+- [Diagnostic Test: Mathematics](/diagnostics/diag-mathematics/)
+
 ---
 
 ## Intro
@@ -1814,7 +1822,7 @@ URL: https://hsc.wyattau.com/diagnostics/diag-mathematics/
 }
 </script>
 
-**Question 7.** The median of the data set $\\{2, 5, 8, 3, 7\\}$ is:
+**Question 7.** The median of the data set ${2, 5, 8, 3, 7}$ is:
 
 (A) 5
 (B) 7

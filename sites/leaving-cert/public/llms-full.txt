@@ -12450,7 +12450,7 @@ print(activity_selection(activities))
 
 **Proof that the greedy choice is optimal.** By always choosing the activity with the earliest
 Finish time, we maximise the remaining time for other activities. Any optimal solution that does Not
-include this activity can be modified to include it without reducing the total count. $lacksquare$
+include this activity can be modified to include it without reducing the total count. $\lacksquare$
 
 ## Backtracking in Detail (HL)
 
@@ -12630,7 +12630,7 @@ otherwise.
 - If `target` is not in the array: no index satisfies `arr[i] == target`. So the loop completes
   without returning, and the function returns -1.
 
-Both cases are correct. $lacksquare$
+Both cases are correct. $\lacksquare$
 
 ### Proof: Bubble Sort Correctness
 
@@ -12647,7 +12647,7 @@ position $n - k - 1$ (one position left of the previously sorted elements). Afte
 elements Are sorted.
 
 Termination: After $n-1$ passes, $n-1$ elements are sorted, so all $n$ elements are sorted.
-$lacksquare$
+$\lacksquare$
 
 ## Greedy vs Dynamic Programming (HL)
 
@@ -14789,7 +14789,7 @@ C = 67 = 01000011, a = 97 = 01100001, t = 116 = 01110100.
 **Example:** $1920     imes 1080$ image with 24-bit colour:
 
 $$
-1920     imes 1080     imes 24 / 8 = 6220800     ext{ bytes} pprox 5.93     ext{ MB}
+1920     imes 1080     imes 24 / 8 = 6220800     ext{ bytes} \pprox 5.93     ext{ MB}
 $$
 
 **Vector images:** Mathematical descriptions of shapes. Scale without quality loss.
@@ -16874,7 +16874,7 @@ print(gcd(48, 18))  # 6
 
 **Proof of termination.** At each recursive call, `b` becomes `a % b`. Which is strictly less than
 `b`. Since `b` is a non-negative integer that decreases, it must eventually reach 0, triggering the
-base case. $lacksquare$
+base case. $\lacksquare$
 
 **Towers of Hanoi:**
 
@@ -17967,7 +17967,7 @@ Geometrically, $f'(a)$ is the gradient of the tangent to the curve $y = f(x)$ at
 The derivative is defined as:
 
 $$
-F'(x) = \lim_\{h \to 0\} \frac\{f(x + h) - f(x)\}\{h\}
+F'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h}
 $$
 
 This limit, when it exists, gives the slope of the secant line through $(x, f(x))$ and
@@ -17976,7 +17976,7 @@ $(x+h, f(x+h))$ as the two points converge.
 **Example (HL):** Prove from first principles that $\frac{d}{dx}[x^2] = 2x$.
 
 $$
-F'(x) = \lim_\{h \to 0\} \frac\{(x+h)^2 - x^2\}\{h\} = \lim_\{h \to 0\} \frac\{x^2 + 2xh + h^2 - x^2\}\{h\} = \lim_\{h \to 0\} \frac\{2xh + h^2\}\{h\} = \lim_\{h \to 0\}(2x + h) = 2x
+F'(x) = \lim_{h \to 0} \frac{(x+h)^2 - x^2}{h} = \lim_{h \to 0} \frac{x^2 + 2xh + h^2 - x^2}{h} = \lim_{h \to 0} \frac{2xh + h^2}{h} = \lim_{h \to 0}(2x + h) = 2x
 $$
 
 **Example (HL):** Prove from first principles that $\frac{d}{dx}[\cos x] = -\sin x$.
@@ -17984,11 +17984,11 @@ $$
 Using the compound angle formula $\cos(A+B) = \cos A \cos B - \sin A \sin B$:
 
 $$
-F'(x) = \lim_\{h \to 0\} \frac\{\cos(x+h) - \cos x\}\{h\} = \lim_\{h \to 0\} \frac\{\cos x \cos h - \sin x \sin h - \cos x\}\{h\}
+F'(x) = \lim_{h \to 0} \frac{\cos(x+h) - \cos x}{h} = \lim_{h \to 0} \frac{\cos x \cos h - \sin x \sin h - \cos x}{h}
 $$
 
 $$
-= \cos x \cdot \lim_\{h \to 0\}\frac\{\cos h - 1\}\{h\} - \sin x \cdot \lim_\{h \to 0\}\frac\{\sin h\}\{h\}
+= \cos x \cdot \lim_{h \to 0}\frac{\cos h - 1}{h} - \sin x \cdot \lim_{h \to 0}\frac{\sin h}{h}
 $$
 
 Using the standard limits $\lim_{h \to 0}\frac{\sin h}{h} = 1$ and
@@ -18002,13 +18002,13 @@ $$
 For $x > 0$.
 
 $$
-F'(x) = \lim_\{h \to 0\} \frac\{\sqrt\{x+h\} - \sqrt\{x\}\}\{h\}
+F'(x) = \lim_{h \to 0} \frac{\sqrt{x+h} - \sqrt{x}}{h}
 $$
 
 Rationalise the numerator by multiplying top and bottom by $\sqrt{x+h} + \sqrt{x}$:
 
 $$
-= \lim_\{h \to 0\} \frac\{(x+h) - x\}\{h(\sqrt\{x+h\} + \sqrt\{x\})\} = \lim_\{h \to 0\} \frac\{h\}\{h(\sqrt\{x+h\} + \sqrt\{x\})\} = \lim_\{h \to 0\} \frac\{1\}\{\sqrt\{x+h\} + \sqrt\{x\}\} = \frac\{1\}\{2\sqrt\{x\}\}
+= \lim_{h \to 0} \frac{(x+h) - x}{h(\sqrt{x+h} + \sqrt{x})} = \lim_{h \to 0} \frac{h}{h(\sqrt{x+h} + \sqrt{x})} = \lim_{h \to 0} \frac{1}{\sqrt{x+h} + \sqrt{x}} = \frac{1}{2\sqrt{x}}
 $$
 
 ### Proof of the Product Rule (HL)
@@ -18018,17 +18018,17 @@ We wish to prove $\frac{d}{dx}[f(x)g(x)] = f'(x)g(x) + f(x)g'(x)$.
 Let $h(x) = f(x)g(x)$. Then:
 
 $$
-H'(x) = \lim_\{h \to 0\} \frac\{f(x+h)g(x+h) - f(x)g(x)\}\{h\}
+H'(x) = \lim_{h \to 0} \frac{f(x+h)g(x+h) - f(x)g(x)}{h}
 $$
 
 The trick is to add and subtract $f(x+h)g(x)$:
 
 $$
-= \lim_\{h \to 0\} \frac\{f(x+h)g(x+h) - f(x+h)g(x) + f(x+h)g(x) - f(x)g(x)\}\{h\}
+= \lim_{h \to 0} \frac{f(x+h)g(x+h) - f(x+h)g(x) + f(x+h)g(x) - f(x)g(x)}{h}
 $$
 
 $$
-= \lim_\{h \to 0\} \left[ f(x+h) \cdot \frac\{g(x+h) - g(x)\}\{h\} + g(x) \cdot \frac\{f(x+h) - f(x)\}\{h\} \right]
+= \lim_{h \to 0} \left[ f(x+h) \cdot \frac{g(x+h) - g(x)}{h} + g(x) \cdot \frac{f(x+h) - f(x)}{h} \right]
 $$
 
 Since $f$ is differentiable (and hence continuous), $\lim_{h \to 0} f(x+h) = f(x)$ Giving:
@@ -18042,7 +18042,7 @@ $$
 For $n \in \mathbb{R}$:
 
 $$
-\frac\{d\}\{dx\}[x^n] = nx^\{n-1\}
+\frac{d}{dx}[x^n] = nx^{n-1}
 $$
 
 <div class="table-wrap">
@@ -18064,67 +18064,67 @@ $$
 **Sum/Difference Rule:**
 
 $$
-\frac\{d\}\{dx\}[f(x) \pm g(x)] = f'(x) \pm g'(x)
+\frac{d}{dx}[f(x) \pm g(x)] = f'(x) \pm g'(x)
 $$
 
 **Constant Multiple Rule:**
 
 $$
-\frac\{d\}\{dx\}[cf(x)] = cf'(x)
+\frac{d}{dx}[cf(x)] = cf'(x)
 $$
 
 **Product Rule (HL):**
 
 $$
-\frac\{d\}\{dx\}[f(x) \cdot g(x)] = f'(x)g(x) + f(x)g'(x)
+\frac{d}{dx}[f(x) \cdot g(x)] = f'(x)g(x) + f(x)g'(x)
 $$
 
 **Example (HL):** Differentiate $x^2 e^x$.
 
 $$
-\frac\{d\}\{dx\}[x^2 e^x] = 2x \cdot e^x + x^2 \cdot e^x = e^x(x^2 + 2x)
+\frac{d}{dx}[x^2 e^x] = 2x \cdot e^x + x^2 \cdot e^x = e^x(x^2 + 2x)
 $$
 
 **Chain Rule (HL):**
 
 $$
-\frac\{d\}\{dx\}[f(g(x))] = f'(g(x)) \cdot g'(x)
+\frac{d}{dx}[f(g(x))] = f'(g(x)) \cdot g'(x)
 $$
 
 **Example (HL):** Differentiate $(3x + 1)^5$.
 
 $$
-\frac\{d\}\{dx\}[(3x+1)^5] = 5(3x+1)^4 \cdot 3 = 15(3x+1)^4
+\frac{d}{dx}[(3x+1)^5] = 5(3x+1)^4 \cdot 3 = 15(3x+1)^4
 $$
 
 **Example (HL):** Differentiate $e^{\sin x}$.
 
 $$
-\frac\{d\}\{dx\}[e^\{\sin x\}] = e^\{\sin x\} \cdot \cos x
+\frac{d}{dx}[e^{\sin x}] = e^{\sin x} \cdot \cos x
 $$
 
 **Example (HL):** Differentiate $\ln(x^2 + 1)$.
 
 $$
-\frac\{d\}\{dx\}[\ln(x^2 + 1)] = \frac\{1\}\{x^2 + 1\} \cdot 2x = \frac\{2x\}\{x^2 + 1\}
+\frac{d}{dx}[\ln(x^2 + 1)] = \frac{1}{x^2 + 1} \cdot 2x = \frac{2x}{x^2 + 1}
 $$
 
 **Quotient Rule (HL):**
 
 $$
-\frac\{d\}\{dx\}\left[\frac\{f(x)\}\{g(x)\}\right] = \frac\{f'(x)g(x) - f(x)g'(x)\}\{[g(x)]^2\}
+\frac{d}{dx}\left[\frac{f(x)}{g(x)}\right] = \frac{f'(x)g(x) - f(x)g'(x)}{[g(x)]^2}
 $$
 
 **Example (HL):** Differentiate $\frac{x}{x + 1}$.
 
 $$
-\frac\{d\}\{dx\}\left[\frac\{x\}\{x+1\}\right] = \frac\{1 \cdot (x+1) - x \cdot 1\}\{(x+1)^2\} = \frac\{1\}\{(x+1)^2\}
+\frac{d}{dx}\left[\frac{x}{x+1}\right] = \frac{1 \cdot (x+1) - x \cdot 1}{(x+1)^2} = \frac{1}{(x+1)^2}
 $$
 
 **Example (HL):** Differentiate $\frac{\sin x}{x}$.
 
 $$
-\frac\{d\}\{dx\}\left[\frac\{\sin x\}\{x\}\right] = \frac\{x\cos x - \sin x\}\{x^2\}
+\frac{d}{dx}\left[\frac{\sin x}{x}\right] = \frac{x\cos x - \sin x}{x^2}
 $$
 
 ### Derivative of $\tan x$ (HL)
@@ -18132,7 +18132,7 @@ $$
 We can derive $\frac{d}{dx}[\tan x] = \sec^2 x$ from the quotient rule:
 
 $$
-\frac\{d\}\{dx\}\left[\frac\{\sin x\}\{\cos x\}\right] = \frac\{\cos x \cdot \cos x - \sin x \cdot (-\sin x)\}\{\cos^2 x\} = \frac\{\cos^2 x + \sin^2 x\}\{\cos^2 x\} = \frac\{1\}\{\cos^2 x\} = \sec^2 x
+\frac{d}{dx}\left[\frac{\sin x}{\cos x}\right] = \frac{\cos x \cdot \cos x - \sin x \cdot (-\sin x)}{\cos^2 x} = \frac{\cos^2 x + \sin^2 x}{\cos^2 x} = \frac{1}{\cos^2 x} = \sec^2 x
 $$
 
 ### Derivative of $a^x$ (HL)
@@ -18140,7 +18140,7 @@ $$
 For $a > 0$ Write $a^x = e^{x \ln a}$. Then:
 
 $$
-\frac\{d\}\{dx\}[a^x] = e^\{x \ln a\} \cdot \ln a = a^x \ln a
+\frac{d}{dx}[a^x] = e^{x \ln a} \cdot \ln a = a^x \ln a
 $$
 
 ### Implicit Differentiation (HL)
@@ -18153,21 +18153,21 @@ Treating $y$ as a function of $x$.
 Differentiating both sides: $2x + 2y\frac{dy}{dx} = 0$
 
 $$
-\frac\{dy\}\{dx\} = -\frac\{x\}\{y\}
+\frac{dy}{dx} = -\frac{x}{y}
 $$
 
 **Example (HL):** Find $\frac{dy}{dx}$ when $x^3 + y^3 = 6xy$ (folium of Descartes).
 
 $$
-3x^2 + 3y^2\frac\{dy\}\{dx\} = 6y + 6x\frac\{dy\}\{dx\}
+3x^2 + 3y^2\frac{dy}{dx} = 6y + 6x\frac{dy}{dx}
 $$
 
 $$
-\frac\{dy\}\{dx\}(3y^2 - 6x) = 6y - 3x^2
+\frac{dy}{dx}(3y^2 - 6x) = 6y - 3x^2
 $$
 
 $$
-\frac\{dy\}\{dx\} = \frac\{2y - x^2\}\{y^2 - 2x\}
+\frac{dy}{dx} = \frac{2y - x^2}{y^2 - 2x}
 $$
 
 **Example (HL):** Find $\frac{dy}{dx}$ when $e^{xy} + y = x^2$.
@@ -18175,19 +18175,19 @@ $$
 Differentiate both sides with respect to $x$:
 
 $$
-E^\{xy\}\left(y + x\frac\{dy\}\{dx\}\right) + \frac\{dy\}\{dx\} = 2x
+E^{xy}\left(y + x\frac{dy}{dx}\right) + \frac{dy}{dx} = 2x
 $$
 
 $$
-E^\{xy\} \cdot y + e^\{xy\} \cdot x \frac\{dy\}\{dx\} + \frac\{dy\}\{dx\} = 2x
+E^{xy} \cdot y + e^{xy} \cdot x \frac{dy}{dx} + \frac{dy}{dx} = 2x
 $$
 
 $$
-\frac\{dy\}\{dx\}(xe^\{xy\} + 1) = 2x - ye^\{xy\}
+\frac{dy}{dx}(xe^{xy} + 1) = 2x - ye^{xy}
 $$
 
 $$
-\frac\{dy\}\{dx\} = \frac\{2x - ye^\{xy\}\}\{xe^\{xy\} + 1\}
+\frac{dy}{dx} = \frac{2x - ye^{xy}}{xe^{xy} + 1}
 $$
 
 ### Higher Derivatives (HL)
@@ -18200,13 +18200,13 @@ are defined recursively.
 First derivative (product rule):
 
 $$
-F'(x) = 3x^2 \ln x + x^3 \cdot \frac\{1\}\{x\} = 3x^2 \ln x + x^2
+F'(x) = 3x^2 \ln x + x^3 \cdot \frac{1}{x} = 3x^2 \ln x + x^2
 $$
 
 Second derivative:
 
 $$
-F''(x) = 6x \ln x + 3x^2 \cdot \frac\{1\}\{x\} + 2x = 6x \ln x + 3x + 2x = 6x \ln x + 5x
+F''(x) = 6x \ln x + 3x^2 \cdot \frac{1}{x} + 2x = 6x \ln x + 3x + 2x = 6x \ln x + 5x
 $$
 
 ## Applications of Differentiation
@@ -18274,7 +18274,7 @@ If $f$ is continuous on $[a, b]$ and differentiable on $(a, b)$ Then there exist
 that:
 
 $$
-F'(c) = \frac\{f(b) - f(a)\}\{b - a\}
+F'(c) = \frac{f(b) - f(a)}{b - a}
 $$
 
 **Intuition:** The MVT guarantees that at some point in the interval, the instantaneous rate of
@@ -18286,7 +18286,7 @@ This justifies the $+C$ in indefinite integration.
 **Example (HL):** Verify the MVT for $f(x) = x^2$ on $[1, 3]$.
 
 $$
-\frac\{f(3) - f(1)\}\{3 - 1\} = \frac\{9 - 1\}\{2\} = 4
+\frac{f(3) - f(1)}{3 - 1} = \frac{9 - 1}{2} = 4
 $$
 
 We need $f'(c) = 2c = 4$ So $c = 2$. Since $1 < 2 < 3$ The MVT is verified.
@@ -18297,7 +18297,7 @@ We need $f'(c) = 2c = 4$ So $c = 2$. Since $1 < 2 < 3$ The MVT is verified.
 increase Of the area when $r = 5\mathrm{ cm}$.
 
 $$
-A = \pi r^2 \implies \frac\{dA\}\{dt\} = 2\pi r \frac\{dr\}\{dt\} = 2\pi(5)(3) = 30\pi \mathrm\{ cm^2/\mathrm\{s
+A = \pi r^2 \implies \frac{dA}{dt} = 2\pi r \frac{dr}{dt} = 2\pi(5)(3) = 30\pi \mathrm{ cm^2/\mathrm{s
 $$
 
 **Example (HL):** A conical tank with height 10 m and base radius 5 m is being filled with water at
@@ -18307,15 +18307,15 @@ deep?
 The tank has similar cross-sections, so $\frac{r}{h} = \frac{5}{10} = \frac{1}{2}$ Giving $r = h/2$.
 
 $$
-V = \frac\{1\}\{3\}\pi r^2 h = \frac\{1\}\{3\}\pi\left(\frac\{h\}\{2\}\right)^2 h = \frac\{\pi h^3\}\{12\}
+V = \frac{1}{3}\pi r^2 h = \frac{1}{3}\pi\left(\frac{h}{2}\right)^2 h = \frac{\pi h^3}{12}
 $$
 
 $$
-\frac\{dV\}\{dt\} = \frac\{\pi h^2\}\{4\} \cdot \frac\{dh\}\{dt\}
+\frac{dV}{dt} = \frac{\pi h^2}{4} \cdot \frac{dh}{dt}
 $$
 
 $$
-3 = \frac\{\pi(16)\}\{4\} \cdot \frac\{dh\}\{dt\} \implies \frac\{dh\}\{dt\} = \frac\{3\}\{4\pi\} \approx 0.239 \mathrm\{ m/min
+3 = \frac{\pi(16)}{4} \cdot \frac{dh}{dt} \implies \frac{dh}{dt} = \frac{3}{4\pi} \approx 0.239 \mathrm{ m/min
 $$
 
 ### Tangents and Normals (OL/HL)
@@ -18356,17 +18356,17 @@ Volume:
 $V = x^2 h = x^2 \cdot \frac{150 - x^2}{4x} = \frac{x(150 - x^2)}{4} = \frac{150x - x^3}{4}$.
 
 $$
-\frac\{dV\}\{dx\} = \frac\{150 - 3x^2\}\{4\} = 0 \implies x^2 = 50 \implies x = \sqrt\{50\} = 5\sqrt\{2\}
+\frac{dV}{dx} = \frac{150 - 3x^2}{4} = 0 \implies x^2 = 50 \implies x = \sqrt{50} = 5\sqrt{2}
 $$
 
 $$
-\frac\{d^2V\}\{dx^2\} = \frac\{-6x\}\{4\} = \frac\{-3x\}\{2\}
+\frac{d^2V}{dx^2} = \frac{-6x}{4} = \frac{-3x}{2}
 $$
 
 At $x = 5\sqrt{2}$: $\frac{d^2V}{dx^2} = \frac{-15\sqrt{2}}{2} < 0$ Confirming a maximum.
 
 $$
-H = \frac\{150 - 50\}\{4 \cdot 5\sqrt\{2\}\} = \frac\{100\}\{20\sqrt\{2\}\} = \frac\{5\}\{\sqrt\{2\}\} = \frac\{5\sqrt\{2\}\}\{2\}
+H = \frac{150 - 50}{4 \cdot 5\sqrt{2}} = \frac{100}{20\sqrt{2}} = \frac{5}{\sqrt{2}} = \frac{5\sqrt{2}}{2}
 $$
 
 The optimal box has base $5\sqrt{2} \times 5\sqrt{2}$ and height $\frac{5\sqrt{2}}{2}$.
@@ -18376,7 +18376,7 @@ The optimal box has base $5\sqrt{2} \times 5\sqrt{2}$ and height $\frac{5\sqrt{2
 ### Indefinite Integration (Anti-differentiation)
 
 $$
-\int x^n \, dx = \frac\{x^\{n+1\}\}\{n+1\} + C, \quad n \neq -1
+\int x^n \, dx = \frac{x^{n+1}}{n+1} + C, \quad n \neq -1
 $$
 
 ### Standard Integrals (OL/HL)
@@ -18433,7 +18433,7 @@ Absolute value of each part. The integral itself gives the signed area.
 **Example (OL):** Find the area enclosed by $y = x^2$ The $x$-axis, $x = 0$ And $x = 3$.
 
 $$
-A = \int_0^3 x^2 \, dx = \left[\frac\{x^3\}\{3\}\right]_0^3 = \frac\{27\}\{3\} = 9 \mathrm\{ square units
+A = \int_0^3 x^2 \, dx = \left[\frac{x^3}{3}\right]_0^3 = \frac{27}{3} = 9 \mathrm{ square units
 $$
 
 **Example (OL):** Find the total area between $y = x^2 - 4$ and the $x$-axis.
@@ -18441,7 +18441,7 @@ $$
 The curve crosses the $x$-axis when $x^2 = 4$ I.e. $x = -2$ and $x = 2$.
 
 $$
-A = \int_\{-2\}^\{2\} |x^2 - 4| \, dx = \int_\{-2\}^\{2\} (4 - x^2) \, dx = \left[4x - \frac\{x^3\}\{3\}\right]_\{-2\}^\{2\} = \left(8 - \frac\{8\}\{3\}\right) - \left(-8 + \frac\{8\}\{3\}\right) = \frac\{32\}\{3\}
+A = \int_{-2}^{2} |x^2 - 4| \, dx = \int_{-2}^{2} (4 - x^2) \, dx = \left[4x - \frac{x^3}{3}\right]_{-2}^{2} = \left(8 - \frac{8}{3}\right) - \left(-8 + \frac{8}{3}\right) = \frac{32}{3}
 $$
 
 ### Area Between Two Curves (HL)
@@ -18457,7 +18457,7 @@ $$
 Intersection: $x^2 = 2x \implies x = 0, 2$.
 
 $$
-A = \int_0^2 (2x - x^2) \, dx = \left[x^2 - \frac\{x^3\}\{3\}\right]_0^2 = 4 - \frac\{8\}\{3\} = \frac\{4\}\{3\}
+A = \int_0^2 (2x - x^2) \, dx = \left[x^2 - \frac{x^3}{3}\right]_0^2 = 4 - \frac{8}{3} = \frac{4}{3}
 $$
 
 **Example (HL):** Find the area between $y = \sin x$ and $y = \cos x$ from $x = 0$ to $x = \pi/2$.
@@ -18467,11 +18467,11 @@ Intersection: $\sin x = \cos x \implies x = \pi/4$.
 On $[0, \pi/4]$: $\cos x \geq \sin x$. On $[\pi/4, \pi/2]$: $\sin x \geq \cos x$.
 
 $$
-A = \int_0^\{\pi/4\} (\cos x - \sin x)\,dx + \int_\{\pi/4\}^\{\pi/2\} (\sin x - \cos x)\,dx
+A = \int_0^{\pi/4} (\cos x - \sin x)\,dx + \int_{\pi/4}^{\pi/2} (\sin x - \cos x)\,dx
 $$
 
 $$
-= \left[\sin x + \cos x\right]_0^\{\pi/4\} + \left[-\cos x - \sin x\right]_\{\pi/4\}^\{\pi/2\}
+= \left[\sin x + \cos x\right]_0^{\pi/4} + \left[-\cos x - \sin x\right]_{\pi/4}^{\pi/2}
 $$
 
 $$
@@ -18479,7 +18479,7 @@ $$
 $$
 
 $$
-= (\sqrt\{2\} - 1) + (\sqrt\{2\} - 1) = 2\sqrt\{2\} - 2
+= (\sqrt{2} - 1) + (\sqrt{2} - 1) = 2\sqrt{2} - 2
 $$
 
 ### Integration by Substitution (HL)
@@ -18493,7 +18493,7 @@ $$
 Let $u = x^2 + 1$ Then $du = 2x \, dx$.
 
 $$
-\int \sqrt\{u\} \, du = \frac\{2\}\{3\}u^\{3/2\} + C = \frac\{2\}\{3\}(x^2 + 1)^\{3/2\} + C
+\int \sqrt{u} \, du = \frac{2}{3}u^{3/2} + C = \frac{2}{3}(x^2 + 1)^{3/2} + C
 $$
 
 **Example (HL):** Evaluate $\int_0^1 \frac{x}{x^2 + 1} \, dx$.
@@ -18503,7 +18503,7 @@ Let $u = x^2 + 1$ Then $du = 2x\,dx$ So $x\,dx = \frac{du}{2}$.
 When $x = 0$: $u = 1$. When $x = 1$: $u = 2$.
 
 $$
-\int_0^1 \frac\{x\}\{x^2 + 1\} \, dx = \int_1^2 \frac\{1\}\{2u\} \, du = \frac\{1\}\{2\}\left[\ln u\right]_1^2 = \frac\{1\}\{2\}\ln 2
+\int_0^1 \frac{x}{x^2 + 1} \, dx = \int_1^2 \frac{1}{2u} \, du = \frac{1}{2}\left[\ln u\right]_1^2 = \frac{1}{2}\ln 2
 $$
 
 **Key point:** When using substitution with definite integrals, either change the limits of
@@ -18573,7 +18573,7 @@ $$
 $$
 
 $$
-I = \frac\{e^x(\sin x - \cos x)\}\{2\} + C
+I = \frac{e^x(\sin x - \cos x)}{2} + C
 $$
 
 ### Integration of Trigonometric Functions (HL)
@@ -18594,7 +18594,7 @@ $$
 $du = -\sin x\,dx$:
 
 $$
-\int \tan x\,dx = \int \frac\{\sin x\}\{\cos x\}\,dx = -\int \frac\{du\}\{u\} = -\ln|u| + C = -\ln|\cos x| + C
+\int \tan x\,dx = \int \frac{\sin x}{\cos x}\,dx = -\int \frac{du}{u} = -\ln|u| + C = -\ln|\cos x| + C
 $$
 
 **Example (HL):** Evaluate $\int \sin^2 x\,dx$.
@@ -18602,7 +18602,7 @@ $$
 Using the identity $\sin^2 x = \frac{1 - \cos 2x}{2}$:
 
 $$
-\int \sin^2 x\,dx = \int \frac\{1 - \cos 2x\}\{2\}\,dx = \frac\{x\}\{2\} - \frac\{\sin 2x\}\{4\} + C
+\int \sin^2 x\,dx = \int \frac{1 - \cos 2x}{2}\,dx = \frac{x}{2} - \frac{\sin 2x}{4} + C
 $$
 
 ### Volume of Revolution (HL)
@@ -18617,14 +18617,14 @@ $$
 $x = 4$.
 
 $$
-V = \pi \int_0^4 x \, dx = \pi\left[\frac\{x^2\}\{2\}\right]_0^4 = 8\pi
+V = \pi \int_0^4 x \, dx = \pi\left[\frac{x^2}{2}\right]_0^4 = 8\pi
 $$
 
 **Example (HL):** Find the volume generated by rotating $y = \sin x$ about the $x$-axis from $x = 0$
 To $x = \pi$.
 
 $$
-V = \pi \int_0^\pi \sin^2 x\,dx = \pi\left[\frac\{x\}\{2\} - \frac\{\sin 2x\}\{4\}\right]_0^\pi = \pi\left(\frac\{\pi\}\{2\} - 0\right) = \frac\{\pi^2\}\{2\}
+V = \pi \int_0^\pi \sin^2 x\,dx = \pi\left[\frac{x}{2} - \frac{\sin 2x}{4}\right]_0^\pi = \pi\left(\frac{\pi}{2} - 0\right) = \frac{\pi^2}{2}
 $$
 
 ## Differential Equations (HL)
@@ -18634,19 +18634,19 @@ $$
 An equation of the form $\frac{dy}{dx} = f(x)g(y)$ can be solved by separating variables:
 
 $$
-\frac\{1\}\{g(y)\} \, dy = f(x) \, dx
+\frac{1}{g(y)} \, dy = f(x) \, dx
 $$
 
 **Example:** Solve $\frac{dy}{dx} = \frac{x}{y}$ Given $y = 2$ when $x = 0$.
 
 $$
-Y \, dy = x \, dx \implies \frac\{y^2\}\{2\} = \frac\{x^2\}\{2\} + C
+Y \, dy = x \, dx \implies \frac{y^2}{2} = \frac{x^2}{2} + C
 $$
 
 Using $y = 2, x = 0$: $2 = C$.
 
 $$
-Y^2 = x^2 + 4 \implies y = \sqrt\{x^2 + 4\}
+Y^2 = x^2 + 4 \implies y = \sqrt{x^2 + 4}
 $$
 
 (We take the positive root since $y = 2 > 0$ when $x = 0$.)
@@ -18656,19 +18656,19 @@ $$
 Separate: $\frac{1}{y}\,dy = x\,dx$.
 
 $$
-\ln|y| = \frac\{x^2\}\{2\} + C
+\ln|y| = \frac{x^2}{2} + C
 $$
 
 Using $y = 1, x = 0$: $\ln 1 = 0 = C$.
 
 $$
-\ln|y| = \frac\{x^2\}\{2\} \implies y = e^\{x^2/2\}
+\ln|y| = \frac{x^2}{2} \implies y = e^{x^2/2}
 $$
 
 ### Exponential Growth and Decay (HL)
 
 $$
-\frac\{dy\}\{dt\} = ky \implies y = y_0 e^\{kt\}
+\frac{dy}{dt} = ky \implies y = y_0 e^{kt}
 $$
 
 **Example:** A bacteria culture doubles every 3 hours. If initially there are 1000 bacteria, when
@@ -18692,7 +18692,7 @@ Remaining. If $V = 100$ litres initially and the rate is $2$ L/min initially, fi
 Minutes.
 
 $$
-\frac\{dV\}\{dt\} = -k\sqrt\{V\}
+\frac{dV}{dt} = -k\sqrt{V}
 $$
 
 At $t = 0$: $-2 = -k\sqrt{100} = -10k$ So $k = 0.2$.
@@ -18700,17 +18700,17 @@ At $t = 0$: $-2 = -k\sqrt{100} = -10k$ So $k = 0.2$.
 Separate: $\frac{dV}{\sqrt{V}} = -0.2\, dt$
 
 $$
-2\sqrt\{V\} = -0.2t + C
+2\sqrt{V} = -0.2t + C
 $$
 
 At $t = 0$: $2\sqrt{100} = C = 20$.
 
 $$
-2\sqrt\{V\} = -0.2t + 20
+2\sqrt{V} = -0.2t + 20
 $$
 
 $$
-\sqrt\{V\} = 10 - 0.1t
+\sqrt{V} = 10 - 0.1t
 $$
 
 $$
@@ -20164,8 +20164,8 @@ concepts underpin much of the algebra and calculus in the Leaving Certificate co
 
 | Symbol       | Name             | Description                                                                  |
 | ------------ | ---------------- | ---------------------------------------------------------------------------- |
-| $\mathbb{N}$ | Natural numbers  | $\{1, 2, 3, \ldots\}$ (some definitions include 0)                           |
-| $\mathbb{Z}$ | Integers         | $\{\ldots, -2, -1, 0, 1, 2, \ldots\}$                                        |
+| $\mathbb{N}$ | Natural numbers  | ${1, 2, 3, \ldots}$ (some definitions include 0)                           |
+| $\mathbb{Z}$ | Integers         | ${\ldots, -2, -1, 0, 1, 2, \ldots}$                                        |
 | $\mathbb{Q}$ | Rational numbers | Numbers expressible as $\frac{p}{q}$ where $p, q \in \mathbb{Z}$, $q \neq 0$ |
 | $\mathbb{R}$ | Real numbers     | All rational and irrational numbers                                          |
 | $\mathbb{C}$ | Complex numbers  | Numbers of the form $a + bi$ where $a, b \in \mathbb{R}$                     |
@@ -20806,7 +20806,7 @@ See the examples integrated throughout the sections above.
 
 1. Find the 15th term of the arithmetic sequence 5, 9, 13, 17, ...
 2. Find the sum of the first 25 terms of 2, 6, 18, 54, ...
-3. A set $A = \{1, 2, 3, 4, 5, 6, 7, 8\}$ and $B = \{2, 4, 6, 8, 10\}$. Find $A \cup B$ and
+3. A set $A = {1, 2, 3, 4, 5, 6, 7, 8}$ and $B = {2, 4, 6, 8, 10}$. Find $A \cup B$ and
    $A \cap B$.
 4. Show that $\frac{22}{7}$ is rational.
 5. The 5th term of an arithmetic sequence is 17 and the 12th term is 38. Find $a$ and $d$.
@@ -22227,7 +22227,7 @@ Syllabus.
 ### Electric Current (OL/HL)
 
 $$
-I = \frac\{Q\}\{t\}
+I = \frac{Q}{t}
 $$
 
 Where $I$ is current in amperes (A), $Q$ is charge in coulombs (C), and $t$ is time in seconds (s).
@@ -22237,7 +22237,7 @@ Current is the rate of flow of charge. Conventional current flows from positive 
 **Example (OL):** A charge of 60 C passes through a conductor in 2 minutes. Find the current.
 
 $$
-I = \frac\{60\}\{120\} = 0.5\mathrm\{ A
+I = \frac{60}{120} = 0.5\mathrm{ A
 $$
 
 ### Current in Terms of Electron Flow (HL)
@@ -22253,7 +22253,7 @@ Velocity, and $e$ is the elementary charge.
 Current of 5 A. If $n = 8.5 \times 10^{28}\mathrm{ m^{-3}}$ Find the drift velocity.
 
 $$
-V = \frac\{I\}\{nAe\} = \frac\{5\}\{8.5 \times 10^\{28\} \times 2 \times 10^\{-6\} \times 1.6 \times 10^\{-19\}\} \approx 1.84 \times 10^\{-4\}\mathrm\{ m/s
+V = \frac{I}{nAe} = \frac{5}{8.5 \times 10^{28} \times 2 \times 10^{-6} \times 1.6 \times 10^{-19}} \approx 1.84 \times 10^{-4}\mathrm{ m/s
 $$
 
 ### Why Drift Velocity Is So Slow
@@ -22269,7 +22269,7 @@ moves only a small step.
 ### Potential Difference (OL/HL)
 
 $$
-V = \frac\{W\}\{Q\}
+V = \frac{W}{Q}
 $$
 
 The potential difference (voltage) between two points is the energy transferred per unit charge.
@@ -22280,7 +22280,7 @@ Unit: volt (V).
 EMF is the energy supplied per unit charge by a source:
 
 $$
-\mathrm\{EMF = \frac\{W\}\{Q\}
+\mathrm{EMF = \frac{W}{Q}
 $$
 
 ### Internal Resistance (HL)
@@ -22313,13 +22313,13 @@ A conductor that obeys Ohm's law has a constant resistance and is called an **oh
 **Example (OL):** A 12 V battery is connected to a resistor of 6 ohms. Find the current.
 
 $$
-I = \frac\{V\}\{R\} = \frac\{12\}\{6\} = 2\mathrm\{ A
+I = \frac{V}{R} = \frac{12}{6} = 2\mathrm{ A
 $$
 
 ### Resistivity (OL/HL)
 
 $$
-R = \frac\{\rho L\}\{A\}
+R = \frac{\rho L}{A}
 $$
 
 Where $\rho$ is the resistivity (ohm-metre), $L$ is the length, and $A$ is the cross-sectional area.
@@ -22329,7 +22329,7 @@ $1 \times 10^{-6}\mathrm{ m^2}$ has resistivity $1.7 \times 10^{-8}\mathrm{ ohm 
 Resistance.
 
 $$
-R = \frac\{1.7 \times 10^\{-8\} \times 100\}\{1 \times 10^\{-6\}\} = 1.7\mathrm\{ ohms
+R = \frac{1.7 \times 10^{-8} \times 100}{1 \times 10^{-6}} = 1.7\mathrm{ ohms
 $$
 
 ### Why Resistivity Is Temperature-Dependent for Metals
@@ -22355,7 +22355,7 @@ Temperature as more charge carriers are liberated.
 **Example (OL):** Find the total resistance of a 4 ohm and a 6 ohm resistor in parallel.
 
 $$
-\frac\{1\}\{R\} = \frac\{1\}\{4\} + \frac\{1\}\{6\} = \frac\{5\}\{12\} \implies R = 2.4\mathrm\{ ohms
+\frac{1}{R} = \frac{1}{4} + \frac{1}{6} = \frac{5}{12} \implies R = 2.4\mathrm{ ohms
 $$
 
 ### Why Adding Parallel Branches Reduces Total Resistance
@@ -22395,7 +22395,7 @@ Current through 3 ohm: $I_3 = \frac{6}{3} = 2\mathrm{ A}$.
 ## Power and Energy (OL/HL)
 
 $$
-P = IV = I^2R = \frac\{V^2\}\{R\}
+P = IV = I^2R = \frac{V^2}{R}
 $$
 
 $$
@@ -22406,11 +22406,11 @@ $$
 Resistance.
 
 $$
-I = \frac\{P\}\{V\} = \frac\{100\}\{230\} \approx 0.435\mathrm\{ A
+I = \frac{P}{V} = \frac{100}{230} \approx 0.435\mathrm{ A
 $$
 
 $$
-R = \frac\{V\}\{I\} = \frac\{230\}\{0.435\} \approx 529\mathrm\{ ohms
+R = \frac{V}{I} = \frac{230}{0.435} \approx 529\mathrm{ ohms
 $$
 
 ### Maximum Power Transfer (HL)
@@ -22425,7 +22425,7 @@ Proof: $P = \frac{\varepsilon^2 R}{(R+r)^2}$. Setting $\frac{dP}{dR} = 0$ gives 
 ### Capacitance
 
 $$
-C = \frac\{Q\}\{V\}
+C = \frac{Q}{V}
 $$
 
 Unit: farad (F).
@@ -22433,7 +22433,7 @@ Unit: farad (F).
 ### Energy Stored in a Capacitor
 
 $$
-E = \frac\{1\}\{2\}CV^2 = \frac\{1\}\{2\}QV = \frac\{Q^2\}\{2C\}
+E = \frac{1}{2}CV^2 = \frac{1}{2}QV = \frac{Q^2}{2C}
 $$
 
 ### Charging and Discharging
@@ -22449,7 +22449,7 @@ Final value during charging (or fall to $36.8\%$ during discharging).
 resistor. Find the time constant and the time for the capacitor to reach 95% of full charge.
 
 $$
-\tau = RC = 50000 \times 100 \times 10^\{-6\} = 5\mathrm\{ s
+\tau = RC = 50000 \times 100 \times 10^{-6} = 5\mathrm{ s
 $$
 
 $Q = 0.95 Q_0 \implies 1 - e^{-t/5} = 0.95 \implies e^{-t/5} = 0.05 \implies \frac{t}{5} = -\ln 0.05 \approx 3.0 \implies t \approx 15\mathrm{ s}$.
@@ -22467,11 +22467,11 @@ Where $V_0$ is the peak voltage and $\omega = 2\pi f$.
 ### RMS Values
 
 $$
-V_\{\mathrm\{rms\} = \frac\{V_0\}\{\sqrt\{2\}\}
+V_{\mathrm{rms} = \frac{V_0}{\sqrt{2}}
 $$
 
 $$
-I_\{\mathrm\{rms\} = \frac\{I_0\}\{\sqrt\{2\}\}
+I_{\mathrm{rms} = \frac{I_0}{\sqrt{2}}
 $$
 
 The mains supply in Ireland is $230\mathrm{ V_{\mathrm{rms}}}$ at $50\mathrm{ Hz}$.
@@ -22479,7 +22479,7 @@ The mains supply in Ireland is $230\mathrm{ V_{\mathrm{rms}}}$ at $50\mathrm{ Hz
 ### Power in AC Circuits
 
 $$
-P_\{\mathrm\{avg\} = V_\{\mathrm\{rms\} I_\{\mathrm\{rms\} \cos\phi
+P_{\mathrm{avg} = V_{\mathrm{rms} I_{\mathrm{rms} \cos\phi
 $$
 
 For purely resistive circuits: $\phi = 0$ So $P = V_{\mathrm{rms} I_{\mathrm{rms}}}$.
@@ -22489,7 +22489,7 @@ For purely resistive circuits: $\phi = 0$ So $P = V_{\mathrm{rms} I_{\mathrm{rms
 **Capacitive reactance:**
 
 $$
-X_C = \frac\{1\}\{2\pi f C\}
+X_C = \frac{1}{2\pi f C}
 $$
 
 **Inductive reactance:**
@@ -22501,13 +22501,13 @@ $$
 **Impedance of a series RLC circuit:**
 
 $$
-Z = \sqrt\{R^2 + (X_L - X_C)^2\}
+Z = \sqrt{R^2 + (X_L - X_C)^2}
 $$
 
 **Resonance** occurs when $X_L = X_C$:
 
 $$
-F_0 = \frac\{1\}\{2\pi\sqrt\{LC\}\}
+F_0 = \frac{1}{2\pi\sqrt{LC}}
 $$
 
 At resonance, impedance is minimum ($Z = R$) and current is maximum.
@@ -22516,7 +22516,7 @@ At resonance, impedance is minimum ($Z = R$) and current is maximum.
 $C = 20\mathrm{ \mu F}$. Find the resonant frequency and the impedance at resonance.
 
 $$
-F_0 = \frac\{1\}\{2\pi\sqrt\{0.5 \times 20 \times 10^\{-6\}\}\} = \frac\{1\}\{2\pi\sqrt\{10^\{-5\}\}\} = \frac\{1\}\{2\pi \times 3.162 \times 10^\{-3\}\} \approx 50.3\mathrm\{ Hz
+F_0 = \frac{1}{2\pi\sqrt{0.5 \times 20 \times 10^{-6}}} = \frac{1}{2\pi\sqrt{10^{-5}}} = \frac{1}{2\pi \times 3.162 \times 10^{-3}} \approx 50.3\mathrm{ Hz
 $$
 
 At resonance: $Z = R = 100\mathrm{ ohms}$.
@@ -22528,7 +22528,7 @@ At resonance: $Z = R = 100\mathrm{ ohms}$.
 The induced EMF is equal to the negative rate of change of magnetic flux:
 
 $$
-\mathrm\{EMF = -\frac\{d\Phi\}\{dt\}
+\mathrm{EMF = -\frac{d\Phi}{dt}
 $$
 
 Where $\Phi = BA\cos\theta$ is the magnetic flux.
@@ -22542,7 +22542,7 @@ The direction of the induced current opposes the change in flux that produced it
 For an ideal transformer with $N_p$ primary turns and $N_s$ secondary turns:
 
 $$
-\frac\{V_s\}\{V_p\} = \frac\{N_s\}\{N_p\}
+\frac{V_s}{V_p} = \frac{N_s}{N_p}
 $$
 
 $$
@@ -24588,7 +24588,7 @@ V = u + at
 $$
 
 $$
-S = ut + \frac\{1\}\{2\}at^2
+S = ut + \frac{1}{2}at^2
 $$
 
 $$
@@ -24596,7 +24596,7 @@ V^2 = u^2 + 2as
 $$
 
 $$
-S = \frac\{1\}\{2\}(u + v)t
+S = \frac{1}{2}(u + v)t
 $$
 
 Where $u$ = initial velocity, $v$ = final velocity, $s$ = displacement, $t$ = time.
@@ -24611,7 +24611,7 @@ If you do not know the displacement, use $v = u + at$.
 Travelled.
 
 $$
-S = 0 + \frac\{1\}\{2\}(2)(64) = 64\mathrm\{ m
+S = 0 + \frac{1}{2}(2)(64) = 64\mathrm{ m
 $$
 
 ### Acceleration Due to Gravity (OL/HL)
@@ -24622,11 +24622,11 @@ Near the Earth's surface, $g \approx 9.8\mathrm{ m/s^2}$.
 Ground?
 
 $$
-S = ut + \frac\{1\}\{2\}gt^2 \implies 45 = 0 + \frac\{1\}\{2\}(9.8)t^2
+S = ut + \frac{1}{2}gt^2 \implies 45 = 0 + \frac{1}{2}(9.8)t^2
 $$
 
 $$
-T^2 = \frac\{90\}\{9.8\} \approx 9.18 \implies t \approx 3.03\mathrm\{ s
+T^2 = \frac{90}{9.8} \approx 9.18 \implies t \approx 3.03\mathrm{ s
 $$
 
 ### Sign Conventions
@@ -24649,19 +24649,19 @@ Motion into horizontal and vertical components.
 ### Time of Flight
 
 $$
-T = \frac\{2u\sin\theta\}\{g\}
+T = \frac{2u\sin\theta}{g}
 $$
 
 ### Maximum Height
 
 $$
-H = \frac\{u^2\sin^2\theta\}\{2g\}
+H = \frac{u^2\sin^2\theta}{2g}
 $$
 
 ### Range
 
 $$
-R = \frac\{u^2\sin 2\theta\}\{g\}
+R = \frac{u^2\sin 2\theta}{g}
 $$
 
 Maximum range occurs when $\theta = 45^\circ$.
@@ -24676,7 +24676,7 @@ Decoupled and can be solved separately using the kinematic equations.
 Angle of $30^\circ$ above the horizontal. Find the maximum height, time of flight, and range.
 
 $$
-U_x = 20\cos 30° = 10\sqrt\{3\} \approx 17.32\mathrm\{ m/s
+U_x = 20\cos 30° = 10\sqrt{3} \approx 17.32\mathrm{ m/s
 $$
 
 $$
@@ -24686,19 +24686,19 @@ $$
 **Maximum height:**
 
 $$
-H = \frac\{u_y^2\}\{2g\} = \frac\{100\}\{19.6\} \approx 5.10\mathrm\{ m
+H = \frac{u_y^2}{2g} = \frac{100}{19.6} \approx 5.10\mathrm{ m
 $$
 
 **Time of flight:**
 
 $$
-T = \frac\{2u_y\}\{g\} = \frac\{20\}\{9.8\} \approx 2.04\mathrm\{ s
+T = \frac{2u_y}{g} = \frac{20}{9.8} \approx 2.04\mathrm{ s
 $$
 
 **Range:**
 
 $$
-R = u_x \cdot T = 10\sqrt\{3\} \times \frac\{20\}\{9.8\} \approx 35.3\mathrm\{ m
+R = u_x \cdot T = 10\sqrt{3} \times \frac{20}{9.8} \approx 35.3\mathrm{ m
 $$
 
 ### Projectile from a Height
@@ -24723,7 +24723,7 @@ $$
 Acceleration.
 
 $$
-A = \frac\{F\}\{m\} = \frac\{30\}\{5\} = 6\mathrm\{ m/s^2
+A = \frac{F}{m} = \frac{30}{5} = 6\mathrm{ m/s^2
 $$
 
 ### Third Law
@@ -24765,7 +24765,7 @@ Maximum friction: $f = 0.4 \times 10 \times 9.8 = 39.2\mathrm{ N}$.
 Net force: $F_{\mathrm{net}} = 60 - 39.2 = 20.8\mathrm{ N}$.
 
 $$
-A = \frac\{20.8\}\{10\} = 2.08\mathrm\{ m/s^2
+A = \frac{20.8}{10} = 2.08\mathrm{ m/s^2
 $$
 
 ### Inclined Planes (HL)
@@ -24807,7 +24807,7 @@ Unit: joule (J).
 ### Kinetic Energy (OL/HL)
 
 $$
-E_k = \frac\{1\}\{2\}mv^2
+E_k = \frac{1}{2}mv^2
 $$
 
 ### Potential Energy (OL/HL)
@@ -24830,7 +24830,7 @@ $$
 The ground.
 
 $$
-Mgh = \frac\{1\}\{2\}mv^2 \implies v = \sqrt\{2gh\} = \sqrt\{2 \times 9.8 \times 10\} = \sqrt\{196\} = 14\mathrm\{ m/s
+Mgh = \frac{1}{2}mv^2 \implies v = \sqrt{2gh} = \sqrt{2 \times 9.8 \times 10} = \sqrt{196} = 14\mathrm{ m/s
 $$
 
 ### Energy with Friction (HL)
@@ -24838,7 +24838,7 @@ $$
 When friction is present, the work-energy theorem becomes:
 
 $$
-W_\{\mathrm\{nc\} = \Delta E_k + \Delta E_p
+W_{\mathrm{nc} = \Delta E_k + \Delta E_p
 $$
 
 Where $W_{\mathrm{nc}} = -fd$ is the work done by friction (negative because friction opposes
@@ -24847,7 +24847,7 @@ motion).
 ### Power (OL/HL)
 
 $$
-P = \frac\{W\}\{t\} = Fv
+P = \frac{W}{t} = Fv
 $$
 
 Unit: watt (W).
@@ -24908,7 +24908,7 @@ average force. This is the principle behind crumple zones, air bags, and seat be
 **Coefficient of restitution:**
 
 $$
-E = \frac\{\mathrm\{relative speed of separation\}\{\mathrm\{relative speed of approach\}
+E = \frac{\mathrm{relative speed of separation}{\mathrm{relative speed of approach}
 $$
 
 For elastic: $e = 1$. For perfectly inelastic: $e = 0$.
@@ -24920,11 +24920,11 @@ For elastic: $e = 1$. For perfectly inelastic: $e = 0$.
 For an object moving in a circle of radius $r$ at speed $v$:
 
 $$
-A_c = \frac\{v^2\}\{r\} = \omega^2 r
+A_c = \frac{v^2}{r} = \omega^2 r
 $$
 
 $$
-F_c = \frac\{mv^2\}\{r\} = m\omega^2 r
+F_c = \frac{mv^2}{r} = m\omega^2 r
 $$
 
 Where $\omega$ is the angular velocity.
@@ -24939,7 +24939,7 @@ Ball on a string, it is provided by tension.
 $15\mathrm{ m/s}$. Find the centripetal force.
 
 $$
-F_c = \frac\{1000 \times 225\}\{50\} = 4500\mathrm\{ N
+F_c = \frac{1000 \times 225}{50} = 4500\mathrm{ N
 $$
 
 ### Vertical Circular Motion (HL)
@@ -24976,11 +24976,11 @@ X = A\cos(\omega t + \phi)
 $$
 
 $$
-V = \pm \omega \sqrt\{A^2 - x^2\}
+V = \pm \omega \sqrt{A^2 - x^2}
 $$
 
 $$
-T = 2\pi \sqrt\{\frac\{m\}\{k\}\}
+T = 2\pi \sqrt{\frac{m}{k}}
 $$
 
 Where $A$ is the amplitude and $\omega = \frac{2\pi}{T}$.
@@ -24990,7 +24990,7 @@ Where $A$ is the amplitude and $\omega = \frac{2\pi}{T}$.
 The total energy in SHM is constant:
 
 $$
-E = \frac\{1\}\{2\}kA^2 = \frac\{1\}\{2\}mv_\{\max\}^2 = \frac\{1\}\{2\}m\omega^2 A^2
+E = \frac{1}{2}kA^2 = \frac{1}{2}mv_{\max}^2 = \frac{1}{2}m\omega^2 A^2
 $$
 
 At displacement $x$: $E = \frac{1}{2}mv^2 + \frac{1}{2}kx^2$.
@@ -25000,7 +25000,7 @@ At displacement $x$: $E = \frac{1}{2}mv^2 + \frac{1}{2}kx^2$.
 For a mass $m$ on a spring of constant $k$:
 
 $$
-T = 2\pi\sqrt\{\frac\{m\}\{k\}\}
+T = 2\pi\sqrt{\frac{m}{k}}
 $$
 
 This is independent of amplitude and gravitational field strength. The period depends only on the

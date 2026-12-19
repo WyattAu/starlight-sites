@@ -22,7 +22,6 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 - [Road Signs](https://driving-uk.wyattau.com/road-signs/)
 - [Roundabouts](https://driving-uk.wyattau.com/roundabouts/)
 - [Rural Driving](https://driving-uk.wyattau.com/rural-driving/)
-- [Theory Test](https://driving-uk.wyattau.com/theory-test/)
 - [Urban Driving](https://driving-uk.wyattau.com/urban-driving/)
 - [Vehicle Safety](https://driving-uk.wyattau.com/vehicle-safety/)
 
@@ -40,7 +39,8 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 ## Theory-Test
 
 - [Hazard Perception](https://driving-uk.wyattau.com/theory-test/hazard-perception/)
-- [Index](https://driving-uk.wyattau.com/theory-test/)
 - [Multiple Choice](https://driving-uk.wyattau.com/theory-test/multiple-choice/)
 - [Road Rules](https://driving-uk.wyattau.com/theory-test/road-rules/)
+- [Study Guide](https://driving-uk.wyattau.com/theory-test/study-guide/)
+- [Theory Test | driving-uk](https://driving-uk.wyattau.com/theory-test/): This section covers theory test concepts, definitions, and applications with worked examples and practice problems.
 - [Traffic Signs](https://driving-uk.wyattau.com/theory-test/traffic-signs/)

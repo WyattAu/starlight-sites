@@ -59492,60 +59492,6 @@ graph TD
 ---
 
 ## Index
-URL: https://alevel.wyattau.com/chemistry/organic-chemistry/
-
-This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. Use the diagnostic tests to find out whether Organic Chemistry needs another pass before your exam, rather than revising topics you have already mastered.
-
-# Organic Chemistry
-
-**Prerequisites:** Review the prerequisite topics before attempting this section.
-
-## Topics
-
-- [Alcohols](/chemistry/organic-chemistry/alcohols/)
-- [Alkanes](/chemistry/organic-chemistry/alkanes/)
-- [Alkenes](/chemistry/organic-chemistry/alkenes/)
-- [Amines](/chemistry/organic-chemistry/amines/)
-- [Analytical Techniques](/chemistry/organic-chemistry/analytical-techniques/)
-- [Arenes](/chemistry/organic-chemistry/arenes/)
-- [Carbonyl Compounds](/chemistry/organic-chemistry/carbonyl-compounds/)
-- [Halogenoalkanes](/chemistry/organic-chemistry/halogenoalkanes/)
-- [Introduction](/chemistry/organic-chemistry/introduction/)
-
-## Learning Objectives
-
-- Understand the core principles and definitions covered in this section
-- Apply key concepts to solve problems and answer exam-style questions
-- Connect this material to prerequisite topics and related sections
-
-## Study Approach
-
-Use the diagnostic tests to find out whether Organic Chemistry needs another pass before your exam, rather than revising topics you have already mastered.
-Use the cross-references to link related concepts across subjects where applicable.
-
-## Overview
-
-## Key Topics
-
-- Core concepts and definitions
-- Worked examples with step-by-step solutions
-- Practice problems for self-assessment
-- Cross-references to related topics
-
-## Study Tips
-
-## Study Tips
-
-```mermaid
-graph TD
-    A[Concept] --> B[Definition]
-    B --> C[Example]
-    C --> D[Practice]
-```
-
----
-
-## Index
 URL: https://alevel.wyattau.com/chemistry/physical-chemistry-extra/
 
 This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. If Physical Chemistry Extra feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
@@ -61900,998 +61846,65 @@ The Maxwell-Boltzmann distribution shows that at any given temperature, molecule
 
 ---
 
-## Organic Chemistry
+## Organic Chemistry -- Chemistry (Overview)
 URL: https://alevel.wyattau.com/chemistry/organic-chemistry/
 
-<!-- Breadcrumb Schema for SEO -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Chemistry", "url": "https://alevel.wyattau.com/chemistry"}, {"name": "Organic Chemistry", "url": "https://alevel.wyattau.com/chemistry/organic-chemistry"}]
-}
-</script>
-
-## Organic Chemistry
-
-Organic chemistry is the study of carbon-containing compounds and their reactions. Carbon's ability
-to form four covalent bonds and catenate (form chains and rings) gives rise to an enormous diversity
-of structures.
-
-## Nomenclature (IUPAC)
-
-The IUPAC system provides an unambiguous naming convention for organic compounds.
-
-### Steps for Naming
-
-1. Identify the **longest carbon chain** containing the principal functional group -- this is the
-   parent chain.
-2. Number the chain to give the principal functional group the **lowest possible locant**.
-3. Name **substituents** (alkyl groups, halogens) alphabetically with their locants.
-4. Identify and name the **functional group** using the appropriate suffix.
-
-### Homologous Series
-
-<div class="table-wrap">
-
-| Series          | General formula                 | Functional group        | Suffix    | Example          |
-| --------------- | ------------------------------- | ----------------------- | --------- | ---------------- |
-| Alkane          | $\mathrm{C}_n\mathrm{H}_{2n+2}$ | C--C single bonds       | -ane      | Ethane           |
-| Alkene          | $\mathrm{C}_n\mathrm{H}_{2n}$   | C=C double bond         | -ene      | Propene          |
-| Alkyne          | $\mathrm{C}_n\mathrm{H}_{2n-2}$ | C$\equiv$C triple bond  | -yne      | Ethyne           |
-| Haloalkane      | --                              | C--X (X = F, Cl, Br, I) | -halo     | Chloroethane     |
-| Alcohol         | --                              | --OH                    | -ol       | Ethanol          |
-| Aldehyde        | --                              | --CHO                   | -al       | Ethanal          |
-| Ketone          | --                              | C=O                     | -one      | Propanone        |
-| Carboxylic acid | --                              | --COOH                  | -oic acid | Ethanoic acid    |
-| Ester           | --                              | --COO--                 | -oate     | Methyl ethanoate |
-| Amine           | --                              | --$\mathrm{NH}_2$       | -amine    | Ethanamine       |
-| Amide           | --                              | --$\mathrm{CONH}_2$     | -amide    | Ethanamide       |
-
-</div>
-
-### Structural Isomerism
-
-**Chain isomerism:** different carbon skeleton (e.g. Butane vs 2-methylpropane).
-
-**Positional isomerism:** same functional group, different position on the chain (e.g. Propan-1-ol
-vs propan-2-ol).
-
-**Functional group isomerism:** same molecular formula, different functional group (e.g.
-$\mathrm{C}_3\mathrm{H}_6\mathrm{O}$: propanal vs propanone vs methyl ethanoate vs 1-methoxyethane).
-
-### Stereoisomerism
-
-**E/Z isomerism (geometric):** arises from restricted rotation about a C=C double bond. Each carbon
-of the double bond must carry two different groups.
-
-- **E (entgegen):** the highest-priority groups on each carbon are on opposite sides.
-- **Z (zusammen):** the highest-priority groups on each carbon are on the same side.
-
-Priority is assigned by the **Cahn-Ingold-Prelog (CIP) rules**: higher atomic number = higher
-priority.
-
-**Optical isomerism (chirality):** a chiral centre is a carbon atom bonded to four different groups.
-Chiral molecules are non-superimposable mirror images (enantiomers) that rotate plane-polarised
-light in opposite directions.
-
-- **dextrorotatory (+):** rotates light clockwise.
-- **laevorotatory (-):** rotates light anticlockwise.
-- A racemic mixture (50:50 mixture of enantiomers) shows no optical activity.
-
-## Alkanes
-
-### Structure and Properties
-
-Alkanes are saturated hydrocarbons ($\mathrm{C}_n\mathrm{H}_{2n+2}$) with $\sigma$ bonds only. They
-are non-polar, insoluble in water, and have low boiling points that increase with chain length
-(increased London forces).
-
-C--C bonds have free rotation, giving alkanes conformational flexibility.
-
-### Free Radical Substitution
-
-Alkanes undergo substitution reactions via a free radical mechanism when exposed to UV light or
-heat.
-
-**Example:** Chlorination of methane.
-
-$$
-\mathrm{CH}_4 + \mathrm{Cl}_2 \xrightarrow{\mathrm{UV}} \mathrm{CH}_3\mathrm{Cl} + \mathrm{HCl}
-$$
-
-**Mechanism:**
-
-**Initiation:** Homolytic fission of the $\mathrm{Cl-Cl}$ bond:
-
-$$
-\mathrm{Cl}_2 \xrightarrow{\mathrm{UV}} 2\mathrm{Cl}^\bullet
-$$
-
-**Propagation (two steps):**
-
-$$
-\mathrm{CH}_4 + \mathrm{Cl}^\bullet \to \mathrm{CH}_3^\bullet + \mathrm{HCl}
-$$
-
-$$
-\mathrm{CH}_3^\bullet + \mathrm{Cl}_2 \to \mathrm{CH}_3\mathrm{Cl} + \mathrm{Cl}^\bullet
-$$
-
-The chlorine radical is regenerated, creating a chain reaction.
-
-**Termination:** Radical-radical combination:
-
-$$
-2\mathrm{Cl}^\bullet \to \mathrm{Cl}_2
-$$
-
-$$
-\mathrm{Cl}^\bullet + \mathrm{CH}_3^\bullet \to \mathrm{CH}_3\mathrm{Cl}
-$$
-
-$$
-2\mathrm{CH}_3^\bullet \to \mathrm{C}_2\mathrm{H}_6
-$$
-
-**Limitations:** Further substitution produces dichloro-, trichloro-, and tetrachloromethane. The
-product is a mixture, not a single compound.
-
-## Alkenes
-
-### Structure
-
-Alkenes contain a C=C double bond ($1\sigma + 1\pi$). The $\pi$ bond is formed by sideways overlap
-of $p$ orbitals, restricting rotation and giving rise to E/Z isomerism.
-
-The $sp^2$ hybridised carbons have trigonal planar geometry with bond angles of approximately
-$120^\circ$.
-
-### Electrophilic Addition
-
-The electron-rich $\pi$ bond attacks electrophiles (electron-deficient species). The general
-mechanism:
-
-1. The electrophile approaches the $\pi$ bond.
-2. A $\pi$ complex forms, then the $\pi$ bond breaks heterolytically.
-3. A carbocation intermediate forms.
-4. A nucleophile attacks the carbocation.
-
-**Addition of HBr to propene:**
-
-$$
-\mathrm{CH}_3\mathrm{CH}=\mathrm{CH}_2 + \mathrm{HBr} \to \mathrm{CH}_3\mathrm{CHBrCH}_3
-$$
-
-**Mechanism (curly arrows):**
-
-Step 1: $\mathrm{HBr}$ approaches the double bond. The $\pi$ electrons attack the $\delta^+$
-hydrogen. The H-Br bond breaks heterolytically, forming a carbocation:
-
-$$
-\mathrm{CH}_3\mathrm{CH}=\mathrm{CH}_2 + \mathrm{H-Br} \to \mathrm{CH}_3\overset{+}{\mathrm{C}}\mathrm{HCH}_3 + \mathrm{Br}^-
-$$
-
-The secondary carbocation ($\mathrm{CH}_3\overset{+}{\mathrm{C}}\mathrm{HCH}_3$) is
-formed preferentially over the primary
-($\mathrm{CH}_3\mathrm{CH}_2\overset{+}{\mathrm{C}}\mathrm{H}_2$) because it is more
-stable (hyperconjugation and inductive effects from the methyl group).
-
-Step 2: $\mathrm{Br}^-$ attacks the carbocation:
-
-$$
-\mathrm{CH}_3\overset{+}{\mathrm{C}}\mathrm{HCH}_3 + \mathrm{Br}^- \to \mathrm{CH}_3\mathrm{CHBrCH}_3
-$$
-
-### Markovnikov's Rule
-
-When HX adds to an unsymmetrical alkene, the hydrogen attaches to the carbon of the double bond that
-already has the greater number of hydrogen atoms. This is a consequence of the more stable (more
-substituted) carbocation intermediate forming preferentially.
-
-### Polymerisation
-
-Alkenes undergo addition polymerisation:
-
-$$
-N\,\mathrm{CH}_2=\mathrm{CHCl} \to \mathrm{--}(\mathrm{CH}_2\mathrm{CHCl})_n\mathrm{--}
-$$
-
-Polyvinyl chloride (PVC) is formed from vinyl chloride (chloroethene).
-
-**Disposal of polymers:** Landfill (slow decomposition), incineration (toxic gases if halogenated),
-recycling (mechanical or chemical depolymerisation). Biodegradable polymers (e.g. PLA from corn
-starch) offer an alternative.
-
-## Arenes (Aromatic Compounds)
-
-### Benzene Structure
-
-Benzene ($\mathrm{C}_6\mathrm{H}_6$) is a planar, regular hexagonal molecule with $120^\circ$ bond
-angles. Each carbon is $sp^2$ hybridised and forms three $\sigma$ bonds. The remaining $p_z$
-electron on each carbon overlaps to form a delocalised $\pi$ system above and below the ring.
-
-**Evidence for delocalisation:**
-
-- All C--C bonds in benzene have identical length ($139\,\mathrm{pm}$), intermediate between single
-  ($154\,\mathrm{pm}$) and double ($134\,\mathrm{pm}$) bonds.
-- The Kekule structure (alternating single/double bonds) predicts two different bond lengths and two
-  isomers of 1,2-disubstituted benzene, neither of which is observed.
-- Benzene is more stable than predicted by three isolated double bonds (by approximately
-  $150\,\mathrm{kJ/mol}$ -- the **delocalisation energy** or **resonance energy**).
-- Benzene resists addition reactions (which would destroy the aromatic system) and favours
-  substitution (which preserves it).
-
-### Electrophilic Substitution
-
-The delocalised $\pi$ system is a region of high electron density that attracts electrophiles. The
-general mechanism:
-
-1. Electrophile attacks the $\pi$ system, forming a arenium ion intermediate (loss of aromaticity).
-2. A base removes a proton from the arenium ion, restoring aromaticity.
-
-**Nitration:**
-
-Reagents: concentrated $\mathrm{HNO}_3$ / concentrated $\mathrm{H}_2\mathrm{SO}_4$ at
-$50\mathrm{--}60^\circ\mathrm{C}$.
-
-The electrophile is $\mathrm{NO}_2^+$ (nitronium ion), generated by:
-
-$$
-\mathrm{HNO}_3 + \mathrm{H}_2\mathrm{SO}_4 \to \mathrm{NO}_2^+ + \mathrm{HSO}_4^- + \mathrm{H}_2\mathrm{O}
-$$
-
-$$
-\mathrm{C}_6\mathrm{H}_6 + \mathrm{NO}_2^+ \to \mathrm{C}_6\mathrm{H}_5\mathrm{NO}_2 + \mathrm{H}^+
-$$
-
-**Friedel-Crafts Acylation:**
-
-Reagents: acyl chloride / $\mathrm{AlCl}_3$ catalyst.
-
-The electrophile is an acylium ion: $\mathrm{RCO}^+$ Generated by:
-
-$$
-\mathrm{RCOCl} + \mathrm{AlCl}_3 \to \mathrm{RCO}^+ + \mathrm{AlCl}_4^-
-$$
-
-This produces aryl ketones. It does not work on deactivated rings (e.g. Nitrobenzene).
-
-## Halogenoalkanes
-
-### Nucleophilic Substitution
-
-Halogenoalkanes undergo substitution by nucleophiles (species with a lone pair or negative charge).
-
-### SN2 Mechanism
-
-**Bimolecular nucleophilic substitution** -- a one-step concerted mechanism.
-
-$$
-\mathrm{OH}^- + \mathrm{CH}_3\mathrm{CH}_2\mathrm{Br} \to \mathrm{CH}_3\mathrm{CH}_2\mathrm{OH} + \mathrm{Br}^-
-$$
-
-- Rate depends on both the halogenoalkane and nucleophile concentrations: Rate =
-  $k[\mathrm{RX}][\mathrm{Nu}^-]$.
-- Inversion of configuration at the carbon (Walden inversion).
-- Favoured by primary halogenoalkanes (less steric hindrance).
-- Favoured by polar aprotic solvents.
-
-### SN1 Mechanism
-
-**Unimolecular nucleophilic substitution** -- a two-step mechanism.
-
-Step 1 (slow, rate-determining): Heterolytic fission of the C--X bond, forming a carbocation.
-
-$$
-(\mathrm{CH}_3)_3\mathrm{CBr} \to (\mathrm{CH}_3)_3\mathrm{C}^+ + \mathrm{Br}^-
-$$
-
-Step 2 (fast): Nucleophilic attack on the carbocation.
-
-$$
-(\mathrm{CH}_3)_3\mathrm{C}^+ + \mathrm{OH}^- \to (\mathrm{CH}_3)_3\mathrm{COH}
-$$
-
-- Rate depends only on the halogenoalkane concentration: Rate = $k[\mathrm{RX}]$.
-- Racemisation at the chiral centre (attack from both sides).
-- Favoured by tertiary halogenoalkanes (stable carbocation).
-- Favoured by polar protic solvents (stabilise the carbocation).
-
-### Relative Reactivity
-
-The C--X bond strength decreases and the bond becomes more polar as the halogen increases in size:
-$\mathrm{C-I} \lt \mathrm{C-Br} \lt \mathrm{C-Cl} \lt \mathrm{C-F}$.
-
-Reactivity in substitution: $\mathrm{RI} \gt \mathrm{RBr} \gt \mathrm{RCl} \gg \mathrm{RF}$.
-
-$\mathrm{C-F}$ bonds are very strong and fluorine is a poor leaving group, so fluoroalkanes are
-essentially unreactive.
-
-### Elimination
-
-When a strong base (e.g. $\mathrm{OH}^-$ in ethanol, heated) reacts with a halogenoalkane,
-elimination can compete with substitution, producing an alkene:
-
-$$
-\mathrm{CH}_3\mathrm{CHBrCH}_3 + \mathrm{OH}^- \to \mathrm{CH}_3\mathrm{CH}=\mathrm{CH}_2 + \mathrm{H}_2\mathrm{O} + \mathrm{Br}^-
-$$
-
-Elimination is favoured by:
-
-- Strong, bulky bases (e.g. $\mathrm{KOH}$ in ethanol).
-- High temperature.
-- Tertiary halogenoalkanes (more hindered for SN2).
-
-**Zaitsev's Rule:** The major product is the more substituted alkene (thermodynamically more
-stable).
-
-## Alcohols
-
-### Classification
-
-- **Primary** ($1^\circ$): $-\mathrm{CH}_2\mathrm{OH}$ (one alkyl group on the carbon bearing the
-  OH).
-- **Secondary** ($2^\circ$): $>\mathrm{CHOH}$ (two alkyl groups).
-- **Tertiary** ($3^\circ$): $>\mathrm{C}-\mathrm{OH}$ (three alkyl groups).
-
-### Oxidation
-
-Primary alcohols are oxidised stepwise:
-
-$$
-\mathrm{Primary alcohol} \xrightarrow{[\mathrm{O}]} \mathrm{aldehyde} \xrightarrow{[\mathrm{O}]} \mathrm{carboxylic acid}
-$$
-
-**Distillation** (gentle heating) stops at the aldehyde. **Reflux** (heating under condenser)
-proceeds to the carboxylic acid.
-
-Reagents: acidified potassium dichromate(VI)
-($\mathrm{K}_2\mathrm{Cr}_2\mathrm{O}_7 / \mathrm{H}^+$), which changes colour from orange to green
-upon reduction to $\mathrm{Cr}^{3+}$.
-
-Secondary alcohols oxidise to ketones (no further oxidation under these conditions).
-
-Tertiary alcohols are not oxidised by these reagents (no $\alpha$-hydrogen available).
-
-### Esterification
-
-Alcohols react with carboxylic acids in the presence of a strong acid catalyst ( concentrated
-$\mathrm{H}_2\mathrm{SO}_4$) to form esters:
-
-$$
-\mathrm{CH}_3\mathrm{COOH} + \mathrm{CH}_3\mathrm{CH}_2\mathrm{OH} \rightleftharpoons \mathrm{CH}_3\mathrm{COOCH}_2\mathrm{CH}_3 + \mathrm{H}_2\mathrm{O}
-$$
-
-This is an equilibrium; excess alcohol or removal of water drives it to completion.
-
-## Carbonyl Compounds
-
-### Aldehydes vs Ketones
-
-<div class="table-wrap">
-
-| Property        | Aldehyde                 | Ketone                 |
-| --------------- | ------------------------ | ---------------------- |
-| General formula | $\mathrm{RCHO}$          | $\mathrm{RCOR}'$       |
-| Terminal C=O    | Yes (on end of chain)    | No (within chain)      |
-| Oxidation       | Yes (to carboxylic acid) | No                     |
-| Tollens' test   | Silver mirror (positive) | No reaction (negative) |
-| Fehling's test  | Brick-red precipitate    | No reaction            |
-
-</div>
-
-### Nucleophilic Addition
-
-The carbonyl carbon is $\delta^+$ due to the electronegative oxygen, making it susceptible to
-nucleophilic attack.
-
-**Reaction with HCN (cyanohydrin formation):**
-
-$$
-\mathrm{RCHO} + \mathrm{HCN} \to \mathrm{RCH(OH)CN}
-$$
-
-The mechanism: the nucleophile $\mathrm{CN}^-$ attacks the carbonyl carbon, forming a tetrahedral
-intermediate that is protonated by $\mathrm{HCN}$.
-
-Cyanohydrins are useful because the $-\mathrm{CN}$ group can be hydrolysed to $-\mathrm{COOH}$ or
-reduced to $-\mathrm{CH}_2\mathrm{NH}_2$ Extending the carbon chain.
-
-**Reaction with NaBH$_4$:** reduces aldehydes to primary alcohols and ketones to secondary alcohols.
-
-## Carboxylic Acids and Derivatives
-
-### Acidity
-
-Carboxylic acids are weak acids ($\mathrm{p}K_a \approx 4\mathrm{--}5$):
-
-$$
-\mathrm{CH}_3\mathrm{COOH} \rightleftharpoons \mathrm{CH}_3\mathrm{COO}^- + \mathrm{H}^+
-$$
-
-The carboxylate anion is stabilised by **resonance delocalisation** of the negative charge over both
-oxygen atoms.
-
-### Acyl Chlorides
-
-Acyl chlorides are highly reactive derivatives of carboxylic acids:
-
-$$
-\mathrm{CH}_3\mathrm{COCl} + \mathrm{H}_2\mathrm{O} \to \mathrm{CH}_3\mathrm{COOH} + \mathrm{HCl}
-$$
-
-$$
-\mathrm{CH}_3\mathrm{COCl} + \mathrm{CH}_3\mathrm{CH}_2\mathrm{OH} \to \mathrm{CH}_3\mathrm{COOCH}_2\mathrm{CH}_3 + \mathrm{HCl}
-$$
-
-$$
-\mathrm{CH}_3\mathrm{COCl} + \mathrm{NH}_3 \to \mathrm{CH}_3\mathrm{CONH}_2 + \mathrm{HCl}
-$$
-
-All reactions are vigorous and exothermic, producing $\mathrm{HCl}$ fumes. No catalyst is needed
-because the chlorine is an excellent leaving group.
-
-### Hydrolysis of Esters and Amides
-
-Esters hydrolyse under acidic or basic conditions:
-
-$$
-\mathrm{CH}_3\mathrm{COOCH}_2\mathrm{CH}_3 + \mathrm{NaOH} \to \mathrm{CH}_3\mathrm{COONa} + \mathrm{CH}_3\mathrm{CH}_2\mathrm{OH}
-$$
-
-Base hydrolysis (saponification) is irreversible. Acid hydrolysis is reversible.
-
-## Analytical Techniques
-
-### Infrared (IR) Spectroscopy
-
-IR spectroscopy measures the absorption of infrared radiation by bonds, which vibrate at
-characteristic frequencies.
-
-<div class="table-wrap">
-
-| Bond                               | Wavenumber ($\mathrm{cm}^{-1}$) |
-| ---------------------------------- | ------------------------------- |
-| O--H (alcohol, broad)              | 3200--3600                      |
-| O--H (carboxylic acid, very broad) | 2500--3300                      |
-| N--H                               | 3300--3500                      |
-| C--H                               | 2850--3100                      |
-| C=O                                | 1680--1750                      |
-| C=C                                | 1620--1680                      |
-| C--O                               | 1000--1300                      |
-
-</div>
-
-**Fingerprint region** ($1500\mathrm{--}400\,\mathrm{cm}^{-1}$): unique pattern for each compound;
-used for identification by comparison with reference spectra.
-
-### Mass Spectrometry
-
-See [Atomic Structure](/chemistry/atomic-structure/) for the general principles. In organic chemistry,
-fragmentation patterns are diagnostic:
-
-<div class="table-wrap">
-
-| Fragment                | $m/z$      | Origin                                                        |
-| ----------------------- | ---------- | ------------------------------------------------------------- |
-| $\mathrm{M}^{+\bullet}$ | $M_r$      | Molecular ion                                                 |
-| $\mathrm{M} - 15$       | $M_r - 15$ | Loss of $-\mathrm{CH}_3$                                      |
-| $\mathrm{M} - 29$       | $M_r - 29$ | Loss of $-\mathrm{C}_2\mathrm{H}_5$ or $-\mathrm{CHO}$        |
-| $\mathrm{M} - 43$       | $M_r - 43$ | Loss of $-\mathrm{C}_3\mathrm{H}_7$ or $-\mathrm{COCH}_3$     |
-| 43                      | 43         | $-\mathrm{C}_3\mathrm{H}_7^+$ or $\mathrm{CH}_3\mathrm{CO}^+$ |
-| 77                      | 77         | $\mathrm{C}_6\mathrm{H}_5^+$ (phenyl)                         |
-| 91                      | 91         | $\mathrm{C}_7\mathrm{H}_7^+$ (benzyl/tropylium)               |
-
-</div>
-
-The McLafferty rearrangement is a characteristic fragmentation of carbonyl compounds that transfers
-a $\gamma$-hydrogen to the carbonyl oxygen via a six-membered transition state, producing an enol
-radical cation and an alkene.
-
-### NMR Spectroscopy
-
-#### Proton ($^1\mathrm{H}$) NMR
-
-$^1\mathrm{H}$ NMR provides information about the hydrogen environments in a molecule.
-
-**Chemical shift ($\delta$):** The position of a signal, measured in ppm relative to TMS
-(tetramethylsilane, $\delta = 0$). Higher $\delta$ means greater deshielding.
-
-<div class="table-wrap">
-
-| Proton type                        | $\delta$ range (ppm) |
-| ---------------------------------- | -------------------- |
-| $\mathrm{R}-\mathrm{CH}_3$         | 0.7--1.3             |
-| $\mathrm{R}_2-\mathrm{CH}_2$       | 1.2--1.4             |
-| $\mathrm{R}_3-\mathrm{CH}$         | 1.4--1.7             |
-| $\mathrm{C}=\mathrm{C}-\mathrm{H}$ | 4.5--6.5             |
-| $\mathrm{Ar}-\mathrm{H}$           | 6.5--8.5             |
-| $\mathrm{R}-\mathrm{CHO}$          | 9.0--10.0            |
-| $\mathrm{R}-\mathrm{COOH}$         | 10.0--13.0           |
-
-</div>
-
-**Integration:** The area under each peak is proportional to the number of equivalent protons.
-
-**Splitting (spin-spin coupling):** Neighbouring non-equivalent protons split signals into $n+1$
-peaks, where $n$ is the number of neighbouring protons.
-
-<div class="table-wrap">
-
-| Neighbours ($n$) | Splitting pattern |
-| ---------------- | ----------------- |
-| 0                | Singlet           |
-| 1                | Doublet           |
-| 2                | Triplet           |
-| 3                | Quartet           |
-| 4                | Quintet           |
-
-</div>
-
-The coupling constant $J$ (in Hz) is the spacing between peaks in a multiplet. Equivalent protons do
-not couple to each other.
-
-#### Carbon-13 ($^{13}\mathrm{C}$) NMR
-
-$^{13}\mathrm{C}$ NMR detects carbon environments. Key differences from $^1\mathrm{H}$ NMR:
-
-- Natural abundance of $^{13}\mathrm{C}$ is only 1.1%, so signals are much weaker.
-- Proton decoupling is used, meaning each carbon environment gives a single peak (no splitting).
-- Chemical shift range is wider ($0\mathrm{--}220\,\mathrm{ppm}$).
-- $\mathrm{C}=0$ carbons appear at $160\mathrm{--}220\,\mathrm{ppm}$.
-
-### Chromatography
-
-#### Thin-Layer Chromatography (TLC)
-
-A thin layer of stationary phase (silica gel, $\mathrm{SiO}_2$) on a glass or aluminium plate. The
-sample is spotted near the base, and the plate is placed in a solvent (mobile phase). Compounds
-separate based on their relative affinity for the stationary vs mobile phase.
-
-**$R_f$ value:** The ratio of the distance travelled by the compound to the distance travelled by
-the solvent front.
-
-$$
-R_f = \frac{\mathrm{distance travelled by spot}}{\mathrm{distance travelled by solvent front}}
-$$
-
-$R_f$ values range from 0 to 1. A compound with higher affinity for the mobile phase (more
-non-polar) travels further and has a higher $R_f$ value.
-
-**Visualisation:** UV light (for UV-active compounds), iodine vapour, or ninhydrin (for amino
-acids).
-
-#### Gas Chromatography (GC)
-
-The mobile phase is an inert carrier gas (e.g. $\mathrm{He}$, $\mathrm{N}_2$). The stationary phase
-is a high-boiling liquid coated on the inside of a capillary column. Separation depends on
-volatility and interaction with the stationary phase.
-
-The **retention time** is the time from injection to detection. It is characteristic of a compound
-under fixed conditions.
-
-GC is coupled with mass spectrometry (GC-MS) for identification.
-
-#### High-Performance Liquid Chromatography (HPLC)
-
-The mobile phase is a liquid under high pressure. Separation is based on polarity, size, or affinity
-for the stationary phase. Useful for non-volatile or thermally unstable compounds.
-
-## Common Pitfalls
-
-1. **Drawing curly arrows in the wrong direction.** Curly arrows show the movement of electron
-   pairs. They must start from a lone pair, bond, or negative charge, and point towards an atom or
-   bond.
-
-2. **Confusing SN1 and SN2 conditions.** Primary halogenoalkanes favour SN2; tertiary favour SN1.
-   Strong, bulky bases and high temperature favour elimination over substitution.
-
-3. **Oxidation of tertiary alcohols.** Tertiary alcohols cannot be oxidised by
-   $\mathrm{K}_2\mathrm{Cr}_2\mathrm{O}_7$ because there is no hydrogen on the carbon bearing the OH
-   group.
-
-4. **Drawing the wrong benzene structure.** Do not draw alternating single and double bonds (Kekule
-   structure). Draw a hexagon with a circle inside to represent the delocalised $\pi$ system.
-
-5. **Misreading NMR spectra.** The number of signals = number of proton environments (not number of
-   protons). The integration gives relative numbers, not absolute numbers. Splitting requires
-   neighbouring protons on adjacent carbons.
-
-## Multistep Organic Synthesis
-
-Multistep synthesis problems require you to construct a sequence of reactions to convert a starting
-material into a target molecule. These problems test your knowledge of functional group
-interconversions, reaction conditions, and the ability to plan a logical synthetic route.
-
-### Retrosynthetic Analysis
-
-Retrosynthetic analysis works backwards from the target molecule. For each step, ask: "What could I
-react to make this?" This identifies the immediate precursor, and the process is repeated until you
-reach the starting material.
-
-**Key interconversions:**
-
-<div class="table-wrap">
-
-| Target          | From                      | Reagents/conditions                                                      |
-| --------------- | ------------------------- | ------------------------------------------------------------------------ |
-| Alkene          | Alcohol                   | Dehydration: conc. $\mathrm{H}_2\mathrm{SO}_4$, $170^\circ\mathrm{C}$    |
-| Alkene          | Halogenoalkane            | Elimination: $\mathrm{KOH}$ in ethanol, heat                             |
-| Alcohol         | Alkene                    | Hydration: $\mathrm{H}_3\mathrm{PO}_4$, $300^\circ\mathrm{C}$ (indirect) |
-| Alcohol         | Halogenoalkane            | SN2: aqueous $\mathrm{NaOH}$                                             |
-| Halogenoalkane  | Alcohol                   | $\mathrm{PBr}_3$ / $\mathrm{SOCl}_2$ / conc. $\mathrm{HBr}$              |
-| Aldehyde        | Primary alcohol           | Distillation with acidified $\mathrm{K}_2\mathrm{Cr}_2\mathrm{O}_7$      |
-| Carboxylic acid | Primary alcohol           | Reflux with acidified $\mathrm{K}_2\mathrm{Cr}_2\mathrm{O}_7$            |
-| Ketone          | Secondary alcohol         | Reflux with acidified $\mathrm{K}_2\mathrm{Cr}_2\mathrm{O}_7$            |
-| Primary amine   | Halogenoalkane            | Excess $\mathrm{NH}_3$                                                   |
-| Primary amine   | Nitrile                   | $\mathrm{LiAlH}_4$                                                       |
-| Nitrile         | Halogenoalkane            | $\mathrm{KCN}$ (adds one carbon)                                         |
-| Ester           | Carboxylic acid + alcohol | Conc. $\mathrm{H}_2\mathrm{SO}_4$ Heat                                    |
-| Amide           | Acyl chloride + ammonia   | Room temperature                                                         |
-| Phenylamine     | Nitrobenzene              | $\mathrm{Sn/HCl}$ then $\mathrm{NaOH}$                                   |
-| Nitrobenzene    | Benzene                   | $\mathrm{HNO}_3 / \mathrm{H}_2\mathrm{SO}_4$50--60$^\circ\mathrm{C}$     |
-
-</div>
-
-### Worked Example: Synthesis of Propanoic Acid from Propene
-
-**Target:** $\mathrm{CH}_3\mathrm{CH}_2\mathrm{COOH}$ from $\mathrm{CH}_3\mathrm{CH}=\mathrm{CH}_2$
-
-**Route 1 (via halogenoalkane):**
-
-Step 1:
-$\mathrm{CH}_3\mathrm{CH}=\mathrm{CH}_2 + \mathrm{HBr} \xrightarrow{\text{peroxides}} \mathrm{BrCH}_2\mathrm{CH}_2\mathrm{CH}_3$
-(anti-Markovnikov addition)
-
-Step 2:
-$\mathrm{BrCH}_2\mathrm{CH}_2\mathrm{CH}_3 + \mathrm{NaOH}(aq) \to \mathrm{HOCH}_2\mathrm{CH}_2\mathrm{CH}_3$
-(nucleophilic substitution)
-
-Step 3:
-$\mathrm{HOCH}_2\mathrm{CH}_2\mathrm{CH}_3 \xrightarrow{[\mathrm{O}],\,\mathrm{reflux}} \mathrm{CH}_3\mathrm{CH}_2\mathrm{COOH}$
-(oxidation)
-
-**Route 2 (via nitrile, chain extension):**
-
-Step 1:
-$\mathrm{CH}_3\mathrm{CH}=\mathrm{CH}_2 + \mathrm{HBr} \xrightarrow{\text{peroxides}} \mathrm{BrCH}_2\mathrm{CH}_2\mathrm{CH}_3$
-
-Step 2:
-$\mathrm{BrCH}_2\mathrm{CH}_2\mathrm{CH}_3 + \mathrm{KCN} \to \mathrm{CH}_3\mathrm{CH}_2\mathrm{CH}_2\mathrm{CN}$
-(nucleophilic substitution, adds one C)
-
-Step 3:
-$\mathrm{CH}_3\mathrm{CH}_2\mathrm{CH}_2\mathrm{CN} + 2\mathrm{H}_2\mathrm{O} \xrightarrow{\mathrm{H}^+,\,\mathrm{reflux}} \mathrm{CH}_3\mathrm{CH}_2\mathrm{CH}_2\mathrm{COOH} + \mathrm{NH}_4^+$
-(acid hydrolysis of nitrile)
-
-Note: Route 2 produces butanoic acid (4 carbons), not propanoic acid. For propanoic acid, use:
-
-$\mathrm{CH}_3\mathrm{CH}=\mathrm{CH}_2 \xrightarrow{\mathrm{HBr}} \mathrm{CH}_3\mathrm{CHBrCH}_3 \xrightarrow{\mathrm{KCN}} \mathrm{CH}_3\mathrm{CH}(\mathrm{CN})\mathrm{CH}_3 \xrightarrow{\mathrm{H}_3\mathrm{O}^+} \mathrm{CH}_3\mathrm{CH}(\mathrm{COOH})\mathrm{CH}_3$
-(2-methylpropanoic acid)
-
-This illustrates the importance of planning the carbon skeleton before choosing the route.
-
-### Worked Example: Synthesis of Methyl 2-hydroxybenzoate (Methyl Salicylate) from Benzene
-
-**Target:** $\mathrm{C}_6\mathrm{H}_4(\mathrm{OH})\mathrm{COOCH}_3$ from $\mathrm{C}_6\mathrm{H}_6$
-
-Step 1: Friedel-Crafts alkylation or acylation to introduce a side chain. Since we need a carboxylic
-acid at the ortho position to an OH group, the order matters.
-
-Better route: Start with phenol.
-
-Step 1:
-$\mathrm{C}_6\mathrm{H}_6 + \mathrm{Cl}_2 \xrightarrow{\mathrm{AlCl}_3} \mathrm{C}_6\mathrm{H}_5\mathrm{Cl}$
-(chlorination)
-
-Step 2:
-$\mathrm{C}_6\mathrm{H}_5\mathrm{Cl} + \mathrm{NaOH} \xrightarrow{\text{high } P,\,T} \mathrm{C}_6\mathrm{H}_5\mathrm{OH} + \mathrm{NaCl}$
-(industrial phenol synthesis)
-
-Step 3: Kolbe-Schmitt reaction:
-$\mathrm{C}_6\mathrm{H}_5\mathrm{OH} + \mathrm{CO}_2 \xrightarrow{\mathrm{NaOH},\,125^\circ\mathrm{C}} \mathrm{C}_6\mathrm{H}_4(\mathrm{OH})\mathrm{COONa} \xrightarrow{\mathrm{H}^+} \mathrm{C}_6\mathrm{H}_4(\mathrm{OH})\mathrm{COOH}$
-(2-hydroxybenzoic acid, salicylic acid)
-
-Step 4:
-$\mathrm{C}_6\mathrm{H}_4(\mathrm{OH})\mathrm{COOH} + \mathrm{CH}_3\mathrm{OH} \xrightarrow{\mathrm{H}_2\mathrm{SO}_4} \mathrm{C}_6\mathrm{H}_4(\mathrm{OH})\mathrm{COOCH}_3 + \mathrm{H}_2\mathrm{O}$
-(esterification)
-
-### Principles of Route Selection
-
-1. **Minimise the number of steps.** Each step has an associated yield; a 10-step synthesis with 90%
-   yield per step has an overall yield of only 35%.
-
-2. **Consider functional group compatibility.** Ensure that reagents used in one step do not destroy
-   functional groups needed in later steps. Use protecting groups when necessary.
-
-3. **Consider regiochemistry.** Markovnikov's rule, ortho/para directing groups, and Zaitsev's rule
-   all affect product distribution.
-
-4. **Consider stereochemistry.** SN2 gives inversion; addition to alkenes can give stereospecific
-   outcomes.
-
-5. **Choose the highest-yielding step as the last step.** Purification is easier for the final
-   product than for intermediates.
-
-### Common Reagents Summary
-
-<div class="table-wrap">
-
-| Reagent                                                  | Primary function                                                            |
-| -------------------------------------------------------- | --------------------------------------------------------------------------- |
-| $\mathrm{NaBH}_4$                                        | Reduces C=O (aldehydes, ketones) to alcohols                                |
-| $\mathrm{LiAlH}_4$                                       | Reduces C=O (including carboxylic acids, esters, amides) to alcohols/amines |
-| Acidified $\mathrm{K}_2\mathrm{Cr}_2\mathrm{O}_7$        | Oxidises alcohols (primary to acid/aldehyde, secondary to ketone)           |
-| $\mathrm{PBr}_3$ / $\mathrm{SOCl}_2$                     | Converts alcohol to halogenoalkane                                          |
-| Conc. $\mathrm{H}_2\mathrm{SO}_4$, $170^\circ\mathrm{C}$ | Dehydrates alcohol to alkene                                                |
-| $\mathrm{NaOH}(aq)$                                      | SN2 substitution of halogenoalkane to alcohol                               |
-| $\mathrm{KCN}$                                           | SN2 substitution, adds CN (one extra carbon)                                |
-| $\mathrm{HNO}_3 / \mathrm{H}_2\mathrm{SO}_4$             | Nitration of arene                                                          |
-| $\mathrm{AlCl}_3$ + $\mathrm{RCOCl}$                     | Friedel-Crafts acylation                                                    |
-| $\mathrm{NaNO}_2 / \mathrm{HCl}$0--5$^\circ\mathrm{C}$   | Diazotisation of primary aromatic amine                                     |
-| $\mathrm{Sn} / \mathrm{HCl}$                             | Reduces nitro group to amine                                                |
-
-</div>
-
-## Required Practical Techniques in Organic Chemistry
-
-### Purification Techniques
-
-**Recrystallisation:** Used to purify solid organic compounds. The compound is dissolved in the
-minimum amount of hot solvent, filtered hot to remove insoluble impurities, then cooled slowly to
-crystallise. The crystals are collected by vacuum filtration and washed with cold solvent.
-
-**Choice of solvent for recrystallisation:**
-
-- The compound should be very soluble in the hot solvent but sparingly soluble in the cold solvent.
-- Impurities should either be very soluble (stay in solution) or insoluble (removed by hot
-  filtration).
-- Water, ethanol, ethyl ethanoate, and hexane are common recrystallisation solvents. Mixed solvent
-  systems (e.g. Water-ethanol) are often used.
-
-**Simple distillation:** Separates a liquid from non-volatile impurities or two liquids with boiling
-points differing by $>25^\circ\mathrm{C}$. The liquid with the lower boiling point vaporises first,
-condenses, and is collected.
-
-**Fractional distillation:** Separates liquids with closer boiling points ($<25^\circ\mathrm{C}$
-difference) using a fractionating column. The column provides multiple vapour-condensation cycles
-(theoretical plates), improving separation efficiency.
-
-**Steam distillation:** Used for compounds that are immiscible with water and decompose at their
-normal boiling point. The mixture is heated with steam; the organic compound co-distils at a
-temperature below $100^\circ\mathrm{C}$.
-
-**Melting point determination:** A pure compound has a sharp melting point. Impurities broaden the
-melting range and depress the melting point. Melting point is measured using a Thiele tube or an
-electric melting point apparatus.
-
-### Test-Tube Reactions for Functional Group Identification
-
-<div class="table-wrap">
-
-| Test                                              | Reagent                            | Observation                           | Functional group         |
-| ------------------------------------------------- | ---------------------------------- | ------------------------------------- | ------------------------ |
-| Bromine water                                     | $\mathrm{Br}_2(aq)$                | Decolourises                          | C=C                      |
-| Acidified $\mathrm{K}_2\mathrm{Cr}_2\mathrm{O}_7$ | Orange to green                    | Aldehyde or primary/secondary alcohol |
-| Tollens' reagent                                  | $[\mathrm{Ag}(\mathrm{NH}_3)_2]^+$ | Silver mirror                         | Aldehyde                 |
-| Fehling's solution                                | $\mathrm{Cu}^{2+}$ (alkaline)      | Brick-red ppt                         | Aldehyde                 |
-| 2,4-DNPH                                          | Brady's reagent                    | Orange-yellow ppt                     | Aldehyde or ketone       |
-| $\mathrm{NaHCO}_3$                                | Sodium hydrogencarbonate           | Effervescence ($\mathrm{CO}_2$)       | Carboxylic acid          |
-| $\mathrm{PCL}_5$                                  | Phosphorus pentachloride           | White fumes ($\mathrm{HCl}$)          | Alcohol ($-\mathrm{OH}$) |
-| $\mathrm{Na}$ metal                               | Sodium                             | $\mathrm{H}_2$ bubbles                | Alcohol, carboxylic acid |
-| $\mathrm{Br}_2$ in $\mathrm{CCl}_4$               | Bromine in organic solvent         | Decolourises (under UV)               | Alkane (radical sub.)    |
-
-</div>
-
-### Systematic Identification of an Unknown Organic Compound
-
-The recommended approach:
-
-1. **Physical state and appearance:** Record colour, odour, state (solid/liquid).
-2. **Elemental analysis:** Test for N (sodium fusion), halogens (AgNO$_3$ after fusion), S (lead
-   acetate).
-3. **Melting/boiling point:** Compare with literature values.
-4. **Spectroscopy:** IR, MS, NMR ($^1\mathrm{H}$ and $^{13}\mathrm{C}$).
-5. **Chemical tests:** Use the table above for confirmation.
-6. **Functional group tests:** Tollens', Fehling's, 2,4-DNPH to distinguish aldehydes from ketones.
-
-### Worked Example: Identifying an Unknown Compound
-
-An unknown liquid A has the following properties:
-
-- Boiling point: $118^\circ\mathrm{C}$
-- IR: broad peak at $3200$--$3600\,\mathrm{cm}^{-1}$ Strong peak at $1050\,\mathrm{cm}^{-1}$; no peak
-  above $1700\,\mathrm{cm}^{-1}$
-- $^1\mathrm{H}$ NMR: $\delta$ 1.2 (t, 3H), $\delta$ 3.7 (q, 2H), $\delta$ 2.6 (s, 1H, exchangeable
-  with $\mathrm{D}_2\mathrm{O}$)
-- Mass spectrum: molecular ion at $m/z = 46$
-
-**Analysis:**
-
-- $M_r = 46$: possible formulas include $\mathrm{C}_2\mathrm{H}_6\mathrm{O}$ (ethanol),
-  $\mathrm{NO}_2$ (nitrogen dioxide), $\mathrm{CH}_2\mathrm{O}_2$ (formic acid).
-- IR: broad O--H peak (3200--3600) and C--O peak (1050) confirm an alcohol. No C=O peak rules out
-  carboxylic acids and aldehydes/ketones.
-- NMR: triplet (3H) + quartet (2H) = ethyl group. Singlet (1H, exchangeable) = $-\mathrm{OH}$. The
-  quartet at 3.7 ppm (deshielded by oxygen) confirms $-\mathrm{CH}_2\mathrm{OH}$.
-- The compound is **ethanol** ($\mathrm{CH}_3\mathrm{CH}_2\mathrm{OH}$).
-
-Confirmation: positive test with $\mathrm{PCL}_5$ (white $\mathrm{HCl}$ fumes), positive test with
-sodium metal ($\mathrm{H}_2$ gas evolved), negative Tollens' test (not an aldehyde).
-
-## Practice Problems
-
-<details>
-<summary>Problem 1</summary>
-
-Identify the compound with molecular formula $\mathrm{C}_4\mathrm{H}_8\mathrm{O}_2$ whose
-$^1\mathrm{H}$ NMR spectrum shows: $\delta$ 1.2 (triplet, 3H), $\delta$ 2.3 (quartet, 2H), $\delta$
-3.6 (singlet, 3H), $\delta$ 11.0 (singlet, 1H). Its IR spectrum shows a broad absorption at
-$2500\mathrm{--}3300\,\mathrm{cm}^{-1}$ and a sharp peak at $1710\,\mathrm{cm}^{-1}$.
-
-**Solution:**
-
-The IR absorptions confirm a carboxylic acid ($\mathrm{O-H}$ broad, $\mathrm{C}=0$ at 1710). The
-$^1\mathrm{H}$ NMR signals:
-
-- $\delta$ 1.2 (t, 3H): $-\mathrm{CH}_3$ adjacent to $-\mathrm{CH}_2-$
-- $\delta$ 2.3 (q, 2H): $-\mathrm{CH}_2\mathrm{COOH}$ (quartet implies adjacent to $\mathrm{CH}_3$)
-- $\delta$ 3.6 (s, 3H): $-\mathrm{OCH}_3$ (singlet = no adjacent protons)
-- $\delta$ 11.0 (s, 1H): $-\mathrm{COOH}$ proton
-
-The compound is **methyl propanoate**? No -- the $-\mathrm{COOH}$ proton confirms a carboxylic acid,
-not an ester. The compound is **methoxypropanoic acid**? Let us re-examine.
-
-The quartet-triplet pattern indicates an ethyl group ($\mathrm{CH}_3\mathrm{CH}_2-$). The singlet at
-3.6 (3H) is a $-\mathrm{OCH}_3$. The carboxylic acid proton at 11.0 confirms $-\mathrm{COOH}$.
-
-The compound is **2-methoxypropanoic acid**? Actually, with
-$-\mathrm{CH}_3$$-\mathrm{CH}_2-$$-\mathrm{OCH}_3$ And $-\mathrm{COOH}$: that is
-$\mathrm{C}_4\mathrm{H}_8\mathrm{O}_3$... The molecular formula is
-$\mathrm{C}_4\mathrm{H}_8\mathrm{O}_2$ So the compound is **propanoic acid**
-($\mathrm{CH}_3\mathrm{CH}_2\mathrm{COOH}$) with the singlet at 3.6 being an impurity or misread.
-Re-examining: for propanoic acid, we expect a triplet
-($\mathrm{CH}_3$3H), quartet ($\mathrm{CH}\_2$2H), and a broad singlet ($\mathrm{COOH}$1H). The singlet at 3.6 (3H) is inconsistent with $\mathrm{C}_4\mathrm{H}_8\mathrm{O}_2$
-as propanoic acid has only 7 hydrogens. The compound is **methyl propanoate**
-($\mathrm{CH}_3\mathrm{CH}_2\mathrm{COOCH}_3$) -- but then there is no carboxylic acid proton. This
-problem requires the student to identify the ester but note the discrepancy.
-
-</details>
-
-<details>
-<summary>Problem 2</summary>
-
-Write the mechanism for the nucleophilic substitution of 1-bromobutane with aqueous sodium
-hydroxide. State the mechanism type and explain the stereochemical outcome if the starting material
-is chiral.
-
-**Solution:**
-
-The mechanism is **SN2** (primary halogenoalkane, strong nucleophile).
-
-The $\mathrm{OH}^-$ nucleophile attacks the carbon bearing the bromine from the opposite side to the
-C--Br bond (backside attack). A pentacoordinate transition state forms simultaneously with the
-departure of $\mathrm{Br}^-$.
-
-If the carbon is chiral, the product has **inverted configuration** (Walden inversion). The
-stereochemistry at the carbon centre is inverted relative to the starting material. An
-enantiomerically pure reactant yields a single enantiomer of product with opposite configuration.
-
-</details>
-
-<details>
-<summary>Problem 3</summary>
-
-Starting from benzene, propose a synthesis of 4-nitrobenzoic acid. Explain the order of steps and
-justify your choice of reagents.
-
-**Solution:**
-
-**Step 1:** Friedel-Crafts alkylation to install a methyl group:
-
-$$
-\mathrm{C}_6\mathrm{H}_6 \xrightarrow{\mathrm{CH}_3\mathrm{Cl},\,\mathrm{AlCl}_3} \mathrm{C}_6\mathrm{H}_5\mathrm{CH}_3
-$$
-
-**Step 2:** Nitration (methyl is ortho/para directing, so a mixture of ortho and para is produced;
-para is the major product for steric reasons):
-
-$$
-\mathrm{C}_6\mathrm{H}_5\mathrm{CH}_3 \xrightarrow{\mathrm{HNO}_3/\mathrm{H}_2\mathrm{SO}_4} 4\text{-nitrotoluene (major)} + 2\text{-nitrotoluene (minor)}
-$$
-
-**Step 3:** Oxidation of the methyl group to carboxylic acid:
-
-$$
-4\text{-}\mathrm{C}_6\mathrm{H}_4(\mathrm{CH}_3)(\mathrm{NO}_2) \xrightarrow{\mathrm{KMnO}_4,\,\Delta} 4\text{-}\mathrm{C}_6\mathrm{H}_4(\mathrm{COOH})(\mathrm{NO}_2)
-$$
-
-The nitro group must be installed **before** oxidation because the carboxylic acid group is
-meta-directing and deactivating. If the carboxylic acid were installed first, nitration would give
-3-nitrobenzoic acid, not the desired 4-nitro isomer. The methyl group is the correct directing group
-to achieve para substitution.
-
-</details>
-
-<details>
-<summary>Problem 4</summary>
-
-Distinguish between the following pairs of compounds using chemical tests only (no spectroscopy):
-(a) Propanal and propanone (b) Phenol and cyclohexanol (c) 1-bromobutane and 2-bromobutane
-
-**Solution:**
-
-(a) **Tollens' reagent:** Propanal gives a silver mirror; propanone does not. Alternatively,
-Fehling's solution: propanal gives a brick-red precipitate; propanone does not.
-
-(b) **$\mathrm{NaHCO}_3$:** Neither reacts (both are alcohols/phenols). **$\mathrm{NaOH}$:** Both
-dissolve (both are acidic enough). **$\mathrm{FeCl}_3$:** Phenol gives a violet/purple colouration;
-cyclohexanol does not. This is the standard test for phenols.
-
-(c) **Reactivity with $\mathrm{NaOH}(aq)$:** 2-bromobutane (secondary) reacts faster than
-1-bromobutane (primary) via SN1/SN2. However, the most reliable distinction is **reactivity with
-alcoholic $\mathrm{AgNO}_3$ in ethanol:** 2-bromobutane (more substituted, weaker C--Br bond) gives
-a precipitate faster. Alternatively, classify using the Lucas test after converting to the
-corresponding alcohol.
-
-</details>
-
+**Full study guide:** [Organic Chemistry](/chemistry/organic-chemistry/study-guide/) -- the complete notes, worked examples, and practice for this topic.
 ---
 
-<!-- Breadcrumb Schema for SEO -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Chemistry", "url": "https://alevel.wyattau.com/chemistry"}, {"name": "Organic Chemistry", "url": "https://alevel.wyattau.com/chemistry/organic-chemistry"}]
-}
-</script>
+title: "Organic Chemistry -- Chemistry (Overview)"
+description: "This section covers organic chemistry concepts, definitions, and applications with worked examples and practice problems."
+date: 2026-01-01T00:00:00Z
+---
 
-:::tip
-questions within the A-Level specification for this topic, each with a full worked solution.
+This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. Use the diagnostic tests to find out whether Organic Chemistry needs another pass before your exam, rather than revising topics you have already mastered.
 
-**Unit tests** probe edge cases and common misconceptions. **Integration tests** combine Organic
-Chemistry with other chemistry topics to test synthesis under exam conditions.
+# Organic Chemistry
 
-## Intuition
+**Prerequisites:** Review the prerequisite topics before attempting this section.
 
-**Organic chemistry is like a vast city of carbon-based molecules, each with unique structures and personalities.**
+## Topics
 
-## Summary
+- [Alcohols](/chemistry/organic-chemistry/alcohols/)
+- [Alkanes](/chemistry/organic-chemistry/alkanes/)
+- [Alkenes](/chemistry/organic-chemistry/alkenes/)
+- [Amines](/chemistry/organic-chemistry/amines/)
+- [Analytical Techniques](/chemistry/organic-chemistry/analytical-techniques/)
+- [Arenes](/chemistry/organic-chemistry/arenes/)
+- [Carbonyl Compounds](/chemistry/organic-chemistry/carbonyl-compounds/)
+- [Halogenoalkanes](/chemistry/organic-chemistry/halogenoalkanes/)
+- [Introduction](/chemistry/organic-chemistry/introduction/)
 
-This topic covers the essential chemistry of organic chemistry, including key reactions, underlying
-theories, and practical applications.
+## Learning Objectives
 
-**Key concepts include:**
+- Understand the core principles and definitions covered in this section
+- Apply key concepts to solve problems and answer exam-style questions
+- Connect this material to prerequisite topics and related sections
 
-- homologous series and functional groups
-- nomenclature (IUPAC)
-- reaction mechanisms (SN1, SN2, electrophilic addition)
-- stereochemistry and chirality
-- spectroscopy (IR, NMR, mass spec)
+## Study Approach
 
-Mastery of these concepts requires both theoretical understanding and the ability to apply knowledge
-to unfamiliar contexts, particularly in calculation and practical questions.
+Use the diagnostic tests to find out whether Organic Chemistry needs another pass before your exam, rather than revising topics you have already mastered.
+Use the cross-references to link related concepts across subjects where applicable.
 
-## Worked Examples
+## Overview
 
-Worked examples demonstrating the application of key concepts are covered in the detailed sub-pages
-linked above.
-:::
+## Key Topics
 
-## Cross-References
+- Core concepts and definitions
+- Worked examples with step-by-step solutions
+- Practice problems for self-assessment
+- Cross-references to related topics
 
-- [Chemistry](../chemistry)
-- [Atomic Structure](/chemistry/atomic-structure/)
-- [Organic Chemistry](/chemistry/organic-chemistry/)
+## Study Tips
 
-## Related in this track
+## Study Tips
 
-- [A-Level Chemistry](/chemistry/chemistry/)
-- [Acids, Bases & Buffers](/chemistry/acids-bases/)
-- [Atomic Structure & Periodicity](/chemistry/atomic-structure/)
-- [Bonding & Structure](/chemistry/bonding-and-structure/)
+```mermaid
+graph TD
+    A[Concept] --> B[Definition]
+    B --> C[Example]
+    C --> D[Practice]
+```
 
 ---
 
@@ -64756,6 +63769,1001 @@ linked above.
 - [Energetics](/chemistry/thermodynamics/) -- Enthalpy calculations in this topic connect directly to Hess's law and bond enthalpy methods.
 - [Electrochemistry](/chemistry/electrochemistry/) -- Redox titrations in quantitative chemistry are grounded in the electron transfer concepts of electrochemistry.
 - [Equilibrium](/chemistry/equilibrium/) -- Percentage yield and limiting reagent analysis depend on whether reactions reach completion or equilibrium.
+
+## Related in this track
+
+- [A-Level Chemistry](/chemistry/chemistry/)
+- [Acids, Bases & Buffers](/chemistry/acids-bases/)
+- [Atomic Structure & Periodicity](/chemistry/atomic-structure/)
+- [Bonding & Structure](/chemistry/bonding-and-structure/)
+
+---
+
+## Study Guide
+URL: https://alevel.wyattau.com/chemistry/organic-chemistry/study-guide/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Chemistry", "url": "https://alevel.wyattau.com/chemistry"}, {"name": "Organic Chemistry", "url": "https://alevel.wyattau.com/chemistry/organic-chemistry/study-guide"}]
+}
+</script>
+
+## Organic Chemistry
+
+Organic chemistry is the study of carbon-containing compounds and their reactions. Carbon's ability
+to form four covalent bonds and catenate (form chains and rings) gives rise to an enormous diversity
+of structures.
+
+## Nomenclature (IUPAC)
+
+The IUPAC system provides an unambiguous naming convention for organic compounds.
+
+### Steps for Naming
+
+1. Identify the **longest carbon chain** containing the principal functional group -- this is the
+   parent chain.
+2. Number the chain to give the principal functional group the **lowest possible locant**.
+3. Name **substituents** (alkyl groups, halogens) alphabetically with their locants.
+4. Identify and name the **functional group** using the appropriate suffix.
+
+### Homologous Series
+
+<div class="table-wrap">
+
+| Series          | General formula                 | Functional group        | Suffix    | Example          |
+| --------------- | ------------------------------- | ----------------------- | --------- | ---------------- |
+| Alkane          | $\mathrm{C}_n\mathrm{H}_{2n+2}$ | C--C single bonds       | -ane      | Ethane           |
+| Alkene          | $\mathrm{C}_n\mathrm{H}_{2n}$   | C=C double bond         | -ene      | Propene          |
+| Alkyne          | $\mathrm{C}_n\mathrm{H}_{2n-2}$ | C$\equiv$C triple bond  | -yne      | Ethyne           |
+| Haloalkane      | --                              | C--X (X = F, Cl, Br, I) | -halo     | Chloroethane     |
+| Alcohol         | --                              | --OH                    | -ol       | Ethanol          |
+| Aldehyde        | --                              | --CHO                   | -al       | Ethanal          |
+| Ketone          | --                              | C=O                     | -one      | Propanone        |
+| Carboxylic acid | --                              | --COOH                  | -oic acid | Ethanoic acid    |
+| Ester           | --                              | --COO--                 | -oate     | Methyl ethanoate |
+| Amine           | --                              | --$\mathrm{NH}_2$       | -amine    | Ethanamine       |
+| Amide           | --                              | --$\mathrm{CONH}_2$     | -amide    | Ethanamide       |
+
+</div>
+
+### Structural Isomerism
+
+**Chain isomerism:** different carbon skeleton (e.g. Butane vs 2-methylpropane).
+
+**Positional isomerism:** same functional group, different position on the chain (e.g. Propan-1-ol
+vs propan-2-ol).
+
+**Functional group isomerism:** same molecular formula, different functional group (e.g.
+$\mathrm{C}_3\mathrm{H}_6\mathrm{O}$: propanal vs propanone vs methyl ethanoate vs 1-methoxyethane).
+
+### Stereoisomerism
+
+**E/Z isomerism (geometric):** arises from restricted rotation about a C=C double bond. Each carbon
+of the double bond must carry two different groups.
+
+- **E (entgegen):** the highest-priority groups on each carbon are on opposite sides.
+- **Z (zusammen):** the highest-priority groups on each carbon are on the same side.
+
+Priority is assigned by the **Cahn-Ingold-Prelog (CIP) rules**: higher atomic number = higher
+priority.
+
+**Optical isomerism (chirality):** a chiral centre is a carbon atom bonded to four different groups.
+Chiral molecules are non-superimposable mirror images (enantiomers) that rotate plane-polarised
+light in opposite directions.
+
+- **dextrorotatory (+):** rotates light clockwise.
+- **laevorotatory (-):** rotates light anticlockwise.
+- A racemic mixture (50:50 mixture of enantiomers) shows no optical activity.
+
+## Alkanes
+
+### Structure and Properties
+
+Alkanes are saturated hydrocarbons ($\mathrm{C}_n\mathrm{H}_{2n+2}$) with $\sigma$ bonds only. They
+are non-polar, insoluble in water, and have low boiling points that increase with chain length
+(increased London forces).
+
+C--C bonds have free rotation, giving alkanes conformational flexibility.
+
+### Free Radical Substitution
+
+Alkanes undergo substitution reactions via a free radical mechanism when exposed to UV light or
+heat.
+
+**Example:** Chlorination of methane.
+
+$$
+\mathrm{CH}_4 + \mathrm{Cl}_2 \xrightarrow{\mathrm{UV}} \mathrm{CH}_3\mathrm{Cl} + \mathrm{HCl}
+$$
+
+**Mechanism:**
+
+**Initiation:** Homolytic fission of the $\mathrm{Cl-Cl}$ bond:
+
+$$
+\mathrm{Cl}_2 \xrightarrow{\mathrm{UV}} 2\mathrm{Cl}^\bullet
+$$
+
+**Propagation (two steps):**
+
+$$
+\mathrm{CH}_4 + \mathrm{Cl}^\bullet \to \mathrm{CH}_3^\bullet + \mathrm{HCl}
+$$
+
+$$
+\mathrm{CH}_3^\bullet + \mathrm{Cl}_2 \to \mathrm{CH}_3\mathrm{Cl} + \mathrm{Cl}^\bullet
+$$
+
+The chlorine radical is regenerated, creating a chain reaction.
+
+**Termination:** Radical-radical combination:
+
+$$
+2\mathrm{Cl}^\bullet \to \mathrm{Cl}_2
+$$
+
+$$
+\mathrm{Cl}^\bullet + \mathrm{CH}_3^\bullet \to \mathrm{CH}_3\mathrm{Cl}
+$$
+
+$$
+2\mathrm{CH}_3^\bullet \to \mathrm{C}_2\mathrm{H}_6
+$$
+
+**Limitations:** Further substitution produces dichloro-, trichloro-, and tetrachloromethane. The
+product is a mixture, not a single compound.
+
+## Alkenes
+
+### Structure
+
+Alkenes contain a C=C double bond ($1\sigma + 1\pi$). The $\pi$ bond is formed by sideways overlap
+of $p$ orbitals, restricting rotation and giving rise to E/Z isomerism.
+
+The $sp^2$ hybridised carbons have trigonal planar geometry with bond angles of approximately
+$120^\circ$.
+
+### Electrophilic Addition
+
+The electron-rich $\pi$ bond attacks electrophiles (electron-deficient species). The general
+mechanism:
+
+1. The electrophile approaches the $\pi$ bond.
+2. A $\pi$ complex forms, then the $\pi$ bond breaks heterolytically.
+3. A carbocation intermediate forms.
+4. A nucleophile attacks the carbocation.
+
+**Addition of HBr to propene:**
+
+$$
+\mathrm{CH}_3\mathrm{CH}=\mathrm{CH}_2 + \mathrm{HBr} \to \mathrm{CH}_3\mathrm{CHBrCH}_3
+$$
+
+**Mechanism (curly arrows):**
+
+Step 1: $\mathrm{HBr}$ approaches the double bond. The $\pi$ electrons attack the $\delta^+$
+hydrogen. The H-Br bond breaks heterolytically, forming a carbocation:
+
+$$
+\mathrm{CH}_3\mathrm{CH}=\mathrm{CH}_2 + \mathrm{H-Br} \to \mathrm{CH}_3\overset{+}{\mathrm{C}}\mathrm{HCH}_3 + \mathrm{Br}^-
+$$
+
+The secondary carbocation ($\mathrm{CH}_3\overset{+}{\mathrm{C}}\mathrm{HCH}_3$) is
+formed preferentially over the primary
+($\mathrm{CH}_3\mathrm{CH}_2\overset{+}{\mathrm{C}}\mathrm{H}_2$) because it is more
+stable (hyperconjugation and inductive effects from the methyl group).
+
+Step 2: $\mathrm{Br}^-$ attacks the carbocation:
+
+$$
+\mathrm{CH}_3\overset{+}{\mathrm{C}}\mathrm{HCH}_3 + \mathrm{Br}^- \to \mathrm{CH}_3\mathrm{CHBrCH}_3
+$$
+
+### Markovnikov's Rule
+
+When HX adds to an unsymmetrical alkene, the hydrogen attaches to the carbon of the double bond that
+already has the greater number of hydrogen atoms. This is a consequence of the more stable (more
+substituted) carbocation intermediate forming preferentially.
+
+### Polymerisation
+
+Alkenes undergo addition polymerisation:
+
+$$
+N\,\mathrm{CH}_2=\mathrm{CHCl} \to \mathrm{--}(\mathrm{CH}_2\mathrm{CHCl})_n\mathrm{--}
+$$
+
+Polyvinyl chloride (PVC) is formed from vinyl chloride (chloroethene).
+
+**Disposal of polymers:** Landfill (slow decomposition), incineration (toxic gases if halogenated),
+recycling (mechanical or chemical depolymerisation). Biodegradable polymers (e.g. PLA from corn
+starch) offer an alternative.
+
+## Arenes (Aromatic Compounds)
+
+### Benzene Structure
+
+Benzene ($\mathrm{C}_6\mathrm{H}_6$) is a planar, regular hexagonal molecule with $120^\circ$ bond
+angles. Each carbon is $sp^2$ hybridised and forms three $\sigma$ bonds. The remaining $p_z$
+electron on each carbon overlaps to form a delocalised $\pi$ system above and below the ring.
+
+**Evidence for delocalisation:**
+
+- All C--C bonds in benzene have identical length ($139\,\mathrm{pm}$), intermediate between single
+  ($154\,\mathrm{pm}$) and double ($134\,\mathrm{pm}$) bonds.
+- The Kekule structure (alternating single/double bonds) predicts two different bond lengths and two
+  isomers of 1,2-disubstituted benzene, neither of which is observed.
+- Benzene is more stable than predicted by three isolated double bonds (by approximately
+  $150\,\mathrm{kJ/mol}$ -- the **delocalisation energy** or **resonance energy**).
+- Benzene resists addition reactions (which would destroy the aromatic system) and favours
+  substitution (which preserves it).
+
+### Electrophilic Substitution
+
+The delocalised $\pi$ system is a region of high electron density that attracts electrophiles. The
+general mechanism:
+
+1. Electrophile attacks the $\pi$ system, forming a arenium ion intermediate (loss of aromaticity).
+2. A base removes a proton from the arenium ion, restoring aromaticity.
+
+**Nitration:**
+
+Reagents: concentrated $\mathrm{HNO}_3$ / concentrated $\mathrm{H}_2\mathrm{SO}_4$ at
+$50\mathrm{--}60^\circ\mathrm{C}$.
+
+The electrophile is $\mathrm{NO}_2^+$ (nitronium ion), generated by:
+
+$$
+\mathrm{HNO}_3 + \mathrm{H}_2\mathrm{SO}_4 \to \mathrm{NO}_2^+ + \mathrm{HSO}_4^- + \mathrm{H}_2\mathrm{O}
+$$
+
+$$
+\mathrm{C}_6\mathrm{H}_6 + \mathrm{NO}_2^+ \to \mathrm{C}_6\mathrm{H}_5\mathrm{NO}_2 + \mathrm{H}^+
+$$
+
+**Friedel-Crafts Acylation:**
+
+Reagents: acyl chloride / $\mathrm{AlCl}_3$ catalyst.
+
+The electrophile is an acylium ion: $\mathrm{RCO}^+$ Generated by:
+
+$$
+\mathrm{RCOCl} + \mathrm{AlCl}_3 \to \mathrm{RCO}^+ + \mathrm{AlCl}_4^-
+$$
+
+This produces aryl ketones. It does not work on deactivated rings (e.g. Nitrobenzene).
+
+## Halogenoalkanes
+
+### Nucleophilic Substitution
+
+Halogenoalkanes undergo substitution by nucleophiles (species with a lone pair or negative charge).
+
+### SN2 Mechanism
+
+**Bimolecular nucleophilic substitution** -- a one-step concerted mechanism.
+
+$$
+\mathrm{OH}^- + \mathrm{CH}_3\mathrm{CH}_2\mathrm{Br} \to \mathrm{CH}_3\mathrm{CH}_2\mathrm{OH} + \mathrm{Br}^-
+$$
+
+- Rate depends on both the halogenoalkane and nucleophile concentrations: Rate =
+  $k[\mathrm{RX}][\mathrm{Nu}^-]$.
+- Inversion of configuration at the carbon (Walden inversion).
+- Favoured by primary halogenoalkanes (less steric hindrance).
+- Favoured by polar aprotic solvents.
+
+### SN1 Mechanism
+
+**Unimolecular nucleophilic substitution** -- a two-step mechanism.
+
+Step 1 (slow, rate-determining): Heterolytic fission of the C--X bond, forming a carbocation.
+
+$$
+(\mathrm{CH}_3)_3\mathrm{CBr} \to (\mathrm{CH}_3)_3\mathrm{C}^+ + \mathrm{Br}^-
+$$
+
+Step 2 (fast): Nucleophilic attack on the carbocation.
+
+$$
+(\mathrm{CH}_3)_3\mathrm{C}^+ + \mathrm{OH}^- \to (\mathrm{CH}_3)_3\mathrm{COH}
+$$
+
+- Rate depends only on the halogenoalkane concentration: Rate = $k[\mathrm{RX}]$.
+- Racemisation at the chiral centre (attack from both sides).
+- Favoured by tertiary halogenoalkanes (stable carbocation).
+- Favoured by polar protic solvents (stabilise the carbocation).
+
+### Relative Reactivity
+
+The C--X bond strength decreases and the bond becomes more polar as the halogen increases in size:
+$\mathrm{C-I} \lt \mathrm{C-Br} \lt \mathrm{C-Cl} \lt \mathrm{C-F}$.
+
+Reactivity in substitution: $\mathrm{RI} \gt \mathrm{RBr} \gt \mathrm{RCl} \gg \mathrm{RF}$.
+
+$\mathrm{C-F}$ bonds are very strong and fluorine is a poor leaving group, so fluoroalkanes are
+essentially unreactive.
+
+### Elimination
+
+When a strong base (e.g. $\mathrm{OH}^-$ in ethanol, heated) reacts with a halogenoalkane,
+elimination can compete with substitution, producing an alkene:
+
+$$
+\mathrm{CH}_3\mathrm{CHBrCH}_3 + \mathrm{OH}^- \to \mathrm{CH}_3\mathrm{CH}=\mathrm{CH}_2 + \mathrm{H}_2\mathrm{O} + \mathrm{Br}^-
+$$
+
+Elimination is favoured by:
+
+- Strong, bulky bases (e.g. $\mathrm{KOH}$ in ethanol).
+- High temperature.
+- Tertiary halogenoalkanes (more hindered for SN2).
+
+**Zaitsev's Rule:** The major product is the more substituted alkene (thermodynamically more
+stable).
+
+## Alcohols
+
+### Classification
+
+- **Primary** ($1^\circ$): $-\mathrm{CH}_2\mathrm{OH}$ (one alkyl group on the carbon bearing the
+  OH).
+- **Secondary** ($2^\circ$): $>\mathrm{CHOH}$ (two alkyl groups).
+- **Tertiary** ($3^\circ$): $>\mathrm{C}-\mathrm{OH}$ (three alkyl groups).
+
+### Oxidation
+
+Primary alcohols are oxidised stepwise:
+
+$$
+\mathrm{Primary alcohol} \xrightarrow{[\mathrm{O}]} \mathrm{aldehyde} \xrightarrow{[\mathrm{O}]} \mathrm{carboxylic acid}
+$$
+
+**Distillation** (gentle heating) stops at the aldehyde. **Reflux** (heating under condenser)
+proceeds to the carboxylic acid.
+
+Reagents: acidified potassium dichromate(VI)
+($\mathrm{K}_2\mathrm{Cr}_2\mathrm{O}_7 / \mathrm{H}^+$), which changes colour from orange to green
+upon reduction to $\mathrm{Cr}^{3+}$.
+
+Secondary alcohols oxidise to ketones (no further oxidation under these conditions).
+
+Tertiary alcohols are not oxidised by these reagents (no $\alpha$-hydrogen available).
+
+### Esterification
+
+Alcohols react with carboxylic acids in the presence of a strong acid catalyst ( concentrated
+$\mathrm{H}_2\mathrm{SO}_4$) to form esters:
+
+$$
+\mathrm{CH}_3\mathrm{COOH} + \mathrm{CH}_3\mathrm{CH}_2\mathrm{OH} \rightleftharpoons \mathrm{CH}_3\mathrm{COOCH}_2\mathrm{CH}_3 + \mathrm{H}_2\mathrm{O}
+$$
+
+This is an equilibrium; excess alcohol or removal of water drives it to completion.
+
+## Carbonyl Compounds
+
+### Aldehydes vs Ketones
+
+<div class="table-wrap">
+
+| Property        | Aldehyde                 | Ketone                 |
+| --------------- | ------------------------ | ---------------------- |
+| General formula | $\mathrm{RCHO}$          | $\mathrm{RCOR}'$       |
+| Terminal C=O    | Yes (on end of chain)    | No (within chain)      |
+| Oxidation       | Yes (to carboxylic acid) | No                     |
+| Tollens' test   | Silver mirror (positive) | No reaction (negative) |
+| Fehling's test  | Brick-red precipitate    | No reaction            |
+
+</div>
+
+### Nucleophilic Addition
+
+The carbonyl carbon is $\delta^+$ due to the electronegative oxygen, making it susceptible to
+nucleophilic attack.
+
+**Reaction with HCN (cyanohydrin formation):**
+
+$$
+\mathrm{RCHO} + \mathrm{HCN} \to \mathrm{RCH(OH)CN}
+$$
+
+The mechanism: the nucleophile $\mathrm{CN}^-$ attacks the carbonyl carbon, forming a tetrahedral
+intermediate that is protonated by $\mathrm{HCN}$.
+
+Cyanohydrins are useful because the $-\mathrm{CN}$ group can be hydrolysed to $-\mathrm{COOH}$ or
+reduced to $-\mathrm{CH}_2\mathrm{NH}_2$ Extending the carbon chain.
+
+**Reaction with NaBH$_4$:** reduces aldehydes to primary alcohols and ketones to secondary alcohols.
+
+## Carboxylic Acids and Derivatives
+
+### Acidity
+
+Carboxylic acids are weak acids ($\mathrm{p}K_a \approx 4\mathrm{--}5$):
+
+$$
+\mathrm{CH}_3\mathrm{COOH} \rightleftharpoons \mathrm{CH}_3\mathrm{COO}^- + \mathrm{H}^+
+$$
+
+The carboxylate anion is stabilised by **resonance delocalisation** of the negative charge over both
+oxygen atoms.
+
+### Acyl Chlorides
+
+Acyl chlorides are highly reactive derivatives of carboxylic acids:
+
+$$
+\mathrm{CH}_3\mathrm{COCl} + \mathrm{H}_2\mathrm{O} \to \mathrm{CH}_3\mathrm{COOH} + \mathrm{HCl}
+$$
+
+$$
+\mathrm{CH}_3\mathrm{COCl} + \mathrm{CH}_3\mathrm{CH}_2\mathrm{OH} \to \mathrm{CH}_3\mathrm{COOCH}_2\mathrm{CH}_3 + \mathrm{HCl}
+$$
+
+$$
+\mathrm{CH}_3\mathrm{COCl} + \mathrm{NH}_3 \to \mathrm{CH}_3\mathrm{CONH}_2 + \mathrm{HCl}
+$$
+
+All reactions are vigorous and exothermic, producing $\mathrm{HCl}$ fumes. No catalyst is needed
+because the chlorine is an excellent leaving group.
+
+### Hydrolysis of Esters and Amides
+
+Esters hydrolyse under acidic or basic conditions:
+
+$$
+\mathrm{CH}_3\mathrm{COOCH}_2\mathrm{CH}_3 + \mathrm{NaOH} \to \mathrm{CH}_3\mathrm{COONa} + \mathrm{CH}_3\mathrm{CH}_2\mathrm{OH}
+$$
+
+Base hydrolysis (saponification) is irreversible. Acid hydrolysis is reversible.
+
+## Analytical Techniques
+
+### Infrared (IR) Spectroscopy
+
+IR spectroscopy measures the absorption of infrared radiation by bonds, which vibrate at
+characteristic frequencies.
+
+<div class="table-wrap">
+
+| Bond                               | Wavenumber ($\mathrm{cm}^{-1}$) |
+| ---------------------------------- | ------------------------------- |
+| O--H (alcohol, broad)              | 3200--3600                      |
+| O--H (carboxylic acid, very broad) | 2500--3300                      |
+| N--H                               | 3300--3500                      |
+| C--H                               | 2850--3100                      |
+| C=O                                | 1680--1750                      |
+| C=C                                | 1620--1680                      |
+| C--O                               | 1000--1300                      |
+
+</div>
+
+**Fingerprint region** ($1500\mathrm{--}400\,\mathrm{cm}^{-1}$): unique pattern for each compound;
+used for identification by comparison with reference spectra.
+
+### Mass Spectrometry
+
+See [Atomic Structure](/chemistry/atomic-structure/) for the general principles. In organic chemistry,
+fragmentation patterns are diagnostic:
+
+<div class="table-wrap">
+
+| Fragment                | $m/z$      | Origin                                                        |
+| ----------------------- | ---------- | ------------------------------------------------------------- |
+| $\mathrm{M}^{+\bullet}$ | $M_r$      | Molecular ion                                                 |
+| $\mathrm{M} - 15$       | $M_r - 15$ | Loss of $-\mathrm{CH}_3$                                      |
+| $\mathrm{M} - 29$       | $M_r - 29$ | Loss of $-\mathrm{C}_2\mathrm{H}_5$ or $-\mathrm{CHO}$        |
+| $\mathrm{M} - 43$       | $M_r - 43$ | Loss of $-\mathrm{C}_3\mathrm{H}_7$ or $-\mathrm{COCH}_3$     |
+| 43                      | 43         | $-\mathrm{C}_3\mathrm{H}_7^+$ or $\mathrm{CH}_3\mathrm{CO}^+$ |
+| 77                      | 77         | $\mathrm{C}_6\mathrm{H}_5^+$ (phenyl)                         |
+| 91                      | 91         | $\mathrm{C}_7\mathrm{H}_7^+$ (benzyl/tropylium)               |
+
+</div>
+
+The McLafferty rearrangement is a characteristic fragmentation of carbonyl compounds that transfers
+a $\gamma$-hydrogen to the carbonyl oxygen via a six-membered transition state, producing an enol
+radical cation and an alkene.
+
+### NMR Spectroscopy
+
+#### Proton ($^1\mathrm{H}$) NMR
+
+$^1\mathrm{H}$ NMR provides information about the hydrogen environments in a molecule.
+
+**Chemical shift ($\delta$):** The position of a signal, measured in ppm relative to TMS
+(tetramethylsilane, $\delta = 0$). Higher $\delta$ means greater deshielding.
+
+<div class="table-wrap">
+
+| Proton type                        | $\delta$ range (ppm) |
+| ---------------------------------- | -------------------- |
+| $\mathrm{R}-\mathrm{CH}_3$         | 0.7--1.3             |
+| $\mathrm{R}_2-\mathrm{CH}_2$       | 1.2--1.4             |
+| $\mathrm{R}_3-\mathrm{CH}$         | 1.4--1.7             |
+| $\mathrm{C}=\mathrm{C}-\mathrm{H}$ | 4.5--6.5             |
+| $\mathrm{Ar}-\mathrm{H}$           | 6.5--8.5             |
+| $\mathrm{R}-\mathrm{CHO}$          | 9.0--10.0            |
+| $\mathrm{R}-\mathrm{COOH}$         | 10.0--13.0           |
+
+</div>
+
+**Integration:** The area under each peak is proportional to the number of equivalent protons.
+
+**Splitting (spin-spin coupling):** Neighbouring non-equivalent protons split signals into $n+1$
+peaks, where $n$ is the number of neighbouring protons.
+
+<div class="table-wrap">
+
+| Neighbours ($n$) | Splitting pattern |
+| ---------------- | ----------------- |
+| 0                | Singlet           |
+| 1                | Doublet           |
+| 2                | Triplet           |
+| 3                | Quartet           |
+| 4                | Quintet           |
+
+</div>
+
+The coupling constant $J$ (in Hz) is the spacing between peaks in a multiplet. Equivalent protons do
+not couple to each other.
+
+#### Carbon-13 ($^{13}\mathrm{C}$) NMR
+
+$^{13}\mathrm{C}$ NMR detects carbon environments. Key differences from $^1\mathrm{H}$ NMR:
+
+- Natural abundance of $^{13}\mathrm{C}$ is only 1.1%, so signals are much weaker.
+- Proton decoupling is used, meaning each carbon environment gives a single peak (no splitting).
+- Chemical shift range is wider ($0\mathrm{--}220\,\mathrm{ppm}$).
+- $\mathrm{C}=0$ carbons appear at $160\mathrm{--}220\,\mathrm{ppm}$.
+
+### Chromatography
+
+#### Thin-Layer Chromatography (TLC)
+
+A thin layer of stationary phase (silica gel, $\mathrm{SiO}_2$) on a glass or aluminium plate. The
+sample is spotted near the base, and the plate is placed in a solvent (mobile phase). Compounds
+separate based on their relative affinity for the stationary vs mobile phase.
+
+**$R_f$ value:** The ratio of the distance travelled by the compound to the distance travelled by
+the solvent front.
+
+$$
+R_f = \frac{\mathrm{distance travelled by spot}}{\mathrm{distance travelled by solvent front}}
+$$
+
+$R_f$ values range from 0 to 1. A compound with higher affinity for the mobile phase (more
+non-polar) travels further and has a higher $R_f$ value.
+
+**Visualisation:** UV light (for UV-active compounds), iodine vapour, or ninhydrin (for amino
+acids).
+
+#### Gas Chromatography (GC)
+
+The mobile phase is an inert carrier gas (e.g. $\mathrm{He}$, $\mathrm{N}_2$). The stationary phase
+is a high-boiling liquid coated on the inside of a capillary column. Separation depends on
+volatility and interaction with the stationary phase.
+
+The **retention time** is the time from injection to detection. It is characteristic of a compound
+under fixed conditions.
+
+GC is coupled with mass spectrometry (GC-MS) for identification.
+
+#### High-Performance Liquid Chromatography (HPLC)
+
+The mobile phase is a liquid under high pressure. Separation is based on polarity, size, or affinity
+for the stationary phase. Useful for non-volatile or thermally unstable compounds.
+
+## Common Pitfalls
+
+1. **Drawing curly arrows in the wrong direction.** Curly arrows show the movement of electron
+   pairs. They must start from a lone pair, bond, or negative charge, and point towards an atom or
+   bond.
+
+2. **Confusing SN1 and SN2 conditions.** Primary halogenoalkanes favour SN2; tertiary favour SN1.
+   Strong, bulky bases and high temperature favour elimination over substitution.
+
+3. **Oxidation of tertiary alcohols.** Tertiary alcohols cannot be oxidised by
+   $\mathrm{K}_2\mathrm{Cr}_2\mathrm{O}_7$ because there is no hydrogen on the carbon bearing the OH
+   group.
+
+4. **Drawing the wrong benzene structure.** Do not draw alternating single and double bonds (Kekule
+   structure). Draw a hexagon with a circle inside to represent the delocalised $\pi$ system.
+
+5. **Misreading NMR spectra.** The number of signals = number of proton environments (not number of
+   protons). The integration gives relative numbers, not absolute numbers. Splitting requires
+   neighbouring protons on adjacent carbons.
+
+## Multistep Organic Synthesis
+
+Multistep synthesis problems require you to construct a sequence of reactions to convert a starting
+material into a target molecule. These problems test your knowledge of functional group
+interconversions, reaction conditions, and the ability to plan a logical synthetic route.
+
+### Retrosynthetic Analysis
+
+Retrosynthetic analysis works backwards from the target molecule. For each step, ask: "What could I
+react to make this?" This identifies the immediate precursor, and the process is repeated until you
+reach the starting material.
+
+**Key interconversions:**
+
+<div class="table-wrap">
+
+| Target          | From                      | Reagents/conditions                                                      |
+| --------------- | ------------------------- | ------------------------------------------------------------------------ |
+| Alkene          | Alcohol                   | Dehydration: conc. $\mathrm{H}_2\mathrm{SO}_4$, $170^\circ\mathrm{C}$    |
+| Alkene          | Halogenoalkane            | Elimination: $\mathrm{KOH}$ in ethanol, heat                             |
+| Alcohol         | Alkene                    | Hydration: $\mathrm{H}_3\mathrm{PO}_4$, $300^\circ\mathrm{C}$ (indirect) |
+| Alcohol         | Halogenoalkane            | SN2: aqueous $\mathrm{NaOH}$                                             |
+| Halogenoalkane  | Alcohol                   | $\mathrm{PBr}_3$ / $\mathrm{SOCl}_2$ / conc. $\mathrm{HBr}$              |
+| Aldehyde        | Primary alcohol           | Distillation with acidified $\mathrm{K}_2\mathrm{Cr}_2\mathrm{O}_7$      |
+| Carboxylic acid | Primary alcohol           | Reflux with acidified $\mathrm{K}_2\mathrm{Cr}_2\mathrm{O}_7$            |
+| Ketone          | Secondary alcohol         | Reflux with acidified $\mathrm{K}_2\mathrm{Cr}_2\mathrm{O}_7$            |
+| Primary amine   | Halogenoalkane            | Excess $\mathrm{NH}_3$                                                   |
+| Primary amine   | Nitrile                   | $\mathrm{LiAlH}_4$                                                       |
+| Nitrile         | Halogenoalkane            | $\mathrm{KCN}$ (adds one carbon)                                         |
+| Ester           | Carboxylic acid + alcohol | Conc. $\mathrm{H}_2\mathrm{SO}_4$ Heat                                    |
+| Amide           | Acyl chloride + ammonia   | Room temperature                                                         |
+| Phenylamine     | Nitrobenzene              | $\mathrm{Sn/HCl}$ then $\mathrm{NaOH}$                                   |
+| Nitrobenzene    | Benzene                   | $\mathrm{HNO}_3 / \mathrm{H}_2\mathrm{SO}_4$50--60$^\circ\mathrm{C}$     |
+
+</div>
+
+### Worked Example: Synthesis of Propanoic Acid from Propene
+
+**Target:** $\mathrm{CH}_3\mathrm{CH}_2\mathrm{COOH}$ from $\mathrm{CH}_3\mathrm{CH}=\mathrm{CH}_2$
+
+**Route 1 (via halogenoalkane):**
+
+Step 1:
+$\mathrm{CH}_3\mathrm{CH}=\mathrm{CH}_2 + \mathrm{HBr} \xrightarrow{\text{peroxides}} \mathrm{BrCH}_2\mathrm{CH}_2\mathrm{CH}_3$
+(anti-Markovnikov addition)
+
+Step 2:
+$\mathrm{BrCH}_2\mathrm{CH}_2\mathrm{CH}_3 + \mathrm{NaOH}(aq) \to \mathrm{HOCH}_2\mathrm{CH}_2\mathrm{CH}_3$
+(nucleophilic substitution)
+
+Step 3:
+$\mathrm{HOCH}_2\mathrm{CH}_2\mathrm{CH}_3 \xrightarrow{[\mathrm{O}],\,\mathrm{reflux}} \mathrm{CH}_3\mathrm{CH}_2\mathrm{COOH}$
+(oxidation)
+
+**Route 2 (via nitrile, chain extension):**
+
+Step 1:
+$\mathrm{CH}_3\mathrm{CH}=\mathrm{CH}_2 + \mathrm{HBr} \xrightarrow{\text{peroxides}} \mathrm{BrCH}_2\mathrm{CH}_2\mathrm{CH}_3$
+
+Step 2:
+$\mathrm{BrCH}_2\mathrm{CH}_2\mathrm{CH}_3 + \mathrm{KCN} \to \mathrm{CH}_3\mathrm{CH}_2\mathrm{CH}_2\mathrm{CN}$
+(nucleophilic substitution, adds one C)
+
+Step 3:
+$\mathrm{CH}_3\mathrm{CH}_2\mathrm{CH}_2\mathrm{CN} + 2\mathrm{H}_2\mathrm{O} \xrightarrow{\mathrm{H}^+,\,\mathrm{reflux}} \mathrm{CH}_3\mathrm{CH}_2\mathrm{CH}_2\mathrm{COOH} + \mathrm{NH}_4^+$
+(acid hydrolysis of nitrile)
+
+Note: Route 2 produces butanoic acid (4 carbons), not propanoic acid. For propanoic acid, use:
+
+$\mathrm{CH}_3\mathrm{CH}=\mathrm{CH}_2 \xrightarrow{\mathrm{HBr}} \mathrm{CH}_3\mathrm{CHBrCH}_3 \xrightarrow{\mathrm{KCN}} \mathrm{CH}_3\mathrm{CH}(\mathrm{CN})\mathrm{CH}_3 \xrightarrow{\mathrm{H}_3\mathrm{O}^+} \mathrm{CH}_3\mathrm{CH}(\mathrm{COOH})\mathrm{CH}_3$
+(2-methylpropanoic acid)
+
+This illustrates the importance of planning the carbon skeleton before choosing the route.
+
+### Worked Example: Synthesis of Methyl 2-hydroxybenzoate (Methyl Salicylate) from Benzene
+
+**Target:** $\mathrm{C}_6\mathrm{H}_4(\mathrm{OH})\mathrm{COOCH}_3$ from $\mathrm{C}_6\mathrm{H}_6$
+
+Step 1: Friedel-Crafts alkylation or acylation to introduce a side chain. Since we need a carboxylic
+acid at the ortho position to an OH group, the order matters.
+
+Better route: Start with phenol.
+
+Step 1:
+$\mathrm{C}_6\mathrm{H}_6 + \mathrm{Cl}_2 \xrightarrow{\mathrm{AlCl}_3} \mathrm{C}_6\mathrm{H}_5\mathrm{Cl}$
+(chlorination)
+
+Step 2:
+$\mathrm{C}_6\mathrm{H}_5\mathrm{Cl} + \mathrm{NaOH} \xrightarrow{\text{high } P,\,T} \mathrm{C}_6\mathrm{H}_5\mathrm{OH} + \mathrm{NaCl}$
+(industrial phenol synthesis)
+
+Step 3: Kolbe-Schmitt reaction:
+$\mathrm{C}_6\mathrm{H}_5\mathrm{OH} + \mathrm{CO}_2 \xrightarrow{\mathrm{NaOH},\,125^\circ\mathrm{C}} \mathrm{C}_6\mathrm{H}_4(\mathrm{OH})\mathrm{COONa} \xrightarrow{\mathrm{H}^+} \mathrm{C}_6\mathrm{H}_4(\mathrm{OH})\mathrm{COOH}$
+(2-hydroxybenzoic acid, salicylic acid)
+
+Step 4:
+$\mathrm{C}_6\mathrm{H}_4(\mathrm{OH})\mathrm{COOH} + \mathrm{CH}_3\mathrm{OH} \xrightarrow{\mathrm{H}_2\mathrm{SO}_4} \mathrm{C}_6\mathrm{H}_4(\mathrm{OH})\mathrm{COOCH}_3 + \mathrm{H}_2\mathrm{O}$
+(esterification)
+
+### Principles of Route Selection
+
+1. **Minimise the number of steps.** Each step has an associated yield; a 10-step synthesis with 90%
+   yield per step has an overall yield of only 35%.
+
+2. **Consider functional group compatibility.** Ensure that reagents used in one step do not destroy
+   functional groups needed in later steps. Use protecting groups when necessary.
+
+3. **Consider regiochemistry.** Markovnikov's rule, ortho/para directing groups, and Zaitsev's rule
+   all affect product distribution.
+
+4. **Consider stereochemistry.** SN2 gives inversion; addition to alkenes can give stereospecific
+   outcomes.
+
+5. **Choose the highest-yielding step as the last step.** Purification is easier for the final
+   product than for intermediates.
+
+### Common Reagents Summary
+
+<div class="table-wrap">
+
+| Reagent                                                  | Primary function                                                            |
+| -------------------------------------------------------- | --------------------------------------------------------------------------- |
+| $\mathrm{NaBH}_4$                                        | Reduces C=O (aldehydes, ketones) to alcohols                                |
+| $\mathrm{LiAlH}_4$                                       | Reduces C=O (including carboxylic acids, esters, amides) to alcohols/amines |
+| Acidified $\mathrm{K}_2\mathrm{Cr}_2\mathrm{O}_7$        | Oxidises alcohols (primary to acid/aldehyde, secondary to ketone)           |
+| $\mathrm{PBr}_3$ / $\mathrm{SOCl}_2$                     | Converts alcohol to halogenoalkane                                          |
+| Conc. $\mathrm{H}_2\mathrm{SO}_4$, $170^\circ\mathrm{C}$ | Dehydrates alcohol to alkene                                                |
+| $\mathrm{NaOH}(aq)$                                      | SN2 substitution of halogenoalkane to alcohol                               |
+| $\mathrm{KCN}$                                           | SN2 substitution, adds CN (one extra carbon)                                |
+| $\mathrm{HNO}_3 / \mathrm{H}_2\mathrm{SO}_4$             | Nitration of arene                                                          |
+| $\mathrm{AlCl}_3$ + $\mathrm{RCOCl}$                     | Friedel-Crafts acylation                                                    |
+| $\mathrm{NaNO}_2 / \mathrm{HCl}$0--5$^\circ\mathrm{C}$   | Diazotisation of primary aromatic amine                                     |
+| $\mathrm{Sn} / \mathrm{HCl}$                             | Reduces nitro group to amine                                                |
+
+</div>
+
+## Required Practical Techniques in Organic Chemistry
+
+### Purification Techniques
+
+**Recrystallisation:** Used to purify solid organic compounds. The compound is dissolved in the
+minimum amount of hot solvent, filtered hot to remove insoluble impurities, then cooled slowly to
+crystallise. The crystals are collected by vacuum filtration and washed with cold solvent.
+
+**Choice of solvent for recrystallisation:**
+
+- The compound should be very soluble in the hot solvent but sparingly soluble in the cold solvent.
+- Impurities should either be very soluble (stay in solution) or insoluble (removed by hot
+  filtration).
+- Water, ethanol, ethyl ethanoate, and hexane are common recrystallisation solvents. Mixed solvent
+  systems (e.g. Water-ethanol) are often used.
+
+**Simple distillation:** Separates a liquid from non-volatile impurities or two liquids with boiling
+points differing by $>25^\circ\mathrm{C}$. The liquid with the lower boiling point vaporises first,
+condenses, and is collected.
+
+**Fractional distillation:** Separates liquids with closer boiling points ($<25^\circ\mathrm{C}$
+difference) using a fractionating column. The column provides multiple vapour-condensation cycles
+(theoretical plates), improving separation efficiency.
+
+**Steam distillation:** Used for compounds that are immiscible with water and decompose at their
+normal boiling point. The mixture is heated with steam; the organic compound co-distils at a
+temperature below $100^\circ\mathrm{C}$.
+
+**Melting point determination:** A pure compound has a sharp melting point. Impurities broaden the
+melting range and depress the melting point. Melting point is measured using a Thiele tube or an
+electric melting point apparatus.
+
+### Test-Tube Reactions for Functional Group Identification
+
+<div class="table-wrap">
+
+| Test                                              | Reagent                            | Observation                           | Functional group         |
+| ------------------------------------------------- | ---------------------------------- | ------------------------------------- | ------------------------ |
+| Bromine water                                     | $\mathrm{Br}_2(aq)$                | Decolourises                          | C=C                      |
+| Acidified $\mathrm{K}_2\mathrm{Cr}_2\mathrm{O}_7$ | Orange to green                    | Aldehyde or primary/secondary alcohol |
+| Tollens' reagent                                  | $[\mathrm{Ag}(\mathrm{NH}_3)_2]^+$ | Silver mirror                         | Aldehyde                 |
+| Fehling's solution                                | $\mathrm{Cu}^{2+}$ (alkaline)      | Brick-red ppt                         | Aldehyde                 |
+| 2,4-DNPH                                          | Brady's reagent                    | Orange-yellow ppt                     | Aldehyde or ketone       |
+| $\mathrm{NaHCO}_3$                                | Sodium hydrogencarbonate           | Effervescence ($\mathrm{CO}_2$)       | Carboxylic acid          |
+| $\mathrm{PCL}_5$                                  | Phosphorus pentachloride           | White fumes ($\mathrm{HCl}$)          | Alcohol ($-\mathrm{OH}$) |
+| $\mathrm{Na}$ metal                               | Sodium                             | $\mathrm{H}_2$ bubbles                | Alcohol, carboxylic acid |
+| $\mathrm{Br}_2$ in $\mathrm{CCl}_4$               | Bromine in organic solvent         | Decolourises (under UV)               | Alkane (radical sub.)    |
+
+</div>
+
+### Systematic Identification of an Unknown Organic Compound
+
+The recommended approach:
+
+1. **Physical state and appearance:** Record colour, odour, state (solid/liquid).
+2. **Elemental analysis:** Test for N (sodium fusion), halogens (AgNO$_3$ after fusion), S (lead
+   acetate).
+3. **Melting/boiling point:** Compare with literature values.
+4. **Spectroscopy:** IR, MS, NMR ($^1\mathrm{H}$ and $^{13}\mathrm{C}$).
+5. **Chemical tests:** Use the table above for confirmation.
+6. **Functional group tests:** Tollens', Fehling's, 2,4-DNPH to distinguish aldehydes from ketones.
+
+### Worked Example: Identifying an Unknown Compound
+
+An unknown liquid A has the following properties:
+
+- Boiling point: $118^\circ\mathrm{C}$
+- IR: broad peak at $3200$--$3600\,\mathrm{cm}^{-1}$ Strong peak at $1050\,\mathrm{cm}^{-1}$; no peak
+  above $1700\,\mathrm{cm}^{-1}$
+- $^1\mathrm{H}$ NMR: $\delta$ 1.2 (t, 3H), $\delta$ 3.7 (q, 2H), $\delta$ 2.6 (s, 1H, exchangeable
+  with $\mathrm{D}_2\mathrm{O}$)
+- Mass spectrum: molecular ion at $m/z = 46$
+
+**Analysis:**
+
+- $M_r = 46$: possible formulas include $\mathrm{C}_2\mathrm{H}_6\mathrm{O}$ (ethanol),
+  $\mathrm{NO}_2$ (nitrogen dioxide), $\mathrm{CH}_2\mathrm{O}_2$ (formic acid).
+- IR: broad O--H peak (3200--3600) and C--O peak (1050) confirm an alcohol. No C=O peak rules out
+  carboxylic acids and aldehydes/ketones.
+- NMR: triplet (3H) + quartet (2H) = ethyl group. Singlet (1H, exchangeable) = $-\mathrm{OH}$. The
+  quartet at 3.7 ppm (deshielded by oxygen) confirms $-\mathrm{CH}_2\mathrm{OH}$.
+- The compound is **ethanol** ($\mathrm{CH}_3\mathrm{CH}_2\mathrm{OH}$).
+
+Confirmation: positive test with $\mathrm{PCL}_5$ (white $\mathrm{HCl}$ fumes), positive test with
+sodium metal ($\mathrm{H}_2$ gas evolved), negative Tollens' test (not an aldehyde).
+
+## Practice Problems
+
+<details>
+<summary>Problem 1</summary>
+
+Identify the compound with molecular formula $\mathrm{C}_4\mathrm{H}_8\mathrm{O}_2$ whose
+$^1\mathrm{H}$ NMR spectrum shows: $\delta$ 1.2 (triplet, 3H), $\delta$ 2.3 (quartet, 2H), $\delta$
+3.6 (singlet, 3H), $\delta$ 11.0 (singlet, 1H). Its IR spectrum shows a broad absorption at
+$2500\mathrm{--}3300\,\mathrm{cm}^{-1}$ and a sharp peak at $1710\,\mathrm{cm}^{-1}$.
+
+**Solution:**
+
+The IR absorptions confirm a carboxylic acid ($\mathrm{O-H}$ broad, $\mathrm{C}=0$ at 1710). The
+$^1\mathrm{H}$ NMR signals:
+
+- $\delta$ 1.2 (t, 3H): $-\mathrm{CH}_3$ adjacent to $-\mathrm{CH}_2-$
+- $\delta$ 2.3 (q, 2H): $-\mathrm{CH}_2\mathrm{COOH}$ (quartet implies adjacent to $\mathrm{CH}_3$)
+- $\delta$ 3.6 (s, 3H): $-\mathrm{OCH}_3$ (singlet = no adjacent protons)
+- $\delta$ 11.0 (s, 1H): $-\mathrm{COOH}$ proton
+
+The compound is **methyl propanoate**? No -- the $-\mathrm{COOH}$ proton confirms a carboxylic acid,
+not an ester. The compound is **methoxypropanoic acid**? Let us re-examine.
+
+The quartet-triplet pattern indicates an ethyl group ($\mathrm{CH}_3\mathrm{CH}_2-$). The singlet at
+3.6 (3H) is a $-\mathrm{OCH}_3$. The carboxylic acid proton at 11.0 confirms $-\mathrm{COOH}$.
+
+The compound is **2-methoxypropanoic acid**? Actually, with
+$-\mathrm{CH}_3$$-\mathrm{CH}_2-$$-\mathrm{OCH}_3$ And $-\mathrm{COOH}$: that is
+$\mathrm{C}_4\mathrm{H}_8\mathrm{O}_3$... The molecular formula is
+$\mathrm{C}_4\mathrm{H}_8\mathrm{O}_2$ So the compound is **propanoic acid**
+($\mathrm{CH}_3\mathrm{CH}_2\mathrm{COOH}$) with the singlet at 3.6 being an impurity or misread.
+Re-examining: for propanoic acid, we expect a triplet
+($\mathrm{CH}_3$3H), quartet ($\mathrm{CH}\_2$2H), and a broad singlet ($\mathrm{COOH}$1H). The singlet at 3.6 (3H) is inconsistent with $\mathrm{C}_4\mathrm{H}_8\mathrm{O}_2$
+as propanoic acid has only 7 hydrogens. The compound is **methyl propanoate**
+($\mathrm{CH}_3\mathrm{CH}_2\mathrm{COOCH}_3$) -- but then there is no carboxylic acid proton. This
+problem requires the student to identify the ester but note the discrepancy.
+
+</details>
+
+<details>
+<summary>Problem 2</summary>
+
+Write the mechanism for the nucleophilic substitution of 1-bromobutane with aqueous sodium
+hydroxide. State the mechanism type and explain the stereochemical outcome if the starting material
+is chiral.
+
+**Solution:**
+
+The mechanism is **SN2** (primary halogenoalkane, strong nucleophile).
+
+The $\mathrm{OH}^-$ nucleophile attacks the carbon bearing the bromine from the opposite side to the
+C--Br bond (backside attack). A pentacoordinate transition state forms simultaneously with the
+departure of $\mathrm{Br}^-$.
+
+If the carbon is chiral, the product has **inverted configuration** (Walden inversion). The
+stereochemistry at the carbon centre is inverted relative to the starting material. An
+enantiomerically pure reactant yields a single enantiomer of product with opposite configuration.
+
+</details>
+
+<details>
+<summary>Problem 3</summary>
+
+Starting from benzene, propose a synthesis of 4-nitrobenzoic acid. Explain the order of steps and
+justify your choice of reagents.
+
+**Solution:**
+
+**Step 1:** Friedel-Crafts alkylation to install a methyl group:
+
+$$
+\mathrm{C}_6\mathrm{H}_6 \xrightarrow{\mathrm{CH}_3\mathrm{Cl},\,\mathrm{AlCl}_3} \mathrm{C}_6\mathrm{H}_5\mathrm{CH}_3
+$$
+
+**Step 2:** Nitration (methyl is ortho/para directing, so a mixture of ortho and para is produced;
+para is the major product for steric reasons):
+
+$$
+\mathrm{C}_6\mathrm{H}_5\mathrm{CH}_3 \xrightarrow{\mathrm{HNO}_3/\mathrm{H}_2\mathrm{SO}_4} 4\text{-nitrotoluene (major)} + 2\text{-nitrotoluene (minor)}
+$$
+
+**Step 3:** Oxidation of the methyl group to carboxylic acid:
+
+$$
+4\text{-}\mathrm{C}_6\mathrm{H}_4(\mathrm{CH}_3)(\mathrm{NO}_2) \xrightarrow{\mathrm{KMnO}_4,\,\Delta} 4\text{-}\mathrm{C}_6\mathrm{H}_4(\mathrm{COOH})(\mathrm{NO}_2)
+$$
+
+The nitro group must be installed **before** oxidation because the carboxylic acid group is
+meta-directing and deactivating. If the carboxylic acid were installed first, nitration would give
+3-nitrobenzoic acid, not the desired 4-nitro isomer. The methyl group is the correct directing group
+to achieve para substitution.
+
+</details>
+
+<details>
+<summary>Problem 4</summary>
+
+Distinguish between the following pairs of compounds using chemical tests only (no spectroscopy):
+(a) Propanal and propanone (b) Phenol and cyclohexanol (c) 1-bromobutane and 2-bromobutane
+
+**Solution:**
+
+(a) **Tollens' reagent:** Propanal gives a silver mirror; propanone does not. Alternatively,
+Fehling's solution: propanal gives a brick-red precipitate; propanone does not.
+
+(b) **$\mathrm{NaHCO}_3$:** Neither reacts (both are alcohols/phenols). **$\mathrm{NaOH}$:** Both
+dissolve (both are acidic enough). **$\mathrm{FeCl}_3$:** Phenol gives a violet/purple colouration;
+cyclohexanol does not. This is the standard test for phenols.
+
+(c) **Reactivity with $\mathrm{NaOH}(aq)$:** 2-bromobutane (secondary) reacts faster than
+1-bromobutane (primary) via SN1/SN2. However, the most reliable distinction is **reactivity with
+alcoholic $\mathrm{AgNO}_3$ in ethanol:** 2-bromobutane (more substituted, weaker C--Br bond) gives
+a precipitate faster. Alternatively, classify using the Lucas test after converting to the
+corresponding alcohol.
+
+</details>
+
+---
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Chemistry", "url": "https://alevel.wyattau.com/chemistry"}, {"name": "Organic Chemistry", "url": "https://alevel.wyattau.com/chemistry/organic-chemistry/study-guide"}]
+}
+</script>
+
+:::tip
+questions within the A-Level specification for this topic, each with a full worked solution.
+
+**Unit tests** probe edge cases and common misconceptions. **Integration tests** combine Organic
+Chemistry with other chemistry topics to test synthesis under exam conditions.
+
+## Intuition
+
+**Organic chemistry is like a vast city of carbon-based molecules, each with unique structures and personalities.**
+
+## Summary
+
+This topic covers the essential chemistry of organic chemistry, including key reactions, underlying
+theories, and practical applications.
+
+**Key concepts include:**
+
+- homologous series and functional groups
+- nomenclature (IUPAC)
+- reaction mechanisms (SN1, SN2, electrophilic addition)
+- stereochemistry and chirality
+- spectroscopy (IR, NMR, mass spec)
+
+Mastery of these concepts requires both theoretical understanding and the ability to apply knowledge
+to unfamiliar contexts, particularly in calculation and practical questions.
+
+## Worked Examples
+
+Worked examples demonstrating the application of key concepts are covered in the detailed sub-pages
+linked above.
+:::
+
+## Cross-References
+
+- [Chemistry](/chemistry/)
+- [Atomic Structure](/chemistry/atomic-structure/)
+- [Organic Chemistry](/chemistry/organic-chemistry/)
 
 ## Related in this track
 
@@ -67184,7 +67192,7 @@ Type, stored in **contiguous memory locations**. Each element is accessed by an 
 Formally, an array $A$ of type $T$ with $n$ elements maps indices to memory:
 
 $$
-A: \{0, 1, \ldots, n-1\} \to \mathrm{Memory addresses}
+A: {0, 1, \ldots, n-1} \to \mathrm{Memory addresses}
 $$
 
 Where $A[i]$ is stored at base address $b + i \times s$ And $s$ is the size (in bytes) of one Element
@@ -67275,7 +67283,7 @@ A **two-dimensional array** is an array of arrays, a matrix with $m$ rows and $n
 Formally:
 
 $$
-A: \{0,\ldots,m-1\} \times \{0,\ldots,n-1\} \to \mathrm{Memory}
+A: {0,\ldots,m-1} \times {0,\ldots,n-1} \to \mathrm{Memory}
 $$
 
 ### Memory Layouts
@@ -68022,9 +68030,9 @@ Where $\hat{\delta}$ is the extended transition function (processes entire strin
 
 $M = (Q, \Sigma, \delta, q_0, F)$ where:
 
-- $Q = \{S, A, B\}$ (S = start, A = saw 0, B = saw 01)
-- $\Sigma = \{0, 1\}$
-- $F = \{B\}$
+- $Q = {S, A, B}$ (S = start, A = saw 0, B = saw 01)
+- $\Sigma = {0, 1}$
+- $F = {B}$
 
 <div class="table-wrap">
 
@@ -68057,7 +68065,7 @@ accepting state.
 An ε-NFA additionally allows transitions on the empty string ε (changing state without consuming
 Input).
 
-$\delta: Q \times (\Sigma \cup \{\varepsilon\}) \to \mathcal{P}(Q)$
+$\delta: Q \times (\Sigma \cup {\varepsilon}) \to \mathcal{P}(Q)$
 
 <hr />
 
@@ -68070,10 +68078,10 @@ NFAs accept exactly the same class of languages (the **regular languages**).
 $D = (Q_D, \Sigma, \delta_D, q_0", F_D)$:
 
 1. $Q_D = \mathcal{P}(Q_N)$ (states are subsets of $Q_N$)
-2. $q_0' = \varepsilon\mathrm{-closure}(\{q_0\})$
+2. $q_0' = \varepsilon\mathrm{-closure}({q_0})$
 3. $\delta_D(S, a) = \varepsilon\mathrm{-closure}\left(\bigcup_{q \in S} \delta_N(q, a)\right)$ for
    $S \subseteq Q_N$
-4. $F_D = \{S \subseteq Q_N \mid S \cap F_N \neq \emptyset\}$
+4. $F_D = {S \subseteq Q_N \mid S \cap F_N \neq \emptyset}$
 
 The DFA tracks the set of all states the NFA could be in. Since $Q_N$ is finite, $Q_D$ is finite (at
 most $2^{|Q_N|}$ states). The DFA accepts exactly the same strings as the NFA. $\square$
@@ -68130,7 +68138,7 @@ Expression.
 
 ### Limitations of Regular Languages
 
-**Theorem.** The language $L = \{a^n b^n \mid n \geq 0\}$ is **not** regular.
+**Theorem.** The language $L = {a^n b^n \mid n \geq 0}$ is **not** regular.
 
 **Proof (Pumping Lemma).** The Pumping Lemma for regular languages states: if $L$ is regular, then
 There exists a pumping length $p$ such that any string $s \in L$ with $|s| \geq p$ can be split into
@@ -68156,7 +68164,7 @@ $M = (Q, \Sigma, \Gamma, \delta, q_0, q_{accept}, q_{reject})$ where:
 - $Q$ is a finite set of states
 - $\Sigma$ is the input alphabet (does not include the blank symbol)
 - $\Gamma$ is the tape alphabet ($\Sigma \subseteq \Gamma$ Includes blank symbol $\sqcup$)
-- $\delta: Q \times \Gamma \to Q \times \Gamma \times \{L, R\}$ is the transition function
+- $\delta: Q \times \Gamma \to Q \times \Gamma \times {L, R}$ is the transition function
 - $q_0$ is the start state
 - $q_{accept}$ is the accept state
 - $q_{reject}$ is the reject state ($q_{reject} \neq q_{accept}$)
@@ -68168,7 +68176,7 @@ $M = (Q, \Sigma, \Gamma, \delta, q_0, q_{accept}, q_{reject})$ where:
 3. At each step: read the current symbol, consult $\delta$ Write a symbol, move head left or right
 4. Accept if $q_{accept}$ is reached; reject if $q_{reject}$ is reached; may loop forever
 
-### Example: TM that accepts $L = \{a^n b^n \mid n \geq 0\}$
+### Example: TM that accepts $L = {a^n b^n \mid n \geq 0}$
 
 **Algorithm:**
 
@@ -68342,10 +68350,10 @@ The formal definition and draw the transition table.
 
 $M = (Q, \Sigma, \delta, q_0, F)$ where:
 
-- $Q = \{q_0, q_1\}$ ($q_0$ = even 0s seen, $q_1$ = odd 0s seen)
-- $\Sigma = \{0, 1\}$
+- $Q = {q_0, q_1}$ ($q_0$ = even 0s seen, $q_1$ = odd 0s seen)
+- $\Sigma = {0, 1}$
 - $q_0$ is start state
-- $F = \{q_0\}$ (accept when even number of 0s)
+- $F = {q_0}$ (accept when even number of 0s)
 
 <div class="table-wrap">
 
@@ -68363,7 +68371,7 @@ $q_0 \to q_0 \to q_1 \to q_1$. Reject (1 zero, odd). ✓
 
 **Problem 2.** Convert the following NFA to a DFA using the subset construction.
 
-NFA: States $\{0, 1, 2\}$ Alphabet $\{a, b\}$ Start state 0, accepting state 2.
+NFA: States ${0, 1, 2}$ Alphabet ${a, b}$ Start state 0, accepting state 2.
 
 <div class="table-wrap">
 
@@ -68383,21 +68391,21 @@ NFA: States $\{0, 1, 2\}$ Alphabet $\{a, b\}$ Start state 0, accepting state 2.
 
 DFA states (subsets of {0, 1, 2}):
 
-Start: $\{0\}$
+Start: ${0}$
 
-From $\{0\}$: a → {0, 1}, b → {0} From $\{0, 1\}$: a → δ(0,a) ∪ δ(1,a) = {0,1} ∪ ∅ = {0,1}; b →
-δ(0,b) ∪ δ(1,b) = {0} ∪ {2} = {0,2} From $\{0, 2\}$: a → δ(0,a) ∪ δ(2,a) = {0,1} ∪ ∅ = {0,1}; b →
+From ${0}$: a → {0, 1}, b → {0} From ${0, 1}$: a → δ(0,a) ∪ δ(1,a) = {0,1} ∪ ∅ = {0,1}; b →
+δ(0,b) ∪ δ(1,b) = {0} ∪ {2} = {0,2} From ${0, 2}$: a → δ(0,a) ∪ δ(2,a) = {0,1} ∪ ∅ = {0,1}; b →
 δ(0,b) ∪ δ(2,b) = {0} ∪ ∅ = {0} From ∅: a → ∅, b → ∅
 
-Accepting states: any subset containing 2 → $\{0, 2\}$.
+Accepting states: any subset containing 2 → ${0, 2}$.
 
 <div class="table-wrap">
 
 | DFA State   | a           | b           | Accept? |
 | ----------- | ----------- | ----------- | ------- |
-| → $\{0\}$   | $\{0,1\}$   | $\{0\}$     | No      |
-| $\{0,1\}$   | $\{0,1\}$   | $\{0,2\}$   | No      |
-| $\{0,2\}$   | $\{0,1\}$   | $\{0\}$     | Yes     |
+| → ${0}$   | ${0,1}$   | ${0}$     | No      |
+| ${0,1}$   | ${0,1}$   | ${0,2}$   | No      |
+| ${0,2}$   | ${0,1}$   | ${0}$     | Yes     |
 | $\emptyset$ | $\emptyset$ | $\emptyset$ | No      |
 
 </div>
@@ -68431,7 +68439,7 @@ Verification:
 
 </details>
 
-**Problem 4.** Use the Pumping Lemma to prove that $L = \{ww \mid w \in \{0,1\}^*\}$ is not regular.
+**Problem 4.** Use the Pumping Lemma to prove that $L = {ww \mid w \in {0,1}^*}$ is not regular.
 
 <details>
 <summary>Answer</summary>
@@ -68448,7 +68456,7 @@ Pump with $i = 0$: $xz = 0^{p-k}10^p1$.
 
 Is this in $L$? It would need to be $ww$ for some $w$. The length is $2p - k + 2$ Which is odd when
 $k$ is odd, so it cannot be $ww$ (which always has even length). But even when $k$ is even, the
-First half is $0^{(p-k/2)+1}$... Actually, for $xz = 0^{p-k}10^p1$ to be in $L = \{ww\}$ We need The
+First half is $0^{(p-k/2)+1}$... Actually, for $xz = 0^{p-k}10^p1$ to be in $L = {ww}$ We need The
 first half to equal the second half. The total length is $2p + 2 - k$. The first half is the First
 $p + 1 - k/2$ characters: $0^{p-k}1$. The second half is: $0^{k/2}0^p1 = 0^{p+k/2}1$. For These to
 be equal, $p-k = p+k/2$ Giving $k = -k/2$ So $k = 0$. But $k \geq 1$. Contradiction. ✓
@@ -68666,7 +68674,7 @@ URL: https://alevel.wyattau.com/computer-science/fundamentals/03-boolean-algebra
 
 ## 1. Fundamental Definitions
 
-We define the Boolean algebra over $\mathbb{B} = \{0, 1\}$ with operations:
+We define the Boolean algebra over $\mathbb{B} = {0, 1}$ with operations:
 
 ### Basic Gates
 
@@ -72514,7 +72522,7 @@ algorithm from A to all vertices. (c) State the shortest path from A to E and it
 
 (b) **Dijkstra's algorithm from A:**
 
-Initial: dist $= [0, \infty, \infty, \infty, \infty]$ Visited $= \{\}$ Prev $= [-, -, -, -, -]$.
+Initial: dist $= [0, \infty, \infty, \infty, \infty]$ Visited $= {}$ Prev $= [-, -, -, -, -]$.
 
 Visit A (dist $= 0$): update B $= 4$ C $= 2$. Dist $= [0, 4, 2, \infty, \infty]$.
 
@@ -73957,7 +73965,7 @@ number).
 ### UT-2: Regular Expressions
 
 **Question:** Write regular expressions for: (a) all binary strings that start with `01`(b) all
-binary strings of length exactly 3 that contain at least one `1`(c) all strings over $\{a, b\}$ that
+binary strings of length exactly 3 that contain at least one `1`(c) all strings over ${a, b}$ that
 do NOT contain the substring `aba`. For (c), explain why this cannot be done with a standard regular
 expression without negation.
 
@@ -73984,7 +73992,7 @@ Compact approach: `(0|1)(0|1)(1|(0(0|1)1))` -- this is getting complex. Simpler:
 
 Even simpler: `1(0|1)(0|1) | 0 1(0|1) | 00 1` $= 1(0\|1)^2 \| 01(0\|1) \| 001$.
 
-(c) Strings over $\{a, b\}$ not containing `aba`:
+(c) Strings over ${a, b}$ not containing `aba`:
 
 This requires specifying all allowed strings, which is possible but complex. The complement (strings
 containing `aba`) has the regular expression: `(a|b)*aba(a|b)*`.
@@ -74223,7 +74231,7 @@ termination depends on deep mathematical properties like the Collatz conjecture)
 
 **Question:** (a) Design a deterministic finite automaton (DFA) that accepts all binary strings
 ending in `101`. (b) Design a pushdown automaton (PDA) that accepts the language
-$\{a^n b^n : n \geq 0\}$. (c) Explain why the language in (b) cannot be accepted by a DFA. (d) State
+${a^n b^n : n \geq 0}$. (c) Explain why the language in (b) cannot be accepted by a DFA. (d) State
 which complexity class (P, NP) the following belong to: sorting, graph colouring (decision),
 primality testing.
 
@@ -74253,7 +74261,7 @@ $\xrightarrow{1}$ S3\* (accept).
 Trace with `1010`: S0 $\xrightarrow{1}$ S1 $\xrightarrow{0}$ S2 $\xrightarrow{1}$ S3\*
 $\xrightarrow{0}$ S2 (reject).
 
-(b) **PDA for $\{a^n b^n\}$:**
+(b) **PDA for ${a^n b^n}$:**
 
 States: q0 (start), q1 (reading b's, popping), q_accept.
 
@@ -74266,7 +74274,7 @@ States: q0 (start), q1 (reading b's, popping), q_accept.
 - Read 'a' in q1: reject (a after b).
 
 (c) **Why no DFA can accept $a^n b^n$:** A DFA has a finite number of states. For the language
-$\{a^n b^n\}$ The DFA would need to "remember" exactly how many $a$'s were read to verify the same
+${a^n b^n}$ The DFA would need to "remember" exactly how many $a$'s were read to verify the same
 number of $b$'s follow. For arbitrary $n$ This requires unbounded memory (counting arbitrarily high).
 A DFA's finite state set cannot store an arbitrarily large count. This is proven by the pumping
 lemma for regular languages: a sufficiently long string in the language can be "pumped" (a substring
@@ -75018,7 +75026,7 @@ State.
 
 </details>
 
-**Q42.** Is the language $L = \{a^n b^n \mid n \geq 0\}$ regular? Justify.
+**Q42.** Is the language $L = {a^n b^n \mid n \geq 0}$ regular? Justify.
 
 <details>
 <summary>Answer</summary>
@@ -84212,7 +84220,7 @@ The message was altered, $H(M)$ would differ, and verification would fail.
 
 ### Definition
 
-A **cryptographic hash function** $H: \{0,1\}^* \to \{0,1\}^n$ maps arbitrary-length input to a
+A **cryptographic hash function** $H: {0,1}^* \to {0,1}^n$ maps arbitrary-length input to a
 fixed-length output (hash/digest).
 
 ### Properties
@@ -88775,10 +88783,10 @@ is not in BCNF.
 - $R_1(C, B)$ with FD: $C \to B$. Key: $C$. BCNF: ✓ ($C$ is a superkey of $R_1$).
 - $R_2(A, C)$ with FD: $AC \to C$ (trivial). Key: $AC$. BCNF: ✓ ($AC$ is a superkey of $R_2$).
 
-**Step 4: Verify lossless join.** $R_1 \cap R_2 = \\{C\\}$ And $C \to B$ holds in $R_1$ So the Join is
+**Step 4: Verify lossless join.** $R_1 \cap R_2 = {C}$ And $C \to B$ holds in $R_1$ So the Join is
 lossless (by the chase test / BCNF decomposition theorem). ✓
 
-**Step 5: Dependency preservation.** The original FDs are $\\{AB \to C,\; C \to B\\}$.
+**Step 5: Dependency preservation.** The original FDs are ${AB \to C,\; C \to B}$.
 
 - $C \to B$ is preserved in $R_1(C, B)$. ✓
 - $AB \to C$: to check this, we need to compute $C$ from $A$ and $B$. In $R_2(A, C)$ Given $A$ we
@@ -89291,33 +89299,33 @@ E). Try computing the closure of potential keys starting with individual attribu
 
 **Step 1: Compute closures of single attributes.**
 
-$A^+ = \{A\}$, A does not appear on the left side of any FD. Not a key. $B^+ = \{B\} \to \{B, E\}$
+$A^+ = {A}$, A does not appear on the left side of any FD. Not a key. $B^+ = {B} \to {B, E}$
 (B → E) $\to$ cannot go further (E alone doesn't determine anything). Not a key.
-$C^+ = \{C\} \to \{C, D\}$ (C → D) $\to \{C, D, E, A\}$ (DE → A) $\to$ cannot determine B. Not a
-Key. $D^+ = \{D\}$, D alone doesn't determine anything. Not a key. $E^+ = \{E\}$, E alone doesn't
+$C^+ = {C} \to {C, D}$ (C → D) $\to {C, D, E, A}$ (DE → A) $\to$ cannot determine B. Not a
+Key. $D^+ = {D}$, D alone doesn't determine anything. Not a key. $E^+ = {E}$, E alone doesn't
 Determine anything. Not a key.
 
 No single attribute is a candidate key.
 
 **Step 2: Compute closures of pairs.**
 
-$AB^+ = \{A, B\} \to \{A, B, C\}$ (AB → C) $\to \{A, B, C, D\}$ (C → D) $\to \{A, B, C, D, E\}$ (B →
+$AB^+ = {A, B} \to {A, B, C}$ (AB → C) $\to {A, B, C, D}$ (C → D) $\to {A, B, C, D, E}$ (B →
 E, or DE → A). **All attributes! AB is a candidate key.**
 
-$BC^+ = \{B, C\} \to \{B, C, D, E\}$ (C → D, B → E) $\to \{B, C, D, E, A\}$ (DE → A). **All
+$BC^+ = {B, C} \to {B, C, D, E}$ (C → D, B → E) $\to {B, C, D, E, A}$ (DE → A). **All
 Attributes! BC is a candidate key.**
 
-$BE^+ = \{B, E\} \to$ already have E, no new FD applies. $\{B, E\}$. Not a key.
-$BD^+ = \{B, D\} \to \{B, D, E\}$ (B → E) $\to \{A, B, D, E\}$ (DE → A) $\to \{A, B, C, D, E\}$ (AB
+$BE^+ = {B, E} \to$ already have E, no new FD applies. ${B, E}$. Not a key.
+$BD^+ = {B, D} \to {B, D, E}$ (B → E) $\to {A, B, D, E}$ (DE → A) $\to {A, B, C, D, E}$ (AB
 → C). **All attributes! BD is a candidate key.**
 
 **Step 3: Check minimality.**
 
-- AB: Can we remove A? $B^+ = \{B, E\} \neq$ all. Can we remove B? $A^+ = \{A\} \neq$ all. Both
+- AB: Can we remove A? $B^+ = {B, E} \neq$ all. Can we remove B? $A^+ = {A} \neq$ all. Both
   needed. ✓
-- BC: Can we remove B? $C^+ = \{C, D, E, A\} \neq$ all (missing B). Can we remove C?
-  $B^+ = \{B, E\} \neq$ all. Both needed. ✓
-- BD: Can we remove B? $D^+ = \{D\} \neq$ all. Can we remove D? $B^+ = \{B, E\} \neq$ all. Both
+- BC: Can we remove B? $C^+ = {C, D, E, A} \neq$ all (missing B). Can we remove C?
+  $B^+ = {B, E} \neq$ all. Both needed. ✓
+- BD: Can we remove B? $D^+ = {D} \neq$ all. Can we remove D? $B^+ = {B, E} \neq$ all. Both
   needed. ✓
 
 **Candidate keys:** AB, BC, and BD
@@ -127486,7 +127494,7 @@ Cuts are used to define single-valued branches (principal values).
 
 ### 18.2 The complex plane and stereographic projection
 
-The extended complex plane $\hat{\mathbb{C}} = \mathbb{C} \cup \{\infty\}$ is topologically a sphere
+The extended complex plane $\hat{\mathbb{C}} = \mathbb{C} \cup {\infty}$ is topologically a sphere
 (the Riemann sphere). Stereographic projection maps each point on the sphere (except the north pole)
 To a unique point in the complex plane.
 
@@ -128170,7 +128178,7 @@ $\frac{1}{(1-x)^3} = \sum_{n=0}^{\infty}\frac{(n+1)(n+2)}{2}x^n$. Verified.
 $M^2 = \mathbf{I}$ Show that $a^2 + bc = 1$. (b) Find all $2 \times 2$ matrices with integer entries
 satisfying $M^2 = \mathbf{I}$. (c) The trace of $M$ is $\text{tr}(M) = a + d$. What relationship
 must the trace satisfy for $M^2 = \mathbf{I}$? (d) How many such matrices exist with entries in
-$\{0, 1, -1\}$?
+${0, 1, -1}$?
 
 **Solution:**
 
@@ -128191,19 +128199,19 @@ integer entries and $|a|, |b|, |c| \le 1$: if $a = 0$: $bc = 1$ Same as above. I
 If $a = -1$: $bc = 0$.
 
 - $a = 1, d = -1, bc = 0$: $(b,c) = (0,0), (1,0), (-1,0), (0,1), (0,-1)$. But $b$ and $c$ must be in
-  $\{-1, 0, 1\}$. Matrices:
+  ${-1, 0, 1}$. Matrices:
   $\begin{pmatrix}1&0\\0&-1\end{pmatrix}$$\begin{pmatrix}1&1\\0&-1\end{pmatrix}$$\begin{pmatrix}1&-1\\0&-1\end{pmatrix}$$\begin{pmatrix}1&0\\1&-1\end{pmatrix}$$\begin{pmatrix}1&0\\-1&-1\end{pmatrix}$.
 - $a = -1, d = 1$: similarly, 5 matrices with $(-1, 1)$ diagonal.
 
 (c) From $M^2 = \mathbf{I}$: $\det(M)^2 = 1$ So $\det(M) = \pm 1$. Also $\text{tr}(M) = a + d$. From
-$d = \pm a$: $\text{tr} = 2a$ or $\text{tr} = 0$. If $d = a$: $\text{tr} = 2a \in \{-2, 0, 2\}$. If
-$d = -a$: $\text{tr} = 0$. So $\text{tr}(M) \in \{-2, 0, 2\}$.
+$d = \pm a$: $\text{tr} = 2a$ or $\text{tr} = 0$. If $d = a$: $\text{tr} = 2a \in {-2, 0, 2}$. If
+$d = -a$: $\text{tr} = 0$. So $\text{tr}(M) \in {-2, 0, 2}$.
 
 (d) From case 1 (d = a):
 $2\mathbf{I}$$-2\mathbf{I}$$\begin{pmatrix}0&1\\1&0\end{pmatrix}$$\begin{pmatrix}0&-1\\-1&0\end{pmatrix}$.
 That is 4 matrices. From case 2 (d = -a): For $a = 1$: 5 matrices. For $a = -1$: 5 matrices. For
 $a = 0$: same 2 matrices (already counted). Total: $4 + 5 + 5 = 14$ matrices with entries in
-$\{0, 1, -1\}$.
+${0, 1, -1}$.
 
 ## Common Mistakes
 
@@ -133646,7 +133654,7 @@ Where $\Delta f(r) = f(r+1) - f(r)$ is the forward difference operator.
 
 ### 14.3 Generating functions
 
-A generating function for a sequence $\{a_n\}$ is $G(x) = \displaystyle\sum_{n=0}^{\infty} a_n x^n$.
+A generating function for a sequence ${a_n}$ is $G(x) = \displaystyle\sum_{n=0}^{\infty} a_n x^n$.
 
 Examples:
 
@@ -143212,7 +143220,7 @@ were observed.
 ### Example 7.5: Fitting a Poisson distribution
 
 **Problem.** The number of email messages received per hour is recorded over 100 hours:
-$\{0: 5, 1: 15, 2: 25, 3: 30, 4: 15, 5: 7, 6: 3\}$. Estimate the parameter $\lambda$ and calculate
+${0: 5, 1: 15, 2: 25, 3: 30, 4: 15, 5: 7, 6: 3}$. Estimate the parameter $\lambda$ and calculate
 Expected frequencies.
 
 **Solution.**
@@ -144007,22 +144015,22 @@ Given $(r, \theta)$ The Cartesian coordinates are $(r\cos\theta, r\sin\theta)$.
 
 **Example.** Convert $(4, \pi/3)$ to Cartesian.
 
-$x = 4\cos(\pi/3) = 4 \cdot \frac{1}{2} = 2$
-$y = 4\sin(\pi/3) = 4 \cdot \frac{\sqrt{3}}{2} = 2\sqrt{3}$.
+$x = 4\cos(\pi/3) = 4 \cdot \frac\{1\}\{2\} = 2$
+y = 4\sin(\pi/3) = 4 \cdot \frac{\sqrt{3}}{2} = 2\sqrt{3}.
 
-The Cartesian coordinates are $(2, 2\sqrt{3})$.
+The Cartesian coordinates are $(2, 2\sqrt\{3\})$.
 
 ### 1.3 Converting from Cartesian to polar
 
-Given $(x, y)$ Compute $r = \sqrt{x^2+y^2}$ and $\theta = \arctan(y/x)$ (choosing the correct
+Given $(x, y)$ Compute $r = \sqrt\{x^2+y^2\}$ and $\theta = \arctan(y/x)$ (choosing the correct
 Quadrant).
 
 **Example.** Convert $(-3, 3)$ to polar.
 
-$r = \sqrt{9+9} = 3\sqrt{2}$. The point is in the second quadrant, so
+$r = \sqrt\{9+9\} = 3\sqrt\{2\}$. The point is in the second quadrant, so
 $\theta = \pi - \arctan(1) = 3\pi/4$.
 
-The polar coordinates are $(3\sqrt{2}, 3\pi/4)$.
+The polar coordinates are $(3\sqrt\{2\}, 3\pi/4)$.
 
 <Aside type="caution">
 When converting from Cartesian to polar, always check the quadrant of the point. The
@@ -144091,7 +144099,7 @@ A **rose curve** (or rhodonea curve) has equation $r = a\sin n\theta$ or $r = a\
 
 An **Archimedean spiral** has equation $r = a\theta$.
 
-A **logarithmic spiral** has equation $r = ae^{b\theta}$.
+A **logarithmic spiral** has equation $r = ae^\{b\theta\}$.
 
 The logarithmic spiral appears frequently in nature (shells, hurricanes) because the angle between
 the radius and the tangent is constant.
@@ -144148,7 +144156,7 @@ A limacon $r = a + b\cos\theta$ has an inner loop if $b > a$ A dimple if $a < b 
 $\theta = \beta$ is:
 
 $$
-\boxed{A = \frac{1}{2}\int_\alpha^\beta r^2\,d\theta}
+\boxed\{A = \frac\{1\}\{2\}\int_\alpha^\beta r^2\,d\theta\}
 $$
 
 ### Proof of the polar area formula
@@ -144160,19 +144168,19 @@ Each sector is approximately a circular sector of radius $r(\theta_i)$ and angle
 area:
 
 $$
-\Delta A_i \approx \frac{1}{2}r^2(\theta_i)\,\Delta\theta
+\Delta A_i \approx \frac\{1\}\{2\}r^2(\theta_i)\,\Delta\theta
 $$
 
 Summing all sectors:
 
 $$
-A \approx \sum_{i=1}^{n}\frac{1}{2}r^2(\theta_i)\,\Delta\theta
+A \approx \sum_\{i=1\}^\{n\}\frac\{1\}\{2\}r^2(\theta_i)\,\Delta\theta
 $$
 
 Taking the limit as $n \to \infty$:
 
 $$
-A = \lim_{n\to\infty}\sum_{i=1}^{n}\frac{1}{2}r^2(\theta_i)\,\Delta\theta = \frac{1}{2}\int_\alpha^\beta r^2\,d\theta \quad \blacksquare
+A = \lim_\{n\to\infty\}\sum_\{i=1\}^\{n\}\frac\{1\}\{2\}r^2(\theta_i)\,\Delta\theta = \frac\{1\}\{2\}\int_\alpha^\beta r^2\,d\theta \quad \blacksquare
 $$
 
 **Example.** Find the area enclosed by one petal of $r = \cos 3\theta$.
@@ -144180,11 +144188,11 @@ $$
 One petal is traced from $\theta = -\pi/6$ to $\theta = \pi/6$ (where $r = 0$).
 
 $$
-A = \frac{1}{2}\int_{-\pi/6}^{\pi/6}\cos^2 3\theta\,d\theta = \frac{1}{2}\int_{-\pi/6}^{\pi/6}\frac{1+\cos 6\theta}{2}\,d\theta
+A = \frac\{1\}\{2\}\int_\{-\pi/6\}^\{\pi/6\}\cos^2 3\theta\,d\theta = \frac\{1\}\{2\}\int_\{-\pi/6\}^\{\pi/6\}\frac\{1+\cos 6\theta\}\{2\}\,d\theta
 $$
 
 $$
-= \frac{1}{4}\left[\theta + \frac{\sin 6\theta}{6}\right]_{-\pi/6}^{\pi/6} = \frac{1}{4}\left(\frac{\pi}{6} - \left(-\frac{\pi}{6}\right)\right) = \frac{\pi}{12}
+= \frac\{1\}\{4\}\left[\theta + \frac\{\sin 6\theta\}\{6\}\right]_\{-\pi/6\}^\{\pi/6\} = \frac\{1\}\{4\}\left(\frac\{\pi\}\{6\} - \left(-\frac\{\pi\}\{6\}\right)\right) = \frac\{\pi\}\{12\}
 $$
 
 **Example.** Find the area enclosed by the cardioid $r = a(1 + \cos\theta)$.
@@ -144192,15 +144200,15 @@ $$
 By symmetry, compute from $0$ to $\pi$ and double:
 
 $$
-A = 2\cdot\frac{1}{2}\int_0^\pi a^2(1+\cos\theta)^2\,d\theta = a^2\int_0^\pi(1+2\cos\theta+\cos^2\theta)\,d\theta
+A = 2\cdot\frac\{1\}\{2\}\int_0^\pi a^2(1+\cos\theta)^2\,d\theta = a^2\int_0^\pi(1+2\cos\theta+\cos^2\theta)\,d\theta
 $$
 
 $$
-= a^2\int_0^\pi\left(1+2\cos\theta+\frac{1+\cos 2\theta}{2}\right)d\theta = a^2\int_0^\pi\left(\frac{3}{2}+2\cos\theta+\frac{\cos 2\theta}{2}\right)d\theta
+= a^2\int_0^\pi\left(1+2\cos\theta+\frac\{1+\cos 2\theta\}\{2\}\right)d\theta = a^2\int_0^\pi\left(\frac\{3\}\{2\}+2\cos\theta+\frac\{\cos 2\theta\}\{2\}\right)d\theta
 $$
 
 $$
-= a^2\left[\frac{3\theta}{2} + 2\sin\theta + \frac{\sin 2\theta}{4}\right]_0^\pi = a^2\cdot\frac{3\pi}{2} = \boxed{\frac{3\pi a^2}{2}}
+= a^2\left[\frac\{3\theta\}\{2\} + 2\sin\theta + \frac\{\sin 2\theta\}\{4\}\right]_0^\pi = a^2\cdot\frac\{3\pi\}\{2\} = \boxed\{\frac\{3\pi a^2\}\{2\}\}
 $$
 
 ### 4.2 Area between two polar curves
@@ -144208,7 +144216,7 @@ $$
 The area between curves $r_1(\theta)$ (outer) and $r_2(\theta)$ (inner) from $\alpha$ to $\beta$:
 
 $$
-A = \frac{1}{2}\int_\alpha^\beta \bigl[r_1^2(\theta) - r_2^2(\theta)\bigr]\,d\theta
+A = \frac\{1\}\{2\}\int_\alpha^\beta \bigl[r_1^2(\theta) - r_2^2(\theta)\bigr]\,d\theta
 $$
 
 <Aside type="caution">
@@ -144227,17 +144235,17 @@ Since $x = r\cos\theta$ and $y = r\sin\theta$ We can treat these as parametric e
 Parameter $\theta$:
 
 $$
-\frac{dx}{d\theta} = \frac{dr}{d\theta}\cos\theta - r\sin\theta
+\frac\{dx\}\{d\theta\} = \frac\{dr\}\{d\theta\}\cos\theta - r\sin\theta
 $$
 
 $$
-\frac{dy}{d\theta} = \frac{dr}{d\theta}\sin\theta + r\cos\theta
+\frac\{dy\}\{d\theta\} = \frac\{dr\}\{d\theta\}\sin\theta + r\cos\theta
 $$
 
 Therefore:
 
 $$
-\boxed{\frac{dy}{dx} = \frac{\frac{dr}{d\theta}\sin\theta + r\cos\theta}{\frac{dr}{d\theta}\cos\theta - r\sin\theta}}
+\boxed\{\frac{dy}{dx} = \frac{\frac{dr}{d\theta}\sin\theta + r\cos\theta}{\frac{dr}{d\theta}\cos\theta - r\sin\theta}\}
 $$
 
 ### Proof of the tangent line formula
@@ -144269,7 +144277,7 @@ $\dfrac{dr}{d\theta} = -\sin\theta$ So at $\theta = \pi/3$:
 $\dfrac{dr}{d\theta} = -\sqrt{3}/2$.
 
 $$
-\frac{dy}{dx} = \frac{(-\sqrt{3}/2)(\sqrt{3}/2) + (3/2)(1/2)}{(-\sqrt{3}/2)(1/2) - (3/2)(\sqrt{3}/2)} = \frac{-3/4 + 3/4}{-\sqrt{3}/4 - 3\sqrt{3}/4} = \frac{0}{-\sqrt{3}} = 0
+\frac\{dy\}\{dx\} = \frac\{(-\sqrt\{3\}/2)(\sqrt\{3\}/2) + (3/2)(1/2)\}\{(-\sqrt\{3\}/2)(1/2) - (3/2)(\sqrt\{3\}/2)\} = \frac\{-3/4 + 3/4\}\{-\sqrt\{3\}/4 - 3\sqrt\{3\}/4\} = \frac\{0\}\{-\sqrt\{3\}\} = 0
 $$
 
 The tangent is horizontal: $y = 3\sqrt{3}/4$.
@@ -144280,14 +144288,14 @@ The tangent is horizontal: $y = 3\sqrt{3}/4$.
 $\dfrac{dx}{d\theta} \neq 0$):
 
 $$
-\frac{dr}{d\theta}\sin\theta + r\cos\theta = 0
+\frac\{dr\}\{d\theta\}\sin\theta + r\cos\theta = 0
 $$
 
 **Vertical tangents** occur when $\dfrac{dx}{d\theta} = 0$ (provided
 $\dfrac{dy}{d\theta} \neq 0$):
 
 $$
-\frac{dr}{d\theta}\cos\theta - r\sin\theta = 0
+\frac\{dr\}\{d\theta\}\cos\theta - r\sin\theta = 0
 $$
 
 <hr />
@@ -144339,7 +144347,7 @@ One petal of $\sin 2\theta$ is traced from $\theta = 0$ to $\theta = \pi/2$.
 
 <details>
 <summary>Answer 2</summary>
-$A = \dfrac{1}{2}\displaystyle\int_0^{\pi/2}\sin^2 2\theta\,d\theta = \dfrac{1}{2}\int_0^{\pi/2}\dfrac{1-\cos 4\theta}{2}\,d\theta = \dfrac{1}{4}\left[\theta - \dfrac{\sin 4\theta}{4}\right]_0^{\pi/2} = \dfrac{1}{4}\cdot\dfrac{\pi}{2} = \dfrac{\pi}{8}$.
+$A = \dfrac\{1\}\{2\}\displaystyle\int_0^\{\pi/2\}\sin^2 2\theta\,d\theta = \dfrac\{1\}\{2\}\int_0^\{\pi/2\}\dfrac\{1-\cos 4\theta\}\{2\}\,d\theta = \dfrac\{1\}\{4\}\left[\theta - \dfrac\{\sin 4\theta\}\{4\}\right]_0^\{\pi/2\} = \dfrac\{1\}\{4\}\cdot\dfrac\{\pi\}\{2\} = \dfrac\{\pi\}\{8\}$.
 </details>
 
 <details>
@@ -144354,27 +144362,27 @@ Use symmetry about $\theta = \pi$ (or integrate from $0$ to $2\pi$). Expand $(1-
 
 <details>
 <summary>Answer 3</summary>
-$A = \dfrac{1}{2}\displaystyle\int_0^{2\pi}4(1-\cos\theta)^2\,d\theta = 2\int_0^{2\pi}(1 - 2\cos\theta + \cos^2\theta)\,d\theta$
+$A = \dfrac\{1\}\{2\}\displaystyle\int_0^\{2\pi\}4(1-\cos\theta)^2\,d\theta = 2\int_0^\{2\pi\}(1 - 2\cos\theta + \cos^2\theta)\,d\theta$
 
-$= 2\int_0^{2\pi}\left(\dfrac{3}{2} - 2\cos\theta + \dfrac{\cos 2\theta}{2}\right)d\theta = 2\left[\dfrac{3\theta}{2} - 2\sin\theta + \dfrac{\sin 2\theta}{4}\right]_0^{2\pi} = 2 \cdot 3\pi = 6\pi$.
+$= 2\int_0^\{2\pi\}\left(\dfrac\{3\}\{2\} - 2\cos\theta + \dfrac\{\cos 2\theta\}\{2\}\right)d\theta = 2\left[\dfrac\{3\theta\}\{2\} - 2\sin\theta + \dfrac\{\sin 2\theta\}\{4\}\right]_0^\{2\pi\} = 2 \cdot 3\pi = 6\pi$.
 
 </details>
 
 <details>
 <summary>Problem 4</summary>
-Find $\dfrac{dy}{dx}$ for the curve $r = a(1+\sin\theta)$ at $\theta = \pi/6$.
+Find $\dfrac\{dy\}\{dx\}$ for the curve $r = a(1+\sin\theta)$ at $\theta = \pi/6$.
 </details>
 
 <details>
 <summary>Hint 4</summary>
-$r = a(1+\sin\theta)$$\dfrac{dr}{d\theta} = a\cos\theta$. Substitute into the gradient formula.
+$r = a(1+\sin\theta)$$\dfrac\{dr\}\{d\theta\} = a\cos\theta$. Substitute into the gradient formula.
 </details>
 
 <details>
 <summary>Answer 4</summary>
-At $\theta = \pi/6$: $r = a(1+1/2) = 3a/2$$dr/d\theta = a\sqrt{3}/2$.
+At $\theta = \pi/6$: $r = a(1+1/2) = 3a/2$$dr/d\theta = a\sqrt\{3\}/2$.
 
-$\dfrac{dy}{dx} = \dfrac{(a\sqrt{3}/2)(1/2) + (3a/2)(\sqrt{3}/2)}{(a\sqrt{3}/2)(\sqrt{3}/2) - (3a/2)(1/2)} = \dfrac{a\sqrt{3}/4 + 3a\sqrt{3}/4}{3a/4 - 3a/4} = \dfrac{a\sqrt{3}}{0}$
+$\dfrac\{dy\}\{dx\} = \dfrac\{(a\sqrt\{3\}/2)(1/2) + (3a/2)(\sqrt\{3\}/2)\}\{(a\sqrt\{3\}/2)(\sqrt\{3\}/2) - (3a/2)(1/2)\} = \dfrac\{a\sqrt\{3\}/4 + 3a\sqrt\{3\}/4\}\{3a/4 - 3a/4\} = \dfrac\{a\sqrt\{3\}\}\{0\}$
 
 The gradient is undefined, the tangent is **vertical** at this point.
 
@@ -144394,12 +144402,12 @@ A tangent parallel to the initial line is horizontal: $dy/d\theta = 0$.
 <summary>Answer 5</summary>
 $r = 4\cos\theta$$dr/d\theta = -4\sin\theta$.
 
-$\dfrac{dy}{d\theta} = -4\sin\theta\sin\theta + 4\cos\theta\cos\theta = 4(\cos^2\theta - \sin^2\theta) = 4\cos 2\theta$.
+$\dfrac\{dy\}\{d\theta\} = -4\sin\theta\sin\theta + 4\cos\theta\cos\theta = 4(\cos^2\theta - \sin^2\theta) = 4\cos 2\theta$.
 
 $\cos 2\theta = 0 \implies 2\theta = \pi/2, 3\pi/2 \implies \theta = \pi/4, 3\pi/4$.
 
-At $\theta = \pi/4$: $r = 2\sqrt{2}$ Point $(2, 2)$. At $\theta = 3\pi/4$: $r = -2\sqrt{2}$
-Equivalent to $r = 2\sqrt{2}$$\theta = 7\pi/4$ Point $(2, -2)$.
+At $\theta = \pi/4$: $r = 2\sqrt\{2\}$ Point $(2, 2)$. At $\theta = 3\pi/4$: $r = -2\sqrt\{2\}$
+Equivalent to $r = 2\sqrt\{2\}$$\theta = 7\pi/4$ Point $(2, -2)$.
 
 </details>
 
@@ -144410,7 +144418,7 @@ Find the area of the region inside $r = 3\cos\theta$ and outside $r = 1+\cos\the
 
 <details>
 <summary>Hint 6</summary>
-Find the intersection angles by solving $3\cos\theta = 1+\cos\theta$. Then integrate $r_{\mathrm{outer}}^2 - r_{\mathrm{inner}}^2$.
+Find the intersection angles by solving $3\cos\theta = 1+\cos\theta$. Then integrate $r_\{\mathrm\{outer\}\}^2 - r_\{\mathrm\{inner\}\}^2$.
 </details>
 
 <details>
@@ -144419,31 +144427,31 @@ Intersection: $3\cos\theta = 1+\cos\theta \implies 2\cos\theta = 1 \implies \the
 
 By symmetry, compute from $0$ to $\pi/3$ and double:
 
-$A = 2\cdot\dfrac{1}{2}\displaystyle\int_0^{\pi/3}\bigl[9\cos^2\theta - (1+\cos\theta)^2\bigr]\,d\theta$
+$A = 2\cdot\dfrac\{1\}\{2\}\displaystyle\int_0^\{\pi/3\}\bigl[9\cos^2\theta - (1+\cos\theta)^2\bigr]\,d\theta$
 
-$= \displaystyle\int_0^{\pi/3}\bigl[9\cos^2\theta - 1 - 2\cos\theta - \cos^2\theta\bigr]\,d\theta = \int_0^{\pi/3}\bigl[8\cos^2\theta - 1 - 2\cos\theta\bigr]\,d\theta$
+$= \displaystyle\int_0^\{\pi/3\}\bigl[9\cos^2\theta - 1 - 2\cos\theta - \cos^2\theta\bigr]\,d\theta = \int_0^\{\pi/3\}\bigl[8\cos^2\theta - 1 - 2\cos\theta\bigr]\,d\theta$
 
-$= \displaystyle\int_0^{\pi/3}\left[4(1+\cos 2\theta) - 1 - 2\cos\theta\right]d\theta = \int_0^{\pi/3}\left(3 + 4\cos 2\theta - 2\cos\theta\right)d\theta$
+$= \displaystyle\int_0^\{\pi/3\}\left[4(1+\cos 2\theta) - 1 - 2\cos\theta\right]d\theta = \int_0^\{\pi/3\}\left(3 + 4\cos 2\theta - 2\cos\theta\right)d\theta$
 
-$= \left[3\theta + 2\sin 2\theta - 2\sin\theta\right]_0^{\pi/3} = \pi + 2\cdot\dfrac{\sqrt{3}}{2} - 2\cdot\dfrac{\sqrt{3}}{2} = \pi$.
+$= \left[3\theta + 2\sin 2\theta - 2\sin\theta\right]_0^\{\pi/3\} = \pi + 2\cdot\dfrac\{\sqrt\{3\}\}\{2\} - 2\cdot\dfrac\{\sqrt\{3\}\}\{2\} = \pi$.
 
 </details>
 
 <details>
 <summary>Problem 7</summary>
-Convert $(-2\sqrt{2}, 2\sqrt{2})$ to polar coordinates.
+Convert $(-2\sqrt\{2\}, 2\sqrt\{2\})$ to polar coordinates.
 </details>
 
 <details>
 <summary>Hint 7</summary>
-$r = \sqrt{x^2+y^2}$ and find $\theta$ using the quadrant.
+$r = \sqrt\{x^2+y^2\}$ and find $\theta$ using the quadrant.
 </details>
 
 <details>
 <summary>Answer 7</summary>
-$r = \sqrt{8+8} = 4$. The point is in the second quadrant.
+$r = \sqrt\{8+8\} = 4$. The point is in the second quadrant.
 
-$\tan\theta = \dfrac{2\sqrt{2}}{-2\sqrt{2}} = -1$. In the second quadrant:
+$\tan\theta = \dfrac\{2\sqrt\{2\}\}\{-2\sqrt\{2\}\} = -1$. In the second quadrant:
 $\theta = 3\pi/4$.
 
 Polar coordinates: $(4, 3\pi/4)$.
@@ -144489,7 +144497,7 @@ At $\theta = \pi/2$: $r = 3$. Point: $(x, y) = (3\cos(\pi/2), 3\sin(\pi/2)) = (0
 
 $dr/d\theta = \cos\theta$ So at $\theta = \pi/2$: $dr/d\theta = 0$.
 
-$\dfrac{dy}{dx} = \dfrac{0\cdot 1 + 3\cdot 0}{0\cdot 0 - 3\cdot 1} = \dfrac{0}{-3} = 0$.
+$\dfrac\{dy\}\{dx\} = \dfrac\{0\cdot 1 + 3\cdot 0\}\{0\cdot 0 - 3\cdot 1\} = \dfrac\{0\}\{-3\} = 0$.
 
 The tangent is horizontal: $y = 3$.
 
@@ -144502,7 +144510,7 @@ Find the area enclosed by the limacon $r = 1 + 2\cos\theta$ that lies inside the
 
 <details>
 <summary>Hint 10</summary>
-The inner loop occurs where $r < 0$ I.e., $1 + 2\cos\theta < 0$. Find the range of $\theta$ and integrate $\frac{1}{2}r^2\,d\theta$.
+The inner loop occurs where $r < 0$ I.e., $1 + 2\cos\theta < 0$. Find the range of $\theta$ and integrate $\frac\{1\}\{2\}r^2\,d\theta$.
 </details>
 
 <details>
@@ -144511,15 +144519,15 @@ $r = 0$ when $1 + 2\cos\theta = 0 \implies \cos\theta = -1/2 \implies \theta = 2
 
 The inner loop is traced from $\theta = 2\pi/3$ to $\theta = 4\pi/3$.
 
-$A = \dfrac{1}{2}\displaystyle\int_{2\pi/3}^{4\pi/3}(1+2\cos\theta)^2\,d\theta$
+$A = \dfrac\{1\}\{2\}\displaystyle\int_\{2\pi/3\}^\{4\pi/3\}(1+2\cos\theta)^2\,d\theta$
 
-$= \dfrac{1}{2}\displaystyle\int_{2\pi/3}^{4\pi/3}(1+4\cos\theta+4\cos^2\theta)\,d\theta = \dfrac{1}{2}\int_{2\pi/3}^{4\pi/3}\left(3+4\cos\theta+2\cos 2\theta\right)d\theta$
+$= \dfrac\{1\}\{2\}\displaystyle\int_\{2\pi/3\}^\{4\pi/3\}(1+4\cos\theta+4\cos^2\theta)\,d\theta = \dfrac\{1\}\{2\}\int_\{2\pi/3\}^\{4\pi/3\}\left(3+4\cos\theta+2\cos 2\theta\right)d\theta$
 
-$= \dfrac{1}{2}\left[3\theta + 4\sin\theta + \sin 2\theta\right]_{2\pi/3}^{4\pi/3}$
+$= \dfrac\{1\}\{2\}\left[3\theta + 4\sin\theta + \sin 2\theta\right]_\{2\pi/3\}^\{4\pi/3\}$
 
-$= \dfrac{1}{2}\left[\left(4\pi - 2\sqrt{3} + \sqrt{3}/2\right) - \left(2\pi + 2\sqrt{3} - \sqrt{3}/2\right)\right]$
+$= \dfrac\{1\}\{2\}\left[\left(4\pi - 2\sqrt\{3\} + \sqrt\{3\}/2\right) - \left(2\pi + 2\sqrt\{3\} - \sqrt\{3\}/2\right)\right]$
 
-$= \dfrac{1}{2}\left[2\pi - 3\sqrt{3}\right] = \pi - \dfrac{3\sqrt{3}}{2}$.
+$= \dfrac\{1\}\{2\}\left[2\pi - 3\sqrt\{3\}\right] = \pi - \dfrac\{3\sqrt\{3\}\}\{2\}$.
 
 </details>
 
@@ -144535,7 +144543,7 @@ $r = 3\cos\theta$.
 **Solution.** Setting $1 + \cos\theta = 3\cos\theta$:
 
 $$
-1 = 2\cos\theta \implies \theta = \pm\frac{\pi}{3}
+1 = 2\cos\theta \implies \theta = \pm\frac\{\pi\}\{3\}
 $$
 
 Both curves are symmetric about the initial line, so we compute from $0$ to $\pi/3$ and double.
@@ -144544,15 +144552,15 @@ For $0 \leq \theta \leq \pi/3$: $3\cos\theta \geq 1 + \cos\theta$ (since $2\cos\
 $r_{\text{outer}} = 3\cos\theta$ and $r_{\text{inner}} = 1 + \cos\theta$.
 
 $$
-A = 2\cdot\frac{1}{2}\int_0^{\pi/3}\bigl[9\cos^2\theta - (1+\cos\theta)^2\bigr]\,d\theta = \int_0^{\pi/3}\bigl[9\cos^2\theta - 1 - 2\cos\theta - \cos^2\theta\bigr]\,d\theta
+A = 2\cdot\frac\{1\}\{2\}\int_0^\{\pi/3\}\bigl[9\cos^2\theta - (1+\cos\theta)^2\bigr]\,d\theta = \int_0^\{\pi/3\}\bigl[9\cos^2\theta - 1 - 2\cos\theta - \cos^2\theta\bigr]\,d\theta
 $$
 
 $$
-= \int_0^{\pi/3}\bigl[8\cos^2\theta - 2\cos\theta - 1\bigr]\,d\theta = \int_0^{\pi/3}\bigl[4(1+\cos 2\theta) - 2\cos\theta - 1\bigr]\,d\theta
+= \int_0^\{\pi/3\}\bigl[8\cos^2\theta - 2\cos\theta - 1\bigr]\,d\theta = \int_0^\{\pi/3\}\bigl[4(1+\cos 2\theta) - 2\cos\theta - 1\bigr]\,d\theta
 $$
 
 $$
-= \int_0^{\pi/3}(3 + 4\cos 2\theta - 2\cos\theta)\,d\theta = \left[3\theta + 2\sin 2\theta - 2\sin\theta\right]_0^{\pi/3}
+= \int_0^\{\pi/3\}(3 + 4\cos 2\theta - 2\cos\theta)\,d\theta = \left[3\theta + 2\sin 2\theta - 2\sin\theta\right]_0^\{\pi/3\}
 $$
 
 $$
@@ -144579,9 +144587,9 @@ $\theta = \pi/2$.
 **Problem.** For the cardioid $r = 2(1 - \cos\theta)$ Find all points where the tangent is
 Horizontal.
 
-**Solution.** $r = 2(1 - \cos\theta)$$\dfrac{dr}{d\theta} = 2\sin\theta$.
+**Solution.** $r = 2(1 - \cos\theta)$$\dfrac\{dr\}\{d\theta\} = 2\sin\theta$.
 
-Horizontal tangents occur when $\dfrac{dy}{d\theta} = 0$:
+Horizontal tangents occur when $\dfrac\{dy\}\{d\theta\} = 0$:
 
 $$
 \frac{dr}{d\theta}\sin\theta + r\cos\theta = 0 \implies 2\sin^2\theta + 2(1 - \cos\theta)\cos\theta = 0
@@ -144602,8 +144610,8 @@ $$
 $\cos\theta = -1/2 \implies \theta = 2\pi/3$ or $\theta = 4\pi/3$.
 $\cos\theta = 1 \implies \theta = 0$.
 
-At $\theta = 2\pi/3$: $r = 2(1 + 1/2) = 3$. Point: $(-3/2, 3\sqrt{3}/2)$. At $\theta = 4\pi/3$:
-$r = 2(1 + 1/2) = 3$. Point: $(-3/2, -3\sqrt{3}/2)$. At $\theta = 0$: $r = 0$ (the cusp -- not a
+At $\theta = 2\pi/3$: $r = 2(1 + 1/2) = 3$. Point: $(-3/2, 3\sqrt\{3\}/2)$. At $\theta = 4\pi/3$:
+$r = 2(1 + 1/2) = 3$. Point: $(-3/2, -3\sqrt\{3\}/2)$. At $\theta = 0$: $r = 0$ (the cusp -- not a
 Smooth horizontal tangent).
 
 ### Example 7.4: Volume of revolution in polar coordinates
@@ -144612,10 +144620,10 @@ Smooth horizontal tangent).
 Volume of revolution.
 
 **Solution.** Using the parametric volume formula with $y = r\sin\theta = (1+\cos\theta)\sin\theta$
-And $dx = \dfrac{dx}{d\theta}\,d\theta$:
+And $dx = \dfrac\{dx\}\{d\theta\}\,d\theta$:
 
 $x = r\cos\theta = (1+\cos\theta)\cos\theta$
-$\dfrac{dx}{d\theta} = -\sin\theta - 2\cos\theta\sin\theta = -\sin\theta(1 + 2\cos\theta)$.
+$\dfrac\{dx\}\{d\theta\} = -\sin\theta - 2\cos\theta\sin\theta = -\sin\theta(1 + 2\cos\theta)$.
 
 By symmetry, integrate from $0$ to $\pi$ and double:
 
@@ -144652,14 +144660,14 @@ $$
 
 ### 8.1 Polar coordinates and complex numbers
 
-The polar form of a complex number $z = re^{i\theta}$ is the same as polar coordinates
+The polar form of a complex number $z = re^\{i\theta\}$ is the same as polar coordinates
 $(r, \theta)$. Multiplication of complex numbers corresponds to combining polar coordinates:
-$r_1 e^{i\theta_1} \cdot r_2 e^{i\theta_2} = r_1 r_2 e^{i(\theta_1+\theta_2)}$. See
+$r_1 e^\{i\theta_1\} \cdot r_2 e^\{i\theta_2\} = r_1 r_2 e^\{i(\theta_1+\theta_2)\}$. See
 [Complex Numbers](/further-maths/pure/complex-numbers/).
 
 ### 8.2 Polar area and further calculus
 
-The polar area formula $\frac{1}{2}\int r^2\,d\theta$ is a direct application of integration
+The polar area formula $\frac\{1\}\{2\}\int r^2\,d\theta$ is a direct application of integration
 Techniques. Setting up these integrals requires care with limits. See
 [Further Calculus](/further-maths/pure-mathematics/04-further-calculus/).
 
@@ -144687,15 +144695,15 @@ A curve has polar equation $r = a(1 + \cos\theta)$ where $a > 0$.
 **(a)** By symmetry:
 
 $$
-A = 2\cdot\frac{1}{2}\int_0^{\pi}a^2(1+\cos\theta)^2\,d\theta = a^2\int_0^{\pi}\left(\frac{3}{2}+2\cos\theta+\frac{\cos 2\theta}{2}\right)d\theta = \frac{3\pi a^2}{2}
+A = 2\cdot\frac\{1\}\{2\}\int_0^\{\pi\}a^2(1+\cos\theta)^2\,d\theta = a^2\int_0^\{\pi\}\left(\frac\{3\}\{2\}+2\cos\theta+\frac\{\cos 2\theta\}\{2\}\right)d\theta = \frac\{3\pi a^2\}\{2\}
 $$
 
 **(b)** At $\theta = \pi/2$: $r = a$ Point $(0, a)$.
 
-$dr/d\theta = -a\sin\theta$ So $dr/d\theta|_{\pi/2} = -a$.
+$dr/d\theta = -a\sin\theta$ So $dr/d\theta|_\{\pi/2\} = -a$.
 
 $$
-\frac{dy}{dx} = \frac{(-a)(1) + a(0)}{(-a)(0) - a(1)} = \frac{-a}{-a} = 1
+\frac\{dy\}\{dx\} = \frac\{(-a)(1) + a(0)\}\{(-a)(0) - a(1)\} = \frac\{-a\}\{-a\} = 1
 $$
 
 Tangent: $y - a = 1(x - 0)$ I.e., $y = x + a$.
@@ -144711,24 +144719,24 @@ $\theta = 0$ and $\theta = \pi$.
 <summary>Solution</summary>
 
 $$
-A = \frac{1}{2}\int_0^{\pi}(2+\cos\theta)^2\,d\theta = \frac{1}{2}\int_0^{\pi}(4 + 4\cos\theta + \cos^2\theta)\,d\theta
+A = \frac\{1\}\{2\}\int_0^\{\pi\}(2+\cos\theta)^2\,d\theta = \frac\{1\}\{2\}\int_0^\{\pi\}(4 + 4\cos\theta + \cos^2\theta)\,d\theta
 $$
 
 $$
-= \frac{1}{2}\int_0^{\pi}\left(\frac{9}{2} + 4\cos\theta + \frac{\cos 2\theta}{2}\right)d\theta = \frac{1}{2}\left[\frac{9\theta}{2} + 4\sin\theta + \frac{\sin 2\theta}{4}\right]_0^{\pi} = \frac{9\pi}{4}
+= \frac\{1\}\{2\}\int_0^\{\pi\}\left(\frac\{9\}\{2\} + 4\cos\theta + \frac\{\cos 2\theta\}\{2\}\right)d\theta = \frac\{1\}\{2\}\left[\frac\{9\theta\}\{2\} + 4\sin\theta + \frac\{\sin 2\theta\}\{4\}\right]_0^\{\pi\} = \frac\{9\pi\}\{4\}
 $$
 
 </details>
 
 ### Question 13
 
-**Prove that** the polar curve $r = \dfrac{a}{\cos\theta}$ is a vertical line, and state
+**Prove that** the polar curve $r = \dfrac\{a\}\{\cos\theta\}$ is a vertical line, and state
 Its Cartesian equation.
 
 <details>
 <summary>Solution</summary>
 
-$r = \dfrac{a}{\cos\theta} \implies r\cos\theta = a \implies x = a$.
+$r = \dfrac\{a\}\{\cos\theta\} \implies r\cos\theta = a \implies x = a$.
 
 This is the vertical line $x = a$. $\blacksquare$
 
@@ -144748,21 +144756,21 @@ The curve $C$ has polar equation $r = 4\sin 2\theta$ for $0 \leq \theta \leq \pi
 **(a)** One petal of $r = 4\sin 2\theta$ is traced from $\theta = 0$ to $\theta = \pi/2$:
 
 $$
-A = \frac{1}{2}\int_0^{\pi/2}16\sin^2 2\theta\,d\theta = 8\int_0^{\pi/2}\frac{1-\cos 4\theta}{2}\,d\theta = 4\left[\theta - \frac{\sin 4\theta}{4}\right]_0^{\pi/2} = 2\pi
+A = \frac\{1\}\{2\}\int_0^\{\pi/2\}16\sin^2 2\theta\,d\theta = 8\int_0^\{\pi/2\}\frac\{1-\cos 4\theta\}\{2\}\,d\theta = 4\left[\theta - \frac\{\sin 4\theta\}\{4\}\right]_0^\{\pi/2\} = 2\pi
 $$
 
 **(b)** Tangent parallel to the initial line means $dy/d\theta = 0$:
 
 $r = 4\sin 2\theta$, $dr/d\theta = 8\cos 2\theta$.
 
-$\dfrac{dy}{d\theta} = 8\cos 2\theta\sin\theta + 4\sin 2\theta\cos\theta = 8\cos 2\theta\sin\theta + 8\sin\theta\cos^2\theta$
+$\dfrac\{dy\}\{d\theta\} = 8\cos 2\theta\sin\theta + 4\sin 2\theta\cos\theta = 8\cos 2\theta\sin\theta + 8\sin\theta\cos^2\theta$
 
 $= 8\sin\theta(\cos 2\theta + \cos^2\theta) = 8\sin\theta(2\cos^2\theta - 1 + \cos^2\theta) = 8\sin\theta(3\cos^2\theta - 1)$
 
 $= 0$ when $\sin\theta = 0$ (i.e., $\theta = 0$ Where $r = 0$) or $\cos^2\theta = 1/3$ I.e.,
-$\cos\theta = \pm 1/\sqrt{3}$.
+$\cos\theta = \pm 1/\sqrt\{3\}$.
 
-For $0 \leq \theta \leq \pi/2$: $\theta = \arccos(1/\sqrt{3})$.
+For $0 \leq \theta \leq \pi/2$: $\theta = \arccos(1/\sqrt\{3\})$.
 
 </details>
 
@@ -144782,7 +144790,7 @@ At $\theta = \pi/2$: $r = 5$ (maximum). At $\theta = 3\pi/2$: $r = -1$.
 
 $|r| = 5$ at $\theta = \pi/2$ and $|r| = 1$ at $\theta = 3\pi/2$.
 
-The maximum distance is $\boxed{5}$.
+The maximum distance is $\boxed\{5\}$.
 
 </details>
 
@@ -144813,21 +144821,21 @@ $$
 **Problem.** Find the angle $\psi$ between the tangent and the radius vector for
 $r = a(1+\cos\theta)$ at $\theta = \pi/2$.
 
-**Solution.** $\tan\psi = \dfrac{r}{dr/d\theta}$.
+**Solution.** $\tan\psi = \dfrac\{r\}\{dr/d\theta\}$.
 
 $dr/d\theta = -a\sin\theta$. At $\theta = \pi/2$: $r = a$, $dr/d\theta = -a$.
 
-$\tan\psi = \dfrac{a}{-a} = -1 \implies \psi = \dfrac{3\pi}{4}$ (or $135°$).
+$\tan\psi = \dfrac\{a\}\{-a\} = -1 \implies \psi = \dfrac\{3\pi\}\{4\}$ (or $135°$).
 
 The tangent makes an angle of $135°$ with the outward radius vector.
 
 ### Example 8.3: Cartesian equation of a spiral
 
-**Problem.** Convert the spiral $r = e^{2\theta}$ to Cartesian form.
+**Problem.** Convert the spiral $r = e^\{2\theta\}$ to Cartesian form.
 
-**Solution.** $r = e^{2\theta} \implies \ln r = 2\theta \implies \theta = \dfrac{1}{2}\ln r$.
+**Solution.** $r = e^\{2\theta\} \implies \ln r = 2\theta \implies \theta = \dfrac\{1\}\{2\}\ln r$.
 
-Since $\theta = \arctan(y/x)$ and $r = \sqrt{x^2+y^2}$:
+Since $\theta = \arctan(y/x)$ and $r = \sqrt\{x^2+y^2\}$:
 
 $$
 \arctan\!\left(\frac{y}{x}\right) = \frac{1}{2}\ln(x^2+y^2)
@@ -144874,15 +144882,15 @@ $$
 
 ### Example 8.5: Converting a parametric curve to polar
 
-**Problem.** The curve $x = \dfrac{2t}{1+t^2}$, $y = \dfrac{1-t^2}{1+t^2}$ is given in parametric
+**Problem.** The curve $x = \dfrac\{2t\}\{1+t^2\}$, $y = \dfrac\{1-t^2\}\{1+t^2\}$ is given in parametric
 Form. Show it is a circle in polar form.
 
 **Solution.**
-$x^2 + y^2 = \dfrac{4t^2 + (1-t^2)^2}{(1+t^2)^2} = \dfrac{4t^2 + 1 - 2t^2 + t^4}{(1+t^2)^2} = \dfrac{(1+t^2)^2}{(1+t^2)^2} = 1$.
+$x^2 + y^2 = \dfrac\{4t^2 + (1-t^2)^2\}\{(1+t^2)^2\} = \dfrac\{4t^2 + 1 - 2t^2 + t^4\}\{(1+t^2)^2\} = \dfrac\{(1+t^2)^2\}\{(1+t^2)^2\} = 1$.
 
 So $r = 1$ for all $t$. This is the unit circle.
 
-$\cos\theta = \dfrac{x}{r} = \dfrac{2t}{1+t^2}$, $\sin\theta = \dfrac{1-t^2}{1+t^2}$. Using
+$\cos\theta = \dfrac\{x\}\{r\} = \dfrac\{2t\}\{1+t^2\}$, $\sin\theta = \dfrac\{1-t^2\}\{1+t^2\}$. Using
 $t = \tan(\theta/2)$:
 
 $\cos\theta = \cos\theta$ and $\sin\theta = \sin\theta$. Consistent.
@@ -144892,7 +144900,7 @@ $\cos\theta = \cos\theta$ and $\sin\theta = \sin\theta$. Consistent.
 **Problem.** Find the total arc length of the cardioid $r = a(1 + \cos\theta)$.
 
 **Solution.**
-$s = \displaystyle\int_0^{2\pi} \sqrt{r^2 + \left(\frac{dr}{d\theta}\right)^2}\,d\theta$.
+$s = \displaystyle\int_0^\{2\pi\} \sqrt\{r^2 + \left(\frac\{dr\}\{d\theta\}\right)^2\}\,d\theta$.
 
 $r = a(1+\cos\theta)$, $dr/d\theta = -a\sin\theta$.
 
@@ -144917,7 +144925,7 @@ $$
 
 | Pitfall                                                         | Correct Approach                                                                                          |
 | --------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| Forgetting the $\frac{1}{2}$ in the polar area formula          | $A = \dfrac{1}{2}\displaystyle\int r^2\,d\theta$ Not $\int r^2\,d\theta$                                   |
+| Forgetting the $\frac\{1\}\{2\}$ in the polar area formula          | $A = \dfrac\{1\}\{2\}\displaystyle\int r^2\,d\theta$ Not $\int r^2\,d\theta$                                   |
 | Not checking if $r$ changes sign when finding enclosed areas    | If $r < 0$ The curve is on the opposite side; split the integral at sign changes                           |
 | Confusing the angle $\psi$ (tangent-radius angle) with $\theta$ | $\tan\psi = r / (dr/d\theta)$; the tangent to the curve makes angle $\theta + \psi$ with the initial line |
 | Using the wrong limits for symmetric curves                     | Exploit symmetry: if the curve is symmetric about $\theta = 0$ Integrate from $0$ to $\pi$ and double      |
@@ -144938,13 +144946,13 @@ Find the area of the region enclosed by one loop of the curve $r^2 = 4\cos 2\the
 This is a lemniscate. One loop is traced for $-\pi/4 \leq \theta \leq \pi/4$.
 
 $$
-A = \frac{1}{2}\int_{-\pi/4}^{\pi/4} 4\cos 2\theta\,d\theta = 2\!\left[\frac{\sin 2\theta}{2}\right]_{-\pi/4}^{\pi/4} = 2(1-(-1)) = 4 \text{... wait}
+A = \frac\{1\}\{2\}\int_\{-\pi/4\}^\{\pi/4\} 4\cos 2\theta\,d\theta = 2\!\left[\frac\{\sin 2\theta\}\{2\}\right]_\{-\pi/4\}^\{\pi/4\} = 2(1-(-1)) = 4 \text\{... wait\}
 $$
 
-$A = \int_{-\pi/4}^{\pi/4} 2\cos 2\theta\,d\theta = [\sin 2\theta]_{-\pi/4}^{\pi/4} = 1 - (-1) = 2$.
+$A = \int_\{-\pi/4\}^\{\pi/4\} 2\cos 2\theta\,d\theta = [\sin 2\theta]_\{-\pi/4\}^\{\pi/4\} = 1 - (-1) = 2$.
 Wait, using the formula:
 
-$A = \dfrac{1}{2}\displaystyle\int r^2\,d\theta = \dfrac{1}{2}\int_{-\pi/4}^{\pi/4} 4\cos 2\theta\,d\theta = 2[\sin 2\theta]_{-\pi/4}^{\pi/4} = 2 \times 2 = \boxed{4}$.
+$A = \dfrac\{1\}\{2\}\displaystyle\int r^2\,d\theta = \dfrac\{1\}\{2\}\int_\{-\pi/4\}^\{\pi/4\} 4\cos 2\theta\,d\theta = 2[\sin 2\theta]_\{-\pi/4\}^\{\pi/4\} = 2 \times 2 = \boxed\{4\}$.
 
 </details>
 
@@ -144958,7 +144966,7 @@ Point.
 
 $r = a\sec\theta \implies dr/d\theta = a\sec\theta\tan\theta$.
 
-$\tan\psi = \dfrac{r}{dr/d\theta} = \dfrac{a\sec\theta}{a\sec\theta\tan\theta} = \cot\theta$.
+$\tan\psi = \dfrac\{r\}\{dr/d\theta\} = \dfrac\{a\sec\theta\}\{a\sec\theta\tan\theta\} = \cot\theta$.
 
 So $\psi = \pi/2 - \theta$. The tangent makes angle $\theta + \psi = \pi/2$ with the initial line,
 I.e., perpendicular to the radius vector. $\blacksquare$
@@ -144978,7 +144986,7 @@ $$
 x^2 + y^2 = 2ax + 2by \implies (x-a)^2 + (y-b)^2 = a^2 + b^2
 $$
 
-This is a circle with centre $(a, b)$ and radius $\sqrt{a^2+b^2}$.
+This is a circle with centre $(a, b)$ and radius $\sqrt\{a^2+b^2\}$.
 
 </details>
 
@@ -145010,11 +145018,11 @@ $y = r(\theta)\sin\theta$.
 | Quantity             | Formula                                                                                           |
 | -------------------- | ------------------------------------------------------------------------------------------------- |
 | Cartesian from polar | $x = r\cos\theta$, $y = r\sin\theta$                                                              |
-| Polar from Cartesian | $r = \sqrt{x^2+y^2}$, $\theta = \arctan(y/x)$                                                     |
-| Polar area           | $A = \dfrac{1}{2}\displaystyle\int_\alpha^\beta r^2\,d\theta$                                     |
-| Polar arc length     | $s = \displaystyle\int_\alpha^\beta \sqrt{r^2+\left(\dfrac{dr}{d\theta}\right)^2}\,d\theta$ |
-| Tangent-radius angle | $\tan\psi = \dfrac{r}{dr/d\theta}$                                                    |
-| Tangent to $x$-axis  | $\dfrac{dy}{dx} = \dfrac{r'\sin\theta + r\cos\theta}{r'\cos\theta - r\sin\theta}$     |
+| Polar from Cartesian | $r = \sqrt\{x^2+y^2\}$, $\theta = \arctan(y/x)$                                                     |
+| Polar area           | $A = \dfrac\{1\}\{2\}\displaystyle\int_\alpha^\beta r^2\,d\theta$                                     |
+| Polar arc length     | $s = \displaystyle\int_\alpha^\beta \sqrt\{r^2+\left(\dfrac\{dr\}\{d\theta\}\right)^2\}\,d\theta$ |
+| Tangent-radius angle | $\tan\psi = \dfrac\{r\}\{dr/d\theta\}$                                                    |
+| Tangent to $x$-axis  | $\dfrac\{dy\}\{dx\} = \dfrac\{r'\sin\theta + r\cos\theta\}\{r'\cos\theta - r\sin\theta\}$     |
 
 </div>
 
@@ -145031,9 +145039,9 @@ A curve has polar equation $r = a(1+\cos\theta)$ (cardioid). Find the area enclo
 
 Since $r > 0$ for all $\theta$ Integrate from $0$ to $2\pi$:
 
-$A = \dfrac{1}{2}\displaystyle\int_0^{2\pi} a^2(1+\cos\theta)^2\,d\theta = \dfrac{a^2}{2}\displaystyle\int_0^{2\pi} \!\left(\dfrac{3}{2}+2\cos\theta+\dfrac{\cos 2\theta}{2}\right)d\theta$
+$A = \dfrac\{1\}\{2\}\displaystyle\int_0^\{2\pi\} a^2(1+\cos\theta)^2\,d\theta = \dfrac\{a^2\}\{2\}\displaystyle\int_0^\{2\pi\} \!\left(\dfrac\{3\}\{2\}+2\cos\theta+\dfrac\{\cos 2\theta\}\{2\}\right)d\theta$
 
-$= \dfrac{a^2}{2}\!\left[\dfrac{3\theta}{2}+2\sin\theta+\dfrac{\sin 2\theta}{4}\right]_0^{2\pi} = \dfrac{a^2}{2}\cdot 3\pi = \boxed{\dfrac{3\pi a^2}{2}}$
+$= \dfrac\{a^2\}\{2\}\!\left[\dfrac\{3\theta\}\{2\}+2\sin\theta+\dfrac\{\sin 2\theta\}\{4\}\right]_0^\{2\pi\} = \dfrac\{a^2\}\{2\}\cdot 3\pi = \boxed\{\dfrac\{3\pi a^2\}\{2\}\}$
 
 </details>
 
@@ -145066,7 +145074,7 @@ $$
 ### 14.2 The $p-r$ equation
 
 For a conic with focus at the origin and directrix at distance $d$:
-$r = \dfrac{ed}{1+e\cos\theta}$ where $e$ is the eccentricity.
+$r = \dfrac\{ed\}\{1+e\cos\theta\}$ where $e$ is the eccentricity.
 
 - $e < 1$: ellipse
 - $e = 1$: parabola
@@ -145102,29 +145110,29 @@ Since $1 + 2\cos\theta = 0$ when $\cos\theta = -1/2$ I.e., $\theta = 2\pi/3$ and
 the inner loop exists between these angles.
 
 Area of inner loop:
-$A = \dfrac{1}{2}\displaystyle\int_{2\pi/3}^{4\pi/3} (1+2\cos\theta)^2\,d\theta$.
+$A = \dfrac\{1\}\{2\}\displaystyle\int_\{2\pi/3\}^\{4\pi/3\} (1+2\cos\theta)^2\,d\theta$.
 
-$= \dfrac{1}{2}\displaystyle\int_{2\pi/3}^{4\pi/3} (1+4\cos\theta+4\cos^2\theta)\,d\theta = \dfrac{1}{2}\displaystyle\int_{2\pi/3}^{4\pi/3} (3+4\cos\theta+2\cos 2\theta)\,d\theta$
+$= \dfrac\{1\}\{2\}\displaystyle\int_\{2\pi/3\}^\{4\pi/3\} (1+4\cos\theta+4\cos^2\theta)\,d\theta = \dfrac\{1\}\{2\}\displaystyle\int_\{2\pi/3\}^\{4\pi/3\} (3+4\cos\theta+2\cos 2\theta)\,d\theta$
 
-$= \dfrac{1}{2}\!\left[3\theta+4\sin\theta+\sin 2\theta\right]_{2\pi/3}^{4\pi/3}$
+$= \dfrac\{1\}\{2\}\!\left[3\theta+4\sin\theta+\sin 2\theta\right]_\{2\pi/3\}^\{4\pi/3\}$
 
-$= \dfrac{1}{2}\!\left[(4\pi-2\pi)+4\!\left(-\dfrac{\sqrt{3}}{2}-\dfrac{\sqrt{3}}{2}\right)+\!\left(\dfrac{\sqrt{3}}{2}-\dfrac{\sqrt{3}}{2}\right)\right] = \dfrac{1}{2}(2\pi-4\sqrt{3}) = \boxed{\pi-2\sqrt{3}}$
+= \dfrac{1}{2}\!\left[(4\pi-2\pi)+4\!\left(-\dfrac{\sqrt{3}}{2}-\dfrac{\sqrt{3}}{2}\right)+\!\left(\dfrac{\sqrt{3}}{2}-\dfrac{\sqrt{3}}{2}\right)\right] = \dfrac{1}{2}(2\pi-4\sqrt{3}) = \boxed{\pi-2\sqrt{3}}
 
 </details>
 
 ### Question 14
 
 **Prove that** the area enclosed by one petal of $r = a\cos(3\theta)$ is
-$\dfrac{\pi a^2}{12}$.
+$\dfrac\{\pi a^2\}\{12\}$.
 
 <details>
 <summary>Solution</summary>
 
 One petal is traced for $-\pi/6 \leq \theta \leq \pi/6$.
 
-$A = \dfrac{1}{2}\displaystyle\int_{-\pi/6}^{\pi/6} a^2\cos^2(3\theta)\,d\theta = \dfrac{a^2}{2}\displaystyle\int_{-\pi/6}^{\pi/6} \frac{1+\cos 6\theta}{2}\,d\theta$
+$A = \dfrac\{1\}\{2\}\displaystyle\int_\{-\pi/6\}^\{\pi/6\} a^2\cos^2(3\theta)\,d\theta = \dfrac\{a^2\}\{2\}\displaystyle\int_\{-\pi/6\}^\{\pi/6\} \frac\{1+\cos 6\theta\}\{2\}\,d\theta$
 
-$= \dfrac{a^2}{4}\!\left[\theta+\dfrac{\sin 6\theta}{6}\right]_{-\pi/6}^{\pi/6} = \dfrac{a^2}{4}\!\left(\dfrac{\pi}{3}+0\right) = \boxed{\dfrac{\pi a^2}{12}}$.
+$= \dfrac\{a^2\}\{4\}\!\left[\theta+\dfrac\{\sin 6\theta\}\{6\}\right]_\{-\pi/6\}^\{\pi/6\} = \dfrac\{a^2\}\{4\}\!\left(\dfrac\{\pi\}\{3\}+0\right) = \boxed\{\dfrac\{\pi a^2\}\{12\}\}$.
 $\blacksquare$
 
 </details>
@@ -145151,7 +145159,7 @@ Where $e$ is the eccentricity and $d$ is the distance from the focus to the dire
 ### 16.2 Spirals
 
 - **Archimedean spiral:** $r = a\theta$, equally spaced turns
-- **Logarithmic spiral:** $r = ae^{b\theta}$, self-similar
+- **Logarithmic spiral:** $r = ae^\{b\theta\}$, self-similar
 - **Hyperbolic spiral:** $r = a/\theta$
 
 The logarithmic spiral appears in nature (nautilus shells, hurricanes, galaxies).
@@ -145159,7 +145167,7 @@ The logarithmic spiral appears in nature (nautilus shells, hurricanes, galaxies)
 ### 16.3 Tangents at the pole
 
 If $r = 0$ at $\theta = \theta_0$ The tangent at the pole is the line
-$\theta = \theta_0 + \dfrac{\pi}{2}$ (perpendicular to the initial line).
+$\theta = \theta_0 + \dfrac\{\pi\}\{2\}$ (perpendicular to the initial line).
 
 ### 16.4 Converting parametric curves to polar
 
@@ -145183,21 +145191,21 @@ The curve $r = 1 + \sin\theta$ is a cardioid. The circle $r = 1$ is entirely ins
 
 The required area is:
 
-$A = \dfrac{1}{2}\displaystyle\int_0^{2\pi} [(1+\sin\theta)^2 - 1]\,d\theta = \dfrac{1}{2}\displaystyle\int_0^{2\pi} (2\sin\theta + \sin^2\theta)\,d\theta$
+$A = \dfrac\{1\}\{2\}\displaystyle\int_0^\{2\pi\} [(1+\sin\theta)^2 - 1]\,d\theta = \dfrac\{1\}\{2\}\displaystyle\int_0^\{2\pi\} (2\sin\theta + \sin^2\theta)\,d\theta$
 
-$= \dfrac{1}{2}\displaystyle\int_0^{2\pi} \!\left(2\sin\theta + \frac{1-\cos 2\theta}{2}\right)d\theta = \dfrac{1}{2}\!\left[-2\cos\theta + \frac{\theta}{2} - \frac{\sin 2\theta}{4}\right]_0^{2\pi} = \dfrac{1}{2}\cdot\dfrac{\pi}{2} = \boxed{\dfrac{\pi}{4}}$.
+$= \dfrac\{1\}\{2\}\displaystyle\int_0^\{2\pi\} \!\left(2\sin\theta + \frac\{1-\cos 2\theta\}\{2\}\right)d\theta = \dfrac\{1\}\{2\}\!\left[-2\cos\theta + \frac\{\theta\}\{2\} - \frac\{\sin 2\theta\}\{4\}\right]_0^\{2\pi\} = \dfrac\{1\}\{2\}\cdot\dfrac\{\pi\}\{2\} = \boxed\{\dfrac\{\pi\}\{4\}\}$.
 
 </details>
 
 ### Question 16
 
-**Prove that** the spiral $r = e^{a\theta}$ intersects each radial line $\theta = \theta_0$ at
+**Prove that** the spiral $r = e^\{a\theta\}$ intersects each radial line $\theta = \theta_0$ at
 Exactly one point.
 
 <details>
 <summary>Solution</summary>
 
-At $\theta = \theta_0$: $r = e^{a\theta_0}$ Which is unique (single-valued function).
+At $\theta = \theta_0$: $r = e^\{a\theta_0\}$ Which is unique (single-valued function).
 
 For a given $\theta_0$ There is exactly one value of $r$ So the spiral intersects each radial line
 Exactly once. $\blacksquare$
@@ -145463,7 +145471,7 @@ $$
 | ------------ | -------- | --------------- | ----------------- |
 | $\mathrm{B}(n, p)$ | $(q + pt)^n$, $q = 1-p$ | $np$ | $npq$ |
 | $\mathrm{Po}(\lambda)$ | $e^{\lambda(t-1)}$ | $\lambda$ | $\lambda$ |
-| Geometric$(p)$ on $\{1, 2, \ldots\}$ | $\dfrac{pt}{1 - q t}$ | $\dfrac{1}{p}$ | $\dfrac{q}{p^2}$ |
+| Geometric$(p)$ on ${1, 2, \ldots}$ | $\dfrac{pt}{1 - q t}$ | $\dfrac{1}{p}$ | $\dfrac{q}{p^2}$ |
 
 </div>
 
@@ -145514,7 +145522,7 @@ $\mathrm{Var}(X+Y) = 2 + 5(0.4)(0.6) = 3.2$ from the product rule applied to der
 - **Sums of independent variables only.** If $X$ and $Y$ are dependent, the PGF product is wrong;
   state independence in your working.
 - **Geometric support**: some specifications define the geometric distribution on
-  $\{0, 1, 2, \ldots\}$ (number of failures); its PGF is then $\dfrac{p}{1-qt}$. Check which
+  ${0, 1, 2, \ldots}$ (number of failures); its PGF is then $\dfrac{p}{1-qt}$. Check which
   convention your board uses -- the exam paper will match the formula booklet.
 - Mixed distributions (constant + random parts) do not have PGFs on their own: write
   $X = c + Y$ and use $G_Y$.
@@ -158503,7 +158511,7 @@ Where $n! = n(n-1)(n-2)\cdots 1$ is the factorial of $n$ And $0! = 1$.
 **Theorem.** $\binom{n}{r}$ counts the number of ways to choose $r$ objects from $n$ distinct
 Objects (order does not matter).
 
-_Proof._ We count the number of ways to form a subset of size $r$ from $\{1, 2, \ldots, n\}$.
+_Proof._ We count the number of ways to form a subset of size $r$ from ${1, 2, \ldots, n}$.
 
 The number of _ordered_ selections of $r$ objects from $n$ is
 $n(n-1)\cdots(n-r+1) = \frac{n!}{(n-r)!}$.
@@ -162459,12 +162467,12 @@ the class.
 
 <details>
 <summary>Problem 1</summary>
-For the dataset $\{3, 5, 7, 2, 8, 4, 6, 5\}$ Find the mean, median, and mode.
+For the dataset ${3, 5, 7, 2, 8, 4, 6, 5}$ Find the mean, median, and mode.
 </details>
 
 <details>
 <summary>Solution 1</summary>
-Ordered: $\{2, 3, 4, 5, 5, 6, 7, 8\}$. $n = 8$.
+Ordered: ${2, 3, 4, 5, 5, 6, 7, 8}$. $n = 8$.
 
 Mean: $\bar{x} = (3+5+7+2+8+4+6+5)/8 = 40/8 = 5$.
 
@@ -162479,7 +162487,7 @@ Section 1.
 
 <details>
 <summary>Problem 2</summary>
-Find the variance and standard deviation of $\{4, 8, 6, 5, 3, 7, 9, 2\}$ using the computational formula.
+Find the variance and standard deviation of ${4, 8, 6, 5, 3, 7, 9, 2}$ using the computational formula.
 </details>
 
 <details>
@@ -162513,14 +162521,14 @@ $\sigma_y = \sigma_x/5 = 3 \implies \sigma_x = 15$.
 
 <details>
 <summary>Problem 4</summary>
-For the ordered dataset $\{2, 3, 5, 7, 8, 11, 14, 18, 23\}$ Find $Q_1$, $Q_2$, $Q_3$ And the IQR. Identify any outliers.
+For the ordered dataset ${2, 3, 5, 7, 8, 11, 14, 18, 23}$ Find $Q_1$, $Q_2$, $Q_3$ And the IQR. Identify any outliers.
 </details>
 
 <details>
 <summary>Solution 4</summary>
 $n = 9$ (odd). $Q_2 = 5$ Th value $= 8$.
 
-Lower half: $\{2, 3, 5, 7\}$. $Q_1 = (3+5)/2 = 4$. Upper half: $\{11, 14, 18, 23\}$.
+Lower half: ${2, 3, 5, 7}$. $Q_1 = (3+5)/2 = 4$. Upper half: ${11, 14, 18, 23}$.
 $Q_3 = (14+18)/2 = 16$.
 
 $\mathrm{IQR} = 16 - 4 = 12$.
@@ -162612,7 +162620,7 @@ $s^2 = 360/9 = 40$.
 
 <details>
 <summary>Problem 9</summary>
-A dataset $\{x_i\}$ has mean 10 and standard deviation 4. A new dataset is formed by adding 5 to each value and then multiplying by 3. Find the new mean and standard deviation.
+A dataset ${x_i}$ has mean 10 and standard deviation 4. A new dataset is formed by adding 5 to each value and then multiplying by 3. Find the new mean and standard deviation.
 </details>
 
 <details>
@@ -162641,16 +162649,16 @@ Income distributions are right-skewed, a small number of very high earners pull 
 
 <details>
 <summary>Problem 11</summary>
-For the dataset $\{2, 4, 5, 6, 7, 8, 12, 15, 28\}$ Find $Q_1$, $Q_2$, $Q_3$, $\bar{x}$ And $\sigma$. Hence calculate Pearson's first coefficient of skewness and interpret the result.
+For the dataset ${2, 4, 5, 6, 7, 8, 12, 15, 28}$ Find $Q_1$, $Q_2$, $Q_3$, $\bar{x}$ And $\sigma$. Hence calculate Pearson's first coefficient of skewness and interpret the result.
 </details>
 
 <details>
 <summary>Solution 11</summary>
-$n = 9$. Ordered data: $\{2, 4, 5, 6, 7, 8, 12, 15, 28\}$.
+$n = 9$. Ordered data: ${2, 4, 5, 6, 7, 8, 12, 15, 28}$.
 
 $Q_2 = 5$ Th value $= 7$.
 
-Lower half: $\{2, 4, 5, 6\}$. $Q_1 = (4+5)/2 = 4.5$. Upper half: $\{8, 12, 15, 28\}$.
+Lower half: ${2, 4, 5, 6}$. $Q_1 = (4+5)/2 = 4.5$. Upper half: ${8, 12, 15, 28}$.
 $Q_3 = (12+15)/2 = 13.5$.
 
 $\bar{x} = (2+4+5+6+7+8+12+15+28)/9 = 87/9 = 9.67$.
@@ -162712,10 +162720,10 @@ Compare the distributions of the two classes.
 
 <details>
 <summary>Solution 13</summary>
-Class A: $\{43, 47, 49, 54, 55, 58, 60, 62, 66, 74\}$. $n = 10$.
+Class A: ${43, 47, 49, 54, 55, 58, 60, 62, 66, 74}$. $n = 10$.
 Median $= (55 + 58)/2 = 56.5$. Range $= 74 - 43 = 31$.
 
-Class B: $\{41, 42, 45, 50, 53, 56, 58, 61, 64, 67, 72, 75, 79, 83, 86\}$. $n = 15$. Median $= 8$ Th
+Class B: ${41, 42, 45, 50, 53, 56, 58, 61, 64, 67, 72, 75, 79, 83, 86}$. $n = 15$. Median $= 8$ Th
 Value $= 61$. Range $= 86 - 41 = 45$.
 
 Comparison:
@@ -162781,7 +162789,7 @@ $\mathrm{IQR} = Q_3 - Q_1 = 40 - 24.67 = 15.33$.
 
 <details>
 <summary>Problem 15</summary>
-The ordered dataset $\{4, 6, 8, 10, 12, 13, 15, 16, 48\}$ has median 12 and MAD = 4. Use the
+The ordered dataset ${4, 6, 8, 10, 12, 13, 15, 16, 48}$ has median 12 and MAD = 4. Use the
 modified z-score method to determine whether the value 48 is an outlier.
 </details>
 
@@ -162826,7 +162834,7 @@ $$
 
 <details>
 <summary>Problem 17</summary>
-For the dataset $\{3, 5, 6, 7, 8, 9, 10, 12, 45\}$ Compute both Pearson's first and second
+For the dataset ${3, 5, 6, 7, 8, 9, 10, 12, 45}$ Compute both Pearson's first and second
 coefficients of skewness. Do they agree on the direction of skewness?
 </details>
 
@@ -162834,7 +162842,7 @@ coefficients of skewness. Do they agree on the direction of skewness?
 <summary>Solution 17</summary>
 $n = 9$. $Q_2 = 5$ Th value $= 8$.
 
-Lower half: $\{3, 5, 6, 7\}$. $Q_1 = (5+6)/2 = 5.5$. Upper half: $\{9, 10, 12, 45\}$.
+Lower half: ${3, 5, 6, 7}$. $Q_1 = (5+6)/2 = 5.5$. Upper half: ${9, 10, 12, 45}$.
 $Q_3 = (10+12)/2 = 11$.
 
 $\bar{x} = (3+5+6+7+8+9+10+12+45)/9 = 105/9 = 11.67$.
@@ -165392,7 +165400,7 @@ affect $Q_1$ or $Q_3$ at all, so the IQR is completely unchanged.
 This is the fundamental advantage of the IQR over the standard deviation for skewed data or data
 with outliers: it is resistant (robust) to extreme values.
 
-**(d)** Consider the dataset: $\{1, 1, 1, 1, 100\}$.
+**(d)** Consider the dataset: ${1, 1, 1, 1, 100}$.
 
 - Mean $= \frac{104}{5} = 20.8$
 - Median $= 1$
@@ -167589,7 +167597,7 @@ Therefore $e^\pi$ is larger.
 
 $\ln(x^2) = 4 \implies 2\ln\lvert x \rvert = 4 \implies \ln\lvert x \rvert = 2 \implies \lvert x \rvert = e^2 \implies x = \pm e^2$.
 
-Correct solution set: $\{e^2, -e^2\}$.
+Correct solution set: ${e^2, -e^2}$.
 
 The student's incorrect equation $(\ln x)^2 = 4$ gives $\ln x = \pm 2$ So $x = e^2$ or $x = e^{-2}$.
 
@@ -167705,7 +167713,7 @@ consequences for function properties like evenness.]
 
 **Solution:**
 
-**(a)** $f(x) = \ln(x^2)$: we need $x^2 \gt 0$ I.e. $x \neq 0$. Domain: $\mathbb{R} \setminus \{0\}$.
+**(a)** $f(x) = \ln(x^2)$: we need $x^2 \gt 0$ I.e. $x \neq 0$. Domain: $\mathbb{R} \setminus {0}$.
 
 $g(x) = 2\ln x$: we need $x \gt 0$. Domain: $(0, \infty)$.
 
@@ -173615,7 +173623,7 @@ $\mathrm{P}(A) \cdot \mathrm{P}(B) = \frac{1}{36} \times \frac{3}{4} = \frac{0.7
 $\mathrm{P}(A \cap B) \lt \mathrm{P}(A) \cdot \mathrm{P}(B)$.
 
 The inequality $\mathrm{P}(A \cap B) \lt \mathrm{P}(A) \cdot \mathrm{P}(B)$ holds for
-$k \in \{6, 7, 8, 9, 11\}$ but not for $k = 10$. This inconsistency reflects the discrete nature of
+$k \in {6, 7, 8, 9, 11}$ but not for $k = 10$. This inconsistency reflects the discrete nature of
 the problem.
 
 When this inequality holds, the events are **negatively dependent**: knowing that at least one die
@@ -178148,7 +178156,7 @@ $x_1 = 1.5-(-0.125/5.75) = 1.5+0.0217 = 1.5217$.
 ### Data Representation
 
 <details>
-<summary>Q23. Find the mean and standard deviation of $\{4, 8, 6, 2, 10\}$.</summary>
+<summary>Q23. Find the mean and standard deviation of ${4, 8, 6, 2, 10}$.</summary>
 $\bar{x} = 30/5 = 6$. $\sum x^2 = 16+64+36+4+100 = 220$. $\sigma^2 = 220/5 - 36 = 44-36 = 8$. $\sigma = 2\sqrt{2} \approx 2.83$.
 
 **If you get this wrong, revise:**
@@ -178547,10 +178555,10 @@ $$
 Let $F(x) = f(x)g(x)$. Then:
 
 $$
-\begin\{aligned\}
-F'(x) &= \lim_\{h\to 0\}\frac\{F(x+h)-F(x)\}\{h\} \\
-&= \lim_\{h\to 0\}\frac\{f(x+h)g(x+h) - f(x)g(x)\}\{h\}
-\end\{aligned\}
+\begin{aligned}
+F'(x) &= \lim_{h\to 0}\frac{F(x+h)-F(x)}{h} \\
+&= \lim_{h\to 0}\frac{f(x+h)g(x+h) - f(x)g(x)}{h}
+\end{aligned}
 $$
 
 We add and subtract $f(x+h)g(x)$:
@@ -178643,11 +178651,11 @@ two gear ratios.
 $\sin(\alpha + \beta) = \sin\alpha\cos\beta + \cos\alpha\sin\beta$:
 
 $$
-\begin\{aligned\}
-\frac\{d\}\{dx\}\sin x &= \lim_\{h\to 0\}\frac\{\sin(x+h) - \sin x\}\{h\} \\
-&= \lim_\{h\to 0\}\frac\{\sin x\cos h + \cos x\sin h - \sin x\}\{h\} \\
-&= \lim_\{h\to 0\}\left[\sin x \cdot \frac\{\cos h - 1\}\{h\} + \cos x \cdot \frac\{\sin h\}\{h\}\right]
-\end\{aligned\}
+\begin{aligned}
+\frac{d}{dx}\sin x &= \lim_{h\to 0}\frac{\sin(x+h) - \sin x}{h} \\
+&= \lim_{h\to 0}\frac{\sin x\cos h + \cos x\sin h - \sin x}{h} \\
+&= \lim_{h\to 0}\left[\sin x \cdot \frac{\cos h - 1}{h} + \cos x \cdot \frac{\sin h}{h}\right]
+\end{aligned}
 $$
 
 Using the standard limits $\displaystyle\lim_{h\to 0}\frac{\sin h}{h} = 1$ and
@@ -182804,13 +182812,13 @@ Points, we can determine the parameters.
 $N = N_0 e^{kt}$:
 
 $$
-\begin\{aligned\}
+\begin{aligned}
 N_0 &= 500 \\
-2000 &= 500 e^\{6k\} \\
-4 &= e^\{6k\} \\
+2000 &= 500 e^{6k} \\
+4 &= e^{6k} \\
 6k &= \ln 4 = 2\ln 2 \\
-K &= \frac\{\ln 2\}\{3\}
-\end\{aligned\}
+K &= \frac{\ln 2}{3}
+\end{aligned}
 $$
 
 Doubling time: $T_d = \dfrac{\ln 2}{k} = \dfrac{\ln 2}{\ln 2 / 3} = 3$
@@ -184475,7 +184483,7 @@ categories:
 **Definition.** A _function_ $f$ from a set $A$ (the _domain_) to a set $B$ (the _codomain_) is a
 Rule that assigns to each element $a \in A$ exactly one element $f(a) \in B$. We write $f: A \to B$.
 
-**Definition.** The _range_ (or _image_) of $f$ is the set $\{f(a) : a \in A\} \subseteq B$, the
+**Definition.** The _range_ (or _image_) of $f$ is the set ${f(a) : a \in A} \subseteq B$, the
 Set of all values actually attained.
 
 **Definition.** The _natural domain_ of a real-valued function defined by an algebraic expression is
@@ -184596,7 +184604,7 @@ So $f^{-1}(x) = \frac{x + 3}{x - 2}$ With domain $x \neq 2$.
 
 The range of $f$ is all real numbers except $f(x) = 2$:
 $\frac{2x + 3}{x - 1} = 2 \implies 2x + 3 = 2x - 2 \implies 3 = -2$ Impossible. So the range is
-$\mathbb{R} \setminus \{2\}$ Which equals the domain of $f^{-1}$. ✓
+$\mathbb{R} \setminus {2}$ Which equals the domain of $f^{-1}$. ✓
 
 </details>
 
@@ -184803,7 +184811,7 @@ So $\mathrm{dom}(g \circ f) = \mathbb{R}$.
 
 <details>
 <summary>Example</summary>
-Given $f(x) = \frac{1}{x - 1}$ with domain $\mathbb{R} \setminus \{1\}$ and $g(x) = \ln x$ with domain $(0, \infty)$ Find the domain of $g \circ f$.
+Given $f(x) = \frac{1}{x - 1}$ with domain $\mathbb{R} \setminus {1}$ and $g(x) = \ln x$ with domain $(0, \infty)$ Find the domain of $g \circ f$.
 
 We need $\frac{1}{x-1} > 0$ So $x - 1 > 0$ Giving $x > 1$.
 
@@ -184925,12 +184933,12 @@ Note: the horizontal shift is 2 (not 4), because $2x - 4 = 2(x - 2)$.
 
 <details>
 <summary>Solution</summary>
-Domain: $x \neq 3$ I.e., $\mathbb{R} \setminus \{3\}$.
+Domain: $x \neq 3$ I.e., $\mathbb{R} \setminus {3}$.
 
 Range: As $x \to 3^+$$f(x) \to +\infty$; as $x \to 3^-$$f(x) \to -\infty$. As $x \to \pm\infty$
 $f(x) \to 2$. So $f(x) \neq 2$.
 
-Range: $\mathbb{R} \setminus \{2\}$.
+Range: $\mathbb{R} \setminus {2}$.
 
 Inverse:
 $y = \frac{1}{x - 3} + 2 \implies y - 2 = \frac{1}{x - 3} \implies x - 3 = \frac{1}{y - 2} \implies x = \frac{1}{y - 2} + 3$.
@@ -185167,7 +185175,7 @@ $[1, \infty)$ Find the domain of $f \circ g$ and $g \circ f$.
 $f \circ g$: domain is $\{x \geq 1 : g(x) \in \mathbb{R}\} = [1, \infty)$ (since $f$ accepts all reals).
 
 $g \circ f$: domain is
-$\{x \in \mathbb{R} : f(x) \geq 1\} = \{x : 2x + 3 \geq 1\} = \{x : x \geq -1\} = [-1, \infty)$.
+${x \in \mathbb{R} : f(x) \geq 1} = {x : 2x + 3 \geq 1} = {x : x \geq -1} = [-1, \infty)$.
 
 </details>
 <b>If you get this wrong, revise:</b> [Composite function domain](#7-composite-function-domain-and-range)
@@ -185970,9 +185978,9 @@ group. $|H|$ divides $|G|$.
 
 A group is **cyclic** if every element is a power of a single element (the generator).
 
-If $G = \langle g \rangle$, then $G = \{e, g, g^2, g^3, \ldots\}$.
+If $G = \langle g \rangle$, then $G = {e, g, g^2, g^3, \ldots}$.
 
-**Example.** $(\mathbb{Z}_6, +)$ is cyclic: $\langle 1 \rangle = \{0, 1, 2, 3, 4, 5\}$.
+**Example.** $(\mathbb{Z}_6, +)$ is cyclic: $\langle 1 \rangle = {0, 1, 2, 3, 4, 5}$.
 
 **Subgroups of a cyclic group:** If $G = \langle g \rangle$ with $|G| = n$, then for each divisor
 $d$ of $n$, there is exactly one subgroup of order $d$, generated by $g^{n/d}$.
@@ -186000,9 +186008,9 @@ $$
 \phi(a * b) = \phi(a) \circ \phi(b)
 $$
 
-**Kernel:** $\ker(\phi) = \{g \in G : \phi(g) = e_H\}$. The kernel is always a subgroup of $G$.
+**Kernel:** $\ker(\phi) = {g \in G : \phi(g) = e_H}$. The kernel is always a subgroup of $G$.
 
-**Image:** $\text{im}(\phi) = \{\phi(g) : g \in G\}$. The image is always a subgroup of $H$.
+**Image:** $\text{im}(\phi) = {\phi(g) : g \in G}$. The image is always a subgroup of $H$.
 
 ---
 
@@ -186339,11 +186347,11 @@ with $I_0 = \pi/2$ and $I_1 = 1$.
 
 ### Example 2: Proving a Group Isomorphism
 
-**Problem:** Show that the group $(\{1, -1, i, -i\}, \times)$ is isomorphic to the cyclic group
-$(\mathbb{Z}_4, +)$. **Solution:** Define $\phi: \mathbb{Z}_4 \to \{1, -1, i, -i\}$ by
+**Problem:** Show that the group $({1, -1, i, -i}, \times)$ is isomorphic to the cyclic group
+$(\mathbb{Z}_4, +)$. **Solution:** Define $\phi: \mathbb{Z}_4 \to {1, -1, i, -i}$ by
 $\phi(k) = i^k$. Check: $\phi$ is bijective and
 $\phi(a + b) = i^{a+b} = i^a \cdot i^b = \phi(a)\phi(b)$. The multiplication table of
-$\{1, -1, i, -i\}$ matches the addition table of $\mathbb{Z}_4$ under this mapping, confirming the
+${1, -1, i, -i}$ matches the addition table of $\mathbb{Z}_4$ under this mapping, confirming the
 isomorphism.
 
 ## Intuition
@@ -188693,10 +188701,10 @@ $$
 Summing all trapezia:
 
 $$
-\begin\{aligned\}
-\mathrm\{Total\} &= \frac\{h\}\{2\}(y_0+y_1) + \frac\{h\}\{2\}(y_1+y_2) + \cdots + \frac\{h\}\{2\}(y_\{n-1\}+y_n) \\
-&= \frac\{h\}\{2\}\left[y_0 + 2y_1 + 2y_2 + \cdots + 2y_\{n-1\} + y_n\right]
-\end\{aligned\}
+\begin{aligned}
+\mathrm{Total} &= \frac{h}{2}(y_0+y_1) + \frac{h}{2}(y_1+y_2) + \cdots + \frac{h}{2}(y_{n-1}+y_n) \\
+&= \frac{h}{2}\left[y_0 + 2y_1 + 2y_2 + \cdots + 2y_{n-1} + y_n\right]
+\end{aligned}
 $$
 
 ### 7.3 Error bound
@@ -196448,7 +196456,7 @@ independent (since $P(A \cap B) = 0 \neq P(A)P(B)$).
 ### 5.3 Pairwise and mutual independence
 
 **Definition.** Events $A_1, A_2, \ldots, A_n$ are **mutually independent** if for every subset
-$\\{i_1, \ldots, i_k\\} \subseteq \\{1, 2, \ldots, n\\}$ with $k \geq 2$:
+${i_1, \ldots, i_k} \subseteq {1, 2, \ldots, n}$ with $k \geq 2$:
 
 $$
 P(A_{i_1} \cap A_{i_2} \cap \cdots \cap A_{i_k}) = P(A_{i_1}) \cdot P(A_{i_2}) \cdots P(A_{i_k})
@@ -196677,10 +196685,10 @@ Real number to each outcome in the sample space.
 (i.e. Finite or countably infinite).
 
 **Example.** If a fair die is rolled, define $X$ = "the number shown". Then $X$ takes values in
-$\\{1, 2, 3, 4, 5, 6\\}$ So $X$ is discrete.
+${1, 2, 3, 4, 5, 6}$ So $X$ is discrete.
 
 **Example.** If a coin is tossed until the first head appears, define $X$ = "number of tosses". Then
-$X$ takes values in $\\{1, 2, 3, \ldots\\}$ Which is countably infinite.
+$X$ takes values in ${1, 2, 3, \ldots}$ Which is countably infinite.
 
 ### 10.2 Probability mass function (PMF)
 
@@ -196693,7 +196701,7 @@ Function $p(x) = P(X = x)$ Defined for all $x \in \mathbb{R}$.
 2. $\displaystyle\sum_{\mathrm{all } x} p(x) = 1$.
 
 **Proof.** Property 1 follows from non-negativity of probability. Property 2 follows because the
-Events $\\{X = x\\}$ for all possible values of $x$ form a partition of $\Omega$ So their
+Events ${X = x}$ for all possible values of $x$ form a partition of $\Omega$ So their
 probabilities sum to 1 by the normalisation axiom. $\blacksquare$
 
 ### 10.3 Cumulative distribution function (CDF)
@@ -196874,7 +196882,7 @@ Two coins are tossed. Given that at least one is heads, find the probability tha
 
 <details>
 <summary>Solution 6</summary>
-$\Omega = \{HH, HT, TH, TT\}$. $A = \{\mathrm{at least one heads}\} = \{HH, HT, TH\}$. $B = \{\mathrm{both heads}\} = \{HH\}$.
+$\Omega = {HH, HT, TH, TT}$. $A = {\mathrm{at least one heads}} = {HH, HT, TH}$. $B = {\mathrm{both heads}} = {HH}$.
 
 $P(B|A) = P(B \cap A)/P(A) = P(B)/P(A) = (1/4)/(3/4) = 1/3$.
 
@@ -196890,7 +196898,7 @@ A fair die is rolled. Let $A$ = "even number" and $B$ = "number greater than 3".
 
 <details>
 <summary>Solution 7</summary>
-$A = \{2, 4, 6\}$$B = \{4, 5, 6\}$$A \cap B = \{4, 6\}$.
+$A = {2, 4, 6}$$B = {4, 5, 6}$$A \cap B = {4, 6}$.
 
 $P(A) = 3/6 = 1/2$$P(B) = 3/6 = 1/2$$P(A \cap B) = 2/6 = 1/3$.
 
@@ -196986,7 +196994,7 @@ $P(\mathrm{flush}) = 5148/2598960 \approx 0.00198 \approx 0.2\%$.
 
 <details>
 <summary>Problem 13</summary>
-A discrete random variable $X$ has PMF $p(x) = kx$ for $x \in \{1, 2, 3, 4, 5\}$ and $p(x) = 0$ otherwise. Find the constant $k$ Then find $E(X)$ and $\mathrm{Var}(X)$.
+A discrete random variable $X$ has PMF $p(x) = kx$ for $x \in {1, 2, 3, 4, 5}$ and $p(x) = 0$ otherwise. Find the constant $k$ Then find $E(X)$ and $\mathrm{Var}(X)$.
 </details>
 
 <details>
@@ -197307,7 +197315,7 @@ $$
 
 ### 1.4 The Law of Total Probability
 
-If $\{B_1, B_2, \ldots, B_n\}$ is a partition of the sample space (mutually exclusive and
+If ${B_1, B_2, \ldots, B_n}$ is a partition of the sample space (mutually exclusive and
 exhaustive), Then for any event $A$:
 
 $$
@@ -197350,7 +197358,7 @@ $$
 \boxed{P(A \mid B) = \frac{P(B \mid A)\,P(A)}{P(B)}}
 $$
 
-Using the law of total probability in the denominator, for a partition $\{A_1, \ldots, A_n\}$:
+Using the law of total probability in the denominator, for a partition ${A_1, \ldots, A_n}$:
 
 $$
 P(A_i \mid B) = \frac{P(B \mid A_i)\,P(A_i)}{\sum_{j=1}^{n} P(B \mid A_j)\,P(A_j)}
@@ -198740,7 +198748,7 @@ Factorising: $(z - 4)(z - 9) = 0$ So $z = 4$ or $z = 9$.
 
 Substituting back: $x^2 = 4 \implies x = \pm 2$ And $x^2 = 9 \implies x = \pm 3$.
 
-Solution: $x \in \{-3, -2, 2, 3\}$.
+Solution: $x \in {-3, -2, 2, 3}$.
 
 </details>
 
@@ -199296,7 +199304,7 @@ $z = 4$ or $z = 9$.
 
 $x^2 = 4 \implies x = \pm 2$ And $x^2 = 9 \implies x = \pm 3$.
 
-Solution: $x \in \{-3, -2, 2, 3\}$.
+Solution: $x \in {-3, -2, 2, 3}$.
 
 </details>
 <b>If you get this wrong, revise:</b> [Quadratics in disguise](#8-quadratics-in-disguise)
@@ -201403,9 +201411,9 @@ $$
 \begin{aligned}
 \mathrm{Var}(Y) &= E(Y^2) - [E(Y)]^2 \\
 &= E[(aX + b)^2] - [aE(X) + b]^2 \\
-&= E[a^2X^2 + 2abX + b^2] - \\{a^2[E(X)]^2 + 2abE(X) + b^2\\} \\
+&= E[a^2X^2 + 2abX + b^2] - {a^2[E(X)]^2 + 2abE(X) + b^2} \\
 &= a^2E(X^2) + 2abE(X) + b^2 - a^2[E(X)]^2 - 2abE(X) - b^2 \\
-&= a^2\\{E(X^2) - [E(X)]^2\\} \\
+&= a^2{E(X^2) - [E(X)]^2} \\
 &= a^2\mathrm{Var}(X) \quad \blacksquare
 \end{aligned}
 $$
@@ -203174,12 +203182,12 @@ Since $0 \lt \frac{\pi}{12} \lt \frac{\pi}{2}$ (first quadrant),
 $\cos\frac{\pi}{12} > 0$.
 
 $$
-\begin\{aligned\}
-\cos\frac\{\pi\}\{12\} &= \sqrt\{\frac\{1 + \cos\frac\{\pi\}\{6\}\}\{2\}\} \\
-&= \sqrt\{\frac\{1 + \frac\{\sqrt\{3\}\}\{2\}\}\{2\}\} \\
-&= \sqrt\{\frac\{2 + \sqrt\{3\}\}\{4\}\} \\
-&= \frac\{\sqrt\{2 + \sqrt\{3\}\}\}\{2\}
-\end\{aligned\}
+\begin{aligned}
+\cos\frac{\pi}{12} &= \sqrt{\frac{1 + \cos\frac{\pi}{6}}{2}} \\
+&= \sqrt{\frac{1 + \frac{\sqrt{3}}{2}}{2}} \\
+&= \sqrt{\frac{2 + \sqrt{3}}{4}} \\
+&= \frac{\sqrt{2 + \sqrt{3}}}{2}
+\end{aligned}
 $$
 
 This can also be verified using the compound angle formula:
@@ -221177,7 +221185,7 @@ $$
 **Real-world example.** Solar radiation at Earth's orbit has intensity $\approx 1360$ W m$^{-2}$.
 The radiation pressure on a perfectly reflecting solar sail is
 $P = 2 \times 1360 / (3 \times 10^8)
-\approx 9.1 \times 10^\{-6\}$ Pa. While tiny, this is sufficient
+\approx 9.1 \times 10^{-6}$ Pa. While tiny, this is sufficient
 to propel lightweight spacecraft, the Planetary Society's LightSail 2 demonstrated solar sailing
 in 2019.
 
@@ -230381,8 +230389,8 @@ $$
 Where $n$ is the ion density (m$^{-3}$) and $\tau$ is the energy confinement time (s).
 
 **Derivation sketch.** Fusion power density:
-$P_\{\mathrm\{fus\}\} = \frac\{1\}\{4\}n^2\langle\sigma v\rangle
-E_\{\mathrm\{fus\}\}$, where
+$P_{\mathrm{fus}} = \frac{1}{4}n^2\langle\sigma v\rangle
+E_{\mathrm{fus}}$, where
 $\langle\sigma v\rangle$ is the reactivity (Maxwell-Boltzmann averaged) and the factor of $1/4$
 Accounts for equal D and T densities. Power lost by thermal conduction is
 $P_{\mathrm{loss}} = 3nkT/\tau$. Setting $P_{\mathrm{fus}} \ge P_{\mathrm{loss}}$ and substituting
@@ -230627,8 +230635,8 @@ A breeder reactor operates at 500 MW thermal power. Each fission of U-235 releas
 Production rate in kg.
 
 **Answer.** Fissions per second
-$= 500 \times 10^6 / (200 \times 10^6 \times 1.60 \times 10^\{-19\})
-= 1.5625 \times 10^\{19\}$ s$^\{-1\}$.
+$= 500 \times 10^6 / (200 \times 10^6 \times 1.60 \times 10^{-19})
+= 1.5625 \times 10^{19}$ s$^{-1}$.
 
 Pu-239 atoms produced per second $= 0.3 \times 1.5625 \times 10^{19} = 4.6875 \times 10^{18}$
 S$^{-1}$.
@@ -230698,8 +230706,8 @@ $5.0 \times 10^{12}$ Bq. The safe disposal threshold is $1.0 \times 10^6$ Bq. Ho
 Elapse before this waste can be reclassified as low-level?
 
 **Answer.** $A = A_0 \cdot 2^{-t/t_{1/2}}$ So
-$2^\{-t/t_\{1/2\}\} = A/A_0 = 10^6 / (5 \times 10^\{12\})
-= 2 \times 10^\{-7\}$.
+$2^{-t/t_{1/2}} = A/A_0 = 10^6 / (5 \times 10^{12})
+= 2 \times 10^{-7}$.
 
 $t = -t_{1/2} \cdot \log_2(2 \times 10^{-7}) = -30.2 \times \frac{\ln(2 \times 10^{-7})}{\ln 2}$
 
@@ -237168,10 +237176,10 @@ The most important natural decay chain begins with uranium-238 and ends at stabl
 Decays (8 alpha and 6 beta-minus):
 
 $$
-\prescript\{238\}\{92\}\mathrm U \xrightarrow\{\alpha\} \prescript\{234\}\{90\}\mathrm\{Th\}
-\xrightarrow\{\beta^-\} \prescript\{234\}\{91\}\mathrm\{Pa\}
-\xrightarrow\{\beta^-\} \prescript\{234\}\{92\}\mathrm U
-\xrightarrow\{\alpha\} \cdots \to \prescript\{206\}\{82\}\mathrm\{Pb\}
+\prescript{238}{92}\mathrm U \xrightarrow{\alpha} \prescript{234}{90}\mathrm{Th}
+\xrightarrow{\beta^-} \prescript{234}{91}\mathrm{Pa}
+\xrightarrow{\beta^-} \prescript{234}{92}\mathrm U
+\xrightarrow{\alpha} \cdots \to \prescript{206}{82}\mathrm{Pb}
 $$
 
 **Verification of net change:** 8 alpha decays reduce $A$ by $8 \times 4 = 32$ and $Z$ by

@@ -813,7 +813,7 @@ SAT where each clause has **exactly 3 literals**.
 
 ### 4.6 Subset Sum
 
-**Instance:** Set $S = \{s_1, s_2, \ldots, s_n\}$ of integers, target $T$.
+**Instance:** Set $S = {s_1, s_2, \ldots, s_n}$ of integers, target $T$.
 
 **Question:** Is there a subset $S' \subseteq S$ such that $\sum_{s \in S'} s = T$?
 
@@ -1189,7 +1189,7 @@ circular array.
 
 ### 3.1 Hash Functions
 
-A **hash function** $h: U \to \{0, 1, \ldots, m-1\}$ maps keys from universe $U$ to table indices.
+A **hash function** $h: U \to {0, 1, \ldots, m-1}$ maps keys from universe $U$ to table indices.
 
 **Division method:** $h(k) = k \mod m$. Choose $m$ prime, not near a power of 2.
 
@@ -1316,7 +1316,7 @@ POSTORDER(x):
 An **AVL tree** is a self-balancing BST where for every node, the heights of left and right subtrees
 differ by at most 1.
 
-**Balance factor:** $\text{bf}(v) = h(v.\text{left}) - h(v.\text{right}) \in \{-1, 0, 1\}$.
+**Balance factor:** $\text{bf}(v) = h(v.\text{left}) - h(v.\text{right}) \in {-1, 0, 1}$.
 
 **Rotations:**
 
@@ -2647,7 +2647,7 @@ $$
 | (2,14) | 2 | 14 | ✗ (overlaps with (8,11)) |
 | (12,16) | 12 | 16 | ✓ (starts at 12 ≥ 11) |
 
-**Maximum activities:** 4 → $\{(1,4), (5,7), (8,11), (12,16)\}$
+**Maximum activities:** 4 → ${(1,4), (5,7), (8,11), (12,16)}$
 
 **Key insight:** The greedy choice (earliest finish time) leaves maximum room for remaining activities. This is provably optimal by exchange argument.
 
@@ -2743,7 +2743,7 @@ analysis. Select an option to check your answer and view the explanation.
 
 ### Example 1: Hash Table, Collision Resolution
 
-**Problem:** Insert keys $\{10, 22, 31, 4, 15, 28, 17, 88\}$ into a hash table of size 11 using (a) chaining and (b) open addressing with linear probing. Use $h(k) = k \mod 11$.
+**Problem:** Insert keys ${10, 22, 31, 4, 15, 28, 17, 88}$ into a hash table of size 11 using (a) chaining and (b) open addressing with linear probing. Use $h(k) = k \mod 11$.
 
 **Solution:**
 
@@ -2935,9 +2935,9 @@ $$
 
 **Theorem 4.2 (Pascal's Identity).** $\binom{n}{r} = \binom{n-1}{r} + \binom{n-1}{r-1}$
 
-_Proof._ Every $r$-subset of $\\{1, \ldots, n\\}$ either contains $n$ (giving $\binom{n-1}{r-1}$
+_Proof._ Every $r$-subset of ${1, \ldots, n}$ either contains $n$ (giving $\binom{n-1}{r-1}$
 ways To choose the remaining $r-1$) or does not contain $n$ (giving $\binom{n-1}{r}$ ways to choose
-all $r$ From $\\{1, \ldots, n-1\\}$). $\blacksquare$
+all $r$ From ${1, \ldots, n-1}$). $\blacksquare$
 
 ### 4.3 Inclusion-Exclusion Principle
 
@@ -2975,7 +2975,7 @@ Not divisible by 2, 3, or 5: $1000 - 734 = 266$. $\blacksquare$
 <summary>Solution</summary>
 
 Let $A_3$ = multiples of 3, $A_7$ = multiples of 7, $A_5$ = multiples of 5 in
-$\\{1, \ldots, 500\\}$.
+${1, \ldots, 500}$.
 
 $|A_3| = \lfloor 500/3 \rfloor = 166$ $|A_7| = \lfloor 500/7 \rfloor = 71$
 $|A_5| = \lfloor 500/5 \rfloor = 100$.
@@ -3039,18 +3039,18 @@ at least $\lceil 400/12 \rceil = \lceil 33.33\ldots \rceil = 34$ students.
 
 </details>
 
-**Worked Example.** Show that among any $n + 1$ integers from $\\{1, 2, \ldots, 2n\\}$ Two of them
+**Worked Example.** Show that among any $n + 1$ integers from ${1, 2, \ldots, 2n}$ Two of them
 Differ by exactly $n$.
 
 <details>
 <summary>Solution</summary>
 
-Partition $\\{1, 2, \ldots, 2n\\}$ into $n$ pigeonholes: $\\{1, n+1\\}$, $\\{2, n+2\\}$, $\ldots$
-$\\{n, 2n\\}$. Each pair sums to $n + (n+k) = 2n + k$... Let me rephrase.
+Partition ${1, 2, \ldots, 2n}$ into $n$ pigeonholes: ${1, n+1}$, ${2, n+2}$, $\ldots$
+${n, 2n}$. Each pair sums to $n + (n+k) = 2n + k$... Let me rephrase.
 
-Partition into $\\{1, n+1\\}$, $\\{2, n+2\\}$, $\ldots$, $\\{n, 2n\\}$. These are $n$ disjoint sets.
-If we select $n + 1$ integers from $\\{1, \ldots, 2n\\}$ By the pigeonhole principle two must lie in
-the Same set $\\{i, n+i\\}$ And their difference is $(n + i) - i = n$. $\blacksquare$
+Partition into ${1, n+1}$, ${2, n+2}$, $\ldots$, ${n, 2n}$. These are $n$ disjoint sets.
+If we select $n + 1$ integers from ${1, \ldots, 2n}$ By the pigeonhole principle two must lie in
+the Same set ${i, n+i}$ And their difference is $(n + i) - i = n$. $\blacksquare$
 
 </details>
 
@@ -3146,7 +3146,7 @@ Checking: $C_3 = \frac{1}{4}\binom{6}{3} = \frac{1}{4} \cdot 20 = 5$. ✓
 
 ### 4.7 Generating Functions for Combinatorics
 
-The **ordinary generating function (OGF)** of a sequence $\\{a_n\\}$ is
+The **ordinary generating function (OGF)** of a sequence ${a_n}$ is
 
 $$
 G(x) = \sum_{n=0}^{\infty} a_n x^n
@@ -3166,10 +3166,10 @@ $$
 
 </div>
 
-**Key operations.** If $A(x)$ generates $\\{a_n\\}$ and $B(x)$ generates $\\{b_n\\}$:
+**Key operations.** If $A(x)$ generates ${a_n}$ and $B(x)$ generates ${b_n}$:
 
-- $A(x) + B(x)$ generates $\\{a_n + b_n\\}$ (choice between types).
-- $A(x) \cdot B(x)$ generates $\\{c_n\\}$ where $c_n = \sum_{i=0}^{n} a_i b_{n-i}$ (combining two
+- $A(x) + B(x)$ generates ${a_n + b_n}$ (choice between types).
+- $A(x) \cdot B(x)$ generates ${c_n}$ where $c_n = \sum_{i=0}^{n} a_i b_{n-i}$ (combining two
   choices).
 
 **Worked Example.** Find the number of ways to select $n$ coins from unlimited supplies of 1p, 2p,
@@ -3537,7 +3537,7 @@ Note that Dirac's theorem is a corollary of Ore’s theorem.
 <summary>Solution</summary>
 
 $K_{2,3}$ has 5 vertices. A Hamilton circuit must visit all 5 vertices and return. Label the
-Partitions as $A = \\{a_1, a_2\\}$ and $B = \\{b_1, b_2, b_3\\}$. Any cycle in a bipartite graph
+Partitions as $A = {a_1, a_2}$ and $B = {b_1, b_2, b_3}$. Any cycle in a bipartite graph
 alternates Between the two partitions. A Hamilton cycle would alternate between $A$ and $B$ Requiring
 $|A| = |B|$. But $|A| = 2 \neq 3 = |B|$ So no Hamilton circuit exists.
 
@@ -3551,7 +3551,7 @@ $b_1, a_1, b_2, a_2, b_3$.
 
 </details>
 
-**Worked Example.** Let $G$ have vertices $\\{1, 2, 3, 4, 5\\}$ and edges
+**Worked Example.** Let $G$ have vertices ${1, 2, 3, 4, 5}$ and edges
 $12, 23, 34, 45, 51, 13, 35$. Does $G$ have an Euler circuit or Euler path?
 
 <details>
@@ -3594,13 +3594,13 @@ _Proof (necessity)._ If a matching covers $X$ Each $x \in S$ is matched to a dis
 $|N(S)| \geq |S|$.
 
 _Proof (sufficiency by induction on $|X|$)._ Base case $|X| = 1$: Hall's condition gives
-$|N(\\{x\\})| \geq 1$ So $x$ has a neighbour, and we can match $x$ to it.
+$|N({x})| \geq 1$ So $x$ has a neighbour, and we can match $x$ to it.
 
 Inductive step. Consider two cases.
 
 _Case 1:_ For every nonempty proper subset $S \subsetneq X$, $|N(S)| \gt |S|$. Pick any edge $xy$.
-In $G' = G - \\{x, y\\}$ Hall’s condition still holds (removing one element from each side preserves
-the Strict inequality). By the induction hypothesis, $X \setminus \\{x\\}$ can be matched in $G'$.
+In $G' = G - {x, y}$ Hall’s condition still holds (removing one element from each side preserves
+the Strict inequality). By the induction hypothesis, $X \setminus {x}$ can be matched in $G'$.
 Adding $xy$ Gives the desired matching.
 
 _Case 2:_ There exists a nonempty proper $T \subsetneq X$ with $|N(T)| = |T|$. Match $T$ to $N(T)$
@@ -3615,7 +3615,7 @@ Where the inequality uses Hall's condition on $S \cup T$ in $G$. By the inductio
 $X \setminus T$ can be matched in $G''$. Combining with the matching on $T$ gives the result.
 $\blacksquare$
 
-**Worked Example.** Let $X = \\{a, b, c, d\\}$ and $Y = \\{1, 2, 3, 4, 5\\}$ with edges $a$--$1,2$;
+**Worked Example.** Let $X = {a, b, c, d}$ and $Y = {1, 2, 3, 4, 5}$ with edges $a$--$1,2$;
 $b$--$1,2$; $c$--$2,3$; $d$--$3,4,5$. Does a matching covering $X$ exist?
 
 <details>
@@ -3624,11 +3624,11 @@ $b$--$1,2$; $c$--$2,3$; $d$--$3,4,5$. Does a matching covering $X$ exist?
 Check Hall's condition for every subset $S \subseteq X$:
 
 - $|S| = 1$: each vertex has at least 1 neighbour. ✓
-- $|S| = 2$: $N(\\{a, b\\}) = \\{1, 2\\}$, $|N| = 2$. $N(\\{a, c\\}) = \\{1, 2, 3\\}$, $|N| = 3$.
+- $|S| = 2$: $N({a, b}) = {1, 2}$, $|N| = 2$. $N({a, c}) = {1, 2, 3}$, $|N| = 3$.
   Similarly all pairs have $|N| \geq 2$. ✓
-- $|S| = 3$: $N(\\{a, b, c\\}) = \\{1, 2, 3\\}$, $|N| = 3$.
-  $N(\\{a, c, d\\}) = \\{1, 2, 3, 4, 5\\}$, $|N| = 5$. All triples have $|N| \geq 3$. ✓
-- $|S| = 4$: $N(X) = \\{1, 2, 3, 4, 5\\}$, $|N| = 5 \geq 4$. ✓
+- $|S| = 3$: $N({a, b, c}) = {1, 2, 3}$, $|N| = 3$.
+  $N({a, c, d}) = {1, 2, 3, 4, 5}$, $|N| = 5$. All triples have $|N| \geq 3$. ✓
+- $|S| = 4$: $N(X) = {1, 2, 3, 4, 5}$, $|N| = 5 \geq 4$. ✓
 
 Hall's condition is satisfied, so a matching exists. One such matching: $a$--$1$, $b$--$2$ $c$--$3$,
 $d$--$4$.
@@ -3642,7 +3642,7 @@ A **flow network** is a directed graph $G = (V, E)$ with a **source** $s$ A **si
 $f : E \to \mathbb{R}_{\geq 0}$ Satisfies:
 
 1. **Capacity constraint:** $0 \leq f(e) \leq c(e)$ for all $e \in E$.
-2. **Flow conservation:** for all $v \in V \setminus \\{s, t\\}$
+2. **Flow conservation:** for all $v \in V \setminus {s, t}$
    $\sum_{e\; \mathrm{into{}\; v} f(e)} = \sum_{e\; \mathrm{out\; of{}\; v} f(e)}$.
 
 The **value** of a flow is
@@ -4000,12 +4000,12 @@ If you get this wrong, revise: Section 2.3.
 <summary>Solution</summary>
 
 Suppose the set $S$ of all infinite binary sequences is countable, so
-$S = \\{s_1, s_2, s_3, \ldots\\}$ Where $s_i = (s_{i1}, s_{i2}, s_{i3}, \ldots)$ with each
-$s_{ij} \in \\{0, 1\\}$.
+$S = {s_1, s_2, s_3, \ldots}$ Where $s_i = (s_{i1}, s_{i2}, s_{i3}, \ldots)$ with each
+$s_{ij} \in {0, 1}$.
 
 Define $t = (t_1, t_2, t_3, \ldots)$ by $t_i = 1 - s_{ii}$ (flip the $i$-th bit of the $i$-th
 Sequence). Then $t \in S$ but $t \neq s_i$ for every $i$ (they differ in position $i$). This
-Contradicts $S = \\{s_1, s_2, \ldots\\}$. Therefore $S$ is uncountable. $\blacksquare$
+Contradicts $S = {s_1, s_2, \ldots}$. Therefore $S$ is uncountable. $\blacksquare$
 
 If you get this wrong, revise: Section 2.4.
 
@@ -4074,7 +4074,7 @@ If you get this wrong, revise: Section 3.4.
 
 _Base case:_ $n = 2$ is prime, hence a product of primes.
 
-_Inductive step:_ Assume every integer in $\\{2, \ldots, k\\}$ is a product of primes ($k \geq 2$).
+_Inductive step:_ Assume every integer in ${2, \ldots, k}$ is a product of primes ($k \geq 2$).
 If $k + 1$ is prime, done. If $k + 1$ is composite, then $k + 1 = ab$ where $2 \leq a, b \leq k$. By
 the induction hypothesis, both $a$ and $b$ are products of primes, so $k + 1 = ab$ is too.
 $\blacksquare$
@@ -4170,16 +4170,16 @@ If you get this wrong, revise: Section 5.5.
 
 </details>
 
-**Problem 19.** In the bipartite graph with partitions $X = \\{1, 2, 3\\}$ and
-$Y = \\{a, b, c, d\\}$ And edges $1$--$a,b$; $2$--$b,c$; $3$--$c,d$ Verify Hall's condition and find
+**Problem 19.** In the bipartite graph with partitions $X = {1, 2, 3}$ and
+$Y = {a, b, c, d}$ And edges $1$--$a,b$; $2$--$b,c$; $3$--$c,d$ Verify Hall's condition and find
 a matching covering $X$.
 
 <details>
 <summary>Solution</summary>
 
-Neighbourhoods: $N(\\{1\\}) = \\{a, b\\}$, $N(\\{2\\}) = \\{b, c\\}$, $N(\\{3\\}) = \\{c, d\\}$.
-$N(\\{1, 2\\}) = \\{a, b, c\\}$, $N(\\{1, 3\\}) = \\{a, b, c, d\\}$,
-$N(\\{2, 3\\}) = \\{b, c, d\\}$. $N(\\{1, 2, 3\\}) = \\{a, b, c, d\\}$.
+Neighbourhoods: $N({1}) = {a, b}$, $N({2}) = {b, c}$, $N({3}) = {c, d}$.
+$N({1, 2}) = {a, b, c}$, $N({1, 3}) = {a, b, c, d}$,
+$N({2, 3}) = {b, c, d}$. $N({1, 2, 3}) = {a, b, c, d}$.
 
 All satisfy $|N(S)| \geq |S|$. A matching: $1$--$a$, $2$--$b$, $3$--$c$.
 
@@ -4302,7 +4302,7 @@ $$
 a + b = \frac{p}{q} + \frac{r}{s} = \frac{ps + rq}{qs}
 $$
 
-Since $ps + rq \in \mathbb{Z}$ and $qs \in \mathbb{Z} \setminus \\{0\\}$ The sum $a + b$
+Since $ps + rq \in \mathbb{Z}$ and $qs \in \mathbb{Z} \setminus {0}$ The sum $a + b$
 is rational. $\blacksquare$
 
 </details>
@@ -4377,7 +4377,7 @@ $\blacksquare$
 
 _Base case:_ $n = 2$ is prime, so it is a (trivial) product of primes.
 
-_Inductive step:_ Assume every integer in $\\{2, 3, \ldots, k\\}$ factors into primes, where
+_Inductive step:_ Assume every integer in ${2, 3, \ldots, k}$ factors into primes, where
 $k \geq 2$. Consider $n = k + 1$.
 
 If $k + 1$ is prime, it is already a product of primes (itself).
@@ -4429,10 +4429,10 @@ $m$), And $P(m - 1) \implies P(m)$ by the inductive hypothesis, so $P(m)$ is tru
 $m \in S$. Therefore $S = \emptyset$ and $P(n)$ holds for all $n \geq 0$.
 
 _Proof (induction implies WOP)._ Let $S \subseteq \mathbb{N}$ be nonempty. We prove by
-induction that If $S \cap \\{0, 1, \ldots, n\\} \neq \emptyset$ Then $S$ has a least element. For
+induction that If $S \cap {0, 1, \ldots, n} \neq \emptyset$ Then $S$ has a least element. For
 $n = 0$, $S$ Contains $0$ Which is the least element. Assume the claim for $n = k$. If
-$0 \in S \cap \\{0, \ldots, k+1\\}$ Then $0$ is the least element. Otherwise
-$S \cap \\{0, \ldots, k+1\\} = S \cap \\{1, \ldots, k+1\\}$ And by The induction hypothesis applied
+$0 \in S \cap {0, \ldots, k+1}$ Then $0$ is the least element. Otherwise
+$S \cap {0, \ldots, k+1} = S \cap {1, \ldots, k+1}$ And by The induction hypothesis applied
 to the shifted set, a least element exists. $\blacksquare$
 
 **Worked Example.** Use the WOP to prove that every $n \geq 1$ can be written as a sum of distinct
@@ -4792,7 +4792,7 @@ Logic.
 $(A \lor B)$ Where $A$ and $B$ are (possibly empty) sets of literals and $x$ is a propositional
 Variable.
 
-**Resolution refutation.** To show that clauses $\{C_1, \ldots, C_k\}$ entail clause $C$:
+**Resolution refutation.** To show that clauses ${C_1, \ldots, C_k}$ entail clause $C$:
 
 1. Add $\neg C$ to the clause set.
 2. Repeatedly apply the resolution rule to derive new clauses.
@@ -4801,7 +4801,7 @@ Variable.
 **Theorem 1.3 (Refutation completeness).** If a set of clauses is unsatisfiable, the empty clause
 Can be derived by resolution.
 
-**Worked Example.** Show that $\{p \lor q,\; \neg p \lor r,\; \neg q \lor \neg r\}$ entails
+**Worked Example.** Show that ${p \lor q,\; \neg p \lor r,\; \neg q \lor \neg r}$ entails
 $\neg r$.
 
 <details>
@@ -4895,7 +4895,7 @@ URL: https://computer-science.wyattau.com/1-discrete-mathematics/6_recurrence-re
 
 ### 6.1 Definition
 
-A **recurrence relation** defines a sequence $\{a_n\}$ by expressing $a_n$ in terms of previous
+A **recurrence relation** defines a sequence ${a_n}$ by expressing $a_n$ in terms of previous
 terms.
 
 **Example.** Fibonacci: $F_n = F_{n-1} + F_{n-2}$ With $F_0 = 0$, $F_1 = 1$.
@@ -4947,7 +4947,7 @@ So $a_n = (1 + 2n) \cdot 2^n$. $\blacksquare$
 
 ### 6.4 Generating Functions
 
-The **generating function** of a sequence $\{a_n\}$ is
+The **generating function** of a sequence ${a_n}$ is
 
 $$
 G(x) = \sum_{n=0}^{\infty} a_n x^n
@@ -5161,7 +5161,7 @@ $$
 (A \cup B)^c = A^c \cap B^c, \quad (A \cap B)^c = A^c \cup B^c
 $$
 
-**Power set:** $\mathcal{P}(A) = \\{B : B \subseteq A\\}$. If $|A| = n$ Then
+**Power set:** $\mathcal{P}(A) = {B : B \subseteq A}$. If $|A| = n$ Then
 $|\mathcal{P}(A)| = 2^n$.
 
 ### 2.2 Relations
@@ -5205,7 +5205,7 @@ exactly 5 equivalence classes, forming the quotient $\mathbb{Z}/5\mathbb{Z}$.
 
 </details>
 
-**Worked Example.** Let $\preceq$ be divisibility on $A = \\{1, 2, 3, 4, 6, 12\\}$: $a \preceq b$
+**Worked Example.** Let $\preceq$ be divisibility on $A = {1, 2, 3, 4, 6, 12}$: $a \preceq b$
 iff $a \mid b$. Verify this is a partial order and identify the cover relations.
 
 <details>
@@ -5303,7 +5303,7 @@ $\blacksquare$
 
 _Proof (Diagonal argument)._ Suppose for contradiction that $\mathbb{R}$ is countable. Then
 the Interval $[0, 1)$ can be listed as $r_1, r_2, r_3, \ldots$ where each $r_i$ has a unique decimal
-Expansion $r_i = 0.d_{i1}d_{i2}d_{i3}\ldots$ with each $d_{ij} \in \\{0, 1, \ldots, 9\\}$ (choosing
+Expansion $r_i = 0.d_{i1}d_{i2}d_{i3}\ldots$ with each $d_{ij} \in {0, 1, \ldots, 9}$ (choosing
 the expansion that does not end in all 9s to avoid dual representations).
 
 Define $s = 0.s_1 s_2 s_3 \ldots$ by
@@ -5313,7 +5313,7 @@ s_i = \begin{cases} 5 & \mathrm{if}\; d_{ii} \neq 5 \\ 6 & \mathrm{if}\; d_{ii} 
 $$
 
 Then $s \in [0, 1)$ and $s$ differs from $r_i$ in the $i$-th decimal place for every $i$ So
-$s \notin \\{r_1, r_2, \ldots\\}$ Contradicting the assumption that the list was complete. Therefore
+$s \notin {r_1, r_2, \ldots}$ Contradicting the assumption that the list was complete. Therefore
 $\mathbb{R}$ is uncountable. $\blacksquare$
 
 ## Intuition
@@ -5533,18 +5533,18 @@ $\blacksquare$
 <details>
 <summary>Worked Example: Greedy Set Cover</summary>
 
-Universe $U = \\{1, 2, 3, 4, 5, 6\\}$. Sets: $S_1 = \\{1, 2, 3\\}$, $S_2 = \\{2, 4\\}$,
-$S_3 = \\{3, 5, 6\\}$, $S_4 = \\{4, 5\\}$, $S_5 = \\{1, 4, 6\\}$. All sets have equal cost 1.
+Universe $U = {1, 2, 3, 4, 5, 6}$. Sets: $S_1 = {1, 2, 3}$, $S_2 = {2, 4}$,
+$S_3 = {3, 5, 6}$, $S_4 = {4, 5}$, $S_5 = {1, 4, 6}$. All sets have equal cost 1.
 
 **Greedy:**
 
-1. Pick $S_1$ (covers 3 elements, tied with $S_3$). Covered: $\\{1, 2, 3\\}$.
-2. Remaining: $\\{4, 5, 6\\}$. $S_3$ covers $\\{5, 6\\}$ (2 new), $S_4$ covers $\\{4, 5\\}$ (2 new),
-   $S_5$ covers $\\{4, 6\\}$ (2 new). Pick $S_3$. Covered: $\\{1, 2, 3, 5, 6\\}$.
-3. Remaining: $\\{4\\}$. Pick $S_2$ (or $S_4$ or $S_5$). Covered: $\\{1, 2, 3, 4, 5, 6\\}$.
+1. Pick $S_1$ (covers 3 elements, tied with $S_3$). Covered: ${1, 2, 3}$.
+2. Remaining: ${4, 5, 6}$. $S_3$ covers ${5, 6}$ (2 new), $S_4$ covers ${4, 5}$ (2 new),
+   $S_5$ covers ${4, 6}$ (2 new). Pick $S_3$. Covered: ${1, 2, 3, 5, 6}$.
+3. Remaining: ${4}$. Pick $S_2$ (or $S_4$ or $S_5$). Covered: ${1, 2, 3, 4, 5, 6}$.
 
-**Greedy solution:** $\\{S_1, S_3, S_2\\}$ Size 3. **Optimal:** $\\{S_1, S_5, S_4\\}$ or
-$\\{S_3, S_5, S_2\\}$ Size 3. Here greedy is optimal, but it is a $\ln n$-approximation.
+**Greedy solution:** ${S_1, S_3, S_2}$ Size 3. **Optimal:** ${S_1, S_5, S_4}$ or
+${S_3, S_5, S_2}$ Size 3. Here greedy is optimal, but it is a $\ln n$-approximation.
 
 </details>
 
@@ -5646,7 +5646,7 @@ $\leq 4^{-k}$.
 
 #### 6.3.3 Hashing with Universal Hash Functions
 
-**Definition.** A family $\mathcal{H}$ of hash functions from $U$ to $\\{0, \ldots, m - 1\\}$ is
+**Definition.** A family $\mathcal{H}$ of hash functions from $U$ to ${0, \ldots, m - 1}$ is
 **universal** if for any distinct $x, y \in U$, $\Pr_{h \in \mathcal{H}}[h(x) = h(y)] \leq 1/m$.
 
 **Theorem 6.8.** With a universal hash family and chaining, the expected number of collisions for
@@ -6209,7 +6209,7 @@ A **flow** is a function $f : V \times V \to \mathbb{R}_{\geq 0}$ satisfying:
 
 1. **Capacity constraint:** $0 \leq f(u, v) \leq c(u, v)$ for all $(u, v) \in E$.
 2. **Flow conservation:** $\sum_{v \in V} f(v, u) = \sum_{v \in V} f(u, v)$ for all
-   $u \in V \setminus \{s, t\}$.
+   $u \in V \setminus {s, t}$.
 
 The **value of a flow** is
 $|f| = \sum_{v \in V} f(s, v) - \sum_{v \in V} f(v, s) = \sum_{v \in V} f(v, t) - \sum_{v \in V} f(t, v)$.
@@ -6340,7 +6340,7 @@ So there is no augmenting path. The algorithm terminates.
 
 **Maximum flow value:** $|f| = f(s,a) + f(s,b) = 10 + 8 = 18$.
 
-**Verify with min-cut:** The set $S = \{s\}$, $T = V \setminus S$. Cut capacity =
+**Verify with min-cut:** The set $S = {s}$, $T = V \setminus S$. Cut capacity =
 $c(s,a) + c(s,b) = 10 + 8 = 18$. Since the flow equals the cut, it is maximum.
 
 But wait, let me verify the flow conservation at each node:
@@ -6365,7 +6365,7 @@ found in $O(V E^2)$ time using Edmonds-Karp.
 
 **Hall's Theorem via max-flow.** A bipartite graph has a matching covering $L$ if and only if
 $|N(S)| \geq |S|$ for all $S \subseteq L$. This follows from max-flow min-cut: the cut
-$(\{s\} \cup S \cup N(S), \ldots)$ has capacity $|L| - |S| + |N(S)|$. Hall's condition ensures this
+$({s} \cup S \cup N(S), \ldots)$ has capacity $|L| - |S| + |N(S)|$. Hall's condition ensures this
 is at least $|L|$.
 
 **Other applications:**
@@ -6450,7 +6450,7 @@ maximum-weight subset of non-overlapping intervals.
 $f_i \leq s_j$).
 
 $$
-OPT(j) = \max\{w_j + OPT(p(j)),\ OPT(j-1)\}
+OPT(j) = \max{w_j + OPT(p(j)),\ OPT(j-1)}
 $$
 
 Base case: $OPT(0) = 0$.
@@ -6461,9 +6461,9 @@ DP itself. Total: $O(n \log n)$.
 **Theorem 2.1.** The weighted interval scheduling DP correctly computes the maximum weight of
 non-overlapping intervals.
 
-_Proof._ By strong induction on $j$. For the optimal solution for intervals $\{1, \ldots, j\}$ Either
-interval $j$ is included (then the remaining solution is optimal for $\{1, \ldots, p(j)\}$ By optimal
-substructure) or it is not (then the solution is optimal for $\{1, \ldots, j-1\}$). The recurrence
+_Proof._ By strong induction on $j$. For the optimal solution for intervals ${1, \ldots, j}$ Either
+interval $j$ is included (then the remaining solution is optimal for ${1, \ldots, p(j)}$ By optimal
+substructure) or it is not (then the solution is optimal for ${1, \ldots, j-1}$). The recurrence
 considers both cases. $\blacksquare$
 
 <details>
@@ -6528,7 +6528,7 @@ Where $d$ is the depth of the node and $d_j$ is the depth of dummy key $j$.
 **DP formulation:** Let $e[i, j]$ be the expected search cost for keys $k_i, \ldots, k_j$.
 
 $$
-e[i, j] = \begin{cases} q_{i-1} & \text{if}  j = i - 1 \\ \min_{r=i}^{j}\{e[i, r-1] + e[r+1, j] + w(i, j)\} & \text{if}  i \leq j \end{cases}
+e[i, j] = \begin{cases} q_{i-1} & \text{if}  j = i - 1 \\ \min_{r=i}^{j}{e[i, r-1] + e[r+1, j] + w(i, j)} & \text{if}  i \leq j \end{cases}
 $$
 
 Where $w(i, j) = \sum_{l=i}^{j} p_l + \sum_{l=i-1}^{j} q_l$ is the total probability of the subtree.
@@ -6581,7 +6581,7 @@ Optimal BST: root = $k_2 = 2$ Left child = $k_1 = 1$ Right child = $k_3 = 3$. Ex
 ### 2.3 Bitmask Dynamic Programming
 
 Bitmask DP is used when the state involves a subset of $n$ elements (with $n \leq 20$ ). The bitmask
-$S \subseteq \{0, \ldots, n-1\}$ is represented as an integer where bit $i$ is set iff $i \in S$.
+$S \subseteq {0, \ldots, n-1}$ is represented as an integer where bit $i$ is set iff $i \in S$.
 
 **The Travelling Salesman Problem (TSP).** Find the shortest tour visiting all $n$ cities exactly
 once and returning to the start.
@@ -6593,12 +6593,12 @@ $$
 **Recurrence:**
 
 $$
-dp[S][i] = \min_{j \in S, j \neq i} \{dp[S \setminus \{i\}][j] + \text{dist}(j, i)\}
+dp[S][i] = \min_{j \in S, j \neq i} {dp[S \setminus {i}][j] + \text{dist}(j, i)}
 $$
 
-**Base case:** $dp[\{0\}][0] = 0$, $dp[S][i] = \infty$ for $i \notin S$.
+**Base case:** $dp[{0}][0] = 0$, $dp[S][i] = \infty$ for $i \notin S$.
 
-**Answer:** $\min_i \{dp[\{0, 1, \ldots, n-1\}][i] + \text{dist}(i, 0)\}$.
+**Answer:** $\min_i {dp[{0, 1, \ldots, n-1}][i] + \text{dist}(i, 0)}$.
 
 **Running time:** $O(2^n \cdot n^2)$.
 
@@ -6609,7 +6609,7 @@ space.
 
 #### 2.4.1 Divide and Conquer DP
 
-When the recurrence has the form $dp[i][j] = \min_{k < j} \{dp[i-1][k] + C(k, j)\}$ and the optimal
+When the recurrence has the form $dp[i][j] = \min_{k < j} {dp[i-1][k] + C(k, j)}$ and the optimal
 $k$ is monotone in $j$ We can use divide and conquer to compute each row in $O(n \log n)$ instead of
 $O(n^2)$.
 
@@ -6619,7 +6619,7 @@ point is monotone.
 
 #### 2.4.2 Convex Hull Trick
 
-When the recurrence is $dp[i] = \min_j \{dp[j] + a[i] \cdot b[j] + c[j]\}$ And the lines
+When the recurrence is $dp[i] = \min_j {dp[j] + a[i] \cdot b[j] + c[j]}$ And the lines
 $y = b[j] \cdot x + (dp[j] + c[j])$ are added in order of slope, we can maintain a convex hull of
 lines and query in $O(\log n)$ per step.
 
@@ -6728,7 +6728,7 @@ $$
 ### 3.4 Aho-Corasick Algorithm
 
 The **Aho-Corasick algorithm** finds all occurrences of a set of patterns
-$\{P_1, P_2, \ldots, P_k\}$ in a text $T$ in $O(n + m + z)$ time, where $m = \sum |P_i|$ and $z$ is
+${P_1, P_2, \ldots, P_k}$ in a text $T$ in $O(n + m + z)$ time, where $m = \sum |P_i|$ and $z$ is
 the number of matches.
 
 **Structure:** A trie of all patterns augmented with **failure links** (similar to KMP's prefix
@@ -6878,13 +6878,13 @@ $n$ prime) is at most $1/4$ per random witness.
 **Algorithm:**
 
 1. Write $n - 1 = 2^s \cdot d$ with $d$ odd.
-2. Pick random $a \in \{2, \ldots, n-2\}$.
+2. Pick random $a \in {2, \ldots, n-2}$.
 3. Compute $x = a^d \bmod n$. If $x = 1$ or $x = n - 1$ Declare "probably prime."
 4. For $r = 1, \ldots, s - 1$: compute $x = x^2 \bmod n$. If $x = n - 1$ Declare "probably prime." If
    $x = 1$ Declare "composite."
 5. If we reach $r = s$ without $x = n - 1$ Declare "composite."
 
-**Theorem 6.1.** If $n$ is an odd composite number, the Miller-Rabin test declares $n$ "probably prime" for at most $(n-1)/4$ choices of $a \in \{2, \ldots, n-2\}$.
+**Theorem 6.1.** If $n$ is an odd composite number, the Miller-Rabin test declares $n$ "probably prime" for at most $(n-1)/4$ choices of $a \in {2, \ldots, n-2}$.
 
 **Running time:** $O(k \log^3 n)$ for $k$ iterations, using fast modular exponentiation.
 
@@ -6946,7 +6946,7 @@ edge on $C$. Then $(u, v)$ is not in any minimum spanning tree.
 
 _Proof._ Suppose $(u, v)$ is in some MST $T$. Removing $(u, v)$ from $T$ disconnects it into two
 components. Since $(u, v)$ is on cycle $C$ There exists another edge $(x, y)$ on $C$ connecting the
-two components. Adding $(x, y)$ to $T - \{(u, v)\}$ gives a spanning tree $T'$. Since
+two components. Adding $(x, y)$ to $T - {(u, v)}$ gives a spanning tree $T'$. Since
 $w(x, y) < w(u, v)$ (because $(u, v)$ is the maximum-weight edge on $C$),
 $w(T') < w(T)$ Contradicting minimality. $\blacksquare$
 
@@ -6976,7 +6976,7 @@ Start at vertex $A$. Key values: $A = 0$, $B = \infty$, $C = \infty$, $D = \inft
 - $C$: $\min(\infty, 1) = 1$ Parent = $A$.
 - $E$: $\min(\infty, 6) = 6$ Parent = $A$.
 
-Keys: $B=4$, $C=1$, $D=\infty$, $E=6$. MST edges: $\{(A,C)\}$.
+Keys: $B=4$, $C=1$, $D=\infty$, $E=6$. MST edges: ${(A,C)}$.
 
 **Step 2:** Extract $C$ (key = 1). Update neighbours:
 
@@ -6984,19 +6984,19 @@ Keys: $B=4$, $C=1$, $D=\infty$, $E=6$. MST edges: $\{(A,C)\}$.
 - $D$: $\min(\infty, 8) = 8$ Parent = $C$.
 - $E$: $\min(6, 7) = 6$ Parent stays $A$.
 
-Keys: $B=2$, $D=8$, $E=6$. MST edges: $\{(A,C), (C,B)\}$.
+Keys: $B=2$, $D=8$, $E=6$. MST edges: ${(A,C), (C,B)}$.
 
 **Step 3:** Extract $B$ (key = 2). Update neighbours:
 
 - $D$: $\min(8, 5) = 5$ Parent = $B$. (Update!)
 
-Keys: $D=5$, $E=6$. MST edges: $\{(A,C), (C,B), (B,D)\}$.
+Keys: $D=5$, $E=6$. MST edges: ${(A,C), (C,B), (B,D)}$.
 
 **Step 4:** Extract $D$ (key = 5). Update neighbours:
 
 - $E$: $\min(6, 3) = 3$ Parent = $D$. (Update!)
 
-Keys: $E=3$. MST edges: $\{(A,C), (C,B), (B,D), (D,E)\}$.
+Keys: $E=3$. MST edges: ${(A,C), (C,B), (B,D), (D,E)}$.
 
 **Step 5:** Extract $E$ (key = 3). No unvisited neighbours.
 
@@ -7081,20 +7081,20 @@ DFS from $A$:
 - lowlink[$H$] = 6 $\neq$ 7. Not root.
 - Back to $G$: lowlink[$G$] = min(6, 6) = 6.
 - lowlink[$G$] = 6 = index[$G$] = 6. Root! Pop SCC: $G, H$.
-- SCC 1: $\{G, H\}$.
+- SCC 1: ${G, H}$.
 - Back to $F$: lowlink[$F$] = min(3, 3) = 3. (Not updated by $G$ since $G$ is no longer on stack.)
 - lowlink[$F$] = 3 $\neq$ 5. Not root.
 - Back to $E$: lowlink[$E$] = min(4, 3) = 3. Not root.
 - Back to $D$: lowlink[$D$] = min(3, 3) = 3.
 - lowlink[$D$] = 3 = index[$D$] = 3. Root! Pop SCC: $D, E, F$.
-- SCC 2: $\{D, E, F\}$.
+- SCC 2: ${D, E, F}$.
 - Back to $B$: lowlink[$B$] = min(0, 3)... Wait, $D$ is no longer on stack, so we don't update.
   Lowlink[$B$] = 0. Not root.
 - Back to $A$: lowlink[$A$] = min(0, 0) = 0.
 - lowlink[$A$] = 0 = index[$A$] = 0. Root! Pop SCC: $C, B, A$.
-- SCC 3: $\{A, B, C\}$.
+- SCC 3: ${A, B, C}$.
 
-SCCs: $\{A, B, C\}$, $\{D, E, F\}$, $\{G, H\}$.
+SCCs: ${A, B, C}$, ${D, E, F}$, ${G, H}$.
 
 </details>
 
@@ -7720,7 +7720,7 @@ subset of non-overlapping jobs. Jobs: (1, 3, 50), (2, 5, 10), (4, 6, 40), (6, 9,
 dummy probabilities (0.05, 0.05, 0.0, 0.0, 0.05).
 
 **Problem 8.** Apply the convex hull trick to solve the DP:
-$dp[i] = \min_{j < i} \{dp[j] + (i - j)^2\}$ for $i = 0, \ldots, n$.
+$dp[i] = \min_{j < i} {dp[j] + (i - j)^2}$ for $i = 0, \ldots, n$.
 
 ### 7.3 String Algorithms (Problems 9--11)
 
@@ -7746,8 +7746,8 @@ $d(A,B) = d(B,A) = 3$, $d(A,C) = 7$, $d(A,D) = 5$, $d(A,E) = 2$, $d(B,C) = 4$, $
 $d(B,E) = 8$, $d(C,D) = 3$, $d(C,E) = 6$, $d(D,E) = 5$. Compute the MST, the Eulerian tour, and the
 shortcut tour.
 
-**Problem 15.** Apply the greedy set cover algorithm to: $U = \{1, 2, 3, 4, 5, 6\}$,
-$\mathcal{S} = \{S_1 = \{1, 2, 3\}, S_2 = \{2, 4\}, S_3 = \{3, 5, 6\}, S_4 = \{1, 4, 5\}, S_5 = \{4, 6\}\}$.
+**Problem 15.** Apply the greedy set cover algorithm to: $U = {1, 2, 3, 4, 5, 6}$,
+$\mathcal{S} = {S_1 = {1, 2, 3}, S_2 = {2, 4}, S_3 = {3, 5, 6}, S_4 = {1, 4, 5}, S_5 = {4, 6}}$.
 Compare with the optimal cover.
 
 <details>
@@ -7757,47 +7757,47 @@ TSP with 5 cities (0-indexed), starting and ending at city 0.
 
 $dp[S][i]$ = minimum cost to visit cities in set $S$ Starting at 0, ending at $i$.
 
-Base case: $dp[\{0\}][0] = 0$.
+Base case: $dp[{0}][0] = 0$.
 
-$dp[\{0,1\}][1] = dp[\{0\}][0] + D[0][1] = 0 + 3 = 3$.
-$dp[\{0,2\}][2] = dp[\{0\}][0] + D[0][2] = 0 + 1 = 1$.
-$dp[\{0,3\}][3] = dp[\{0\}][0] + D[0][3] = 0 + 5 = 5$.
-$dp[\{0,4\}][4] = dp[\{0\}][0] + D[0][4] = 0 + 2 = 2$.
+$dp[{0,1}][1] = dp[{0}][0] + D[0][1] = 0 + 3 = 3$.
+$dp[{0,2}][2] = dp[{0}][0] + D[0][2] = 0 + 1 = 1$.
+$dp[{0,3}][3] = dp[{0}][0] + D[0][3] = 0 + 5 = 5$.
+$dp[{0,4}][4] = dp[{0}][0] + D[0][4] = 0 + 2 = 2$.
 
-$dp[\{0,1,2\}][1] = dp[\{0,2\}][2] + D[2][1] = 1 + 6 = 7$.
-$dp[\{0,1,2\}][2] = dp[\{0,1\}][1] + D[1][2] = 3 + 6 = 9$.
+$dp[{0,1,2}][1] = dp[{0,2}][2] + D[2][1] = 1 + 6 = 7$.
+$dp[{0,1,2}][2] = dp[{0,1}][1] + D[1][2] = 3 + 6 = 9$.
 
-$dp[\{0,1,3\}][1] = dp[\{0,3\}][3] + D[3][1] = 5 + 4 = 9$.
-$dp[\{0,1,3\}][3] = dp[\{0,1\}][1] + D[1][3] = 3 + 4 = 7$.
+$dp[{0,1,3}][1] = dp[{0,3}][3] + D[3][1] = 5 + 4 = 9$.
+$dp[{0,1,3}][3] = dp[{0,1}][1] + D[1][3] = 3 + 4 = 7$.
 
-$dp[\{0,1,4\}][1] = dp[\{0,4\}][4] + D[4][1] = 2 + 3 = 5$.
-$dp[\{0,1,4\}][4] = dp[\{0,1\}][1] + D[1][4] = 3 + 3 = 6$.
+$dp[{0,1,4}][1] = dp[{0,4}][4] + D[4][1] = 2 + 3 = 5$.
+$dp[{0,1,4}][4] = dp[{0,1}][1] + D[1][4] = 3 + 3 = 6$.
 
-$dp[\{0,2,3\}][2] = dp[\{0,3\}][3] + D[3][2] = 5 + 2 = 7$.
-$dp[\{0,2,3\}][3] = dp[\{0,2\}][2] + D[2][3] = 1 + 2 = 3$.
+$dp[{0,2,3}][2] = dp[{0,3}][3] + D[3][2] = 5 + 2 = 7$.
+$dp[{0,2,3}][3] = dp[{0,2}][2] + D[2][3] = 1 + 2 = 3$.
 
-$dp[\{0,2,4\}][2] = dp[\{0,4\}][4] + D[4][2] = 2 + 1 = 3$.
-$dp[\{0,2,4\}][4] = dp[\{0,2\}][2] + D[2][4] = 1 + 1 = 2$.
+$dp[{0,2,4}][2] = dp[{0,4}][4] + D[4][2] = 2 + 1 = 3$.
+$dp[{0,2,4}][4] = dp[{0,2}][2] + D[2][4] = 1 + 1 = 2$.
 
-$dp[\{0,3,4\}][3] = dp[\{0,4\}][4] + D[4][3] = 2 + 7 = 9$.
-$dp[\{0,3,4\}][4] = dp[\{0,3\}][3] + D[3][4] = 5 + 7 = 12$.
+$dp[{0,3,4}][3] = dp[{0,4}][4] + D[4][3] = 2 + 7 = 9$.
+$dp[{0,3,4}][4] = dp[{0,3}][3] + D[3][4] = 5 + 7 = 12$.
 
 3-element subsets ending at each city:
-$dp[\{0,1,2\}][2] = \min(dp[\{0,1\}][1]+D[1][2], dp[\{0,2\}][2]+D[2][1])$... Wait, I should compute
+$dp[{0,1,2}][2] = \min(dp[{0,1}][1]+D[1][2], dp[{0,2}][2]+D[2][1])$... Wait, I should compute
 more systematically.
 
 Let me focus on the 4-element subsets:
 
-$dp[\{0,1,2,3\}][3] = \min(dp[\{0,1,2\}][1]+D[1][3], dp[\{0,1,2\}][2]+D[2][3]) = \min(7+4, 9+2) = \min(11, 11) = 11$.
-$dp[\{0,1,2,3\}][1] = \min(dp[\{0,2,3\}][2]+D[2][1], dp[\{0,2,3\}][3]+D[3][1]) = \min(7+6, 3+4) = 7$.
-$dp[\{0,1,2,3\}][2] = \min(dp[\{0,1,3\}][1]+D[1][2], dp[\{0,1,3\}][3]+D[3][2]) = \min(9+6, 7+2) = 9$.
+$dp[{0,1,2,3}][3] = \min(dp[{0,1,2}][1]+D[1][3], dp[{0,1,2}][2]+D[2][3]) = \min(7+4, 9+2) = \min(11, 11) = 11$.
+$dp[{0,1,2,3}][1] = \min(dp[{0,2,3}][2]+D[2][1], dp[{0,2,3}][3]+D[3][1]) = \min(7+6, 3+4) = 7$.
+$dp[{0,1,2,3}][2] = \min(dp[{0,1,3}][1]+D[1][2], dp[{0,1,3}][3]+D[3][2]) = \min(9+6, 7+2) = 9$.
 
-$dp[\{0,1,2,4\}][4] = \min(dp[\{0,1,2\}][1]+D[1][4], dp[\{0,1,2\}][2]+D[2][4]) = \min(7+3, 9+1) = 10$.
-$dp[\{0,1,2,4\}][1] = \min(dp[\{0,2,4\}][2]+D[2][1], dp[\{0,2,4\}][4]+D[4][1]) = \min(3+6, 2+3) = 5$.
-$dp[\{0,1,2,4\}][2] = \min(dp[\{0,1,4\}][1]+D[1][2], dp[\{0,1,4\}][4]+D[4][2]) = \min(5+6, 6+1) = 7$.
+$dp[{0,1,2,4}][4] = \min(dp[{0,1,2}][1]+D[1][4], dp[{0,1,2}][2]+D[2][4]) = \min(7+3, 9+1) = 10$.
+$dp[{0,1,2,4}][1] = \min(dp[{0,2,4}][2]+D[2][1], dp[{0,2,4}][4]+D[4][1]) = \min(3+6, 2+3) = 5$.
+$dp[{0,1,2,4}][2] = \min(dp[{0,1,4}][1]+D[1][2], dp[{0,1,4}][4]+D[4][2]) = \min(5+6, 6+1) = 7$.
 
 Continuing for all 4-element subsets and then the full set would require many more computations. The
-final answer requires computing $dp[\{0,1,2,3,4\}][i]$ for all $i$ and adding $D[i][0]$.
+final answer requires computing $dp[{0,1,2,3,4}][i]$ for all $i$ and adding $D[i][0]$.
 
 Due to space, the key takeaway is that the DP systematically considers all subsets and ending
 cities, and the total number of states is $2^5 \times 5 = 160$.
@@ -7809,31 +7809,31 @@ If you get this wrong, revise: Section 2.3.
 <details>
 <summary>Solution to Problem 15</summary>
 
-$U = \{1, 2, 3, 4, 5, 6\}$.
+$U = {1, 2, 3, 4, 5, 6}$.
 
-Iteration 1: $S_1 = \{1, 2, 3\}$ covers 3 (most uncovered). Select $S_1$. Uncovered: $\{4, 5, 6\}$.
-Iteration 2: $S_3 = \{3, 5, 6\}$ covers 2 uncovered elements. $S_4 = \{1, 4, 5\}$ covers 2.
-$S_5 = \{4, 6\}$ covers 2. Pick $S_4$ (or $S_3$ or $S_5$ All cover 2). Let's pick $S_4$. Uncovered:
-$\{6\}$. Iteration 3: $S_3 = \{3, 5, 6\}$ covers 1. $S_5 = \{4, 6\}$ covers 1. Pick $S_5$.
+Iteration 1: $S_1 = {1, 2, 3}$ covers 3 (most uncovered). Select $S_1$. Uncovered: ${4, 5, 6}$.
+Iteration 2: $S_3 = {3, 5, 6}$ covers 2 uncovered elements. $S_4 = {1, 4, 5}$ covers 2.
+$S_5 = {4, 6}$ covers 2. Pick $S_4$ (or $S_3$ or $S_5$ All cover 2). Let's pick $S_4$. Uncovered:
+${6}$. Iteration 3: $S_3 = {3, 5, 6}$ covers 1. $S_5 = {4, 6}$ covers 1. Pick $S_5$.
 Uncovered: $\emptyset$.
 
-Greedy cover: $\{S_1, S_4, S_5\}$ Size 3.
+Greedy cover: ${S_1, S_4, S_5}$ Size 3.
 
-Optimal cover: $\{S_1, S_3\}$ covers $\{1, 2, 3, 5, 6\}$... No, $4$ is not covered. $\{S_1, S_5\}$
-covers $\{1, 2, 3, 4, 6\}$... $5$ not covered. $\{S_2, S_3\}$ covers $\{2, 3, 4, 5, 6\}$... $1$ not
-covered. $\{S_1, S_2, S_3\}$ covers all, size 3. $\{S_4, S_2\}$ covers $\{1, 2, 4, 5\}$... $3, 6$
+Optimal cover: ${S_1, S_3}$ covers ${1, 2, 3, 5, 6}$... No, $4$ is not covered. ${S_1, S_5}$
+covers ${1, 2, 3, 4, 6}$... $5$ not covered. ${S_2, S_3}$ covers ${2, 3, 4, 5, 6}$... $1$ not
+covered. ${S_1, S_2, S_3}$ covers all, size 3. ${S_4, S_2}$ covers ${1, 2, 4, 5}$... $3, 6$
 not covered.
 
-Actually: $\{S_1, S_5\} = \{1,2,3\} \cup \{4,6\} = \{1,2,3,4,6\}$ Missing 5.
-$\{S_4, S_2\} = \{1,4,5\} \cup \{2,4\} = \{1,2,4,5\}$ Missing 3, 6.
-$\{S_4, S_3\} = \{1,4,5\} \cup \{3,5,6\} = \{1,3,4,5,6\}$ Missing 2.
+Actually: ${S_1, S_5} = {1,2,3} \cup {4,6} = {1,2,3,4,6}$ Missing 5.
+${S_4, S_2} = {1,4,5} \cup {2,4} = {1,2,4,5}$ Missing 3, 6.
+${S_4, S_3} = {1,4,5} \cup {3,5,6} = {1,3,4,5,6}$ Missing 2.
 
-Optimal: $\{S_1, S_4, S_5\}$ = $\{1,2,3,4,5,6\}$ Size 3. Or $\{S_1, S_3, S_2\}$ =
-$\{1,2,3\} \cup \{3,5,6\} \cup \{2,4\} = \{1,2,3,4,5,6\}$ Size 3.
+Optimal: ${S_1, S_4, S_5}$ = ${1,2,3,4,5,6}$ Size 3. Or ${S_1, S_3, S_2}$ =
+${1,2,3} \cup {3,5,6} \cup {2,4} = {1,2,3,4,5,6}$ Size 3.
 
 Is there a cover of size 2? We need two sets covering all 6 elements. Maximum coverage of 2 sets:
-$|S_1 \cup S_4| = |\{1,2,3,4,5\}| = 5$. $|S_1 \cup S_3| = |\{1,2,3,5,6\}| = 5$.
-$|S_4 \cup S_3| = |\{1,3,4,5,6\}| = 5$. $|S_4 \cup S_2| = 4$. No pair covers all 6 elements. So the
+$|S_1 \cup S_4| = |{1,2,3,4,5}| = 5$. $|S_1 \cup S_3| = |{1,2,3,5,6}| = 5$.
+$|S_4 \cup S_3| = |{1,3,4,5,6}| = 5$. $|S_4 \cup S_2| = 4$. No pair covers all 6 elements. So the
 optimal cover has size 3.
 
 The greedy algorithm achieves the optimal in this case.
@@ -8808,19 +8808,19 @@ Create two binomial heaps and merge them.
 
 Heap $H_1$: insert 3, 7, 1.
 
-- Insert 3: $H_1 = \{B_0: 3\}$
-- Insert 7: $H_1 = \{B_0: 3\} \cup \{B_0: 7\}$. Link:
+- Insert 3: $H_1 = {B_0: 3}$
+- Insert 7: $H_1 = {B_0: 3} \cup {B_0: 7}$. Link:
   $H_1 = \{B_1: \text{root}  3, \text{child}  7\}$
-- Insert 1: $H_1 = \{B_1: (3,7)\} \cup \{B_0: 1\}$. No linking (different degrees).
-  $H_1 = \{B_0: 1, B_1: (3,7)\}$
+- Insert 1: $H_1 = {B_1: (3,7)} \cup {B_0: 1}$. No linking (different degrees).
+  $H_1 = {B_0: 1, B_1: (3,7)}$
 
 Heap $H_2$: insert 5, 2.
 
-- Insert 5: $H_2 = \{B_0: 5\}$
-- Insert 2: $H_2 = \{B_0: 5\} \cup \{B_0: 2\}$. Link:
+- Insert 5: $H_2 = {B_0: 5}$
+- Insert 2: $H_2 = {B_0: 5} \cup {B_0: 2}$. Link:
   $H_2 = \{B_1: \text{root}  2, \text{child}  5\}$
 
-Merge $H_1$ and $H_2$: $\{B_0: 1, B_1: (3,7)\} \cup \{B_1: (2,5)\}$.
+Merge $H_1$ and $H_2$: ${B_0: 1, B_1: (3,7)} \cup {B_1: (2,5)}$.
 
 Both have $B_1$ trees. Link them (root 2 < root 3, so 3 becomes child of 2): $B_2$: root 2,
 children: 3 (with child 7), 5.
@@ -8829,7 +8829,7 @@ Final merged heap: $\{B_0: 1, B_2: \text{root}  2, \text{children}  [3, 5], \tex
 
 Minimum element: 1 (root of $B_0$).
 
-Extract-min: remove $B_0: 1$. Remaining: $\{B_2: 2, \ldots\}$. Minimum is now 2.
+Extract-min: remove $B_0: 1$. Remaining: ${B_2: 2, \ldots}$. Minimum is now 2.
 
 </details>
 
@@ -8977,7 +8977,7 @@ A_k(j) = \begin{cases} 2j & \text{if}  k = 0 \\ 0 & \text{if}  j = 0 \text{ and}
 $$
 
 $$
-\alpha(n) = \min\{k : A_k(1) \geq n\}
+\alpha(n) = \min{k : A_k(1) \geq n}
 $$
 
 **Key values:** $\alpha(1) = 0$, $\alpha(2) = 1$, $\alpha(4) = 2$, $\alpha(16) = 3$,
@@ -9165,7 +9165,7 @@ Update $A[3] += 5$: Update BIT[3] += 5 (BIT[3] = 9). Then BIT[4] += 5 (BIT[4] = 
 ### 6.1 Suffix Arrays
 
 A **suffix array** $\mathrm{SA}$ of a string $S$ of length $n$ is a permutation of
-$\{0, 1, \ldots, n-1\}$ such that
+${0, 1, \ldots, n-1}$ such that
 $S[\mathrm{SA}[0]..] < S[\mathrm{SA}[1]..] < \cdots < S[\mathrm{SA}[n-1]..]$ (lexicographic order of
 suffixes).
 
@@ -9963,7 +9963,7 @@ correct. $\blacksquare$
 <details>
 <summary>Worked Example: 0/1 Knapsack</summary>
 
-Items: $\\{(w=1, v=1), (w=3, v=4), (w=4, v=5), (w=5, v=7)\\}$ Capacity $W = 7$.
+Items: ${(w=1, v=1), (w=3, v=4), (w=4, v=5), (w=5, v=7)}$ Capacity $W = 7$.
 
 Building the DP table (items as rows, capacities 0-7 as columns):
 
@@ -10099,7 +10099,7 @@ $\blacksquare$
 <details>
 <summary>Worked Example: Coin Change</summary>
 
-Denominations: $\\{1, 5, 10, 25\\}$. Target: $M = 63$.
+Denominations: ${1, 5, 10, 25}$. Target: $M = 63$.
 
 Bottom-up computation:
 
@@ -10340,7 +10340,7 @@ $n$ Giving $O(1)$ amortised per dequeue.
 
 ### 2.3 Hash Tables
 
-A **hash table** maps keys to values using a hash function $h : K \to \\{0, 1, \ldots, m - 1\\}$.
+A **hash table** maps keys to values using a hash function $h : K \to {0, 1, \ldots, m - 1}$.
 
 **Collision resolution:**
 
@@ -10405,7 +10405,7 @@ inequality. $\blacksquare$
 
 **Definition.** An AVL tree is a BST where for every node, the heights of its left and right
 subtrees differ by at most 1. The **balance factor** of a node is the height of its left subtree
-minus the height of its right subtree; valid balance factors are $\\{-1, 0, 1\\}$.
+minus the height of its right subtree; valid balance factors are ${-1, 0, 1}$.
 
 **Rotations.** After insertion or deletion, the balance factor may become $\pm 2$. This is fixed by
 rotations:
@@ -10731,7 +10731,7 @@ This is a valid max-heap. Total operations: 3 swaps = $O(n)$.
 
 The **Union-Find** data structure maintains a partition of a set into disjoint subsets, supporting:
 
-- **MakeSet**($x$): Create a singleton set $\\{x\\}$.
+- **MakeSet**($x$): Create a singleton set ${x}$.
 - **Find**($x$): Return the representative of the set containing $x$.
 - **Union**($x, y$): Merge the sets containing $x$ and $y$.
 
@@ -11057,13 +11057,13 @@ Find shortest paths from $A$ in the graph:
 
 Initial: $d[A]=0$, $d[B]=d[C]=d[D]=d[E]=\infty$
 
-Extract $A$: relax $B \to 4$, $C \to 2$. $Q = \\{C(2), B(4), D(\infty), E(\infty)\\}$
+Extract $A$: relax $B \to 4$, $C \to 2$. $Q = {C(2), B(4), D(\infty), E(\infty)}$
 
-Extract $C$: relax $B \to \min(4, 2+1)=3$, $D \to 2+5=7$. $Q = \\{B(3), D(7), E(\infty)\\}$
+Extract $C$: relax $B \to \min(4, 2+1)=3$, $D \to 2+5=7$. $Q = {B(3), D(7), E(\infty)}$
 
-Extract $B$: relax $D \to \min(7, 3+3)=6$, $E \to 3+1=4$. $Q = \\{E(4), D(6)\\}$
+Extract $B$: relax $D \to \min(7, 3+3)=6$, $E \to 3+1=4$. $Q = {E(4), D(6)}$
 
-Extract $E$: relax $D \to \min(6, 4+2)=6$. $Q = \\{D(6)\\}$
+Extract $E$: relax $D \to \min(6, 4+2)=6$. $Q = {D(6)}$
 
 Extract $D$: no improvements.
 
@@ -11180,10 +11180,10 @@ d_{ij}^{(k)} = \min(d_{ij}^{(k-1)}, d_{ik}^{(k-1)} + d_{kj}^{(k-1)})
 $$
 
 **Derivation.** Define $d_{ij}^{(k)}$ as the shortest-path distance from $i$ to $j$ using only
-intermediate vertices from $\\{1, 2, \ldots, k\\}$. Then:
+intermediate vertices from ${1, 2, \ldots, k}$. Then:
 
 - $d_{ij}^{(0)} = w(i,j)$ (the weight of edge $(i,j)$ Or $\infty$ if no edge).
-- For $k \geq 1$: The shortest path from $i$ to $j$ through vertices $\\{1, \ldots, k\\}$ either
+- For $k \geq 1$: The shortest path from $i$ to $j$ through vertices ${1, \ldots, k}$ either
   does not use vertex $k$ (giving $d_{ij}^{(k-1)}$) or uses vertex $k$ (giving
   $d_{ik}^{(k-1)} + d_{kj}^{(k-1)}$).
 
@@ -11198,7 +11198,7 @@ negative cycle). $\blacksquare$
 <details>
 <summary>Worked Example: Floyd-Warshall on 4 Vertices</summary>
 
-Find all-pairs shortest paths for the graph with vertices $\\{1, 2, 3, 4\\}$ and edges:
+Find all-pairs shortest paths for the graph with vertices ${1, 2, 3, 4}$ and edges:
 $w(1,2) = 3$, $w(1,3) = 8$, $w(1,4) = -4$ $w(2,1) = 5$, $w(2,3) = 7$, $w(2,4) = 2$ $w(3,1) = 2$,
 $w(3,4) = -1$ $w(4,1) = 6$, $w(4,3) = 9$.
 
@@ -11292,17 +11292,17 @@ the cut property, the minimum-weight crossing edge belongs to some MST. $\blacks
 Find the MST of the graph with edges (sorted by weight): $(D, E, 2)$, $(C, E, 3)$, $(A, B, 4)$,
 $(B, C, 5)$, $(B, E, 6)$, $(A, E, 7)$, $(A, D, 8)$, $(C, D, 9)$.
 
-Vertices: $\\{A, B, C, D, E\\}$.
+Vertices: ${A, B, C, D, E}$.
 
 Sorted edges: $(D,E,2)$, $(C,E,3)$, $(A,B,4)$, $(B,C,5)$, $(B,E,6)$, $(A,E,7)$, $(A,D,8)$,
 $(C,D,9)$.
 
 Process each edge:
 
-1. $(D, E, 2)$: Add. Forest: $\\{D-E\\}$. Cost: 2.
-2. $(C, E, 3)$: Add. Forest: $\\{C-D-E\\}$. Cost: 5.
-3. $(A, B, 4)$: Add. Forest: $\\{A-B\\}$, $\\{C-D-E\\}$. Cost: 9.
-4. $(B, C, 5)$: Add (connects two components). Forest: $\\{A-B-C-D-E\\}$. Cost: 14.
+1. $(D, E, 2)$: Add. Forest: ${D-E}$. Cost: 2.
+2. $(C, E, 3)$: Add. Forest: ${C-D-E}$. Cost: 5.
+3. $(A, B, 4)$: Add. Forest: ${A-B}$, ${C-D-E}$. Cost: 9.
+4. $(B, C, 5)$: Add (connects two components). Forest: ${A-B-C-D-E}$. Cost: 14.
 5. $(B, E, 6)$: Skip (creates cycle $B-C-D-E-B$).
 6. $(A, E, 7)$: Skip (creates cycle).
 7. $(A, D, 8)$: Skip (creates cycle).
@@ -11317,16 +11317,16 @@ Process each edge:
 
 Find the MST of the same graph starting from vertex $A$.
 
-Edges from $A$: $(A,B,4)$, $(A,E,7)$, $(A,D,8)$. Minimum: $(A,B,4)$. Tree: $\\{A, B\\}$. Cost: 4.
+Edges from $A$: $(A,B,4)$, $(A,E,7)$, $(A,D,8)$. Minimum: $(A,B,4)$. Tree: ${A, B}$. Cost: 4.
 
 Edges crossing cut: $(B,C,5)$, $(B,E,6)$, $(A,E,7)$, $(A,D,8)$. Minimum: $(B,C,5)$. Tree:
-$\\{A, B, C\\}$. Cost: 9.
+${A, B, C}$. Cost: 9.
 
 Edges crossing cut: $(C,E,3)$, $(C,D,9)$, $(B,E,6)$, $(A,E,7)$, $(A,D,8)$. Minimum: $(C,E,3)$. Tree:
-$\\{A, B, C, E\\}$. Cost: 12.
+${A, B, C, E}$. Cost: 12.
 
 Edges crossing cut: $(D,E,2)$, $(C,D,9)$, $(A,D,8)$. Minimum: $(D,E,2)$. Tree:
-$\\{A, B, C, D, E\\}$. Cost: 14.
+${A, B, C, D, E}$. Cost: 14.
 
 **MST:** $(A,B,4)$, $(B,C,5)$, $(C,E,3)$, $(D,E,2)$. Total weight: 14 (same as Kruskal's).
 
@@ -12101,7 +12101,7 @@ $$
 **Projection** ($\pi$): Select columns.
 
 $$
-\pi_{A_1, A_2, \ldots}(R) = \{t[A_1, A_2, \ldots] : t \in R\}
+\pi_{A_1, A_2, \ldots}(R) = {t[A_1, A_2, \ldots] : t \in R}
 $$
 
 **Join** ($\bowtie$): Combine relations.
@@ -14424,7 +14424,7 @@ SIGNAL(S):        // V(S), up
 
 **Types:**
 
-- **Binary semaphore:** $S \in \{0, 1\}$, acts like a mutex.
+- **Binary semaphore:** $S \in {0, 1}$, acts like a mutex.
 - **Counting semaphore:** $S \geq 0$, controls access to a resource with multiple instances.
 
 ### 3.5 Classic Synchronization Problems
@@ -17740,7 +17740,7 @@ Entries, ARP inspection, and dynamic ARP protection (DAI).
 **Distance Vector Routing.** Each router maintains a vector of distances to all destinations.
 Routers exchange vectors with neighbours periodically.
 
-- **Bellman-Ford equation:** $d_x(y) = \min_v \{c(x,v) + d_v(y)\}$ where $c(x,v)$ is the link cost
+- **Bellman-Ford equation:** $d_x(y) = \min_v {c(x,v) + d_v(y)}$ where $c(x,v)$ is the link cost
   to neighbour $v$.
 - **RIP:** Uses hop count (max 15 hops); updates every 30 seconds. Slow convergence; susceptible to
   count-to-infinity.
@@ -17850,7 +17850,7 @@ D ---6--- E ---3--- F
 **Goal:** Construct the routing table at router A using Dijkstra's algorithm.
 
 **Initialisation.** Set $d(A) = 0$, $d(\mathrm{all}\;others) = \infty$. Unvisited =
-$\{A, B, C, D, E, F\}$.
+${A, B, C, D, E, F}$.
 
 **Visit A** ($d = 0$). Neighbours: B (cost 3), D (cost 4). Update: $d(B) = 3$ Prev$(B) = A$.
 $d(D) = 4$ Prev$(D) = A$.
@@ -19245,7 +19245,7 @@ A DFA is a 5-tuple $M = (Q, \Sigma, \delta, q_0, F)$ where:
 
 **Language of $M$:** $L(M) = \{w \in \Sigma^* : M \text{ accepts } w\}$
 
-**Example:** DFA for strings ending in "ab" over $\Sigma = \{a, b\}$:
+**Example:** DFA for strings ending in "ab" over $\Sigma = {a, b}$:
 
 ```
 States: {q0, q1, q2}
@@ -19268,11 +19268,11 @@ $$
 
 An NFA is a 5-tuple $M = (Q, \Sigma, \delta, q_0, F)$ where:
 
-- $\delta: Q \times (\Sigma \cup \{\epsilon\}) \to 2^Q$ = transition function (returns a set of states)
+- $\delta: Q \times (\Sigma \cup {\epsilon}) \to 2^Q$ = transition function (returns a set of states)
 
 **Key difference from DFA:** Multiple transitions per symbol, $\epsilon$-transitions allowed.
 
-**Example:** NFA for strings containing "aba" over $\Sigma = \{a, b\}$:
+**Example:** NFA for strings containing "aba" over $\Sigma = {a, b}$:
 
 ```
 States: {q0, q1, q2, q3}
@@ -19357,7 +19357,7 @@ construction preserves the language.
 *Correctness of subset construction.* Let $N$ be an NFA and $D$ its subset-constructed DFA. Claim:
 after $D$ reads $w$, its current state is exactly $E(w)$; the $\epsilon$-closure of the set of
 states $N$ could occupy after reading $w$. Induction on $|w|$. Base: $E(\epsilon)$ equals
-$\epsilon\text{-closure}(\{q_0\})$, which is $D$'s start state by construction. Step: assume the
+$\epsilon\text{-closure}({q_0})$, which is $D$'s start state by construction. Step: assume the
 claim for $w$; on reading $a$, $D$ transitions from $E(w)$ to the $\epsilon$-closure of the union
 of $\delta(q, a)$ over $q \in E(w)$; which is precisely $E(wa)$, since $N$'s possible states
 after $wa$ are the $\epsilon$-closures of the $a$-successors of its possible states after $w$.
@@ -19378,11 +19378,11 @@ enumerates all accepting paths). $\blacksquare$
 Regular expressions over alphabet $\Sigma$:
 
 - $\emptyset$: Empty language.
-- $\epsilon$: Language $\{\epsilon\}$.
-- $a$ (for $a \in \Sigma$): Language $\{a\}$.
-- $R_1 \cdot R_2$ (concatenation): $\{uv : u \in L(R_1), v \in L(R_2)\}$.
+- $\epsilon$: Language ${\epsilon}$.
+- $a$ (for $a \in \Sigma$): Language ${a}$.
+- $R_1 \cdot R_2$ (concatenation): ${uv : u \in L(R_1), v \in L(R_2)}$.
 - $R_1 \cup R_2$ (union/alternation): $L(R_1) \cup L(R_2)$.
-- $R^*$ (Kleene star): $\{w_1 w_2 \cdots w_k : k \geq 0, w_i \in L(R)\}$.
+- $R^*$ (Kleene star): ${w_1 w_2 \cdots w_k : k \geq 0, w_i \in L(R)}$.
 - $R^+ = R \cdot R^*$: One or more repetitions.
 
 ### 2.2 RE to NFA Conversion (Thompson's Construction)
@@ -19475,15 +19475,15 @@ To prove $L$ is **not regular**:
 3. Show that for **any** division $s = xyz$ with $|xy| \leq p$, $|y| > 0$, some $xy^iz \notin L$.
 4. Contradiction → $L$ is not regular.
 
-**Example: $L = \{a^n b^n : n \geq 0\}$**
+**Example: $L = {a^n b^n : n \geq 0}$**
 
 Let $s = a^p b^p$. Since $|xy| \leq p$, $y = a^k$ for some $k \geq 1$. Then $xy^0z = a^{p-k}b^p \notin L$. Therefore $L$ is not regular.
 
-**Example: $L = \{0^n 1^n : n \geq 0\}$**
+**Example: $L = {0^n 1^n : n \geq 0}$**
 
 Same approach. Not regular.
 
-**Example: $L = \{ww^R : w \in \{0,1\}^*\}$**
+**Example: $L = {ww^R : w \in {0,1}^*}$**
 
 Choose $s = 0^p 1 1^p 0^p$. Pumping $y$ (within first $p$ symbols) breaks the palindrome structure.
 
@@ -19493,11 +19493,11 @@ Choose $s = 0^p 1 1^p 0^p$. Pumping $y$ (within first $p$ symbols) breaks the pa
 
 | Language | Not Regular Because |
 | ----------------------------------------------- | ----------------------- |
-| $\{a^n b^n : n \geq 0\}$ | Need to count $a$'s vs $b$'s |
-| $\{a^n b^n c^n : n \geq 0\}$ | Need to match three counts |
-| $\{ww : w \in \Sigma^*\}$ | Need unbounded memory |
+| ${a^n b^n : n \geq 0}$ | Need to count $a$'s vs $b$'s |
+| ${a^n b^n c^n : n \geq 0}$ | Need to match three counts |
+| ${ww : w \in \Sigma^*}$ | Need unbounded memory |
 | $\{a^p : p \text{ is prime}\}$ | Primes are non-regular |
-| $\{w \in \{a,b\}^* : \#_a(w) = \#_b(w)\}$ | Need to count |
+| ${w \in {a,b}^* : \#_a(w) = \#_b(w)}$ | Need to count |
 
 </div>
 
@@ -19512,7 +19512,7 @@ A CFG is a 4-tuple $G = (V, \Sigma, R, S)$ where:
 - $R$ = finite set of production rules of form $A \to \alpha$ where $A \in V$, $\alpha \in (V \cup \Sigma)^*$
 - $S \in V$ = start variable
 
-**Language of $G$:** $L(G) = \{w \in \Sigma^* : S \Rightarrow^* w\}$
+**Language of $G$:** $L(G) = {w \in \Sigma^* : S \Rightarrow^* w}$
 
 ### 4.2 Examples
 
@@ -19524,14 +19524,14 @@ S → SS
 S → ε
 ```
 
-**$\{a^n b^n : n \geq 0\}$:**
+**${a^n b^n : n \geq 0}$:**
 
 ```
 S → aSb
 S → ε
 ```
 
-**$\{a^n b^n c^n : n \geq 0\}$ is NOT context-free** (proven by pumping lemma for CFLs).
+**${a^n b^n c^n : n \geq 0}$ is NOT context-free** (proven by pumping lemma for CFLs).
 
 ### 4.3 Chomsky Normal Form (CNF)
 
@@ -19589,13 +19589,13 @@ F → (E) | a
 A PDA is a 6-tuple $M = (Q, \Sigma, \Gamma, \delta, q_0, F)$ where:
 
 - $\Gamma$ = stack alphabet
-- $\delta: Q \times (\Sigma \cup \{\epsilon\}) \times (\Gamma \cup \{\epsilon\}) \to 2^{Q \times (\Gamma \cup \{\epsilon\})}$
+- $\delta: Q \times (\Sigma \cup {\epsilon}) \times (\Gamma \cup {\epsilon}) \to 2^{Q \times (\Gamma \cup {\epsilon})}$
 
 Each transition: read input symbol (or $\epsilon$), pop stack symbol (or $\epsilon$), push symbol(s) (or $\epsilon$), change state.
 
 **Deterministic PDA (DPDA):** For every configuration, at most one move is possible.
 
-### 5.2 PDA for $\{a^n b^n : n \geq 0\}$
+### 5.2 PDA for ${a^n b^n : n \geq 0}$
 
 ```
 Q = {q0, q1, q2}, F = {q2}, Σ = {a,b}, Γ = {S, $}
@@ -19695,7 +19695,7 @@ outer ring. Then:
 
 ### 6.3 Application
 
-**Example: $L = \{a^n b^n c^n : n \geq 0\}$ is not context-free.**
+**Example: $L = {a^n b^n c^n : n \geq 0}$ is not context-free.**
 
 Let $s = a^p b^p c^p$. Since $|vxy| \leq p$, the substring $vxy$ cannot span all three letter types.
 
@@ -19711,9 +19711,9 @@ Let $s = a^p b^p c^p$. Since $|vxy| \leq p$, the substring $vxy$ cannot span all
 
 | Language                          | Why Not CFL              |
 | --------------------------------- | ------------------------ |
-| $\{a^n b^n c^n : n \geq 0\}$     | Three matching counts    |
-| $\{a^i b^j c^k : i > j > k\}$    | Three ordered counts     |
-| $\{ww : w \in \{a,b\}^*\}$      | Copy language (non-CFL)  |
+| ${a^n b^n c^n : n \geq 0}$     | Three matching counts    |
+| ${a^i b^j c^k : i > j > k}$    | Three ordered counts     |
+| ${ww : w \in {a,b}^*}$      | Copy language (non-CFL)  |
 
 </div>
 
@@ -19725,8 +19725,8 @@ A Turing machine is a 7-tuple $M = (Q, \Sigma, \Gamma, \delta, q_0, q_{\text{acc
 
 - $Q$ = states
 - $\Sigma$ = input alphabet ($\sqcup \notin \Sigma$, blank symbol)
-- $\Gamma = \Sigma \cup \{\sqcup\}$ = tape alphabet
-- $\delta: Q \times \Gamma \to Q \times \Gamma \times \{L, R\}$
+- $\Gamma = \Sigma \cup {\sqcup}$ = tape alphabet
+- $\delta: Q \times \Gamma \to Q \times \Gamma \times {L, R}$
 - $q_0$ = start, $q_{\text{accept}}, q_{\text{reject}}$ = halting states
 
 **Operation:** Read symbol under head, write symbol, move left/right, change state. Computation halts on accept or reject.
@@ -19799,8 +19799,8 @@ This is a **thesis** (not a theorem), it cannot be proven because "algorithmic p
 | --------------------------------------------- | ---------- | ------------------------------------- |
 | $A_{\text{DFA}} = \{(B, w) : B \text{ accepts } w\}$ | Yes | Simulate DFA on $w$ |
 | $A_{\text{CFG}} = \{(G, w) : G \text{ generates } w\}$ | Yes | CYK algorithm, $O(n^3 \| G \| )$ |
-| $E_{\text{DFA}} = \{A : L(A) = \emptyset\}$ | Yes | Check reachable accepting states |
-| $EQ_{\text{DFA}} = \{A, B : L(A) = L(B)\}$ | Yes | Check $\overline{L(A \Delta B)}$ for non-emptiness |
+| $E_{\text{DFA}} = {A : L(A) = \emptyset}$ | Yes | Check reachable accepting states |
+| $EQ_{\text{DFA}} = {A, B : L(A) = L(B)}$ | Yes | Check $\overline{L(A \Delta B)}$ for non-emptiness |
 | $A_{\text{TM}} = \{(M, w) : M \text{ accepts } w\}$ | **No** | Diagonalization proof |
 
 </div>
@@ -19831,9 +19831,9 @@ To prove $L$ is undecidable, reduce a known undecidable language to $L$.
 
 | Problem | Reduction From |
 | ---------------------------------------------- | ----------------- |
-| $E_{\text{TM}} = \{M : L(M) = \emptyset\}$ | $A_{\text{TM}}$ |
+| $E_{\text{TM}} = {M : L(M) = \emptyset}$ | $A_{\text{TM}}$ |
 | $REG_{\text{TM}} = \{M : L(M) \text{ is regular}\}$ | $A_{\text{TM}}$ |
-| $EQ_{\text{TM}} = \{M_1, M_2 : L(M_1) = L(M_2)\}$ | $E_{\text{TM}}$ |
+| $EQ_{\text{TM}} = {M_1, M_2 : L(M_1) = L(M_2)}$ | $E_{\text{TM}}$ |
 | PCP (Post Correspondence Problem) | $A_{\text{TM}}$ |
 | Hilbert's 10th Problem (Diophantine equations) | $A_{\text{TM}}$ |
 
@@ -20123,11 +20123,11 @@ For each production A → α:
 **FIRST and FOLLOW sets:**
 
 $$
-\text{FIRST}(\alpha) = \{a : \alpha \Rightarrow^* a\beta\} \cup \{\epsilon\} \text{ if } \alpha \Rightarrow^* \epsilon
+\text{FIRST}(\alpha) = {a : \alpha \Rightarrow^* a\beta} \cup {\epsilon} \text{ if } \alpha \Rightarrow^* \epsilon
 $$
 
 $$
-\text{FOLLOW}(A) = \{a : S \Rightarrow^* \alpha Aa\beta\} \cup \{\$ \text{ if } S \Rightarrow^* \alpha A\}
+\text{FOLLOW}(A) = {a : S \Rightarrow^* \alpha Aa\beta} \cup {\$ \text{ if } S \Rightarrow^* \alpha A}
 $$
 
 **LL(1) condition:** No multiple entries in the parsing table.
@@ -20997,7 +20997,7 @@ ECDSA_VERIFY(msg, sig (r,s), public_key Q):
 
 ### 4.1 Properties
 
-A cryptographic hash function $H: \{0,1\}^* \to \{0,1\}^n$ should have:
+A cryptographic hash function $H: {0,1}^* \to {0,1}^n$ should have:
 
 1. **Preimage resistance:** Given $h$, hard to find $m$ such that $H(m) = h$.
 2. **Second preimage resistance:** Given $m_1$, hard to find $m_2 \neq m_1$ with $H(m_1) = H(m_2)$.
@@ -22443,7 +22443,7 @@ fundamentals. Select an option to check your answer and view the explanation.
 
 ### Example 1: DFA Construction
 
-**Problem:** Design a DFA that accepts all strings over $\{0, 1\}$ containing an even number of 1s.
+**Problem:** Design a DFA that accepts all strings over ${0, 1}$ containing an even number of 1s.
 
 **Solution:**
 Step 1: Define states based on parity of 1s seen so far
@@ -25011,7 +25011,7 @@ me retrace. The point is that deletion can trigger cascading merges up the tree.
 
 ### 5.2 Hash Indexes
 
-**Static hashing.** A hash function $h : K \to \\{0, \ldots, B - 1\\}$ maps keys to $B$ buckets.
+**Static hashing.** A hash function $h : K \to {0, \ldots, B - 1}$ maps keys to $B$ buckets.
 Average lookup: $O(1)$ under uniform hashing. No support for range queries.
 
 **Collision handling.** When two keys hash to the same bucket, the DBMS must resolve the collision:
@@ -25055,7 +25055,7 @@ split. Simpler than extendible hashing but may have slightly higher overflow pro
 ### 5.3 Bitmap Indexes
 
 A **bitmap index** creates one bitmap per distinct value of an attribute. For a table with $n$ rows
-and attribute $A$ with values $\\{v_1, \ldots, v_k\\}$ Store $k$ bitmaps of $n$ bits each, where
+and attribute $A$ with values ${v_1, \ldots, v_k}$ Store $k$ bitmaps of $n$ bits each, where
 Bitmap $i$ has a 1 in position $j$ if row $j$ has $A = v_i$.
 
 **Use case:** Low-cardinality columns (gender, status, country). Bitmap indexes support fast bitwise
@@ -25380,7 +25380,7 @@ A **prime attribute** is an attribute that belongs to some candidate key.
 _Proof._ BCNF requires $X$ to be a superkey for every non-trivial FD $X \to A$. 3NF allows $X$ to be
 A superkey **or** $A$ to be prime. Since the BCNF condition is stricter, every BCNF relation is in
 3NF. For the converse, consider $R(A, B, C)$ with FDs $AB \to C$ and $C \to B$. Candidate keys:
-$\\{AB\\}$, $\\{AC\\}$. $C \to B$ does not violate 3NF ($B$ is prime) but violates BCNF ($C$ is not
+${AB}$, ${AC}$. $C \to B$ does not violate 3NF ($B$ is prime) but violates BCNF ($C$ is not
 a Superkey). $\blacksquare$
 
 ### 4.3 Decomposition
@@ -25466,36 +25466,36 @@ Is the strongest normal form guaranteeing dependency-preserving, lossless-join d
 <details>
 <summary>Worked Example 4.1: BCNF Decomposition Algorithm</summary>
 
-**Relation:** $R(A, B, C, D, E)$ with FDs $F = \\{A \to B, BC \to E, ED \to A\\}$.
+**Relation:** $R(A, B, C, D, E)$ with FDs $F = {A \to B, BC \to E, ED \to A}$.
 
-**Step 1.** Find candidate keys. Compute $A^+ = \\{A, B\\}$.
-$BC^+ = \\{B, C, E, D, A\\} = \\{A, B, C, D, E\\}$. So $BC$ is a candidate key. Check $ED$:
-$ED^+ = \\{E, D, A, B, C\\} = \\{A, B, C, D, E\\}$. So $ED$ is Also a candidate key. Prime
+**Step 1.** Find candidate keys. Compute $A^+ = {A, B}$.
+$BC^+ = {B, C, E, D, A} = {A, B, C, D, E}$. So $BC$ is a candidate key. Check $ED$:
+$ED^+ = {E, D, A, B, C} = {A, B, C, D, E}$. So $ED$ is Also a candidate key. Prime
 attributes: $B, C, D, E$.
 
 **Step 2.** Check BCNF. $A \to B$: $A$ is not a superkey (since $A^+ \neq R$). Violates BCNF.
-Decompose on $A \to B$: $R_1 = \\{A, B\\}$ and $R_2 = \\{A, C, D, E\\}$.
+Decompose on $A \to B$: $R_1 = {A, B}$ and $R_2 = {A, C, D, E}$.
 
-**Step 3.** $R_1 = \\{A, B\\}$ is in BCNF (FD $A \to B$ with $A$ as superkey).
+**Step 3.** $R_1 = {A, B}$ is in BCNF (FD $A \to B$ with $A$ as superkey).
 
-For $R_2 = \\{A, C, D, E\\}$ with FDs restricted to $R_2$: $BC \to E$ involves $B$ which is not in
+For $R_2 = {A, C, D, E}$ with FDs restricted to $R_2$: $BC \to E$ involves $B$ which is not in
 $R_2$ So it is dropped. $ED \to A$ holds. Also, $A \to B$ involves $B$ not in $R_2$ So it is dropped.
 Check for implied FDs: $A \to B$ in $R$ implies $AC \to BC$ (augmentation), so $AC \to E$ in $R$
 (since $BC \to E$). But $AC$ is not a superkey of $R_2$... Wait, let us recheck.
 
 Actually, from $BC \to E$ and the fact that $B$ is not in $R_2$ We cannot directly use $BC \to E$ In
 $R_2$. We should compute the projection of $F$ onto $R_2$:
-$F_2 = \\{ED \to A, A \to \varnothing\\}$. So the only non-trivial FD in $R_2$ is $ED \to A$. Is
+$F_2 = {ED \to A, A \to \varnothing}$. So the only non-trivial FD in $R_2$ is $ED \to A$. Is
 $ED$ a superkey of $R_2$? $ED^+ = \\{E, D, A\\} \neq
 \\{A, C, D, E\\}$ (missing $C$). So $ED$ is not
 a superkey of $R_2$.
 
 Hmm, we need to be more careful. Let us check if $C$ is determined by $ED$ in the original $R$.
-$ED^+$ in $R = \\{E, D, A, B\\}$ Which does not include $C$. So $C$ is not determined.
+$ED^+$ in $R = {E, D, A, B}$ Which does not include $C$. So $C$ is not determined.
 
-This means $R_2 = \\{A, C, D, E\\}$ has no non-trivial FDs that hold (other than keys determining
+This means $R_2 = {A, C, D, E}$ has no non-trivial FDs that hold (other than keys determining
 all Attributes). Check: candidate keys of $R_2$ must be superkeys. Since $ED \to A$ holds but $ED$
-does Not determine $C$ We need $EDC$ as a key: $EDC^+ = \\{E, D, C, A, B\\} = R$ (all of $R$). So in
+does Not determine $C$ We need $EDC$ as a key: $EDC^+ = {E, D, C, A, B} = R$ (all of $R$). So in
 $R_2$, $EDC$ is a candidate key (since it determines all attributes of $R_2$: $EDC \to A$ and
 $A \to
 \varnothing$ in $R_2$, so $EDC^+ = \\{A, C, D, E\\}$). $R_2$ is in BCNF since the only
@@ -25504,23 +25504,23 @@ $ED^+ \cap R_2 = \\{A, D, E\\}
 \neq R_2$, $ED$ is not a superkey.
 
 But wait -- there are no other non-trivial FDs in $R_2$. The only one is $ED \to A$ Which violates
-BCNF. Decompose: $R_{2a} = \\{E, D, A\\}$ and
+BCNF. Decompose: $R_{2a} = {E, D, A}$ and
 $R_{2b} = \\{A, C, D, E\\} \setminus \\{E, D, A\\} =
 \\{C\\}$.
 
-Hmm, $\\{C\\}$ alone is a relation with no non-trivial FDs, so it is in BCNF.
-$R_{2a} = \\{E, D, A\\}$ With $ED \to A$: $ED$ is a superkey (it determines all three attributes).
+Hmm, ${C}$ alone is a relation with no non-trivial FDs, so it is in BCNF.
+$R_{2a} = {E, D, A}$ With $ED \to A$: $ED$ is a superkey (it determines all three attributes).
 BCNF.
 
-**Final decomposition:** $R_1 = \\{A, B\\}$, $R_{2a} = \\{A, D, E\\}$, $R_{2b} = \\{C\\}$.
+**Final decomposition:** $R_1 = {A, B}$, $R_{2a} = {A, D, E}$, $R_{2b} = {C}$.
 
-**Lossless check:** $R_1 \cap R_{2a} = \\{A\\}$, $A \to B$ (from $F$), so $R_1 \bowtie R_{2a}$ is
-lossless. $R_{2a} \cap R_{2b} = \varnothing$... This is problematic. $R_{2b} = \\{C\\}$ shares no
+**Lossless check:** $R_1 \cap R_{2a} = {A}$, $A \to B$ (from $F$), so $R_1 \bowtie R_{2a}$ is
+lossless. $R_{2a} \cap R_{2b} = \varnothing$... This is problematic. $R_{2b} = {C}$ shares no
 attributes with The others.
 
 The issue is that $C$ is a "dangling" attribute. This is correct -- $C$ appears only in the key $BC$
 of the original relation but is not functionally determined by anything except the full key. The
-Decomposition is technically correct but $R_{2b} = \\{C\\}$ by itself cannot be joined losslessly
+Decomposition is technically correct but $R_{2b} = {C}$ by itself cannot be joined losslessly
 with The others.
 
 This illustrates a limitation of BCNF decomposition: it may produce a relation with no common
@@ -25859,12 +25859,12 @@ URL: https://computer-science.wyattau.com/4-databases/10_problem-set/
 
 **Problems 4--7:** Relational Model and Algebra
 
-1. Given relation `R(A, B, C, D, E)` with FDs $F = \\{AB \to C, C \to D, D \to E\\}$: (a) Find all
-   candidate keys. (b) Compute the attribute closure $\\{A, B\\}^+$. (c) Compute $\\{C\\}^+$ and
-   $\\{D\\}^+$.
+1. Given relation `R(A, B, C, D, E)` with FDs $F = {AB \to C, C \to D, D \to E}$: (a) Find all
+   candidate keys. (b) Compute the attribute closure ${A, B}^+$. (c) Compute ${C}^+$ and
+   ${D}^+$.
 
-2. Given `R(A, B, C)` with tuples $\\{(1,2,3), (1,2,4), (1,3,5), (2,2,3), (2,3,4)\\}$ and `S(B, C)`
-   with tuples $\\{(2,3), (3,5)\\}$: (a) Compute $\sigma_{B=2}(R)$. (b) Compute $R \bowtie S$. (c)
+2. Given `R(A, B, C)` with tuples ${(1,2,3), (1,2,4), (1,3,5), (2,2,3), (2,3,4)}$ and `S(B, C)`
+   with tuples ${(2,3), (3,5)}$: (a) Compute $\sigma_{B=2}(R)$. (b) Compute $R \bowtie S$. (c)
    Compute $R \div S$.
 
 3. Express the following query in relational algebra: "Find the names of students who have enrolled in at least two courses taught by the same instructor."
@@ -25892,11 +25892,11 @@ URL: https://computer-science.wyattau.com/4-databases/10_problem-set/
 
 **Problems 11--14:** Normalisation
 
-1. Given `R(A, B, C, D, E)` with FDs $F = \\{A \to BC, CD \to E, B \to D, E \to A\\}$: (a) Find all
+1. Given `R(A, B, C, D, E)` with FDs $F = {A \to BC, CD \to E, B \to D, E \to A}$: (a) Find all
     candidate keys. (b) Determine the highest normal form of $R$. Justify your answer. (c) If $R$ is
     not in BCNF, decompose it into BCNF relations. Verify each decomposition is lossless.
 
-2. Given `R(A, B, C, D)` with FDs $F = \\{A \to B, B \to C, C \to D, D \to A\\}$: (a) Find all
+2. Given `R(A, B, C, D)` with FDs $F = {A \to B, B \to C, C \to D, D \to A}$: (a) Find all
     candidate keys. (b) Decompose into BCNF. Is the decomposition dependency-preserving? (c) Show
     that $R$ is actually already in BCNF.
 
@@ -26382,12 +26382,12 @@ GROUP BY S.sid, S.name;
 
 ### 2.4 Relational Calculus
 
-**Tuple relational calculus.** A query has the form $\\{t \mid P(t)\\}$ where $t$ is a tuple
+**Tuple relational calculus.** A query has the form ${t \mid P(t)}$ where $t$ is a tuple
 variable And $P$ is a well-formed formula. The formula is built from:
 
 - Atoms: $t \in R$ (tuple $t$ is in relation $R$), $t[A] \mathbin{\mathrm{op} s[A]}$ (comparison),
   $t[A] \mathbin{\mathrm{op} c}$ (comparison with constant), where
-  $\mathrm{op} \in \\{=, \neq, \lt, \gt, \le, \ge\\}$.
+  $\mathrm{op} \in {=, \neq, \lt, \gt, \le, \ge}$.
 - Logical connectives: $\land$ (and), $\lor$ (or), $\lnot$ (not).
 - Quantifiers: $\exists t$ (there exists), $\forall t$ (for all).
 
@@ -26396,14 +26396,14 @@ $$
 $$
 
 **Domain relational calculus.** Variables range over individual attribute domains (not entire
-tuples). A query has the form $\\{\langle x_1, \ldots, x_k \rangle \mid P(x_1, \ldots, x_k)\\}$.
+tuples). A query has the form ${\langle x_1, \ldots, x_k \rangle \mid P(x_1, \ldots, x_k)}$.
 
 $$
 \{ \langle n \rangle \mid \exists s, g \;(\mathrm{Takes}(s, \mathrm{'CS101'}, g) \land \mathrm{Student}(s, n, \ldots) \land g = \mathrm{'A'})\}
 $$
 
 **Safety.** A calculus expression is **safe** if it yields a finite relation. The expression
-$\\{t \mid \lnot(t \in R)\\}$ is unsafe (it includes every tuple not in $R$ An infinite set). We
+${t \mid \lnot(t \in R)}$ is unsafe (it includes every tuple not in $R$ An infinite set). We
 Restrict variables to domains of the relations appearing in the query.
 
 **Theorem 2.2 (Codd).** Relational algebra and relational calculus (both tuple and domain) are
@@ -27425,7 +27425,7 @@ $\mathrm{Request_0} = 4$, $\mathrm{Request_1} = 2$, $\mathrm{Request_2} = 5$.
 1. Work = 1. No process has $\mathrm{Request} \leq 1$.
 2. No process can proceed. All three are deadlocked.
 
-The system is in an **unsafe state** with a deadlock involving $\{P_0, P_1, P_2\}$.
+The system is in an **unsafe state** with a deadlock involving ${P_0, P_1, P_2}$.
 
 *Recovery:* Preempt 3 units from $P_0$ (reducing its allocation to 2). Now Available = 4. $P_1$ can
 proceed ($\mathrm{Request_1} = 2 \leq 4$). After $P_1$ finishes, Available = $4 + 2 = 6$. $P_0$:
@@ -30547,7 +30547,7 @@ Yes. If $P_0$ holds $R_0$ and requests $R_1$; $P_1$ holds $R_1$ and requests $R_
 $R_2$ and requests $R_0$ We have circular wait: $P_0 \to R_1 \to P_1 \to R_2 \to P_2 \to R_0
 \to P_0$.
 All four Coffman conditions hold (mutual exclusion, hold-and-wait, no preemption, Circular wait), so
-deadlock exists. The deadlocked set is $\{P_0, P_1, P_2\}$.
+deadlock exists. The deadlocked set is ${P_0, P_1, P_2}$.
 
 If instead $P_0$ holds $R_0$ and requests $R_2$; $P_1$ holds $R_1$ and requests $R_0$; $P_2$ holds
 $R_2$ and requests $R_1$ The same circular wait exists.
@@ -31602,7 +31602,7 @@ A **semaphore** is an integer variable $S$ accessed only through two atomic oper
 **Counting semaphore:** $S$ takes any non-negative integer. Controls access to a resource with
 Multiple instances.
 
-**Binary semaphore:** $S \in \{0, 1\}$. Functionally similar to a mutex, but can be signalled by any
+**Binary semaphore:** $S \in {0, 1}$. Functionally similar to a mutex, but can be signalled by any
 Process (not just the owner).
 
 ```c
@@ -32184,7 +32184,7 @@ choose $k$ vertices (the cover), verification gadgets that check every edge is c
 Connecting gadgets that string the selections together into a single cycle. The construction is
 Polynomial. $\blacksquare$
 
-**Subset Sum.** Given integers $S = \{s_1, \ldots, s_n\}$ and target $T$ Is there a subset summing To
+**Subset Sum.** Given integers $S = {s_1, \ldots, s_n}$ and target $T$ Is there a subset summing To
 $T$?
 
 **Theorem 6.5d.** 3-SAT $\leq_p$ Subset Sum.
@@ -32201,7 +32201,7 @@ is `1` iff $x_i$ (resp. $\bar{x}_i$) appears in $C_j$. The target $T$ has `1` in
 Choosing $v_i$ or $\bar{v}_i$ contributes to satisfying the clauses that contain That literal.
 $\blacksquare$
 
-**Partition.** Given integers $S = \{s_1, \ldots, s_n\}$ Can $S$ be partitioned into two subsets of
+**Partition.** Given integers $S = {s_1, \ldots, s_n}$ Can $S$ be partitioned into two subsets of
 Equal sum?
 
 **Reduction chain:**
@@ -32279,7 +32279,7 @@ Reduces to it. Key PSPACE-complete problems:
 
 - **TQBF (True Quantified Boolean Formula):** Given a fully quantified Boolean formula
   $\phi = Q_1 x_1 Q_2 x_2 \cdots Q_n x_n \, \psi(x_1, \ldots, x_n)$ where
-  $Q_i \in \{\forall, \exists\}$ and $\psi$ is a CNF formula, is $\phi$ true?
+  $Q_i \in {\forall, \exists}$ and $\psi$ is a CNF formula, is $\phi$ true?
 
 **Theorem 6.9.** TQBF is PSPACE-complete.
 
@@ -32324,7 +32324,7 @@ Quantifiers.
 Computable relations $R$ and polynomials $p$ such that:
 
 $$
-L = \{x : \exists y_1 \forall y_2 \exists y_3 \cdots Q_k y_k \, R(x, y_1, \ldots, y_k)\}
+L = {x : \exists y_1 \forall y_2 \exists y_3 \cdots Q_k y_k \, R(x, y_1, \ldots, y_k)}
 $$
 
 Where each $|y_i| \leq p(|x|)$ and the quantifiers alternate, starting with $\exists$.
@@ -32482,10 +32482,10 @@ bound, at a multiplicative cost of $O(k)$ in running time.
 
 **Proof.** Let $L \in \mathrm{BPP}$. Amplify the machine to error $\leq 2^{-2n}$ by running it
 $O(n)$ times. For each input $x$ of length $n$, the machine uses $m(n)$ random bits. Call a
-random string $r \in \{0,1\}^{m(n)}$ **bad** if it causes a wrong answer on some input $x$ of
+random string $r \in {0,1}^{m(n)}$ **bad** if it causes a wrong answer on some input $x$ of
 length $n$. By the union bound, the number of bad strings is $\leq 2^n \cdot 2^{-2n} \cdot
 2^{m(n)} = 2^{m(n) - n}$. So if $m(n) \geq n + 2$, the bad strings are at most a $2^{-2}$
-fraction of $\{0,1\}^{m(n)}$; most strings are good. Fix a good $r^*$: the deterministic
+fraction of ${0,1}^{m(n)}$; most strings are good. Fix a good $r^*$: the deterministic
 machine that runs the randomised machine with $r^*$ hardwired is correct on *every* input of
 length $n$. The circuit family hardwires $r^*$ for each length. $\blacksquare$
 
@@ -32669,7 +32669,7 @@ A **context-free grammar (CFG)** is a 4-tuple $G = (V, \Sigma, R, S)$ where:
 
 A production $A \to \alpha$ means variable $A$ can be replaced by string $\alpha$.
 
-**Example.** CFG for $L = \{a^n b^n : n \geq 0\}$:
+**Example.** CFG for $L = {a^n b^n : n \geq 0}$:
 
 $$
 S \to aSb \mid \varepsilon
@@ -32681,13 +32681,13 @@ $$
 S \to (S) \mid SS \mid \varepsilon
 $$
 
-**Example.** CFG for $\{w \in \{0,1\}^* : w = w^R\}$ (palindromes):
+**Example.** CFG for ${w \in {0,1}^* : w = w^R}$ (palindromes):
 
 $$
 S \to 0S0 \mid 1S1 \mid 0 \mid 1 \mid \varepsilon
 $$
 
-**Example.** CFG for $L = \{a^i b^j c^k : i = j + k\}$:
+**Example.** CFG for $L = {a^i b^j c^k : i = j + k}$:
 
 $$
 S \to aSb \mid T, \quad T \to aTc \mid \varepsilon
@@ -32706,7 +32706,7 @@ $$
 The first two rules add a matched pair (in either order); the third concatenates two balanced
 Strings; the fourth handles the empty string.
 
-**Example.** CFG for the language of all strings over $\{a, b\}$ that are **not** palindromes:
+**Example.** CFG for the language of all strings over ${a, b}$ that are **not** palindromes:
 
 $$
 S \to aAb \mid bAa \mid aSa \mid bSb \mid a \mid b, \quad A \to aAa \mid aAb \mid bAa \mid bAb \mid a \mid b
@@ -32847,7 +32847,7 @@ A **pushdown automaton (PDA)** is a 6-tuple $M = (Q, \Sigma, \Gamma, \delta, q_0
 - $Q$ is a finite set of states.
 - $\Sigma$ is the input alphabet.
 - $\Gamma$ is the stack alphabet.
-- $\delta : Q \times (\Sigma \cup \{\varepsilon\}) \times (\Gamma \cup \{\varepsilon\}) \to \mathcal{P}(Q \times (\Gamma \cup \{\varepsilon\}))$
+- $\delta : Q \times (\Sigma \cup {\varepsilon}) \times (\Gamma \cup {\varepsilon}) \to \mathcal{P}(Q \times (\Gamma \cup {\varepsilon}))$
   is the transition function.
 - $q_0 \in Q$ is the start state.
 - $F \subseteq Q$ is the set of accepting states.
@@ -32855,7 +32855,7 @@ A **pushdown automaton (PDA)** is a 6-tuple $M = (Q, \Sigma, \Gamma, \delta, q_0
 A PDA can read input, push symbols onto the stack, pop symbols from the stack, and make
 $\varepsilon$-moves (without consuming input or changing the stack).
 
-**Example.** PDA for $L = \{a^n b^n : n \geq 0\}$:
+**Example.** PDA for $L = {a^n b^n : n \geq 0}$:
 
 1. Push a marker $\text{\$}$ onto the stack.
 2. For each `a`Push `X` onto the stack.
@@ -32865,9 +32865,9 @@ $\varepsilon$-moves (without consuming input or changing the stack).
 Formally: states $q_0$ (start), $q_1$ (pushing), $q_2$ (popping), $q_3$ (accept).
 
 <details>
-<summary>Worked Example: PDA for palindromes $\{ww^R : w \in \{0,1\}^*\}$</summary>
+<summary>Worked Example: PDA for palindromes ${ww^R : w \in {0,1}^*}$</summary>
 
-Design a PDA for $L = \{ww^R : w \in \{0,1\}^*\}$.
+Design a PDA for $L = {ww^R : w \in {0,1}^*}$.
 
 **Idea:** Push the first half of the input onto the stack. Nondeterministically guess when the
 Middle is reached, then pop and compare with the remaining input.
@@ -32887,7 +32887,7 @@ Middle is reached, then pop and compare with the remaining input.
 - $(q_1, \varepsilon, \varepsilon) \to (q_2, \varepsilon)$, accept if stack empty and input
   consumed.
 
-**Accept:** $\{q_2\}$.
+**Accept:** ${q_2}$.
 
 _Correctness._ If $w = uu^R$ The PDA pushes $u$ Guesses the midpoint, then pops and matches $u^R$. If
 $w \neq uu^R$ No sequence of guesses leads to acceptance. $\blacksquare$
@@ -32912,7 +32912,7 @@ productions simulate the PDA's transitions. $\blacksquare$
 a PDA $M$ with $L(M) = L(G)$.
 
 _Proof._ Construct
-$M = (\{q_0, q_1, q_2\}, \Sigma, V \cup \Sigma \cup \{\$\}, \delta, q_0, \{q_2\})$:
+$M = ({q_0, q_1, q_2}, \Sigma, V \cup \Sigma \cup {\$\}, \delta, q_0, \{q_2\})$:
 
 1. $(q_0, \varepsilon, \varepsilon) \to (q_1, S\$)$. Push the start variable and bottom marker.
 2. For each $A \to \alpha \in R$: $(q_1, \varepsilon, A) \to (q_1, \alpha)$. Replace a variable
@@ -32938,7 +32938,7 @@ of length at most $2^{h-1}$. Set $p = 2^k$. For $|w| \geq p$ The parse tree has 
 some path repeats a variable. The substring generated between the two occurrences can be pumped.
 $\blacksquare$
 
-**Example.** $L = \{a^n b^n c^n : n \geq 0\}$ is not context-free.
+**Example.** $L = {a^n b^n c^n : n \geq 0}$ is not context-free.
 
 _Proof._ Assume pumping length $p$. Let $w = a^p b^p c^p$. Since $|vxy| \leq p$ The substring $vxy$
 cannot span all three letter types. Case analysis:
@@ -32950,7 +32950,7 @@ cannot span all three letter types. Case analysis:
 
 In all cases, $uv^2xy^2z \notin L$. $\blacksquare$
 
-**Example.** $L = \{a^i b^j c^k : i \lt j \lt k\}$ is not context-free.
+**Example.** $L = {a^i b^j c^k : i \lt j \lt k}$ is not context-free.
 
 _Proof._ Assume pumping length $p$. Let $w = a^p b^{p+1} c^{p+2}$. Since $|vxy| \leq p$:
 
@@ -32964,7 +32964,7 @@ _Proof._ Assume pumping length $p$. Let $w = a^p b^{p+1} c^{p+2}$. Since $|vxy| 
 In all cases, $uv^2xy^2z \notin L$. $\blacksquare$
 
 <details>
-<summary>Worked Example: $\{a^n b^n a^n : n \geq 0\}$ is not context-free</summary>
+<summary>Worked Example: ${a^n b^n a^n : n \geq 0}$ is not context-free</summary>
 
 _Proof._ Assume pumping length $p$. Let $w = a^p b^p a^p$. Since $|vxy| \leq p$ The substring $vxy$
 cannot span all three blocks. Case analysis:
@@ -32995,7 +32995,7 @@ variables that can derive the substring $w_i w_{i+1} \cdots w_j$.
 1. **Base case** ($j = 1$): $T[i, i] = \{A : A \to w_i \mathrm{ is a rule in  G\}$.
 2. **Recursive case** ($j \gt 1$): For each split $k$ with $i \leq k \lt j$:
    $$
-   T[i, j] \mathrel{{:}{=}} T[i, j] \cup \{A : A \to BC \in R, B \in T[i, k], C \in T[k+1, j]\}
+   T[i, j] \mathrel{{:}{=}} T[i, j] \cup {A : A \to BC \in R, B \in T[i, k], C \in T[k+1, j]}
    $$
 3. **Answer:** $w \in L(G)$ iff $S \in T[1, n]$.
 
@@ -33017,15 +33017,15 @@ String: $w = ba$.
 
 **Length 1:**
 
-- $T[1,1]$: $w_1 = b$ So $T[1,1] = \{B\}$ (since $B \to b$).
-- $T[2,2]$: $w_2 = a$ So $T[2,2] = \{A, C\}$ (since $A \to a$ and $C \to a$).
+- $T[1,1]$: $w_1 = b$ So $T[1,1] = {B}$ (since $B \to b$).
+- $T[2,2]$: $w_2 = a$ So $T[2,2] = {A, C}$ (since $A \to a$ and $C \to a$).
 
 **Length 2:**
 
 - $T[1,2]$: split at $k = 1$. Check all pairs $(X \in T[1,1], Y \in T[2,2])$:
 - $X = B, Y = A$: $S \to BA$? No. $B \to BA$? No. $A \to BA$? No. $C \to BA$? No.
 - $X = B, Y = C$: $S \to BC$? Yes, add $S$.
-- $X = B, Y = A$: already checked. So $T[1,2] = \{S\}$.
+- $X = B, Y = A$: already checked. So $T[1,2] = {S}$.
 
 Since $S \in T[1,2]$ The string $ba$ is **in** $L(G)$. The parse tree is $S \to BC$ Where $B \to b$
 and $C \to a$.
@@ -33043,11 +33043,11 @@ and $C \to a$.
 
 2. **Applying the CFL pumping lemma incorrectly.** The pumping lemma for CFLs states that any sufficiently long string can be decomposed as $uvxyz$ where $v$ and $y$ are not both empty, $|vxy| \leq p$, and $uv^ixy^iz \in L$ for all $i \geq 0$. Students often forget the constraint $|vxy| \leq p$, which limits which substrings can be pumped.
 
-3. **Assuming CFLs are closed under intersection.** Context-free languages are not closed under intersection. The classic counterexample is $\{a^n b^n c^m\} \cap \{a^m b^n c^n\} = \{a^n b^n c^n\}$, which is not context-free. This is a key difference from regular languages, which are closed under intersection.
+3. **Assuming CFLs are closed under intersection.** Context-free languages are not closed under intersection. The classic counterexample is ${a^n b^n c^m} \cap {a^m b^n c^n} = {a^n b^n c^n}$, which is not context-free. This is a key difference from regular languages, which are closed under intersection.
 
 4. **Treating ambiguity as a mere inconvenience.** An ambiguous grammar can generate the same string via two different parse trees, leading to different interpretations. This is not just a cosmetic problem, it means the grammar does not uniquely determine the structure of inputs, which causes real issues in parsers and compilers.
 
-5. **Forgetting that CFLs cannot express "matching" across three or more positions.** A CFL can match pairs (e.g., $\{a^n b^n\}$) but not triples (e.g., $\{a^n b^n c^n\}$). This limitation arises because pushdown automata have only one stack, which can track one counter but not two independent counters simultaneously.
+5. **Forgetting that CFLs cannot express "matching" across three or more positions.** A CFL can match pairs (e.g., ${a^n b^n}$) but not triples (e.g., ${a^n b^n c^n}$). This limitation arises because pushdown automata have only one stack, which can track one counter but not two independent counters simultaneously.
 
 ## Related in this track
 
@@ -33106,7 +33106,7 @@ $\blacksquare$
 
 - $A_{\mathrm{REX}} = \{\langle R, w \rangle : R \mathrm{ is a regex and  w \in L(R)\}}$, convert $R$
   to a DFA, then decide $A_{\mathrm{DFA}}$.
-- $E_{\mathrm{CFG}} = \{\langle G \rangle : L(G) = \emptyset\}$, test all derivations up to length
+- $E_{\mathrm{CFG}} = {\langle G \rangle : L(G) = \emptyset}$, test all derivations up to length
   $2^{|V|}$.
 - $\mathrm{INF_{\mathrm{CFL}}} = \{\langle G \rangle : L(G) \mathrm{ is infinite\}}$, check if any
   variable has a self-embedding derivation.
@@ -33161,9 +33161,9 @@ Computable, $A$ is decidable. $\blacksquare$
 | Language                       | Description                         | Reduction from   |
 | ------------------------------ | ----------------------------------- | ---------------- |
 | $\mathrm{HALT_{\mathrm{TM}}}$    | $\{M, w : M \mathrm{ halts on  w\}}$ | $A_{\mathrm{TM}}$ |
-| $E_{\mathrm{TM}}$               | $\{M : L(M) = \emptyset\}$          | $A_{\mathrm{TM}}$ |
+| $E_{\mathrm{TM}}$               | ${M : L(M) = \emptyset}$          | $A_{\mathrm{TM}}$ |
 | $\mathrm{REGULAR_{\mathrm{TM}}}$ | $\{M : L(M) \mathrm{ is regular\}}$  | $A_{\mathrm{TM}}$ |
-| $\mathrm{EQ_{\mathrm{TM}}}$      | $\{M_1, M_2 : L(M_1) = L(M_2)\}$    | $E_{\mathrm{TM}}$ |
+| $\mathrm{EQ_{\mathrm{TM}}}$      | ${M_1, M_2 : L(M_1) = L(M_2)}$    | $E_{\mathrm{TM}}$ |
 
 </div>
 
@@ -33560,7 +33560,7 @@ Design of algorithms, programming languages, compilers, and hardware.
 
 ### 1.2 Alphabets, Strings, and Languages
 
-An **alphabet** $\Sigma$ is a finite, non-empty set of symbols (e.g., $\Sigma = \{0, 1\}$).
+An **alphabet** $\Sigma$ is a finite, non-empty set of symbols (e.g., $\Sigma = {0, 1}$).
 
 A **string** (or word) over $\Sigma$ is a finite sequence of symbols from $\Sigma$. The empty string
 is denoted $\varepsilon$.
@@ -33574,14 +33574,14 @@ is denoted $\varepsilon$.
 - $\Sigma^n$: Strings of length $n$ over $\Sigma$.
 
 A **language** $L$ over $\Sigma$ is any subset of $\Sigma^*$. The empty language is $\emptyset$
-(distinct from $\{\varepsilon\}$ Which contains one string).
+(distinct from ${\varepsilon}$ Which contains one string).
 
 **Operations on languages:**
 
 - Union: $L_1 \cup L_2 = \{w : w \in L_1 \mathrm{ or}  w \in L_2\}$.
 - Intersection: $L_1 \cap L_2 = \{w : w \in L_1 \mathrm{ and}  w \in L_2\}$.
-- Concatenation: $L_1 \cdot L_2 = \{w_1 w_2 : w_1 \in L_1, w_2 \in L_2\}$.
-- Kleene star: $L^* = \{\varepsilon\} \cup L \cup L^2 \cup \cdots$.
+- Concatenation: $L_1 \cdot L_2 = {w_1 w_2 : w_1 \in L_1, w_2 \in L_2}$.
+- Kleene star: $L^* = {\varepsilon} \cup L \cup L^2 \cup \cdots$.
 - Complement: $\overline{L} = \Sigma^* \setminus L$.
 
 ### 1.3 Examples of Formal Languages
@@ -33592,23 +33592,23 @@ complexity class.
 **Finite languages** (always regular):
 
 - $L_1 = \{\mathrm{true}, \mathrm{false}\}$, the set of Boolean literals.
-- $L_2 = \{w \in \{0,1\}^* : |w| \leq 3\}$, all binary strings of length at most 3.
+- $L_2 = {w \in {0,1}^* : |w| \leq 3}$, all binary strings of length at most 3.
 
 **Regular languages** (decidable by finite automata):
 
-- $L_3 = \{w \in \{0,1\}^* : w \mathrm{ contains} the substring  101\}$.
-- $L_4 = \{w \in \{0,1\}^* : w \mathrm{ has} an even number of  1\mathrm{s}\}$.
-- $L_5 = \{w \in \{0,1\}^* : w \mathrm{ interpreted} in binary is divisible by  3\}$.
+- $L_3 = {w \in {0,1}^* : w \mathrm{ contains} the substring  101}$.
+- $L_4 = {w \in {0,1}^* : w \mathrm{ has} an even number of  1\mathrm{s}}$.
+- $L_5 = {w \in {0,1}^* : w \mathrm{ interpreted} in binary is divisible by  3}$.
 
 **Context-free but not regular:**
 
-- $L_6 = \{a^n b^n : n \geq 0\}$, matching counts of two symbols.
-- $L_7 = \{w w^R : w \in \{0,1\}^*\}$, even-length palindromes.
-- $L_8 = \{w \in \{a,b,c\}^* : n_a(w) = n_b(w)\}$, equal numbers of `a`s and `b`s.
+- $L_6 = {a^n b^n : n \geq 0}$, matching counts of two symbols.
+- $L_7 = {w w^R : w \in {0,1}^*}$, even-length palindromes.
+- $L_8 = {w \in {a,b,c}^* : n_a(w) = n_b(w)}$, equal numbers of `a`s and `b`s.
 
 **Decidable but not context-free:**
 
-- $L_9 = \{a^n b^n c^n : n \geq 0\}$.
+- $L_9 = {a^n b^n c^n : n \geq 0}$.
 - $L_{10} = \{\langle G \rangle : G \mathrm{ is} a connected undirected graph\}$.
 
 **Undecidable (Turing-recognisable):**
@@ -33655,7 +33655,7 @@ string. Then $D$ is not in the list, contradiction. This technique reappears in 
 
 ### 1.5 Common Pitfalls
 
-- **Confusing $\emptyset$ and $\{\varepsilon\}$.** The empty language has no strings; $\{\varepsilon\}$ contains one string (the empty string).
+- **Confusing $\emptyset$ and ${\varepsilon}$.** The empty language has no strings; ${\varepsilon}$ contains one string (the empty string).
 - **Assuming every infinite language is non-regular.** $\Sigma^*$ is regular yet infinite.
 - **Confusing recognisability with decidability.** A language can be Turing-recognisable but not decidable (e.g., $A_{\mathrm{TM}}$).
 - **Assuming closure properties carry over.** Regular languages are closed under complement; Turing-recognisable languages are not.
@@ -33758,7 +33758,7 @@ URL: https://computer-science.wyattau.com/6-theory-of-computation/7_problem-set/
 
 ### 7.1 Regular Languages
 
-**Problem 1.** Construct a DFA over $\Sigma = \{0, 1\}$ that accepts exactly those strings whose
+**Problem 1.** Construct a DFA over $\Sigma = {0, 1}$ that accepts exactly those strings whose
 Length is a multiple of 3. Prove your DFA is correct.
 
 **Problem 2.** Let
@@ -33774,16 +33774,16 @@ regular.
 
 ### 7.2 Context-Free Languages
 
-**Problem 5.** Give a CFG for $L = \{a^i b^j c^k : i + j = k\}$. Prove your grammar generates
+**Problem 5.** Give a CFG for $L = {a^i b^j c^k : i + j = k}$. Prove your grammar generates
 Exactly this language.
 
 **Problem 6.** Convert the following grammar to CNF: $S \to aSbS \mid \varepsilon$. Show all steps
 of the conversion.
 
-**Problem 7.** Use the CFL pumping lemma to prove that $L = \{a^i b^j a^i b^j : i, j \geq 1\}$ is
+**Problem 7.** Use the CFL pumping lemma to prove that $L = {a^i b^j a^i b^j : i, j \geq 1}$ is
 not context-free.
 
-**Problem 8.** Construct a PDA for $L = \{a^n b^m : n \leq 2m\}$. Give the formal definition Of the
+**Problem 8.** Construct a PDA for $L = {a^n b^m : n \leq 2m}$. Give the formal definition Of the
 PDA and explain why it is correct.
 
 ### 7.3 Turing Machines and Decidability
@@ -33792,7 +33792,7 @@ PDA and explain why it is correct.
 algorithm and prove it always halts.
 
 **Problem 10.** Prove that the language
-$L = \{\langle M_1, M_2 \rangle : L(M_1) \cap L(M_2) \neq \emptyset\}$ is undecidable.
+$L = {\langle M_1, M_2 \rangle : L(M_1) \cap L(M_2) \neq \emptyset}$ is undecidable.
 
 **Problem 11.** Use Rice's theorem to prove that
 $L = \{\langle M \rangle : L(M) \mathrm{ contains} at least two strings\}$ is undecidable. Explain
@@ -33805,7 +33805,7 @@ a solution by finding one, or prove it has no solution.
 
 **Problem 13.** Show that if $\mathrm{P} = \mathrm{NP}$ Then $\mathrm{NP} = \mathrm{coNP}$.
 
-**Problem 14.** A **3-colouring** of a graph $G = (V, E)$ is a function $c : V \to \{1, 2, 3\}$ Such
+**Problem 14.** A **3-colouring** of a graph $G = (V, E)$ is a function $c : V \to {1, 2, 3}$ Such
 that $c(u) \neq c(v)$ for every edge $(u, v) \in E$. Show that 3-SAT $\leq_p$ 3-Colouring By
 describing the reduction construction.
 
@@ -33828,7 +33828,7 @@ is in DP. Is DP contained in $\Sigma_2^P$? Justify.
 
 ### 7.5 Comprehensive
 
-**Problem 19.** Consider the language $L = \{w \# w : w \in \{0,1\}^*\}$. (a) Prove $L$ is not
+**Problem 19.** Consider the language $L = {w \# w : w \in {0,1}^*}$. (a) Prove $L$ is not
 regular using the pumping lemma. (b) Give a CFG for $L$ and prove it is correct. (c) Is $L$
 decidable? Justify.
 
@@ -33836,7 +33836,7 @@ decidable? Justify.
 $\mathrm{Regular}$, $\mathrm{CFL}$, $\mathrm{Decidable}$, $\mathrm{NP}$ $\mathrm{PSPACE}$,
 $\mathrm{EXPTIME}$ Or "undecidable") that is known to contain it. Justify each answer briefly.
 
-(a) $\{0^n 1^n 0^n : n \geq 0\}$ (b) $\{\langle G \rangle : G \mathrm{ has} a Hamiltonian cycle\}$
+(a) ${0^n 1^n 0^n : n \geq 0}$ (b) $\{\langle G \rangle : G \mathrm{ has} a Hamiltonian cycle\}$
 (c) $\{\langle G, k \rangle : G \mathrm{ has} a vertex cover of size  \leq k\}$ (d)
 $\{\langle M \rangle : M \mathrm{ runs} for at most  100 \mathrm{ steps} on  \varepsilon\}$ (e)
 $\{\langle \phi \rangle : \phi \mathrm{ is} a true quantified Boolean formula\}$
@@ -33844,13 +33844,13 @@ $\{\langle \phi \rangle : \phi \mathrm{ is} a true quantified Boolean formula\}$
 ### 7.6 Selected Solutions and Hints
 
 **Problem 1.** States $q_0, q_1, q_2$ with transitions $\delta(q_i, a) = q_{(i+1) \bmod 3}$ for All
-$a \in \{0, 1\}$. Accept state: $q_0$. Proof by induction on the number of symbols read.
+$a \in {0, 1}$. Accept state: $q_0$. Proof by induction on the number of symbols read.
 
 **Problem 3.** The strings $0^1, 0^2, 0^3, \ldots$ are pairwise distinguishable: for $i \lt j$ The
 suffix $1^{2i}$ distinguishes $0^i$ from $0^j$ since $0^i 1^{2i} \in L$ but $0^j 1^{2i} \notin L$
 (because $2i \neq 2j$).
 
-**Problem 4.** Dis.../1-number-and-algebra/3_proof-and-logic: let $L_1 = \{0^n 1^n : n \geq 0\}$
+**Problem 4.** Dis.../1-number-and-algebra/3_proof-and-logic: let $L_1 = {0^n 1^n : n \geq 0}$
 (not regular) and $L_2 = \emptyset$ (regular). Then $L_1 \cdot L_2 = \emptyset$ is regular, but
 $L_1$ is not.
 
@@ -33883,7 +33883,7 @@ simulate for 100 steps). (e) PSPACE-complete (TQBF is PSPACE-complete).
 
 - **Confusing regular and context-free languages.** Regular: recognised by finite automata (no
   memory). Context-free: recognised by pushdown automata (stack memory). **Fix:**
-  $\{a^n b^n : n \geq 0\}$ is context-free but not regular. $\{a^n b^n c^n\}$ is neither.
+  ${a^n b^n : n \geq 0}$ is context-free but not regular. ${a^n b^n c^n}$ is neither.
 - **Wrong halting problem understanding.** The halting problem is undecidable, no algorithm can
   determine for all programs whether they halt. **Fix:** This is a fundamental limitation; specific
   cases may be decidable, but the general problem is not.
@@ -33905,7 +33905,7 @@ $\blacksquare$
 
 ### Example 2: Pumping lemma
 
-**Problem.** Prove that $L = \{a^n b^n : n \geq 0\}$ is not regular.
+**Problem.** Prove that $L = {a^n b^n : n \geq 0}$ is not regular.
 
 **Solution.** Suppose $L$ is regular with pumping length $p$. Choose $s = a^p b^p$. By the pumping
 lemma, $s = xyz$ with $|xy| \leq p$, $|y| \geq 1$, $xy^iz \in L$ for all $i \geq 0$. Since
@@ -33985,10 +33985,10 @@ A **deterministic finite automaton (DFA)** is a 5-tuple $M = (Q, \Sigma, \delta,
 $M$ accepts a string $w = w_1 w_2 \cdots w_n$ if the sequence of states
 $q_0, \delta(q_0, w_1), \delta(\delta(q_0, w_1), w_2), \ldots$ ends in a state in $F$.
 
-**Example.** DFA for strings over $\{0, 1\}$ containing the substring `01`:
+**Example.** DFA for strings over ${0, 1}$ containing the substring `01`:
 
 $$
-M = (\{q_0, q_1, q_2\}, \{0, 1\}, \delta, q_0, \{q_2\})
+M = ({q_0, q_1, q_2}, {0, 1}, \delta, q_0, {q_2})
 $$
 
 <div class="table-wrap">
@@ -34003,14 +34003,14 @@ $$
 
 A **nondeterministic finite automaton (NFA)** allows multiple transitions from a state on the same
 Symbol, and $\varepsilon$-transitions (transitions without consuming input). Formally,
-$\delta : Q \times (\Sigma \cup \{\varepsilon\}) \to \mathcal{P}(Q)$.
+$\delta : Q \times (\Sigma \cup {\varepsilon}) \to \mathcal{P}(Q)$.
 
 $M$ accepts $w$ if there exists some path of transitions consuming $w$ that ends in a state in $F$.
 
 <details>
 <summary>Worked Example: DFA for binary numbers divisible by 3</summary>
 
-Design a DFA over $\Sigma = \{0, 1\}$ that accepts exactly those strings (interpreted as binary
+Design a DFA over $\Sigma = {0, 1}$ that accepts exactly those strings (interpreted as binary
 Numbers, most significant bit first) that are divisible by 3.
 
 We track the value of the number read so far, modulo 3. After reading prefix $x$ Let $r = x \bmod 3$.
@@ -34020,7 +34020,7 @@ States: $q_0$ (remainder 0), $q_1$ (remainder 1), $q_2$ (remainder 2). Start sta
 prefix has value 0). Accept state: $q_0$.
 
 $$
-M = (\{q_0, q_1, q_2\}, \{0, 1\}, \delta, q_0, \{q_0\})
+M = ({q_0, q_1, q_2}, {0, 1}, \delta, q_0, {q_0})
 $$
 
 <div class="table-wrap">
@@ -34043,7 +34043,7 @@ $q_{\mathrm{val}(xb) \bmod 3}$. $\blacksquare$
 <details>
 <summary>Worked Example: NFA for strings ending in `01`</summary>
 
-Construct an NFA over $\{0, 1\}$ that accepts strings ending in the substring `01`.
+Construct an NFA over ${0, 1}$ that accepts strings ending in the substring `01`.
 
 States: $q_0$ (start), $q_1$ (have seen a `0`), $q_2$ (accept, have seen `01`).
 
@@ -34051,13 +34051,13 @@ States: $q_0$ (start), $q_1$ (have seen a `0`), $q_2$ (accept, have seen `01`).
 
 | State | $\delta(\cdot, 0)$ | $\delta(\cdot, 1)$ |
 | ----- | ------------------ | ------------------ |
-| $q_0$ | $\{q_0, q_1\}$     | $\{q_0\}$          |
-| $q_1$ | $\emptyset$        | $\{q_2\}$          |
-| $q_2$ | $\{q_1\}$          | $\emptyset$        |
+| $q_0$ | ${q_0, q_1}$     | ${q_0}$          |
+| $q_1$ | $\emptyset$        | ${q_2}$          |
+| $q_2$ | ${q_1}$          | $\emptyset$        |
 
 </div>
 
-Accept: $\{q_2\}$. The NFA is nondeterministic because from $q_0$ on input `0`. It can either stay In
+Accept: ${q_2}$. The NFA is nondeterministic because from $q_0$ on input `0`. It can either stay In
 $q_0$ or move to $q_1$.
 
 </details>
@@ -34070,10 +34070,10 @@ _Proof (subset construction)._ Given NFA $N = (Q, \Sigma, \delta, q_0, F)$ Const
 $D = (Q", \Sigma, \delta', q_0', F')$ where:
 
 - $Q' = \mathcal{P}(Q)$ (each state of $D$ is a subset of states of $N$).
-- $q_0' = \varepsilon\mathrm{-closure(\{q_0\})}$.
+- $q_0' = \varepsilon\mathrm{-closure({q_0})}$.
 - $\delta'(S, a) = \varepsilon\mathrm{-closure(\bigcup_{q \in S} \delta(q, a))}$ for $S \subseteq Q$
   $a \in \Sigma$.
-- $F' = \{S \subseteq Q : S \cap F \neq \emptyset\}$.
+- $F' = {S \subseteq Q : S \cap F \neq \emptyset}$.
 
 Every string accepted by $N$ has some path through $N$'s states. The subset construction tracks
 **all** Possible states $N$ could be in after reading each symbol. $D$ accepts exactly when at least
@@ -34087,21 +34087,21 @@ of Regular languages.
 
 Convert the NFA from the "strings ending in `01`" example to a DFA via the subset construction.
 
-NFA states: $\{q_0, q_1, q_2\}$, $\Sigma = \{0, 1\}$, $F = \{q_2\}$ No $\varepsilon$-transitions.
+NFA states: ${q_0, q_1, q_2}$, $\Sigma = {0, 1}$, $F = {q_2}$ No $\varepsilon$-transitions.
 
-Start state: $\{q_0\}$.
+Start state: ${q_0}$.
 
 <div class="table-wrap">
 
 | DFA State      | $\delta'(\cdot, 0)$ | $\delta'(\cdot, 1)$ | Accept? |
 | -------------- | ------------------- | ------------------- | ------- |
-| $\{q_0\}$      | $\{q_0, q_1\}$      | $\{q_0\}$           | No      |
-| $\{q_0, q_1\}$ | $\{q_0, q_1\}$      | $\{q_0, q_2\}$      | No      |
-| $\{q_0, q_2\}$ | $\{q_0, q_1\}$      | $\{q_0\}$           | Yes     |
+| ${q_0}$      | ${q_0, q_1}$      | ${q_0}$           | No      |
+| ${q_0, q_1}$ | ${q_0, q_1}$      | ${q_0, q_2}$      | No      |
+| ${q_0, q_2}$ | ${q_0, q_1}$      | ${q_0}$           | Yes     |
 
 </div>
 
-The DFA has 3 reachable states. $\{q_1\}$, $\{q_2\}$ And $\{q_1, q_2\}$ are unreachable.
+The DFA has 3 reachable states. ${q_1}$, ${q_2}$ And ${q_1, q_2}$ are unreachable.
 
 </details>
 
@@ -34119,7 +34119,7 @@ The DFA has 3 reachable states. $\{q_1\}$, $\{q_2\}$ And $\{q_1, q_2\}$ are unre
 
 - $(0 \cup 1)^* 00 (0 \cup 1)^*$: strings containing `00`.
 - $1^* 01^* 01^*$: strings with exactly two `0`s.
-- $(0 \cup 1)^*$: all strings over $\{0, 1\}$.
+- $(0 \cup 1)^*$: all strings over ${0, 1}$.
 - $\emptyset$: the empty language.
 
 **Regex identities.** The following algebraic laws hold for regular expressions and can be used To
@@ -34182,9 +34182,9 @@ _Proof._ By structural induction on $R$.
 - $R = \emptyset$: $N_R$ has a start state and an accept state with no transitions.
   $L(N_R) = \emptyset = L(\emptyset)$.
 - $R = \varepsilon$: $N_R$ has a start state, an accept state, and an $\varepsilon$-transition
-  between them. $L(N_R) = \{\varepsilon\} = L(\varepsilon)$.
+  between them. $L(N_R) = {\varepsilon} = L(\varepsilon)$.
 - $R = a$ for $a \in \Sigma$: $N_R$ has a start state, an accept state, and a transition on $a$.
-  $L(N_R) = \{a\} = L(a)$.
+  $L(N_R) = {a} = L(a)$.
 
 - **Inductive cases:**
 - $R = R_1 \cup R_2$: By IH, $L(N_{R_1}) = L(R_1)$ and $L(N_{R_2}) = L(R_2)$. Thompson adds a new
@@ -34233,7 +34233,7 @@ classes contained in $L$. This DFA is Well-defined because $\equiv_L$ is a right
 $x \equiv_L y$ Then $xa \equiv_L ya$ for all $a \in \Sigma$. $\blacksquare$
 
 <details>
-<summary>Worked Example: Myhill-Nerode classes for $L = \{0^n 1^n : n \geq 0\}$</summary>
+<summary>Worked Example: Myhill-Nerode classes for $L = {0^n 1^n : n \geq 0}$</summary>
 
 We show $L$ is not regular by exhibiting infinitely many pairwise distinguishable strings.
 
@@ -34288,30 +34288,30 @@ repeated Or removed ($xy^iz$) without affecting acceptance. $\blacksquare$
 $p$ Be the pumping length, and exhibit a string $w \in L$ with $|w| \geq p$ such that **every**
 Decomposition $w = xyz$ satisfying (1) and (2) has some $i$ with $xy^iz \notin L$.
 
-**Example.** $L = \{0^n 1^n : n \geq 0\}$ is not regular.
+**Example.** $L = {0^n 1^n : n \geq 0}$ is not regular.
 
 _Proof._ Assume $L$ is regular with pumping length $p$. Let $w = 0^p 1^p \in L$. By (2),
 $|xy| \leq p$ So $y$ consists only of `0`s. Let $|y| = k \gt 0$. Then $xy^0 z = 0^{p-k} 1^p \notin L$
 (since $p - k \neq p$). Contradiction. $\blacksquare$
 
-**Example.** $L = \{ww : w \in \{0,1\}^*\}$ is not regular.
+**Example.** $L = {ww : w \in {0,1}^*}$ is not regular.
 
 _Proof._ Assume pumping length $p$. Let $w = 0^p 1 0^p 1 \in L$. Since $|xy| \leq p$, $y = 0^k$ for
 some $k \gt 0$. Then $xy^0 z = 0^{p-k} 1 0^p 1 \notin L$ (the two halves have different lengths).
 $\blacksquare$
 
-**Example.** $L = \{0^n 1^m : n \neq m\}$ is not regular.
+**Example.** $L = {0^n 1^m : n \neq m}$ is not regular.
 
 _Proof._ Assume $L$ is regular with pumping length $p$. Since regular languages are closed under
-Complement, $\overline{L} = \{0^n 1^m : n = m\} \cup \{w : w \notin 0^* 1^*\}$ would also be
-regular. Then $\overline{L} \cap 0^* 1^* = \{0^n 1^n : n \geq 0\}$ would be regular (since $0^* 1^*$
-is regular And regular languages are closed under intersection). But $\{0^n 1^n : n \geq 0\}$ is not
+Complement, $\overline{L} = {0^n 1^m : n = m} \cup {w : w \notin 0^* 1^*}$ would also be
+regular. Then $\overline{L} \cap 0^* 1^* = {0^n 1^n : n \geq 0}$ would be regular (since $0^* 1^*$
+is regular And regular languages are closed under intersection). But ${0^n 1^n : n \geq 0}$ is not
 regular, Contradiction. $\blacksquare$
 
 <details>
-<summary>Worked Example: Proving $\{w : n_0(w) = n_1(w)\}$ is not regular</summary>
+<summary>Worked Example: Proving ${w : n_0(w) = n_1(w)}$ is not regular</summary>
 
-Let $L = \{w \in \{0,1\}^* : n_0(w) = n_1(w)\}$.
+Let $L = {w \in {0,1}^* : n_0(w) = n_1(w)}$.
 
 _Proof._ Assume $L$ is regular with pumping length $p$. Let $w = 0^p 1^p \in L$. By (2),
 $|xy| \leq p$ So $y = 0^k$ for some $k \geq 1$. Then $xy^0z = 0^{p-k}1^p$ Which has $p - k$ zeros and
@@ -34428,7 +34428,7 @@ Q_{\mathrm{reject})}}$ where:
 - $Q$ is a finite set of states.
 - $\Sigma$ is the input alphabet (does not contain the blank symbol $\sqcup$).
 - $\Gamma$ is the tape alphabet, $\sqcup \in \Gamma$, $\Sigma \subseteq \Gamma$.
-- $\delta : Q \times \Gamma \to Q \times \Gamma \times \{L, R\}$ is the transition function.
+- $\delta : Q \times \Gamma \to Q \times \Gamma \times {L, R}$ is the transition function.
 - $q_0 \in Q$ is the start state.
 - $q_{\mathrm{accept} \in Q}$ is the accept state.
 - $q_{\mathrm{reject} \in Q}$ is the reject state ($q_{\mathrm{accept} \neq q_{\mathrm{reject}}}$).
@@ -34457,7 +34457,7 @@ Delimiters). Simulating one step of the multitape TM requires scanning the singl
 $k$ heads and update them, costing $O(k \cdot n)$ steps per simulated step. $\blacksquare$
 
 **Nondeterministic TMs.**
-$\delta : Q \times \Gamma \to \mathcal{P}(Q \times \Gamma \times \{L, R\})$. The TM accepts if
+$\delta : Q \times \Gamma \to \mathcal{P}(Q \times \Gamma \times {L, R})$. The TM accepts if
 **some** computation path accepts.
 
 **Theorem 4.2.** Every nondeterministic TM has an equivalent deterministic TM.
@@ -34514,13 +34514,13 @@ Specific problems but remain within the Turing-computable class.
 ### 4.4 TM Construction Examples
 
 <details>
-<summary>Worked Example: TM for $L = \{0^n 1^n : n \geq 0\}$</summary>
+<summary>Worked Example: TM for $L = {0^n 1^n : n \geq 0}$</summary>
 
-Design a single-tape TM that decides $L = \{0^n 1^n : n \geq 0\}$.
+Design a single-tape TM that decides $L = {0^n 1^n : n \geq 0}$.
 
 **Idea:** Repeatedly cross off one `0` and one `1`. If all symbols are crossed off, accept.
 
-$M = (Q, \{0, 1\}, \{0, 1, \mathrm{x, \sqcup\}, \delta, q_0, q_{\mathrm{accept}, q_{\mathrm{reject})}}}$.
+$M = (Q, {0, 1}, {0, 1, \mathrm{x, \sqcup}, \delta, q_0, q_{\mathrm{accept}, q_{\mathrm{reject})}}}$.
 
 **Key transitions:**
 
@@ -34581,9 +34581,9 @@ correctly simulates $M$. $\blacksquare$
 $O(t(n) \cdot |M|)$ Where $|M|$ is the size of $M$'s description.
 
 <details>
-<summary>Worked Example: TM for $L = \{w\#w^R : w \in \{0,1\}^*\}$</summary>
+<summary>Worked Example: TM for $L = {w\#w^R : w \in {0,1}^*}$</summary>
 
-Design a TM that decides $L = \{w\#w^R : w \in \{0,1\}^*\}$.
+Design a TM that decides $L = {w\#w^R : w \in {0,1}^*}$.
 
 **Idea:** Repeatedly check the first and last non-$\#$ symbols, then cross them off. When only $\#$
 remains, accept.
@@ -35132,7 +35132,7 @@ $n$ Giving $O(1)$ amortised per dequeue.
 
 ### 2.3 Hash Tables
 
-A **hash table** maps keys to values using a hash function $h : K \to \\{0, 1, \ldots, m - 1\\}$.
+A **hash table** maps keys to values using a hash function $h : K \to {0, 1, \ldots, m - 1}$.
 
 **Collision resolution:**
 
@@ -35197,7 +35197,7 @@ inequality. $\blacksquare$
 
 **Definition.** An AVL tree is a BST where for every node, the heights of its left and right
 subtrees differ by at most 1. The **balance factor** of a node is the height of its left subtree
-minus the height of its right subtree; valid balance factors are $\\{-1, 0, 1\\}$.
+minus the height of its right subtree; valid balance factors are ${-1, 0, 1}$.
 
 **Rotations.** After insertion or deletion, the balance factor may become $\pm 2$. This is fixed by
 rotations:
@@ -35523,7 +35523,7 @@ This is a valid max-heap. Total operations: 3 swaps = $O(n)$.
 
 The **Union-Find** data structure maintains a partition of a set into disjoint subsets, supporting:
 
-- **MakeSet**($x$): Create a singleton set $\\{x\\}$.
+- **MakeSet**($x$): Create a singleton set ${x}$.
 - **Find**($x$): Return the representative of the set containing $x$.
 - **Union**($x, y$): Merge the sets containing $x$ and $y$.
 
@@ -36050,13 +36050,13 @@ Find shortest paths from $A$ in the graph:
 
 Initial: $d[A]=0$, $d[B]=d[C]=d[D]=d[E]=\infty$
 
-Extract $A$: relax $B \to 4$, $C \to 2$. $Q = \\{C(2), B(4), D(\infty), E(\infty)\\}$
+Extract $A$: relax $B \to 4$, $C \to 2$. $Q = {C(2), B(4), D(\infty), E(\infty)}$
 
-Extract $C$: relax $B \to \min(4, 2+1)=3$, $D \to 2+5=7$. $Q = \\{B(3), D(7), E(\infty)\\}$
+Extract $C$: relax $B \to \min(4, 2+1)=3$, $D \to 2+5=7$. $Q = {B(3), D(7), E(\infty)}$
 
-Extract $B$: relax $D \to \min(7, 3+3)=6$, $E \to 3+1=4$. $Q = \\{E(4), D(6)\\}$
+Extract $B$: relax $D \to \min(7, 3+3)=6$, $E \to 3+1=4$. $Q = {E(4), D(6)}$
 
-Extract $E$: relax $D \to \min(6, 4+2)=6$. $Q = \\{D(6)\\}$
+Extract $E$: relax $D \to \min(6, 4+2)=6$. $Q = {D(6)}$
 
 Extract $D$: no improvements.
 
@@ -36173,10 +36173,10 @@ d_{ij}^{(k)} = \min(d_{ij}^{(k-1)}, d_{ik}^{(k-1)} + d_{kj}^{(k-1)})
 $$
 
 **Derivation.** Define $d_{ij}^{(k)}$ as the shortest-path distance from $i$ to $j$ using only
-intermediate vertices from $\\{1, 2, \ldots, k\\}$. Then:
+intermediate vertices from ${1, 2, \ldots, k}$. Then:
 
 - $d_{ij}^{(0)} = w(i,j)$ (the weight of edge $(i,j)$ Or $\infty$ if no edge).
-- For $k \geq 1$: The shortest path from $i$ to $j$ through vertices $\\{1, \ldots, k\\}$ either
+- For $k \geq 1$: The shortest path from $i$ to $j$ through vertices ${1, \ldots, k}$ either
   does not use vertex $k$ (giving $d_{ij}^{(k-1)}$) or uses vertex $k$ (giving
   $d_{ik}^{(k-1)} + d_{kj}^{(k-1)}$).
 
@@ -36191,7 +36191,7 @@ negative cycle). $\blacksquare$
 <details>
 <summary>Worked Example: Floyd-Warshall on 4 Vertices</summary>
 
-Find all-pairs shortest paths for the graph with vertices $\\{1, 2, 3, 4\\}$ and edges:
+Find all-pairs shortest paths for the graph with vertices ${1, 2, 3, 4}$ and edges:
 $w(1,2) = 3$, $w(1,3) = 8$, $w(1,4) = -4$ $w(2,1) = 5$, $w(2,3) = 7$, $w(2,4) = 2$ $w(3,1) = 2$,
 $w(3,4) = -1$ $w(4,1) = 6$, $w(4,3) = 9$.
 
@@ -36285,17 +36285,17 @@ the cut property, the minimum-weight crossing edge belongs to some MST. $\blacks
 Find the MST of the graph with edges (sorted by weight): $(D, E, 2)$, $(C, E, 3)$, $(A, B, 4)$,
 $(B, C, 5)$, $(B, E, 6)$, $(A, E, 7)$, $(A, D, 8)$, $(C, D, 9)$.
 
-Vertices: $\\{A, B, C, D, E\\}$.
+Vertices: ${A, B, C, D, E}$.
 
 Sorted edges: $(D,E,2)$, $(C,E,3)$, $(A,B,4)$, $(B,C,5)$, $(B,E,6)$, $(A,E,7)$, $(A,D,8)$,
 $(C,D,9)$.
 
 Process each edge:
 
-1. $(D, E, 2)$: Add. Forest: $\\{D-E\\}$. Cost: 2.
-2. $(C, E, 3)$: Add. Forest: $\\{C-D-E\\}$. Cost: 5.
-3. $(A, B, 4)$: Add. Forest: $\\{A-B\\}$, $\\{C-D-E\\}$. Cost: 9.
-4. $(B, C, 5)$: Add (connects two components). Forest: $\\{A-B-C-D-E\\}$. Cost: 14.
+1. $(D, E, 2)$: Add. Forest: ${D-E}$. Cost: 2.
+2. $(C, E, 3)$: Add. Forest: ${C-D-E}$. Cost: 5.
+3. $(A, B, 4)$: Add. Forest: ${A-B}$, ${C-D-E}$. Cost: 9.
+4. $(B, C, 5)$: Add (connects two components). Forest: ${A-B-C-D-E}$. Cost: 14.
 5. $(B, E, 6)$: Skip (creates cycle $B-C-D-E-B$).
 6. $(A, E, 7)$: Skip (creates cycle).
 7. $(A, D, 8)$: Skip (creates cycle).
@@ -36310,16 +36310,16 @@ Process each edge:
 
 Find the MST of the same graph starting from vertex $A$.
 
-Edges from $A$: $(A,B,4)$, $(A,E,7)$, $(A,D,8)$. Minimum: $(A,B,4)$. Tree: $\\{A, B\\}$. Cost: 4.
+Edges from $A$: $(A,B,4)$, $(A,E,7)$, $(A,D,8)$. Minimum: $(A,B,4)$. Tree: ${A, B}$. Cost: 4.
 
 Edges crossing cut: $(B,C,5)$, $(B,E,6)$, $(A,E,7)$, $(A,D,8)$. Minimum: $(B,C,5)$. Tree:
-$\\{A, B, C\\}$. Cost: 9.
+${A, B, C}$. Cost: 9.
 
 Edges crossing cut: $(C,E,3)$, $(C,D,9)$, $(B,E,6)$, $(A,E,7)$, $(A,D,8)$. Minimum: $(C,E,3)$. Tree:
-$\\{A, B, C, E\\}$. Cost: 12.
+${A, B, C, E}$. Cost: 12.
 
 Edges crossing cut: $(D,E,2)$, $(C,D,9)$, $(A,D,8)$. Minimum: $(D,E,2)$. Tree:
-$\\{A, B, C, D, E\\}$. Cost: 14.
+${A, B, C, D, E}$. Cost: 14.
 
 **MST:** $(A,B,4)$, $(B,C,5)$, $(C,E,3)$, $(D,E,2)$. Total weight: 14 (same as Kruskal's).
 
@@ -36413,7 +36413,7 @@ correct. $\blacksquare$
 <details>
 <summary>Worked Example: 0/1 Knapsack</summary>
 
-Items: $\\{(w=1, v=1), (w=3, v=4), (w=4, v=5), (w=5, v=7)\\}$ Capacity $W = 7$.
+Items: ${(w=1, v=1), (w=3, v=4), (w=4, v=5), (w=5, v=7)}$ Capacity $W = 7$.
 
 Building the DP table (items as rows, capacities 0-7 as columns):
 
@@ -36549,7 +36549,7 @@ $\blacksquare$
 <details>
 <summary>Worked Example: Coin Change</summary>
 
-Denominations: $\\{1, 5, 10, 25\\}$. Target: $M = 63$.
+Denominations: ${1, 5, 10, 25}$. Target: $M = 63$.
 
 Bottom-up computation:
 
@@ -36755,18 +36755,18 @@ $\blacksquare$
 <details>
 <summary>Worked Example: Greedy Set Cover</summary>
 
-Universe $U = \\{1, 2, 3, 4, 5, 6\\}$. Sets: $S_1 = \\{1, 2, 3\\}$, $S_2 = \\{2, 4\\}$,
-$S_3 = \\{3, 5, 6\\}$, $S_4 = \\{4, 5\\}$, $S_5 = \\{1, 4, 6\\}$. All sets have equal cost 1.
+Universe $U = {1, 2, 3, 4, 5, 6}$. Sets: $S_1 = {1, 2, 3}$, $S_2 = {2, 4}$,
+$S_3 = {3, 5, 6}$, $S_4 = {4, 5}$, $S_5 = {1, 4, 6}$. All sets have equal cost 1.
 
 **Greedy:**
 
-1. Pick $S_1$ (covers 3 elements, tied with $S_3$). Covered: $\\{1, 2, 3\\}$.
-2. Remaining: $\\{4, 5, 6\\}$. $S_3$ covers $\\{5, 6\\}$ (2 new), $S_4$ covers $\\{4, 5\\}$ (2 new),
-   $S_5$ covers $\\{4, 6\\}$ (2 new). Pick $S_3$. Covered: $\\{1, 2, 3, 5, 6\\}$.
-3. Remaining: $\\{4\\}$. Pick $S_2$ (or $S_4$ or $S_5$). Covered: $\\{1, 2, 3, 4, 5, 6\\}$.
+1. Pick $S_1$ (covers 3 elements, tied with $S_3$). Covered: ${1, 2, 3}$.
+2. Remaining: ${4, 5, 6}$. $S_3$ covers ${5, 6}$ (2 new), $S_4$ covers ${4, 5}$ (2 new),
+   $S_5$ covers ${4, 6}$ (2 new). Pick $S_3$. Covered: ${1, 2, 3, 5, 6}$.
+3. Remaining: ${4}$. Pick $S_2$ (or $S_4$ or $S_5$). Covered: ${1, 2, 3, 4, 5, 6}$.
 
-**Greedy solution:** $\\{S_1, S_3, S_2\\}$ Size 3. **Optimal:** $\\{S_1, S_5, S_4\\}$ or
-$\\{S_3, S_5, S_2\\}$ Size 3. Here greedy is optimal, but it is a $\ln n$-approximation.
+**Greedy solution:** ${S_1, S_3, S_2}$ Size 3. **Optimal:** ${S_1, S_5, S_4}$ or
+${S_3, S_5, S_2}$ Size 3. Here greedy is optimal, but it is a $\ln n$-approximation.
 
 </details>
 
@@ -36868,7 +36868,7 @@ $\leq 4^{-k}$.
 
 #### 6.3.3 Hashing with Universal Hash Functions
 
-**Definition.** A family $\mathcal{H}$ of hash functions from $U$ to $\\{0, \ldots, m - 1\\}$ is
+**Definition.** A family $\mathcal{H}$ of hash functions from $U$ to ${0, \ldots, m - 1}$ is
 **universal** if for any distinct $x, y \in U$, $\Pr_{h \in \mathcal{H}}[h(x) = h(y)] \leq 1/m$.
 
 **Theorem 6.8.** With a universal hash family and chaining, the expected number of collisions for
@@ -38224,7 +38224,7 @@ Entries, ARP inspection, and dynamic ARP protection (DAI).
 **Distance Vector Routing.** Each router maintains a vector of distances to all destinations.
 Routers exchange vectors with neighbours periodically.
 
-- **Bellman-Ford equation:** $d_x(y) = \min_v \{c(x,v) + d_v(y)\}$ where $c(x,v)$ is the link cost
+- **Bellman-Ford equation:** $d_x(y) = \min_v {c(x,v) + d_v(y)}$ where $c(x,v)$ is the link cost
   to neighbour $v$.
 - **RIP:** Uses hop count (max 15 hops); updates every 30 seconds. Slow convergence; susceptible to
   count-to-infinity.
@@ -38330,7 +38330,7 @@ D ---6--- E ---3--- F
 **Goal:** Construct the routing table at router A using Dijkstra's algorithm.
 
 **Initialisation.** Set $d(A) = 0$, $d(\mathrm{all}\;others) = \infty$. Unvisited =
-$\{A, B, C, D, E, F\}$.
+${A, B, C, D, E, F}$.
 
 **Visit A** ($d = 0$). Neighbours: B (cost 3), D (cost 4). Update: $d(B) = 3$ Prev$(B) = A$.
 $d(D) = 4$ Prev$(D) = A$.
@@ -39671,12 +39671,12 @@ GROUP BY S.sid, S.name;
 
 ### 2.4 Relational Calculus
 
-**Tuple relational calculus.** A query has the form $\\{t \mid P(t)\\}$ where $t$ is a tuple
+**Tuple relational calculus.** A query has the form ${t \mid P(t)}$ where $t$ is a tuple
 variable And $P$ is a well-formed formula. The formula is built from:
 
 - Atoms: $t \in R$ (tuple $t$ is in relation $R$), $t[A] \mathbin{\mathrm{op} s[A]}$ (comparison),
   $t[A] \mathbin{\mathrm{op} c}$ (comparison with constant), where
-  $\mathrm{op} \in \\{=, \neq, \lt, \gt, \le, \ge\\}$.
+  $\mathrm{op} \in {=, \neq, \lt, \gt, \le, \ge}$.
 - Logical connectives: $\land$ (and), $\lor$ (or), $\lnot$ (not).
 - Quantifiers: $\exists t$ (there exists), $\forall t$ (for all).
 
@@ -39685,14 +39685,14 @@ $$
 $$
 
 **Domain relational calculus.** Variables range over individual attribute domains (not entire
-tuples). A query has the form $\\{\langle x_1, \ldots, x_k \rangle \mid P(x_1, \ldots, x_k)\\}$.
+tuples). A query has the form ${\langle x_1, \ldots, x_k \rangle \mid P(x_1, \ldots, x_k)}$.
 
 $$
 \{ \langle n \rangle \mid \exists s, g \;(\mathrm{Takes}(s, \mathrm{'CS101'}, g) \land \mathrm{Student}(s, n, \ldots) \land g = \mathrm{'A'})\}
 $$
 
 **Safety.** A calculus expression is **safe** if it yields a finite relation. The expression
-$\\{t \mid \lnot(t \in R)\\}$ is unsafe (it includes every tuple not in $R$ An infinite set). We
+${t \mid \lnot(t \in R)}$ is unsafe (it includes every tuple not in $R$ An infinite set). We
 Restrict variables to domains of the relations appearing in the query.
 
 **Theorem 2.2 (Codd).** Relational algebra and relational calculus (both tuple and domain) are
@@ -40190,7 +40190,7 @@ A **prime attribute** is an attribute that belongs to some candidate key.
 _Proof._ BCNF requires $X$ to be a superkey for every non-trivial FD $X \to A$. 3NF allows $X$ to be
 A superkey **or** $A$ to be prime. Since the BCNF condition is stricter, every BCNF relation is in
 3NF. For the converse, consider $R(A, B, C)$ with FDs $AB \to C$ and $C \to B$. Candidate keys:
-$\\{AB\\}$, $\\{AC\\}$. $C \to B$ does not violate 3NF ($B$ is prime) but violates BCNF ($C$ is not
+${AB}$, ${AC}$. $C \to B$ does not violate 3NF ($B$ is prime) but violates BCNF ($C$ is not
 a Superkey). $\blacksquare$
 
 ### 4.3 Decomposition
@@ -40276,36 +40276,36 @@ Is the strongest normal form guaranteeing dependency-preserving, lossless-join d
 <details>
 <summary>Worked Example 4.1: BCNF Decomposition Algorithm</summary>
 
-**Relation:** $R(A, B, C, D, E)$ with FDs $F = \\{A \to B, BC \to E, ED \to A\\}$.
+**Relation:** $R(A, B, C, D, E)$ with FDs $F = {A \to B, BC \to E, ED \to A}$.
 
-**Step 1.** Find candidate keys. Compute $A^+ = \\{A, B\\}$.
-$BC^+ = \\{B, C, E, D, A\\} = \\{A, B, C, D, E\\}$. So $BC$ is a candidate key. Check $ED$:
-$ED^+ = \\{E, D, A, B, C\\} = \\{A, B, C, D, E\\}$. So $ED$ is Also a candidate key. Prime
+**Step 1.** Find candidate keys. Compute $A^+ = {A, B}$.
+$BC^+ = {B, C, E, D, A} = {A, B, C, D, E}$. So $BC$ is a candidate key. Check $ED$:
+$ED^+ = {E, D, A, B, C} = {A, B, C, D, E}$. So $ED$ is Also a candidate key. Prime
 attributes: $B, C, D, E$.
 
 **Step 2.** Check BCNF. $A \to B$: $A$ is not a superkey (since $A^+ \neq R$). Violates BCNF.
-Decompose on $A \to B$: $R_1 = \\{A, B\\}$ and $R_2 = \\{A, C, D, E\\}$.
+Decompose on $A \to B$: $R_1 = {A, B}$ and $R_2 = {A, C, D, E}$.
 
-**Step 3.** $R_1 = \\{A, B\\}$ is in BCNF (FD $A \to B$ with $A$ as superkey).
+**Step 3.** $R_1 = {A, B}$ is in BCNF (FD $A \to B$ with $A$ as superkey).
 
-For $R_2 = \\{A, C, D, E\\}$ with FDs restricted to $R_2$: $BC \to E$ involves $B$ which is not in
+For $R_2 = {A, C, D, E}$ with FDs restricted to $R_2$: $BC \to E$ involves $B$ which is not in
 $R_2$ So it is dropped. $ED \to A$ holds. Also, $A \to B$ involves $B$ not in $R_2$ So it is dropped.
 Check for implied FDs: $A \to B$ in $R$ implies $AC \to BC$ (augmentation), so $AC \to E$ in $R$
 (since $BC \to E$). But $AC$ is not a superkey of $R_2$... Wait, let us recheck.
 
 Actually, from $BC \to E$ and the fact that $B$ is not in $R_2$ We cannot directly use $BC \to E$ In
 $R_2$. We should compute the projection of $F$ onto $R_2$:
-$F_2 = \\{ED \to A, A \to \varnothing\\}$. So the only non-trivial FD in $R_2$ is $ED \to A$. Is
+$F_2 = {ED \to A, A \to \varnothing}$. So the only non-trivial FD in $R_2$ is $ED \to A$. Is
 $ED$ a superkey of $R_2$? $ED^+ = \\{E, D, A\\} \neq
 \\{A, C, D, E\\}$ (missing $C$). So $ED$ is not
 a superkey of $R_2$.
 
 Hmm, we need to be more careful. Let us check if $C$ is determined by $ED$ in the original $R$.
-$ED^+$ in $R = \\{E, D, A, B\\}$ Which does not include $C$. So $C$ is not determined.
+$ED^+$ in $R = {E, D, A, B}$ Which does not include $C$. So $C$ is not determined.
 
-This means $R_2 = \\{A, C, D, E\\}$ has no non-trivial FDs that hold (other than keys determining
+This means $R_2 = {A, C, D, E}$ has no non-trivial FDs that hold (other than keys determining
 all Attributes). Check: candidate keys of $R_2$ must be superkeys. Since $ED \to A$ holds but $ED$
-does Not determine $C$ We need $EDC$ as a key: $EDC^+ = \\{E, D, C, A, B\\} = R$ (all of $R$). So in
+does Not determine $C$ We need $EDC$ as a key: $EDC^+ = {E, D, C, A, B} = R$ (all of $R$). So in
 $R_2$, $EDC$ is a candidate key (since it determines all attributes of $R_2$: $EDC \to A$ and
 $A \to
 \varnothing$ in $R_2$, so $EDC^+ = \\{A, C, D, E\\}$). $R_2$ is in BCNF since the only
@@ -40314,23 +40314,23 @@ $ED^+ \cap R_2 = \\{A, D, E\\}
 \neq R_2$, $ED$ is not a superkey.
 
 But wait -- there are no other non-trivial FDs in $R_2$. The only one is $ED \to A$ Which violates
-BCNF. Decompose: $R_{2a} = \\{E, D, A\\}$ and
+BCNF. Decompose: $R_{2a} = {E, D, A}$ and
 $R_{2b} = \\{A, C, D, E\\} \setminus \\{E, D, A\\} =
 \\{C\\}$.
 
-Hmm, $\\{C\\}$ alone is a relation with no non-trivial FDs, so it is in BCNF.
-$R_{2a} = \\{E, D, A\\}$ With $ED \to A$: $ED$ is a superkey (it determines all three attributes).
+Hmm, ${C}$ alone is a relation with no non-trivial FDs, so it is in BCNF.
+$R_{2a} = {E, D, A}$ With $ED \to A$: $ED$ is a superkey (it determines all three attributes).
 BCNF.
 
-**Final decomposition:** $R_1 = \\{A, B\\}$, $R_{2a} = \\{A, D, E\\}$, $R_{2b} = \\{C\\}$.
+**Final decomposition:** $R_1 = {A, B}$, $R_{2a} = {A, D, E}$, $R_{2b} = {C}$.
 
-**Lossless check:** $R_1 \cap R_{2a} = \\{A\\}$, $A \to B$ (from $F$), so $R_1 \bowtie R_{2a}$ is
-lossless. $R_{2a} \cap R_{2b} = \varnothing$... This is problematic. $R_{2b} = \\{C\\}$ shares no
+**Lossless check:** $R_1 \cap R_{2a} = {A}$, $A \to B$ (from $F$), so $R_1 \bowtie R_{2a}$ is
+lossless. $R_{2a} \cap R_{2b} = \varnothing$... This is problematic. $R_{2b} = {C}$ shares no
 attributes with The others.
 
 The issue is that $C$ is a "dangling" attribute. This is correct -- $C$ appears only in the key $BC$
 of the original relation but is not functionally determined by anything except the full key. The
-Decomposition is technically correct but $R_{2b} = \\{C\\}$ by itself cannot be joined losslessly
+Decomposition is technically correct but $R_{2b} = {C}$ by itself cannot be joined losslessly
 with The others.
 
 This illustrates a limitation of BCNF decomposition: it may produce a relation with no common
@@ -40543,7 +40543,7 @@ me retrace. The point is that deletion can trigger cascading merges up the tree.
 
 ### 5.2 Hash Indexes
 
-**Static hashing.** A hash function $h : K \to \\{0, \ldots, B - 1\\}$ maps keys to $B$ buckets.
+**Static hashing.** A hash function $h : K \to {0, \ldots, B - 1}$ maps keys to $B$ buckets.
 Average lookup: $O(1)$ under uniform hashing. No support for range queries.
 
 **Collision handling.** When two keys hash to the same bucket, the DBMS must resolve the collision:
@@ -40587,7 +40587,7 @@ split. Simpler than extendible hashing but may have slightly higher overflow pro
 ### 5.3 Bitmap Indexes
 
 A **bitmap index** creates one bitmap per distinct value of an attribute. For a table with $n$ rows
-and attribute $A$ with values $\\{v_1, \ldots, v_k\\}$ Store $k$ bitmaps of $n$ bits each, where
+and attribute $A$ with values ${v_1, \ldots, v_k}$ Store $k$ bitmaps of $n$ bits each, where
 Bitmap $i$ has a 1 in position $j$ if row $j$ has $A = v_i$.
 
 **Use case:** Low-cardinality columns (gender, status, country). Bitmap indexes support fast bitwise
@@ -41279,12 +41279,12 @@ reader returns the most recent version among the 3 responses.
 
 **Problems 4--7:** Relational Model and Algebra
 
-1. Given relation `R(A, B, C, D, E)` with FDs $F = \\{AB \to C, C \to D, D \to E\\}$: (a) Find all
-   candidate keys. (b) Compute the attribute closure $\\{A, B\\}^+$. (c) Compute $\\{C\\}^+$ and
-   $\\{D\\}^+$.
+1. Given relation `R(A, B, C, D, E)` with FDs $F = {AB \to C, C \to D, D \to E}$: (a) Find all
+   candidate keys. (b) Compute the attribute closure ${A, B}^+$. (c) Compute ${C}^+$ and
+   ${D}^+$.
 
-2. Given `R(A, B, C)` with tuples $\\{(1,2,3), (1,2,4), (1,3,5), (2,2,3), (2,3,4)\\}$ and `S(B, C)`
-   with tuples $\\{(2,3), (3,5)\\}$: (a) Compute $\sigma_{B=2}(R)$. (b) Compute $R \bowtie S$. (c)
+2. Given `R(A, B, C)` with tuples ${(1,2,3), (1,2,4), (1,3,5), (2,2,3), (2,3,4)}$ and `S(B, C)`
+   with tuples ${(2,3), (3,5)}$: (a) Compute $\sigma_{B=2}(R)$. (b) Compute $R \bowtie S$. (c)
    Compute $R \div S$.
 
 3. Express the following query in relational algebra: "Find the names of students who have enrolled in at least two courses taught by the same instructor."
@@ -41312,11 +41312,11 @@ reader returns the most recent version among the 3 responses.
 
 **Problems 11--14:** Normalisation
 
-1. Given `R(A, B, C, D, E)` with FDs $F = \\{A \to BC, CD \to E, B \to D, E \to A\\}$: (a) Find all
+1. Given `R(A, B, C, D, E)` with FDs $F = {A \to BC, CD \to E, B \to D, E \to A}$: (a) Find all
     candidate keys. (b) Determine the highest normal form of $R$. Justify your answer. (c) If $R$ is
     not in BCNF, decompose it into BCNF relations. Verify each decomposition is lossless.
 
-2. Given `R(A, B, C, D)` with FDs $F = \\{A \to B, B \to C, C \to D, D \to A\\}$: (a) Find all
+2. Given `R(A, B, C, D)` with FDs $F = {A \to B, B \to C, C \to D, D \to A}$: (a) Find all
     candidate keys. (b) Decompose into BCNF. Is the decomposition dependency-preserving? (c) Show
     that $R$ is actually already in BCNF.
 
@@ -41794,7 +41794,7 @@ Logic.
 $(A \lor B)$ Where $A$ and $B$ are (possibly empty) sets of literals and $x$ is a propositional
 Variable.
 
-**Resolution refutation.** To show that clauses $\{C_1, \ldots, C_k\}$ entail clause $C$:
+**Resolution refutation.** To show that clauses ${C_1, \ldots, C_k}$ entail clause $C$:
 
 1. Add $\neg C$ to the clause set.
 2. Repeatedly apply the resolution rule to derive new clauses.
@@ -41803,7 +41803,7 @@ Variable.
 **Theorem 1.3 (Refutation completeness).** If a set of clauses is unsatisfiable, the empty clause
 Can be derived by resolution.
 
-**Worked Example.** Show that $\{p \lor q,\; \neg p \lor r,\; \neg q \lor \neg r\}$ entails
+**Worked Example.** Show that ${p \lor q,\; \neg p \lor r,\; \neg q \lor \neg r}$ entails
 $\neg r$.
 
 <details>
@@ -41863,7 +41863,7 @@ $$
 (A \cup B)^c = A^c \cap B^c, \quad (A \cap B)^c = A^c \cup B^c
 $$
 
-**Power set:** $\mathcal{P}(A) = \\{B : B \subseteq A\\}$. If $|A| = n$ Then
+**Power set:** $\mathcal{P}(A) = {B : B \subseteq A}$. If $|A| = n$ Then
 $|\mathcal{P}(A)| = 2^n$.
 
 ### 2.2 Relations
@@ -41907,7 +41907,7 @@ exactly 5 equivalence classes, forming the quotient $\mathbb{Z}/5\mathbb{Z}$.
 
 </details>
 
-**Worked Example.** Let $\preceq$ be divisibility on $A = \\{1, 2, 3, 4, 6, 12\\}$: $a \preceq b$
+**Worked Example.** Let $\preceq$ be divisibility on $A = {1, 2, 3, 4, 6, 12}$: $a \preceq b$
 iff $a \mid b$. Verify this is a partial order and identify the cover relations.
 
 <details>
@@ -42005,7 +42005,7 @@ $\blacksquare$
 
 _Proof (Diagonal argument)._ Suppose for contradiction that $\mathbb{R}$ is countable. Then
 the Interval $[0, 1)$ can be listed as $r_1, r_2, r_3, \ldots$ where each $r_i$ has a unique decimal
-Expansion $r_i = 0.d_{i1}d_{i2}d_{i3}\ldots$ with each $d_{ij} \in \\{0, 1, \ldots, 9\\}$ (choosing
+Expansion $r_i = 0.d_{i1}d_{i2}d_{i3}\ldots$ with each $d_{ij} \in {0, 1, \ldots, 9}$ (choosing
 the expansion that does not end in all 9s to avoid dual representations).
 
 Define $s = 0.s_1 s_2 s_3 \ldots$ by
@@ -42015,7 +42015,7 @@ s_i = \begin{cases} 5 & \mathrm{if}\; d_{ii} \neq 5 \\ 6 & \mathrm{if}\; d_{ii} 
 $$
 
 Then $s \in [0, 1)$ and $s$ differs from $r_i$ in the $i$-th decimal place for every $i$ So
-$s \notin \\{r_1, r_2, \ldots\\}$ Contradicting the assumption that the list was complete. Therefore
+$s \notin {r_1, r_2, \ldots}$ Contradicting the assumption that the list was complete. Therefore
 $\mathbb{R}$ is uncountable. $\blacksquare$
 
 ## 3. Proof Techniques
@@ -42040,7 +42040,7 @@ $$
 a + b = \frac{p}{q} + \frac{r}{s} = \frac{ps + rq}{qs}
 $$
 
-Since $ps + rq \in \mathbb{Z}$ and $qs \in \mathbb{Z} \setminus \\{0\\}$ The sum $a + b$
+Since $ps + rq \in \mathbb{Z}$ and $qs \in \mathbb{Z} \setminus {0}$ The sum $a + b$
 is rational. $\blacksquare$
 
 </details>
@@ -42115,7 +42115,7 @@ $\blacksquare$
 
 _Base case:_ $n = 2$ is prime, so it is a (trivial) product of primes.
 
-_Inductive step:_ Assume every integer in $\\{2, 3, \ldots, k\\}$ factors into primes, where
+_Inductive step:_ Assume every integer in ${2, 3, \ldots, k}$ factors into primes, where
 $k \geq 2$. Consider $n = k + 1$.
 
 If $k + 1$ is prime, it is already a product of primes (itself).
@@ -42167,10 +42167,10 @@ $m$), And $P(m - 1) \implies P(m)$ by the inductive hypothesis, so $P(m)$ is tru
 $m \in S$. Therefore $S = \emptyset$ and $P(n)$ holds for all $n \geq 0$.
 
 _Proof (induction implies WOP)._ Let $S \subseteq \mathbb{N}$ be nonempty. We prove by
-induction that If $S \cap \\{0, 1, \ldots, n\\} \neq \emptyset$ Then $S$ has a least element. For
+induction that If $S \cap {0, 1, \ldots, n} \neq \emptyset$ Then $S$ has a least element. For
 $n = 0$, $S$ Contains $0$ Which is the least element. Assume the claim for $n = k$. If
-$0 \in S \cap \\{0, \ldots, k+1\\}$ Then $0$ is the least element. Otherwise
-$S \cap \\{0, \ldots, k+1\\} = S \cap \\{1, \ldots, k+1\\}$ And by The induction hypothesis applied
+$0 \in S \cap {0, \ldots, k+1}$ Then $0$ is the least element. Otherwise
+$S \cap {0, \ldots, k+1} = S \cap {1, \ldots, k+1}$ And by The induction hypothesis applied
 to the shifted set, a least element exists. $\blacksquare$
 
 **Worked Example.** Use the WOP to prove that every $n \geq 1$ can be written as a sum of distinct
@@ -42216,9 +42216,9 @@ $$
 
 **Theorem 4.2 (Pascal's Identity).** $\binom{n}{r} = \binom{n-1}{r} + \binom{n-1}{r-1}$
 
-_Proof._ Every $r$-subset of $\\{1, \ldots, n\\}$ either contains $n$ (giving $\binom{n-1}{r-1}$
+_Proof._ Every $r$-subset of ${1, \ldots, n}$ either contains $n$ (giving $\binom{n-1}{r-1}$
 ways To choose the remaining $r-1$) or does not contain $n$ (giving $\binom{n-1}{r}$ ways to choose
-all $r$ From $\\{1, \ldots, n-1\\}$). $\blacksquare$
+all $r$ From ${1, \ldots, n-1}$). $\blacksquare$
 
 ### 4.3 Inclusion-Exclusion Principle
 
@@ -42256,7 +42256,7 @@ Not divisible by 2, 3, or 5: $1000 - 734 = 266$. $\blacksquare$
 <summary>Solution</summary>
 
 Let $A_3$ = multiples of 3, $A_7$ = multiples of 7, $A_5$ = multiples of 5 in
-$\\{1, \ldots, 500\\}$.
+${1, \ldots, 500}$.
 
 $|A_3| = \lfloor 500/3 \rfloor = 166$ $|A_7| = \lfloor 500/7 \rfloor = 71$
 $|A_5| = \lfloor 500/5 \rfloor = 100$.
@@ -42320,18 +42320,18 @@ at least $\lceil 400/12 \rceil = \lceil 33.33\ldots \rceil = 34$ students.
 
 </details>
 
-**Worked Example.** Show that among any $n + 1$ integers from $\\{1, 2, \ldots, 2n\\}$ Two of them
+**Worked Example.** Show that among any $n + 1$ integers from ${1, 2, \ldots, 2n}$ Two of them
 Differ by exactly $n$.
 
 <details>
 <summary>Solution</summary>
 
-Partition $\\{1, 2, \ldots, 2n\\}$ into $n$ pigeonholes: $\\{1, n+1\\}$, $\\{2, n+2\\}$, $\ldots$
-$\\{n, 2n\\}$. Each pair sums to $n + (n+k) = 2n + k$... Let me rephrase.
+Partition ${1, 2, \ldots, 2n}$ into $n$ pigeonholes: ${1, n+1}$, ${2, n+2}$, $\ldots$
+${n, 2n}$. Each pair sums to $n + (n+k) = 2n + k$... Let me rephrase.
 
-Partition into $\\{1, n+1\\}$, $\\{2, n+2\\}$, $\ldots$, $\\{n, 2n\\}$. These are $n$ disjoint sets.
-If we select $n + 1$ integers from $\\{1, \ldots, 2n\\}$ By the pigeonhole principle two must lie in
-the Same set $\\{i, n+i\\}$ And their difference is $(n + i) - i = n$. $\blacksquare$
+Partition into ${1, n+1}$, ${2, n+2}$, $\ldots$, ${n, 2n}$. These are $n$ disjoint sets.
+If we select $n + 1$ integers from ${1, \ldots, 2n}$ By the pigeonhole principle two must lie in
+the Same set ${i, n+i}$ And their difference is $(n + i) - i = n$. $\blacksquare$
 
 </details>
 
@@ -42427,7 +42427,7 @@ Checking: $C_3 = \frac{1}{4}\binom{6}{3} = \frac{1}{4} \cdot 20 = 5$. ✓
 
 ### 4.7 Generating Functions for Combinatorics
 
-The **ordinary generating function (OGF)** of a sequence $\\{a_n\\}$ is
+The **ordinary generating function (OGF)** of a sequence ${a_n}$ is
 
 $$
 G(x) = \sum_{n=0}^{\infty} a_n x^n
@@ -42447,10 +42447,10 @@ $$
 
 </div>
 
-**Key operations.** If $A(x)$ generates $\\{a_n\\}$ and $B(x)$ generates $\\{b_n\\}$:
+**Key operations.** If $A(x)$ generates ${a_n}$ and $B(x)$ generates ${b_n}$:
 
-- $A(x) + B(x)$ generates $\\{a_n + b_n\\}$ (choice between types).
-- $A(x) \cdot B(x)$ generates $\\{c_n\\}$ where $c_n = \sum_{i=0}^{n} a_i b_{n-i}$ (combining two
+- $A(x) + B(x)$ generates ${a_n + b_n}$ (choice between types).
+- $A(x) \cdot B(x)$ generates ${c_n}$ where $c_n = \sum_{i=0}^{n} a_i b_{n-i}$ (combining two
   choices).
 
 **Worked Example.** Find the number of ways to select $n$ coins from unlimited supplies of 1p, 2p,
@@ -42692,7 +42692,7 @@ Note that Dirac's theorem is a corollary of Ore’s theorem.
 <summary>Solution</summary>
 
 $K_{2,3}$ has 5 vertices. A Hamilton circuit must visit all 5 vertices and return. Label the
-Partitions as $A = \\{a_1, a_2\\}$ and $B = \\{b_1, b_2, b_3\\}$. Any cycle in a bipartite graph
+Partitions as $A = {a_1, a_2}$ and $B = {b_1, b_2, b_3}$. Any cycle in a bipartite graph
 alternates Between the two partitions. A Hamilton cycle would alternate between $A$ and $B$ Requiring
 $|A| = |B|$. But $|A| = 2 \neq 3 = |B|$ So no Hamilton circuit exists.
 
@@ -42706,7 +42706,7 @@ $b_1, a_1, b_2, a_2, b_3$.
 
 </details>
 
-**Worked Example.** Let $G$ have vertices $\\{1, 2, 3, 4, 5\\}$ and edges
+**Worked Example.** Let $G$ have vertices ${1, 2, 3, 4, 5}$ and edges
 $12, 23, 34, 45, 51, 13, 35$. Does $G$ have an Euler circuit or Euler path?
 
 <details>
@@ -42750,13 +42750,13 @@ _Proof (necessity)._ If a matching covers $X$ Each $x \in S$ is matched to a dis
 $|N(S)| \geq |S|$.
 
 _Proof (sufficiency by induction on $|X|$)._ Base case $|X| = 1$: Hall's condition gives
-$|N(\\{x\\})| \geq 1$ So $x$ has a neighbour, and we can match $x$ to it.
+$|N({x})| \geq 1$ So $x$ has a neighbour, and we can match $x$ to it.
 
 Inductive step. Consider two cases.
 
 _Case 1:_ For every nonempty proper subset $S \subsetneq X$, $|N(S)| \gt |S|$. Pick any edge $xy$.
-In $G' = G - \\{x, y\\}$ Hall’s condition still holds (removing one element from each side preserves
-the Strict inequality). By the induction hypothesis, $X \setminus \\{x\\}$ can be matched in $G'$.
+In $G' = G - {x, y}$ Hall’s condition still holds (removing one element from each side preserves
+the Strict inequality). By the induction hypothesis, $X \setminus {x}$ can be matched in $G'$.
 Adding $xy$ Gives the desired matching.
 
 _Case 2:_ There exists a nonempty proper $T \subsetneq X$ with $|N(T)| = |T|$. Match $T$ to $N(T)$
@@ -42771,7 +42771,7 @@ Where the inequality uses Hall's condition on $S \cup T$ in $G$. By the inductio
 $X \setminus T$ can be matched in $G''$. Combining with the matching on $T$ gives the result.
 $\blacksquare$
 
-**Worked Example.** Let $X = \\{a, b, c, d\\}$ and $Y = \\{1, 2, 3, 4, 5\\}$ with edges $a$--$1,2$;
+**Worked Example.** Let $X = {a, b, c, d}$ and $Y = {1, 2, 3, 4, 5}$ with edges $a$--$1,2$;
 $b$--$1,2$; $c$--$2,3$; $d$--$3,4,5$. Does a matching covering $X$ exist?
 
 <details>
@@ -42780,11 +42780,11 @@ $b$--$1,2$; $c$--$2,3$; $d$--$3,4,5$. Does a matching covering $X$ exist?
 Check Hall's condition for every subset $S \subseteq X$:
 
 - $|S| = 1$: each vertex has at least 1 neighbour. ✓
-- $|S| = 2$: $N(\\{a, b\\}) = \\{1, 2\\}$, $|N| = 2$. $N(\\{a, c\\}) = \\{1, 2, 3\\}$, $|N| = 3$.
+- $|S| = 2$: $N({a, b}) = {1, 2}$, $|N| = 2$. $N({a, c}) = {1, 2, 3}$, $|N| = 3$.
   Similarly all pairs have $|N| \geq 2$. ✓
-- $|S| = 3$: $N(\\{a, b, c\\}) = \\{1, 2, 3\\}$, $|N| = 3$.
-  $N(\\{a, c, d\\}) = \\{1, 2, 3, 4, 5\\}$, $|N| = 5$. All triples have $|N| \geq 3$. ✓
-- $|S| = 4$: $N(X) = \\{1, 2, 3, 4, 5\\}$, $|N| = 5 \geq 4$. ✓
+- $|S| = 3$: $N({a, b, c}) = {1, 2, 3}$, $|N| = 3$.
+  $N({a, c, d}) = {1, 2, 3, 4, 5}$, $|N| = 5$. All triples have $|N| \geq 3$. ✓
+- $|S| = 4$: $N(X) = {1, 2, 3, 4, 5}$, $|N| = 5 \geq 4$. ✓
 
 Hall's condition is satisfied, so a matching exists. One such matching: $a$--$1$, $b$--$2$ $c$--$3$,
 $d$--$4$.
@@ -42798,7 +42798,7 @@ A **flow network** is a directed graph $G = (V, E)$ with a **source** $s$ A **si
 $f : E \to \mathbb{R}_{\geq 0}$ Satisfies:
 
 1. **Capacity constraint:** $0 \leq f(e) \leq c(e)$ for all $e \in E$.
-2. **Flow conservation:** for all $v \in V \setminus \\{s, t\\}$
+2. **Flow conservation:** for all $v \in V \setminus {s, t}$
    $\sum_{e\; \mathrm{into{}\; v} f(e) = \sum_{e\; \mathrm{out\; of{}\; v} f(e)$.
 
 The **value** of a flow is
@@ -42831,7 +42831,7 @@ Guaranteeing termination.
 
 ### 6.1 Definition
 
-A **recurrence relation** defines a sequence $\{a_n\}$ by expressing $a_n$ in terms of previous
+A **recurrence relation** defines a sequence ${a_n}$ by expressing $a_n$ in terms of previous
 terms.
 
 **Example.** Fibonacci: $F_n = F_{n-1} + F_{n-2}$ With $F_0 = 0$, $F_1 = 1$.
@@ -42883,7 +42883,7 @@ So $a_n = (1 + 2n) \cdot 2^n$. $\blacksquare$
 
 ### 6.4 Generating Functions
 
-The **generating function** of a sequence $\{a_n\}$ is
+The **generating function** of a sequence ${a_n}$ is
 
 $$
 G(x) = \sum_{n=0}^{\infty} a_n x^n
@@ -43142,12 +43142,12 @@ If you get this wrong, revise: Section 2.3.
 <summary>Solution</summary>
 
 Suppose the set $S$ of all infinite binary sequences is countable, so
-$S = \\{s_1, s_2, s_3, \ldots\\}$ Where $s_i = (s_{i1}, s_{i2}, s_{i3}, \ldots)$ with each
-$s_{ij} \in \\{0, 1\\}$.
+$S = {s_1, s_2, s_3, \ldots}$ Where $s_i = (s_{i1}, s_{i2}, s_{i3}, \ldots)$ with each
+$s_{ij} \in {0, 1}$.
 
 Define $t = (t_1, t_2, t_3, \ldots)$ by $t_i = 1 - s_{ii}$ (flip the $i$-th bit of the $i$-th
 Sequence). Then $t \in S$ but $t \neq s_i$ for every $i$ (they differ in position $i$). This
-Contradicts $S = \\{s_1, s_2, \ldots\\}$. Therefore $S$ is uncountable. $\blacksquare$
+Contradicts $S = {s_1, s_2, \ldots}$. Therefore $S$ is uncountable. $\blacksquare$
 
 If you get this wrong, revise: Section 2.4.
 
@@ -43216,7 +43216,7 @@ If you get this wrong, revise: Section 3.4.
 
 _Base case:_ $n = 2$ is prime, hence a product of primes.
 
-_Inductive step:_ Assume every integer in $\\{2, \ldots, k\\}$ is a product of primes ($k \geq 2$).
+_Inductive step:_ Assume every integer in ${2, \ldots, k}$ is a product of primes ($k \geq 2$).
 If $k + 1$ is prime, done. If $k + 1$ is composite, then $k + 1 = ab$ where $2 \leq a, b \leq k$. By
 the induction hypothesis, both $a$ and $b$ are products of primes, so $k + 1 = ab$ is too.
 $\blacksquare$
@@ -43312,16 +43312,16 @@ If you get this wrong, revise: Section 5.5.
 
 </details>
 
-**Problem 19.** In the bipartite graph with partitions $X = \\{1, 2, 3\\}$ and
-$Y = \\{a, b, c, d\\}$ And edges $1$--$a,b$; $2$--$b,c$; $3$--$c,d$ Verify Hall's condition and find
+**Problem 19.** In the bipartite graph with partitions $X = {1, 2, 3}$ and
+$Y = {a, b, c, d}$ And edges $1$--$a,b$; $2$--$b,c$; $3$--$c,d$ Verify Hall's condition and find
 a matching covering $X$.
 
 <details>
 <summary>Solution</summary>
 
-Neighbourhoods: $N(\\{1\\}) = \\{a, b\\}$, $N(\\{2\\}) = \\{b, c\\}$, $N(\\{3\\}) = \\{c, d\\}$.
-$N(\\{1, 2\\}) = \\{a, b, c\\}$, $N(\\{1, 3\\}) = \\{a, b, c, d\\}$,
-$N(\\{2, 3\\}) = \\{b, c, d\\}$. $N(\\{1, 2, 3\\}) = \\{a, b, c, d\\}$.
+Neighbourhoods: $N({1}) = {a, b}$, $N({2}) = {b, c}$, $N({3}) = {c, d}$.
+$N({1, 2}) = {a, b, c}$, $N({1, 3}) = {a, b, c, d}$,
+$N({2, 3}) = {b, c, d}$. $N({1, 2, 3}) = {a, b, c, d}$.
 
 All satisfy $|N(S)| \geq |S|$. A matching: $1$--$a$, $2$--$b$, $3$--$c$.
 
@@ -44719,7 +44719,7 @@ A **semaphore** is an integer variable $S$ accessed only through two atomic oper
 **Counting semaphore:** $S$ takes any non-negative integer. Controls access to a resource with
 Multiple instances.
 
-**Binary semaphore:** $S \in \{0, 1\}$. Functionally similar to a mutex, but can be signalled by any
+**Binary semaphore:** $S \in {0, 1}$. Functionally similar to a mutex, but can be signalled by any
 Process (not just the owner).
 
 ```c
@@ -45063,7 +45063,7 @@ _Detection:_
 1. Work = 1. No process has $\mathrm{Request} \leq 1$.
 2. No process can proceed. All three are deadlocked.
 
-The system is in an **unsafe state** with a deadlock involving $\{P_0, P_1, P_2\}$.
+The system is in an **unsafe state** with a deadlock involving ${P_0, P_1, P_2}$.
 
 _Recovery:_ Preempt 3 units from $P_0$ (reducing its allocation to 2). Now Available = 4. $P_1$ can
 proceed ($\mathrm{Request_1} = 2 \leq 4$). After $P_1$ finishes, Available = $4 + 2 = 6$. $P_0$:
@@ -46237,7 +46237,7 @@ Yes. If $P_0$ holds $R_0$ and requests $R_1$; $P_1$ holds $R_1$ and requests $R_
 $R_2$ and requests $R_0$ We have circular wait: $P_0 \to R_1 \to P_1 \to R_2 \to P_2 \to R_0
 \to P_0$.
 All four Coffman conditions hold (mutual exclusion, hold-and-wait, no preemption, Circular wait), so
-deadlock exists. The deadlocked set is $\{P_0, P_1, P_2\}$.
+deadlock exists. The deadlocked set is ${P_0, P_1, P_2}$.
 
 If instead $P_0$ holds $R_0$ and requests $R_2$; $P_1$ holds $R_1$ and requests $R_0$; $P_2$ holds
 $R_2$ and requests $R_1$ The same circular wait exists.
@@ -47117,15 +47117,15 @@ Which of the following languages is NOT regular?
 
 | # | Option |
 | --- | --- |
-| A | $\{a^n b^n \mid n \geq 0\}$ |
-| B | $\{w \in \{a,b\}^* \mid w \text{ has an even number of } a\text{s}\}$ |
-| C | $\{a^n b^m \mid n, m \geq 0\}$ |
+| A | ${a^n b^n \mid n \geq 0}$ |
+| B | ${w \in {a,b}^* \mid w \text{ has an even number of } a\text{s}}$ |
+| C | ${a^n b^m \mid n, m \geq 0}$ |
 | D | $\{a^n \mid n \text{ is prime}\}^*$ |
-| E | The set of all strings over $\{a, b\}$ |
+| E | The set of all strings over ${a, b}$ |
 
 **Correct: A** (index 0)
 
-$\{a^n b^n \mid n \geq 0\}$ is the classic non-regular language, proved by the pumping lemma. A finite automaton cannot count arbitrarily many $a$s and then match them against $b$s. All other options describe regular languages.
+${a^n b^n \mid n \geq 0}$ is the classic non-regular language, proved by the pumping lemma. A finite automaton cannot count arbitrarily many $a$s and then match them against $b$s. All other options describe regular languages.
 
 `easy`1 mark
 
@@ -47137,15 +47137,15 @@ Which of the following is a context-free language but not regular?
 
 | # | Option |
 | --- | --- |
-| A | $\{a^n b^n \mid n \geq 0\}$ |
-| B | $\{a^n b^n c^n \mid n \geq 0\}$ |
-| C | $\{ww^R \mid w \in \{a,b\}^*\}$ |
+| A | ${a^n b^n \mid n \geq 0}$ |
+| B | ${a^n b^n c^n \mid n \geq 0}$ |
+| C | ${ww^R \mid w \in {a,b}^*}$ |
 | D | Both A and C |
 | E | Both A and B |
 
 **Correct: D** (index 3)
 
-$\{a^n b^n\}$ and $\{ww^R\}$ (palindromes) are both context-free (generated by context-free grammars) but not regular. $\{a^n b^n c^n\}$ is not context-free (proved by the pumping lemma for CFLs).
+${a^n b^n}$ and ${ww^R}$ (palindromes) are both context-free (generated by context-free grammars) but not regular. ${a^n b^n c^n}$ is not context-free (proved by the pumping lemma for CFLs).
 
 `medium`1 mark
 
@@ -47213,7 +47213,7 @@ If P = NP, every language in NP (including NP-complete problems) would have a po
 
 ### P22, Finite Automata
 
-How many states are needed in the minimal DFA for the language $\{w \in \{0,1\}^* \mid w \text{ represents a number divisible by 3 in binary}\}$?
+How many states are needed in the minimal DFA for the language ${w \in {0,1}^* \mid w \text{ represents a number divisible by 3 in binary}}$?
 
 | # | Option |
 | --- | --- |
@@ -47496,7 +47496,7 @@ Design of algorithms, programming languages, compilers, and hardware.
 
 ### 1.2 Alphabets, Strings, and Languages
 
-An **alphabet** $\Sigma$ is a finite, non-empty set of symbols (e.g., $\Sigma = \{0, 1\}$).
+An **alphabet** $\Sigma$ is a finite, non-empty set of symbols (e.g., $\Sigma = {0, 1}$).
 
 A **string** (or word) over $\Sigma$ is a finite sequence of symbols from $\Sigma$. The empty string
 is denoted $\varepsilon$.
@@ -47510,14 +47510,14 @@ is denoted $\varepsilon$.
 - $\Sigma^n$: Strings of length $n$ over $\Sigma$.
 
 A **language** $L$ over $\Sigma$ is any subset of $\Sigma^*$. The empty language is $\emptyset$
-(distinct from $\{\varepsilon\}$ Which contains one string).
+(distinct from ${\varepsilon}$ Which contains one string).
 
 **Operations on languages:**
 
 - Union: $L_1 \cup L_2 = \{w : w \in L_1 \mathrm{ or}  w \in L_2\}$.
 - Intersection: $L_1 \cap L_2 = \{w : w \in L_1 \mathrm{ and}  w \in L_2\}$.
-- Concatenation: $L_1 \cdot L_2 = \{w_1 w_2 : w_1 \in L_1, w_2 \in L_2\}$.
-- Kleene star: $L^* = \{\varepsilon\} \cup L \cup L^2 \cup \cdots$.
+- Concatenation: $L_1 \cdot L_2 = {w_1 w_2 : w_1 \in L_1, w_2 \in L_2}$.
+- Kleene star: $L^* = {\varepsilon} \cup L \cup L^2 \cup \cdots$.
 - Complement: $\overline{L} = \Sigma^* \setminus L$.
 
 ### 1.3 Examples of Formal Languages
@@ -47528,23 +47528,23 @@ complexity class.
 **Finite languages** (always regular):
 
 - $L_1 = \{\mathrm{true}, \mathrm{false}\}$, the set of Boolean literals.
-- $L_2 = \{w \in \{0,1\}^* : |w| \leq 3\}$, all binary strings of length at most 3.
+- $L_2 = {w \in {0,1}^* : |w| \leq 3}$, all binary strings of length at most 3.
 
 **Regular languages** (decidable by finite automata):
 
-- $L_3 = \{w \in \{0,1\}^* : w \mathrm{ contains} the substring  101\}$.
-- $L_4 = \{w \in \{0,1\}^* : w \mathrm{ has} an even number of  1\mathrm{s}\}$.
-- $L_5 = \{w \in \{0,1\}^* : w \mathrm{ interpreted} in binary is divisible by  3\}$.
+- $L_3 = {w \in {0,1}^* : w \mathrm{ contains} the substring  101}$.
+- $L_4 = {w \in {0,1}^* : w \mathrm{ has} an even number of  1\mathrm{s}}$.
+- $L_5 = {w \in {0,1}^* : w \mathrm{ interpreted} in binary is divisible by  3}$.
 
 **Context-free but not regular:**
 
-- $L_6 = \{a^n b^n : n \geq 0\}$, matching counts of two symbols.
-- $L_7 = \{w w^R : w \in \{0,1\}^*\}$, even-length palindromes.
-- $L_8 = \{w \in \{a,b,c\}^* : n_a(w) = n_b(w)\}$, equal numbers of `a`s and `b`s.
+- $L_6 = {a^n b^n : n \geq 0}$, matching counts of two symbols.
+- $L_7 = {w w^R : w \in {0,1}^*}$, even-length palindromes.
+- $L_8 = {w \in {a,b,c}^* : n_a(w) = n_b(w)}$, equal numbers of `a`s and `b`s.
 
 **Decidable but not context-free:**
 
-- $L_9 = \{a^n b^n c^n : n \geq 0\}$.
+- $L_9 = {a^n b^n c^n : n \geq 0}$.
 - $L_{10} = \{\langle G \rangle : G \mathrm{ is} a connected undirected graph\}$.
 
 **Undecidable (Turing-recognisable):**
@@ -47603,10 +47603,10 @@ A **deterministic finite automaton (DFA)** is a 5-tuple $M = (Q, \Sigma, \delta,
 $M$ accepts a string $w = w_1 w_2 \cdots w_n$ if the sequence of states
 $q_0, \delta(q_0, w_1), \delta(\delta(q_0, w_1), w_2), \ldots$ ends in a state in $F$.
 
-**Example.** DFA for strings over $\{0, 1\}$ containing the substring `01`:
+**Example.** DFA for strings over ${0, 1}$ containing the substring `01`:
 
 $$
-M = (\{q_0, q_1, q_2\}, \{0, 1\}, \delta, q_0, \{q_2\})
+M = ({q_0, q_1, q_2}, {0, 1}, \delta, q_0, {q_2})
 $$
 
 <div class="table-wrap">
@@ -47621,14 +47621,14 @@ $$
 
 A **nondeterministic finite automaton (NFA)** allows multiple transitions from a state on the same
 Symbol, and $\varepsilon$-transitions (transitions without consuming input). Formally,
-$\delta : Q \times (\Sigma \cup \{\varepsilon\}) \to \mathcal{P}(Q)$.
+$\delta : Q \times (\Sigma \cup {\varepsilon}) \to \mathcal{P}(Q)$.
 
 $M$ accepts $w$ if there exists some path of transitions consuming $w$ that ends in a state in $F$.
 
 <details>
 <summary>Worked Example: DFA for binary numbers divisible by 3</summary>
 
-Design a DFA over $\Sigma = \{0, 1\}$ that accepts exactly those strings (interpreted as binary
+Design a DFA over $\Sigma = {0, 1}$ that accepts exactly those strings (interpreted as binary
 Numbers, most significant bit first) that are divisible by 3.
 
 We track the value of the number read so far, modulo 3. After reading prefix $x$ Let $r = x \bmod 3$.
@@ -47638,7 +47638,7 @@ States: $q_0$ (remainder 0), $q_1$ (remainder 1), $q_2$ (remainder 2). Start sta
 prefix has value 0). Accept state: $q_0$.
 
 $$
-M = (\{q_0, q_1, q_2\}, \{0, 1\}, \delta, q_0, \{q_0\})
+M = ({q_0, q_1, q_2}, {0, 1}, \delta, q_0, {q_0})
 $$
 
 <div class="table-wrap">
@@ -47661,7 +47661,7 @@ $q_{\mathrm{val}(xb) \bmod 3}$. $\blacksquare$
 <details>
 <summary>Worked Example: NFA for strings ending in `01`</summary>
 
-Construct an NFA over $\{0, 1\}$ that accepts strings ending in the substring `01`.
+Construct an NFA over ${0, 1}$ that accepts strings ending in the substring `01`.
 
 States: $q_0$ (start), $q_1$ (have seen a `0`), $q_2$ (accept, have seen `01`).
 
@@ -47669,13 +47669,13 @@ States: $q_0$ (start), $q_1$ (have seen a `0`), $q_2$ (accept, have seen `01`).
 
 | State | $\delta(\cdot, 0)$ | $\delta(\cdot, 1)$ |
 | ----- | ------------------ | ------------------ |
-| $q_0$ | $\{q_0, q_1\}$     | $\{q_0\}$          |
-| $q_1$ | $\emptyset$        | $\{q_2\}$          |
-| $q_2$ | $\{q_1\}$          | $\emptyset$        |
+| $q_0$ | ${q_0, q_1}$     | ${q_0}$          |
+| $q_1$ | $\emptyset$        | ${q_2}$          |
+| $q_2$ | ${q_1}$          | $\emptyset$        |
 
 </div>
 
-Accept: $\{q_2\}$. The NFA is nondeterministic because from $q_0$ on input `0`. It can either stay In
+Accept: ${q_2}$. The NFA is nondeterministic because from $q_0$ on input `0`. It can either stay In
 $q_0$ or move to $q_1$.
 
 </details>
@@ -47688,10 +47688,10 @@ _Proof (subset construction)._ Given NFA $N = (Q, \Sigma, \delta, q_0, F)$ Const
 $D = (Q', \Sigma, \delta', q_0', F')$ where:
 
 - $Q' = \mathcal{P}(Q)$ (each state of $D$ is a subset of states of $N$).
-- $q_0' = \varepsilon\mathrm{-closure(\{q_0\})}$.
+- $q_0' = \varepsilon\mathrm{-closure({q_0})}$.
 - $\delta'(S, a) = \varepsilon\mathrm{-closure(\bigcup_{q \in S} \delta(q, a))}$ for $S \subseteq Q$
   $a \in \Sigma$.
-- $F' = \{S \subseteq Q : S \cap F \neq \emptyset\}$.
+- $F' = {S \subseteq Q : S \cap F \neq \emptyset}$.
 
 Every string accepted by $N$ has some path through $N$'s states. The subset construction tracks
 **all** Possible states $N$ could be in after reading each symbol. $D$ accepts exactly when at least
@@ -47705,21 +47705,21 @@ of Regular languages.
 
 Convert the NFA from the "strings ending in `01`" example to a DFA via the subset construction.
 
-NFA states: $\{q_0, q_1, q_2\}$, $\Sigma = \{0, 1\}$, $F = \{q_2\}$ No $\varepsilon$-transitions.
+NFA states: ${q_0, q_1, q_2}$, $\Sigma = {0, 1}$, $F = {q_2}$ No $\varepsilon$-transitions.
 
-Start state: $\{q_0\}$.
+Start state: ${q_0}$.
 
 <div class="table-wrap">
 
 | DFA State      | $\delta'(\cdot, 0)$ | $\delta'(\cdot, 1)$ | Accept? |
 | -------------- | ------------------- | ------------------- | ------- |
-| $\{q_0\}$      | $\{q_0, q_1\}$      | $\{q_0\}$           | No      |
-| $\{q_0, q_1\}$ | $\{q_0, q_1\}$      | $\{q_0, q_2\}$      | No      |
-| $\{q_0, q_2\}$ | $\{q_0, q_1\}$      | $\{q_0\}$           | Yes     |
+| ${q_0}$      | ${q_0, q_1}$      | ${q_0}$           | No      |
+| ${q_0, q_1}$ | ${q_0, q_1}$      | ${q_0, q_2}$      | No      |
+| ${q_0, q_2}$ | ${q_0, q_1}$      | ${q_0}$           | Yes     |
 
 </div>
 
-The DFA has 3 reachable states. $\{q_1\}$, $\{q_2\}$ And $\{q_1, q_2\}$ are unreachable.
+The DFA has 3 reachable states. ${q_1}$, ${q_2}$ And ${q_1, q_2}$ are unreachable.
 
 </details>
 
@@ -47737,7 +47737,7 @@ The DFA has 3 reachable states. $\{q_1\}$, $\{q_2\}$ And $\{q_1, q_2\}$ are unre
 
 - $(0 \cup 1)^* 00 (0 \cup 1)^*$: strings containing `00`.
 - $1^* 01^* 01^*$: strings with exactly two `0`s.
-- $(0 \cup 1)^*$: all strings over $\{0, 1\}$.
+- $(0 \cup 1)^*$: all strings over ${0, 1}$.
 - $\emptyset$: the empty language.
 
 **Regex identities.** The following algebraic laws hold for regular expressions and can be used To
@@ -47800,9 +47800,9 @@ _Proof._ By structural induction on $R$.
 - $R = \emptyset$: $N_R$ has a start state and an accept state with no transitions.
   $L(N_R) = \emptyset = L(\emptyset)$.
 - $R = \varepsilon$: $N_R$ has a start state, an accept state, and an $\varepsilon$-transition
-  between them. $L(N_R) = \{\varepsilon\} = L(\varepsilon)$.
+  between them. $L(N_R) = {\varepsilon} = L(\varepsilon)$.
 - $R = a$ for $a \in \Sigma$: $N_R$ has a start state, an accept state, and a transition on $a$.
-  $L(N_R) = \{a\} = L(a)$.
+  $L(N_R) = {a} = L(a)$.
 
 - **Inductive cases:**
 - $R = R_1 \cup R_2$: By IH, $L(N_{R_1}) = L(R_1)$ and $L(N_{R_2}) = L(R_2)$. Thompson adds a new
@@ -47851,7 +47851,7 @@ classes contained in $L$. This DFA is Well-defined because $\equiv_L$ is a right
 $x \equiv_L y$ Then $xa \equiv_L ya$ for all $a \in \Sigma$. $\blacksquare$
 
 <details>
-<summary>Worked Example: Myhill-Nerode classes for $L = \{0^n 1^n : n \geq 0\}$</summary>
+<summary>Worked Example: Myhill-Nerode classes for $L = {0^n 1^n : n \geq 0}$</summary>
 
 We show $L$ is not regular by exhibiting infinitely many pairwise distinguishable strings.
 
@@ -47906,30 +47906,30 @@ repeated Or removed ($xy^iz$) without affecting acceptance. $\blacksquare$
 $p$ Be the pumping length, and exhibit a string $w \in L$ with $|w| \geq p$ such that **every**
 Decomposition $w = xyz$ satisfying (1) and (2) has some $i$ with $xy^iz \notin L$.
 
-**Example.** $L = \{0^n 1^n : n \geq 0\}$ is not regular.
+**Example.** $L = {0^n 1^n : n \geq 0}$ is not regular.
 
 _Proof._ Assume $L$ is regular with pumping length $p$. Let $w = 0^p 1^p \in L$. By (2),
 $|xy| \leq p$ So $y$ consists only of `0`s. Let $|y| = k \gt 0$. Then $xy^0 z = 0^{p-k} 1^p \notin L$
 (since $p - k \neq p$). Contradiction. $\blacksquare$
 
-**Example.** $L = \{ww : w \in \{0,1\}^*\}$ is not regular.
+**Example.** $L = {ww : w \in {0,1}^*}$ is not regular.
 
 _Proof._ Assume pumping length $p$. Let $w = 0^p 1 0^p 1 \in L$. Since $|xy| \leq p$, $y = 0^k$ for
 some $k \gt 0$. Then $xy^0 z = 0^{p-k} 1 0^p 1 \notin L$ (the two halves have different lengths).
 $\blacksquare$
 
-**Example.** $L = \{0^n 1^m : n \neq m\}$ is not regular.
+**Example.** $L = {0^n 1^m : n \neq m}$ is not regular.
 
 _Proof._ Assume $L$ is regular with pumping length $p$. Since regular languages are closed under
-Complement, $\overline{L} = \{0^n 1^m : n = m\} \cup \{w : w \notin 0^* 1^*\}$ would also be
-regular. Then $\overline{L} \cap 0^* 1^* = \{0^n 1^n : n \geq 0\}$ would be regular (since $0^* 1^*$
-is regular And regular languages are closed under intersection). But $\{0^n 1^n : n \geq 0\}$ is not
+Complement, $\overline{L} = {0^n 1^m : n = m} \cup {w : w \notin 0^* 1^*}$ would also be
+regular. Then $\overline{L} \cap 0^* 1^* = {0^n 1^n : n \geq 0}$ would be regular (since $0^* 1^*$
+is regular And regular languages are closed under intersection). But ${0^n 1^n : n \geq 0}$ is not
 regular, Contradiction. $\blacksquare$
 
 <details>
-<summary>Worked Example: Proving $\{w : n_0(w) = n_1(w)\}$ is not regular</summary>
+<summary>Worked Example: Proving ${w : n_0(w) = n_1(w)}$ is not regular</summary>
 
-Let $L = \{w \in \{0,1\}^* : n_0(w) = n_1(w)\}$.
+Let $L = {w \in {0,1}^* : n_0(w) = n_1(w)}$.
 
 _Proof._ Assume $L$ is regular with pumping length $p$. Let $w = 0^p 1^p \in L$. By (2),
 $|xy| \leq p$ So $y = 0^k$ for some $k \geq 1$. Then $xy^0z = 0^{p-k}1^p$ Which has $p - k$ zeros and
@@ -48000,7 +48000,7 @@ A **context-free grammar (CFG)** is a 4-tuple $G = (V, \Sigma, R, S)$ where:
 
 A production $A \to \alpha$ means variable $A$ can be replaced by string $\alpha$.
 
-**Example.** CFG for $L = \{a^n b^n : n \geq 0\}$:
+**Example.** CFG for $L = {a^n b^n : n \geq 0}$:
 
 $$
 S \to aSb \mid \varepsilon
@@ -48012,13 +48012,13 @@ $$
 S \to (S) \mid SS \mid \varepsilon
 $$
 
-**Example.** CFG for $\{w \in \{0,1\}^* : w = w^R\}$ (palindromes):
+**Example.** CFG for ${w \in {0,1}^* : w = w^R}$ (palindromes):
 
 $$
 S \to 0S0 \mid 1S1 \mid 0 \mid 1 \mid \varepsilon
 $$
 
-**Example.** CFG for $L = \{a^i b^j c^k : i = j + k\}$:
+**Example.** CFG for $L = {a^i b^j c^k : i = j + k}$:
 
 $$
 S \to aSb \mid T, \quad T \to aTc \mid \varepsilon
@@ -48037,7 +48037,7 @@ $$
 The first two rules add a matched pair (in either order); the third concatenates two balanced
 Strings; the fourth handles the empty string.
 
-**Example.** CFG for the language of all strings over $\{a, b\}$ that are **not** palindromes:
+**Example.** CFG for the language of all strings over ${a, b}$ that are **not** palindromes:
 
 $$
 S \to aAb \mid bAa \mid aSa \mid bSb \mid a \mid b, \quad A \to aAa \mid aAb \mid bAa \mid bAb \mid a \mid b
@@ -48178,7 +48178,7 @@ A **pushdown automaton (PDA)** is a 6-tuple $M = (Q, \Sigma, \Gamma, \delta, q_0
 - $Q$ is a finite set of states.
 - $\Sigma$ is the input alphabet.
 - $\Gamma$ is the stack alphabet.
-- $\delta : Q \times (\Sigma \cup \{\varepsilon\}) \times (\Gamma \cup \{\varepsilon\}) \to \mathcal{P}(Q \times (\Gamma \cup \{\varepsilon\}))$
+- $\delta : Q \times (\Sigma \cup {\varepsilon}) \times (\Gamma \cup {\varepsilon}) \to \mathcal{P}(Q \times (\Gamma \cup {\varepsilon}))$
   is the transition function.
 - $q_0 \in Q$ is the start state.
 - $F \subseteq Q$ is the set of accepting states.
@@ -48186,7 +48186,7 @@ A **pushdown automaton (PDA)** is a 6-tuple $M = (Q, \Sigma, \Gamma, \delta, q_0
 A PDA can read input, push symbols onto the stack, pop symbols from the stack, and make
 $\varepsilon$-moves (without consuming input or changing the stack).
 
-**Example.** PDA for $L = \{a^n b^n : n \geq 0\}$:
+**Example.** PDA for $L = {a^n b^n : n \geq 0}$:
 
 1. Push a marker $\text{\$}$ onto the stack.
 2. For each `a`Push `X` onto the stack.
@@ -48196,9 +48196,9 @@ $\varepsilon$-moves (without consuming input or changing the stack).
 Formally: states $q_0$ (start), $q_1$ (pushing), $q_2$ (popping), $q_3$ (accept).
 
 <details>
-<summary>Worked Example: PDA for palindromes $\{ww^R : w \in \{0,1\}^*\}$</summary>
+<summary>Worked Example: PDA for palindromes ${ww^R : w \in {0,1}^*}$</summary>
 
-Design a PDA for $L = \{ww^R : w \in \{0,1\}^*\}$.
+Design a PDA for $L = {ww^R : w \in {0,1}^*}$.
 
 **Idea:** Push the first half of the input onto the stack. Nondeterministically guess when the
 Middle is reached, then pop and compare with the remaining input.
@@ -48218,7 +48218,7 @@ Middle is reached, then pop and compare with the remaining input.
 - $(q_1, \varepsilon, \varepsilon) \to (q_2, \varepsilon)$, accept if stack empty and input
   consumed.
 
-**Accept:** $\{q_2\}$.
+**Accept:** ${q_2}$.
 
 _Correctness._ If $w = uu^R$ The PDA pushes $u$ Guesses the midpoint, then pops and matches $u^R$. If
 $w \neq uu^R$ No sequence of guesses leads to acceptance. $\blacksquare$
@@ -48243,7 +48243,7 @@ productions simulate the PDA's transitions. $\blacksquare$
 a PDA $M$ with $L(M) = L(G)$.
 
 _Proof._ Construct
-$M = (\{q_0, q_1, q_2\}, \Sigma, V \cup \Sigma \cup \{\$\}, \delta, q_0, \{q_2\})$:
+$M = ({q_0, q_1, q_2}, \Sigma, V \cup \Sigma \cup {\$\}, \delta, q_0, \{q_2\})$:
 
 1. $(q_0, \varepsilon, \varepsilon) \to (q_1, S\$)$. Push the start variable and bottom marker.
 2. For each $A \to \alpha \in R$: $(q_1, \varepsilon, A) \to (q_1, \alpha)$. Replace a variable
@@ -48269,7 +48269,7 @@ of length at most $2^{h-1}$. Set $p = 2^k$. For $|w| \geq p$ The parse tree has 
 some path repeats a variable. The substring generated between the two occurrences can be pumped.
 $\blacksquare$
 
-**Example.** $L = \{a^n b^n c^n : n \geq 0\}$ is not context-free.
+**Example.** $L = {a^n b^n c^n : n \geq 0}$ is not context-free.
 
 _Proof._ Assume pumping length $p$. Let $w = a^p b^p c^p$. Since $|vxy| \leq p$ The substring $vxy$
 cannot span all three letter types. Case analysis:
@@ -48281,7 +48281,7 @@ cannot span all three letter types. Case analysis:
 
 In all cases, $uv^2xy^2z \notin L$. $\blacksquare$
 
-**Example.** $L = \{a^i b^j c^k : i \lt j \lt k\}$ is not context-free.
+**Example.** $L = {a^i b^j c^k : i \lt j \lt k}$ is not context-free.
 
 _Proof._ Assume pumping length $p$. Let $w = a^p b^{p+1} c^{p+2}$. Since $|vxy| \leq p$:
 
@@ -48295,7 +48295,7 @@ _Proof._ Assume pumping length $p$. Let $w = a^p b^{p+1} c^{p+2}$. Since $|vxy| 
 In all cases, $uv^2xy^2z \notin L$. $\blacksquare$
 
 <details>
-<summary>Worked Example: $\{a^n b^n a^n : n \geq 0\}$ is not context-free</summary>
+<summary>Worked Example: ${a^n b^n a^n : n \geq 0}$ is not context-free</summary>
 
 _Proof._ Assume pumping length $p$. Let $w = a^p b^p a^p$. Since $|vxy| \leq p$ The substring $vxy$
 cannot span all three blocks. Case analysis:
@@ -48326,7 +48326,7 @@ variables that can derive the substring $w_i w_{i+1} \cdots w_j$.
 1. **Base case** ($j = 1$): $T[i, i] = \{A : A \to w_i \mathrm{ is a rule in  G\}$.
 2. **Recursive case** ($j \gt 1$): For each split $k$ with $i \leq k \lt j$:
    $$
-   T[i, j] \mathrel{{:}{=}} T[i, j] \cup \{A : A \to BC \in R, B \in T[i, k], C \in T[k+1, j]\}
+   T[i, j] \mathrel{{:}{=}} T[i, j] \cup {A : A \to BC \in R, B \in T[i, k], C \in T[k+1, j]}
    $$
 3. **Answer:** $w \in L(G)$ iff $S \in T[1, n]$.
 
@@ -48348,15 +48348,15 @@ String: $w = ba$.
 
 **Length 1:**
 
-- $T[1,1]$: $w_1 = b$ So $T[1,1] = \{B\}$ (since $B \to b$).
-- $T[2,2]$: $w_2 = a$ So $T[2,2] = \{A, C\}$ (since $A \to a$ and $C \to a$).
+- $T[1,1]$: $w_1 = b$ So $T[1,1] = {B}$ (since $B \to b$).
+- $T[2,2]$: $w_2 = a$ So $T[2,2] = {A, C}$ (since $A \to a$ and $C \to a$).
 
 **Length 2:**
 
 - $T[1,2]$: split at $k = 1$. Check all pairs $(X \in T[1,1], Y \in T[2,2])$:
 - $X = B, Y = A$: $S \to BA$? No. $B \to BA$? No. $A \to BA$? No. $C \to BA$? No.
 - $X = B, Y = C$: $S \to BC$? Yes, add $S$.
-- $X = B, Y = A$: already checked. So $T[1,2] = \{S\}$.
+- $X = B, Y = A$: already checked. So $T[1,2] = {S}$.
 
 Since $S \in T[1,2]$ The string $ba$ is **in** $L(G)$. The parse tree is $S \to BC$ Where $B \to b$
 and $C \to a$.
@@ -48374,7 +48374,7 @@ Q_{\mathrm{reject})}}$ where:
 - $Q$ is a finite set of states.
 - $\Sigma$ is the input alphabet (does not contain the blank symbol $\sqcup$).
 - $\Gamma$ is the tape alphabet, $\sqcup \in \Gamma$, $\Sigma \subseteq \Gamma$.
-- $\delta : Q \times \Gamma \to Q \times \Gamma \times \{L, R\}$ is the transition function.
+- $\delta : Q \times \Gamma \to Q \times \Gamma \times {L, R}$ is the transition function.
 - $q_0 \in Q$ is the start state.
 - $q_{\mathrm{accept} \in Q}$ is the accept state.
 - $q_{\mathrm{reject} \in Q}$ is the reject state ($q_{\mathrm{accept} \neq q_{\mathrm{reject}}}$).
@@ -48403,7 +48403,7 @@ Delimiters). Simulating one step of the multitape TM requires scanning the singl
 $k$ heads and update them, costing $O(k \cdot n)$ steps per simulated step. $\blacksquare$
 
 **Nondeterministic TMs.**
-$\delta : Q \times \Gamma \to \mathcal{P}(Q \times \Gamma \times \{L, R\})$. The TM accepts if
+$\delta : Q \times \Gamma \to \mathcal{P}(Q \times \Gamma \times {L, R})$. The TM accepts if
 **some** computation path accepts.
 
 **Theorem 4.2.** Every nondeterministic TM has an equivalent deterministic TM.
@@ -48460,13 +48460,13 @@ Specific problems but remain within the Turing-computable class.
 ### 4.4 TM Construction Examples
 
 <details>
-<summary>Worked Example: TM for $L = \{0^n 1^n : n \geq 0\}$</summary>
+<summary>Worked Example: TM for $L = {0^n 1^n : n \geq 0}$</summary>
 
-Design a single-tape TM that decides $L = \{0^n 1^n : n \geq 0\}$.
+Design a single-tape TM that decides $L = {0^n 1^n : n \geq 0}$.
 
 **Idea:** Repeatedly cross off one `0` and one `1`. If all symbols are crossed off, accept.
 
-$M = (Q, \{0, 1\}, \{0, 1, \mathrm{x, \sqcup\}, \delta, q_0, q_{\mathrm{accept}, q_{\mathrm{reject})}}}$.
+$M = (Q, {0, 1}, {0, 1, \mathrm{x, \sqcup}, \delta, q_0, q_{\mathrm{accept}, q_{\mathrm{reject})}}}$.
 
 **Key transitions:**
 
@@ -48527,9 +48527,9 @@ correctly simulates $M$. $\blacksquare$
 $O(t(n) \cdot |M|)$ Where $|M|$ is the size of $M$'s description.
 
 <details>
-<summary>Worked Example: TM for $L = \{w\#w^R : w \in \{0,1\}^*\}$</summary>
+<summary>Worked Example: TM for $L = {w\#w^R : w \in {0,1}^*}$</summary>
 
-Design a TM that decides $L = \{w\#w^R : w \in \{0,1\}^*\}$.
+Design a TM that decides $L = {w\#w^R : w \in {0,1}^*}$.
 
 **Idea:** Repeatedly check the first and last non-$\#$ symbols, then cross them off. When only $\#$
 remains, accept.
@@ -48579,7 +48579,7 @@ $\blacksquare$
 
 - $A_{\mathrm{REX}} = \{\langle R, w \rangle : R \mathrm{ is a regex and  w \in L(R)\}}$, convert $R$
   to a DFA, then decide $A_{\mathrm{DFA}}$.
-- $E_{\mathrm{CFG}} = \{\langle G \rangle : L(G) = \emptyset\}$, test all derivations up to length
+- $E_{\mathrm{CFG}} = {\langle G \rangle : L(G) = \emptyset}$, test all derivations up to length
   $2^{|V|}$.
 - $\mathrm{INF_{\mathrm{CFL}}} = \{\langle G \rangle : L(G) \mathrm{ is infinite\}}$, check if any
   variable has a self-embedding derivation.
@@ -48634,9 +48634,9 @@ Computable, $A$ is decidable. $\blacksquare$
 | Language                       | Description                         | Reduction from   |
 | ------------------------------ | ----------------------------------- | ---------------- |
 | $\mathrm{HALT_{\mathrm{TM}}}$    | $\{M, w : M \mathrm{ halts on  w\}}$ | $A_{\mathrm{TM}}$ |
-| $E_{\mathrm{TM}}$               | $\{M : L(M) = \emptyset\}$          | $A_{\mathrm{TM}}$ |
+| $E_{\mathrm{TM}}$               | ${M : L(M) = \emptyset}$          | $A_{\mathrm{TM}}$ |
 | $\mathrm{REGULAR_{\mathrm{TM}}}$ | $\{M : L(M) \mathrm{ is regular\}}$  | $A_{\mathrm{TM}}$ |
-| $\mathrm{EQ_{\mathrm{TM}}}$      | $\{M_1, M_2 : L(M_1) = L(M_2)\}$    | $E_{\mathrm{TM}}$ |
+| $\mathrm{EQ_{\mathrm{TM}}}$      | ${M_1, M_2 : L(M_1) = L(M_2)}$    | $E_{\mathrm{TM}}$ |
 
 </div>
 
@@ -49025,7 +49025,7 @@ choose $k$ vertices (the cover), verification gadgets that check every edge is c
 Connecting gadgets that string the selections together into a single cycle. The construction is
 Polynomial. $\blacksquare$
 
-**Subset Sum.** Given integers $S = \{s_1, \ldots, s_n\}$ and target $T$ Is there a subset summing To
+**Subset Sum.** Given integers $S = {s_1, \ldots, s_n}$ and target $T$ Is there a subset summing To
 $T$?
 
 **Theorem 6.5d.** 3-SAT $\leq_p$ Subset Sum.
@@ -49042,7 +49042,7 @@ is `1` iff $x_i$ (resp. $\bar{x}_i$) appears in $C_j$. The target $T$ has `1` in
 Choosing $v_i$ or $\bar{v}_i$ contributes to satisfying the clauses that contain That literal.
 $\blacksquare$
 
-**Partition.** Given integers $S = \{s_1, \ldots, s_n\}$ Can $S$ be partitioned into two subsets of
+**Partition.** Given integers $S = {s_1, \ldots, s_n}$ Can $S$ be partitioned into two subsets of
 Equal sum?
 
 **Reduction chain:**
@@ -49120,7 +49120,7 @@ Reduces to it. Key PSPACE-complete problems:
 
 - **TQBF (True Quantified Boolean Formula):** Given a fully quantified Boolean formula
   $\phi = Q_1 x_1 Q_2 x_2 \cdots Q_n x_n \, \psi(x_1, \ldots, x_n)$ where
-  $Q_i \in \{\forall, \exists\}$ and $\psi$ is a CNF formula, is $\phi$ true?
+  $Q_i \in {\forall, \exists}$ and $\psi$ is a CNF formula, is $\phi$ true?
 
 **Theorem 6.9.** TQBF is PSPACE-complete.
 
@@ -49165,7 +49165,7 @@ Quantifiers.
 Computable relations $R$ and polynomials $p$ such that:
 
 $$
-L = \{x : \exists y_1 \forall y_2 \exists y_3 \cdots Q_k y_k \, R(x, y_1, \ldots, y_k)\}
+L = {x : \exists y_1 \forall y_2 \exists y_3 \cdots Q_k y_k \, R(x, y_1, \ldots, y_k)}
 $$
 
 Where each $|y_i| \leq p(|x|)$ and the quantifiers alternate, starting with $\exists$.
@@ -49277,7 +49277,7 @@ undecidable).
 
 ### 7.1 Regular Languages
 
-**Problem 1.** Construct a DFA over $\Sigma = \{0, 1\}$ that accepts exactly those strings whose
+**Problem 1.** Construct a DFA over $\Sigma = {0, 1}$ that accepts exactly those strings whose
 Length is a multiple of 3. Prove your DFA is correct.
 
 **Problem 2.** Let
@@ -49293,16 +49293,16 @@ regular.
 
 ### 7.2 Context-Free Languages
 
-**Problem 5.** Give a CFG for $L = \{a^i b^j c^k : i + j = k\}$. Prove your grammar generates
+**Problem 5.** Give a CFG for $L = {a^i b^j c^k : i + j = k}$. Prove your grammar generates
 Exactly this language.
 
 **Problem 6.** Convert the following grammar to CNF: $S \to aSbS \mid \varepsilon$. Show all steps
 of the conversion.
 
-**Problem 7.** Use the CFL pumping lemma to prove that $L = \{a^i b^j a^i b^j : i, j \geq 1\}$ is
+**Problem 7.** Use the CFL pumping lemma to prove that $L = {a^i b^j a^i b^j : i, j \geq 1}$ is
 not context-free.
 
-**Problem 8.** Construct a PDA for $L = \{a^n b^m : n \leq 2m\}$. Give the formal definition Of the
+**Problem 8.** Construct a PDA for $L = {a^n b^m : n \leq 2m}$. Give the formal definition Of the
 PDA and explain why it is correct.
 
 ### 7.3 Turing Machines and Decidability
@@ -49311,7 +49311,7 @@ PDA and explain why it is correct.
 algorithm and prove it always halts.
 
 **Problem 10.** Prove that the language
-$L = \{\langle M_1, M_2 \rangle : L(M_1) \cap L(M_2) \neq \emptyset\}$ is undecidable.
+$L = {\langle M_1, M_2 \rangle : L(M_1) \cap L(M_2) \neq \emptyset}$ is undecidable.
 
 **Problem 11.** Use Rice's theorem to prove that
 $L = \{\langle M \rangle : L(M) \mathrm{ contains} at least two strings\}$ is undecidable. Explain
@@ -49324,7 +49324,7 @@ a solution by finding one, or prove it has no solution.
 
 **Problem 13.** Show that if $\mathrm{P} = \mathrm{NP}$ Then $\mathrm{NP} = \mathrm{coNP}$.
 
-**Problem 14.** A **3-colouring** of a graph $G = (V, E)$ is a function $c : V \to \{1, 2, 3\}$ Such
+**Problem 14.** A **3-colouring** of a graph $G = (V, E)$ is a function $c : V \to {1, 2, 3}$ Such
 that $c(u) \neq c(v)$ for every edge $(u, v) \in E$. Show that 3-SAT $\leq_p$ 3-Colouring By
 describing the reduction construction.
 
@@ -49347,7 +49347,7 @@ is in DP. Is DP contained in $\Sigma_2^P$? Justify.
 
 ### 7.5 Comprehensive
 
-**Problem 19.** Consider the language $L = \{w \# w : w \in \{0,1\}^*\}$. (a) Prove $L$ is not
+**Problem 19.** Consider the language $L = {w \# w : w \in {0,1}^*}$. (a) Prove $L$ is not
 regular using the pumping lemma. (b) Give a CFG for $L$ and prove it is correct. (c) Is $L$
 decidable? Justify.
 
@@ -49355,7 +49355,7 @@ decidable? Justify.
 $\mathrm{Regular}$, $\mathrm{CFL}$, $\mathrm{Decidable}$, $\mathrm{NP}$ $\mathrm{PSPACE}$,
 $\mathrm{EXPTIME}$ Or "undecidable") that is known to contain it. Justify each answer briefly.
 
-(a) $\{0^n 1^n 0^n : n \geq 0\}$ (b) $\{\langle G \rangle : G \mathrm{ has} a Hamiltonian cycle\}$
+(a) ${0^n 1^n 0^n : n \geq 0}$ (b) $\{\langle G \rangle : G \mathrm{ has} a Hamiltonian cycle\}$
 (c) $\{\langle G, k \rangle : G \mathrm{ has} a vertex cover of size  \leq k\}$ (d)
 $\{\langle M \rangle : M \mathrm{ runs} for at most  100 \mathrm{ steps} on  \varepsilon\}$ (e)
 $\{\langle \phi \rangle : \phi \mathrm{ is} a true quantified Boolean formula\}$
@@ -49363,13 +49363,13 @@ $\{\langle \phi \rangle : \phi \mathrm{ is} a true quantified Boolean formula\}$
 ### 7.6 Selected Solutions and Hints
 
 **Problem 1.** States $q_0, q_1, q_2$ with transitions $\delta(q_i, a) = q_{(i+1) \bmod 3}$ for All
-$a \in \{0, 1\}$. Accept state: $q_0$. Proof by induction on the number of symbols read.
+$a \in {0, 1}$. Accept state: $q_0$. Proof by induction on the number of symbols read.
 
 **Problem 3.** The strings $0^1, 0^2, 0^3, \ldots$ are pairwise distinguishable: for $i \lt j$ The
 suffix $1^{2i}$ distinguishes $0^i$ from $0^j$ since $0^i 1^{2i} \in L$ but $0^j 1^{2i} \notin L$
 (because $2i \neq 2j$).
 
-**Problem 4.** Disproof: let $L_1 = \{0^n 1^n : n \geq 0\}$ (not regular) and $L_2 = \emptyset$
+**Problem 4.** Disproof: let $L_1 = {0^n 1^n : n \geq 0}$ (not regular) and $L_2 = \emptyset$
 (regular). Then $L_1 \cdot L_2 = \emptyset$ is regular, but $L_1$ is not.
 
 **Problem 7.** Let $w = a^p b^p a^p b^p$ with pumping length $p$. Since $|vxy| \leq p$ The Substring
@@ -49414,7 +49414,7 @@ simulate for 100 steps). (e) PSPACE-complete (TQBF is PSPACE-complete).
 
 ### Example 1: DFA Construction
 
-**Problem.** Design a DFA that accepts all binary strings over $\{0, 1\}$ where the number of 1s is
+**Problem.** Design a DFA that accepts all binary strings over ${0, 1}$ where the number of 1s is
 divisible by 3.
 
 **Solution.** Three states: $q_0$ (0 mod 3, accept), $q_1$ (1 mod 3), $q_2$ (2 mod 3).
@@ -49423,7 +49423,7 @@ divisible by 3.
 - $\delta(q_1, 0) = q_1$, $\delta(q_1, 1) = q_2$
 - $\delta(q_2, 0) = q_2$, $\delta(q_2, 1) = q_0$
 
-Accept state: $\{q_0\}$. Strings like $\epsilon$, $111$, $01110$ are accepted.
+Accept state: ${q_0}$. Strings like $\epsilon$, $111$, $01110$ are accepted.
 
 $\blacksquare$
 
@@ -49466,7 +49466,7 @@ flowchart TD
 - Finite automata: DFA (deterministic, $O(n)$ recognition) and NFA (non-deterministic); equivalent
   in power via subset construction ($2^n$ states worst case).
 - Regular expressions: describe regular languages; pumping lemma proves non-regularity for languages
-  like $\{a^n b^n : n \geq 0\}$.
+  like ${a^n b^n : n \geq 0}$.
 - Context-free grammars: pushdown automata add a stack; CFLs are closed under union but not
   intersection or complement.
 - Turing machines: model general computation; Church-Turing thesis, any "effectively computable"

@@ -9,7 +9,6 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 - [About](https://ap.wyattau.com/about/)
 - [Ap Computer Science A](https://ap.wyattau.com/ap-computer-science-a/)
 - [Ap Computer Science Principles](https://ap.wyattau.com/ap-computer-science-principles/)
-- [Biology](https://ap.wyattau.com/biology/)
 - [Calculus Ab](https://ap.wyattau.com/calculus-ab/)
 - [Glossary](https://ap.wyattau.com/glossary/)
 - [Hub](https://ap.wyattau.com/hub/)
@@ -36,6 +35,7 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 - [Index](https://ap.wyattau.com/biology/)
 - [Natural Selection](https://ap.wyattau.com/biology/5-natural-selection/5_natural-selection/)
 - [Practice Biology](https://ap.wyattau.com/biology/practice-biology/)
+- [Study Guide](https://ap.wyattau.com/biology/study-guide/)
 
 ## Chemistry
 
