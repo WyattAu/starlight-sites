@@ -732,8 +732,7 @@ Preservation: any functor landing in a category with one object and one
 morphism trivially commutes with cones. Initiality: an initial object would
 be an ordinal $A$ with $A \geq B$ for all ordinals $B$ -- a greatest
 ordinal -- and $A < A + 1$ refutes it. The demanded solution set would be a
-set $\{A_i\}$ with every ordinal $B$ bounded by some $A_i$; but $\sup_i A_i
-+ 1$ exceeds every $A_i$, so no set works: the failure is exactly the
+set $\{A_i\}$ with every ordinal $B$ bounded by some $A_i$; but $\sup_i A_i + 1$ exceeds every $A_i$, so no set works: the failure is exactly the
 absence of set-many candidates.
 
 The trap is hoping smallness comes free: the tempting slogan is "complete

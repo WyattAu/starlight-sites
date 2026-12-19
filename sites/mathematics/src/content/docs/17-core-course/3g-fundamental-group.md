@@ -408,8 +408,7 @@ with $n \geq 1$ has a complex zero.
 
 *Proof.* Suppose $p(z) \neq 0$ everywhere. On the circle $|z| = R$ with $R >
 1 + \max_k |a_k|$, the leading term dominates every member of the family
-$$f_t(z) = \frac{p_t(z)}{|p_t(z)|}, \qquad p_t(z) = z^n + t\,(a_{n-1}z^{n-1}
-+ \cdots + a_0),
+$$f_t(z) = \frac{p_t(z)}{|p_t(z)|}, \qquad p_t(z) = z^n + t\,(a_{n-1}z^{n-1} + \cdots + a_0),
 $$
 so no $p_t$ vanishes on that circle and the $f_t$ form a homotopy of maps
 $S^1 \to S^1$. The end map $f_1$ is $z \mapsto z^n/|z|^n$, of winding $n$.
