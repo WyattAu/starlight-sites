@@ -174,7 +174,7 @@ define
 $$
 f_*: \pi_1(X, x_0) \to \pi_1(Y, y_0), \qquad f_*[\alpha] = [f \circ \alpha].
 $$
-The definition is legitimate because composing a rel-endpoints homotopy with
+the definition is legitimate because composing a rel-endpoints homotopy with
 $f$ stays rel-endpoints. The map is a homomorphism for a literal reason: $f$
 rides along both factors, so $f \circ (\alpha \cdot \beta)$ *is* $f \circ
 \alpha \cdot f \circ \beta$ with the same double-speed schedule -- no homotopy
