@@ -392,6 +392,394 @@ Dielectric. $\blacksquare$
 
 </details>
 
+### 2.11 Boundary-Value Problems: Laplace, Images, Separation, and Multipoles
+
+Sections 2.2 and 2.6 solved electrostatics by symmetry, and Section 2.8 by inspired guessing.
+Griffiths' signature third chapter organizes what remains: treat $\nabla^2 V = 0$ as a
+boundary-value problem, prove that boundary data pin down exactly one answer, and then
+manufacture candidate potentials by three systematic routes -- images, separated series, and
+the multipole expansion. This section assembles that machinery and shows the pieces are one
+story: uniqueness certifies whatever the other tools produce.
+
+**Laplace's equation governs the charge-free world.** Wherever $\rho = 0$, the potential is
+harmonic, $\nabla^2 V = 0$, and every conductor problem in this chapter is secretly of that
+form: each piece of metal sits at one constant potential, and the entire field lives in the
+empty gaps between the pieces, where no charge dwells. Harmonicity has a geometric consequence
+worth internalizing before any technique, the **maximum principle**: a harmonic function takes
+its largest and smallest values on the boundary of the region, never in the interior. The
+cleanest proof runs through the **mean value property**: $V$ at any point equals its average
+over any sphere centered there. If $V$ had an interior maximum at some point, every neighbor
+would sit at or below that value while the average over any small sphere equals it too, which
+is possible only if $V$ is constant near that point; iterating the constancy outward shows a
+harmonic function with an interior extremum is constant outright. Physically, charge-free
+space has no bumps: a local hilltop would mean $\mathbf{E} = \mathbf{0}$ there, with the
+potential falling away in every direction, and the averaging property forbids it. One corollary
+earns its keep immediately: a charge-free cavity buried inside a single conductor sits at that
+conductor's potential, whatever it is -- the boundary is one constant, so the harmonic interior
+is that same constant, and no outside field can leak in.
+
+**The uniqueness theorems license educated guessing.** Section 2.7 proved the **first
+uniqueness theorem**: with $\rho$ fixed inside a volume and $V$ specified on the entire
+boundary surface (Dirichlet data), exactly one solution exists. The **second uniqueness
+theorem** covers Neumann data, where $\partial V/\partial n$ is specified on the boundary
+instead: the solution is then unique up to an additive constant, and it exists only when the
+data pass a compatibility test. Integrating $\nabla^2 V$ over the volume and applying the
+divergence theorem turns Gauss's law into a constraint on the flux:
+
+$$
+\oint_{\mathcal{S}} \frac{\partial V}{\partial n}\, da = -\frac{1}{\varepsilon_0}\int_{\mathcal{V}} \rho\, dV
+$$
+
+no potential can produce flux its charges cannot supply. Together the theorems bless a working
+style that looks like cheating but is not: to certify a candidate, one never derives it -- one
+checks that it solves the equation in the region of interest and matches the boundary data,
+and uniqueness promotes the check to a proof. Verification is cheaper than derivation, and
+every tool below is a machine for manufacturing candidates that pass the check.
+
+**The grounded plane, in slow motion.** Section 2.8 stated the image construction; the point
+of redoing it here is that the same three steps repeat for every image problem. A charge $q$
+sits at height $d$ above a grounded plane at $z = 0$. First, guess the geometry: symmetry
+suggests an image on the mirror line. Second, fit the parameters so the boundary works: an
+image $-q$ at $z = -d$ gives, at every point of the plane, two equal distances and equal
+opposite potentials, so $V = 0$ there. Third, invoke uniqueness: the candidate is harmonic in
+the physical region $z \gt 0$ except at the real charge, vanishes on the plane, and vanishes
+at infinity -- Dirichlet data matched -- so it is the field, and no induced distribution was
+ever solved for. The induced charge can be read off afterward from the normal field,
+$\sigma = -\varepsilon_0\, \partial V/\partial z$ evaluated at the surface:
+
+$$
+\sigma(s) = -\frac{qd}{2\pi\,(s^2 + d^2)^{3/2}}
+$$
+
+with $s$ the distance from the point directly below the charge. The profile peaks on the axis
+and falls off Gaussianly; integrating it over the plane (substitute $u = s^2 + d^2$) returns
+$-q$ exactly: the conductor draws from earth precisely the charge needed to intercept every
+field line that would otherwise have escaped to infinity.
+
+**Energy bookkeeping.** The image also fixes the energetics, but the factor demands care.
+Bringing $q$ in from infinity costs $\frac{1}{2}qV_{\text{image}}$, one half of the pair
+interaction energy: $W = -q^2/(16\pi\varepsilon_0 d)$, not the naive
+$-q^2/(8\pi\varepsilon_0 d)$. The factor of one half reflects a real asymmetry -- the image is
+bookkeeping, not charge, and the induced distribution assembles continuously, each new ring of
+surface charge arriving while the plane is still held at zero potential. The naive pair energy
+bills for a two-body construction that never took place. The same half-factor applies to every
+image problem, spheres included.
+
+**The grounded sphere by inversion.** Griffiths' showcase image problem adds curvature. A
+charge $q$ sits at distance $a \gt R$ from the center of a grounded sphere of radius $R$.
+Guess the geometry: symmetry puts the image on the radial line through $q$, at distance $b$
+from the center with magnitude $q'$. On the sphere, the law of cosines gives the distances
+from source and image to a boundary point at polar angle $\theta$:
+
+$$
+d_1^2 = a^2 + R^2 - 2aR\cos\theta, \qquad d_2^2 = b^2 + R^2 - 2bR\cos\theta
+$$
+
+For the two contributions to cancel at every $\theta$, the ratio $d_2/d_1$ must be constant
+over the sphere -- and demanding that constant ratio has exactly one solution: $b = R^2/a$
+and $q' = -(R/a)\,q$. This is the **inversion trick**: the image sits at the inverse point of
+$a$ with respect to the sphere. The verification is one algebraic line. Substituting
+$b = R^2/a$ into $d_2^2$ and factoring gives $d_2^2 = (R^2/a^2)\,d_1^2$, so
+$d_2 = (R/a)\,d_1$, and the boundary potential becomes
+
+$$
+\frac{1}{4\pi\varepsilon_0}\left(\frac{q}{d_1} + \frac{q'}{d_2}\right)
+= \frac{1}{4\pi\varepsilon_0}\left(\frac{q}{d_1} - \frac{Rq/a}{(R/a)\,d_1}\right) = 0
+$$
+
+for every $\theta$. Uniqueness takes over from there. Note where the image sits:
+$b = R^2/a \lt R$ always -- inside the conductor, in the region where the solution is not
+being claimed, exactly as the method requires.
+
+Everything else follows from the image solution without further physics. Integrating the
+induced $\sigma$ over the sphere gives $-Rq/a$: the grounded sphere draws less charge than the
+plane did, because curvature lets field lines escape around the far side. The force on $q$ is
+the Coulomb pull of its image across the gap $a - b$:
+
+$$
+F = -\frac{1}{4\pi\varepsilon_0}\,\frac{q^2 R a}{(a^2 - R^2)^2}
+$$
+
+Two limits test it. Charge close to the surface, $a = R + s$ with $s \ll R$: the gap becomes
+roughly $2Rs$ and $F$ reduces to $-q^2/(4\pi\varepsilon_0(2s)^2)$, the plane result --
+locally, a sphere is a plane. Charge far away, $a \gg R$: $F$ falls to
+$-Rq^2/(4\pi\varepsilon_0 a^3)$, one power of $1/a$ beyond Coulomb -- the pull of the induced
+dipole on its source.
+
+Variants are bookkeeping once uniqueness is in hand. An **isolated neutral** sphere keeps the
+inversion image and adds a central image $q_0 = +Rq/a$: the pair still gives zero on the
+boundary, the central charge raises it to the constant
+$q_0/(4\pi\varepsilon_0 R) = q/(4\pi\varepsilon_0 a)$, and the induced charge now totals
+$-Rq/a + Rq/a = 0$, which is what "neutral" means here. A sphere **held at potential
+$V_0$** instead takes a central image $q_0 = 4\pi\varepsilon_0 R V_0$. In both cases the
+added image changes nothing about the cancellation -- it only shifts the constant on the
+boundary.
+
+**Where images fail.** The method is a search for a small set of charges that makes $V$
+constant on the entire boundary, and most boundaries admit no such set. Plane, sphere,
+infinite cylinder (with line-image charges), and a short list of wedge angles work; a point
+charge near a grounded cube does not, because no finite battery of images is constant on six
+perpendicular planes at once. Superposing whole image solutions also quietly assumes grounded
+boundaries: nonzero constant boundary values need the supplementary central charges above,
+and non-constant boundary specifications are out of reach altogether. One more discipline:
+the image solution is claimed only in the region containing the real charges. Inside the
+metal -- or anywhere beyond the boundary -- the image field is generally wrong, and uniqueness
+neither needs it there nor certifies it.
+
+**Separation of variables: the Cartesian template.** When the boundary matches a coordinate
+system, stop guessing charges and expand in modes. Substitute a product ansatz
+$V = X(x)Y(y)Z(z)$ into the Cartesian Laplacian and divide by $XYZ$:
+
+$$
+\frac{X''}{X} + \frac{Y''}{Y} + \frac{Z''}{Z} = 0
+$$
+
+Each term depends on a different variable, so each is separately constant, and the three
+constants must sum to zero -- which is why their signs cannot all agree. The sketch of the
+$z$-dependent solution, then: a direction confined between two grounded walls, or one carrying
+oscillatory data, takes sines and cosines ($X'' = -k^2 X$ with $k$ real); a direction along
+which the potential decays, or that runs off to infinity, takes exponentials or hyperbolic
+functions ($X'' = +k^2 X$). Because Laplace's equation is linear, any sum of product solutions
+is again a solution, and the boundary data select the mixture; orthogonality of the sines is
+the selection tool. Griffiths' slot problem shows the full skeleton: an infinite slot between
+grounded plates at $y = 0$ and $y = a$, with $V = V_0(y)$ prescribed on the end cap at
+$x = 0$. The confined $y$-direction supplies the modes $\sin(n\pi y/a)$, which vanish on both
+plates; the open $x$-direction supplies the decaying factors $e^{-n\pi x/a}$; the end-cap
+function becomes a Fourier sine series in those modes, and one orthogonality integral per
+coefficient finishes the job. The moral generalizes beyond Cartesian coordinates: separation
+converts one partial differential equation into a stack of ordinary ones plus a series
+expansion of the boundary data in a basis the geometry dictates.
+
+**Spherical coordinates: the Legendre ladder.** For azimuthally symmetric problems write
+$V(r,\theta) = R(r)\,\Theta(\theta)$ in the spherical Laplacian and separate; the separation
+constant is conventionally dressed as $l(l+1)$, and demanding single-valued, nonsingular
+angular solutions forces $l = 0, 1, 2, \ldots$ The radial equation integrates to powers,
+$R = A\,r^l + B\,r^{-(l+1)}$, while the angular equation is Legendre's equation, whose regular
+solutions are polynomials in $\cos\theta$. The polynomials climb a **recursion relation**:
+
+$$
+(l+1)\,P_{l+1}(x) = (2l+1)\,x\,P_l(x) - l\,P_{l-1}(x), \qquad P_0 = 1, \; P_1 = x
+$$
+
+One application apiece produces $P_2 = (3x^2 - 1)/2$ and $P_3 = (5x^3 - 3x)/2$; Rodrigues'
+formula compresses the same ladder to one line. Two properties make the polynomials usable.
+They are orthogonal on $x \in [-1, 1]$,
+$\int_{-1}^{1} P_l P_m\, dx = 2\,\delta_{lm}/(2l+1)$ -- the projection tool. And they are
+complete: any reasonable boundary function $f(\theta)$ on a sphere expands in them, the
+spherical cousin of a Fourier series, with coefficients read off by the orthogonality
+integral alone.
+
+The general azimuthal solution is therefore the series
+
+$$
+V(r,\theta) = \sum_{l=0}^{\infty} \left(A_l\, r^l + B_l\, r^{-(l+1)}\right) P_l(\cos\theta)
+$$
+
+and every problem in this geometry reduces to pinning coefficients. Drop the $B$ family in
+regions containing the origin, where it blows up; drop the $A$ family where $V \to 0$ at
+infinity. The canonical payoff is a conducting sphere of radius $R$ in a uniform field
+$\mathbf{E}_0 \hat{\mathbf{z}}$. At large $r$ the potential must approach
+$-E_0\, r\cos\theta = -E_0\, r\,P_1(\cos\theta)$, so only the $l = 1$ mode survives; matching
+$V = 0$ at the surface gives
+
+$$
+V = -E_0\left(r - \frac{R^3}{r^2}\right)\cos\theta \;\; (r \gt R), \qquad V = 0 \;\; (r \lt R)
+$$
+
+with surface charge $\sigma = 3\varepsilon_0 E_0\cos\theta$ -- positive under the north pole,
+negative under the south, netting zero. Notice what the method accomplished: no image exists
+for a uniform field (the inversion of infinity is the center point, and no central charge can
+cancel a boundary ramp linear in $\cos\theta$), so separation is not a convenience here but
+the only tool on the shelf.
+
+**The multipole expansion.** The same ladder pays out a second time for a localized
+distribution viewed from far away. The exact potential integrates the kernel
+$1/|\mathbf{r} - \mathbf{r}'|$ over the source, and for $r \gt r'$ that kernel has the Legendre
+expansion
+
+$$
+\frac{1}{|\mathbf{r} - \mathbf{r}'|} = \sum_{l=0}^{\infty} \frac{r'^l}{r^{l+1}}\,P_l(\cos\alpha)
+$$
+
+with $\alpha$ the angle between $\mathbf{r}$ and $\mathbf{r}'$ -- convergent precisely because
+the source sits inside the observation radius, and divergent in the swapped order. Section 2.9
+wrote out the resulting terms; the point to add is their organization. Each term carries a
+**moment** of the source times a fall-off: the monopole term scales as $1/r$ weighted by the
+total charge $Q$; the dipole term as $1/r^2$ weighted by
+$\mathbf{p} = \int \mathbf{r}'\,\rho\, d^3r'$; the quadrupole as $1/r^3$ weighted by the tensor
+$Q_{ij}$; and every step up the ladder buys one more suppression by the small ratio of source
+size to observer distance. Fields fall one power faster than potentials.
+
+The far-field rule follows at once: **the leading behavior is set by the first nonzero
+moment**. If $Q \neq 0$, the object looks like a point charge at large $r$, whatever its
+shape. If $Q = 0$ but $\mathbf{p} \neq \mathbf{0}$, the dipole leads,
+$V = \mathbf{p}\cdot\hat{\mathbf{r}}/(4\pi\varepsilon_0 r^2)$ with $E \propto 1/r^3$ -- a
+neutral atom with $p \sim 10^{-30}\,\text{C}\cdot\text{m}$ still writes a
+$p/(4\pi\varepsilon_0 r^3)$ signature on the nanometre scale. If $Q = 0$ and
+$\mathbf{p} = \mathbf{0}$, the quadrupole leads, $V \propto 1/r^3$ and $E \propto 1/r^4$,
+realized by any two dipoles joined tail to tail. Fine print, two items. For a neutral
+distribution $\mathbf{p}$ does not depend on the choice of origin (shifting the origin adds
+$\mathbf{d}\,Q = \mathbf{0}$), while for a charged one it does -- harmless in practice,
+because then the monopole dominates far away regardless. And the moments are not merely
+descriptive: uniform fields couple to $\mathbf{p}$, field gradients to the quadrupole, which
+is how dielectric and molecular-beam measurements actually read these moments off.
+
+The division of labor across the chapter, then: Gauss's law for symmetric piles of charge,
+images for point charges near planes and spheres, separated series for everything with the
+right coordinates, and multipoles for the far field of anything. The boundary-value viewpoint
+underneath them is the real payload of Griffiths' chapter: specify the boundary, and the
+potential exists, is unique, and yields to whichever method first produces a candidate that
+passes the check.
+
+:::note[Quick check]
+
+1. (M) A spherical conductor of radius $R$ floats in empty space, held at potential $V_0$.
+   Produce $V(r)$ by inspection and name the theorem that turns the inspection into a proof.
+2. (E) Where must the extrema of a harmonic function live, and what does that predict about
+   local hills or hollows of potential in charge-free space?
+3. (M) For a charge $q$ at distance $a$ from the center of a grounded sphere of radius $R$,
+   locate the image, then verify the boundary cancellation explicitly at the axial point
+   $\theta = 0$.
+4. (H) From the image solution, derive the induced surface charge density on the grounded
+   plane, integrate it over the plane, and locate where it peaks.
+5. (H) The naive charge-plus-image pair bills $-q^2/(8\pi\varepsilon_0 d)$ for the plane
+   problem. Compute the true assembly energy and explain where the missing factor goes.
+6. (M) A point charge faces a grounded cube. Attempt the image construction, report precisely
+   where it collapses, and characterize the boundary shapes for which finite image sets exist.
+7. (M) Rerun the sphere problem with the conductor isolated and neutral instead of grounded:
+   adjust the image set, compute the net induced charge, and give the potential the sphere
+   sits at.
+8. (H) Prove that two potentials sharing the same normal derivative on a boundary differ only
+   by a constant, and write the flux condition a Neumann problem must satisfy to have any
+   solution at all.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+
+Slot 5: drag the charge in from infinity and invoice only half the pair energy; ask what
+physical process the image fails to capture about the assembly.
+
+Slot 8: subtract the two candidates, hand the difference to Green's first identity, and watch
+the surface term die by the Neumann data; then let Gauss interrogate the total flux.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** $V = V_0 R/r$ outside, $V_0$ on the metal. The candidate is harmonic in the empty
+region, matches the conductor's constant boundary value, and dies at infinity, so the first
+uniqueness theorem certifies it with no derivation needed. **2.** On the boundary only.
+Harmonic functions obey the averaging property, so an interior point sitting strictly above
+all of its neighbors would contradict its own spherical average; charge-free space admits
+neither local maxima nor local minima of potential. **3.** The image is $q' = -(R/a)q$ at
+$b = R^2/a$. At $\theta = 0$: $d_1 = a - R$ and $d_2 = R - b = R(a-R)/a$, so
+$q/d_1 + q'/d_2 = q/(a-R) - (Rq/a)\cdot a/(R(a-R)) = 0$: exact cancellation there, and
+uniqueness extends it to every angle. **4.** $\sigma(s) = -qd/(2\pi(s^2+d^2)^{3/2})$ from
+$-\varepsilon_0\,\partial V/\partial z$ at the surface; the $u = s^2 + d^2$ substitution
+integrates the profile to $-q$, the exact charge the ground delivers; the peak sits at
+$s = 0$, directly beneath the real charge. **5.** The assembly work is
+$\frac{1}{2}qV_{\text{image}}(d) = -q^2/(16\pi\varepsilon_0 d)$. The image was never a charge,
+so nobody hauled it in from infinity; the induced rings formed one at a time against a plane
+already at zero potential, and the naive billing counts a journey that never happened. **6.**
+It collapses immediately: no finite set of images is constant on six mutually perpendicular
+planes at once, so the cube's data cannot be met. Finite image sets exist for planes, spheres,
+cylinders, and a handful of special wedge angles -- flatness and roundness, essentially.
+**7.** Add a central image $+Rq/a$: the inversion pair still zeroes the boundary, the center
+raises it to the constant $q/(4\pi\varepsilon_0 a)$, and the induced total is
+$-Rq/a + Rq/a = 0$, correct for an ungrounded neutral ball; the metal sits at that same
+constant. **8.** Their difference $U$ is harmonic with $\partial U/\partial n = 0$ on
+$\mathcal{S}$, so Green's first identity gives
+$\int|\nabla U|^2\, dV = \oint U(\partial U/\partial n)\, dA = 0$; the gradient vanishes
+everywhere and $U$ is constant. Compatibility: the boundary integral of
+$\partial V/\partial n$ must equal $-\int\rho\, dV/\varepsilon_0$, on pain of violating
+Gauss's law.
+
+The block-specific trap is trusting the image field beyond the boundary: inside the metal the
+image solution is generally wrong, and the honest substitute there is the induced surface
+charge it encodes.
+
+</details>
+
+:::
+
+:::note[Quick check]
+
+1. (M) Climb the recursion from $P_0 = 1$ and $P_1 = x$ to $P_3$, showing each substitution.
+2. (M) In Griffiths' slot problem the confined direction takes sines while the open direction
+   takes decaying exponentials. Swap the two roles and pinpoint the boundary condition each
+   choice then violates.
+3. (H) An uncharged conducting sphere of radius $R$ sits in a uniform field
+   $E_0 \hat{\mathbf{z}}$. Match the surviving angular mode, write the exterior potential, and
+   compute the induced $\sigma$.
+4. (H) Derive the Legendre expansion of the Coulomb kernel valid for $r \gt r'$, and explain
+   why the swapped series is the one that converges when the observer moves inside the source
+   radius.
+5. (M) A distribution has $Q = 0$ and $\mathbf{p} = \mathbf{0}$ but a nonzero quadrupole
+   moment. What potential and field fall-offs does a distant observer measure, and what
+   four-charge layout realizes it?
+6. (E) Prove that the dipole moment of a neutral distribution survives a shift of origin, and
+   locate exactly where the proof breaks when $Q \neq 0$.
+7. (M) In the azimuthal series
+   $V = \sum_l (A_l r^l + B_l r^{-l-1})P_l(\cos\theta)$, decide which family survives inside
+   a source-free region containing the origin, which survives where $V$ dies at infinity, and
+   what matching at a grounded spherical wall accomplishes.
+8. (H) A charge $q$ hangs at height $d$ above a grounded plane that also sits in a uniform
+   field $E_0\hat{\mathbf{z}}$. Assemble the potential, verify the boundary, and find the
+   height at which the net vertical force on $q$ vanishes.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 8)</summary>
+
+Slot 4: match powers of $r'$ against powers of $1/r$ term by term via the generating
+function, and let convergence decide which radius must be the larger one.
+
+Slot 8: the image pair already vanishes on the plane, and the applied field contributes
+$-E_0 z$, which is zero there too; then set the two competing vertical forces equal.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** Two applications: $(l+1)P_{l+1} = (2l+1)xP_l - lP_{l-1}$ at $l = 1$ gives
+$2P_2 = 3x^2 - 1$, so $P_2 = (3x^2-1)/2$; at $l = 2$ it gives
+$3P_3 = 5x(3x^2-1)/2 - 2x = (15x^3 - 9x)/2$, so $P_3 = (5x^3-3x)/2$. **2.** The sine choice
+in the confined direction is forced by two zero walls: an exponential cannot vanish at both
+ends unless it vanishes identically. Swapped around, sines in the open direction would refuse
+to decay and violate the condition at infinity, which only the exponential family satisfies.
+**3.** Only the $l = 1$ mode matches the far behavior $-E_0 r\cos\theta$:
+$V = -E_0(r - R^3/r^2)\cos\theta$ outside, zero within the metal. Then
+$\sigma = \varepsilon_0 E_r = 3\varepsilon_0 E_0\cos\theta$: positive at the north pole,
+negative at the south, and its integral over the sphere is zero, as a neutral conductor
+requires. **4.** Expand the denominator with the law of cosines and collect powers of
+$(r'/r)$: each order contributes $r'^l/r^{l+1}$ times $P_l(\cos\alpha)$. The ratio
+$r'/r \lt 1$ is what the convergence eats; with the observer inside the source radius the
+roles swap and the surviving series carries $r^l/r'^{l+1}$ instead. **5.** Potential $1/r^3$,
+field $1/r^4$: each step past the dipole costs one more factor of source size over observer
+distance. The minimal realization is two equal dipoles joined tail to tail (charges
+$+q, -2q, +q$ on a line), whose moments cancel while the quadrupole tensor survives. **6.**
+Under a shift by $\mathbf{d}$,
+$\mathbf{p}' = \int(\mathbf{r}'-\mathbf{d})\rho\, d^3r' = \mathbf{p} - \mathbf{d}Q$;
+neutrality kills the second term and the moment is origin-free. With $Q \neq 0$ the term
+survives, so a charged object's dipole moment depends on where you stand -- harmless, since
+its monopole dominates the far field anyway. **7.** The $r^l$ family stays finite at the
+origin and survives inside; the $r^{-l-1}$ family dies at infinity and survives outside.
+Matching at a grounded wall sets the weighted sum of both families' coefficients to zero at
+$r = R$: one linear condition per angular mode. **8.** Take the image-pair potential plus
+$-E_0 z$: each piece vanishes on the plane, so the boundary holds by inspection and
+uniqueness certifies the sum. Vertical forces: the applied field pushes up with $qE_0$, the
+image pulls down with $q^2/(16\pi\varepsilon_0 z^2)$; balance at
+$z = \sqrt{q/(16\pi\varepsilon_0 E_0)}$, and below that height the plane wins the tug of war.
+
+The block-specific trap is picking the separation constant's sign by habit: bounded or
+two-walled directions take sines, directions that decay take exponentials or hyperbolic
+functions, and swapping them fits neither the grounded walls nor the condition at infinity.
+
+</details>
+
+:::
+
 ## Intuition
 
 Electrostatics studies how stationary charges create electric fields and potentials. Gauss's law is a bookkeeping tool: the total flux through any closed surface equals the enclosed charge divided by the permittivity, regardless of surface shape. This makes symmetric problems trivial to solve. The potential is like a topographic map of electrical height, where charges sit on hills. The uniqueness theorem guarantees that any solution satisfying the boundary conditions is the only solution, so clever guesses like the method of images are valid. Dielectrics respond to external fields by polarising, creating bound charges that partially cancel the applied field.
