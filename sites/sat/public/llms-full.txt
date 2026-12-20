@@ -6106,6 +6106,7 @@ Geometry is the language of shapes and space. Angles are the conversation betwee
 URL: https://sat.wyattau.com/mathematics/
 
 **Full study guide:** [Mathematics](/mathematics/study-guide/) -- the complete notes, worked examples, and practice for this topic.
+
 ---
 
 title: "Mathematics -- Sat (Overview)"

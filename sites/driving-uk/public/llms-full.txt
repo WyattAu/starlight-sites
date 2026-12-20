@@ -3508,6 +3508,7 @@ centre, and you must pass both.
 URL: https://driving-uk.wyattau.com/theory-test/
 
 **Full study guide:** [Theory Test | Driving (UK)](/theory-test/study-guide/) -- the complete notes, worked examples, and practice for this topic.
+
 ---
 
 title: "Theory Test | driving-uk"

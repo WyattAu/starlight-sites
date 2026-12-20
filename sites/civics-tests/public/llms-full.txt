@@ -3021,6 +3021,7 @@ categories rather than as one long list.
 URL: https://civics-tests.wyattau.com/us-citizenship/
 
 **Full study guide:** [Us Citizenship](/us-citizenship/study-guide/) -- the complete notes, worked examples, and practice for this topic.
+
 ---
 
 title: "Us Citizenship -- Civics Tests (Overview)"
