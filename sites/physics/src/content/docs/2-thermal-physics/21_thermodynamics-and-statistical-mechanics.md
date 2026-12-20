@@ -847,6 +847,27 @@ energy density is the same statement at the materials level: store more energy p
 choosing reactants whose $\Delta G$ per kilogram is larger, which is why light, strongly reducing
 and oxidising partners dominate modern cells.
 
+**Where the rest of the enthalpy goes.** A reversible cell runs isothermally, so the gap between
+electrical work out and enthalpy in is exchanged as heat with the surroundings,
+$q_\text{rev} = T\Delta S = \Delta H - \Delta G$. The hydrogen-oxygen reaction has
+$\Delta S^\circ \approx -163\,\text{J/(mol K)}$, so a reversible cell must dump about
+$49\,\text{kJ/mol}$ of heat into the room to hold $298\,\text{K}$. The same bookkeeping defines
+the **thermoneutral voltage** $E_\text{tn} = \Delta H/(nF) \approx 1.48\,\text{V}$ for water
+splitting, where the electrolysis stack neither absorbs nor rejects heat. Between $1.23$ and
+$1.48\,\text{V}$ an electrolyser must draw the balance as heat from its environment; above
+$E_\text{tn}$, where real high-current stacks sit, the overpotential losses are dissipated inside
+the cell and the stack self-heats. Voltage, heat flow, and efficiency are one energy statement
+read through three different terminals.
+
+**A datasheet, decoded.** Lithium-ion cells specify an open-circuit voltage near
+$3.7\,\text{V}$ with one electron transferred per lithium ion shuttled between host lattices.
+Reading backwards through $\Delta G = -nFE$ gives $\Delta G \approx -3.7 \times 96485 \approx
+-357\,\text{kJ}$ per mole of lithium moved: the cell's voltage is the free energy of
+intercalation chemistry, priced per mole and divided by the Faraday constant. Every other entry
+on the datasheet follows the same split: the nominal voltage from $\Delta G$, the capacity from
+the molar amount of active material, and the voltage droop under load from the irreversible
+losses catalogued above.
+
 **The deep point.** An electrode potential is a chemical potential difference for electrons
 expressed per unit charge: electrochemistry measures $\mu$ directly, in volts. Gibbs free energy
 tables, standard potentials, and battery datasheets are one object in three unit systems.
@@ -971,6 +992,15 @@ $\Pi = 100 \times 8.314 \times 300 \approx 2.5 \times 10^5\,\text{Pa}$, about $2
 $1\,\text{M}$ solution at $298\,\text{K}$ holds $24.4$ bar, roughly twelve times atmospheric
 pressure: dilute solutions carry atmospheres of osmotic load.
 
+**Where the law came from.** Wilhelm Pfeffer's 1877 membrane measurements on sugar solutions
+handed van't Hoff the data, and the pattern in them is what forced the ideal-gas form: the
+pressure tracked the number of dissolved particles, not their kind or their mass. A mole of
+sugar and a mole of glucose fragments press identically, and a mole of dissociated salt presses
+roughly twice as hard, which is how osmotic pressure became particle counting by another name
+and an early piece of evidence for Arrhenius's ions in solution. When $\Pi$ comes out larger than
+$c_B RT$ predicts for a molecular solute, the particle count is larger than the molar count, and
+dissociation or aggregation is the first suspect.
+
 **Why cells burst in pure water.** Typical cytosol runs near $0.3$ osmol/L, giving
 $\Pi \approx 300 \times 8.314 \times 310 \approx 7.7 \times 10^5\,\text{Pa}$, close to
 $7.6$ atmospheres. Drop a membrane-bound cell into distilled water and the outside is
@@ -980,6 +1010,9 @@ made isotonic to blood, $0.9\%$ saline at about $0.31$ osmol/L, so hospital salt
 red cells; plants build rigid walls that bear the osmotic load as turgor pressure, which is what
 keeps lettuce crisp and seedlings upright; freshwater fish excrete dilute urine to shed the water
 that keeps forcing its way in, while saltwater fish drink steadily and pump ions out.
+Haemodialysis runs the same membrane logic in a clinical register: blood meets a dialysate whose
+small-solute levels are set by formulation, so urea and phosphate diffuse out while proteins and
+cells stay put, the membrane sorting by size exactly as a semipermeable membrane sorts by species.
 
 **Reverse osmosis.** Push on the solution side with $P > \Pi$ and the chemical potential balance
 reverses: pure solvent is squeezed through the membrane, which is desalination by reverse

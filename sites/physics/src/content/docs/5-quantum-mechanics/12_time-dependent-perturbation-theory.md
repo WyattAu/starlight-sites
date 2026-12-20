@@ -162,6 +162,365 @@ $A_{3d \to 2p} \sim 6.4 \times 10^7$ s$^{-1}$.
 
 </details>
 
+### 12.4 The Driven Two-Level System: Rabi's Formula
+
+The Golden Rule (§12.1) computes a rate, and a rate is meaningful only while
+the transition probability stays small: the derivation assumes the initial
+state is never significantly depleted. Between two discrete states driven by
+a strong field that assumption fails visibly, because population leaves,
+returns, and leaves again. That system is exactly solvable, and the solution
+is Rabi's formula: the single most used result in coherent control, NMR, and
+qubit physics.
+
+**Setup.** Let $|a\rangle$ and $|b\rangle$ be eigenstates of $\hat{H}_0$ with
+$E_b - E_a = \hbar\omega_0 > 0$, driven by a classical periodic perturbation
+oscillating at frequency $\omega$ and coupling the two states with matrix
+element $V_{ba} = \langle b|\hat{V}|a\rangle$:
+
+$$
+\hat{V}(t) = V_{ba}\,\cos(\omega t)\,
+\bigl(|b\rangle\langle a| + |a\rangle\langle b|\bigr).
+$$
+
+The two-level truncation is licensed by resonance: the drive is tuned near
+one transition, and every other level is off-shell by an energy so large
+that its amplitude never accumulates. Expand the state in
+$|a\rangle, |b\rangle$, insert into the Schrödinger equation, and each
+amplitude equation acquires factors oscillating at $\omega_0 \pm \omega$.
+Near resonance ($|\omega - \omega_0| \ll \omega_0$) the term at
+$\omega_0 + \omega$ oscillates too fast to build anything up and is dropped.
+That is the **rotating wave approximation** (RWA), and it is controlled by a
+sharp condition: the dropped counter-rotating term can only matter when the
+drive strength approaches the transition frequency itself, which is the
+breakdown flagged in the pitfalls below. Write $\Delta = \omega - \omega_0$
+for the detuning and $\Omega = |V_{ba}|/\hbar$ for the drive strength in
+frequency units. The coupled amplitudes become
+
+$$
+i\,\dot{c}_b = \frac{V_{ba}}{2\hbar}\,e^{-i\Delta t}\,c_a,
+\qquad
+i\,\dot{c}_a = \frac{V_{ab}}{2\hbar}\,e^{i\Delta t}\,c_b .
+$$
+
+**Solving.** Remove the residual fast phases with
+$c_b = e^{-i\Delta t/2}\,\beta$ and $c_a = e^{i\Delta t/2}\,\alpha$. The
+amplitudes then obey equations with constant coefficients, whose matrix has
+eigenvalues $\pm\hbar\Omega_R/2$ with
+
+$$
+\Omega_R = \sqrt{\Delta^2 + \Omega^2}
+$$
+
+the **generalised Rabi frequency**. Starting from $c_a(0) = 1$,
+$c_b(0) = 0$, the solution is
+$c_b(t) = -i\,\dfrac{\Omega}{\Omega_R}\,
+\sin\!\left(\dfrac{\Omega_R t}{2}\right) e^{-i\Delta t/2}$, so the
+transition probability is Rabi's formula:
+
+$$
+P_{a \to b}(t) = \frac{\Omega^2}{\Omega^2 + \Delta^2}\,
+\sin^2\!\left(\frac{\Omega_R t}{2}\right).
+$$
+
+**Where the sine comes from.** Differentiating the first amplitude equation
+and substituting the second gives
+$\ddot{\beta} + i\Delta\,\dot{\beta} + (\Omega^2/4)\,\beta = 0$, a
+harmonic-oscillator equation with a gyroscopic term. The trial
+$\beta \propto e^{i\lambda t}$ yields
+$\lambda = (-\Delta \pm \Omega_R)/2$, and the initial conditions select the
+half-angle sine with the ceiling factor $\Omega^2/\Omega^2 + \Delta^2$. The
+structure is worth noticing: the drive couples the states, the detuning
+dephases them, and the flopping rate is the quadrature sum of the two
+competing scales.
+
+**The resonant limit.** At $\Delta = 0$ the population flops completely:
+$P_{a \to b} = \sin^2(\Omega t/2)$ reaches 1 at the **$\pi$ pulse** time
+$t = \pi/\Omega$ and returns to 0 at $2\pi/\Omega$. A $\pi/2$ pulse leaves
+the system in an equal superposition, the standard preparation step in NMR
+and in qubit gate sequences. Short times agree with first order:
+$\sin^2(\Omega t/2) \simeq (\Omega t/2)^2$, exactly the
+$|V_{ba}|^2t^2/4\hbar^2$ that §12.1's amplitude gives on resonance. The
+difference appears the moment population becomes appreciable: first order
+keeps growing without bound while the exact solution turns over. Probability
+is conserved between exactly two states, so no prediction that exceeds 1 can
+be believed.
+
+**Off resonance.** At detuning $\Delta \neq 0$ the population still
+oscillates but never completes: the ceiling is
+$\Omega^2/(\Omega^2 + \Delta^2) < 1$, and the flopping runs faster, at rate
+$\Omega_R$. For $|\Delta| \gg \Omega$ the motion shrinks to small rapid
+wiggles, the perturbative regime where first order is honest. The resonance
+peak in $\Delta$ has width of order $\Omega$: the stronger the drive, the
+wider the peak (**power broadening**), which is why strongly driven
+spectroscopy cannot resolve fine detunings.
+
+**A concrete scale.** Drive the sodium D line ($\lambda = 589$ nm,
+lifetime $\tau \approx 17$ ns) with a laser of intensity $I$. The resonant
+Rabi frequency is $\Omega = d\,E_0/\hbar$ with dipole moment
+$d \approx 3.0 \times 10^{-29}$ C$\cdot$m and field amplitude
+$E_0 = \sqrt{2I/c\varepsilon_0}$; at $I = 10^4$ W/m$^2$ this gives
+$\Omega \approx 2.5 \times 10^8$ s$^{-1}$, so a $\pi$ pulse takes about
+12 ns, under the lifetime. The hierarchy that makes the whole section
+consistent is $\Omega \ll \omega_0$ (the RWA, satisfied by eight orders of
+magnitude here, since $\omega_0 \approx 3.2 \times 10^{14}$ s$^{-1}$) and
+$\Omega \gtrsim 1/\tau$ (flopping wins the race against spontaneous decay,
+which is the entire art of coherent control).
+
+**Seeing the flopping.** Rabi's molecular beam method (1938) measured
+nuclear magnetic moments by driving resonant flopping in a field sweep, and
+NMR is the same formula with $\omega_0$ in the megahertz band. On single
+trapped ions the oscillation is watched directly: fluorescence from the
+excited state traces $P(t)$ as a decaying oscillation once spontaneous
+emission is added, damped Rabi flopping, and the steady state it settles
+into is what limits optical pumping efficiency. Qubit gates (§8 of
+[quantum mechanics II](/5-quantum-mechanics/18_quantum-mechanics-ii/)) are
+calibrated $\pi$ pulses, and their leading error is simply the detuning
+error of the ceiling factor.
+
+**Relation to the Golden Rule.** The two results are one physics in two
+limits. Rabi's formula is exact for a single discrete final state:
+probability sloshes back and forth forever because it has nowhere to settle.
+The Golden Rule is the first-order result for a continuum of final states in
+the long-time limit: summing the sinc-squared peak over the density
+$\rho(E_f)$ converts the oscillation into irreversible linear growth.
+Weak drive and short times recover first order; one discrete target forces
+the full resummation; a continuum replaces the resummation with a rate.
+Landau-Zener physics (interleaving problem 6) is the same dichotomy for a
+swept, rather than oscillating, level crossing.
+
+:::note[Quick check]
+
+1. (E) Write the generalised Rabi frequency in terms of the detuning and the drive strength.
+2. (E) On exact resonance, how long must the drive act to invert the two-level system completely, and how long to return it?
+3. (M) Show that Rabi's formula collapses to the first-order amplitude prediction at short times, and locate where the two part company.
+4. (M) Estimate the detuning at which the maximum transfer probability drops to one half, for fixed drive strength.
+5. (M) Explain why the exact solution stays bounded while the first-order amplitude grows without limit.
+6. (H) Derive the rotating-frame amplitude equations from the coupled Schrödinger equation, and state the condition that licenses dropping the counter-rotating term.
+7. (H) Explain how the flopping of a single driven pair becomes the Golden Rule's irreversible rate when the final states form a continuum.
+8. (H) Describe what the dropped counter-rotating term does once it is no longer negligible, and name the regime where that matters.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slots 3 and 4 want limits, not derivations: expand the sine for slot 3,
+maximise the ceiling factor for slot 4. The trap vocabulary names the
+tempting substitution.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\Omega_R = \sqrt{\Delta^2 + \Omega^2}$ with $\Delta$ the detuning and $\Omega = |V_{ba}|/\hbar$; it is the actual flopping rate once detuning is included. **2.** Inversion takes $t = \pi/\Omega$ (the $\pi$ pulse); the population is back where it started at $2\pi/\Omega$, and half that prepares an equal superposition. **3.** For $t \ll 1/\Omega$, $\sin^2(\Omega t/2) \simeq (\Omega t/2)^2$, reproducing $|V_{ba}|^2t^2/4\hbar^2$; they diverge once the probability approaches unity, where the truncated series has nothing left to expand around. **4.** The ceiling $\Omega^2/(\Omega^2 + \Delta^2)$ halves at $|\Delta| = \Omega$: the half-width of the resonance equals the drive itself, the power-broadening statement. **5.** Probability is conserved between exactly two states, so the exact $P$ can never exceed 1; the perturbation series resums into a sine whose turning points no finite truncation can represent. **6.** Remove the explicit oscillation with $c_b = e^{-i\Delta t/2}\beta$, $c_a = e^{i\Delta t/2}\alpha$; discarding $e^{\pm i(\omega_0 + \omega)t}$ requires $\Omega \ll \omega_0 + \omega$, a drive far weaker than the transition frequency. **7.** Sum the sinc-squared transition probability over the density of states in the long-time limit: overlapping peaks turn the lineshape into a delta function and the sloshing into a constant rate (§12.1). **8.** Bloch-Siegert shifts and off-resonant coupling through the counter-rotating field; visible for ultrastrong driving, where $\Omega$ is no longer small against $\omega_0$, and handled by Floquet methods.
+
+The trap is quoting the Golden Rule rate for a single discrete final state: with only one target the population must return, so the rate concept itself fails and Rabi's formula is the correct replacement.
+
+</div>
+</details>
+
+:::
+
+### 12.5 The Adiabatic Theorem and Berry Phase
+
+**Parameters that move.** Let the Hamiltonian depend on parameters
+$\mathbf{R}(t)$ (a width, a field strength, a field direction) with
+instantaneous eigenstates $|n(\mathbf{R})\rangle$ and eigenvalues
+$E_n(\mathbf{R})$. If $\mathbf{R}$ changes from $\mathbf{R}_i$ to
+$\mathbf{R}_f$ slowly enough, the adiabatic theorem says a system started in
+$|n\rangle$ stays in $|n\rangle$: it ends in the instantaneous eigenstate
+with the same index, carrying only phases, and makes no transitions. The
+sudden approximation (§3.9) is the opposite limit and preserves the state
+vector instead; keeping the two straight matters, and the contrast is worked
+out below.
+
+**The condition.** "Slowly enough" is comparative, not absolute. It says the
+eigenvectors reshape more slowly than the Bohr frequency that the gap sets:
+
+$$
+\hbar\,\bigl|\langle m(t)|\partial_t n(t)\rangle\bigr|
+\ll |E_m(t) - E_n(t)| \qquad (m \neq n),
+$$
+
+or, after differentiating $\langle m|\hat{H}|n\rangle$ with respect to time,
+
+$$
+\frac{\hbar\,\bigl|\langle m|\dot{\hat{H}}|n\rangle\bigr|}
+{(E_m - E_n)^2} \ll 1 .
+$$
+
+The two forms are the same statement: for $m \neq n$,
+$\langle m|\dot{\hat{H}}|n\rangle = (E_n - E_m)\,
+\langle m|\partial_t n\rangle$. Small gaps are where adiabaticity dies,
+regardless of how gentle the sweep looks in calendar time.
+
+**The expanding box.** Take an infinite square well of width $w(t)$,
+slowly widened from $w_0$. The instantaneous eigenstates and energies are
+
+$$
+\psi_n(x; w) = \sqrt{\tfrac{2}{w}}\,
+\sin\!\left(\frac{n\pi x}{w}\right),
+\qquad
+E_n(w) = \frac{n^2\pi^2\hbar^2}{2mw^2}.
+$$
+
+The eigenvectors reshape on the timescale $w/\dot{w}$, and the fastest
+relevant Bohr frequency is $(E_2 - E_1)/\hbar = 3\pi^2\hbar/2mw^2$, so the
+condition reads $\dot{w}/w \ll 3\pi^2\hbar/2mw^2$. When it holds, a system
+prepared in level $n$ is still in level $n$ of the wider box: the quantum
+number is frozen while the energy falls as $1/w^2$. Freeze the index
+instead of the state vector and compare with §3.9's sudden expansion, where
+the wave function cannot adjust and its probability is redistributed over
+the new eigenbasis.
+
+A numerical feel for how generous the condition is. For an electron in a
+nanometre box the fastest Bohr period is a few femtoseconds, so a wall
+moving on microsecond timescales is adiabatic by nine orders of magnitude;
+adiabaticity is the easy limit in most table-top settings, and the hard
+direction, suddenness, needs shocks or ultrafast pulses. The slow limit has
+thermodynamic content too: as the box widens, $E_n \propto 1/w^2$ falls, so
+adiabatic expansion cools the particle without ever letting it leave level
+$n$, the quantum version of the gas expansion a refrigerator exploits.
+
+**The conserved action.** The classical adiabatic invariant
+([§10.4 in Hamiltonian
+mechanics](/1-classical-mechanics/11_hamiltonian-mechanics-advanced-topics/))
+is the action $J = \oint p\,dx$. The box makes it computable: a level-$n$
+particle has $p_n = n\pi\hbar/w$, and the round trip spans $2w$, so
+
+$$
+J = 2w\,p_n = 2n\pi\hbar = n h .
+$$
+
+The width cancels against the momentum: $J$ is conserved exactly because
+$n$ is frozen, and $E_n = J^2/8mw^2$ then follows. This is the quantum
+adiabatic theorem and the classical invariant saying the same thing, which
+is why slow change in either theory preserves the quantised action rather
+than the energy.
+
+**The extra phase.** The exact solution during a slow change is
+
+$$
+|\psi(t)\rangle = \sum_n c_n\,
+e^{i\gamma_n(t)}\,
+e^{-\frac{i}{\hbar}\int_0^t E_n(t')\,dt'}\,
+|n(\mathbf{R}(t))\rangle .
+$$
+
+The second exponential is the dynamical phase, expected from stationary
+states. The first is not: it survives even when the parameters return to
+their starting values, so all the dynamical phase cancels. For a closed
+loop $C$ in parameter space the leftover is
+
+$$
+\gamma_n(C) = i\oint_C \langle n(\mathbf{R})|\nabla_{\mathbf{R}}\,
+n(\mathbf{R})\rangle\cdot d\mathbf{R},
+$$
+
+the **Berry phase**, or geometric phase. It is gauge-invariant modulo
+$2\pi$ and depends only on the geometry of the path, not on how fast it is
+traversed.
+
+The integrand has a field-theoretic reading. Define the Berry connection
+$\boldsymbol{\mathcal{A}}_n(\mathbf{R}) =
+i\langle n(\mathbf{R})|\nabla_{\mathbf{R}} n(\mathbf{R})\rangle$, so
+$\gamma_n = \oint \boldsymbol{\mathcal{A}}_n \cdot d\mathbf{R}$; by Stokes'
+theorem the loop integral is the flux of the Berry curvature
+$\boldsymbol{\mathcal{B}}_n = \nabla_{\mathbf{R}} \times
+\boldsymbol{\mathcal{A}}_n$ through the surface the loop spans. That
+curvature behaves like an effective magnetic field living in parameter
+space, with degeneracy points as its monopole sources, and the phase counts
+the field lines through the loop. This is also why the phase survives loop
+deformation: shifting the loop changes the spanning surface, but the flux
+trapped between the loop and the monopole does not change.
+
+For the expanding box it vanishes: real eigenvectors of a
+one-parameter family have $\langle n|\partial_w n\rangle = 0$ identically
+(normalisation makes it a total derivative of $\langle n|n\rangle$), so a
+single parameter swept out and back carries no geometric phase. Loops, not
+lines, are what accumulate it.
+
+**The spin example.** The canonical vehicle is spin half in a magnetic
+field of fixed magnitude $B$ whose direction $\hat{\mathbf{n}}(t)$ is
+slowly steered, the Hamiltonian of §7.4's precession with a moving axis. The
+two sheets $E_{\pm} = \pm\mu B$ split except at $B = 0$, and for a closed
+cone of solid angle $\Omega_s$,
+
+$$
+\gamma_{\pm} = \mp\tfrac{1}{2}\,\Omega_s ,
+$$
+
+half the swept solid angle, with opposite signs on the two sheets. The
+result is measured by neutron interferometry, and it is the analogue of a
+charge circling a magnetic monopole: for this problem the monopole sits at
+the degeneracy point $B = 0$, where the two sheets meet.
+
+**Conical intersections.** The monopole picture is literal in molecules.
+Two electronic surfaces that meet linearly at a degeneracy in nuclear
+coordinate space, $E_{\pm} \sim \pm\sqrt{x^2 + y^2}$, form a conical
+intersection; encircling it flips the sign of the electronic wave function,
+$\gamma = \pi$ mod $2\pi$. Deform the loop as much as you like: as long as
+it does not cross the apex, the phase is unchanged, which is what makes it
+topological rather than merely geometric. Photochemistry uses this
+routinely, because reaction paths that wind around a conical intersection
+carry an observable sign flip that no purely dynamical calculation with the
+wrong topology reproduces. The same geometry organises modern band theory:
+Bloch wave functions carry Berry curvature through momentum space, the
+anomalous Hall conductivity of a filled band is its flux, and graphene's
+Dirac cones are conical intersections whose winding number protects the
+band touching against weak perturbations.
+
+**Adiabatic versus sudden.** Sudden change ($\tau \ll \hbar/\Delta E$)
+freezes the state vector: the outcome probabilities are overlaps with the
+new eigenstates, $P_n = |\langle n_{\text{new}}|\psi_{\text{old}}\rangle|^2$.
+Adiabatic change ($\tau$ long against every gap) freezes the quantum
+number: the state rides its eigenvector wherever the parameters take it.
+The two limits preserve different objects, which is why an instantaneously
+expanded box spreads one eigenfunction over many levels while a slowly
+expanded box spreads it over none. Energy tells the regimes apart as well:
+a sudden expansion leaves $\langle H\rangle$ unchanged because the wall
+never does work on the particle, while the adiabatic expansion lowers the
+energy to $E_n(w_f)$, and the difference is exactly the work the slowly
+receding wall extracted. Between them sits the Landau-Zener
+crossing, where the sweep rate competes directly with the minimum gap and
+the transition probability interpolates exponentially between the limits.
+
+:::note[Quick check]
+
+1. (E) State the adiabatic condition in gap form, relating $|E_m - E_n|$ to how fast the eigenvectors change.
+2. (E) For the slowly widened box, what is preserved and what falls as $1/w^2$?
+3. (M) Compute the conserved action $\oint p\,dx$ for the expanding box, and connect it to the classical adiabatic invariant.
+4. (M) Show that the expanding box carries no Berry phase, and identify the property of the eigenvectors responsible.
+5. (M) Evaluate the Berry phase for spin half in a field whose direction sweeps a closed cone of solid angle $\Omega_s$.
+6. (H) Derive $\langle m|\partial_t n\rangle = \langle m|\dot{\hat{H}}|n\rangle/(E_n - E_m)$ for $m \neq n$, and use it to restate the condition in $\dot{\hat{H}}$ form.
+7. (H) Contrast what is frozen in a sudden versus an adiabatic expansion of the same box, and give the quantity that distributes population in the sudden case.
+8. (H) Explain why the $\pi$ Berry phase of a conical intersection survives loop deformation, and what would destroy it.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slots 2 and 3 share one object: the frozen quantum number. Slot 8 is
+topology, not geometry; deformations that avoid the apex cannot change it.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\hbar|\langle m|\partial_t n\rangle| \ll |E_m - E_n|$ for every $m \neq n$: the eigenvector must reshape slowly against the gap's Bohr frequency, so near-degeneracies break sweeps that are slow on any clock. **2.** The index $n$ is frozen; each level's energy $E_n \propto 1/w^2$ falls as the box widens while the state continues to ride its own eigenfunction. **3.** $J = \oint p\,dx = 2w\,p_n = 2n\pi\hbar$: width against momentum cancels. This is EBK quantisation, the quantum counterpart of the classical invariant held fixed under slow parameter change. **4.** With a single real parameter the connection vanishes identically, $\langle n|\partial_w n\rangle = \tfrac{1}{2}\partial_w\langle n|n\rangle = 0$; real one-parameter eigenvectors cannot accumulate geometric phase, which needs a loop. **5.** $\gamma_{\pm} = \mp\Omega_s/2$: the two sheets take opposite signs, each half the swept solid angle, the interferometrically measured signature. **6.** Differentiate $\langle m|\hat{H}|n\rangle = E_n\langle m|n\rangle$ and use orthonormality of the instantaneous set; the eigenvalue terms cancel, and substituting converts the gap form into the $\dot{\hat{H}}$ form. **7.** Sudden: the state vector freezes and $P_n = |\langle n_{\text{new}}|\psi_{\text{old}}\rangle|^2$ spreads it over many new levels. Adiabatic: $n$ freezes instead. The overlap against the changed basis is exactly what the sudden limit needs. **8.** The phase counts encirclements of the apex, a winding number in parameter space; any loop homotopic to the original still gives $\pi$ mod $2\pi$. Crossing the degeneracy, or not closing the loop, destroys it.
+
+The trap is treating a slow sweep as automatically adiabatic: the condition compares eigenvector reshaping against the gap, so a gentle sweep through a near-degeneracy still dumps population, the Landau-Zener regime.
+
+</div>
+</details>
+
+:::
+
 ### Key Relationships
 
 <div class="table-wrap">

@@ -588,6 +588,33 @@ Translations carry momentum, rotations carry angular momentum, time
 translations carry energy, and Galilean boosts carry the uniform motion of
 the centre of mass.
 
+**Reading the chain in the wild.** The chain also says when momentum is
+*not* conserved. A particle scattered by an impurity, or confined in a box,
+sees a Hamiltonian that is not invariant under translations: moving $a$
+moves the walls too, so $\hat{T}(a)\hat{H}\hat{T}^{\dagger}(a) \neq
+\hat{H}$, $[\hat{P}, \hat{H}] \neq 0$, and $\langle p\rangle$ changes in
+time. Nothing is missing from the books: the impurity or the wall carries
+the momentum the particle gave up, and the closed system conserves it. The
+instructive middle case is a particle on a ring of circumference $L$.
+Translations by any $a$ remain symmetries, but only displacements by $L$
+return the system to itself, so the momentum eigenstates are the periodic
+waves $p_n = 2\pi\hbar n/L$ and the generator survives with a discrete
+spectrum. Bloch's theorem is exactly this compromise struck in crystals: a
+periodic potential breaks continuous translation symmetry down to lattice
+translations, and the conserved object becomes crystal momentum, defined
+only modulo a reciprocal lattice vector.
+
+**Conservation and stationarity.** One payoff of $[\hat{A}, \hat{H}] = 0$
+is used silently everywhere and deserves its own sentence: commuting
+operators admit simultaneous eigenstates, so energy eigenstates can be
+labelled by their conserved charges, $(n, l, m)$ here. Time evolution of a
+superposition of different charges then produces no interference between
+them, because the Hamiltonian contains no operator capable of mixing the
+labels. A transition that changes a conserved quantity needs a perturbation
+that itself carries it: the dipole operator carries one unit of angular
+momentum and is parity-odd, which is the operator-level content of the
+selection rules of §6.5.4.
+
 **Ehrenfest's theorem as the classical limit.** The master equation applied
 to $\hat{x}$ and $\hat{P}$ gives
 

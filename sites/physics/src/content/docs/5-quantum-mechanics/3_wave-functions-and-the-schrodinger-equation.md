@@ -438,6 +438,10 @@ Emission, scattering theory, and condensed matter physics.
   $|\langle m|\partial\hat{H}/\partial t|n\rangle|/(\hbar\omega_{mn}^2) \ll 1$ for all $m \neq n$),
   the system remains in an instantaneous eigenstate without transitions. The adiabatic condition
   requires the rate of change to be much slower than the energy gap divided by $\hbar$.
+  [Time-dependent perturbation
+  theory](/5-quantum-mechanics/12_time-dependent-perturbation-theory/) §12.5
+  exercises the theorem on the expanding square well and develops the Berry
+  phase that rides on top of the dynamical phase.
 
 **Harmonic perturbation.** For a sinusoidal perturbation
 $\hat{V}(t) = \hat{V}_1\,e^{-i\omega t} + \hat{V}_1^\dagger\,e^{i\omega t}$ The first-order

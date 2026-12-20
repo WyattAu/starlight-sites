@@ -42,7 +42,7 @@ but the everyday conduction law with worked examples is absent.
 | --- | --- | --- | --- |
 | ~2.1-2.8 | Two-state systems, multiplicity, combinatorics | course/m1 §1 (worked example: two-state solid, Ponder peak attempt) | ✓ |
 | ~2.9-2.15 | Fundamental assumption, microstates vs macrostates, fluctuations | course/m1 §1-2 | ✓ |
-| ~2.16-2.22 | Einstein solid: multiplicity, two solids exchanging energy, Stirling | course/m2 + 14 (Stirling); multiplicity ladder is two-state, not oscillator | ⚠ |
+| ~2.16-2.22 | Einstein solid: multiplicity, two solids exchanging energy, Stirling | 14 (Einstein-solid section, 2026-12-20) | ✓ |
 | ~2.23-2.30 | Ideal gas multiplicity, Sackur-Tetrode, width of the peak | 21 §9 (Sackur-Tetrode); 17; 8 (pitfall) | ✓ |
 | ~2.x | Entropy definition, second law, arrow of time | course/f5; 1 §1.3 | ✓ |
 
@@ -91,10 +91,10 @@ real-cycle gallery stops at two idealised cycles.
 | Schroeder ~# | Topic | Our corpus | Coverage |
 | --- | --- | --- | --- |
 | ~5.1-5.8 | Helmholtz and Gibbs free energies as work potentials | 1 §1.5; 21 §2 + §5 (F = maximum extractable work) | ✓ |
-| ~5.9-5.14 | Electrochemistry: electrolysis, batteries, fuel cells | -- | ✗ |
+| ~5.9-5.14 | Electrochemistry: electrolysis, batteries, fuel cells | 21 §5.4 (2026-12-20) | ✓ |
 | ~5.15-5.22 | Thermodynamic identities, Maxwell relations | 1 §1.6; 21 §3; 17 (response functions put them to work) | ✓ |
 | ~5.23-5.28 | Phase transitions, Clausius-Clapeyron, latent heat | 10 + 11 (coexistence curve, Clausius-Clapeyron); 22 (practice) | ✓ |
-| ~5.29-5.35 | Mixtures: entropy of mixing, chemical potential, osmosis | 21 §5 + §11; 2; 17 (mixing) | ⚠ |
+| ~5.29-5.35 | Mixtures: entropy of mixing, chemical potential, osmosis | 21 §5.5 (2026-12-20); §11; 17 | ✓ |
 
 **Coverage: 3/5 ✓, 1/5 ⚠, 1/5 ✗** -- the weakest chapter for us, and the
 audit's main finding. Free energy as a work potential, the Maxwell
@@ -165,7 +165,10 @@ systems.
 
 ---
 
-## TOTAL: 27/32 row-groups fully covered (84%), 4 partial, 1 uncovered, 1 divergent
+## TOTAL: 30/33 row-groups fully covered (90%), 2 partial, 0 uncovered, 1 divergent
+
+2026-12-20: the Einstein-solid on-ramp (14), electrochemistry (21 §5.4),
+and osmosis/van't Hoff (21 §5.5) closed the audit's three biggest gaps.
 
 The corpus is strong where the track's design put its weight: Boltzmann
 statistics, the quantum distributions, and interacting systems (ch 6-8

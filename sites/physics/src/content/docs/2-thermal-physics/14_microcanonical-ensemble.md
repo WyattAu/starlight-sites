@@ -209,7 +209,13 @@ arithmetic small enough to check by hand.
 energy only in discrete packets. A **macrostate** is the pair $(q, N)$: $q$ quanta of energy
 $\epsilon = \hbar\omega$ dealt out among the oscillators, so the total energy is $U = q\epsilon$.
 A **microstate** is one distinct dealing of the quanta. The microcanonical postulate weights every
-microstate equally, so the physics lives entirely in the count.
+microstate equally, so the physics lives entirely in the count. (A real crystal of $N$ atoms
+carries $3N$ oscillators, one per spatial direction; the counting below is unchanged by the
+substitution $N \to 3N$, and texts keep the smaller $N$ only to lighten the algebra.) The contrast
+with the paramagnet above is instructive. Spins count positions; the Einstein solid counts quanta,
+the minimal setting in which energy arrives in indivisible lumps. That lumpiness is exactly the
+structural assumption every partition function in this track makes, which is why this toy model is
+the honest on-ramp rather than a quaint aside.
 
 **Multiplicity by stars and bars.** Draw the $q$ quanta as stars and mark the $N - 1$ boundaries
 between oscillators as bars. For $N = 3$, $q = 6$, the string `**|****|` reads: two quanta in
@@ -243,6 +249,12 @@ $$
 \Omega_\text{tot}(q_A) = \binom{q_A + N_A - 1}{q_A}\binom{q_B + N_B - 1}{q_B}
 $$
 
+**A splittable toy.** Take $N_A = N_B = 2$ and $q_\text{tot} = 4$. A two-oscillator solid has
+$\Omega(q) = q + 1$ microstates, so the splits score $\Omega_\text{tot} = 5, 8, 9, 8, 5$ for
+$q_A = 0, 1, 2, 3, 4$: the peak already sits at the equal split, and the all-or-nothing edges are
+visibly disfavoured with only four quanta in play. Real solids run the same curve with $10^{23}$
+quanta, where the peak-to-edge ratio is beyond astronomical.
+
 Taking logs turns the product into a sum, $S_\text{tot} = S_A + S_B$, so the equilibrium split
 maximises total entropy, which happens where the two solids' entropy gains per quantum are equal.
 That matching condition is exactly the thermal definition
@@ -257,7 +269,9 @@ counting statement, and the winning split carries overwhelmingly more microstate
 Near the peak the multiplicity is approximately Gaussian in the deviation from the maximum, with a
 relative width that scales as $1/\sqrt{N}$: for $N \sim 10^{23}$ the peak is so sharp that
 fluctuations are invisible macroscopically, which is why the second law has no exceptions at
-kitchen scales.
+kitchen scales. The toy table above is the same statement in miniature: moving one quantum off the
+peak costs a factor $9/8$, and at macroscopic $N$ the equivalent cost is a factor of order
+$\exp(N)$.
 
 **The Einstein solid's temperature.** With Stirling's approximation,
 $S \approx k_B[(q + N)\ln(q + N) - q \ln q - N \ln N]$; differentiating at fixed $N$,
