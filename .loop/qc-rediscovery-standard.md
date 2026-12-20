@@ -2864,3 +2864,21 @@ DEPLOY GATE FIXES: the emoji exemption extended to the new mapping
 docs (griffiths-qm, schroeder, consolidated-gaps -- created after the
 original exemption); biome format on the programming astro config.
 The astro 7 rollout proceeds when the queue clears.
+
+## BOOK-GAP ROUND COMPLETE (2026-12-20)
+
+All three audit-identified gap clusters closed by agents, verified, mapping
+rows applied centrally:
+- Schroeder: Einstein solid (14), electrochemistry (21 §5.4), osmosis
+  (21 §5.5) -> 30/33 (91%), zero uncovered.
+- Griffiths QM: symmetries assembly (6_angular-momentum §6.8), Rabi
+  derivation (12 TDPT §12.4), adiabatic + Berry (§12.5) -> 47/51 (92%).
+  Remaining: hyperfine/21-cm + Feynman-Hellmann (both S-effort).
+- Griffiths E&M mapping re-derived: 40/55 (73%) post-boundary-value;
+  the register's new headline gap: ch 1 vector analysis 0/5.
+
+Fleet: 295 ladders gate v1.4 all zero. The consolidated register
+(docs/comparisons/consolidated-gaps.md) tracks every remaining gap with
+effort ratings. The register's next session: the three S-effort rows
+(Rudin 9.7/9.10, 10.17-10.20, 11.16-11.17) form one session; the E&M
+vector-analysis chapter (M) is the highest-value single chapter.

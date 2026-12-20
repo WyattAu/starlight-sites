@@ -22,11 +22,11 @@ the working method.
 
 | Gap | Status |
 | --- | --- |
-| Ch 6 symmetries: translation operator + the conservation-from-commutator chain assembled | **in flight** |
-| Ch 10: adiabatic theorem exercised + Berry phase | **in flight** |
-| Ch 9: Rabi formula derived (the weak-drive limit of the Golden Rule) | **in flight** |
-| Hyperfine / 21-cm line (grep-verified absent) | open |
-| Feynman-Hellmann theorem | open |
+| Ch 6 symmetries: translation operator + the conservation-from-commutator chain assembled | **closed** — 6_angular-momentum §6.8 (2026-12-20) |
+| Ch 10: adiabatic theorem exercised + Berry phase | **closed** — 12_time-dependent-perturbation-theory §12.5 (2026-12-20) |
+| Ch 9: Rabi formula derived (the weak-drive limit of the Golden Rule) | **closed** — 12_time-dependent-perturbation-theory §12.4 (2026-12-20) |
+| Hyperfine / 21-cm line (grep-verified absent) | open (S) |
+| Feynman-Hellmann theorem | open (S) |
 
 ## Schroeder, Thermal Physics — `schroeder-thermal-mapping.md` (27/32 = 84%)
 
