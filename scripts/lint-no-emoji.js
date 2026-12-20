@@ -50,6 +50,8 @@ const EXEMPT_FILES = new Set([
   'docs/comparisons/rudin-ch9-11-mapping.md',
   'docs/comparisons/taylor-mechanics-mapping.md',
   'docs/comparisons/griffiths-em-mapping.md',
+  'docs/comparisons/griffiths-qm-mapping.md',
+  'docs/comparisons/schroeder-thermal-mapping.md',
   'docs/comparisons/advanced-books.md',
 ])
 
