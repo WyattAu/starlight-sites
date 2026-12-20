@@ -770,6 +770,204 @@ thousand times the $90^\circ$ rate. And a $150^\circ$ deflection demands aiming 
 $b = (k/2E)\cot(75^\circ) \approx 6\,\mathrm{fm}$ of head-on -- roughly one part in twenty-four
 thousand of an atomic radius, which is why backward events were so rare and so telling.
 
+### 6.8 Kepler's Equation, the Eccentric Anomaly, and Time-of-Flight
+
+Sections 6.4 through 6.7 answer "where" but not "when": the orbit equation $r(\phi)$ fixes the
+shape, yet time was eliminated on the way to it. Ask when the Section 6.5 satellite crosses
+apogee, or how long it needs to travel from perigee to a marked point of the orbit, and
+$r(\phi)$ is silent. The missing piece is Kepler's equation, the first transcendental equation
+of mathematical physics and still the computational core of every ephemeris, satellite-tracking
+run, and interplanetary transfer design.
+
+**The eccentric anomaly.** Draw the auxiliary circle: the circle of radius $a$ concentric with
+the elliptical orbit. Given a point $P$ on the ellipse, project it perpendicularly onto that
+circle, and let $E$ be the angle at the centre measured from perigee to the projection. This
+**eccentric anomaly** parametrises the orbit without square roots:
+
+$$
+r = a\,(1 - e\cos E), \qquad \cos\phi = \frac{\cos E - e}{1 - e\cos E}
+$$
+
+The landmarks check out: $E = 0$ returns $r = a(1-e) = r_p$ and $E = \pi$ returns
+$r = a(1+e) = r_a$.
+
+**The mean anomaly.** Section 6.2's areal velocity -- Kepler's second law -- says the radius
+vector sweeps equal areas in equal times, so elapsed time is representable by a uniformly
+advancing angle. Define the **mean anomaly** $M$ as that uniform angle measured since perigee
+passage:
+
+$$
+M = n\,(t - t_p), \qquad n = \frac{2\pi}{T} = \sqrt{\frac{k}{m a^3}}
+$$
+
+where $n$ is the **mean motion** and $t_p$ the perigee time. The mean anomaly is the angle a
+fictitious body would carry if it ran around the auxiliary circle at constant rate. The task is
+to connect that uniformly running clock to the true position on the ellipse.
+
+**Deriving Kepler's equation.** The area swept from perigee up to eccentric anomaly $E$ follows
+from the projection geometry (a two-line integral in $x = a(\cos E - e)$, $y = b\sin E$ gives
+the same result):
+
+$$
+A(E) = \tfrac{1}{2}\,a b\,(E - e\sin E)
+$$
+
+Dividing by the total area $\pi a b$ and multiplying by the period:
+
+$$
+\frac{t - t_p}{T} = \frac{E - e\sin E}{2\pi}
+\quad\Longrightarrow\quad
+M = E - e\sin E
+$$
+
+This is **Kepler's equation** (*Astronomia Nova*, 1609).
+
+**Why it is transcendental.** The unknown $E$ sits both outside and inside the sine, so no
+sequence of algebraic operations can isolate it. Newton, pressed by Halley in 1686 on how a
+comet's place is to be computed, allowed the problem no finite algebraic construction and
+prescribed approximation instead -- one of the earliest recognitions that an equation of physics
+is intrinsically transcendental. Every ephemeris since has iterated for its positions.
+
+**Solving by Newton-Raphson.** Define $f(E) = E - e\sin E - M$. Its derivative
+$f'(E) = 1 - e\cos E$ is strictly positive for $e \lt 1$, so $f$ is monotone and the root is
+unique; the iteration
+
+$$
+E_{n+1} = E_n - \frac{E_n - e\sin E_n - M}{1 - e\cos E_n}
+$$
+
+typically doubles the count of correct digits on every pass.
+
+A closed alternative exists as an infinite series: inverting the equation gives
+$E = M + 2\sum_{n\ge1} J_n(ne)\sin(nM)/n$, with $J_n$ a Bessel function, but the series
+converges only below the Laplace limit $e \approx 0.6627$. Beyond that eccentricity iteration
+is not merely convenient but unavoidable. For small $e$ and small $M$ a two-term expansion
+$E \approx M + e\sin M$ already lands within a degree -- a useful hand check on any numerical
+run.
+
+**Worked example: reading the clock at a quarter period.** Take the Section 6.5 satellite
+($a = 24500\,\mathrm{km}$, $e \approx 0.714$, $T \approx 38170\,\mathrm{s}$) one eighth of a
+period past perigee, so $M = 2\pi/8 = \pi/4$. Starting from the crude guess $E_0 = M$, the
+iteration produces
+
+$$
+E_1 = 1.8059, \quad E_2 = 1.5265, \quad E_3 = 1.4981, \quad E_4 = 1.4978
+$$
+
+-- four passes and the residual is below $10^{-7}$ rad. The true anomaly follows from the
+projection relation: $\phi = \arccos[(\cos E - e)/(1 - e\cos E)] = 132.6^\circ$. Read the
+ordering with care: $M = 45^\circ$, $E = 85.8^\circ$, $\phi = 132.6^\circ$. The satellite runs
+ahead of the uniform clock, as it must while sweeping area fastest near perigee; past apogee the
+ordering reverses. All three anomalies agree only at the two landmarks.
+
+Two anchors discipline the numerics. At the landmarks the equation solves itself: $M = 0$ and
+$M = \pi$ return $E = 0$ and $E = \pi$ exactly, the sine dying at both. And $E \gt M$ holds
+throughout the first quadrant of the orbit -- early sweeping is fast, so any iteration that
+drifts below the mean anomaly on the outbound leg has gone wrong and should be restarted from
+a corrected guess.
+
+**Time-of-flight between two points.** Given true anomalies $\phi_1$ and $\phi_2$, convert each
+to its eccentric anomaly through the projection relation, then subtract two instances of the
+area law:
+
+$$
+\Delta t = \frac{T}{2\pi}\Big[(E_2 - E_1) - e\,(\sin E_2 - \sin E_1)\Big]
+$$
+
+Worked: perigee to $\phi = 90^\circ$. There $\cos\phi = 0$ forces $\cos E = e$, so
+$E = \arccos(0.714) = 0.7752$ rad and
+$\Delta t = (T/2\pi)(E - e\sin E) = 6075\,\mathrm{s} \times 0.2753 \approx 1670\,\mathrm{s}$ --
+about 28 minutes. Cross-check: the radius there is
+$r = a(1 - e\cos E) = a(1 - e^2) = 12000\,\mathrm{km}$, exactly the semi-latus rectum $p$ of
+Section 6.4 -- at $\phi = 90^\circ$ the orbit sits at $p$, as the definition requires.
+
+The ellipse is not the whole story. The parabolic limit ($e = 1$, where $E$ degenerates) is
+answered in closed form by Barker's equation,
+$t - t_p \propto \tan(\nu/2) + \tfrac{1}{3}\tan^3(\nu/2)$ -- solvable by a cubic. Hyperbolic
+fly-bys use the hyperbolic anomaly $H$ with $M = e\sinh H - H$, iterated exactly as above.
+Universal-variable formulations unify the three conic families in one scheme, but the
+bookkeeping never changes: a uniform clock, an anomaly, and one transcendental bridge between
+them.
+
+**Where this runs in practice.** Mission-design software lives inside this equation. Universal-
+variable formulations stretch the same idea beyond the ellipse to parabolic and hyperbolic
+transfers, but the pattern built here -- uniform clock in, converged anomaly out -- is the one
+flying on every spacecraft.
+
+:::note[Quick check]
+
+1. (E) Relate the eccentric anomaly $E$ to the orbit geometry: which constructed point defines
+   it, and which two landmarks of the ellipse make $E = 0$ and $E = \pi$?
+2. (M) Show how Kepler's equation follows from uniform areal velocity: identify what the mean
+   anomaly counts, then derive $M = E - e\sin E$ from the swept-area expression
+   $\tfrac12 ab(E - e\sin E)$.
+3. (M) Explain why $M = E - e\sin E$ admits no closed-form solution while the orbit equation
+   $r(\phi)$ does, and identify the numerical method of choice for the root.
+4. (M) Carry out one Newton-Raphson pass symbolically: from the crude start $E_0 = M$, express
+   $E_1$ in terms of $e$ and $M$, and say why the iteration's derivative never vanishes.
+5. (H) The Section 6.5 satellite sits one eighth of a period past perigee. Justify why its true
+   anomaly then exceeds $130^\circ$ rather than the $45^\circ$ of its mean anomaly, and what the
+   ordering of the three anomalies reveals about where it is on the ellipse.
+6. (H) Derive the time-of-flight formula between two orbit points specified by true anomalies,
+   laying out the conversion sequence from $\phi$ to elapsed time.
+7. (E) For the $\phi = 90^\circ$ point of any elliptical orbit, show that $\cos E = e$ holds and
+   that the radius there equals the semi-latus rectum.
+8. (H) Attempt the failure analysis: at which orbit landmarks do all three anomalies coincide
+   exactly, and why does monotonicity of $f(E)$ guarantee the iteration cannot latch onto a
+   second root?
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 5)</summary>
+
+Slot 2: divide the swept area by the total area $\pi ab$ so the fraction of the period matches
+the fraction of the ellipse; what remains is the equation itself.
+
+Slot 5: near perigee the real body sweeps area fastest while the fictitious clock runs at one
+fixed rate -- ask which of the three angles runs ahead early and which definition each angle
+actually carries.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** Drop a perpendicular from the orbit point onto the auxiliary circle of radius $a$
+concentric with the ellipse; $E$ is the central angle from perigee to that projected point.
+Perigee carries $E = 0$ and apogee carries $E = \pi$, which the radius formula confirms by
+returning $r_p$ and $r_a$. **2.** The mean anomaly is elapsed time since perigee expressed as a
+fraction of the period. The swept area is $\tfrac12 ab(E - e\sin E)$, the total area is
+$\pi ab$, so the elapsed fraction equals $(E - e\sin E)/2\pi$; equating that fraction to
+$M/2\pi$ and clearing denominators leaves $M = E - e\sin E$. **3.** The orbit equation is
+algebraic in $r$ once $\phi$ is given, but Kepler's equation has the unknown both alone on one
+side and trapped inside a sine on the other, and no finite algebraic sequence frees it -- Newton
+said as much to Halley. Iterate Newton-Raphson on $f(E) = E - e\sin E - M$, whose derivative
+$1 - e\cos E$ stays positive. **4.** Substituting $E_0 = M$ gives
+$E_1 = M + \dfrac{e\sin M}{1 - e\cos M}$; the denominator $1 - e\cos E$ is bounded below by
+$1 - e \gt 0$ for every $E$, so the derivative never vanishes and the pass is always well
+defined. **5.** Just past perigee the satellite moves fastest and sweeps area fastest, so the
+true position races ahead of both the uniform clock and the auxiliary-circle angle; the
+computed order $M \lt E \lt \phi$ marks the satellite on the outward leg before apogee, where
+it has already covered more than a third of its path by angle while the clock reads only an
+eighth of the period. **6.** Convert each true anomaly to its eccentric anomaly via
+$\cos E = (\cos\phi + e)/(1 + e\cos\phi)$, evaluate both sides of the area law at the two
+anomalies, subtract, and rescale by the mean motion:
+$\Delta t = (T/2\pi)[(E_2 - E_1) - e(\sin E_2 - \sin E_1)]$; the perigee-to-apogee leg serves
+as the sanity check, since it must come out at $T/2$. **7.** The projection relation gives
+$\cos E = (\cos\phi + e)/(1 + e\cos\phi)$; setting $\cos\phi = 0$ collapses it to
+$\cos E = e$, so $E = \arccos e$, and the radius formula then reads
+$r = a(1 - e^2) = p$, the semi-latus rectum from Section 6.4. **8.** At perigee and apogee all
+three reduce to $0$ and $\pi$ respectively, the only coincidence points; monotonicity holds
+because $f'(E) = 1 - e\cos E \ge 1 - e \gt 0$ everywhere, so the function crosses zero exactly
+once and no secondary root exists for the iteration to find.
+
+The block-specific trap is treating the eccentric anomaly as an angle measurable on the sky: $E$
+is a construction angle on the auxiliary circle, and substituting it for the true anomaly
+misplaces the body by tens of degrees at moderate eccentricity.
+
+</details>
+
+:::
+
 ## Intuition
 
 Central force problems describe motion under forces that point toward or away from a fixed center. The key insight is that angular momentum is conserved, confining motion to a plane. The effective potential combines the real potential with the centrifugal barrier, creating an energy landscape that determines the orbit shape. For attractive inverse-square forces, the orbits are conic sections: circles, ellipses, parabolas, or hyperbolas. Rutherford scattering shows how alpha particles deflected by the Coulomb force reveal the atomic nucleus. The orbit equation transforms the problem from tracking position versus time to tracking the trajectory shape directly, eliminating time as a variable. The differential cross-section of Section 6.7 is the statistical bridge: it turns the single-orbit deflection law into the angular distribution of counts a detector actually records.
@@ -805,23 +1003,19 @@ The semi-latus rectum $p = l^2/(mk)$ determines the shape of the orbit, while th
 8. (H) Predict where the classical Rutherford description breaks down at each end of the angular
    range, naming the physics at both ends.
 
-:::
-
 <details class="wn-spoiler">
-<summary>Nudge</summary>
-<div class="wn-spoiler-body">
+<summary>Nudges (slots 3 and 6)</summary>
 
 Slot 3: start from $b = (k/2E)\cot(\Theta/2)$ and differentiate -- the derivative of cotangent is
-minus cosecant squared, and the modulus discards the sign. Slot 6: ask which annulus of aim offsets
-maps into a narrow forward cone, and what the electron cloud does to the force law once $b$ grows
-comparable to the atomic radius.
+minus cosecant squared, and the modulus discards the sign.
 
-</div>
+Slot 6: ask which annulus of aim offsets maps into a narrow forward cone, and what the electron
+cloud does to the force law once $b$ grows comparable to the atomic radius.
+
 </details>
 
 <details class="wn-spoiler">
 <summary>Answers</summary>
-<div class="wn-spoiler-body">
 
 **1.** $b$ is the perpendicular distance between the incoming asymptote and a parallel line through
 the centre; the conserved angular momentum is $l = mv_\infty b$, so $b = l/(mv_\infty)$ and $b = 0$
@@ -846,8 +1040,9 @@ The recurring trap is reading $\Theta(b)$ backwards: $b$ is the aiming input han
 centre and $\Theta$ is the measured output, and swapping them mangles the formula instead of
 inverting it.
 
-</div>
 </details>
+
+:::
 
 ## Cross-References
 
@@ -1347,6 +1542,180 @@ Slot 8: ask what each method assumes about the size of the drag-to-weight ratio,
 **1.** Symmetry is lost: the peak migrates toward the launch side, the way down is steeper than the way up was, the particle lands at a sharper angle than it was fired at, and both range and peak height come in below the drag-free numbers at equal launch speed. **2.** The force $q\mathbf{v}\times\mathbf{B}$ stands perpendicular to $\mathbf{v}$ at every instant, so its power, the dot product $\mathbf{F}\cdot\mathbf{v}$, vanishes identically: zero work is done, the kinetic energy is fixed, and the field only steers the motion. **3.** Setting the magnetic force equal to the mass times centripetal acceleration gives $|q|v_{\perp}B = m v_{\perp}^2/r_c$, so $r_c = m v_{\perp}/(|q|B)$ and $\omega_c = v_{\perp}/r_c = |q|B/m$. The speed cancels in the ratio: the frequency is independent of how fast the particle travels. **4.** Drag bleeds $v_x$ without pause while gravity plus drag steepen the descent, so the projectile both advances more slowly and stays aloft for less time; the two losses multiply, compounding the range shortfall beyond what either factor alone would predict. **5.** Both forces depend on velocity rather than position, so energy bookkeeping alone cannot deliver the trajectory -- the equations of motion must be integrated in time. Both couple the velocity components to each other, and both hand the problem a characteristic scale (the relaxation time $\tau$, the inverse cyclotron frequency) that organises the solution. **6.** Stokes' law holds at $\mathrm{Re} \ll 1$, the creeping-flow limit where viscosity beats inertia. The quadratic law describes $\mathrm{Re} \gg 1$, where separated, turbulent flow makes resistance scale with the square of the speed. For millimetre-scale objects in air the crossover sits at everyday falling speeds, so raindrops abandon the linear regime almost at once. **7.** Compute the Reynolds number at the observed speeds first -- it is the regime selector. Then test the curve's shape: a single-exponential relaxation with one time constant indicates the linear law, while early free-fall behaviour bending into a plateau identifies the quadratic law, with the plateau itself fixing $v_{\mathrm{ter}} = \sqrt{mg/c}$ as a consistency check. **8.** Perturbation theory earns its keep when the drag ratio is small: expand range and height in powers of $R_f \ll 1$, keep the leading corrections, and the results stay interpretable. Numerical integration takes over once $R_f$ reaches order unity: the expansion drifts from the true trajectory, and stepping the coupled equations is cheaper than pretending the series still converges to anything useful.
 
 The block-specific trap is the vacuum carry-over: reusing the symmetric parabola once $R_f \sim 1$, or crediting the magnetic field with work because the particle curves, is the mistake this chapter exists to break.
+
+</div>
+</details>
+
+:::
+
+### 17.9 From Point Masses to Continua: Elasticity and Viscosity
+
+Every force law this course has used acted on ideal point particles or rigid lumps. Real bodies
+deform, and the spring constant $k$ that chapter after chapter took as given is not a property
+of any material -- it is a continuum property compressed into a lump. One short bridge connects
+the point-mass course to that continuum, and it runs through the same two characters this
+chapter has been chasing: the elastic response that stores energy and the viscous response that
+dissipates it.
+
+**Stress and strain in one dimension.** Pull a rod of length $L$ and cross-sectional area $A$
+with a force $F$ along its axis. Divide out the geometry: the **stress** is the force per area,
+$\sigma = F/A$, measured in $\mathrm{N/m^2}$ (pascals); the **strain** is the fractional
+stretch, $\varepsilon = \Delta L/L$, dimensionless. Hooke's law generalises from "force
+proportional to extension" to a statement independent of the specimen's size:
+
+$$
+\sigma = Y\,\varepsilon
+$$
+
+The proportionality constant $Y$ is **Young's modulus**, a property of the material alone
+(steel sits near $2 \times 10^{11}\,\mathrm{Pa}$; aluminium near a third of that). The linear
+law holds up to the yield point, past which deformation turns plastic and permanent. Hooke
+himself published the relation in 1676 as the anagram *ut tensio, sic vis* -- as the stretch,
+so the force -- to hold the priority claim until he could reveal the sentence.
+
+**The spring constant as a continuum limit.** Multiply the stress back by the area and the
+strain back by the length:
+
+$$
+F = \sigma A = \frac{YA}{L}\,\Delta L
+\quad\Longrightarrow\quad
+k = \frac{YA}{L}
+$$
+
+Every introductory spring constant is this expression in disguise: $Y$ carries the material,
+$A/L$ carries the geometry, and the two are cleanly separable. The energy story checks too.
+Integrating the work done per unit volume gives the elastic energy density
+$u = \tfrac12 Y\varepsilon^2$, which spreads over the rod to the familiar
+$\tfrac12 k(\Delta L)^2$ -- the continuum statement contains the discrete one exactly.
+
+**A number to anchor the bridge.** Take a steel rod a metre long with a one-square-centimetre
+cross-section carrying a ten-kilonewton load. The stress is
+$\sigma = 10^4\,\mathrm{N}/10^{-4}\,\mathrm{m^2} = 10^8\,\mathrm{Pa}$; with
+$Y = 2\times10^{11}\,\mathrm{Pa}$ the strain is $\varepsilon = 5\times10^{-4}$, so the rod
+stretches half a millimetre. The same rod read as a spring has
+$k = YA/L = 2\times10^7\,\mathrm{N/m}$ -- twenty million newtons per metre, six orders of
+magnitude beyond a laboratory spring. That gap is why buildings read as rigid while springs
+read as soft, although both obey the same law: the difference is geometry times modulus, never
+a different physics.
+
+**Generalised Hooke's law, in one line each.** In three dimensions stress and strain become
+symmetric tensors related linearly, and an isotropic solid needs two moduli rather than one: a
+**shear modulus** $G$ answering twists and tangential tractions, and a **bulk modulus** $B$
+answering uniform compression. Young's modulus is a derived combination of the two (with
+Poisson's ratio fixing the lateral contraction). The one-dimensional law above is the diagonal,
+rod-axis slice of that tensor relation.
+
+**Viscosity as the dissipative analogue.** Replace the elastic rod with a fluid layer of
+thickness $d$ sheared between two plates moving at relative speed $v$. The stress the fluid
+demands is proportional not to the deformation but to its rate:
+
+$$
+\sigma = \eta\,\frac{v}{d}
+$$
+
+with $\eta$ the dynamic viscosity in $\mathrm{Pa\cdot s}$ (air near $2\times10^{-5}$, water
+$10^{-3}$, honey around $10$). The contrast with elasticity is the whole story: an elastic
+stress stores work and hands it back on unloading, while a viscous stress converts the work of
+deformation into heat at rate $\sigma\dot\varepsilon$ -- the fluid remembers nothing and
+returns nothing. This is the molecular origin of the chapter's lumped constants: the Stokes
+coefficient $b = 6\pi\eta r$ of Section 17.1 is continuum viscosity dressed as a force law,
+and the Reynolds number of Section 17.3 is a stress ratio -- inertial stress $\rho v^2$
+measured against viscous stress $\eta v/L$:
+
+$$
+\mathrm{Re} = \frac{\rho v L}{\eta} = \frac{\text{inertial stress}}{\text{viscous stress}}
+$$
+
+so the regime selector this chapter leaned on throughout was a continuum statement all along.
+
+**Real materials mix both.** Polymers, flesh, and solder sit between the two ideal responses:
+their stress depends on strain and strain rate together, the simplest model being
+$\sigma = Y\varepsilon + \eta\,\dot\varepsilon$. Loaded quickly such a material responds
+elastically; held under load it creeps as the viscous term bleeds the stored energy away. The
+pairing this chapter has drawn -- storage against dissipation -- is therefore not a dichotomy
+but a mixing ratio, with the elastic solid and the Newtonian fluid as its two ideal ends.
+
+**The honest boundary.** Continuum mechanics is its own field: elasticity theory owns stress
+fields, fracture, and elastic waves; fluid dynamics owns the Navier-Stokes equation, boundary
+layers -- the very pitfall Section 17.6's modelling loop inherits from e7 -- and turbulence.
+The shared language of both successor fields is dimensionless numbers: this chapter's
+$\mathrm{Re}$ is the first of a family (Froude, Mach, Cauchy follow) in which every member is a
+ratio of stresses or forces and each one a regime selector in the mould of Section 17.3.
+None of that is expressible in point-mass language, and this course stops at the hand-off.
+What the bridge buys is interpretability: every spring constant, drag coefficient, and load
+limit met so far is a continuum answer seen from outside, and a student who can pass between
+$\sigma = Y\varepsilon$ and $k = YA/L$ in both directions owns the connection rather than
+memorising either end.
+
+:::note[Quick check]
+
+1. (E) Define stress and strain for a stretched rod, including units, and write the
+   one-dimensional Hooke law that links them.
+2. (M) Show how the spring constant emerges from the continuum law as $k = YA/L$, and separate
+   the material property from the geometric factor.
+3. (M) Two rods share length and material, but one has twice the cross-sectional area of the
+   other. Compare their stresses under equal load, their strains, and their stored elastic
+   energy densities.
+4. (M) Attempt the dimensional bridge: express the Reynolds number as a ratio of two stresses,
+   and name which regime each stress dominates.
+5. (H) Contrast elastic and viscous response to the same shearing deformation: what each does
+   with the work done on it, and where that work ends up.
+6. (H) Explain why viscosity, not elasticity, fixes the Stokes drag constant of Section 17.1,
+   and which regime assumption sits behind that choice.
+7. (M) State the honest boundary of this course at the continuum hand-off: name the two fields
+   that take over and one phenomenon each owns that point-mass language cannot express.
+8. (H) Predict where the linear Hooke law fails for a steel rod under rising load and what
+   replaces it beyond that point.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: equal load spread over twice the area halves one quantity directly, and everything else
+follows through the chain stress, strain, energy density -- keep the algebra ordered. Slot 5:
+ask the memory question -- which medium gives the work back on unloading, and which one has
+already turned it into molecular motion before the unloading happens.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Stress is the axial force per cross-sectional area, $\sigma = F/A$ in $\mathrm{N/m^2}$;
+strain is the fractional elongation, $\varepsilon = \Delta L/L$, dimensionless. The elastic law
+binds them as $\sigma = Y\varepsilon$ with $Y$ the Young's modulus of the material. **2.**
+Multiply the continuum law through by the area and substitute into the definition of stress:
+$F = \sigma A = (YA/L)\Delta L$, so the lumped stiffness is $k = YA/L$. Young's modulus holds
+the material content while the slenderness ratio $A/L$ holds the geometry -- a fat short rod is
+stiff because of $A/L$, not because its steel differs. **3.** The thicker rod carries half the
+stress ($\sigma = F/A$), so its strain halves too through $\sigma = Y\varepsilon$. Energy
+density goes as $\tfrac12 Y\varepsilon^2$, so it falls to one quarter -- halving the strain
+squares the effect, which is why slender members store more energy per volume at the same load.
+**4.** Write $\mathrm{Re} = \rho v L/\eta$ as $\rho v^2/(\eta v/L)$: the numerator is the
+inertial stress -- momentum flux scale -- and the denominator is the viscous stress from
+Newton's shear law. At $\mathrm{Re} \ll 1$ the viscous stress rules and Stokes' linear drag
+holds; at $\mathrm{Re} \gg 1$ the inertial stress rules and the quadratic law takes over. **5.**
+The elastic solid parks the work in reversible strain energy and returns it fully on unloading,
+like a spring. The viscous fluid has no restoring reference: the work of shearing becomes heat
+at rate $\sigma\dot\varepsilon$, warming the fluid, and nothing mechanical comes back. That
+asymmetry -- storage versus dissipation -- is the dividing line between the two stress laws.
+**6.** A slowly moving sphere drags a creeping flow whose resistance comes from internal shear,
+so the force is assembled from the viscosity and the geometry, giving $b = 6\pi\eta r$. The
+hidden assumption is $\mathrm{Re} \ll 1$: inertia is neglected entirely, and at ordinary speeds
+for everyday objects that assumption fails fast, handing the drag law to the quadratic regime.
+**7.** Elasticity theory inherits stress fields, fracture, and elastic waves; fluid dynamics
+inherits Navier-Stokes, boundary layers, and turbulence. Point-mass mechanics can express
+neither a stress field nor a boundary layer, which is why the course closes with the hand-off
+rather than a final formula. **8.** Beyond the yield point the linear relation
+$\sigma = Y\varepsilon$ stops holding: deformation turns plastic, the rod takes a permanent
+set, and the stress-strain curve bends over -- hardening at first, then failing at the ultimate
+stress. None of the elastic formulas, including $k = YA/L$, describe anything past that point.
+
+The block-specific trap is quoting a spring constant as if it were a material property: $k$
+mixes Young's modulus with the geometry $A/L$, so comparing rods by their $k$ values alone says
+nothing about which material is stiffer.
 
 </div>
 </details>
@@ -4413,6 +4782,93 @@ At $r = 3.2$: the solutions are $x^* = 0.5130$ and $x^* = 0.7995$ Matching our n
 
 </details>
 
+### 11.4 The Double Pendulum: Chaos in Two Coordinates
+
+The driven damped pendulum of Section 11.3 needed forcing and damping to leave periodicity
+behind. The double pendulum -- a mass $m$ hanging from a massless rod of length $\ell$, with a
+second mass $m$ hanging from that one on a second rod -- needs neither. Its motion follows from
+a conservative Lagrangian in two coordinates $\theta_1, \theta_2$ (Section 3.5 of the
+Lagrangian-mechanics chapter carries the full derivation), total energy is exactly conserved,
+and at ordinary swing energies the motion is genuinely chaotic. It is the canonical mechanical
+specimen of deterministic chaos: buildable on a desk, and for most students the first system in
+which unpredictability is watched rather than computed.
+
+**Where the chaos hides.** With both angles measured from the vertical:
+
+$$
+T = m\ell^2\dot\theta_1^2 + \tfrac{1}{2}m\ell^2\dot\theta_2^2
++ m\ell^2\dot\theta_1\dot\theta_2\cos(\theta_1 - \theta_2), \qquad
+V = -mg\ell(2\cos\theta_1 + \cos\theta_2)
+$$
+
+The kinetic energy is off-diagonal: the two angular velocities couple through the factor
+$\cos(\theta_1 - \theta_2)$, and that factor is where the nonlinearity concentrates. The
+Euler-Lagrange equations are two coupled second-order nonlinear ODEs with no closed-form
+solution. At small amplitude the coupling linearises ($\cos \to 1$, $\sin\theta \to \theta$)
+and the two normal modes of the small-oscillation chapter emerge; at large amplitude nothing
+linearises, and the machinery of Sections 11.1 and 11.2 takes over.
+
+**Energy exchange.** Equal masses and lengths give the cleanest picture: energy sloshes between
+the bobs. Launch the upper bob gently and the lower one can whip into full rotations while the
+upper barely stirs; a few swings later the roles have swapped. The exchange is mediated by the
+off-diagonal kinetic term, which transfers energy between the coordinates at a rate set by the
+angle between the rods. The total is conserved throughout -- what is not conserved is which bob
+happens to be carrying it, and that bookkeeping is what no formula tracks.
+
+**Reading a demonstration honestly.** The bench experiment measures flip periods: the times
+between successive rotations of the lower bob. Under nominally identical releases the flip
+times scatter wildly and never repeat -- with launch precision of a degree or so, the
+logarithm in $t_h$ grants only a couple of seconds of determinism before prediction decays to
+noise. The scatter is not sloppy hands. It is the phenomenon: the same equations run twice
+from digital initial conditions differing in the last stored digit reproduce the scatter
+exactly, which is the cleanest laboratory statement that determinism and predictability are
+different properties.
+
+**Sensitivity and the Lyapunov exponent.** Section 11.2's definition applies unchanged: chaos
+means the largest Lyapunov exponent $\lambda_1$ is positive, and two trajectories launched a
+hair apart separate like $e^{\lambda_1 t}$ until the folding of phase space returns them to the
+same geometry. The prediction horizon is
+$t_h \approx \lambda_1^{-1}\ln(\Delta_{\mathrm{tol}}/\Delta_0)$, so better measurements buy only
+logarithmic gains. Bench-top experiments with metre-scale rods measure $\lambda_1$ of order a
+few per second at energetic swings: a fraction-of-a-degree uncertainty in the release angle
+destroys any prediction of flip times within a couple of seconds, which is why the classroom
+demonstration never repeats itself no matter how carefully it is launched.
+
+**Basins of attraction.** Strictly, attraction requires dissipation -- with energy conserved
+there is no attractor to settle onto. Add light damping at the pivots and two long-lived
+outcomes compete: continued flipping versus decayed libration about the hanging state. Each
+initial condition $(\theta_1, \dot\theta_1, \theta_2, \dot\theta_2)$ lands in exactly one basin,
+but the basins interleave fractally: zooming into their common boundary reveals nested
+structure at every scale, and numerical studies find boundaries with the Wada property, where a
+single boundary point touches every basin at once. The practical consequence is sharper than
+"hard to predict": at a given energy the outcome of a real release is effectively random, for
+the finite precision of any laboratory launch falls amid boundary interleaving so fine that
+outcome assignment is statistical. In a Poincare slice the boundary's dimension sits strictly
+between one and two -- smooth enough to trace locally, fractal enough never to resolve.
+
+**Why two coordinates are enough.** The pitfall list above notes that chaos needs phase space
+with room to stretch and fold. A one-degree-of-freedom conservative system is integrable, and
+the driven pendulum of Section 11.3 cheats by borrowing the forcing clock as a second
+dimension. The double pendulum needs no such borrowing: two coordinates and their velocities
+span a four-dimensional phase space, and the single conserved energy confines the motion to a
+three-dimensional shell -- ample room for the horseshoe folding that produces a positive
+$\lambda_1$. This is why the double pendulum, not the simple pendulum pushed to large
+amplitude, is the minimal autonomous mechanical chaos specimen.
+
+**The conservative counterpart.** Without damping the corresponding structure is the Poincare
+section: at fixed energy the section shows regular islands -- quasiperiodic motion on invariant
+tori -- immersed in a chaotic sea. Initial conditions in the sea diverge exponentially;
+islands carry smooth quasiperiodic motion forever. The symplectic-structure chapter develops
+this KAM picture in full; the double pendulum is its most concrete two-degree-of-freedom
+example.
+
+**The honest connection to small oscillations.** Chapter 7 derives two normal modes for this
+very system. Those modes are the regular limit: at amplitudes where $\sin\theta \approx \theta$
+and $\cos(\theta_1 - \theta_2) \approx 1$ hold, the linearised system is integrable, its motion
+quasiperiodic on two fixed frequencies, all of its Lyapunov exponents zero. Chaos lives where
+that linearisation fails. Both statements are true of the same apparatus; they apply at
+different energies.
+
 ## Common Pitfalls (Additional)
 
 1. **Euler angles have gimbal lock:** When $\theta = 0$ (or $\pi$), the angles $\phi$ and $\psi$
@@ -4563,6 +5019,86 @@ Nonlinear dynamics reveals that deterministic systems can produce unpredictable 
 <div class="wn-spoiler-body">
 
 **1.** Define the Lyapunov exponent, and its meaning for prediction. The tempting shortcut is reading sensitive dependence as numerical error; the mistake is that the Lyapunov exponent is a property of the flow, so refining the integrator cannot remove the divergence. **2.** The exponential rate lambda at which nearby trajectories separate; positive lambda means any finite-precision prediction dies after the Lyapunov time.
+
+</div>
+</details>
+
+:::
+
+:::note[Quick check]
+
+1. (E) Locate the nonlinearity: which factor of the double pendulum's Lagrangian makes its
+   equations nonlinear, and what becomes of that factor at small amplitude?
+2. (M) Explain why the double pendulum goes chaotic with no driving and no damping, while the
+   Section 11.3 pendulum needed both to leave its periodic regime.
+3. (M) Interpret the off-diagonal kinetic term
+   $m\ell^2\dot\theta_1\dot\theta_2\cos(\theta_1 - \theta_2)$: what physical exchange does it
+   mediate, and what sets its rate?
+4. (M) Connect the Lyapunov time $1/\lambda_1$ to the prediction horizon of a real bench-top
+   demonstration, including what improved measurements actually buy.
+5. (H) Justify why basins of attraction require dissipation, and translate the conservative
+   system's counterpart into Poincare-section language.
+6. (H) Explain the fractal-boundary consequence: why is the outcome of a fixed-energy release
+   from a real apparatus effectively random even though the equations are deterministic?
+7. (M) Attempt the reconciliation: the small-oscillation chapter derives two normal modes for
+   this same system. Identify the limit in which both that statement and the chaos claim hold.
+8. (H) Predict the structural change when the energy scale is raised: what happens to the
+   islands and the sea of the Poincare section, and why?
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: write the horizon as a logarithm of the tolerance over the initial uncertainty, then ask
+how many extra digits of launch precision translate into extra seconds of prediction.
+
+Slot 5: an attractor is a set that draws volume in; ask what conservation of phase-space volume
+(this file's own pitfall list cites Liouville) does to any candidate for such a set.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The culprit is the coupling factor $\cos(\theta_1 - \theta_2)$ multiplying the product of
+the two angular velocities in the kinetic energy, together with the sine terms the potential
+contributes to the equations of motion. At small amplitude the cosine rounds to unity and the
+sines turn linear, so the system collapses to the two-mode linear oscillator. **2.** Nonlinearity
+alone suffices in a system with enough degrees of freedom: the double pendulum carries two
+coupled coordinates with energy conserved, and its phase-space flow stretches and folds anyway.
+The driven pendulum is a one-dimensional system, so it needs periodic forcing to supply the
+extra dimension and damping to contract the flow onto an attractor. **3.** It moves energy
+between the two bobs at a rate governed by the angle between the rods: when the rods cross, the
+coupling peaks and the lower bob can absorb nearly everything, later handing it back. That
+sloshing is the visible face of the exchange, and no formula tracks which bob holds the energy
+at a given moment. **4.** The horizon is $t_h \approx \lambda_1^{-1}\ln(\Delta_{\mathrm{tol}}/
+\Delta_0)$: shrinking the launch uncertainty by a factor of ten adds only
+$\ln 10/\lambda_1$ seconds. With $\lambda_1$ of order a few per second on metre-scale rods, each
+extra digit of release precision buys roughly a second -- logarithmic, never proportional,
+returns. **5.** A basin is the set of initial conditions flowing onto an attractor, and
+dissipation is what creates attractors in the first place; a conservative flow preserves
+phase-space volume, so it can compress trajectories onto a lower-dimensional attracting set.
+The conservative analogue is the fixed-energy Poincare section's split between regular islands
+(quasiperiodic tori) and the chaotic sea, with exponential divergence playing the role the
+attractor's contraction plays. **6.** Determinism fixes the outcome only to infinite precision.
+The basin boundary is fractal -- numerically even Wada, every boundary point touching all
+basins -- so any real launch, uncertain by however small an amount, straddles interleaved
+territories, and which basin captures it is decided at scales no laboratory controls. The
+physics is deterministic; the outcome assignment is statistical. **7.** Small amplitude is the
+shared regime: there the coupling cosine rounds to one and the sines linearise, the system is
+integrable, motion is quasiperiodic on the two normal-mode frequencies, and every Lyapunov
+exponent vanishes. At energetic swings the linearisation fails, $\lambda_1$ turns positive, and
+the same two-rod apparatus behaves chaotically -- the two descriptions differ by energy, not by
+contradiction. **8.** Raised energy enlarges the chaotic sea and erodes the islands: resonances
+between the two degrees of freedom overlap (the Chirikov mechanism the symplectic chapter
+quantifies), destroying tori one by one until a connected chaotic region spans the section. The
+last surviving islands sit around the most robust resonances before they too fragment.
+
+The block-specific trap is importing the driven pendulum's intuition wholesale: the double
+pendulum owns no attractor at zero damping, so its chaos lives in islands-and-sea geometry
+rather than in convergence onto a strange attractor.
 
 </div>
 </details>
@@ -50910,11 +51446,15 @@ worked, put to a use nobody should celebrate.
 With $E = \tfrac{1}{2}mv^2 - GMm/r$ and angular momentum $L$, the
 trajectory's shape follows from the sign of $E$:
 
+<div class="table-wrap">
+
 | Energy | Eccentricity | Shape | Fate |
 |---|---|---|---|
 | $E < 0$ | $0 \le e < 1$ | ellipse | bound, returns |
 | $E = 0$ | $e = 1$ | parabola | just escapes, arrives at rest at infinity |
 | $E > 0$ | $e > 1$ | hyperbola | escapes with speed to spare |
+
+</div>
 
 For the ellipse, $E = -GMm/(2a)$, so the semi-major axis measures the
 binding energy; a circular orbit at $r$ has $E = -GMm/(2r)$. Setting
@@ -54121,11 +54661,15 @@ Prize and whose $a$ and $b$ are every real-gas correction since.
 
 Each law holds one quantity fixed:
 
+<div class="table-wrap">
+
 | Fixed | Law | Statement |
 |---|---|---|
 | $T, n$ | Boyle (1662) | $P \propto 1/V$ |
 | $P, n$ | Charles (1787) | $V \propto T$ |
 | $V, n$ | Gay-Lussac (1802) | $P \propto T$ |
+
+</div>
 
 with $T$ in kelvin, the scale F1 built. Any two imply the third, and
 the full fusion is
@@ -58090,6 +58634,8 @@ per second.
 
 ## 2. The Spectrum: One Substance, Eighteen Decades of Scale
 
+<div class="table-wrap">
+
 | Band | Wavelength | Discovery | Typical source |
 |---|---|---|---|
 | Radio | $> 1\,\text{m}$ | Hertz 1887, Marconi 1901 | antennas |
@@ -58099,6 +58645,8 @@ per second.
 | Ultraviolet | $10$-$400\,\text{nm}$ | Ritter 1801 | the Sun |
 | X-ray | $0.01$-$10\,\text{nm}$ | Röntgen 1895 | fast electrons on metal |
 | Gamma | $< 0.01\,\text{nm}$ | Villard 1900 | nuclei |
+
+</div>
 
 Every band travels at $c$ in vacuum; what changes with wavelength is
 *how matter answers*. Microwaves rotate polar molecules (the oven);
@@ -60161,6 +60709,8 @@ arithmetic.
 
 ## The Fifteen Stages
 
+<div class="table-wrap">
+
 | Stage | Title | Chapters |
 |---|---|---|
 | A | Measurement and Modelling | 5 |
@@ -60178,6 +60728,8 @@ arithmetic.
 | M | Statistical Mechanics | 5 |
 | N | Condensed Matter | 4 |
 | O | The Research Frontier | 4 |
+
+</div>
 
 ## Where to Enter
 
@@ -63549,12 +64101,16 @@ the 1979 Nobel; the model's ledger has resisted every test since.
 
 ## 1. The Inventory, and Why It Is Complete
 
+<div class="table-wrap">
+
 | Family | Members | Charge | Notes |
 |---|---|---|---|
 | Quarks | up, down; charm, strange; top, bottom | $+2/3, -1/3\,e$ | confined in threes |
 | Leptons | electron, muon, tau; 3 neutrinos | $-1\,e$, $0$ | neutrinos nearly massless |
 | Force carriers | photon, $W^\pm$, $Z$, gluon | $0$ | the forces' messengers |
 | Higgs boson | one | $0$ | the field's ripple |
+
+</div>
 
 Three generations repeat the same pattern at increasing mass: the
 muon is a fat electron, the charm a fat strange, and nobody knows

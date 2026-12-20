@@ -19607,6 +19607,8 @@ for STEM subjects and university entry.
 
 **Quick facts (Higher Mathematics, course code C847 76):**
 
+<div class="table-wrap">
+
 | Fact | Detail |
 | --- | --- |
 | Course code | C847 76 (assessment: X847 76) |
@@ -19616,6 +19618,8 @@ for STEM subjects and university entry.
 | Paper 2 | 65 marks, 1 hour 30 minutes, calculator allowed |
 | Grading | A to D, based on total marks across both papers |
 | Awarding body | Qualifications Scotland (formerly SQA) |
+
+</div>
 
 Both papers contain short-answer and extended-response questions and sample the whole course:
 numerical, algebraic, geometric, trigonometric, calculus, and reasoning skills. Roughly two thirds

@@ -25928,6 +25928,8 @@ $a_1, \ldots, a_k$, and one 2-cell attached along $a_1^2 \cdots a_k^2$: the
 differential sends the 2-cell to $2(a_1 + \cdots + a_k)$, and Smith normal
 form extracts $H_1 \cong \mathbb{Z}^{k-1} \oplus \mathbb{Z}/2$.
 
+<div class="table-wrap">
+
 | Surface | $H_0$ | $H_1$ | $H_2$ | $\chi$ |
 |---------|-------|-------|-------|--------|
 | $S^2$ | $\mathbb{Z}$ | $0$ | $\mathbb{Z}$ | $2$ |
@@ -25935,6 +25937,8 @@ form extracts $H_1 \cong \mathbb{Z}^{k-1} \oplus \mathbb{Z}/2$.
 | $\mathbb{RP}^2 = N_1$ | $\mathbb{Z}$ | $\mathbb{Z}/2$ | $0$ | $1$ |
 | Klein bottle $= N_2$ | $\mathbb{Z}$ | $\mathbb{Z} \oplus \mathbb{Z}/2$ | $0$ | $0$ |
 | $N_k$, $k \geq 1$ | $\mathbb{Z}$ | $\mathbb{Z}^{k-1} \oplus \mathbb{Z}/2$ | $0$ | $2 - k$ |
+
+</div>
 
 Reading the table: $H_2 \cong \mathbb{Z}$ detects orientability; the free rank
 of $H_1$ reads the genus ($2g$ orientable, $k - 1$ nonorientable); the
@@ -27265,11 +27269,15 @@ $\blacksquare$
 size $1$: $w_1 - w_2 = 1$; of size $2$: $w_2 - w_3 = 2$; total $1
 \times 1 + 2 \times 2 = 5$ dimensions, check:
 
+<div class="table-wrap">
+
 | Block size | Count ($w_s - w_{s+1}$) | Contribution to $\dim V$ |
 |---|---|---|
 | $1$ | $3 - 2 = 1$ | $1$ |
 | $2$ | $2 - 0 = 2$ | $4$ |
 | $3$ or more | $0$ | $0$ |
+
+</div>
 
 :::note[Quick check]
 
@@ -27371,11 +27379,15 @@ $\blacksquare$
 **The landscape, once and for all.** The classification is now a
 table you can carry:
 
+<div class="table-wrap">
+
 | Field of scalars | Canonical shape | What drives it |
 |---|---|---|
 | $\mathbb{C}$ | Jordan blocks $J_s(\lambda)$ | FTA: every polynomial splits |
 | $\mathbb{R}$ | Jordan blocks for real eigenvalues, plus $2 \times 2$ rotation blocks for conjugate pairs $a \pm bi$ | the real analogue of splitting: pairs packaged as planar rotations |
 | any field | rational canonical form (companion blocks, Section 6) | invariant factors; no splitting assumed |
+
+</div>
 
 :::note[Quick check]
 
@@ -28897,10 +28909,14 @@ the graph so that no chapter can quietly assume one. Zermelo's axiom of
 choice enters at D5 and is what the basis theorem, the maximal ideal
 theorem, and Tychonoff's theorem actually consume.
 
+<div class="table-wrap">
+
 | Axiom | Statement |
 |---|---|
 | `classical-logic` | Every proposition is either true or false, and a proof may use the law of the excluded middle. |
 | `axiom-of-choice` | For every family of nonempty sets there is a function choosing one element from each set. |
+
+</div>
 
 The flagship debt is the fundamental theorem of algebra, declared at E3,
 consumed at F7 and F8, and paid at K3, roughly forty chapters later.
@@ -29538,12 +29554,16 @@ sentence that is exactly one of true (T) or false (F). For
 propositions $P, Q$, the connectives are the four rules you just
 built, named:
 
+<div class="table-wrap">
+
 | $P$ | $Q$ | $\neg P$ | $P \land Q$ | $P \lor Q$ | $P \to Q$ | $P \leftrightarrow Q$ |
 |-----|-----|----------|-------------|------------|-----------|------------------------|
 | T | T | F | T | T | T | T |
 | T | F | F | F | T | F | F |
 | F | T | T | F | T | T | F |
 | F | F | T | F | F | T | T |
+
+</div>
 
 $\neg$ not; $\land$ both; $\lor$ at least one; $\to$ if-then;
 $\leftrightarrow$ same truth value.
@@ -29626,12 +29646,16 @@ carries exactly the information of the first. This is the
 
 *Proof.* The table with two computed columns:
 
+<div class="table-wrap">
+
 | $P$ | $Q$ | $P \to Q$ | $\neg Q$ | $\neg P$ | $\neg Q \to \neg P$ |
 |-----|-----|-----------|----------|----------|----------------------|
 | T | T | T | F | F | T |
 | T | F | F | T | F | F |
 | F | T | T | F | T | T |
 | F | F | T | T | T | T |
+
+</div>
 
 The columns $P \to Q$ and $\neg Q \to \neg P$ agree in all four rows:
 the two sentences carry the same information in every possible world.
@@ -30217,10 +30241,14 @@ never $\exists y\ \forall x\ R(x, y)$.
 **The counterexample (representation).** Domain ${a, b}$; relation
 $L := {(a, a), (b, b)}$:
 
+<div class="table-wrap">
+
 | $L$ | $a$ | $b$ |
 |---|---|---|
 | $a$ | ✓ | |
 | $b$ | | ✓ |
+
+</div>
 
 $\forall x\ \exists y,\ L(x, y)$ holds ($y := x$);
 $\exists y\ \forall x,\ L(x, y)$ fails: $a$ is not loved by $b$ and
@@ -31733,6 +31761,8 @@ $\mathbb{Z}$'s distributivity, which Section 1 just built).
 **The move, side by side.** One construction, run twice; the table is
 the honest representation of the parallel:
 
+<div class="table-wrap">
+
 | | Integers (Section 1) | Rationals (Section 2) |
 |---|---|---|
 | Old objects | pairs $(a, b)$ of counting numbers | pairs $(p, q)$ of integers, $q \neq 0_{\mathbb{Z}}$ |
@@ -31740,6 +31770,8 @@ the honest representation of the parallel:
 | Recognition rule | $a + d = c + b$ | $p \times q' = p' \times q$ |
 | New law gained | additive inverses: subtraction total | multiplicative inverses: division total |
 | What is inherited | every law of $\mathbb{N}$ | every law of $\mathbb{Z}$ |
+
+</div>
 
 **Theorem (inverses exist).** Every nonzero rational has a
 multiplicative inverse: $[(p, q)]^{-1} := [(q, p)]$ for $p \neq
@@ -32099,6 +32131,8 @@ representative bookkeeping. Cancellation fails: in $\mathbb{Z}/6$, $2
 systems are exactly which rows hold; a table is the honest
 representation:
 
+<div class="table-wrap">
+
 | Law | $\mathbb{N}$ | $\mathbb{Z}$ | $\mathbb{Q}$ | $\mathbb{Z}/p$, prime | $\mathbb{Z}/6$ |
 |---|---|---|---|---|---|
 | addition: associative, commutative, identity | yes | yes | yes | yes | yes |
@@ -32107,6 +32141,8 @@ representation:
 | multiplicative inverses for every nonzero element | no | no | yes | yes | no |
 | cancellation for multiplication | yes | yes | yes | yes | no |
 | a compatible order | yes | yes | yes | no (it would wrap into a cycle) | no |
+
+</div>
 
 No single column is "the best": each system trades one law for another,
 and the algebra stages read systems exactly by this table.
@@ -32568,12 +32604,16 @@ that is the entire justification of the construction.
 **The tower so far.** One table holds the whole climb; each row is the
 construction move this course spent a stage proving:
 
+<div class="table-wrap">
+
 | System | Built from | Defining rule | New power |
 |---|---|---|---|
 | $\mathbb{N}$ (Stage B) | five declarations | the induction licence | counting, induction, well-ordering |
 | $\mathbb{Z}$ (Stage C) | pairs of counting numbers | $a + d = c + b$ | subtraction total |
 | $\mathbb{Q}$ (Stage C) | pairs of integers, denominator nonzero | $p \times q' = p' \times q$ | division total |
 | $\mathbb{R}$ (this stage) | cuts of rationals | downward closed, no greatest element | completeness |
+
+</div>
 
 Every embedding in the tower is faithful (the old arithmetic is
 unchanged inside the new system), and each stage's hard theorem is the
@@ -33089,11 +33129,15 @@ the axiom table keeps the purchase visible.
 
 **The circle of equivalents, one engine per implication:**
 
+<div class="table-wrap">
+
 | From | To | The proof's engine |
 |---|---|---|
 | choice | Zorn's lemma | choice-selected strict upper bounds, climbed by transfinite recursion |
 | Zorn's lemma | well-ordering | Zorn applied to the poset of well-ordered subsets of $X$ |
 | well-ordering | choice | pick each set's least member in a well-ordering of the union |
+
+</div>
 
 Adopting one adopts all three; the course adopts choice and flags every
 use.
@@ -38102,11 +38146,15 @@ others, each with its own symmetry group.
 **The three geometries, one table.** The parallel postulate is a
 curvature statement:
 
+<div class="table-wrap">
+
 | Geometry | Curvature | Through a point | Angle sum | Symmetry group |
 |---|---|---|---|---|
 | Euclidean | $K = 0$ | exactly one parallel | two right angles | the Euclidean motions |
 | Spherical | $K > 0$ | none (great circles meet) | more than two right angles | the rotations $SO(3)$ |
 | Hyperbolic | $K < 0$ | infinitely many | fewer than two right angles | the hyperbolic motions $PSL_2(\mathbb{R})$ |
+
+</div>
 
 **Theorem (consistency, stated).** The hyperbolic plane admits a
 model inside the Euclidean plane (the Poincaré disk) in which all
@@ -52020,9 +52068,9 @@ import { flashcards1, flashcards2, flashcards3, flashcards4 } from '@/data/flash
 
 - **Linear First-Order ODEs**: dy/dx + P(x)y = Q(x). Solution uses integrating factor μ(x) = exp(∫P(x)dx), giving y = (1/μ)∫μQ dx + C. This method works because the left side becomes d/dx(μy).
 
-- **Characteristic Equation**: for ay'' + by' + cy = 0, assume y = e^\{rx\} to get ar² + br + c = 0. Roots r₁, r₂ give solutions: distinct real roots → y = c₁e^\{r₁x\} + c₂e^\{r₂x\}; repeated root → y = (c₁ + c₂x)e^\{rx\}; complex roots → y = e^\{αx\}(c₁cos(βx) + c₂sin(βx)).
+- **Characteristic Equation**: for ay'' + by' + cy = 0, assume `y = e^{rx}` to get ar² + br + c = 0. Roots r₁, r₂ give solutions: distinct real roots → `y = c₁e^{r₁x} + c₂e^{r₂x}`; repeated root → y = `(c₁ + c₂x)e^{rx}`; complex roots → `y = e^{αx}(c₁cos(βx) + c₂sin(βx))`.
 
-- **Laplace Transform**: L\{f(t)\} = ∫₀^∞ e^\{-st\}f(t)dt converts ODEs to algebraic equations. Key properties: L\{f'\} = sF(s) - f(0), L\{f''\} = s²F(s) - sf(0) - f'(0). Partial fractions and inverse transforms recover the solution.
+- **Laplace Transform**: `L{f(t)} = ∫₀^∞ e^{-st}f(t)dt` converts ODEs to algebraic equations. Key properties: L\{f'\} = sF(s) - f(0), L\{f''\} = s²F(s) - sf(0) - f'(0). Partial fractions and inverse transforms recover the solution.
 
 - **Existence and Uniqueness**: the Picard-Lindelöf theorem guarantees a unique solution to y' = f(x,y) with y(x₀) = y₀ if f and ∂f/∂y are continuous near (x₀,y₀). This is the fundamental theorem ensuring ODEs are well-posed.
 
@@ -52036,7 +52084,7 @@ ODEs describe how quantities change in relation to their current state, they're 
 - **Characteristic equation sign errors**: When solving ay'' + by' + cy = 0, the characteristic equation ar² + br + c = 0 must match the ODE's coefficients exactly, sign errors produce wrong roots.
 - **Particular solution forgetting homogeneous**: The general solution is y = y_h + y_p (homogeneous + particular), omitting y_h gives an incomplete solution that doesn't satisfy arbitrary initial conditions.
 - **Forgetting constant solutions in separable equations**: When dividing by h(y), you may lose constant solutions where h(y) = 0. Always check for equilibrium solutions.
-- **Laplace transform domain errors**: The Laplace transform requires the function to be of exponential order. Functions that grow too fast (e.g., e^\{t²\}) do not have Laplace transforms.
+- **Laplace transform domain errors**: The Laplace transform requires the function to be of exponential order. Functions that grow too fast (e.g., `e^{t²}`) do not have Laplace transforms.
 
 ---
 
@@ -59842,9 +59890,9 @@ import { flashcards1, flashcards2, flashcards3, flashcards4 } from '@/data/flash
 
 - **Euclidean Algorithm**: repeatedly apply division with remainder: a = bq + r, then replace (a,b) with (b,r) until r = 0. The last non-zero remainder is gcd(a,b). Extended version finds integers x,y such that ax + by = gcd(a,b), enabling modular inverse computation.
 
-- **Fundamental Theorem of Arithmetic**: every integer n > 1 factors uniquely into primes: n = p₁^\{a₁\} × p₂^\{a₂\} × ... × pₖ^\{aₖ\} (up to ordering). This is the foundation of number theory, primes are the "atoms" of arithmetic.
+- **Fundamental Theorem of Arithmetic**: every integer n > 1 factors uniquely into primes: n = `p₁^{a₁} × p₂^{a₂} × ... × pₖ^{aₖ}` (up to ordering). This is the foundation of number theory, primes are the "atoms" of arithmetic.
 
-- **Euler's Theorem**: if gcd(a,n) = 1, then a^\{φ(n)\} ≡ 1 (mod n), where φ(n) is Euler's totient function counting integers ≤ n coprime to n. Fermat's Little Theorem is the special case n = p prime: a^\{p-1\} ≡ 1 (mod p).
+- **Euler's Theorem**: if gcd(a,n) = 1, then `a^{φ(n)} ≡ 1 (mod n)`, where φ(n) is Euler's totient function counting integers ≤ n coprime to n. Fermat's Little Theorem is the special case n = p prime: `a^{p-1} ≡ 1 (mod p)`.
 
 - **Quadratic Residues**: a is a quadratic residue mod p if there exists x with x² ≡ a (mod p). The Legendre symbol (a/p) = 1 if a is a residue, -1 if not, 0 if p|a. Quadratic Reciprocity relates (p/q) to (q/p) for odd primes p,q.
 
