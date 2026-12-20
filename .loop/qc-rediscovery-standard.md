@@ -2755,3 +2755,26 @@ Notable: Bertrand's theorem PROVED in 9_problem-set P18 exceeds Taylor's
 statement; ch 12 chaos coverage stronger than assumed (Poincare sections,
 Feigenbaum, Lyapunov); 9.17's e^x cos y example doubles as Rudin ex 9.17.
 Queue: Griffiths E&M -> Schroeder Thermal -> Griffiths QM audits.
+
+## ASTRO7: AUDIT ZERO + FINAL DEPENDENCY STATE (2026-12-20)
+
+The dependency surface is now deliberate and complete (31 overrides):
+astro ^7.2.10 (resolves 7.5.2) + 21 original security floors + 10 added
+this session (cross-spawn 7.1.0, css-what 8.1.0, semver 7.8.6,
+markdown-it 14.3.1, ws 8.23.0, terser 5.51.3, smol-toml 1.9.1,
+seroval 1.9.4, vitest/coverage-v8 4.1.12 exact, @astrojs/solid-js
+8.0.1 -- the XSS floor). bun audit: ZERO vulnerabilities (was 134 on
+main's astro 6 tree). Biome exact 2.5.15, TypeScript ~6.0.0 (astro
+check rejects TS 7), sharp + motion direct.
+
+PR #25 state: docs gate + Content Guard green; CI layers resolved
+through the coverage ratchet; the last known-red was the content-
+spelling layer (fixed: dictionary 8,075 words + cspell ignore for the
+generated merged-index.js). The final run for f37708f20 was still
+queued on GitHub's side at session end -- verdict next session.
+
+KNOWN-REMAINING for the astro7 verdict: the build/lighthouse layers
+across 43 sites (the 04:42-era run failed build -- pre-solid-js-floor
+state; the current state is untested by CI due to GitHub run-queueing
+after rapid force-pushes). First agenda item next session: the CI
+verdict for f37708f20.
