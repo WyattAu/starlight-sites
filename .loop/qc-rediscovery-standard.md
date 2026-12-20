@@ -2778,3 +2778,22 @@ across 43 sites (the 04:42-era run failed build -- pre-solid-js-floor
 state; the current state is untested by CI due to GitHub run-queueing
 after rapid force-pushes). First agenda item next session: the CI
 verdict for f37708f20.
+
+## ASTRO7 MERGED (2026-12-20, PR #26)
+
+astro 7.5.2 on main via PR #26 (merge commit dc0ec7d09) after the full
+CI matrix went green: lint (audit zero, biome 2.5.15, cspell both
+layers 0, wrap-tables 0, markdownlint 0, llms fresh), test (coverage
+ratchet green with CountUp excluded + smoke tests), build (43 sites on
+astro 7.5.2 + @astrojs/solid-js 7.1.6), previews green.
+
+Final dependency state: 31 overrides, bun audit ZERO (from 134),
+biome exact 2.5.15, TypeScript ~6.0.0, vitest/coverage-v8 exact
+4.1.12, sharp + motion direct. The @astrojs/solid-js floor is 7.1.6
+(8.0.1 targets astro 8 and injects an unresolvable @solidjs/web
+optimizeDeps include under vite 8 -- the last preview blocker).
+
+Deploy/rollout (43 sites on astro 7) fires on the merge push; verdict
+lands via the deploy pipeline. Fleet enforcement now live on main
+pushes (ci.yml push trigger -- first push-triggered runs executed
+2026-12-20).
