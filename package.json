@@ -129,6 +129,7 @@
     "smol-toml": "^1.9.1",
     "seroval": "^1.9.4",
     "vitest": "4.1.12",
-    "@vitest/coverage-v8": "4.1.12"
+    "@vitest/coverage-v8": "4.1.12",
+    "@astrojs/solid-js": "^8.0.1"
   }
 }
