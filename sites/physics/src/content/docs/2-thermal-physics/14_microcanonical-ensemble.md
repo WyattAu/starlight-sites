@@ -197,6 +197,169 @@ At high $T$ ($n \gg N$): $E \approx Nk_B T$ (equipartition, each oscillator has 
 
 </details>
 
+### Additional Worked Example: The Einstein Solid
+
+The paramagnet above counts binary choices, one spin at a time. The **Einstein solid**, Albert
+Einstein's 1907 model of a crystal, counts energy quanta instead, and it is the canonical on-ramp
+to temperature: two of these solids sharing energy across a wall generate the entropy definition
+of $T$, the meaning of thermal equilibrium, and the Boltzmann distribution, all with integer
+arithmetic small enough to check by hand.
+
+**The model.** A solid of $N$ independent harmonic oscillators, all of frequency $\omega$, holds
+energy only in discrete packets. A **macrostate** is the pair $(q, N)$: $q$ quanta of energy
+$\epsilon = \hbar\omega$ dealt out among the oscillators, so the total energy is $U = q\epsilon$.
+A **microstate** is one distinct dealing of the quanta. The microcanonical postulate weights every
+microstate equally, so the physics lives entirely in the count.
+
+**Multiplicity by stars and bars.** Draw the $q$ quanta as stars and mark the $N - 1$ boundaries
+between oscillators as bars. For $N = 3$, $q = 6$, the string `**|****|` reads: two quanta in
+oscillator 1, four in oscillator 2, none in oscillator 3. Every microstate is exactly one
+arrangement of $q$ stars and $N - 1$ bars in a row, so counting microstates means choosing which
+of the $q + N - 1$ slots carry bars:
+
+$$
+\Omega(q, N) = \binom{q + N - 1}{q} = \frac{(q + N - 1)!}{q!\,(N - 1)!}
+$$
+
+For $N = 2$, $q = 2$ the formula gives $\binom{3}{2} = 3$, and all three microstates fit on one
+line: `**|`, `*|*`, `|**`. The worked example above counts the same combinatorics through the
+continuous density of states; keeping everything discrete is what lets the temperature slope be
+taken literally at finite size.
+
+**Entropy.** Boltzmann's entropy follows at once,
+
+$$
+S(q, N) = k_B \ln \Omega(q, N)
+$$
+
+and the third law comes free: at $q = 0$ there is exactly one microstate, every oscillator in its
+ground state, so $\Omega = 1$ and $S = 0$.
+
+**Two solids and the meaning of temperature.** Now let two Einstein solids, $N_A$ and $N_B$
+oscillators, share $q_\text{tot}$ quanta through a wall that passes energy but not oscillators.
+For a split $q_A$, $q_B = q_\text{tot} - q_A$, the total multiplicity is a product:
+
+$$
+\Omega_\text{tot}(q_A) = \binom{q_A + N_A - 1}{q_A}\binom{q_B + N_B - 1}{q_B}
+$$
+
+Taking logs turns the product into a sum, $S_\text{tot} = S_A + S_B$, so the equilibrium split
+maximises total entropy, which happens where the two solids' entropy gains per quantum are equal.
+That matching condition is exactly the thermal definition
+
+$$
+\frac{1}{T} = \frac{\partial S}{\partial U}
+$$
+
+so temperature is the entropy slope: quanta drain from the solid with the shallower slope into the
+solid with the steeper one until the slopes agree. Equilibrium is not a force balance but a
+counting statement, and the winning split carries overwhelmingly more microstates than any rival.
+Near the peak the multiplicity is approximately Gaussian in the deviation from the maximum, with a
+relative width that scales as $1/\sqrt{N}$: for $N \sim 10^{23}$ the peak is so sharp that
+fluctuations are invisible macroscopically, which is why the second law has no exceptions at
+kitchen scales.
+
+**The Einstein solid's temperature.** With Stirling's approximation,
+$S \approx k_B[(q + N)\ln(q + N) - q \ln q - N \ln N]$; differentiating at fixed $N$,
+
+$$
+\frac{1}{T} = \frac{k_B}{\epsilon} \ln\!\left(\frac{q + N}{q}\right) = \frac{k_B}{\epsilon} \ln\!\left(1 + \frac{N}{q}\right)
+$$
+
+Both limits carry the physics. Hot, $q \gg N$: expanding the logarithm gives
+$U = q\epsilon \approx Nk_B T$, so each oscillator carries $k_B T$ on average, its kinetic and
+potential halves, and classical equipartition is recovered; a three-dimensional crystal has three
+oscillators per atom, so the molar heat capacity tends to the Dulong-Petit value $3R$. Cold,
+$q \ll N$: the logarithm is large, $T$ is exponentially small, and the heat capacity collapses
+because exciting any oscillator costs a whole quantum. That freeze-out was Einstein's 1907 point:
+classical equipartition cannot explain why crystalline heat capacities sink far below Dulong-Petit
+at low temperature, while the quantized model can. The Debye model in this track extends the same
+counting to collective lattice waves. As a spot check, $q = N$ gives
+$T = \epsilon/(k_B \ln 2) \approx 1.44\,\epsilon/k_B$: a solid holding one quantum per oscillator
+on average sits near $1.44$ times its quantum temperature.
+
+**From two solids to the Boltzmann distribution.** The probability that solid $A$ holds $q_A$
+quanta is proportional to $\Omega_A(q_A)\,\Omega_B(q_\text{tot} - q_A)$: every combined microstate
+is equally weighted, so each split is weighted by how many combined microstates realise it. When
+$B$ is much larger than $A$, $\ln \Omega_B$ is nearly linear across the narrow range of $q_A$ that
+carries the weight, and its first-order expansion contributes a pure exponential:
+
+$$
+P(q_A) \propto \Omega_A(q_A)\, e^{-\beta U_A}, \qquad \beta = \frac{1}{k_B T}
+$$
+
+with $\beta$ coming from the slope of the large solid's entropy. The Boltzmann distribution is
+therefore not an extra postulate: it is the shadow a big reservoir's multiplicity casts onto a
+small system, and the Einstein solid is the smallest stage on which that argument is fully honest.
+
+:::note[Quick check]
+
+1. (E) Count the microstates of an Einstein solid with $N = 3$ oscillators and $q = 4$ quanta, and sketch two distinct star-and-bar strings that belong to the count.
+2. (E) For the smallest interesting solid, $N = 2$ and $q = 2$, list every microstate and compute the entropy in units of $k_B$.
+3. (M) Derive $\Omega(q, N) = \binom{q + N - 1}{q}$ from the stars-and-bars picture, and explain why the bars, not the stars, carry the choice being counted.
+4. (M) Two identical Einstein solids share $q_\text{tot} = 100$ quanta. Argue from the product of multiplicities that the equal split carries the most combined microstates, and say what physical state the peak of that product is.
+5. (M) Starting from the Stirling form of the entropy, show that $1/T = (k_B/\epsilon)\ln(1 + N/q)$, then compute $T$ for a solid with $q = N$ and $\epsilon/k_B = 1200\,\text{K}$.
+6. (H) Take the hot limit $q \gg N$ of the temperature formula, recover the per-oscillator energy, and explain how Dulong-Petit emerges for a real three-dimensional crystal.
+7. (H) Explain why the Einstein heat capacity collapses at low temperature while classical equipartition predicts no such drop, and name the historical role this played.
+8. (H) Trap: "every microstate is equally probable, so every split of the energy between the two solids must be equally probable too." Dissect the reasoning, and state what actually weights the splits.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: the log of a product is a sum; ask where that sum is stationary for
+identical solids.
+
+Slot 8: uniform weighting applies to combined microstates; a split is not a
+microstate but a bundle of them.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\binom{q+N-1}{q} = \binom{6}{4} = 15$. Two sample strings: `**|*|*` deals two quanta to
+oscillator 1, while `*|**|*` gives the middle oscillator the pair; any two distinct strings
+confirm the count is a real one.
+
+**2.** Three arrangements exist: both quanta on oscillator 1, one each, both on oscillator 2. So
+$\Omega = \binom{3}{2} = 3$ and $S = k_B \ln 3 \approx 1.10\,k_B$, small enough to verify without
+any formula.
+
+**3.** A microstate is fixed completely by where the $N - 1$ bars sit among the $q + N - 1$ slots;
+the stars then fill the gaps mechanically. Hence the count chooses bar positions,
+$\binom{q+N-1}{N-1}$, which equals $\binom{q+N-1}{q}$ by the binomial symmetry.
+
+**4.** With identical solids the product is symmetric about $q_A = 50$, and the log of the
+multiplicity is concave in $q$, so the product peaks at the equal split. The peak is the thermal
+equilibrium state, and splits away from it carry exponentially fewer combined microstates.
+
+**5.** Differentiating the Stirling entropy at fixed $N$ gives
+$\partial S/\partial q = k_B \ln\!\big((q+N)/q\big)$; with $U = q\epsilon$ and $q = N$ the slope
+is $k_B \ln 2/\epsilon$, so $T = \epsilon/(k_B \ln 2) \approx 1200/0.693 \approx 1730\,\text{K}$.
+
+**6.** Expanding $\ln(1 + N/q) \approx N/q$ turns the slope into $k_B N/(q\epsilon)$, so
+$U = q\epsilon \approx Nk_B T$: one $k_B T$ per oscillator, kinetic plus potential halves
+summed. A 3D crystal runs three oscillators per atom, so $C = 3Nk_B$ and per mole $3R$, the
+Dulong-Petit value.
+
+**7.** As $T$ falls, $q$ drops exponentially, so nearly every oscillator sits in its ground state
+and the first excitation costs a full $\epsilon$; then $U$ barely responds to $T$ and $C \to 0$.
+Classical equipartition, blind to quantization, demands $3R$ at every temperature, so Einstein's
+1907 curve was among the first quantitative evidence that energy in matter is quantized.
+
+**8.** The weighting is the product $\Omega_A \Omega_B$, not microstate fairness: equal weighting
+applies to combined microstates, and splits near slope equality realise vastly more of them. The
+trap is stepping from per-microstate uniformity to per-macrostate uniformity; the error is
+forgetting that macrostates own wildly unequal numbers of microstates.
+
+</div>
+</details>
+
+:::
+
 ### 14.7 Worked Example: Ideal Gas in Two Dimensions
 
 **Problem.** Find the microcanonical entropy of an ideal gas confined to a two-dimensional area $A$ with $N$ particles and total energy $E$.

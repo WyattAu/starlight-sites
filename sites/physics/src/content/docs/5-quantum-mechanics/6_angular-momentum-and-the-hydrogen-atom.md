@@ -475,6 +475,181 @@ The $z$-component of angular momentum satisfies $|L_z| \leq \hbar l < \hbar\sqrt
 **Mistake 3: Forgetting that $l$ is restricted to integers for orbital angular momentum**
 For orbital angular momentum (defined as $\hat{\mathbf{L}} = \hat{\mathbf{r}} \times \hat{\mathbf{p}}$), $l$ must be a non-negative integer because the wave function must be single-valued under a full rotation. Half-integer $l$ values are allowed for spin angular momentum but not for orbital angular momentum. Never assign $l = 1/2$ to an orbital state.
 
+### 6.8 Symmetries, Translations, and the Conservation Chain
+
+Parity (§5.3.1) and the ladder operators (§6.2) have appeared so far as
+computational devices: parity sorts eigenstates into even and odd, and the
+ladders climb the $m$ spectrum. Both are instances of one idea. A symmetry of
+a system is a transformation that leaves the Hamiltonian invariant, and every
+such transformation carries a conservation law with it. This section
+assembles the chain once, in its simplest setting, then rereads parity,
+angular momentum, and the ladder structure as applications of the same
+argument.
+
+**The translation operator.** Let $\hat{T}(a)$ shift every state by $a$
+along the $x$ axis: $\hat{T}(a)|x\rangle = |x + a\rangle$. Shifting by $a$
+and then by $b$ is shifting by $a + b$, so the operators obey the group law
+
+$$
+\hat{T}(a)\,\hat{T}(b) = \hat{T}(a + b), \qquad \hat{T}(0) = \hat{I},
+$$
+
+and since translating twice covers the same physics twice,
+$\hat{T}(a)$ is unitary. A unitary family satisfying that law must be the
+exponential of a Hermitian generator. For infinitesimal displacement,
+
+$$
+\hat{T}(\delta a) = \hat{I} - \frac{i\,\delta a}{\hbar}\,\hat{P},
+\qquad \hat{T}(a) = e^{-ia\hat{P}/\hbar},
+$$
+
+which *defines* $\hat{P}$. The generator is the momentum operator: this, not
+$\hat{p} = -i\hbar\,\partial/\partial x$, is the statement of what momentum
+*is*. It is the thing whose exponential moves the system, exactly as
+$\hat{L}_z$ is the thing whose exponential $e^{-i\phi\hat{L}_z/\hbar}$
+rotates about $z$.
+
+**The canonical commutator read off the group law.** Translate a state and
+ask where the particle then is:
+
+$$
+\hat{T}^{\dagger}(a)\,\hat{x}\,\hat{T}(a) = \hat{x} + a .
+$$
+
+Expanding both exponentials to first order in $a$, the left side is
+$\hat{x} + (ia/\hbar)[\hat{P}, \hat{x}]$, so
+$[\hat{P}, \hat{x}] = -i\hbar$, that is $[\hat{x}, \hat{P}] = i\hbar$. No
+differential representation was used anywhere: the most famous commutation
+relation in quantum mechanics is a fact about the geometry of translations.
+The companion statement,
+$\hat{T}(a)\,\hat{P}\,\hat{T}^{\dagger}(a) = \hat{P}$, says momentum is
+invariant under the shifts it generates, and it is why a momentum eigenstate
+comes out of a translation with only a phase:
+$\hat{T}(a)|p\rangle = e^{-iap/\hbar}|p\rangle$.
+
+**The master argument.** For any operator $\hat{A}$ with no explicit time
+dependence, the Schrödinger equation gives
+
+$$
+\frac{d}{dt}\langle A\rangle = \frac{i}{\hbar}\,\langle[\hat{H}, \hat{A}]\rangle .
+$$
+
+So $\langle A\rangle$ is constant if and only if
+$[\hat{A}, \hat{H}] = 0$. Now suppose translation is a symmetry: the
+Hamiltonian is unchanged by every displacement,
+$\hat{T}(a)\hat{H}\hat{T}^{\dagger}(a) = \hat{H}$. Differentiating that
+identity at $a = 0$ pulls down the generator,
+
+$$
+\frac{d}{da}\bigg|_{a=0}
+\hat{T}(a)\hat{H}\hat{T}^{\dagger}(a)
+= -\frac{i}{\hbar}\,[\hat{P}, \hat{H}] = 0,
+$$
+
+and the conservation theorem fires: momentum is conserved. The chain has
+exactly two links, symmetry gives commutation and commutation gives
+conservation, and every conservation law in this course is that chain run
+once.
+
+**The same chain, three more times.**
+
+- **Parity.** With $V(-x) = V(x)$ the Hamiltonian is invariant under the
+  parity operator $\hat{\Pi}$, so $[\hat{\Pi}, \hat{H}] = 0$ and the parity
+  eigenvalue $\pm 1$ is conserved. Parity is a *discrete* symmetry
+  ($\hat{\Pi}^2 = \hat{I}$): there is no infinitesimal version and hence no
+  generator, but the pattern is identical, so the parity eigenvalue is a good
+  quantum number. This is also where the dipole selection rule
+  $\Delta l = \pm 1$ (§6.5.4) comes from: $\hat{\mathbf{r}}$ is parity-odd,
+  so its matrix element can be nonzero only between states of opposite
+  parity.
+
+- **Rotations.** $\hat{R}_z(\phi) = e^{-i\phi\hat{L}_z/\hbar}$ rotates about
+  $z$, with $\hat{L}_z$ the generator. A central potential is rotationally
+  invariant, so $[\hat{L}_z, \hat{H}] = 0$ and $m$ is conserved: that is the
+  precise sense in which $m$ is a good quantum number here. The same argument
+  applied about any axis gives $[\hat{H}, \hat{\mathbf{L}}] = 0$, and
+  therefore $[\hat{H}, \hat{L}_{\pm}] = 0$: the ladder operators are
+  themselves conserved symmetry operators. They do not commute with
+  $\hat{L}_z$, so instead of preserving $m$ they carry a state to its
+  degenerate partner, which is why the states of a multiplet are degenerate
+  and why §6.2's normalisation coefficients came out clean.
+
+- **Time translations.** If $\hat{H}$ has no explicit time dependence then
+  $[\hat{H}, \hat{H}] = 0$, trivially, and energy is conserved. The statement
+  looks empty but is not: a Hamiltonian driven from outside (§12.4 and §12.5)
+  has no conserved energy, and the failure is measurable.
+
+This is the quantum half of Noether's theorem. The classical track proves
+that every continuous symmetry of the action yields a conserved quantity
+([Noether's
+theorem](/1-classical-mechanics/5_noether-s-theorem-and-conservation-laws/));
+here the conserved quantity is revealed as the *generator* of the symmetry.
+Translations carry momentum, rotations carry angular momentum, time
+translations carry energy, and Galilean boosts carry the uniform motion of
+the centre of mass.
+
+**Ehrenfest's theorem as the classical limit.** The master equation applied
+to $\hat{x}$ and $\hat{P}$ gives
+
+$$
+\frac{d}{dt}\langle x\rangle = \frac{\langle p\rangle}{m},
+\qquad
+\frac{d}{dt}\langle p\rangle = -\langle V'(x)\rangle ,
+$$
+
+and for a free particle the second line says $\langle p\rangle$ never
+changes. Newton's first law is the classical shadow of translation symmetry,
+arrived at by the same commutator chain rather than by a new postulate. The
+shadow is faithful while the wave packet stays narrow and $V$ is nearly
+linear across it; a spread packet in a curved potential has
+$\langle V'\rangle \neq V'(\langle x\rangle)$ and the correspondence degrades
+gracefully rather than breaking.
+
+**Why this belongs on this page.** Sections 6.1 to 6.3 extracted an entire
+physical spectrum from three commutation relations, with no differential
+equation solved. That method is this section's chain turned around: instead
+of guessing a symmetry and reading off its conservation law, we assumed the
+rotation algebra and read off its representations. Spin (ch 7) needs no
+geometry at all because the algebra alone fixes the eigenvalues, and the
+Coulomb degeneracy of §6.5.2 is the signature of one further, "accidental",
+symmetry whose generator is the Runge-Lenz vector (interleaving problem 4
+below).
+
+:::note[Quick check]
+
+1. (E) Express the translation operator as an exponential, and state the group law it satisfies.
+2. (E) Show that a momentum eigenstate emerges from a translation unchanged apart from a phase, and identify the phase.
+3. (M) Derive the canonical commutator of position and momentum from the group law alone, using no differential representation.
+4. (M) Run the two-link chain that turns translation invariance of the Hamiltonian into momentum conservation.
+5. (M) Explain why parity conservation needs no generator while momentum conservation comes with one.
+6. (M) Show that the ladder operators of §6.2 are conserved operators for a central potential, and explain what they then do instead of preserving $m$.
+7. (H) Prove $d\langle A\rangle/dt = (i/\hbar)\langle[\hat{H}, \hat{A}]\rangle$ for $\hat{A}$ with no explicit time dependence, and state exactly when the right side vanishes.
+8. (H) Exhibit the classical limit of the chain for a free particle through Ehrenfest's theorem, and name the regime where the shadow fails.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Every answer runs through one of two moves: expand the exponential to first
+order, or differentiate an invariance statement at zero displacement. The
+trap vocabulary names the step that tempts and fails.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\hat{T}(a) = e^{-ia\hat{P}/\hbar}$ with $\hat{P}$ Hermitian; composing two shifts multiplies the operators, $\hat{T}(a)\hat{T}(b) = \hat{T}(a+b)$, with $\hat{T}(0) = \hat{I}$. **2.** $\hat{T}(a)|p\rangle = e^{-iap/\hbar}|p\rangle$: the phase is the eigenvalue of the generator itself, so plane waves translate by a pure phase factor. **3.** Compare $\hat{T}^{\dagger}(a)\hat{x}\hat{T}(a) = \hat{x} + a$ with its first-order expansion; the correction is $(ia/\hbar)[\hat{P}, \hat{x}]$, forcing $[\hat{x}, \hat{P}] = i\hbar$ with no coordinates involved. **4.** Link one: invariance under every displacement forces the derivative at $a = 0$ to vanish, giving $[\hat{P}, \hat{H}] = 0$. Link two: a vanishing commutator freezes $\langle P\rangle$ through the master equation. **5.** Parity squares to the identity, a discrete group with no infinitesimal element, so there is nothing to exponentiate; the conserved item is the $\pm 1$ eigenvalue, not a generator's charge. **6.** A central $\hat{H}$ commutes with every rotation generator, hence with $\hat{L}_{\pm}$; but $[\hat{L}_z, \hat{L}_{\pm}] = \pm\hbar\hat{L}_{\pm}$, so they ferry states between degenerate $m$ partners rather than pinning $m$. **7.** Differentiate $\langle A\rangle = \langle\psi|\hat{A}|\psi\rangle$, insert $|\dot{\psi}\rangle = -i\hat{H}|\psi\rangle/\hbar$ and its conjugate, and pair the two $\hat{H}$ insertions into one commutator. It vanishes when $\hat{A}$ commutes with $\hat{H}$ and carries no explicit clock. **8.** Ehrenfest gives $d\langle p\rangle/dt = -\langle V'\rangle$, zero for a flat potential: uniform centre-of-mass motion mirrors translation symmetry. The shadow fails for spread packets in curved potentials, where $\langle V'\rangle \neq V'(\langle x\rangle)$.
+
+The trap is confusing conservation of an operator with a state being its eigenstate: the chain runs entirely through commutation with $\hat{H}$, and an eigenstate of a non-commuting $\hat{A}$ is not conserved in any sense.
+
+</div>
+</details>
+
+:::
+
 ## Related in this track
 
 - [Approximation Methods](/5-quantum-mechanics/8_approximation-methods/)

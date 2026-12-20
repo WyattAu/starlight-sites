@@ -754,6 +754,328 @@ $$
 
 $\blacksquare$
 
+### 5.4 Electrochemistry: Free Energy as Electrical Work
+
+Free energy earns its name in an electrochemical cell, which converts the Gibbs free energy change
+of a chemical reaction directly into electrical work and therefore lets a voltmeter read
+$\Delta G$ per unit charge.
+
+**The maximum-work statement.** At constant $T$ and $P$, the change in $G$ between initial and
+final states is the maximum non-expansion work the process can deliver (Section 2). For a
+reaction run reversibly in a cell,
+
+$$
+\Delta G = w_\text{elec, max}
+$$
+
+A galvanic cell runs a spontaneous reaction, $\Delta G < 0$, and delivers work to the circuit; an
+electrolytic cell drives a non-spontaneous one, $\Delta G > 0$, and must be supplied with at
+least that much work. Electrolysis and battery discharge are the same bookkeeping read in
+opposite directions.
+
+**From free energy to voltage.** If the cell reaction transfers $n$ moles of electrons, the
+charge pushed through the circuit is $nF$ per mole of reaction, with
+$F = N_A e \approx 96485\,\text{C/mol}$ the Faraday constant. Work delivered at potential
+difference $E$ is charge times potential, so
+
+$$
+\Delta G = -nFE
+$$
+
+with the sign chosen so that a spontaneous reaction gives a positive cell potential. For the
+hydrogen-oxygen fuel cell, $\text{H}_2 + \tfrac{1}{2}\text{O}_2 \to \text{H}_2\text{O}$ with
+$\Delta G^\circ = -237\,\text{kJ/mol}$ at $298\,\text{K}$ and $n = 2$:
+
+$$
+E^\circ = \frac{-\Delta G^\circ}{nF} = \frac{237000}{2 \times 96485} \approx 1.23\,\text{V}
+$$
+
+That single number is the thermodynamic benchmark against which every fuel cell and every
+water-splitting electrolyser is judged.
+
+**Standard potentials.** Electrode potentials are tabulated against the standard hydrogen
+electrode, and the cell potential of a pair is the difference of the tabulated half-reaction
+values. The Daniell cell pairs copper, $E^\circ = +0.34\,\text{V}$, with zinc,
+$E^\circ = -0.76\,\text{V}$, giving $E^\circ_\text{cell} = 1.10\,\text{V}$ and, with $n = 2$,
+$\Delta G^\circ = -nFE^\circ \approx -212\,\text{kJ/mol}$. Note the bookkeeping rule this
+exposes: potentials do not add across a series of steps, free energies do, so half-reaction
+potentials are differences of the $\Delta G$ column divided by $-nF$.
+
+**The Nernst equation.** Away from standard conditions the reaction free energy picks up the
+composition term, $\Delta G = \Delta G^\circ + RT \ln Q$ with $Q$ the reaction quotient.
+Dividing by $-nF$:
+
+$$
+E = E^\circ - \frac{RT}{nF} \ln Q = E^\circ - \frac{0.0592\,\text{V}}{n} \log_{10} Q \quad (298\,\text{K})
+$$
+
+Each decade in $Q$ shifts the potential by $59.2/n$ millivolts. In a concentration cell, where
+both electrodes host the same half-reaction so $E^\circ = 0$, this term is the entire voltage:
+copper dipped in $0.001\,\text{M}$ and $0.1\,\text{M}$ $\text{Cu}^{2+}$ develops
+$E = (RT/2F)\ln(100) \approx 59\,\text{mV}$. The same logarithm underwrites pH measurement: the
+hydrogen electrode's potential sits $59.2\,\text{mV}$ per pH unit below its standard value at
+room temperature, so a potential difference reads out an activity.
+
+**Why voltage is a thermodynamic quantity.** The open-circuit potential is fixed by $\Delta G$ of
+the cell reaction, and $\Delta G$ is fixed by the chemical potentials of the active materials.
+It does not depend on electrode area, cell geometry, or discharge rate: a small watch cell and a
+large vehicle cell of one chemistry have the same voltage and differ only in how much charge they
+can deliver, because capacity counts material (extensive) while voltage is free energy per charge
+(intensive). Under load the terminal voltage drops below the reversible value: activation
+overpotential at the electrodes, ohmic loss in the electrolyte, and concentration polarisation
+each consume part of $nFE$ as heat. That consumption is entropy production, the subject of
+irreversible thermodynamics; at zero current the losses vanish and the voltmeter reads pure
+thermodynamics.
+
+**Efficiency without Carnot.** A fuel cell is not a heat engine: it extracts work from a chemical
+free energy difference directly, with no stage that first converts heat to work between two
+reservoirs. Its efficiency ceiling is therefore not the Carnot factor but the free energy's share
+of the reaction enthalpy,
+
+$$
+\eta_\text{max} = \frac{\Delta G}{\Delta H}
+$$
+
+For the hydrogen-oxygen reaction at $298\,\text{K}$, $\Delta H^\circ = -286\,\text{kJ/mol}$, so
+$\eta_\text{max} = 237/286 \approx 83\%$. Because the reaction removes gas molecules,
+$\Delta S < 0$, and the ceiling falls as $T$ rises, opposite to a Carnot engine's behaviour.
+Practical cells land well below the ceiling for the same overpotential reasons that depress the
+operating voltage. Electrolysis reads the equations from the supply side: splitting water
+requires at least $1.23\,\text{V}$ as a matter of thermodynamic necessity, and commercial
+electrolysers run near $1.8$ to $2.0\,\text{V}$, the excess being overpotential heat. Battery
+energy density is the same statement at the materials level: store more energy per kilogram by
+choosing reactants whose $\Delta G$ per kilogram is larger, which is why light, strongly reducing
+and oxidising partners dominate modern cells.
+
+**The deep point.** An electrode potential is a chemical potential difference for electrons
+expressed per unit charge: electrochemistry measures $\mu$ directly, in volts. Gibbs free energy
+tables, standard potentials, and battery datasheets are one object in three unit systems.
+
+:::note[Quick check]
+
+1. (E) Compute $E^\circ$ for the hydrogen-oxygen fuel cell reaction from $\Delta G^\circ = -237\,\text{kJ/mol}$ with $n = 2$, and check the result against the $1.23\,\text{V}$ benchmark quoted for water splitting.
+2. (E) A Daniell cell runs zinc against copper with $E^\circ_\text{cell} = 1.10\,\text{V}$ and $n = 2$. Compute $\Delta G^\circ$ per mole of reaction and give its sign.
+3. (M) Derive the Nernst equation, $E = E^\circ - (RT/nF) \ln Q$, from the composition dependence of the reaction free energy.
+4. (M) A copper concentration cell separates $0.001\,\text{M}$ from $0.1\,\text{M}$ $\text{Cu}^{2+}$ with $n = 2$ at $298\,\text{K}$. Compute its voltage, and explain why $E^\circ$ vanishes for such a cell.
+5. (M) Show why a fuel cell's efficiency ceiling is $\Delta G/\Delta H$ rather than the Carnot factor, and evaluate the ceiling for the hydrogen-oxygen reaction at $298\,\text{K}$.
+6. (H) Trap: "the voltage of a battery measures how much energy is stored in it." Dissect the claim, distinguishing what voltage does and does not tell you, and name the quantity that sets stored energy.
+7. (H) Explain why a battery's open-circuit voltage is a materials property while its voltage under load is not, and connect the difference to entropy production.
+8. (M) The hydrogen electrode shifts $59.2\,\text{mV}$ per pH unit at room temperature. Show how this underwrites pH measurement, and compute the potential change between pH 3 and pH 9.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 6: separate an intensive quantity, energy per charge, from an extensive
+one, total deliverable charge, then ask which instrument reads which.
+
+Slot 7: compare what the cell does at zero current with what it does under
+load, and price the difference in dissipated free energy.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $E^\circ = 237000/(2 \times 96485) \approx 1.229\,\text{V}$, matching the benchmark. The
+check matters because any electrolyser running below this voltage would be extracting more work
+than the free energy supplies.
+
+**2.** $\Delta G^\circ = -nFE^\circ = -2 \times 96485 \times 1.10 \approx -212\,\text{kJ/mol}$,
+negative because the cell delivers work spontaneously; anchor sign conventions on $E^\circ > 0$
+meaning the reaction is favoured.
+
+**3.** Substitute $\Delta G = \Delta G^\circ + RT \ln Q$ into $\Delta G = -nFE$ and divide
+through by $-nF$: the standard part becomes $E^\circ$, the composition part becomes
+$-(RT/nF) \ln Q$, and the minus sign survives the division.
+
+**4.** $E = (RT/2F)\ln(0.1/0.001) = 0.0128 \times 4.605 \approx 59\,\text{mV}$. Both electrodes
+carry the same half-reaction, so the standard terms cancel and only the mixing entropy of the
+ions, different on the two sides, drives anything.
+
+**5.** The cell's fuel input per mole of reaction is the enthalpy change, and the most work any
+process can extract from that at fixed $T$, $P$ is the free energy change, so the ceiling is
+their ratio: $237/286 \approx 83\%$. No Carnot factor appears because no stage turns heat into
+work between reservoirs; the conversion runs chemical to electrical throughout.
+
+**6.** Voltage is free energy per charge: intensive, fixed by which reaction runs, silent on how
+much of it there is. Stored energy is voltage times total deliverable charge, extensive, set by
+the amount of active material. A watch cell and a vehicle cell of one chemistry share voltage and
+differ by orders of magnitude in energy.
+
+**7.** At zero current the cell sits at equilibrium and the terminal potential equals the
+reversible value fixed by the electrode materials. Drawing current pushes the reaction away from
+equilibrium, and activation, ohmic, and concentration losses each consume part of $nFE$ as heat:
+irreversibility layered on unchanged thermodynamics. The gap between the two voltages is entropy
+production priced in volts.
+
+**8.** Each pH unit moves the hydrogen electrode's potential by $-59.2\,\text{mV}$, the Nernst
+logarithm with $Q$ the hydrogen ion activity, so a measured offset maps onto acidity: pH 3 to
+pH 9 spans about $355\,\text{mV}$, which a high-impedance voltmeter reads directly. Glass
+electrodes reproduce the same logarithm through a selective membrane.
+
+The trap is reading a voltmeter as a fuel gauge: voltage is $\Delta G$ per unit charge, an
+intensive quantity, while stored energy is voltage times total charge, an extensive one; the
+error is conflating the two, although a dying battery's voltage does sag for the Nernst and
+internal-resistance reasons covered above.
+
+</div>
+</details>
+
+:::
+
+### 5.5 Osmosis and the van't Hoff Relation
+
+Osmosis is the mixing entropy wearing a mechanical disguise. Place a **semipermeable membrane**,
+one that passes solvent but blocks solute, between pure water and a salt solution: water crosses
+toward the solution, the solution level rises, and the flow stops only once a pressure difference
+has built up. That equilibrium pressure difference is the **osmotic pressure** $\Pi$.
+
+**van't Hoff's law.** In the dilute limit,
+
+$$
+\Pi = c_B R T
+$$
+
+with $c_B$ the molar concentration of the solute in mol per cubic metre. The form is startling:
+the solute presses on the solution exactly as an ideal gas at the same number density would press
+on a wall, which is why Jacobus van't Hoff, writing in 1887, called osmotic pressure the gas law
+of the dissolved state.
+
+**Derivation from the solvent's chemical potential.** The membrane passes solvent only, so
+equilibrium is a statement about the solvent's chemical potential on the two sides. In an ideal
+solution the solvent is diluted, which lowers its chemical potential by the mixing entropy term,
+
+$$
+\mu_A^\text{soln} = \mu_A^* + RT \ln x_A
+$$
+
+with $x_A < 1$ the solvent mole fraction. Pressure raises a chemical potential at the rate of one
+molar volume per pascal, $(\partial \mu/\partial P)_T = v_A$. Pushing on the solution side with
+pressure $\Pi$ must exactly cancel the dilution drop for the solvent to stop crossing:
+
+$$
+v_A \Pi = -RT \ln x_A
+$$
+
+For dilute solutions $\ln x_A \approx -n_B/n_A$, and $n_A v_A \approx V$ because nearly all of
+the volume belongs to solvent, so $\Pi = RT n_B / V = c_B RT$. The derivation displays the
+mechanism: the $\ln x_A$ term is the entropy of mixing, the entropy the solvent gains from being
+diluted, and the applied pressure is its mechanical counterweight. Nothing about salt "pulling"
+water enters; the flow continues while total multiplicity still gains from it.
+
+**Magnitudes.** A $0.1\,\text{M}$ solution, $c_B = 100\,\text{mol/m}^3$, at $300\,\text{K}$ holds
+$\Pi = 100 \times 8.314 \times 300 \approx 2.5 \times 10^5\,\text{Pa}$, about $2.5$ bar. A
+$1\,\text{M}$ solution at $298\,\text{K}$ holds $24.4$ bar, roughly twelve times atmospheric
+pressure: dilute solutions carry atmospheres of osmotic load.
+
+**Why cells burst in pure water.** Typical cytosol runs near $0.3$ osmol/L, giving
+$\Pi \approx 300 \times 8.314 \times 310 \approx 7.7 \times 10^5\,\text{Pa}$, close to
+$7.6$ atmospheres. Drop a membrane-bound cell into distilled water and the outside is
+solute-free, so water floods in until a bare lipid bilayer, which tolerates only small pressure
+differences, ruptures: lysis. Biology is organised around this number. Intravenous fluids are
+made isotonic to blood, $0.9\%$ saline at about $0.31$ osmol/L, so hospital salt bags defend
+red cells; plants build rigid walls that bear the osmotic load as turgor pressure, which is what
+keeps lettuce crisp and seedlings upright; freshwater fish excrete dilute urine to shed the water
+that keeps forcing its way in, while saltwater fish drink steadily and pump ions out.
+
+**Reverse osmosis.** Push on the solution side with $P > \Pi$ and the chemical potential balance
+reverses: pure solvent is squeezed through the membrane, which is desalination by reverse
+osmosis. Seawater carries about $1.2$ osmol/L of dissolved particles, so
+$\Pi \approx 1200 \times 8.314 \times 298 \approx 3.0 \times 10^6\,\text{Pa}$, near $29$ bar, and
+plants run well above that, around $55$ to $70$ bar, to overcome membrane resistance and
+concentration polarisation while keeping useful flux. The thermodynamic minimum cost of
+desalinating a volume is set by $\Pi$ itself, and everything above the minimum is engineering
+loss.
+
+**Where van't Hoff fails.** The law assumes solute particles ignore one another and occupy no
+volume. Crowded solutions break both assumptions through excluded volume, hydration shells, and
+solute-solute forces, and the pressure grows as a virial series,
+$\Pi = c_B RT (1 + B_2 c_B + \cdots)$, summarised as an osmotic coefficient correcting the ideal
+value. The failures are useful: because even dilute macromolecule solutions give measurable
+pressures, membrane osmometry was the first method to measure protein and polymer molar masses.
+Ten grams per litre of a $100\,\text{kDa}$ protein is only $0.1\,\text{mol/m}^3$, yet it develops
+$\Pi \approx 250\,\text{Pa}$, a couple of centimetres of water column, readable in a capillary.
+
+:::note[Quick check]
+
+1. (E) Compute the osmotic pressure of a $0.10\,\text{M}$ aqueous solution at $300\,\text{K}$, taking care with units, and express the result in bar.
+2. (M) Derive $\Pi = c_B RT$ by balancing the solvent chemical potential across the membrane, and point out where the mixing entropy enters.
+3. (M) van't Hoff noticed that $\Pi = c_B RT$ has the ideal-gas form. Explain why the analogy holds for the solute in the dilute limit even though solvent fills the container.
+4. (M) A cell's cytosol sits near $0.3$ osmol/L at $310\,\text{K}$. Compute the osmotic pressure trying to swell it, and decide what happens to a membrane-bound cell dropped into distilled water.
+5. (H) Trap: "water flows into the concentrated solution because dissolved salt attracts water." Dissect the mechanism, and state what actually determines the direction and the stopping point of the flow.
+6. (H) Estimate the osmotic pressure of seawater at about $1.2$ osmol/L and $298\,\text{K}$, and explain why reverse-osmosis plants must exceed it and why they run far above it.
+7. (M) Explain why $\Pi = c_B RT$ fails at high solute concentration, and how a virial term or an osmotic coefficient parametrises the failure.
+8. (M) Osmometry historically measured protein molar masses. Show why a mere $10\,\text{g/L}$ of a $100\,\text{kDa}$ protein still yields a measurable pressure, and compute it at $300\,\text{K}$.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: write the solvent's chemical potential on each side, one lowered by
+the mixing term, one raised by pressure, and solve for the pressure that
+levels them.
+
+Slot 5: ask which arrangement of the whole system has more microstates once
+one more water molecule crosses, with attraction nowhere in the argument.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Convert first: $0.10\,\text{M}$ is $100\,\text{mol/m}^3$, then
+$\Pi = 100 \times 8.314 \times 300 \approx 2.5 \times 10^5\,\text{Pa}$, about $2.5$ bar. Skipping
+the litres-to-cubic-metres step is the classic way this computation lands wrong by a factor of a
+thousand.
+
+**2.** Equilibrium needs equal solvent chemical potentials: the solution side sits lower by the
+dilution term $RT \ln x_A$, and pressure lifts it at $v_A$ per pascal. Setting
+$v_A \Pi = -RT \ln x_A$, then using $\ln x_A \approx -n_B/n_A$ and $n_A v_A \approx V$, gives
+$\Pi = (n_B/V)RT$. The logarithmic dilution term is the entropy engine and $\Pi$ is the
+counterweight.
+
+**3.** Dilute solute particles rarely meet, so their statistics match an ideal gas at the same
+number density, and the membrane turns that statistical pressure into a real liquid head. The
+solvent's role is to supply a chemical potential drop that the pressure then cancels; the
+container-filling solvent never enters the count.
+
+**4.** $\Pi = 300 \times 8.314 \times 310 \approx 7.7 \times 10^5\,\text{Pa}$, close to
+$7.6$ atmospheres. In distilled water the outside is effectively solute-free, so inflow continues
+until the bilayer ruptures; that is lysis, and why isotonic fluids, cell walls, and ion pumps
+exist.
+
+**5.** No adhesive force is needed: water goes wherever total multiplicity rises, and diluting
+the solution raises the solvent's entropy more than it costs the solute. Flow stops where the
+chemical potentials level out, at the van't Hoff pressure, not at any saturation of stickiness.
+
+**6.** $1200\,\text{mol/m}^3$ of osmotic particles gives
+$\Pi \approx 1200 \times 8.314 \times 298 \approx 3.0 \times 10^6\,\text{Pa}$, near $29$ bar. The
+balance point must be exceeded before flow reverses, and plants run around $55$ to $70$ bar to
+beat membrane resistance and concentration polarisation while keeping practical flux.
+
+**7.** The law assumes point-like, mutually indifferent solute particles. Crowded solutions feel
+excluded volume, hydration shells, and solute-solute forces, which enter as a virial series,
+$\Pi = c_B RT(1 + B_2 c_B + \cdots)$, or as an osmotic coefficient multiplying the ideal value.
+
+**8.** Ten grams per litre of $100\,\text{kDa}$ is $10^{-4}\,\text{mol/L} = 0.1\,\text{mol/m}^3$,
+so $\Pi = 0.1 \times 8.314 \times 300 \approx 250\,\text{Pa}$, roughly $2.5$ cm of water column,
+readable in a capillary manometer. Macromolecules yield few particles per gram, which is exactly
+why this small pressure was the historical window onto their molar masses.
+
+The trap is explaining osmosis by solute-water attraction: the error is that no adhesive force
+picks the direction, the solvent's mixing entropy does, and the stopping pressure is a free
+energy balance rather than a saturation point of any stickiness.
+
+</div>
+</details>
+
+:::
+
 ## 6. Phase Transitions
 
 ### 6.1 Classification of Phase Transitions

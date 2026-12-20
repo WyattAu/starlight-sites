@@ -2844,3 +2844,23 @@ dictionary (8,075 words) + all content-gate fixes. Local gates all
 green. The pending CI layers: the three walker gates + the astro 7
 build/lighthouse verdicts (the runs are queued/interleaved with the
 automation's pushes).
+
+## GAP-CLOSURE ROUND COMPLETE (2026-12-20)
+
+The books' identified content gaps: Griffiths QM's symmetries/adiabatic/
+Rabi + Schroeder's electrochemistry/Einstein-solid/osmosis closed by
+agents (in flight at ledger time); the Griffiths E&M mapping re-derived
+(40/55 = 73% after the boundary-value closure) -- the re-derivation
+found ch 1 vector analysis at 0/5 (the corpus teaches div/grad/curl
+nowhere) -- the highest-value remaining E&M gap; ch 4 dielectric tail
+and Jefimenko integrals follow. Taylor closed to 46/58 zero-gap.
+
+The consolidated register: docs/comparisons/consolidated-gaps.md --
+every audited book's remaining gaps in one prioritized document with
+efforts. The next gap-ladder session: the three S-effort Rudin rows +
+the E&M vector-analysis chapter (M) if demand shows.
+
+DEPLOY GATE FIXES: the emoji exemption extended to the new mapping
+docs (griffiths-qm, schroeder, consolidated-gaps -- created after the
+original exemption); biome format on the programming astro config.
+The astro 7 rollout proceeds when the queue clears.
