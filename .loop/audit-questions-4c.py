@@ -26,7 +26,7 @@ Run from repo root: python3 .loop/audit-questions-4c.py
 import re
 from pathlib import Path
 
-SITES = [Path("sites/mathematics/src/content/docs"), Path("sites/physics/src/content/docs")]
+SITES = [Path("sites/mathematics/src/content/docs"), Path("sites/physics/src/content/docs"), Path("sites/programming/src/content/docs")]
 RECALL = re.compile(r"^(?:\([EMH]\)\s*)?(?:State|Name|Give|List|Write)\b|^(?:\([EMH]\)\s*)?What (?:is|are)\b|^(?:\([EMH]\)\s*)?Which\b")
 TRAP = re.compile(
     r"\b(?:trap|wrong\s+path|flawed|tempting|fallacy|instead\s+of|does\s+not\s+commute"

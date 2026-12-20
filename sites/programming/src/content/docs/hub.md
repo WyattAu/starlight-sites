@@ -372,3 +372,15 @@ Yes. Each section includes worked code examples, common pitfalls, and best pract
 - [About This Site](/about/)
 - [C++ Programming Practice Test, 30 Problems](/practice-test-mega/)
 - [Programming Concepts Glossary, Key Terms](/glossary/)
+
+## Performance Engineering
+
+How the machine actually spends time: the memory hierarchy, the counters that
+diagnose it, the I/O models that stop it waiting, and the measurement
+discipline that keeps every claim honest -- worked against the estate's own
+systems.
+
+- [The Memory Hierarchy](/performance_engineering/01-the-memory-hierarchy/) -- cache lines, locality, false sharing, and the AoS-vs-SoA layout decision
+- [Measuring Before Tuning](/performance_engineering/02-measuring-before-tuning/) -- perf counters, flamegraphs, and the microbenchmark pitfalls
+
+More chapters land as they are written.

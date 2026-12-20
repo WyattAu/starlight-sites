@@ -73,6 +73,11 @@ export default defineConfig({
               label: 'Templates & Metaprogramming',
               items: [{ autogenerate: { directory: 'templates_and_metaprogramming' } }],
             },
+        {
+          label: 'Performance Engineering',
+          items: [{ autogenerate: { directory: 'performance_engineering' } }],
+          collapsed: true,
+        },
             {
               label: 'Standard Library',
               items: [{ autogenerate: { directory: 'standard_library' } }],
