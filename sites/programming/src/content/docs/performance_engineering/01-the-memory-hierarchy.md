@@ -193,8 +193,6 @@ Slot 3: a 64-byte line holds a fixed number of bytes; count how many of those by
 Slot 7: the layout question is "which bytes live together" -- let the fields the loop reads together share lines, and separate the rest.
 
 </div>
-</details>
-
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
@@ -215,6 +213,7 @@ bound no matter how tight the arithmetic is.
 
 </div>
 </details>
+:::
 
 ## Cross-References
 

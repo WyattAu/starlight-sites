@@ -243,7 +243,11 @@ $|V_{ba}|^2t^2/4\hbar^2$ that §12.1's amplitude gives on resonance. The
 difference appears the moment population becomes appreciable: first order
 keeps growing without bound while the exact solution turns over. Probability
 is conserved between exactly two states, so no prediction that exceeds 1 can
-be believed.
+be believed. And the two-level problem is worth honouring well beyond
+atomic physics: any pair of near-degenerate levels with a coupling between
+them forms the same system, from the ammonia inversion doublet behind the
+maser to avoided crossings in quantum wells, so the formula is reused
+wherever two levels meet a drive.
 
 **Off resonance.** At detuning $\Delta \neq 0$ the population still
 oscillates but never completes: the ceiling is

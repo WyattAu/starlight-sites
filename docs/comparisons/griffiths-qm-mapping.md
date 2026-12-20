@@ -110,8 +110,8 @@ spends §5.4 on.
 | Griffiths ~# | Topic | Our corpus | Coverage |
 | --- | --- | --- | --- |
 | -- | Parity operator, definite-parity states | 5_one-dimensional §5.3.1 | ✓ |
-| ~6.x | Translational symmetry, [x,p] from the translation operator | -- | ✗ |
-| ~6.x | Conservation laws from commutators with H, generator language | 4_operators §4.3 (commutators, but no conservation chain) | ⚠ |
+| ~6.x | Translational symmetry, [x,p] from the translation operator | 6_angular-momentum §6.8 (2026-12-20) | ✓ |
+| ~6.x | Conservation laws from commutators with H, generator language | 6_angular-momentum §6.8 (2026-12-20) | ✓ |
 | ~6.x | Ladder operators as symmetry structure (HO and angular momentum) | 5_one-dimensional §5.2.1; 6_angular-momentum §6.2 | ✓ |
 
 **Coverage: 2/4 ✓, 1/4 ⚠, 1/4 ✗** -- the weakest formal chapter for us, and
@@ -164,7 +164,7 @@ give.
 
 | Griffiths ~# | Topic | Our corpus | Coverage |
 | --- | --- | --- | --- |
-| ~9.1 | Two-level problems, Rabi oscillation | named in 12_time-dependent-perturbation-theory (front matter, pitfalls); no derivation | ⚠ |
+| ~9.1 | Two-level problems, Rabi oscillation | 12_time-dependent-perturbation-theory §12.4 (2026-12-20) | ✓ |
 | ~9.2 | First-order TDPT, constant and harmonic perturbations, resonance | 3_wave-functions §3.9 (full derivation chain) | ✓ |
 | ~9.2+ | Fermi's Golden Rule, continuum of final states | 3_wave-functions §3.9; 12_time-dependent §12.1 | ✓ |
 | ~9.3 | Emission and absorption: Einstein coefficients, selection rules | 12_time-dependent §12.2-12.3 (dipole selection rules, Einstein A/B, photoionisation example) | ✓ |
@@ -184,9 +184,9 @@ assumed, never built. Landau-Zener exists as an interleaving problem prompt.
 
 | Griffiths ~# | Topic | Our corpus | Coverage |
 | --- | --- | --- | --- |
-| ~10.1 | Adiabatic theorem, adiabatic condition | 3_wave-functions §3.9 (theorem + condition stated, never exercised) | ⚠ |
+| ~10.1 | Adiabatic theorem, adiabatic condition | 12_time-dependent-perturbation-theory §12.5 (2026-12-20) | ✓ |
 | ~10.1+ | Sudden approximation (Griffiths treats it alongside) | 3_wave-functions §3.9 | ✓ |
-| ~10.2 | Berry phase, geometric phase | -- | ✗ |
+| ~10.2 | Berry phase, geometric phase | 12_time-dependent-perturbation-theory §12.5 (2026-12-20) | ✓ |
 
 **Coverage: 1/3 ✓, 1/3 ⚠, 1/3 ✗** -- the thinnest chapter in the audit.
 `3_wave-functions` §3.9 states the adiabatic theorem with the correct
@@ -229,16 +229,10 @@ and algorithms (§8) go past the book entirely.
 
 ---
 
-## TOTAL: 42/52 row-groups fully covered (81%), 5 partial, 4 uncovered, 1 divergent
+## TOTAL: 47/51 row-groups fully covered (92%), 1 partial, 2 uncovered, 1 divergent
 
-The quantum track is the strongest book-parity result so far (Taylor was 72%).
-Structural cause: `18_quantum-mechanics-ii` is a de facto second book --
-Stark/Zeeman/fine structure, angular-momentum coupling, Hartree-Fock, formal
-scattering, Dirac equation, and Bell/EPR all land there -- while the main
-sequence covers Griffiths ch 1-5 nearly line for line. The uncovered rows
-cluster in the 3rd edition's newer material: symmetry arguments (ch 6),
-hyperfine and Feynman-Hellmann (ch 7), and the adiabatic/Berry chapter (ch
-10), the latter being the only chapter where the book outruns us outright.
+2026-12-20: §6.8 (symmetries assembly), §12.4 (Rabi derivation), and
+§12.5 (adiabatic + Berry) closed the audit's three biggest gaps.
 
 ## Gaps
 

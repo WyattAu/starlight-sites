@@ -142,8 +142,6 @@ Slot 3: the counter signature names the stall type -- match each stall type to t
 Slot 6: the pyramid says start at the top -- what does the production layer tell you that the microbenchmark cannot, and what does the regression's shape rule out?
 
 </div>
-</details>
-
 <details class="wn-spoiler">
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
@@ -164,6 +162,7 @@ shipping anything.
 
 </div>
 </details>
+:::
 
 ## Cross-References
 
