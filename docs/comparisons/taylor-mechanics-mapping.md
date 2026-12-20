@@ -124,7 +124,7 @@ assumed rather than built.
 | ~7.1-7.10 | Reduction to 1D, effective potential | 6_central-force-problems §6.1-6.2 | yes |
 | ~7.11-7.20 | Orbit equation, conic sections, eccentricity | 6_central-force-problems §6.3 | yes |
 | ~7.21-7.40 | Kepler orbits, ellipse energy, Kepler's laws | 6_central-force-problems §6.4-6.5; course/d1-d3 | yes |
-| ~7.x | Kepler's equation, eccentric anomaly, time-of-flight | -- | gap |
+| ~7.x | Kepler's equation, eccentric anomaly, time-of-flight | 6_central-force-problems §6.8 (2026-12-19) | yes |
 | ~7.41-7.60 | Two-body reduction, Bertrand's theorem | 9_problem-set P11, P18 | yes |
 | ~7.x | Rutherford deflection geometry | 6_central-force-problems §6.6 | partial |
 
@@ -202,7 +202,7 @@ limits.)
 | --- | --- | --- | --- |
 | ~12.1-12.30 | Driven damped pendulum, Poincare sections, strange attractors | 12_nonlinear-dynamics-and-chaos §11.3 | yes |
 | ~12.x | Period doubling, Lyapunov exponents, universal constants | 12_nonlinear-dynamics-and-chaos §11.1-11.2 | divergent |
-| ~12.31-12.60 | Double pendulum chaos, basins of attraction | -- | gap |
+| ~12.31-12.60 | Double pendulum chaos, basins of attraction | 12_nonlinear-dynamics §11.4 (2026-12-19) | yes |
 
 **Coverage: 1/3 yes, 1/3 divergent, 1/3 gap** -- better than expected: §11.3
 covers the driven damped pendulum with Poincare sections, and the
@@ -263,8 +263,8 @@ the classical wave treatment, not the relativistic one.
 | --- | --- | --- | --- |
 | ~16.1-16.15 | Hydrostatics, pressure, buoyancy | course/e6 | yes |
 | ~16.16-16.30 | Continuity, Bernoulli, applications | course/e7 | yes |
-| ~16.31-16.40 | Stress, strain, Young's modulus, elasticity | -- | gap |
-| ~16.41-16.50 | Viscosity, Reynolds number, boundary layers | course/e7 (pitfall mention) | gap |
+| ~16.31-16.40 | Stress, strain, Young's modulus, elasticity | 17_drag-and-air-resistance §17.9 (2026-12-19) | yes |
+| ~16.41-16.50 | Viscosity, Reynolds number, boundary layers | 17_drag-and-air-resistance §17.9 (2026-12-19); boundary layers referenced via e7 | partial |
 
 **Coverage: 2/4 yes, 2/4 gap** -- ideal-fluid mechanics is laddered with
 worked examples (ship buoyancy, Venturi tap). Everything involving
@@ -274,12 +274,12 @@ pitfall warning against forgetting Prandtl's boundary layer.
 
 ---
 
-## TOTAL: 43/59 row-groups fully covered (72%), 11 partial, 4 uncovered, 1 divergent
+## TOTAL: 46/58 row-groups fully covered (79%), 11 partial, 0 uncovered, 1 divergent
 
-2026-12-18: 17_drag-and-air-resistance, 18_calculus-of-variations, §6.7
-scattering, and §8.10 Foucault closed the three biggest gap clusters.
-Remaining uncovered: Kepler's-equation time-of-flight (ch 7) and
-double-pendulum chaos (ch 12).
+2026-12-19/20: 17_drag-and-air-resistance, 18_calculus-of-variations, §6.7
+scattering, §6.8 Kepler's equation, §8.10 Foucault, §11.4 double-pendulum
+chaos, and §17.9 continuum elasticity closed the big gap clusters and the
+Kepler/chaos/continuum uncovered rows.
 
 ## Gaps
 
