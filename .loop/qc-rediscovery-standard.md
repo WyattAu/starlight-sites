@@ -2818,3 +2818,29 @@ Agent note: the 3 dispatch agents died on the 5-hour usage cap -- ch
 pointers, atomics, blocking/non-blocking, batching, compile vs runtime,
 virtualization/NUMA + web perf/SEO citing the astro7 campaign) queue
 for agents at the next usage window.
+
+## CI-ONLY GATE FAILURES: THE OPEN DIAGNOSIS (2026-12-20)
+
+Three gates fail on CI (run 50598927661, head e358972a) but pass locally
+on the identical tree: (1) lint-asides.js crashes with empty stdout,
+(2) lint-no-emoji.js exits 1 with no violations printed, (3) Biome
+reports 1 error vs 1 info locally. Same content, same lock, same node
+24, no git dependence, no VCS config. The difference is in the CI
+environment itself -- the bounded next step is a shallow-clone
+reproduction (actions/checkout --depth 1 + node 24 + bun install
+--frozen-lockfile in a container) running the three scripts. The
+scripts' stderr is not surfaced by the unit tests' assertions
+(stdout-only) -- the first fix is making the tests print stderr.
+
+ALSO: PR #25 was CLOSED unmerged during the branch tangle (not merged
+as assumed); the astro7 work reached main via the automation's
+fast-forward of the branch lineage + PR #26 (merged, green). The
+de-filler/latex-brace fixer automations push under the session's git
+identity from off-machine -- identification remains a user item.
+
+FLEET STATE: origin/main e358972a = astro 7.5.2 + 32 overrides +
+audit zero + the performance_engineering track (2 chapters) + the
+dictionary (8,075 words) + all content-gate fixes. Local gates all
+green. The pending CI layers: the three walker gates + the astro 7
+build/lighthouse verdicts (the runs are queued/interleaved with the
+automation's pushes).
