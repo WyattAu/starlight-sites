@@ -47,14 +47,18 @@ ledger). Statuses updated as phases land.
 4. Maths parity PAUSED (2026-12-18): 49/81 Rudin-full, all uncovered rows
    closed, remaining partials named in their rows. Revisit only on
    demonstrated audience demand. Matrix header stats refreshed.
-5. PHYSICS PARITY FRONT (opened 2026-12-18): Taylor Classical Mechanics
-   audit DONE + gap ladders DONE same day -- 43/59 full (73%), 11 partial,
-   4 uncovered (Kepler time-of-flight, double-pendulum chaos, continuum
-   elasticity, +1). New chapters: 17_drag-and-air-resistance,
-   18_calculus-of-variations; extensions: 6_central-force-problems 6.7
-   (scattering + Rutherford), 8_rigid-body-dynamics 8.10 (Foucault).
-   Queue: Griffiths Electrodynamics -> Schroeder Thermal -> Griffiths QM.
-   Pattern per book: audit -> map -> gap ladders -> gate-verified.
+5. PHYSICS PARITY FRONT (opened 2026-12-18):
+   - Taylor Mechanics: DONE -- 46/58 full (79%), 11 partial, 0 uncovered,
+     1 divergent. Gap chapters shipped: 17_drag-and-air-resistance,
+     18_calculus-of-variations; sections: 6.7 scattering, 6.8 Kepler's
+     equation, 8.10 Foucault, 11.4 double-pendulum chaos, 17.9 continuum.
+   - Griffiths E&M: audited 31/52 (60%); ch 3 boundary-value ladders in
+     flight (separation of variables, images, Legendre, multipoles).
+   - Schroeder Thermal: audited 27/32 (84%) -- strongest book yet (ch 6-8
+     at 11/11; the corpus often exceeds the book). Gaps: electrochemistry,
+     Einstein solid, osmosis/van't Hoff.
+   - Griffiths QM: audit in flight.
+   - En route: the Jan 1 crawl + GSC readout steers the next campaigns.
 5. Non-goal: topics marked none in every book (e.g. intuitionistic logic) unless the
    course takes a documented divergent (divergent) position.
 
@@ -69,10 +73,10 @@ monthly crawl pair shows what conversion did to physics practice pages
 - Tiered standard: ADOPTED as policy (2026-12-18) -- flagships (physics,
   mathematics) carry the full QC standard; all other sites keep the fleet
   gates (KaTeX, depth, landing, link-graph, boilerplate).
-- astro7-reland: still parked; dedicated-session prep recorded -- (1)
-  rebase onto main (the branch's doc-gate em-dash failure predates main's
-  Dec 15 sweep and self-heals on rebase), (2) fix the npm EOVERRIDE
-  conflict: sharp@^0.35.5 override vs direct dependency, (3) re-run.
+- astro7-reland: MERGED via PR #26 (2026-12-20) -- astro 7.5.2 on main,
+  bun audit ZERO (was 134), biome 2.5.15 exact, TS ~6, vitest/coverage-v8
+  4.1.12. The dependency surface is now deliberate and documented (31
+  overrides). Deploy/rollout on 43 sites: verdict via the pipeline.
 - zh translation cadence: DECISION PENDING (translate-on-ship vs lag).
 - Stage A logic depth: DECISION PENDING (deepen vs mark divergent).
 
