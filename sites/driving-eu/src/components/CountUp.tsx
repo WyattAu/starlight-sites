@@ -97,7 +97,7 @@ const getDecimalPlaces = (num: number): number => {
   const str = num.toString()
 
   if (str.includes('.')) {
-    const decimals = str.split('.')[1]
+    const decimals = str.split('.')[1] ?? ''
 
     if (parseInt(decimals, 10) !== 0) {
       return decimals.length
@@ -124,7 +124,7 @@ const scaleFor = (
 
 const splitNumber = (value: number, digits: number, size: number) => {
   const fixed = (Math.abs(value) / size).toFixed(digits)
-  const [int, frac = ''] = fixed.split('.')
+  const [int = '', frac = ''] = fixed.split('.')
   return { negative: value < 0 && Number(fixed) !== 0, int, frac }
 }
 
