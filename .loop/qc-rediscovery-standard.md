@@ -2797,3 +2797,24 @@ Deploy/rollout (43 sites on astro 7) fires on the merge push; verdict
 lands via the deploy pipeline. Fleet enforcement now live on main
 pushes (ci.yml push trigger -- first push-triggered runs executed
 2026-12-20).
+
+## NEW COURSE: PERFORMANCE ENGINEERING TRACK (2026-12-20)
+
+Home: programming.wyattau.com (the C++ course site; 163 docs, no ladder
+coverage). New track: performance_engineering/ -- the user's topic list
+(cache lines, heap, smart pointers, batching, blocking vs non-blocking,
+async, atomics, compile vs runtime, data types, AoS vs SoA,
+virtualization, SEO, measuring) organised into chapters.
+
+SHIPPED: ch 01 The Memory Hierarchy + ch 02 Measuring Before Tuning
+(~2,200 words each + gated ladders; audit 288/288 -- the audit's SITES
+extended to programming). The estate-citation contract: each chapter's
+"In this estate" section cites real repos (simd-tokenizer swar.rs, 
+tantivy-ext, clawdius evaluators, metrics-kit/telemetry-kit). Sidebar +
+hub wired.
+
+Agent note: the 3 dispatch agents died on the 5-hour usage cap -- ch
+01-02 authored inline instead; the remaining 7 chapters (heap, smart
+pointers, atomics, blocking/non-blocking, batching, compile vs runtime,
+virtualization/NUMA + web perf/SEO citing the astro7 campaign) queue
+for agents at the next usage window.
