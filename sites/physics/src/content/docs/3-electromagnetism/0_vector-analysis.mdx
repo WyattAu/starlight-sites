@@ -1,0 +1,505 @@
+---
+
+date: 2026-12-21T10:00:00+01:00
+title: "Vector Analysis"
+tags:
+  - Physics
+  - University
+description: "The gradient divergence and curl toolkit for electromagnetism : Comprehensive educational content coverage with definitions and practice problems."
+---
+
+**History.** Vector calculus was assembled for physics and by physics. Oliver Heaviside and
+Josiah Willard Gibbs distilled it from Hamilton's quaternions in the 1880s, over Hamilton's own
+objections; Heaviside recast Maxwell's twenty quaternion equations into the four diverge-and-curl
+statements used today. The Dirac delta entered through Paul Dirac's 1930 textbook and was made
+rigorous by Laurent Schwartz's distribution theory a decade later. George Green's 1828 *Essay*
+already contained the integral theorems in all but name, a generation before Stokes or Gauss
+published theirs.
+
+### 0.1 The Operator Toolkit: Gradient, Divergence, Curl
+
+Electromagnetism is written in the language of three differential operators applied to vector
+and scalar fields. Each has a coordinate definition and a geometric meaning, and the geometric
+meaning is the one worth internalizing, because the coordinate forms change in curved
+coordinates while the meanings do not.
+
+**Gradient.** For a scalar field $f(\mathbf{r})$, the gradient is the vector
+
+$$
+\nabla f = \frac{\partial f}{\partial x}\,\hat{\mathbf{x}} + \frac{\partial f}{\partial y}\,\hat{\mathbf{y}} + \frac{\partial f}{\partial z}\,\hat{\mathbf{z}}
+$$
+
+Geometrically, $\nabla f$ points in the direction of steepest ascent of $f$, with magnitude
+equal to the slope in that direction; it is everywhere perpendicular to the level surfaces of
+$f$. In electrostatics the gradient is the link between potential and force: since
+$\nabla \times \mathbf{E} = \mathbf{0}$, the field is the downhill slope of a scalar potential,
+$\mathbf{E} = -\nabla V$. A positive charge accelerates down the potential hill, and the
+steeper the hill, the harder the push. The minus sign encodes nature's habit of releasing
+energy, not creating it.
+
+**Divergence.** For a vector field $\mathbf{F}(\mathbf{r})$, the divergence is the scalar
+
+$$
+\nabla \cdot \mathbf{F} = \frac{\partial F_x}{\partial x} + \frac{\partial F_y}{\partial y} + \frac{\partial F_z}{\partial z}
+$$
+
+Geometrically it is the **flux density**: shrink a small pillbox around a point and the net
+outflow per unit volume tends to $\nabla \cdot \mathbf{F}$ there. Where the divergence is
+positive, field lines are being born (a source); where it is negative, they are being absorbed
+(a sink); where it is zero, they flow through unbroken. In electrostatics charge is exactly the
+source of field: $\nabla \cdot \mathbf{E} = \rho/\varepsilon_0$ says field lines spring from
+charge with a fixed line density per coulomb.
+
+**Curl.** For a vector field $\mathbf{F}(\mathbf{r})$, the curl is the vector
+
+$$
+\nabla \times \mathbf{F} = \left(\frac{\partial F_z}{\partial y} - \frac{\partial F_y}{\partial z}\right)\hat{\mathbf{x}} + \left(\frac{\partial F_x}{\partial z} - \frac{\partial F_z}{\partial x}\right)\hat{\mathbf{y}} + \left(\frac{\partial F_y}{\partial x} - \frac{\partial F_x}{\partial y}\right)\hat{\mathbf{z}}
+$$
+
+Geometrically it is the **circulation density**: shrink a small paddle wheel to a point and the
+component of $\nabla \times \mathbf{F}$ along the wheel's axis equals the torque per unit area
+that would spin it, in the right-hand-rule sense. Equivalently, curl measures the failure of
+$\mathbf{F} \cdot d\mathbf{l}$ integrals around tiny loops to vanish. In magnetostatics, steady
+current is the source of magnetic circulation: $\nabla \times \mathbf{B} = \mu_0 \mathbf{J}$
+says B whirls around wires the way E springs from charges.
+
+The three operators divide the labor for the rest of the course. Whenever a law of physics
+states that some field sprouts from some scalar source, expect a divergence equation; whenever
+it states that some field circulates around some vector source, expect a curl equation.
+
+### 0.2 The Laplacian and the Two Identities
+
+Apply the divergence to the gradient of a scalar and a compound operator emerges, the
+**Laplacian**:
+
+$$
+\nabla^2 f = \nabla \cdot (\nabla f) = \frac{\partial^2 f}{\partial x^2} + \frac{\partial^2 f}{\partial y^2} + \frac{\partial^2 f}{\partial z^2}
+$$
+
+It measures deviation from the local average: $\nabla^2 f \gt 0$ marks a dip, $\nabla^2 f \lt 0$
+a bump, and $\nabla^2 f = 0$ (harmonic, the charge-free case) marks a function that equals its
+own spherical average everywhere. That last statement is the mean value property invoked in the
+boundary-value chapter, Section 2.11, to prove the maximum principle; and
+$\nabla^2 V = -\rho/\varepsilon_0$, Poisson's equation of Section 2.4, is precisely "the
+potential dips wherever charge sits." In spherical coordinates the Laplacian also acts on
+vectors, and the magnetostatics chapter leans on that vector version.
+
+Two identities, provable in one line each, are the hidden licenses of the whole theory.
+
+**Identity 1: $\nabla \times (\nabla f) = \mathbf{0}$.** The $x$-component of the curl of a
+gradient is $\partial_y \partial_z f - \partial_z \partial_y f$, and mixed partial derivatives
+of a smooth function commute, so every component vanishes. Consequence: any field built as a
+gradient is automatically irrotational. Conversely, this is why the potential formulation is
+*possible*: since electrostatic fields obey $\nabla \times \mathbf{E} = \mathbf{0}$, a scalar
+$V$ with $\mathbf{E} = -\nabla V$ can exist at all.
+
+**Identity 2: $\nabla \cdot (\nabla \times \mathbf{F}) = 0$.** Expanding, every term pairs with
+a mixed-partial twin of opposite sign:
+$\partial_x \partial_y F_z$ cancels $\partial_y \partial_x F_z$, and likewise in the other two
+components; more compactly, the divergence contracts two symmetric derivative indices against
+the antisymmetric Levi-Civita symbol. Consequence: any field built as a curl is automatically
+solenoidal. This is why the vector potential formulation is possible: since magnetic fields
+obey $\nabla \cdot \mathbf{B} = \mathbf{0}$, a vector $\mathbf{A}$ with
+$\mathbf{B} = \nabla \times \mathbf{A}$ can exist, which is the starting point of the potentials
+and gauge chapter.
+
+Read the pair as bookkeeping rules about sources. Not every scalar field can be a divergence
+and not every vector field can be a curl: a divergence is always curl-free as a source
+conservation law, and a curl is always divergence-free as a source circulation law. Sections
+0.4 and 0.5 show that these two identities are also, in a precise sense, all the structure
+there is.
+
+### 0.3 The Dirac Delta Function and the Point Charge
+
+Point charges break continuum bookkeeping. A Coulomb field has all its flux emanating from a
+single mathematical point, so its "charge density" is zero everywhere and infinite at the
+origin, while its integral is finite. The object that makes this respectable is the **Dirac
+delta function**, defined as the limit of a sequence of ordinary spikes: take, for example, the
+Gaussians
+
+$$
+\delta_n(x) = \frac{n}{\sqrt{\pi}}\, e^{-n^2 x^2}, \qquad \delta(x) = \lim_{n \to \infty} \delta_n(x)
+$$
+
+Each $\delta_n$ has unit area, $\int \delta_n\, dx = 1$, but the width shrinks as $1/n$ while
+the peak grows as $n$; in the limit the spike has zero width, infinite height, and unit area.
+The delta is not a function in the classical sense but a distribution, defined by what it does
+under an integral: the **sifting property**,
+
+$$
+\int f(x)\, \delta(x - a)\, dx = f(a)
+$$
+
+it samples the companion function at one point and ignores everything else. In three
+dimensions $\delta^3(\mathbf{r}) = \delta(x)\,\delta(y)\,\delta(z)$, and a point charge $q$ at
+the origin is honestly described by the density $\rho(\mathbf{r}) = q\,\delta^3(\mathbf{r})$,
+while a charge at position $\mathbf{a}$ uses $\delta^3(\mathbf{r} - \mathbf{a})$.
+
+The identity that welds this machinery to electrostatics is
+
+$$
+\nabla^2 \left(\frac{1}{r}\right) = -4\pi\, \delta^3(\mathbf{r})
+$$
+
+and it deserves a derivation, in three steps.
+
+**Step 1: away from the origin, the Laplacian vanishes.** Direct computation gives
+$\nabla (1/r) = -\hat{\mathbf{r}}/r^2$, and the spherical divergence formula then yields
+$\nabla \cdot (\hat{\mathbf{r}}/r^2) = \frac{1}{r^2}\frac{d}{dr}(r^2 \cdot r^{-2}) = 0$ for
+every $r \gt 0$. So $\nabla^2(1/r) = 0$ everywhere except possibly at $r = 0$, where the
+expression is singular and the formula says nothing.
+
+**Step 2: the flux betrays the singularity.** Integrate the Laplacian of $1/r$ over any sphere
+of radius $R$ centered on the origin. By the divergence theorem this surface integral is
+
+$$
+\oint \nabla\left(\frac{1}{r}\right) \cdot d\mathbf{a} = \oint \left(-\frac{\hat{\mathbf{r}}}{r^2}\right) \cdot \hat{\mathbf{r}}\, R^2 \sin\theta\, d\theta\, d\phi = -4\pi
+$$
+
+independent of $R$. A function that is zero everywhere it is defined cannot produce a nonzero
+integral unless something is hiding at the excluded point: the entire $-4\pi$ is contributed by
+an infinitesimal neighborhood of the origin.
+
+**Step 3: only a delta function behaves that way.** An object $g(\mathbf{r})$ that is zero for
+$r \gt 0$ yet integrates to $-4\pi$ over every region enclosing the origin is, by the sifting
+property, exactly $-4\pi\,\delta^3(\mathbf{r})$. Steps 1 and 2 together therefore force the
+identity. Shifting the origin generalizes it to
+$\nabla^2\left(1/|\mathbf{r} - \mathbf{r}'|\right) = -4\pi\,\delta^3(\mathbf{r} - \mathbf{r}')$.
+
+This is **the bridge between Coulomb's law and Poisson's equation**. Start with the point-charge
+field $\mathbf{E} = \frac{q}{4\pi\varepsilon_0}\frac{\hat{\mathbf{r}}}{r^2}$ and take the
+divergence using the companion form
+$\nabla \cdot (\hat{\mathbf{r}}/r^2) = 4\pi\,\delta^3(\mathbf{r})$:
+
+$$
+\nabla \cdot \mathbf{E} = \frac{q}{\varepsilon_0}\,\delta^3(\mathbf{r}) = \frac{\rho}{\varepsilon_0}
+$$
+
+the pointwise Gauss law, with the delta function converting the singular point source into a
+legitimate density. Now substitute $\mathbf{E} = -\nabla V$ with
+$V = q/(4\pi\varepsilon_0 r)$: the identity turns $\nabla \cdot \mathbf{E} = \rho/\varepsilon_0$
+into $\nabla^2 V = -\rho/\varepsilon_0$, Poisson's equation, the equation the electrostatics
+chapter solves by images and separated series in Section 2.11. The delta function is what makes
+that entire program lawful for point sources rather than only smooth distributions.
+
+### 0.4 The Helmholtz Theorem
+
+The delta identity powers the deepest structural statement in vector calculus, the
+**Helmholtz theorem**: a vector field $\mathbf{F}(\mathbf{r})$ that is well behaved (smooth,
+and falling to zero faster than $1/r$ at infinity) is *uniquely determined* by its divergence
+and its curl. Specify $\nabla \cdot \mathbf{F}$ and $\nabla \times \mathbf{F}$ everywhere, and
+nothing else about the field remains free.
+
+*Proof sketch.* Helmholtz's construction writes the field as the sum of a gradient and a curl,
+the two pieces the identities of Section 0.2 permit:
+
+$$
+\mathbf{F} = -\nabla U + \nabla \times \mathbf{W}
+$$
+
+with the scalars $U$ and the vector $\mathbf{W}$ built from the data by inverse-square
+integrals over all space:
+
+$$
+U(\mathbf{r}) = \frac{1}{4\pi}\int \frac{\nabla' \cdot \mathbf{F}(\mathbf{r}')}{|\mathbf{r} - \mathbf{r}'|}\, d\tau', \qquad \mathbf{W}(\mathbf{r}) = \frac{1}{4\pi}\int \frac{\nabla' \times \mathbf{F}(\mathbf{r}')}{|\mathbf{r} - \mathbf{r}'|}\, d\tau'
+$$
+
+The verification rests entirely on the shifted delta identity of Section 0.3. Taking the
+divergence of the construction, the curl term dies by Identity 2, and the Laplacian lands on
+the kernel:
+
+$$
+\nabla \cdot \mathbf{F} = -\nabla^2 U = \frac{1}{4\pi}\int \left(\nabla' \cdot \mathbf{F}\right) 4\pi\, \delta^3(\mathbf{r} - \mathbf{r}')\, d\tau' = \nabla \cdot \mathbf{F}\big|_{\mathbf{r}' = \mathbf{r}}
+$$
+
+the sifting property hands back the prescribed divergence. A parallel computation taking the
+curl, in which the gradient term dies by Identity 1, hands back the prescribed curl. *For
+uniqueness*, suppose $\mathbf{F}_1$ and $\mathbf{F}_2$ share both data and set
+$\mathbf{C} = \mathbf{F}_1 - \mathbf{F}_2$: then $\nabla \cdot \mathbf{C} = \mathbf{0}$ and
+$\nabla \times \mathbf{C} = \mathbf{0}$, so $\mathbf{C} = -\nabla \phi$ with $\nabla^2 \phi = 0$.
+Integrating $|\mathbf{C}|^2 = -\nabla \cdot (\phi\, \mathbf{C})$ over all space, the surface
+term vanishes because both factors die at infinity, and a non-negative integral with zero
+value forces $\mathbf{C} = \mathbf{0}$.
+
+**The punchline organizes all of electromagnetism.** Electrostatics is the divergence-only
+half: the field is specified by $\nabla \cdot \mathbf{E} = \rho/\varepsilon_0$ together with
+$\nabla \times \mathbf{E} = \mathbf{0}$, and nothing else. Magnetostatics is the curl-only
+half: $\nabla \times \mathbf{B} = \mu_0 \mathbf{J}$ together with
+$\nabla \cdot \mathbf{B} = \mathbf{0}$. Each pair is a complete Helmholtz specification, which
+is *why* the two subjects can be formulated independently, why each admits its own potential
+($V$ from the curl-free piece, $\mathbf{A}$ from the divergence-free piece), and why, when
+Maxwell completed the pair for time-dependent sources, the resulting four equations were
+guaranteed in advance to determine the full electromagnetic field. The theorem is the charter
+for writing laws in divergence-and-curl form at all.
+
+### 0.5 The Fundamental Theorems: Divergence and Stokes
+
+Two integral theorems convert the pointwise operator laws into statements about finite
+regions, and each is the rigorous version of "integrating by parts" with vector fields: the
+derivative is transferred from one factor of a product to the other, at the price of a surface
+or boundary term.
+
+**Divergence theorem.** For a vector field $\mathbf{F}$ over a volume $\mathcal{V}$ with closed
+boundary $\mathcal{S}$,
+
+$$
+\oint_{\mathcal{S}} \mathbf{F} \cdot d\mathbf{a} = \int_{\mathcal{V}} (\nabla \cdot \mathbf{F})\, d\tau
+$$
+
+the total outflow through the boundary equals the integral of the flux density inside. It is
+the engine behind Gauss's law: integrating the pointwise relation
+$\nabla \cdot \mathbf{E} = \rho/\varepsilon_0$ over any volume gives
+$\oint \mathbf{E} \cdot d\mathbf{a} = Q_{\text{enc}}/\varepsilon_0$, and because the pointwise
+law was itself derived from Coulomb's law through the delta identity of Section 0.3, this
+closes the loop from inverse-square force to flux law. Section 2.2's symmetric problems, and
+Section 2.11's Neumann compatibility condition, are both applications of this theorem.
+
+**Stokes' theorem.** For a vector field $\mathbf{F}$ over an open surface $\mathcal{S}$ edged
+by the closed curve $\mathcal{C}$,
+
+$$
+\oint_{\mathcal{C}} \mathbf{F} \cdot d\mathbf{l} = \int_{\mathcal{S}} (\nabla \times \mathbf{F}) \cdot d\mathbf{a}
+$$
+
+the circulation around the edge equals the flux of the circulation density through the span.
+It is the engine behind Ampere's law: Biot-Savart gives the magnetic field of a steady current
+as an integral over the wire, and a (somewhat involved) differentiation extracts the local law
+$\nabla \times \mathbf{B} = \mu_0 \mathbf{J}$ from it; Stokes then integrates that over any
+surface pierced by the circuit to give $\oint \mathbf{B} \cdot d\mathbf{l} = \mu_0 I_{\text{enc}}$,
+with the theorem guaranteeing the answer is independent of which spanning surface is chosen.
+Faraday's law of induction is Stokes' theorem applied to the induced electric field, and the
+path-independence of electrostatic work ($\oint \mathbf{E} \cdot d\mathbf{l} = 0$) is the
+special case $\nabla \times \mathbf{E} = \mathbf{0}$.
+
+The by-parts character deserves its explicit face, because the uniqueness proofs of
+Sections 2.7 and 2.11 consume it as **Green's first identity**: applying the divergence theorem
+to $\phi \nabla \psi$ produces
+
+$$
+\int_{\mathcal{V}} \phi\, \nabla^2 \psi\, d\tau + \int_{\mathcal{V}} \nabla\phi \cdot \nabla\psi\, d\tau = \oint_{\mathcal{S}} \phi\, \frac{\partial \psi}{\partial n}\, da
+$$
+
+Every uniqueness argument in electrostatics is this identity fed a difference of two candidate
+solutions. The toolkit of Section 0.1, the identities of Section 0.2, the delta bridge of
+Section 0.3, and the charter of Section 0.4 are thereby the load-bearing framework under every
+chapter that follows.
+
+:::note[Quick check]
+
+1. (E) Evaluate the sifting integral $I = \int \left(\mathbf{r} \cdot \mathbf{r} + 3\right)
+   \delta^3(\mathbf{r} - \mathbf{a})\, d^3r$ over all space, where the displacement $\mathbf{a}$
+   has magnitude $a$.
+2. (M) Show that $\nabla \cdot (\nabla \times \mathbf{F}) = 0$ by expanding all six surviving
+   terms, and name the property of derivatives that pairs them off.
+3. (M) For the potential $V = x^2 y - z$, determine the electric field at the point
+   $(1, 2, 3)$, its magnitude there, and the direction a positive charge would begin to move.
+4. (H) A spike sequence sets $f_\epsilon(\mathbf{r}) = 1/(8\epsilon^3)$ inside the cube
+   $|x|, |y|, |z| \lt \epsilon$ and zero outside. Verify it acts as a delta sequence as
+   $\epsilon \to 0$, checking both its integral and its sifting behavior.
+5. (H) Starting from Coulomb's field of a point charge, use the identity
+   $\nabla \cdot (\hat{\mathbf{r}}/r^2) = 4\pi \delta^3(\mathbf{r})$ to verify the pointwise
+   Gauss law for that charge.
+6. (M) Compute $\nabla^2(1/r)$ for $r \gt 0$ step by step, and explain precisely why the
+   computation alone cannot settle what happens at $r = 0$.
+7. (M) Which of the two Section 0.2 identities licenses writing $\mathbf{E} = -\nabla V$ for a
+   curl-free field, and which licenses $\mathbf{B} = \nabla \times \mathbf{A}$ for a
+   divergence-free one? Justify each assignment in one sentence.
+8. (H) Show that $V(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0}\int
+   \frac{\rho(\mathbf{r}')}{|\mathbf{r} - \mathbf{r}'|}\, d\tau'$ satisfies Poisson's equation
+   for any smooth $\rho$, citing the shifted form of the delta identity.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 8)</summary>
+
+Slot 4: integrate the cube over all space first and confirm the answer refuses to depend on
+$\epsilon$; then pair it against any smooth test function and shrink the cube around the
+sample point.
+
+Slot 8: differentiate under the integral sign so the Laplacian lands on the kernel alone, and
+recall how Section 0.3 treats that kernel when the observation point coincides with the source
+point.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** The delta drags the smooth factor to the sample point $\mathbf{a}$ before the integral
+acts: the result is $a^2 + 3$. Every other location contributes nothing, which is exactly the
+"sampling at one point" reading of sifting. **2.** Expansion yields six terms such as
+$\partial_x \partial_y F_z$ and its mirror $\partial_y \partial_x F_z$; Clairaut's theorem on
+commuting mixed partials cancels them pairwise, leaving zero. Symbolically, the contraction of
+a symmetric object with the antisymmetric Levi-Civita symbol cannot survive. **3.** The field
+is the negative slope: $\mathbf{E} = -(2xy\,\hat{\mathbf{x}} + x^2\,\hat{\mathbf{y}} -
+\hat{\mathbf{z}})$, giving $\mathbf{E} = -4\hat{\mathbf{x}} - \hat{\mathbf{y}} +
+\hat{\mathbf{z}}$ there, magnitude $\sqrt{18}$. A positive charge slides downhill, along
+$-\nabla V$'s direction. **4.** The integral is volume times height: $8\epsilon^3 \cdot
+1/(8\epsilon^3) = 1$ for every $\epsilon$, matching the unit-area demand. For any continuous
+test function the pairing tends to the value at the cube's center, so the sequence sifts and
+converges to $\delta^3$ in the distributional sense; the naive pointwise limit (zero width,
+infinite height) is not itself a function, which is the whole subtlety. **5.** The field is
+$\frac{q}{4\pi\varepsilon_0}(\hat{\mathbf{r}}/r^2)$, so the divergence reads
+$\frac{q}{4\pi\varepsilon_0} \cdot 4\pi \delta^3(\mathbf{r}) = \frac{q}{\varepsilon_0}
+\delta^3(\mathbf{r})$; identifying $\rho = q\,\delta^3(\mathbf{r})$ puts this in the form
+$\nabla \cdot \mathbf{E} = \rho/\varepsilon_0$, the pointwise law with the source handled
+honestly. **6.** Two moves: $\nabla(1/r) = -\hat{\mathbf{r}}/r^2$, then the spherical
+divergence formula gives $\frac{1}{r^2}\frac{d}{dr}(r^2 \cdot r^{-2}) = 0$. That derivation
+divides by $r$, so it is silent at the origin; the flux integral over any enclosing sphere
+returns $-4\pi$ regardless of radius, forcing a delta function contribution there, and a
+ tempting shortcut is to trust the vanishing computation at the singular point, which is the
+error. **7.** $\nabla \times (\nabla f) = \mathbf{0}$ makes a curl-free field expressible as a
+gradient, so $\mathbf{E} = -\nabla V$ is licensed by Identity 1; $\nabla \cdot (\nabla \times
+\mathbf{F}) = 0$ makes a divergence-free field expressible as a curl, licensing
+$\mathbf{B} = \nabla \times \mathbf{A}$ via Identity 2. Each potential exists because its
+field's failure mode is exactly the one the identity forbids. **8.** Apply $\nabla^2$ under
+the integral: only the kernel feels it, and
+$\nabla^2(1/|\mathbf{r} - \mathbf{r}'|) = -4\pi\,\delta^3(\mathbf{r} - \mathbf{r}')$ sifts the
+integral down to $-4\pi \rho(\mathbf{r})/(4\pi\varepsilon_0) = -\rho/\varepsilon_0$. The
+superposed potential therefore solves Poisson's equation pointwise, no matter how lumpy the
+smooth source.
+
+The block-specific trap is trusting the away-from-origin computation at the singular point:
+$\nabla^2(1/r)$ vanishes for $r \gt 0$ yet carries the entire $-4\pi$ in a delta spike at
+$r = 0$, and dropping that spike severs the Coulomb-to-Poisson bridge.
+
+</details>
+
+:::
+
+:::note[Quick check]
+
+1. (M) Two fields share the same divergence everywhere yet differ. Construct an explicit
+   differing pair, and identify which datum separates them.
+2. (H) A difference field $\mathbf{C}$ has $\nabla \cdot \mathbf{C} = \mathbf{0}$ and
+   $\nabla \times \mathbf{C} = \mathbf{0}$, vanishing at infinity. Assemble the integration
+   argument that kills it, and locate where each hypothesis is consumed.
+3. (M) Convert the pointwise Gauss law into its integral form using the divergence theorem,
+   and explain why the enclosed-charge statement must hold for *every* surface.
+4. (H) Sketch the route from Biot-Savart to the circulation form of Ampere's law via Stokes,
+   and say what guarantees the spanning surface never changes the answer.
+5. (E) Assign each of Maxwell's four equations its role as a divergence or curl law, and match
+   each to the half of the theory (electric or magnetic) whose Helmholtz data it carries.
+6. (M) Derive Green's first identity from the divergence theorem applied to
+   $\phi \nabla \psi$, and name the electrostatics proof that consumes it.
+7. (H) Explain why electrostatics and magnetostatics decouple into independent halves, and
+   identify the two time-dependent terms whose arrival in Maxwell's completion welds the halves
+   together again.
+8. (M) In electrostatics the work around any closed loop vanishes. Show how Stokes' theorem
+   delivers this from $\nabla \times \mathbf{E} = \mathbf{0}$, and connect it to the existence
+   of a path-independent potential.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 7)</summary>
+
+Slot 2: write the difference as a gradient of a harmonic function, integrate its squared
+magnitude over all space, and watch the surface term need both the decay and the divergence
+data to die.
+
+Slot 7: ask which of the four laws mixes the opposite field into its own source term once
+derivatives with respect to time are allowed, and what that does to each half's claim of being
+a complete Helmholtz specification on its own.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** Take $\mathbf{F}_1 = \mathbf{0}$, whose divergence is zero, and
+$\mathbf{F}_2 = \nabla \times \mathbf{W}$ for any nontrivial $\mathbf{W}$; Identity 2 makes its
+divergence zero too. The separator is the curl, which vanishes for the first and not the
+second: divergence alone cannot pin a field, the flaw Helmholtz repairs by demanding both
+data. **2.** The data force $\mathbf{C} = -\nabla\phi$ with $\phi$ harmonic; integrating
+$|\mathbf{C}|^2 = -\nabla \cdot(\phi\,\mathbf{C})$ over all space, the surface term dies
+because $\phi \sim 1/r$ and $\mathbf{C} \sim 1/r^2$ (the decay hypothesis), the divergence-free
+property built the gradient form, and a non-negative integral of zero value leaves
+$\mathbf{C} = \mathbf{0}$: uniqueness is rescued. **3.** Integrating
+$\nabla \cdot \mathbf{E} = \rho/\varepsilon_0$ over a volume and invoking the divergence
+theorem trades the left side for the surface flux, yielding
+$\oint \mathbf{E} \cdot d\mathbf{a} = Q_{\text{enc}}/\varepsilon_0$. Universality across
+surfaces follows because the volume argument was arbitrary: shrink it, deform it, and the
+pointwise law regenerates the flux, so no surface is privileged. **4.** Differentiating the
+Biot-Savart integral extracts the local circulation law with current density as its source;
+Stokes then equates the loop integral of $\mathbf{B}$ to the surface integral of that
+circulation density, which collapses to the enclosed current. The theorem's guarantee is
+geometric: any two spans of the same loop enclose the same current, so the circulation is
+span-independent. **5.** Gauss (electric): divergence law carrying $\rho$, the electric
+source. Gauss (magnetic): divergence law with zero source, forbidding magnetic charge. Faraday:
+curl law for $\mathbf{E}$ driven by the changing $\mathbf{B}$. Ampere-Maxwell: curl law for
+$\mathbf{B}$ driven by current plus displacement current. The first pair fixes the electric
+flux data, the second pair the magnetic circulation data; jointly they are one complete
+Helmholtz specification. **6.** The divergence theorem on $\phi \nabla \psi$ gives
+$\oint \phi \nabla\psi \cdot d\mathbf{a} = \int \nabla \cdot(\phi \nabla\psi)\, d\tau$; the
+product rule splits the right side into $\phi\,\nabla^2\psi$ plus $\nabla\phi \cdot
+\nabla\psi$, which is the identity. Handing the difference of two candidate potentials to this
+identity is how every Dirichlet uniqueness argument in the electrostatics chapter runs. **7.** Each static half carries a
+complete specification: electric flux plus vanishing electric circulation for $\mathbf{E}$,
+magnetic circulation plus vanishing magnetic flux for $\mathbf{B}$, so neither field needs the
+other. Once sources vary in time, Faraday's term sets $\nabla \times \mathbf{E}$ from
+$\partial \mathbf{B}/\partial t$ and Maxwell's displacement current sets $\nabla \times
+\mathbf{B}$ partly from $\partial \mathbf{E}/\partial t$: each curl datum now reads the other
+field, welding the halves into one system. **8.** Stokes turns the loop integral into the
+surface integral of $\nabla \times \mathbf{E}$, which the electrostatic law sets to zero; the
+circulation dies for every loop. Vanishing circulation is precisely path-independence of work,
+and path-independent line integrals define a scalar whose gradient reproduces the field, which
+is how $V$ enters and why $\mathbf{E} = -\nabla V$ is legitimate.
+
+The block-specific trap is treating each half of the static theory as merely convenient rather
+than complete: a divergence or a curl datum alone underdetermines the field, and it is the
+Helmholtz pairing of two data that makes each half a self-contained theory.
+
+</details>
+
+:::
+
+## Intuition
+
+Vector analysis is the grammar in which every electromagnetic law is written. The divergence
+counts field lines created or destroyed per unit volume, the curl counts how hard the field
+whirls, and the gradient measures steepness of a scalar landscape. The delta function is the
+bookkeeping device that lets a single point behave like an honest continuous source, and the
+identity $\nabla^2(1/r) = -4\pi\delta^3(\mathbf{r})$ is the hinge connecting the force law
+Coulomb measured to the field equation Poisson solved. Helmholtz's theorem explains why
+divergence-and-curl form is not just a style but a completeness guarantee: two data per point
+pin the whole field, so electrostatics and magnetostatics can each run as an independent,
+self-contained theory.
+
+## Common Mistakes
+
+**Mistake 1: Dropping the delta spike when differentiating $1/r$**
+Computing $\nabla^2(1/r)$ by the spherical divergence formula gives zero, and students
+conclude it is zero everywhere. The derivation divides by $r$, so it holds only away from the
+origin; the flux integral proves a $-4\pi\delta^3(\mathbf{r})$ contribution hides there.
+Omitting it breaks the derivation of Poisson's equation for point charges entirely.
+
+**Mistake 2: Treating a divergence or a curl alone as a complete specification**
+Specifying only $\nabla \cdot \mathbf{F}$ leaves the curl free to vary by any gradient-free
+adjustment, and vice versa. Helmholtz's theorem requires both data (plus decay at infinity).
+A field "known by its sources" is a field known by its divergence *and* its curl.
+
+**Mistake 3: Reading the curl as a coordinate-by-coordinate recipe rather than circulation**
+Students compute components correctly but misinterpret them: curl is a vector whose component
+along any axis is the circulation density of tiny loops facing that axis. A field can circulate
+strongly in one plane and not another, and the paddle-wheel picture keeps the direction straight
+when the component formulas do not.
+
+## Cross-References
+
+- **[Electrostatics](/3-electromagnetism/2_electrostatics/)**: Poisson's equation (Section 2.4)
+  and the boundary-value machinery of Section 2.11 stand directly on the delta identity of
+  Section 0.3; this chapter is that chapter's foundation.
+- **[Maxwell's Equations](/3-electromagnetism/1_maxwell-s-equations/)**: the four laws appear
+  there as a set; the Helmholtz theorem of Section 0.4 is why that set is complete.
+- **[Magnetostatics](/3-electromagnetism/3_magnetostatics/)**: the curl-only half of the
+  theory, with the Biot-Savart-to-Ampere route of Section 0.5 carried out in full.
+- **[Potentials and Gauge Transformations](/3-electromagnetism/6_potentials-and-gauge-transformations/)**:
+  the scalar and vector potentials introduced through the Section 0.2 identities generalize
+  there to time-dependent fields.
+
+## References
+
+1. Griffiths, D. J. (2017). *Introduction to Electrodynamics* (4th ed.), Chapter 1. Cambridge University Press.
+2. Schey, H. M. (2005). *Div, Grad, Curl, and All That* (4th ed.). W. W. Norton.
+3. Purcell, E. M. & Morin, D. J. (2013). *Electricity and Magnetism* (3rd ed.). Cambridge University Press.
+4. Jackson, J. D. (1998). *Classical Electrodynamics* (3rd ed.), Sections 1.2--1.7. John Wiley & Sons.
+5. Boas, M. L. (2006). *Mathematical Methods in the Physical Sciences* (3rd ed.), Chapter 6. John Wiley & Sons.
+6. Feynman, R. P., Leighton, R. B. & Sands, M. (2011). *The Feynman Lectures on Physics, Vol. II*, Chapters 2--3. Basic Books.

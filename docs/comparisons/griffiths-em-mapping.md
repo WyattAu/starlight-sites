@@ -29,13 +29,13 @@ piece is stated precisely); ✗ = not covered; 🔄 = deliberate divergence.
 
 | Griffiths ~# | Topic | Our corpus | Coverage |
 | --- | --- | --- | --- |
-| ~1.1-1.15 | Vector algebra, grad, div, curl, product rules | used everywhere, never built: 1_maxwell-s-equations §1.2; course/a5 (coordinate-free intuition) | ⚠ |
-| ~1.16-1.28 | Line/surface/volume integrals; divergence theorem, Stokes' theorem | 1_maxwell-s-equations §1.2 (both theorems applied to derive the differential forms, stated not proved) | ⚠ |
-| ~1.29-1.40 | Curvilinear coordinates, scale factors, Laplacian in spherical/cylindrical | exercised without development: 2_electrostatics §2.6, §2.11 (spherical separation); 3_magnetostatics §3.2 | ⚠ |
-| ~1.41-1.50 | Dirac delta function, point-charge density representation | -- | ✗ |
-| ~1.51-1.60 | Helmholtz decomposition theorem | -- | ✗ |
+| ~1.1-1.15 | Vector algebra, grad, div, curl, product rules | 0_vector-analysis §0.1-0.2 (2026-12-20) | ✓ |
+| ~1.16-1.28 | Line/surface/volume integrals; divergence theorem, Stokes' theorem | 0_vector-analysis §0.5 (2026-12-20) | ✓ |
+| ~1.29-1.40 | Curvilinear coordinates, scale factors, Laplacian in spherical/cylindrical | exercised: 2_electrostatics §2.6, §2.11; 3_magnetostatics §3.2 | ⚠ (scale factors still not developed) |
+| ~1.41-1.50 | Dirac delta function, point-charge density representation | 0_vector-analysis §0.3 (2026-12-20) | ✓ |
+| ~1.51-1.60 | Helmholtz decomposition theorem | 0_vector-analysis §0.4 (2026-12-20) | ✓ |
 
-**Coverage: 0/5 ✓, 3/5 ⚠, 2/5 ✗** -- the thinnest chapter and the track's
+**Coverage: 4/5 ✓, 1/5 ⚠** (2026-12-20: 0_vector-analysis shipped the operator toolkit, the Dirac delta, and Helmholtz) -- the track's
 quiet foundational debt. The corpus is fluent in vector calculus: it applies
 the divergence theorem and Stokes' theorem (§1.2), separates the spherical
 Laplacian (§2.11), and works cylindrical symmetry (§2.6), but it never teaches
@@ -240,18 +240,12 @@ length contraction.
 
 ---
 
-## TOTAL: 40/55 row-groups fully covered (73%), 10 partial, 4 uncovered, 1 divergent
+## TOTAL: 42/53 row-groups fully covered (79%), 8 partial, 2 uncovered, 1 divergent
 
-Slightly behind the sibling audits (QM 81%, Taylor 79%). The shape is
-bimodal rather than uniform: the second half of the book (chs 7-12) is
-genuinely strong -- conservation laws, induction, waveguides, radiation, and
-relativity land at or above book parity, and the boundary-value machinery
-that was the prior audit's largest gap is closed as of 2026-12-20 by
-`2_electrostatics §2.11` (ch 3 now 5/5). The uncovered rows cluster at the
-two ends of the book: ch 1's vector-analysis tools are used everywhere and
-taught nowhere, and ch 4's dielectric tail (dipole forces, dielectric
-boundary-value problems) stops exactly where §2.11's new machinery would
-extend.
+2026-12-20: 2_electrostatics §2.11 (boundary-value machinery) and
+0_vector-analysis (the operator toolkit, the Dirac delta, Helmholtz)
+closed the audit's headline gaps. Remaining: the curvilinear scale
+factors, the dielectric tail, Jefimenko, and the AC r/T ladder.
 
 ## Gaps
 
