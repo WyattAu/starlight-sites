@@ -28793,6 +28793,7 @@ acyclic: no chapter can reach itself through any chain of prerequisites.
 
 <div class="table-wrap">
 
+<div class="table-wrap">
 | Chapter | Title | Status |
 |---|---|---|
 | **Stage A: Reasoning** | *Logic, sets, relations, functions. No numbers.* | |
@@ -28899,6 +28900,7 @@ acyclic: no chapter can reach itself through any chain of prerequisites.
 | O3 | The Ito calculus | written |
 | O4 | Stochastic differential equations and Feynman-Kac | written |
 | O5 | Martingale representation, Girsanov, and the risk-neutral measure | written |
+</div>
 
 </div>
 
@@ -28910,12 +28912,10 @@ choice enters at D5 and is what the basis theorem, the maximal ideal
 theorem, and Tychonoff's theorem actually consume.
 
 <div class="table-wrap">
-
 | Axiom | Statement |
 |---|---|
 | `classical-logic` | Every proposition is either true or false, and a proof may use the law of the excluded middle. |
 | `axiom-of-choice` | For every family of nonempty sets there is a function choosing one element from each set. |
-
 </div>
 
 The flagship debt is the fundamental theorem of algebra, declared at E3,
