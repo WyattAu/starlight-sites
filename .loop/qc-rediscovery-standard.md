@@ -2882,3 +2882,24 @@ Fleet: 295 ladders gate v1.4 all zero. The consolidated register
 effort ratings. The register's next session: the three S-effort rows
 (Rudin 9.7/9.10, 10.17-10.20, 11.16-11.17) form one session; the E&M
 vector-analysis chapter (M) is the highest-value single chapter.
+
+## CI GREEN ON MAIN + ROLLOUT CONCURRENCY FIX (2026-12-21)
+
+ci.yml GREEN on main for the first time since June (run on fd6bdd2b:
+lint + test + build all pass with astro 7.5.2 + the full dependency
+state + the performance track). The walker-gate mystery RESOLVED: the
+CI failures were real for their commits (the intermediate states pre-
+fix); the shallow-clone repro on the fixed tree passes all three
+gates -- no environment mystery, just commit-sequenced fixes.
+
+The astro 7 rollout: 6 of 46 rollouts failed with "CANCEL; received
+from peer" at max-parallel 12 -- the Cloudflare Pages API concurrency
+limit. Fixed: max-parallel 6. Also fixed: the landing site's h3/h2
+mismatch (astro 7's stricter compiler caught what astro 6 tolerated).
+
+The performance track: ch 01-10 COMPLETE (~24K words, 10 ladders),
+3 agents verified all gates green on the final tree. The track cites:
+uring-kit, simd-tokenizer, tantivy-ext, clawdius, metrics-kit,
+SimpleInfrastructureStack, fetch-kit, retry-backoff, kestrel,
+aperture-vault, crawlkit, search-api, and the repo's own astro7
+campaign -- the estate-as-textbook model proven end to end.
