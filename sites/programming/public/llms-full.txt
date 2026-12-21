@@ -872,6 +872,18 @@ Yes. Each section includes worked code examples, common pitfalls, and best pract
 - [C++ Programming Practice Test, 30 Problems](/practice-test-mega/)
 - [Programming Concepts Glossary, Key Terms](/glossary/)
 
+## Performance Engineering
+
+How the machine actually spends time: the memory hierarchy, the counters that
+diagnose it, the I/O models that stop it waiting, and the measurement
+discipline that keeps every claim honest -- worked against the estate's own
+systems.
+
+- [The Memory Hierarchy](/performance_engineering/01-the-memory-hierarchy/) -- cache lines, locality, false sharing, and the AoS-vs-SoA layout decision
+- [Measuring Before Tuning](/performance_engineering/02-measuring-before-tuning/) -- perf counters, flamegraphs, and the microbenchmark pitfalls
+
+More chapters land as they are written.
+
 ---
 
 ## Index
@@ -51574,6 +51586,2497 @@ including key theorems, methods, and problem-solving approaches.
 - [Devirtualization and Final Specifiers](/object_oriented/2_runtime_polymorphism/3_devirtualization/)
 - [Inheritance, Object Slicing, and Virtual Destructors](/object_oriented/2_runtime_polymorphism/2_inheritance_slicing/)
 - [RTTI, dynamic_cast, and typeid](/object_oriented/2_runtime_polymorphism/4_rtti_dynamic_cast/)
+
+## Performance_engineering
+
+---
+
+## Atomics And Memory Ordering
+URL: https://programming.wyattau.com/performance_engineering/05-atomics-and-memory-ordering/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Atomics and Memory Ordering", "url": "https://programming.wyattau.com/performance_engineering/05-atomics-and-memory-ordering/"}]
+}
+</script>
+
+**The Defect.** Every lock you have ever taken is built from a handful of
+atomic machine instructions, and so is every lock-free structure that
+replaces one. The gap between those two worlds is memory *ordering*: cores
+and compilers reorder memory operations freely as long as each thread's own
+view stays consistent, so a plain flag plus a payload is a data race even
+when both operations are individually atomic. Ordering annotations are how
+you tell the machine exactly how much reordering to forbid -- pay only for
+the coordination you need, and get correctness instead of luck.
+
+**The One-Line Reveal.** A store leaves your core before it reaches memory;
+an ordering is a promise about when everyone else must have seen it -- and
+the three rungs (Relaxed, Acquire/Release, SeqCst) are three price points
+for that promise.
+
+**History.** The x86 memory model (TSO, 1980s hardware, formally specified
+in the 2000s) is "strong": loads are not reordered with loads and stores are
+not reordered with stores, so x86 code gets away with sloppy ordering that
+breaks on ARM. C++11 standardised the six-ordering vocabulary that Rust
+inherited almost verbatim, after a decade of lock-free code that worked on
+one vendor's silicon and silently corrupted data on another's. The formal
+_models_ (Lamport's sequential consistency, 1979) predate all usable
+implementations by decades -- the vocabulary is older than the CPUs that
+finally honoured it correctly.
+
+## 1. The operation set
+
+Four operations cover nearly everything:
+
+- **load / store**: read or write the whole word indivisibly. No tearing:
+  another core never sees half of a stored value.
+- **fetch-and-add (FAA)**: read, add, return the old value as one step.
+  The workhorse of counters and ticket locks.
+- **compare-and-swap (CAS)**: if the current value equals an expected one,
+  write a new one and report success; otherwise report failure with the
+  observed value. The universal building block -- any read-modify-write
+  (queues, stacks, lock acquisition) compiles to a CAS retry loop.
+
+On x86 these lower to `mov`, `lock xadd`, `lock cmpxchg`; on ARM to `LDXR`/
+`STXR` pairs or the newer LSE single instructions. The retry loop is the
+shape to internalise: CAS *tries*, it does not wait, so contention shows up
+as retry storms, not as queueing.
+
+## 2. Why ordering exists: the store buffer
+
+When core 1 executes `store A; store B`, B may leave the core first: the
+stores sit in the **store buffer** while the core keeps executing, and the
+coherence protocol drains them asynchronously. Compilers do the same in
+software -- reordering, sinking, and hoisting accesses under the as-if rule.
+Each thread still sees its *own* operations in program order; the chaos is
+only visible across threads. Two consequences define the whole chapter.
+First, atomicity alone is worth little: an atomic store of a flag and a
+plain store of a payload can arrive at the reader in the "wrong" order, so
+the reader sees the flag but stale data. Second, ordering annotations exist
+precisely to fence specific pairs: they constrain what the compiler and the
+coherence machinery may do *relative to* a particular access, at a
+particular cost.
+
+## 3. The ladder: Relaxed, Acquire/Release, SeqCst
+
+**Relaxed** buys atomicity and nothing else: no ordering guarantees relative
+to any other access. Legal uses are counters and statistics whose value is
+eventually-consistent by nature -- nobody makes a correctness decision on
+the ordering of the increments.
+
+**Release** (on a store) promises: every write *before* this store, in
+program order, becomes visible before it. **Acquire** (on a load) promises:
+every read *after* this load sees everything the matched release published.
+They form a lock: the publisher does `store(data); store(flag, 1,
+release)`, the consumer does `load(flag, acquire); load(data)` -- and if
+the consumer's flag load returns 1, the data load is guaranteed fresh. One
+release pairs with one acquire on the same location and a happens-before
+edge forms between them; that edge is the entire contract, and it is
+exactly what a mutex does at lock and unlock.
+
+**SeqCst** additionally places the access in a single total order that all
+threads agree on. It is required only when correctness depends on two or
+more atomics being ordered *the same way everywhere* -- the Dekker
+pattern: two threads each store a flag then load the other's. Under
+Acquire/Release both stores can "win", both loads can read 0, and the
+critical section runs twice; only SeqCst (or an explicit fence) forbids
+it. Defaulting everything to SeqCst is safe and slower -- on x86 the cost
+is mostly in seqcst *stores* (a full barrier), while relaxed/acquire loads
+and release stores compile to plain `mov` there. On weakly-ordered ARM the
+differences reach real fences on every rung.
+
+## 4. What the compiler may and may not do
+
+The compiler may reorder two relaxed atomics with each other, merge
+redundant ones, or hoist an atomic load out of a loop if it cannot prove
+the value changes -- the classic "spinning on a non-volatile flag becomes
+an infinite loop" bug, which is why spin loops need at least relaxed
+atomics (or `volatile`, which forbids elision but provides no
+inter-thread ordering and is *not* a substitute). It may not invent an
+atomic access that was not written, split one into many, or reorder across
+an acquire/release edge in a way that breaks a happens-before chain. The
+as-if rule applies per-thread: any transformation is legal as long as a
+*single-threaded* observer cannot tell -- cross-thread visibility is what
+the orderings buy back.
+
+## 5. ABA and the mitigation menu
+
+CAS compares values, not histories. If a thread reads A, stalls, and by
+the time its CAS runs the value went A to B back to A, the CAS succeeds --
+yet the world changed underneath it (the classic victim is a freelist:
+the "same" node is now a different live object). Mitigations, in order of
+practicality: **tagged versions** (pack a counter into the same machine
+word -- wide pointers or a generation number -- so a revisit changes the
+tag); **epoch-based reclamation** (readers announce their epoch; memory is
+freed only when no older epoch can still hold references); **hazard
+pointers** (each reader publishes the addresses it is using, and
+reclamation defers on collision). All three defer or detect destruction
+instead of preventing it -- the problem is fundamentally "CAS cannot see
+time", and every fix adds bookkeeping.
+
+## 6. The cost model: contention and cache-line ping-pong
+
+Uncontended, an atomic is cheap: a relaxed load or release store is a
+plain move on x86, an FAA is ~15 to 40 cycles. Contended, the atomic is a
+coherence event: every FAAs on one line invalidates every other core's
+copy, and $N$ writers serialize on a single line -- chapter 1's false
+sharing, now with a counter in the victim's seat. The scaling law is
+brutal: an 8-thread counter on one cache line can run *slower* than one
+thread. The fixes are architectural, not tactical: pad and align hot
+atomics onto their own lines, or eliminate sharing (per-thread counters
+summed on read turns the hot path into local traffic and the sum into a
+cold-path walk).
+
+## 7. Lock-free: when it is worth it (rarely)
+
+The honest accounting: a correct lock-free structure needs ordering
+proofs, ABA machinery, a memory-reclamation story, and (in Rust)
+`unsafe` with a soundness argument -- versus a mutex you can read and a
+padded lock line you can measure. Lock-free wins are real but narrow:
+single-producer/single-consumer rings (bounded queues with a sequence
+protocol, where each side owns its index and atomics hand slots across),
+counters and flags (trivially lock-free, as above), and the guts of
+allocators and schedulers written once by specialists. Meanwhile the
+*default* answer is a well-padded `Mutex` -- correct, debuggable, and
+faster than a badly-tuned lock-free structure under real contention,
+because a waiting thread sleeps instead of burning cycles on CAS retries.
+Progress guarantees (lock-free code cannot deadlock; a mutexed thread can)
+are the tiebreaker only when non-blocking progress is a requirement, not
+a preference.
+
+## 8. The file-system analogue: write-then-rename commits
+
+The same contract exists one layer up, on the file system: a partial or
+torn file is the reader's version of a data race. The durable-commit
+pattern is **write to a temporary file, fsync it, rename it over the
+target** -- `rename` within a filesystem is atomic: a reader observes
+either the old file or the new one, never a mixture, which is exactly the
+CAS-above-a-payload shape with the directory entry playing the flag. The
+fine print is where correctness lives: without fsync *before* the rename,
+the new content may not be durable when the rename lands (a crash can
+replay a rename whose data was never written); without a subsequent
+directory fsync, the rename itself may be lost. Weaker than atomics in one
+way (no ordering ladder -- you fsync or you hope) and stronger in another:
+the guarantee survives a power cut, which no cache-line coherence protocol
+ever promised.
+
+## 9. In this estate
+
+- **uring-kit** (`~/dev/src/github.com/WyattAu/uring-kit/src/relay.rs`)
+  is a bounded SPSC ring in the sequence-protocol style: the producer
+  loads `head` Relaxed, checks `slot.sequence` with Acquire, publishes the
+  payload, then marks the slot `Release` before advancing `tail` Relaxed
+  -- the full ladder in twenty lines, with `unsafe impl Send/Sync`
+  comments carrying the soundness argument. The single-producer contract
+  is what lets the indices themselves be Relaxed: each index has exactly
+  one writer, so no cross-thread ordering is needed *on the indices* --
+  the slot sequences carry it.
+- **clawdius** (`~/dev/src/github.com/WyattAu/clawdius/crates/clawdius-core/src/api/resource_budget.rs`)
+  is the Relaxed case study: per-tenant budget counters
+  (`session_count`, `total_messages`, `total_tokens_used`, ...) are
+  `AtomicU64` incremented and read with `Ordering::Relaxed` -- nobody
+  branches on the ordering of two increments, so atomicity alone is the
+  right (and cheapest) purchase.
+- **aperture-vault** (`~/dev/src/github.com/WyattAu/aperture-vault/crates/auth/src/sessions.rs`)
+  commits its session store with the pattern of section 8: write the
+  serialised store to a temporary path, then `std::fs::rename` it over the
+  target -- a crash mid-write leaves the previous store intact, never a
+  half-written one. **kestrel** (`~/dev/src/github.com/WyattAu/kestrel/crates/kestrel-storage/src/blob.rs`)
+  hardens the same move for concurrency: its blob commit tolerates the
+  rename racing a concurrent writer, treating a pre-existing destination
+  as success -- the CAS spirit applied to directory entries.
+
+**Quick check.**
+:::note[Quick check]
+
+1. (E) Sort the four operations -- load, store, FAA, CAS -- into read-only, write-only, and read-modify-write, and identify the two that every real CPU implements as single instructions.
+2. (E) A thread stores a payload, then sets a ready flag with `Relaxed`, and a reader spins on the flag. Construct the interleaving that hands the reader a stale payload, and name the pairing that fixes it.
+3. (M) A producer publishes with a release store to an index; the consumer reads that index with acquire. Spell out exactly what the pair guarantees about the producer's earlier writes, and what it does not promise about its later ones.
+4. (M) Two threads each store their own flag, then load the other's, and both may observe 0. Show why no Acquire/Release pairing prevents the double-entry, and identify the rung that does.
+5. (M) A lock-free freelist pops node A, later frees it, and a second pop hands the same address back while a stalled thread's CAS still succeeds. Diagnose the failure mode and pick two mitigations, with the cost each adds.
+6. (H) Eight threads `fetch_add` one shared `AtomicU64` at maximum rate. Predict the throughput shape as threads scale from 1 to 8, derive it from the coherence traffic on the line, and give the per-thread redesign.
+7. (H) A colleague proposes replacing a padded `Mutex<Queue>` with a general MPMC lock-free ring. Give the honest accounting -- ordering proofs, ABA machinery, reclamation, retry storms under contention -- and the workload facts that would justify going ahead anyway.
+8. (H) A config file must survive a crash at any instant. Lay out the write-temp-then-rename commit, the two fsync points it needs, and the torn-state window that remains if either is skipped.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: draw the two-thread grid -- each row stores then loads -- and ask what a happens-before edge keyed to *each thread's own flag* can possibly say about the other thread's store.
+
+Slot 6: count what one fetch-add does to every other core's copy of the line, then ask what eight cores doing that concurrently share.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Loads are read-only and stores are write-only; FAA and CAS are read-modify-writes that return prior state. Loads and stores are single instructions everywhere, but the RMW pair is what every architecture must also provide indivisibly -- `lock xadd`/`lock cmpxchg` on x86, LSE atomics or LDXR/STXR loops on ARM -- because no amount of retrying from ordinary instructions manufactures atomicity.
+**2.** The writer's payload store sits in its store buffer when the relaxed flag store (or its visible effect) drains first; the reader sees the flag set, proceeds, and loads the payload from its own stale cached copy -- the data race happens with zero non-atomic operations. The fix is the release/acquire pair on the flag: publication ordered after the payload, consumption ordered before the read.
+**3.** The pair guarantees that every write the producer issued before the release store is visible to the consumer after its acquire load observes the new index -- a happens-before edge spanning the entire preceding region. It says nothing forward: writes issued after the release may still be in flight, so the consumer gets exactly the published prefix and must not assume the rest arrived.
+**4.** Each thread's release store orders its own writes, but nothing links thread 1's load to thread 2's store in a single global order -- the two happens-before edges are keyed to different variables and simply never meet, so both loads legally read the initial 0 and both threads enter. Sequential consistency places both stores and both loads in one total order all threads agree on, which is the only rung that forbids the double-entry.
+**5.** ABA: CAS compares values, not histories, so a value returning to its old number convinces the stalled thread the world never changed -- its "successful" push now corrupts a live object. Mitigations: pack a generation counter into the same word (a revisit bumps the tag and the CAS fails honestly), or defer reclamation with epoch/hazard schemes so a retired address cannot be recycled while any thread might still hold it -- bookkeeping on every operation, in both cases.
+**6.** Flat, then cliff: one thread saturates its FAA throughput; two to eight do not scale because every operation invalidates the line in all other cores' caches -- each increment forces a coherence round-trip, so total throughput stays near the single-thread number while core count rises. The redesign is per-thread counters on padded, cache-private lines with the sum taken on read -- the hot path becomes purely local traffic.
+**7.** The bill: a memory-ordering argument for every pair of operations, ABA tagging or reclamation machinery (epochs or hazard pointers) that ordinary queues do not need, retry storms under contention (failed CASes burn cycles a sleeping mutex thread does not), and a proof burden that demands model checking to trust. Going ahead is justified when the queue sits on a per-message hot path where mutex parking is measurably the bottleneck, the producer/consumer topology is fixed enough to specialise -- after Vyukov's bounded MPMC designs -- and verification tooling exists to check the result.
+**8.** The commit: serialise to a temporary file, fsync that file, rename it over the target, then fsync the containing directory. The two fsync points are non-negotiable: skipping the pre-rename fsync can replay a rename whose data never reached disk -- a crash yields a valid directory entry pointing at garbage -- and skipping the directory fsync can lose the rename itself, reverting to the old file silently. What remains torn if either is skipped is durability, not atomicity: readers still never see a half-file, they may just see the wrong side of history.
+
+The trap is treating the ordering ladder as bureaucratic decoration: the tempting shortcut is `SeqCst` everywhere on x86 where it hides cheaply -- until the same code lands on weakly-ordered ARM, where the unexamined orderings are real fences and the unexamined data race is real corruption. Order the accesses on purpose: Relaxed for counters, one Acquire/Release pair for publication, SeqCst only where two atomics must agree everywhere.
+
+</div>
+</details>
+:::
+
+## Cross-References
+
+- [The Memory Hierarchy](/performance_engineering/01-the-memory-hierarchy/) -- false sharing and
+  cache-line ping-pong, the coherence mechanics behind section 6's scaling cliff.
+- [Smart Pointers and Ownership](/performance_engineering/04-smart-pointers-and-ownership/) -- the
+  `Arc` increments and lock acquisitions this chapter explains from underneath.
+- [Measuring Before Tuning](/performance_engineering/02-measuring-before-tuning/) -- the contention
+  counters that decide whether your atomics are a problem before you reorder anything.
+
+---
+
+## Batching
+URL: https://programming.wyattau.com/performance_engineering/07-batching/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Batching", "url": "https://programming.wyattau.com/performance_engineering/07-batching/"}]
+}
+</script>
+
+**The Defect.** Nearly every expensive operation in computing carries a
+fixed cost that does not scale with how much useful work the operation
+does: the syscall entry, the TCP handshake, the transaction commit, the
+fsync, the per-row parse. Pay that fixed cost once per item and the bill
+is all overhead. Pay it once per hundred items and overhead becomes a
+rounding error. Batching is the recognition that the fixed cost exists --
+and the discipline of choosing the batch size deliberately rather than by
+accident.
+
+**The One-Line Reveal.** The fixed cost never disappears; batching only
+divides it. The whole question is: over what denominator, paid with what
+latency?
+
+**History.** Batching predates software: freight, batch chemical
+processing, and punch-card decks all priced setup against run. In
+software it arrived with the first disk controllers (seek once, write
+many) and has been rediscovered at every layer since -- TCP's Nagle
+algorithm (1984), database group commit, log-structured merge trees
+(O'Neil et al., 1996), and now io_uring, whose ring is a batching surface
+by construction (chapter 6).
+
+## 1. The universal principle and its curve
+
+Model one operation as fixed cost $F$ plus marginal cost $c$ per item. A
+batch of $B$ items costs $F + cB$, so per-item cost is
+
+$$
+\text{per-item} = \frac{F}{B} + c,
+$$
+
+which falls steeply at small $B$ and flattens to the floor $c$ as $B$
+grows. The flattening is the point: once $F/B$ is negligible, larger
+batches buy almost nothing. If a commit costs $F = 10$ ms of fsync and
+marginal work is $c = 0.1$ ms per row, a batch of one pays $10.1$ ms per
+row; a batch of 100 pays $0.2$ ms per row -- a fifty-fold gain; a batch
+of 10,000 pays $0.101$ ms -- a further gain of under two. Most of the
+curve's benefit is collected in its first elbow.
+
+Batching trades latency for throughput, and the trade has two distinct
+forms:
+
+- **Size-triggered flush:** wait until $B$ items accumulate. At arrival
+  rate $\lambda$, the average fill delay is $\frac{B}{2\lambda}$ -- double
+  $B$ and you double it.
+- **Timeout-triggered flush:** wait up to $T$. The average item waits
+  roughly $\frac{T}{2}$, and the timeout bounds the tail.
+
+The operating point sits where the throughput knee meets the latency
+budget: large enough that $F/B$ has collapsed, small enough that fill
+delay stays inside the SLO. Everything else in this chapter is that one
+curve wearing different uniforms.
+
+## 2. Batching at each layer
+
+**Syscalls.** A syscall pair costs microseconds; one hundred small reads
+cost one hundred trips. io_uring queues SQEs as memory writes and flushes
+many per submit -- and chains linked operations so a read feeds a write
+with no userspace round trip in between (chapter 6). The ring turned
+"batch the syscalls" from a program-structure burden into the hardware's
+natural mode.
+
+**Network.** TCP already batches: Nagle's algorithm coalesces small
+writes into full segments, waiting for an outstanding ACK before sending
+a partial one. The discontents are legendary -- Nagle plus delayed ACK
+can serialize a stream into one segment per ~40 ms when the pattern is
+write-wait-write, a pathology that turns interactive protocols into
+slideshow. Hence `TCP_NODELAY` for latency-sensitive paths (chapter 6's
+`set_nodelay`). The *application* layer batches differently: HTTP
+keep-alive amortizes the handshake across many requests on one
+connection; pipelining and HTTP/2 multiplexing amortize round trips by
+having requests in flight concurrently rather than strictly queued.
+
+**Database.** One multi-row `INSERT` with 500 rows pays one parse, one
+plan, one round trip, one index update pass -- where 500 single-row
+statements pay all of it 500 times, typically 10-100x slower in total.
+Transactions batch at a lower layer still: N commits grouped into one
+fsync (group commit) pay the disk once while preserving the guarantee
+that every transaction in the group is durable when the fsync returns.
+Durability semantics survive batching here; it is the *ordering* that
+becomes group-granular.
+
+**Writes.** Log-structured storage turns random writes into sequential
+ones by batching: mutations land in a memory table and a memtable-sized
+batch is flushed as one sequential run, with compaction merging runs in
+the background. Write-amplification is the batch ledger made explicit:
+each byte is rewritten a bounded number of times, chosen by the sizing
+of the batches.
+
+The layers compose. A batched application writing into a ring that
+flushes once per poll, against a database whose group commit shares one
+fsync across concurrent transactions, onto a log-structured disk: each
+level divides a *different* fixed cost, so the gains multiply rather
+than double-count. The corollary is diagnostic, too -- when a batched
+system is still slow, walk the stack until you find the layer still
+paying per item; that is the one whose fixed cost you have not divided.
+
+## 3. The anti-patterns
+
+- **Unbounded batches.** A queue with no size cap accumulates without
+  limit under load. The failure is dual: memory grows until something
+  dies, and when the giant batch finally runs it holds a lock, a
+  transaction, or a connection for seconds -- stalling everything behind
+  it and stampeding replicas and timeouts. Bound the batch, and bound the
+  queue feeding it; excess arrivals get rejected or shed *fast*.
+- **Latency cliffs.** Timeout-triggered flushers have a sharp cliff: any
+  item unlucky enough to arrive just after a flush waits the full $T$.
+  If $T$ is set from a throughput wish rather than a latency budget, the
+  p99 takes the fall. Set $T$ from the SLO first.
+- **Head-of-line blocking.** One slow, huge, or poisoned item in a batch
+  delays every item behind it. Per-item timeouts, size caps, and
+  poison-pill quarantine are the defenses; batches of one recoverable
+  failure are the fallback.
+- **Retry amplification.** Naive retry of a whole batch re-executes the
+  succeeded prefix -- the load multiplies precisely when the system is
+  already struggling. The discipline: make batches idempotent or
+  resumable, retry with exponential backoff, jitter, and a hard ceiling.
+
+## 4. Finding the batch size: measure the curve
+
+The batch size is an empirical constant, not a design opinion. Measure
+throughput and p99 latency across batch sizes -- 1, 2, 4, 8, ... to the
+saturation point -- and read the curve:
+
+1. Throughput rises toward an asymptote (the $F/B \to 0$ region); latency
+   rises roughly linearly past the knee.
+2. The knee is where $F/B$ stops mattering: doubling $B$ beyond it moves
+   throughput by a percent and latency by the doubling.
+3. Choose the smallest batch size at or past the knee whose fill delay
+   fits the latency budget -- then halve your confidence and re-measure
+   under production-shaped arrival patterns, not uniform synthetic ones.
+
+Re-measure when the workload or the storage changes. The curve moves;
+a constant chosen two years ago is a rumor.
+
+## 5. In this estate
+
+- **crawlkit** (`~/dev/src/github.com/WyattAu/crawlkit/crates/crawlkit-engine/src/backpressure.rs`)
+  bounds the in-flight batch with a semaphore: `BackpressureController`
+  issues permits up to `max_concurrent`, producers block when the
+  permits are out, and bounded channels carry the results -- the crawl
+  engine in `crawl_engine/mod.rs` wraps its fetch loop in the same
+  pattern (`Semaphore::new(concurrency)`). This is the anti-anti-pattern
+  in code: the "batch" of concurrent fetches has a hard ceiling, so a
+  burst of work becomes backpressure instead of an outage.
+- **starlight-sites** (`search-api/build-search-index.js`) batches its
+  index build explicitly: `batchSize = 20`, a slice-per-batch loop, and
+  `Promise.all` over each slice -- concurrent enough to amortize the
+  round trips, capped so one slow page cannot stall an unbounded
+  in-flight set. The same file caps fetched bodies at 150 KB and wraps
+  requests in a retry helper -- bounding the two axes (size and repeats)
+  that unbounded batching ignores.
+- **retry-backoff** (`~/dev/src/github.com/WyattAu/retry-backoff/src/config.rs`)
+  is the bounded-retry discipline: delay grows as
+  `initial * multiplier^attempt` but is capped at `max_delay`, with
+  jitter spread over 10 percent so thundering herds de-synchronize. It
+  is the "bound the repeats" half of batch safety, extracted into a
+  library so call sites cannot forget the cap.
+
+**Quick check.**
+:::note[Quick check]
+
+1. (E) Write the per-item cost formula for a batch of size $B$ with fixed cost $F$ and marginal cost $c$, and state its limit as $B$ grows.
+2. (M) Explain the Nagle-plus-delayed-ACK interaction that serializes small writes, and the socket option that ends it.
+3. (M) Compute the per-row cost when a 10 ms commit is amortized over batches of 1, 100, and 10,000 rows with 0.1 ms marginal cost per row, and identify where the curve flattens.
+4. (M) An unbounded batch queue meets a burst of a million items. Describe the two failure modes and the structural bound that prevents both.
+5. (M) Why does retrying an entire batch after one poisoned record amplify load, and what three properties make retries safe?
+6. (H) Derive the average fill delay for size-triggered flush at batch size $B$ and arrival rate $\lambda$, and the comparable quantity for a timeout $T$.
+7. (H) A measured curve shows the throughput knee at batch 64; the p99 SLO admits 40 ms and fill delay at 64 is 8 ms. Decide the operating point and defend it.
+8. (H) Group commit lets 50 concurrent transactions share one fsync. Explain what durability guarantee each transaction gets and what property the group as a whole trades away.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: divide the fixed 10 ms by the batch size, add the 0.1 ms, and compare ratios -- the interesting number is the gap between consecutive doublings.
+
+Slot 6: for size-triggered flushing, sketch arrivals uniform over the fill window and average their waits; for timeout flushing, average over the window itself.
+
+</div>
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Per item it is $\frac{F}{B} + c$: the fixed cost spread over the batch plus the marginal per-item work. As $B \to \infty$ the first term vanishes and per-item cost converges to the floor $c$ -- beyond that, bigger batches buy nothing.
+**2.** Nagle holds a partial segment until the ACK for the previous one arrives; delayed ACK withholds that ACK up to ~40 ms hoping to piggyback it on response data. The two wait on each other, so small write-wait-write patterns crawl at one segment per ACK timeout. `TCP_NODELAY` disables Nagle and restores immediate sends.
+**3.** Batch 1: $10 + 0.1 = 10.1$ ms per row. Batch 100: $\frac{10}{100} + 0.1 = 0.2$ ms -- a 50x gain. Batch 10,000: $0.101$ ms -- barely double the floor. The curve has flattened by 100; nearly all of the win was already banked there.
+**4.** Memory first: the queue grows without limit until the process is starved or killed. Then a mega-batch runs: it holds its transaction or connection for seconds, stalling everything queued behind it and tripping downstream timeouts. The structural fix is a bounded batch and a bounded queue, with overflow shed explicitly.
+**5.** The retry re-executes work that already succeeded, so a failing system receives extra load exactly when it can least afford it -- amplification. Safe retries need: idempotent or resumable batches (skip the succeeded prefix), exponential backoff so the system gets room to recover, and a hard attempt ceiling with jitter to break synchronization.
+**6.** Size-triggered: arrivals in a fill window of length $\frac{B}{\lambda}$ wait uniformly from $0$ to that length, so the mean is $\frac{B}{2\lambda}$. Timeout-triggered: the worst case is $T$ and the mean is roughly $\frac{T}{2}$ -- the timeout converts an unbounded tail into a bounded one.
+**7.** Batch 64: it is at the knee, so $F/B$ is spent; fill delay of 8 ms is a fifth of the 40 ms budget, leaving headroom for queueing and retries. Doubling to 128 buys no measurable throughput and doubles fill delay; halving to 32 re-enters the steep fixed-cost region. Operate at 64.
+**8.** Each transaction gets the full durability promise: its effects survive crash once the shared fsync completes, because no member is acknowledged before that. What the group trades is per-transaction timing -- commits within one group complete together rather than each at its own instant.
+
+The trap is picking the batch size from a throughput wish: the knee says
+where gains stop, but the latency budget -- not the curve's plateau --
+sets the ceiling, and a timeout chosen without it converts a throughput
+win into a p99 incident.
+
+</div>
+</details>
+:::
+
+## Cross-References
+
+- [Blocking vs Non-blocking I/O](/performance_engineering/06-blocking-vs-nonblocking-io/) -- the ring
+  that made syscall batching free.
+- [Measuring Before Tuning](/performance_engineering/02-measuring-before-tuning/) -- how to measure
+  the throughput-latency curve instead of guessing the knee.
+- [The Memory Hierarchy](/performance_engineering/01-the-memory-hierarchy/) -- the hardware's own
+  batching: cache lines and prefetchers.
+
+---
+
+## Blocking Vs Nonblocking Io
+URL: https://programming.wyattau.com/performance_engineering/06-blocking-vs-nonblocking-io/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Blocking vs Non-blocking I/O", "url": "https://programming.wyattau.com/performance_engineering/06-blocking-vs-nonblocking-io/"}]
+}
+</script>
+
+**The Defect.** Programmers treat "read from a socket" as a single step. It is
+not. Between the call and the data there can sit a syscall transition, a
+scheduler decision, a thread park, a wakeup, and a second context switch --
+microseconds of machinery per operation, none of it visible in source code.
+At low concurrency this machinery is free. At ten thousand connections it is
+the whole cost model, and the difference between architectures that hold and
+architectures that melt. This chapter makes the waiting explicit: who waits,
+where, and what each model charges for it.
+
+**The One-Line Reveal.** Blocking and non-blocking I/O do not differ in how
+fast they move bytes; they differ in what the thread does while the bytes are
+moving -- sleep, spin, or run someone else's work.
+
+**History.** Dan Kegel's "C10K problem" page (1999) gave the scaling wall its
+name: servers choked near ten thousand simultaneous connections, not because
+hardware lacked capacity but because thread-per-connection spent its budget
+on stacks and context switches. epoll arrived in Linux 2.5.44 (2002),
+readiness-based. io_uring landed in Linux 5.1 (2019) and changed the model
+itself: completion-based, ring-coupled, and able to submit and reap thousands
+of operations per syscall -- or per zero syscalls, under SQPOLL.
+
+## 1. What a blocking read actually costs
+
+Call `read(2)` on a socket with no data queued. The costs, in order:
+
+1. **Syscall entry.** The argument marshalling, the mode switch to kernel,
+   the return. Roughly a few hundred nanoseconds to a microsecond even when
+   the data is already there -- chapter 2's `strace`-visible overhead.
+2. **The park.** The kernel finds the socket buffer empty, marks the task
+   sleepable, and unschedules it. The thread costs nothing while parked --
+   that part is genuinely cheap -- but the *transition* in and out is not.
+3. **Two context switches per wakeup.** When data arrives, an interrupt
+   wakes the thread and the scheduler picks it: one switch to leave,
+   one to come back, each a microsecond-scale affair with cache and TLB
+   damage attached. A server doing one million reads per second can spend
+   entire cores just parking and waking.
+
+The trap people fall into is estimating blocking I/O by the syscall's
+fast-path latency. The fast path is not the model's cost. The model's cost is
+the pair of context switches plus the scheduling latency paid on *every*
+operation that waits -- and at high concurrency, also the memory bill below.
+
+## 2. The C10K lesson: why threads stopped scaling
+
+Thread-per-connection is the most natural architecture in the world, and at
+one hundred connections it is unbeatable. Scale it to ten thousand:
+
+- **Stack memory.** Linux defaults allow an 8 MiB stack per thread. Even
+  touched-on-demand, ten thousand threads commit real memory:
+  $10{,}000 \times 8 \text{ MiB} = 78$ GiB of *address space*, and the
+  touched pages of it are physical. Idle connections are the killer: the
+  model pays per *connection*, but the machine can only afford per *active*
+  connection.
+- **Scheduling pressure.** Ten thousand runnable or sleeping threads mean
+  the scheduler's wake-one path runs constantly. Context switches are not
+  free, and the cache pollution each switch leaves behind taxes every
+  other thread (chapter 1's locality principle, applied to control state).
+- **Kernel object limits.** fd limits, thread limits, and per-thread kernel
+  structures all scale with the thread count, so the ceiling arrives from
+  several directions at once.
+
+The lesson was not "threads are slow." It was: a thread is a *scheduling
+unit*, and when the ratio of idle to active connections is a thousand to
+one, paying a scheduling unit per connection amortizes terribly. The fix
+decouples concurrency from scheduling: fewer threads, each multiplexing
+many connections.
+
+## 3. Non-blocking I/O: readiness vs completion
+
+Set `O_NONBLOCK` on the descriptor and `read` stops sleeping: with no data
+it returns `-EAGAIN` immediately. That converts "wait" into "ask again," and
+the *demultiplexer* tells you when asking is worthwhile. Two families:
+
+- **Readiness model (epoll, kqueue, poll).** You register descriptors and
+  the kernel reports *"this one is ready"* -- then you perform the actual
+  `read` yourself, as a second syscall, possibly racing other events and
+  handling partial reads. The kernel told you *when*; your code does
+  *what*.
+- **Completion model (io_uring).** You submit the operation itself --
+  "read 4096 bytes into this buffer" -- and the kernel reports *"done, here
+  are your 4096 bytes"* when it finishes. Asking and doing are one step.
+  The event is the *result*, not the *opportunity*.
+
+Readiness models carry a subtle cost: the ready-check and the operation are
+two syscalls per event, and level-triggered loops re-report the same
+descriptor until drained. Completion models collapse the pair and, because
+the kernel knows the full operation (not just the readiness bit), it can
+batch, reorder, and chain them. That difference is the entire value
+proposition of io_uring, and the reason the deep dive below spends its
+length there.
+
+## 4. async/await: compiler-managed state machines
+
+`async/await` syntax compiles each asynchronous function into a state
+machine. Every `.await` is a potential suspension point: the compiler
+partitions the function's locals across the states, and the machine's
+stored state is exactly the locals live across the await. Three properties
+matter for performance:
+
+- **State size = maximum live locals.** The machine holds one copy of the
+  largest cross-await live set, not the whole stack frame. A well-factored
+  function yields a small machine; a function that holds a 4 KiB buffer
+  across an await yields a 4 KiB state. Buffers across awaits are why
+  pooled buffers (below) pair so well with async code.
+- **Zero-cost suspension.** Suspending is storing a state, not parking an
+  OS thread: nanoseconds, no syscall, no scheduler. The executor polls a
+  ready queue of state machines with a small thread pool -- many logical
+  tasks, few physical threads. This is the C10K fix expressed in language
+  semantics.
+- **Blocking is betrayal.** The model works only if tasks yield. One
+  blocking call in a task parks the whole worker thread and stalls every
+  task sharing it -- the classic "one sync DNS lookup killed my latency"
+  incident. The discipline is the cost of the model.
+
+Blocking code, viewed through this lens, is a state machine stored *in the
+kernel* as a parked thread. Async moves that state to user space, where it
+is smaller and cheaper to switch.
+
+## 5. When blocking is fine: the honest cost table
+
+This track is performance engineering, not aesthetic puritanism. Blocking
+I/O is the correct choice in a large share of real programs, and the honest
+comparison says so:
+
+<div class="table-wrap">
+
+| Scenario | Blocking verdict | Why |
+| --- | --- | --- |
+| One connection, sequential requests | wins outright | no multiplexing needed; simplest possible code |
+| Thread-per-connection, under ~1K connections | fine | stacks and switches affordable; clarity wins |
+| CLI tools, batch jobs, scripts | wins outright | concurrency is zero; async adds nothing but states |
+| Ten thousand mostly-idle connections | loses badly | pays per connection; multiplex instead |
+| Mixed hot/cold connections at scale | needs care | multiplex the hot set; keep the cold on threads if you must |
+
+</div>
+
+The simplicity dividend is real and enormous: blocking code has no state
+machines to reason about, no executor, no cancellation semantics, and
+errors propagate by return value. Chapter 2's rule applies unchanged --
+measure the concurrency first. If the measured concurrency is one, the
+non-blocking machinery is pure overhead wearing a fashionable syntax.
+
+## 6. The io_uring deep dive
+
+io_uring is two ring buffers over shared memory between user space and the
+kernel:
+
+- **The submission queue (SQ).** User space writes operation descriptors
+  (SQEs) -- opcode, fd, buffer pointer, length, user_data token -- as plain
+  memory writes. Submitting is a store, not a syscall; `io_uring_enter`
+  flushes many SQEs per call, and with the SQPOLL flag a kernel thread
+  drains the ring continuously, making submission literally syscall-free.
+- **The completion queue (CQ).** The kernel writes completion events
+  (CQEs) -- the submitted `user_data` echoed back plus the result code --
+  back into shared memory. The application reaps them in a batch, with no
+  per-event call.
+
+Three further mechanisms change the calculus:
+
+- **Registered (pinned) buffers.** `IORING_REGISTER_BUFFERS` maps a fixed
+  pool once; subsequent reads and writes reference slots by index. The
+  per-operation address mapping disappears, and the kernel can use
+  zero-copy paths against known pages. The application-level invariant is
+  *stable addresses*: the pool must never move a slot after registration,
+  and a slot stays owned by one in-flight operation until its completion.
+- **Chained operations.** `IOSQE_IO_LINK` sequences operations so the
+  next runs when the prior completes -- read-then-write with no
+  re-submission and no userspace round trip between them. A proxy relay
+  becomes one chain, not a loop of events.
+- **Multishot operations.** One submission yields completions repeatedly
+  (a poll that fires on every readiness, an accept that yields every
+  incoming connection) until cancelled or armed once per discipline you
+  choose. Fewer submissions, less per-connection kernel churn.
+
+Why this changes the batching calculus (chapter 7's subject): when an
+operation costs a syscall pair, batching N operations saves N-1 syscalls
+but complicates the code. When an operation costs a memory write into a
+ring, queuing one hundred of them and flushing once is the *natural*
+pattern -- the ring is a batching surface by construction.
+
+## 7. In this estate
+
+- **uring-kit** (`~/dev/src/github.com/WyattAu/uring-kit/src/engine.rs`)
+  defines the completion seam as the `Engine` trait: every operation
+  (`read`, `write`, `connect`, `accept`, `close`, `splice_pump`) returns
+  `Poll::Done(u32)` or `Poll::Pending`, with completions delivered as
+  `Cqe { token, result }` from `poll`. The dispatch pattern is the
+  chapter in miniature: submit with tokens, drive the ring, match CQEs by
+  token, re-arm persistent state -- and `accept` keeps exactly one
+  outstanding SQE per listener, because unbounded re-arming accumulates
+  SQEs and exhausts the submission queue.
+- **uring-kit** (`~/dev/src/github.com/WyattAu/uring-kit/src/buffer.rs`)
+  is the registered-buffer pool: `BufferPool` pre-allocates fixed slots
+  with *stable addresses*, so the hot path never calls an allocator and
+  the kernel writes received bytes directly into a slot. Pool exhaustion
+  is deliberate backpressure -- `take` returning `None` means "stop
+  reading, TCP will do the rest." Note the 64-bit `Token` (in
+  `token.rs`): op, generation, and slot packed into one `user_data` word,
+  with the generation guarding stale completions for reused slots.
+- **uring-kit** (`~/dev/src/github.com/WyattAu/uring-kit/src/net.rs`)
+  shows the socket-setup half: `SO_REUSEPORT` listeners so each worker
+  binds the same address for share-nothing per-core accept,
+  `set_nodelay` (request latency over Nagle -- chapter 7 returns to
+  this), and aggressive keepalive so dead peers surface in seconds. The
+  supporting cast in `uring.rs` queues SQEs without a syscall and lets
+  `poll` batch the submit -- or leaves it to the SQPOLL kernel thread
+  entirely.
+
+**Quick check.**
+:::note[Quick check]
+
+1. (M) Trace the path between a `read()` call on an empty socket and the calling thread running again, counting the context switches.
+2. (E) Distinguish a readiness model from a completion model, and place epoll and io_uring on the correct sides.
+3. (M) Compute the memory committed by 10,000 threads with 8 MiB stacks versus 10,000 sessions holding one 4 KiB buffer and one 8-byte token each.
+4. (M) Why did thread-per-connection survive at a hundred connections but collapse near ten thousand, when per-request CPU cost was unchanged?
+5. (H) An epoll server drains readiness with one `read` per event. Explain the per-event syscall count and how a completion model reduces it.
+6. (H) A service holds a 16 KiB request buffer across every `await`. What does this do to task state size, and name the structural fix.
+7. (H) Design the accept path for a 32-core share-nothing server: the socket option per listener, and why one outstanding accept SQE per listener beats unbounded re-arming.
+8. (H) Registered buffers demand an invariant from the pool owning the slots. State the invariant and what breaks if a slot's address changes.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: convert everything to one unit first -- a 4 KiB buffer against an 8 MiB stack is a factor of two thousand per connection.
+
+Slot 7: think about what the submission queue holds while accepts are arriving faster than they complete, and what a kernel-side per-worker queue does to thundering herds.
+
+</div>
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Syscall entry first, then the kernel finds the buffer empty and unschedules the thread (a park); when data arrives an interrupt wakes it and the scheduler picks it. Two context switches in total, each at microsecond scale with cache and TLB pollution attached.
+**2.** Readiness means the kernel announces an fd *can* do work and the program then issues the operation itself as a further syscall; completion means the program submitted the operation and the kernel reports the finished result. epoll is readiness; io_uring is completion.
+**3.** Threads: $10{,}000 \times 8 \text{ MiB} \approx 78$ GiB of address space. Sessions: $10{,}000 \times (4096 + 8)$ bytes $\approx 41$ MB. Three orders of magnitude apart -- the reason per-connection scheduling units stop scaling.
+**4.** The CPU per request never changed; the *idle* connections changed. Thread-per-connection pays a stack and scheduler presence per connection regardless of activity, so a thousand-to-one idle ratio makes the memory and switching bill dominate the useful work.
+**5.** Two syscalls per event: one notification, one performing the read -- and level-triggered epoll repeats the notification until the buffer is drained. A completion model merges them into one submitted operation whose CQE carries the result, so the pair collapses to a single ring round trip.
+**6.** The buffer lives in the state machine, so every task of that type carries roughly 16 KiB of stored state instead of nanoseconds-scale locals. The structural fix is pooling: acquire a buffer from a fixed pool for the operation's lifetime and return it before the await ends.
+**7.** One `SO_REUSEPORT` listener per worker, each bound to the same address, so the kernel hashes incoming connections across per-core accept queues. Keep exactly one outstanding accept per listener: extra re-arms pile up as SQEs and can exhaust the submission queue under a connection storm.
+**8.** Stable addresses: a slot registered with the kernel must keep its address and stay owned by one in-flight operation until its completion is consumed. A moved or early-reused slot makes the kernel read or write memory the program believes is elsewhere -- silent corruption or data routed to the wrong session.
+
+The trap is pricing the model by syscall fast-path latency: the fast path
+is not the cost. The cost is the park-wake pair per waiting operation plus
+the per-connection memory, which is exactly what ten thousand idle
+connections turn from noise into architecture.
+
+</div>
+</details>
+:::
+
+## Cross-References
+
+- [Measuring Before Tuning](/performance_engineering/02-measuring-before-tuning/) -- measure the
+  concurrency and the syscall profile before choosing a model.
+- [Batching](/performance_engineering/07-batching/) -- why rings make batching the natural pattern.
+- [Concurrency](/concurrency/) -- the scheduling and state-machine machinery under async/await.
+
+---
+
+## Compile Time Vs Runtime
+URL: https://programming.wyattau.com/performance_engineering/08-compile-time-vs-runtime/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Compile Time vs Runtime", "url": "https://programming.wyattau.com/performance_engineering/08-compile-time-vs-runtime/"}]
+}
+</script>
+
+**The Defect.** Every runtime decision is work performed on every
+execution: the branch evaluated, the indirect call resolved, the value
+fetched, the type tag inspected. Some of that work could have been done
+once, before the program ever ran -- if only the compiler had known
+enough. Compile-time versus runtime is not a syntax debate; it is an
+accounting question: which costs move out of the per-call ledger into
+the one-time ledger, and what does the move itself cost in binary size,
+compile minutes, and rigidity?
+
+**The One-Line Reveal.** Knowledge the compiler has at compile time
+becomes absent instructions; knowledge it lacks becomes branches, loads,
+and indirect calls that repeat the same discovery on every execution.
+
+**History.** The specialization idea is as old as FORTRAN (1957), whose
+compiler unrolled loops and propagated constants in an era when every
+instruction counted. C++ templates (1988) industrialized it:
+monomorphized code so aggressive that the STL's `sort` beats C's `qsort`
+largely by inlining the comparator. Rust chose the same model for
+generics; Java and C# chose runtime JITs that specialize by observation;
+Go kept interfaces dynamic with escape-hatch generics. PGO, matured in
+the 2000s and now routine in browsers and operating systems, added the
+final twist: let the *profile* decide what deserves specialization.
+
+## 1. The spectrum: knowledge moves work
+
+Place every design on one axis: how much the compiler knows at the call
+site.
+
+- **Full knowledge** (constants, concrete types, sized loops): the
+  optimizer folds, dead-codes, and vectorizes. The runtime pays zero
+  discovery.
+- **Partial knowledge** (a trait object, a runtime-shaped value):
+  branches and indirect calls remain, but one machine code copy serves
+  all inputs.
+- **No knowledge** (config-file-driven behavior, scripting): an
+  interpreter or reflection layer pays per *access*.
+
+Moving a decision left shrinks the runtime ledger and grows the
+one-time ledger: bigger binary, longer build, less flexibility to change
+behavior without recompiling. Nothing in this chapter escapes that
+conservation law. The craft is spending compile time only where the
+runtime ledger is audited most often -- which is why chapter 2 comes
+first, not last.
+
+## 2. Inlining: the multiplier, not the saving
+
+Inlining a call saves the call overhead -- a few nanoseconds -- and
+everyone who stops the analysis there underestimates it by two orders
+of magnitude. Inlining is the *enabler* of the optimizer's whole
+cascade, because it merges two optimization scopes into one:
+
+- **Constant folding across the boundary.** A call with constant
+  arguments becomes a constant result once the body is visible; the
+  arithmetic runs at build time, not per call.
+- **Dead branch elimination.** With the argument's value known, each
+  `if config.enabled` inside the callee collapses; whole code paths
+  stop existing in the binary.
+- **Vectorization.** A loop calling a small function per element cannot
+  auto-vectorize while the call is opaque; inline the function and the
+  SIMD planner sees a flat arithmetic loop it can lay across lanes.
+- **Escape analysis and allocation removal.** The callee's heap
+  allocation becomes visible to the caller's optimizer, which can
+  often prove it never escapes and eliminate it.
+
+Virtual dispatch breaks the cascade at its first link: an indirect call
+is a black box to the optimizer, so nothing downstream of it -- folding,
+dead branches, vectorization -- can happen. The vtable cost is not the
+extra indirection; it is the *opacity*.
+
+## 3. Monomorphization and generics vs the vtable
+
+Generics in Rust and C++ are compiled per concrete type: one machine
+code copy per instantiation, each with types resolved and call targets
+direct. The vtable alternative (trait objects, virtual methods,
+interface calls) keeps one copy, dispatches through a table of function
+pointers, and pays per call: a load of the function pointer, an
+indirect branch the predictor must learn, and an optimization wall.
+
+The predictor point deserves honesty. A hot monomorphic call site is a
+single target the branch predictor nails after warmup; an indirect call
+with a stable receiver class is also predicted well in practice. The
+*measured* dispatch overhead on a hot, monomorphic-in-practice path is
+often small. The inlining wall is the real bill: specialization wins
+not because the call was slow but because specialization made
+everything *around* the call optimizable. Small generic functions used
+in hot loops are the canonical case; a fat middleware component called
+once per request is not.
+
+## 4. Constant folding and const evaluation
+
+The end of the spectrum: compute at build time. Table-driven code
+becomes literal data (a CRC table, a sine LUT) with no init cost and no
+first-call latency; type-level bit layouts are checked by the compiler
+rather than asserted by the runtime; whole subcomputations vanish from
+the instruction stream. Rust's `const fn` and C++'s `constexpr` move
+arbitrary bounded computation into the compiler. The performance effect
+is total for the folded part -- zero instructions, zero memory, zero
+branch mispredicts -- and the price is compile time and, for large
+tables, binary size. It is specialization taken to its limit: not
+"fewer instructions," but *none*.
+
+## 5. PGO and LTO: outsourcing the decision to the profile
+
+Two whole-program techniques land where hand specialization is
+unreliable:
+
+- **PGO** (profile-guided optimization) instruments or samples a real
+  run, then rebuilds using the observed truth: hot functions get inlined
+  aggressively, branches are laid out for their taken path, cold paths
+  are moved out of line. It specializes the code for *measured*
+  behavior, which fixes the classic mistakes -- guessing wrong about
+  which branch is hot -- and typically yields high single-digit to
+  low double-digit percent on branchy, dispatch-heavy code.
+- **LTO** (link-time optimization) removes the compilation-unit wall,
+  letting the optimizer inline and prune across crate and library
+  boundaries. Cross-module constant propagation and dead-code
+  elimination become possible; the price is link time and memory.
+
+Both are "specialize the hot 5%" executed by the toolchain, using
+evidence instead of the developer's intuition -- which is exactly what
+chapter 2 says the intuition cannot supply.
+
+## 6. The honest trade
+
+Compile-time specialization is not free, and pretending otherwise is
+how codebases drown:
+
+- **Binary size.** Every monomorphized instantiation is a full copy. A
+  generic over 12 concrete types with 2 KB per instantiation emits
+  24 KB where one shared copy would do; multiplied across a large
+  generic surface, the binary and its instruction cache footprint
+  (chapter 1) grow together.
+- **Compile minutes.** Template- and generic-heavy code compiles
+  dramatically slower, and incremental rebuilds suffer with it. This
+  is a *productivity* cost paid by every developer, every day, in
+  exchange for a *runtime* cost paid on a path that might not be hot.
+- **Error opacity.** Deep instantiation chains produce error messages
+  and stack traces that are technically precise and practically
+  unreadable.
+- **Rigidity.** Dynamic dispatch's one genuine superpower is extension
+  without recompilation: plugins, hot-swappable components, and
+  heterogeneous collections where the type mix is genuinely unknowable.
+
+## 7. The decision procedure
+
+1. **Measure** (chapter 2): profile before touching anything; a
+   baseline beats an opinion.
+2. **Identify the hot 5%:** the handful of functions owning the cycles.
+   Everything else defaults to the flexible option.
+3. **Specialize there:** concrete types, generics, const data, and
+   inlining hints go only where the profile says the per-call ledger is
+   audited millions of times per second.
+4. **Keep the seams dynamic at the edges:** plugin boundaries,
+   configuration-driven behavior, and rarely-called paths stay behind
+   dynamic dispatch -- cheap because they are cold.
+5. **Re-measure:** if the specialization moved no cycles, revert it and
+   keep the flexibility.
+
+## 8. In this estate
+
+- **fetch-kit** (`~/dev/src/github.com/WyattAu/fetch-kit/src/lib.rs`)
+  specializes the typed hot path: `fetch_with_fallback<T:
+  DeserializeOwned>` is generic over the response type, so each `T`
+  gets monomorphized decode code with serde's generated parser inlined
+  at the call site -- no type tags, no dynamic decode dispatch, per-type
+  copies paid once at compile time.
+- **fetch-kit** (`~/dev/src/github.com/WyattAu/fetch-kit/src/middleware/chain.rs`)
+  draws the seam the other way at the edge: the middleware stack is
+  `Arc<[Arc<dyn Middleware>]>` -- deliberate vtable dispatch, because
+  middleware is a plugin surface composed at runtime, called a handful
+  of times per request, and monomorphizing it would buy nanoseconds
+  while charging compile time for every future middleware. One generic
+  hot path, one dynamic seam: both decisions in the same crate.
+- **uring-kit** (`~/dev/src/github.com/WyattAu/uring-kit/src/token.rs`)
+  is const-eval discipline: the 64-bit completion token packs op,
+  generation, slot, and aux fields at bit offsets defined as associated
+  constants (`OP_BITS`, `SLOT_SHIFT`, ...), with the layout checked by
+  the type system -- no runtime parsing, no reflection, and the
+  extraction arithmetic folds to shifts and masks. And the sibling
+  `buffer.rs` shows the honest refusal: pool size and slot size are
+  constructor parameters, not const generics, because the kernel needs
+  one registration granularity per pool -- runtime flexibility chosen
+  where specialization would buy nothing.
+
+**Quick check.**
+:::note[Quick check]
+
+1. (E) Define monomorphization, and contrast its call sites with vtable-dispatched calls in machine code terms.
+2. (M) Why does a virtual call disable the optimizer's cascade rather than merely adding an indirection?
+3. (M) A generic is instantiated with 12 concrete types at 2 KB of code each. Compute the emitted size versus one shared copy, and name the second-order cache cost.
+4. (M) Constant propagation meets a call whose arguments are compile-time constants. Trace what the function body becomes after inlining.
+5. (M) What does PGO know that static analysis cannot, and which classic mistakes does it eliminate?
+6. (H) A request pipeline calls middleware once per request but its inner data transformation millions of times per second. Design the dispatch strategy for each half and justify both.
+7. (H) A profiler shows five functions owning 80 percent of cycles. Construct the specialization plan: what gets concrete types and const data, what stays generic or dynamic, and why.
+8. (H) Explain why a plugin architecture should keep dynamic dispatch at its boundary even after a profile shows the dispatch is measurable, and what property of plugins makes this rational.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: once the body is visible with known arguments, every `if` on them has a known direction -- ask what remains of the function when all branches have resolved.
+
+Slot 6: dispatch frequency is the deciding variable -- one call per request and millions per second are not the same problem, so they should not share a mechanism.
+
+</div>
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Monomorphization emits one specialized copy per concrete type, with call targets resolved to direct addresses at build time. A vtable call loads a function pointer from a table and jumps indirectly through it. The first is a static call the optimizer can see through; the second is opaque.
+**2.** The indirect target is unknown at compile time, so the compiler cannot inline the callee -- and inlining is the prerequisite for constant folding, dead-branch elimination, and vectorization across the boundary. The indirection itself is cheap; the lost visibility kills everything downstream.
+**3.** $12 \times 2 \text{ KB} = 24$ KB versus one 2 KB copy -- twelvefold. Second order: the larger instruction footprint evicts more of the icache, so even *unused* instantiations tax the hot code's cache residency (chapter 1's principle applied to instructions).
+**4.** The arguments' values flow in, each branch on them resolves to a fixed direction, dead paths are deleted, and arithmetic on constants folds -- the body typically reduces to a constant (or nothing), so the call site ends up loading a literal with no function remaining at all.
+**5.** PGO knows the *actual* runtime frequencies: which branches are taken, which calls are hot, which functions truly matter. It eliminates the guessing class -- the developer's wrong assumptions about hot paths -- and lays out and inlines code according to measured behavior rather than intuition.
+**6.** Middleware: dynamic dispatch behind a trait object -- called roughly once per request, so the vtable cost is noise, while generic monomorphization would charge every future middleware a compile-time tax. Inner transform: full specialization -- concrete types, inlined, const data where possible, because millions of calls per second is where the cascade's wins live.
+**7.** The five hot functions get concrete types, aggressive inlining, and hoisted constant data -- the measured ledger justifies compile time and binary size there. Everything else stays generic or dynamic by default. Then re-measure: if cycles did not move, revert and keep the flexibility.
+**8.** Plugins exist precisely to be composed, replaced, and extended without recompiling the host -- runtime flexibility is their *product*, not an accident. Monomorphizing against known plugin types would freeze the extension surface at build time and forfeit the property that justified the architecture.
+
+The trap is specializing on principle instead of evidence: a vtable is
+cheap when it is cold, and a generic is expensive in compile minutes
+even when it is fast -- only the profile can tell you which ledger the
+function is actually on, which is why measuring comes before both.
+
+</div>
+</details>
+:::
+
+## Cross-References
+
+- [Measuring Before Tuning](/performance_engineering/02-measuring-before-tuning/) -- the profile that
+  decides where specialization is earned.
+- [The Memory Hierarchy](/performance_engineering/01-the-memory-hierarchy/) -- why binary size is an
+  icache question too.
+- [Generic Programming](/templates_and_metaprogramming/1_generic_programming/) -- the language-level
+  mechanics of templates and generics in depth.
+- [Compile-Time Computation](/templates_and_metaprogramming/3_compile_time_computation/) -- the
+  const-eval end of the spectrum, worked through in the templates track.
+
+---
+
+## Heap Memory And Allocators
+URL: https://programming.wyattau.com/performance_engineering/03-heap-memory-and-allocators/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Heap Memory and Allocators", "url": "https://programming.wyattau.com/performance_engineering/03-heap-memory-and-allocators/"}]
+}
+</script>
+
+**The Defect.** Programmers treat allocation as free because the syntax is
+free: `new`, `malloc`, `vec![]` all read like variable declarations. Each one
+is a function call into a subsystem that must find a suitably sized hole,
+update its bookkeeping, and remember enough to undo it later -- tens to
+hundreds of nanoseconds per call, with a second bill at deallocation time. On
+a hot path that allocates per request, per message, or per token, the
+allocator quietly becomes one of the largest line items in the profile, and
+it never appears in the source as anything but ordinary object creation.
+
+**The One-Line Reveal.** Stack allocation is one arithmetic instruction;
+heap allocation is a search problem -- and every search problem you can move
+off the hot path is latency you get back.
+
+**History.** Doug Lea's malloc (dlmalloc, 1987+) established the free-list
+design every modern allocator still recognises. Wolfram Gloger added
+arenas for multi-thread scaling; Jason Evans built jemalloc (2006) around
+explicit size classes and per-thread caches, and Google's tcmalloc and
+Microsoft's mimalloc pushed the same thread-cache idea further. The default
+allocator on Linux, glibc's ptmalloc, is a descendant of that lineage -- good
+enough for most programs, and replaceable through a stable interface when
+your workload is not most programs.
+
+## 1. Stack versus heap: the mechanics
+
+When a function runs, its local variables live in a stack frame addressed
+relative to the stack pointer. "Allocating" a local means subtracting its
+size from the stack pointer register -- one instruction, often fused into the
+function prologue. Deallocation is the inverse add at function exit. There is
+no search: the frame's address was determined the moment the frame was
+entered, its lifetime is bracketed by the call, and its memory is reclaimed
+wholesale, in constant time, with zero bookkeeping. The stack is also cache
+hot by construction: it is touched constantly, so its top pages almost always
+reside in L1, and each frame reuses the same physical memory the last call at
+that depth used.
+
+The heap is the opposite contract: allocate at an arbitrary time, free at an
+arbitrary later time, in any order. That freedom costs a manager. The
+allocator maintains a ledger of which regions are live and which are free,
+answers "where can I put $n$ bytes?" by searching that ledger, and updates it
+on every allocation and every free. Even the cheapest path -- a size-class
+hit in a per-thread cache -- is several instructions of bookkeeping plus a
+cache line of allocator metadata that would not otherwise be touched. The
+expensive paths involve a lock, a bin search, or a system call
+(`brk`/`mmap` to get more memory from the kernel, which is orders of
+magnitude slower again).
+
+The practical rule falls out directly: values whose lifetime matches a scope
+belong on the stack, and heap allocation should be reserved for values that
+outlive the scope, change size, or are too large to be safe on the stack
+(the default stack is typically 1 to 8 MiB; a careless
+`[[0u8; 8_388_608]]` on a worker thread ends the process). Every heap
+allocation you can hoist to the stack is a search you delete.
+
+## 2. What malloc and free actually do
+
+A general-purpose allocator must serve any size, any lifetime pattern, any
+thread count -- so it classifies. Requests are rounded up to **size classes**
+(a 24-byte request may be served from a 32-byte slot), and free blocks are
+kept in **bins** per class. A small allocation is typically:
+
+1. Round the request up to a size class.
+2. Check the thread-local cache for a free block of that class (lock-free on
+   modern allocators; ptmalloc takes an arena lock here).
+3. Pop a block, write the class and size into the block's header, return.
+
+The header is why "I asked for 24 bytes" never costs 24 bytes: rounding plus
+overhead commonly bills 32, 48, or 64. `free` is the mirror image -- identify
+the class, push the block back onto the freelist, occasionally coalesce
+neighbours. Both paths touch allocator metadata that lives interleaved with
+your data, so a workload streaming through millions of small objects also
+streams through millions of bookkeeping lines, displacing your working set.
+
+Two failure modes of the ledger deserve names. **Internal fragmentation** is
+the waste inside an allocation: the difference between the class size and
+the request. **External fragmentation** is waste in the freelist itself:
+enough total free memory exists, but never in contiguous runs big enough for
+the next large request, so the allocator goes back to the kernel for more
+while holding usable holes. Large requests (above the mmap threshold,
+typically 128 KiB) bypass the bins and go straight to `mmap`, whose pages
+come back to the kernel in full at free time -- which is why huge
+allocations can be *cheaper per byte* than modest ones.
+
+## 3. Allocation patterns that hurt
+
+**Frequent small allocations.** The per-object `new` is the classic tax: a
+parser allocating a 24-byte AST node per token pays the size-class round-up,
+the cache lookup, the header write, the eventual free, and the metadata
+cache misses -- all multiplied by token count. The allocator's own state
+grows with the churn, and the deallocation side is the one people forget:
+`free` costs roughly as much as `malloc`, so "allocation-heavy" really means
+"malloc-and-free-heavy".
+
+**Reallocation growth.** A `Vec`/`std::vector` grown by repeated `push`
+doubles capacity as it fills: the $n$-th growth allocates a new block, copies
+every element, and frees the old one. The doubling makes the amortised cost
+$O(1)$ per push, which is why the policy exists, but a loop that pushes a
+million elements performs about twenty full copies of ever-larger buffers,
+and each abandoned block fragments the heap a little. Grown by ones instead
+of doubling (some resizable containers in other languages do this), the same
+loop would be $O(n^2)$ in copying. The fix is not a different container; it
+is telling the container the target size up front.
+
+**Pointer chasing.** Objects scattered across the heap one `new` at a time
+end up on allocator-distant addresses, so traversing them is a cache miss per
+hop -- chapter 1's linked-list story. This is where allocation and layout
+meet: the fix (contiguous storage, indices instead of pointers, arenas that
+allocate siblings together) is an allocation decision that repairs a memory
+hierarchy problem.
+
+## 4. The fixes: reserve, pool, reuse
+
+**Reserve up front.** If the final size is known or bounded, say so:
+`Vec::with_capacity(n)` in Rust, `reserve(n)` in C++, `make([]T, 0, n)` in
+Go. One allocation replaces twenty, and the container never reallocates past
+its last growth. This is the cheapest of all the fixes because it is a
+one-line change with no design cost.
+
+**Arenas and pools.** An **arena** (bump allocator, region, monotonic
+buffer) owns a large slab and hands out pointers by advancing an offset --
+allocation degenerates to `ptr = base + used; used += n`, a couple of
+instructions with no per-object bookkeeping at all. Freeing is wholesale:
+drop the arena when the request, frame, or parse finishes. The contract that
+makes it work is *lifetime uniformity* -- everything allocated from the
+arena dies together. A **pool** (fixed-slot free list) is the same idea for
+steady-state churn: pre-allocate $k$ equal objects, lend and return slots.
+Pools trade allocation latency for a capacity contract: when the pool is
+empty you either block or fall back, so sizing it is part of the design.
+
+**Object reuse.** Resetting a buffer instead of reallocating it keeps the
+memory hot in cache and the allocator out of the loop entirely. This is
+where the sharpest systems code lives -- and where bugs live too
+(use-after-reset aliasing), so it earns its place only where the profile
+says so.
+
+## 5. Custom allocators
+
+C++ has the most developed machinery: every container is parameterised on an
+allocator type, and since C++17 `std::pmr` provides ready-made policies --
+`monotonic_buffer_resource` (an arena over a stack or member buffer) and
+`synchronized_pool_resource` (a pool) -- selected at the *type* level, so a
+`std::pmr::vector` wired to a request-scoped arena needs no global state.
+Rust takes the opposite seam: the `GlobalAlloc` trait swaps the *global*
+allocator (jemalloc, mimalloc) for the whole process, and the generic
+`alloc` trait or crates like `bumpalo` give container-local arenas where you
+need them. The global seam is easier to adopt and measure; the type-level
+seam lets two subsystems in one process use different policies safely. Both
+exist so the allocator can be *matched to the workload* -- allocation-heavy
+server, parser, or batch job -- instead of accepted as weather.
+
+## 6. When the default allocator is fine
+
+The counterpoint, and it matters: most programs should never think about
+this. A CLI tool, a build script, a report generator -- their allocation
+counts are small and their hot paths are elsewhere. The default allocator is
+also far better than its reputation on mixed workloads, and a custom
+allocator is a real cost: a new failure mode (pool exhaustion, arena
+lifetime bugs), tuning surface, and portability baggage. The discipline is
+chapter 2's: measure, find allocations on a hot path, then reach for
+`with_capacity` (free), then arenas or a global allocator swap (bounded,
+measurable). Pre-optimising allocation in cold code buys a profiler
+anomaly of its own -- time spent building infrastructure that changes
+nothing observable.
+
+## 7. In this estate
+
+- **uring-kit** (`~/dev/src/github.com/WyattAu/uring-kit/src/buffer.rs`)
+  is the pool pattern in production form: `BufferPool::new(capacity,
+  buf_size)` pre-allocates every slot as an exact-size `Box<[u8]>` up front
+  and comments the intent outright -- "the hot path never calls `malloc`".
+  Slots have stable addresses so the kernel can be handed them once
+  (`IORING_REGISTER_BUFFERS`); a LIFO `Vec<u32>` free list lends and
+  returns slot indices, an operation that is a `pop` and a `push`, not an
+  allocator round-trip. Exhaustion is handled by backpressure
+  (`take` returning `None`), not by silently growing the pool.
+- **fetch-kit** (`~/dev/src/github.com/WyattAu/fetch-kit/src/middleware/chain.rs`)
+  shows the reserve fix at chain-construction time: the middleware
+  collection is built with `Vec::with_capacity(self.middleware.len() + 1)`,
+  sized exactly for the chain plus the appended default -- one allocation,
+  no growth doubling, on a path that runs for every client built.
+- **aperture-vault** (`~/dev/src/github.com/WyattAu/aperture-vault/crates/cas/src/lib.rs`)
+  reserves for a different shape: a hex encoder starts from
+  `String::with_capacity(Self::LENGTH * 2)` because the output length is a
+  pure function of the input -- the case where with_capacity is not an
+  estimate but an exact bill.
+- **clawdius** (`~/dev/src/github.com/WyattAu/clawdius/crates/clawdius-core/src/llm/cache.rs`)
+  shows the cost side of reuse: every cache hit returns `entry.response.clone()`,
+  a full deep copy of a stored completion, allocating on the read path of
+  the hottest cache in the system. Correct and simple -- and the first
+  place a profiler would point if cache traffic ever dominated.
+
+**Quick check.**
+:::note[Quick check]
+
+1. (E) Trace what happens for `let v = vec![0u8; 4096]` in Rust: which parts of `v` live on the stack, which live on the heap, and which single bookkeeping record makes the eventual `free` possible?
+2. (E) Contrast frame exit with heap free: why does returning from a function reclaim its locals in constant time with no search, while freeing one heap object runs a non-trivial procedure?
+3. (M) A parser allocates one 24-byte node per token over 10 million tokens. Itemise the per-node costs beyond the payload bytes under a size-class allocator, and identify which cost survives even after the node is freed.
+4. (M) A `Vec` grows from one element to 1,024 by repeated push under the doubling policy. Count the reallocations, tally the total elements copied, and compare both against a single `with_capacity(1024)` construction.
+5. (M) Design A returns a freshly allocated 64-byte response object per request; design B lends slots from a pre-sized pool of 1,024. Compare them under throughput, then state the new failure mode B introduces and the knob that manages it.
+6. (H) A service's RSS climbs under load and never returns to baseline after idle. Walk the two fragmentation mechanisms that produce such a floor, and name the allocator feature or tuning knob that masks each one.
+7. (H) For a request-scoped parse, describe the monotonic arena contract: the operation allocation becomes, why wholesale teardown is safe, and the workload property that must actually hold for that safety to be true.
+8. (H) Compare selecting an allocation policy via C++ `std::pmr` types versus a process-global `GlobalAlloc` swap in Rust: where the choice is made, what mixing policies costs in each, and when the global swap is the pragmatic pick.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: the doubling schedule is 1, 2, 4, ... up past 1,024; add up what got copied at each step and notice the total is close to the final length itself.
+
+Slot 7: wholesale teardown is only sound if nothing outlives the arena -- ask what code pattern quietly breaks that premise and how a borrow checker or a discipline review catches it.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The stack holds the three-word control structure -- pointer, capacity, length -- while the 4,096 payload bytes come from the allocator and sit behind the pointer. The eventual `free` is possible because the header the allocator wrote in front of the block records the size class and the owning arena, so deallocation needs no help from the value itself.
+**2.** A frame's extent is fixed at call time, so exit restores the stack pointer -- one arithmetic instruction, no state consulted. Heap free must find the owning arena or bin, write coalescing and freelist metadata, and possibly notify a thread cache: a procedure, not an instruction, because the allocator's ledger must stay consistent with an arbitrary free order.
+**3.** Per node: class round-up from 24 to 32 bytes, freelist cache lookup, header write, plus the free-side push back onto the freelist -- and the metadata cache misses on both sides. What survives freeing is the 8 bytes of internal fragmentation and the allocator bookkeeping lines still occupying the heap, which is why RSS ratchets rather than returning.
+**4.** The schedule is 1, 2, 4, 8, ..., 1,024: ten reallocations past the initial one, and the copies sum to roughly 1,023 element moves -- nearly the entire final buffer is copied once in total. `with_capacity(1024)` performs one allocation and zero copies; the growth loop's real bill is the ten abandoned blocks it scatters across the heap.
+**5.** A pays allocation plus free plus header traffic per request; B pays a freelist pop and push, so its per-request allocator cost is near zero and its tail latency is stable. B's new failure mode is pool exhaustion -- the pool is a capacity contract, so sizing is now a load question, managed by a backpressure or fallback knob rather than by unbounded growth.
+**6.** Internal fragmentation: freed small blocks stay stranded in their size classes, unavailable for the big allocations the next phase wants. External fragmentation: free memory exists in total but not in contiguous runs, so the allocator fetches fresh pages anyway. Thread caches and size-class tuning mask the first; `MALLOC_TRIM`/arena decay or an mmap-backed large-allocation threshold hides the second -- neither returns the memory to the OS on their own schedule.
+**7.** Allocation becomes an offset bump: advance a cursor, return the old position, no per-object metadata at all. Teardown resets one cursor because the arena owns the whole slab and every object in it dies together. The property that must hold is lifetime uniformity -- nothing allocated from the arena escapes the request -- and the quiet breaker is a value stored somewhere longer-lived, which ownership types or review must rule out.
+**8.** pmr selects policy in the type: two containers in one process can sit on different resources safely, but every API boundary the arena crosses must carry the type. `GlobalAlloc` is one process-wide choice, so libraries get the benefit with zero interface churn -- and no way to opt out. The pragmatic pick for "the whole server allocates too much" is the global swap; pmr earns its cost per request-scoped subsystem.
+
+The trap is treating allocation as free because its syntax is free: the instinct is to sprinkle `new` wherever a value is convenient, when the actual cost is a search-and-bookkeep pair on each side of every object -- and the fix is almost always one line of capacity or one owned slab, not a new container.
+
+</div>
+</details>
+:::
+
+## Cross-References
+
+- [The Memory Hierarchy](/performance_engineering/01-the-memory-hierarchy/) -- pointer chasing and
+  locality, the reasons scattered allocations cost misses and not just nanoseconds.
+- [Measuring Before Tuning](/performance_engineering/02-measuring-before-tuning/) -- the allocation
+  counters and profilers that decide whether any of this chapter applies to you.
+- [Smart Pointers and Ownership](/performance_engineering/04-smart-pointers-and-ownership/) -- who
+  frees the allocation, the other half of the contract this chapter assumes.
+
+---
+
+## Measuring Before Tuning
+URL: https://programming.wyattau.com/performance_engineering/02-measuring-before-tuning/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Measuring Before Tuning", "url": "https://programming.wyattau.com/performance_engineering/02-measuring-before-tuning/"}]
+}
+</script>
+
+**The Defect.** Performance work fails in a predictable way: a developer reads
+about a technique (a cache-friendly layout, a clever lock, a batched write),
+applies it to the wrong place, measures nothing, and ships a change that is
+slower. Tuning without measurement is not optimisation -- it is superstition
+with a build system. This chapter is the measurement discipline that every
+later chapter assumes.
+
+**The One-Line Reveal.** Measure the thing you intend to change, prove it is
+the bottleneck, change only that, and measure again -- the proof you skipped is
+the regression you shipped.
+
+**History.** The tools are older than most engineers realise: Rick Basher's
+`gprof` shipped with BSD in 1982, Brendan Gregg's flamegraph method (2011)
+turned profiling output into a picture that executives can read, and `perf`
+consolidated hardware-counter access into one tool with the Linux 2.6.31
+kernel (2009). What changed recently is scope: continuous profilers now run
+in production at low overhead, so the measurement pyramid's top layer -- real
+traffic -- is finally observable everywhere.
+
+## 1. The measurement pyramid
+
+Three layers, each answering a different question:
+
+1. **Production telemetry** -- is the system slow *right now*, for real users?
+   Metrics, traces, and SLO burn rates answer "where does the time go" at the
+   service level. They find the *endpoint* that is slow, not the line.
+2. **Profile-guided profiling** -- within that endpoint, which function eats
+   the time? A profiler attached to a representative workload answers it.
+3. **Microbenchmarks** -- does the specific fix make that specific operation
+   faster? The narrowest, most controlled, most misleading if used alone.
+
+The pyramid's rule: always start at the top. Microbenchmarks chosen without a
+production signal optimise code nobody executes.
+
+## 2. perf stat: the five counters
+
+`perf stat ./binary` reports hardware counters that turn "slow" into a
+diagnosis. Five matter first:
+
+<div class="table-wrap">
+
+| Counter | Question it answers |
+| --- | --- |
+| `instructions` | how much actual work ran |
+| `cycles` | how long it took |
+| IPC (`ins/cycle`) | is the CPU stalled or computing? |
+| `branch-misses` | are unpredictable branches killing the pipeline? |
+| `cache-misses` | is the working set falling out of the cache? |
+
+</div>
+
+The diagnostic logic: **high IPC** means the CPU is computing -- the cost is
+algorithmic, so optimise the algorithm. **Low IPC** means stalls -- and the
+miss counters say which kind. Branch-misses dominate in unpredictable-branch
+workloads (parsers, sort comparators); cache-misses dominate in memory-bound
+workloads (graph walks, pointer chasing). Chapter 1's hierarchy tells you what
+each kind of stall costs; the counters tell you which one you are paying.
+
+A concrete signature: 60% of theoretical IPC, branch-misses above ~1% of
+instructions, low cache-misses -- the fix is branch reduction (a lookup table,
+a branchless form), not a data-layout change.
+
+## 3. Flamegraphs: width is time
+
+A flamegraph is an aggregate stack trace: every sample lands in a frame,
+frames stack, and **width is the proportion of samples**. Reading it has two
+rules. First, read bottom-up for call depth but judge by width -- a wide
+shallow frame is the hot function. Second, look for the towers: deep identical
+stacks repeated across the graph mean one caller dominates.
+
+The `diff`-flamegraph variant compares before and after: blue regions shrank,
+red grew. It is the honest picture of what a change actually did -- which is
+why it belongs in the commit message of any perf-sensitive change.
+
+## 4. Microbenchmark pitfalls
+
+The microbenchmark is the most misused tool in the discipline. Its failure
+modes:
+
+- **Dead-code elimination**: the compiler deletes the work you are timing
+  because the result is unused. Consume every result (sum into a sink, print
+  conditionally on a flag).
+- **Frequency scaling**: the CPU boosts on the first iterations and settles
+  later -- run enough iterations to reach steady state, and pin frequency when
+  comparing.
+- **Warmup**: caches, branch predictors, and allocators all train; discard the
+  first runs.
+- **Measurement noise floor**: anything under ~10 ns per iteration needs
+  millions of iterations and a robust statistic (median of many runs, not the
+  fastest).
+- **The wrong input distribution**: benchmarking sort on sorted input measures
+  the best case, not your workload.
+
+The discipline that works: measure the production-shaped input, at production
+scale, with the production call pattern -- then trust only a repeated,
+variance-checked result.
+
+## 5. The estate's measurement patterns
+
+- **clawdius** (`~/dev/src/github.com/WyattAu/clawdius/src/`) -- the evolution
+  loop runs candidate solutions through evaluator sandboxes and promotes only
+  measured improvements: the microbenchmark discipline applied to code
+  synthesis, with the evaluator as the single source of truth.
+- **metrics-kit** (`~/dev/src/github.com/WyattAu/metrics-kit/src/`) and
+  **telemetry-kit** (`~/dev/src/github.com/WyattAu/telemetry-kit/src/`) -- the
+  production layer: what gets captured, named, and alerted on, so the pyramid's
+  top layer has data before anyone opens a profiler.
+- The **CI gates themselves** -- this site's build matrix and the coverage
+  ratchet -- are the meta-example: the ratchet never lowers a threshold, which
+  is the benchmarking rule "never regress the measured number" applied to
+  engineering process.
+
+**Quick check.**
+:::note[Quick check]
+
+1. (E) Name the three layers of the measurement pyramid and the question each answers.
+2. (E) What does IPC measure, and what are the two diagnoses its value suggests?
+3. (M) A workload shows high IPC, elevated branch-misses, and low cache-misses. Which class of fix applies, and give two concrete examples.
+4. (M) Why does a flamegraph's width represent time rather than call depth, and what does a repeated deep tower indicate?
+5. (M) Give three microbenchmark pitfalls and the specific defence against each.
+6. (H) A service's p95 regressed 15% after a dependency upgrade, but the microbenchmark of the suspected function is unchanged. Design the investigation.
+7. (H) Explain why the median of many benchmark runs is more trustworthy than the fastest run, and what the fastest run actually measures.
+8. (H) The ratchet pattern "a measured number may only rise" is applied to coverage here. Argue where it applies to performance budgets and where it fails.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: the counter signature names the stall type -- match each stall type to the layer of chapter 1 that fixes it.
+
+Slot 6: the pyramid says start at the top -- what does the production layer tell you that the microbenchmark cannot, and what does the regression's shape rule out?
+
+</div>
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Production telemetry answers "is the system slow now, for real users"; profile-guided profiling answers "which function eats the time"; microbenchmarks answer "does this specific fix work". The rule is to start at the top, because a microbenchmark chosen without a production signal optimises code nobody executes.
+**2.** IPC is instructions retired per cycle -- how much of each cycle spent doing actual work. High IPC means the CPU computes and the cost is algorithmic; low IPC means the CPU stalls, and the miss counters then name the stall's source.
+**3.** The fix class is branch reduction: replace the unpredictable branches with data-driven forms. Two concrete examples are a lookup table keyed by the condition and a branchless arithmetic form that selects without a jump.
+**4.** The flamegraph aggregates samples, so a frame's width is the proportion of samples inside it -- time, not depth. A repeated deep tower means one caller dominates the profile end to end, which is where tuning effort pays.
+**5.** Dead-code elimination is defeated by consuming every computed result; frequency scaling is defeated by reaching steady state and pinning frequency when comparing; the wrong input distribution is defeated by benchmarking the production shape, scale, and call pattern.
+**6.** Start at the pyramid's top: check whether the regression is visible in production telemetry and in which endpoint. Then profile the affected path at the same shape and scale, diff against the pre-upgrade profile, and only microbenchmark the function the diff actually indicts.
+**7.** The median of many runs is robust to outliers; the fastest run measures the luckiest cache, branch-predictor, and scheduling state coinciding -- a condition the production system will not sustain. The median estimates the distribution you will actually serve.
+**8.** It applies wherever the number is a floor you control fully -- coverage, cache-hit rates, error budgets. It fails where the measured quantity depends on inputs you do not control, such as traffic shape: a performance budget measured on yesterday's workload cannot survive a new workload without being re-based.
+
+The trap is measuring the change instead of the workload: a microbenchmark of
+the modified function proves the function changed, not that the system got
+faster -- measure at the layer the user actually feels before
+shipping anything.
+
+</div>
+</details>
+:::
+
+## Cross-References
+
+- [The Memory Hierarchy](/performance_engineering/01-the-memory-hierarchy/) -- the hardware model
+  behind the counters.
+- [Blocking vs Non-blocking I/O](/performance_engineering/06-blocking-vs-nonblocking-io/) -- the first
+  place a measured stall becomes an architecture decision.
+
+---
+
+## Smart Pointers And Ownership
+URL: https://programming.wyattau.com/performance_engineering/04-smart-pointers-and-ownership/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Smart Pointers and Ownership", "url": "https://programming.wyattau.com/performance_engineering/04-smart-pointers-and-ownership/"}]
+}
+</script>
+
+**The Defect.** Manual memory management fails in three specific ways --
+leaks (nobody frees), double-frees (two owners free), and use-after-free
+(someone frees while a pointer survives) -- and all three are silent until
+they corrupt or crash. Smart pointers are not a convenience layer over this;
+they are a *contract language*: each pointer type encodes a different answer
+to "who owns this, how many care, and who may keep a non-owning look?" The
+performance question is what each contract costs at runtime, and the answer
+spans four orders of magnitude -- from literally zero to a contended atomic
+on every access.
+
+**The One-Line Reveal.** Pick the weakest pointer that expresses the truth:
+unique for sole ownership, shared only when the count is real, weak for the
+edges that must not keep objects alive -- each step up the strength ladder
+buys flexibility with an atomic.
+
+**History.** C++98 shipped `auto_ptr`, whose copy-as-move semantics broke
+containers; Boost introduced the modern trio in the early 2000s, and C++11
+standardised `unique_ptr`/`shared_ptr`/`weak_ptr` plus rvalue moves.
+Rust, descending from C++ via the mid-2000s research line (region and type
+state inference), made the same contracts *compile-time*: ownership, moves,
+and borrows are checked before the program exists to misbehave, with the
+reference-counted types kept as the explicit, opt-in shared form.
+
+## 1. `unique_ptr`: sole ownership at zero cost
+
+`std::unique_ptr<T>` wraps a raw pointer and deletes the object in its
+destructor. Because it is move-only -- copying is deleted -- the invariant
+"exactly one owner" holds statically. The cost is nothing: with the default
+deleter the object is the size of a raw pointer, and the generated machine
+code is identical to correct manual `new`/`delete` (that identity is the
+whole point of "zero-overhead abstraction"). A custom deleter stored as a
+function pointer enlarges it to two words; store the deleter by value or as
+a stateless functor to keep it one. Rust's analogue is not a library type
+but the language itself: a plain owned `Box<T>` or any by-value `T` carries
+the same contract, enforced by the move checker rather than by deleting a
+copy constructor.
+
+## 2. `shared_ptr`: the control block and the atomic bill
+
+`std::shared_ptr<T>` adds a **control block** -- two reference counts (strong
+and weak) plus type and deleter metadata -- allocated alongside (or with
+`make_shared`, inside) the object. Every copy increments the strong count
+atomically; every destruction decrements it; when the strong count hits
+zero, the object dies, and when the weak count also drains, the control
+block dies. That atomicity is the cost: a copy is a contended read-modify-write
+on a shared cache line, and $N$ threads copying one `shared_ptr` in a loop
+serialize on that line exactly as two threads on one counter do -- chapter 1's
+false sharing, wearing a smart-pointer costume. `make_shared<T>()` is the
+default construction form: one allocation instead of two, and the control
+block sits on the same cache line as small objects. Destruction threading
+also constrains design: the last owner may be any thread, so `T`'s
+destructor runs wherever that thread is -- a reason GUI and I/O objects
+often need explicit teardown instead.
+
+## 3. `weak_ptr`: non-owning edges and the `lock()` race
+
+Two `shared_ptr`s pointing at each other never let either count reach zero:
+the cycle leaks. `weak_ptr` observes without incrementing the strong count.
+The catch is that between checking existence and using the object, another
+thread may destroy it -- the classic check-then-use race. `weak_ptr::lock()`
+answers it by atomically promoting the weak handle to a strong one *only if*
+the count is still positive, returning either a `shared_ptr` that pins the
+object or an empty one. One atomic transition, one linearization point, no
+window. Any structure with parent/child or back-pointers -- caches, graphs,
+observer lists -- wants owning pointers in one direction and weak in the
+other.
+
+## 4. RAII and move semantics: the discipline underneath
+
+The mechanism beneath all of it is **RAII**: tie every resource --
+memory, file descriptors, locks, sockets -- to an object's destructor, and
+let scoping do the cleanup. Control flow becomes irrelevant: returns,
+early exits, exceptions, all funnel through destruction. **Move semantics**
+are ownership transfer in the type system: a move hands the pointer from
+source to destination and empties the source, which is why `unique_ptr`
+can be cheaply "copied" -- moving is a pointer copy plus a null-out, and
+the type system forbids reading the emptied source. Rust generalises this:
+every non-`Copy` value moves, so ownership transfer is not a smart-pointer
+feature but the default behaviour of assignment. (The full treatment of
+value categories and moves lives in the resource management part.)
+
+## 5. Rust: the same contracts, checked earlier
+
+The mapping is close to literal:
+
+<div class="table-wrap">
+
+| C++ | Rust | Contract | Runtime cost |
+| --- | --- | --- | --- |
+| `unique_ptr<T>` | `Box<T>` / owned `T` | sole owner | none |
+| `shared_ptr<T>` | `Rc<T>` / `Arc<T>` | counted shared | atomic inc/dec (`Arc`) |
+| `weak_ptr<T>` | `Weak<T>` | non-owning edge | `upgrade()` promotion |
+| `T&` / `T*` | `&T` / `&mut T` | borrow, no ownership | none (checked at compile time) |
+
+</div>
+
+The difference is *when* the contract is enforced. C++ trusts the
+programmer to reach for the right pointer; Rust's borrow checker proves at
+compile time that every `&` borrow is dominated by an owner and that no
+`&mut` aliasing exists. Sharing plus mutation -- legal and common in C++ --
+requires the runtime to step in: `Rc<T>` is single-threaded only, `Arc<T>`
+is the atomic-counted version, and mutation through a shared handle needs
+interior mutability: `Cell`/`RefCell` (single-threaded, checked dynamically)
+or `Mutex`/`RwLock` (thread-safe, checked by the kernel-assisted lock). The
+compile-time form is faster where it applies; the runtime forms are where
+the performance traps live.
+
+## 6. `Arc<Mutex<T>>`: costs and the contention trap
+
+An `Arc` clone is one atomic increment; a drop is one decrement -- cheap
+uncontended, and a serialization point contended. A `Mutex` lock/unlock
+pair is two atomics when uncontended and a futex syscall when a thread
+actually waits. So the compound handle `Arc<Mutex<T>>`, the workhorse of
+Rust server code, carries three cost centres: the count line, the lock
+word, and the payload access they guard. The traps:
+
+- **Contention.** One `Mutex` over a hot shared map turns $N$ cores into a
+  queue. The fixes are structural: `RwLock` when reads dominate (many
+  concurrent readers, exclusive writers), sharding the map so each core
+  locks a partition, or replacing the lock with per-thread structures plus
+  an atomic for the aggregate -- the atomics chapter's subject.
+- **Lock scope dragging.** The guard lives until end of scope, so an
+  innocent-looking `let g = m.lock().unwrap();` followed by I/O holds the
+  lock across a disk or network round-trip -- microseconds of work
+  protecting a lock hold of milliseconds. Tighten the scope: clone or copy
+  what is needed, drop the guard, then do the I/O. Rust makes the bug
+  *visible* (`_g` or explicit `drop(g)` marks it) without making it
+  impossible.
+- **Deadlock by re-entry and ordering.** `std::mutex` is non-recursive:
+  locking it twice on one thread is undefined behaviour, so a method that
+  locks and then calls a helper that locks again hangs (in Rust,
+  `parking_lot` or `std` sync re-entry deadlocks rather than corrupts).
+  The other classic is inconsistent ordering: thread A takes lock 1 then
+  lock 2 while B takes them reversed. The escape set is the same in both
+  languages: restructure so the helper takes the guard as a parameter, use
+  a recursive mutex only with shame, or impose a global acquisition order.
+
+## 7. The bugs this design prevents
+
+The point of paying for any of this is the bug list it deletes:
+use-after-free (a borrow cannot outlive its owner; a `weak_ptr::lock`
+cannot return a dangling strong pointer), double-free (counts and moves
+make two owners unrepresentable), iterator invalidation (Rust forbids
+mutating a collection mid-iteration through another borrow), and data
+races (shared `&mut` is unrepresentable; `Send`/`Sync` bound the
+thread-transfer cases). These are not style wins -- each of them is the
+kind of bug that ships as a heisenbug and costs weeks, which is why the
+discipline is worth its (usually zero) price.
+
+## 8. In this estate
+
+- **clawdius** (`~/dev/src/github.com/WyattAu/clawdius/crates/clawdius-core/src/agentic/task_queue.rs`)
+  holds its backend handle as `conn: Arc<Mutex<Connection>>` and takes
+  `self.conn.lock().await` at each call site -- the compound pattern this
+  chapter prices. Note the async shape: the guard is held across `.await`
+  points, so scope discipline is not just a throughput question but a
+  correctness one, since holding a std-based mutex guard across a yield can
+  stall the whole executor.
+- **clawdius** (`~/dev/src/github.com/WyattAu/clawdius/crates/clawdius-core/src/llm/cache.rs`)
+  picks the read-heavy tool: `entries: RwLock<HashMap<LlmCacheKey,
+  LlmCacheEntry>>`, plus explicit poisoned-lock recovery at both the read
+  and write paths -- the RAII release path is exactly what makes poisoning
+  detectable rather than silently catastrophic.
+- **uring-kit** (`~/dev/src/github.com/WyattAu/uring-kit/src/relay.rs`)
+  shows the endgame: its SPSC ring needs shared access between producer and
+  consumer with no counter at all -- ownership of *slots* transfers through
+  an atomically-managed sequence protocol, and the `unsafe impl Send/Sync`
+  blocks document in comments precisely why the transfer is sound. When a
+  lock would guard nothing but a queue index, the pointer layer can be
+  skipped entirely -- at the price of a proof obligation.
+
+**Quick check.**
+:::note[Quick check]
+
+1. (E) Pair each C++ pointer type with its Rust counterpart, and for the pair `shared_ptr`/`Arc` state precisely which operation carries the atomic.
+2. (E) Justify the zero-overhead claim for `unique_ptr` from the generated code: what does its destructor compile to for a stack object, and what makes the move a pointer copy?
+3. (M) A tree of nodes stores `shared_ptr` links from child to parent and parent to child. Walk the leak to its mechanism, place the one-pointer fix, and justify the placement by direction of dependence.
+4. (M) Eight threads each clone one `Arc<T>` per loop iteration to call a method. Identify the line every clone touches, predict the scaling behaviour, and propose the restructure that removes the traffic.
+5. (M) A method takes a `Mutex` guard, then calls a helper on the same object that also locks. Diagnose the hang for both `std::mutex` and a recursive mutex, and rank the three standard escapes.
+6. (H) Between `w.expired()` returning false and dereferencing via a saved `shared_ptr`, another thread destroys the object -- show the interleaving that breaks test-then-use, and prove `lock()` closes the window in one step.
+7. (H) Rework slot 4 so the eight threads share *read* access with no per-call counting at all, and pay the price the redesign introduces: name it and bound it.
+8. (H) Choose the structure for a connection registry keyed by id, with frequent lookups, rare inserts/removes on disconnect, and readers on many cores: compare a single `Mutex<HashMap>`, an `RwLock<HashMap>`, and shard-per-core on contention, tail latency, and code risk.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: counts only fall when owners die -- ask which direction of the cycle keeps a live strong handle to its own ancestor, and which direction merely observes.
+
+Slot 8: the readers/writers ratio and the key distribution decide it -- estimate the contention at 32 cores for each candidate before letting readability make the final call.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** `unique_ptr` pairs with `Box`/owned values, `shared_ptr` with `Rc`/`Arc`, `weak_ptr` with `Weak`, and raw references with borrows. In the counted pair the atomic sits in the copy and the destruction: an `Arc` clone increments the strong count with a read-modify-write, and the last drop decrements it -- never the payload access, which is plain code once a handle exists.
+**2.** For a stack object the destructor is one conditional call to `operator delete` -- the same instruction sequence hand-written management would emit -- and the pointer itself lives in one word with the default deleter. The move is a copy of that word plus nulling of the source, which is why transferring ownership costs no more than copying a pointer, and why containers can hold it efficiently.
+**3.** Each node is kept alive by its children's strong handles while the parents' handles keep the children alive: the strong counts in the cycle never drain, so destructors never run, so the whole component leaks. The fix is a `weak_ptr` on the child-to-parent edge -- ownership flows parent down, observation flows child up -- because a back-pointer is an observation, not a claim on lifetime.
+**4.** Every clone and every drop touches the same strong-count word on one cache line, so eight cores take turns invalidating each other's copy of that line: throughput falls as core count rises, the signature of false sharing. The restructure is to stop sharing by value -- pass `&T`/borrowed access to the read the method performs, or hand each thread its own handle once, outside the loop.
+**5.** With `std::mutex` the second lock on the same thread is undefined behaviour that in practice hangs; with a recursive mutex it succeeds but hides that the invariant was unprotected between the two acquisitions. Ranked escapes: pass the already-held guard into the helper (best -- the lock scope stays explicit), split the helper into locked and unlocked halves (common in real codebases), recursive mutex (last resort -- it converts a design error into a latent one).
+**6.** Interleaving: A calls `expired()` (false), B (the last owner) drops its handle and destroys the object, A then uses its stale assumption -- a dangling reference with no diagnostics. `lock()` performs the existence check and the strong-count increment as one atomic transition: either it succeeds and the object is now pinned against destruction, or it fails and returns empty -- no intermediate state exists to observe.
+**7.** Hand each thread one borrowed view (`&T`/`&Arc<T>` passed by reference) or use `Arc::get_mut`-style ownership at setup: no count traffic occurs per call because no handle is created. The price is lifetime plumbing -- the owner must provably outlive every reader, so the borrow checker (or in C++, a dangling-pointer audit) now carries the safety argument, and spawning threads that outlive the owner becomes a design error rather than a runtime bug.
+**8.** The single mutex serialises every lookup at 32 cores: cheapest code, worst tails. `RwLock` lets the frequent readers overlap, but its own state word still bounces between cores, and a writer starves tails periodically. Shard-per-core (or shard-by-key-hash) removes shared words entirely: best tails and scaling, paid for in code risk -- cross-shard iteration and rebalancing are now real bugs to review. With rare writes and hot reads, sharding wins despite the complexity; with a small registry, the `RwLock` simplicity may be the honest choice.
+
+The trap is reaching for `Arc<Mutex<T>>` as the default sharing tool: the tempting move is to wrap every hot structure in one big lock and move on, when the lock's real cost appears only under contention -- and the structural fixes (borrow instead of clone, `RwLock` for read-heavy, shard for scale) are cheaper than any tuning of the lock itself.
+
+</div>
+</details>
+:::
+
+## Cross-References
+
+- [Ownership and RAII](/resource_management/1_ownership_and_raii/) -- the full treatment of RAII,
+  deleter customisation, and the C++ ownership idioms this chapter prices.
+- [Heap Memory and Allocators](/performance_engineering/03-heap-memory-and-allocators/) -- who
+  frees, and at what cost: the allocation side of every pointer in the table.
+- [Atomics and Memory Ordering](/performance_engineering/05-atomics-and-memory-ordering/) -- the
+  atomic instructions inside every `Arc` clone and lock acquisition, explained from the metal.
+
+---
+
+## The Memory Hierarchy
+URL: https://programming.wyattau.com/performance_engineering/01-the-memory-hierarchy/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "The Memory Hierarchy", "url": "https://programming.wyattau.com/performance_engineering/01-the-memory-hierarchy/"}]
+}
+</script>
+
+**The Defect.** Most programmers reason about performance as if the CPU executes
+instructions at a uniform speed. It does not. A modern core can execute several
+instructions per nanosecond -- and then stall for a hundred nanoseconds waiting
+for one value to arrive from memory. The gap between compute and memory access
+is the single most important fact in software performance, and almost none of
+it is visible in source code. This chapter gives the hardware model that turns
+invisible stalls into design decisions.
+
+**The One-Line Reveal.** The CPU does not fetch bytes; it fetches 64-byte cache
+lines -- so the unit of memory cost is not the field you read but the neighbourhood
+you dragged along with it.
+
+**History.** The latency gap opened gradually and then suddenly: through the
+1990s CPU clocks and DRAM latencies tracked each other loosely, and compilers
+could hide the difference. The disparity then widened by orders of magnitude
+while cache sizes grew to compensate. The term "the memory wall" was coined by
+Bryan Black and colleagues in 1995; every performance technique in this track
+is a negotiation with it. Hennessy and Patterson's revised edition (2019)
+retitled their theorem: since the "iron law" of performance is dominated by
+memory stalls, the architect's job is to move bytes less often.
+
+## 1. The latency numbers
+
+<div class="table-wrap">
+
+| Resource | Typical latency | Human scale |
+| --- | --- | --- |
+| One CPU cycle | ~0.3 ns | one heartbeat |
+| L1 cache hit | ~1 ns | one heartbeat |
+| L2 cache hit | ~4 ns | one heartbeat |
+| L3 cache hit (shared) | ~15-40 ns | one heartbeat |
+| DRAM access | ~60-100 ns | one heartbeat |
+| NVMe SSD read | ~50-150 us | one breath |
+| Network round-trip (same region) | ~0.5-2 ms | one breath |
+
+</div>
+
+The table's last column is the standard trick: scale each latency up to human
+time and the hierarchy becomes intuitive. If one cycle is one heartbeat, a DRAM
+access is several minutes of waiting -- and a network round-trip is a coffee
+break. Every optimisation in this track is a way to avoid some rung of that
+ladder, and every rung avoided is worth 10-100 rungs below it.
+
+Two consequences follow immediately. First, the CPU is not "fast" or "slow" --
+it is fast at compute and slow at waiting, and most real workloads are mostly
+waiting. Second, the hierarchy is why the same algorithm can run 10x faster by
+reordering data without changing a single operation: the operations are the
+same; the cache misses are not.
+
+## 2. Cache lines: the unit that matters
+
+The CPU never fetches single bytes. It fetches **cache lines** -- 64 contiguous
+bytes on every mainstream x86 and ARM part -- and a line is the unit of
+everything: filling, eviction, coherence traffic, and false sharing.
+
+Reading one `u32` from a cold region costs the same as reading all 16 `u32`s in
+its cache line, because all 16 arrive together. This makes **sequential access
+nearly free** and **pointer-chasing catastrophically expensive**: each hop
+through a pointer lands in a different line, and each line is a fresh miss.
+A linked list traversal is a sequence of guaranteed cache misses; a contiguous
+array scan of the same element count is one miss per 16 elements.
+
+Design rule: the structure of your data in memory should match the shape of
+your access. Consecutive access to consecutive memory is the contract the
+hardware is optimised to honour.
+
+## 3. Locality: spatial and temporal
+
+**Temporal locality** -- if you used it recently, you will use it again (it is
+still in the cache). **Spatial locality** -- if you used it, you will use its
+neighbours (they came along in the same line). Loops harvest both automatically
+when data is laid out contiguously and processed in order; anything that breaks
+the pattern -- interleaved pointers, random indexing, hashing mid-loop --
+pays full price.
+
+## 4. Sets, associativity, and conflict misses
+
+A cache is organised as sets: a line's address maps to exactly one set (the
+low bits select the line within the set, the next bits select the set). Each
+set holds a few lines (8-16 way associativity). If more than `way count`
+hot lines map to the same set, they evict each other in a loop -- a **conflict
+miss**, the nastiest kind because it hits even with tiny working sets.
+
+The classic demonstration: stride an array at exactly the cache-line count
+times the set count. A 4,096-byte stride (64 lines x 64 sets in a
+16-way 32 KiB L1) touches the same set every time -- an array of 8 MB walks
+only 16 lines' worth of cache. Padding or permuting the stride fixes it.
+
+## 5. False sharing: two threads, one line
+
+False sharing is the concurrency bug that shows up as a 10x slowdown with no
+data race. Two threads increment two *different* counters that happen to sit
+in the same cache line. Each increment invalidates the other core's copy of
+the line; the line ping-pongs between the cores through the coherence
+protocol; the counters' arithmetic is trivial but the traffic is a cache miss
+per write.
+
+The fix is to pad each counter to its own cache line (align to 64 bytes) -- or
+better, restructure so each thread owns disjoint data. Rust exposes this as
+`#[repr(align(64))]`; C++ as `alignas(64)`. The diagnosis comes from chapter
+2's counters: elevated LLC traffic with tiny working sets is the signature.
+
+## 6. AoS vs SoA: the layout decision
+
+Given a particle system with position, velocity, and mass, there are two ways
+to lay out N particles:
+
+**Array of Structs (AoS)** -- one struct per particle, fields interleaved:
+
+```c
+struct Particle { float x, y, z, vx, vy, vz, mass; };
+struct Particle particles[N];
+```
+
+**Struct of Arrays (SoA)** -- one array per field:
+
+```c
+struct Particles {
+    float x[N], y[N], z[N];
+    float vx[N], vy[N], vz[N];
+    float mass[N];
+};
+```
+
+A loop that only updates positions touches three fields per particle. In AoS
+each 64-byte line carries 16 bytes of wanted data and 48 bytes of dead weight
+-- 25% cache utilisation. In SoA each line is 100% wanted data -- four times
+the throughput from the same instructions. Vectorisation compounds it: SIMD
+loads in SoA are contiguous and dense; in AoS they need gathers.
+
+When AoS wins: the workload reads *whole* records (a particle's full state at
+once) or the records are small and dense already. When SoA wins: the workload
+processes *one field across many records* -- the hot loop's shape decides the
+layout, which is why the decision belongs after the hot path is measured
+(chapter 2).
+
+## 7. TLB and huge pages
+
+Every memory access also walks the **page table** to translate virtual to
+physical addresses. The TLB caches those translations; a TLB miss on a
+random-access workload can cost as much as an L2 miss. Huge pages (2 MiB
+instead of 4 KiB) shrink the page-table depth and the TLB pressure for
+large, contiguous working sets -- which is why databases and allocators care
+about them.
+
+## 8. In this estate
+
+- **simd-tokenizer** (`~/dev/src/github.com/WyattAu/simd-tokenizer/src/swar.rs`)
+  implements SWAR -- SIMD within a register: it loads 8 bytes per `u64` via
+  `chunks_exact(8)` and applies lane-arithmetic to detect whitespace across all
+  lanes at once, relying on the observation that per-lane addition cannot
+  carry into the next lane. It is the cache-line principle taken to its limit:
+  the data layout makes the "SIMD" possible without a single intrinsic.
+- **tantivy-ext** (`~/dev/src/github.com/WyattAu/tantivy-ext/src/engine.rs`,
+  `query.rs`) extends the tantivy search engine, whose inverted index stores
+  posting lists as compressed, contiguous blocks -- the canonical
+  locality-first data structure: query evaluation streams down posting lists
+  that were built to be read sequentially.
+- **crawlkit** (`~/dev/src/github.com/WyattAu/crawlkit/src/`) shows the
+  working-set side: its crawl loop holds the frontier, the per-page state, and
+  the analyser buffers -- three live structures whose layout determines whether
+  the hot loop is a cache resident or a DRAM tourist.
+
+**Quick check.**
+:::note[Quick check]
+
+1. (E) State the cache-line size on mainstream x86 and ARM, and explain why reading one `u32` from a cold region costs no more than reading sixteen.
+2. (E) Explain the difference between temporal and spatial locality, and give one design choice that harvests each.
+3. (M) Compute the cache utilisation of a hot loop that touches only the `mass` field of a 28-byte `Particle` struct stored as AoS, and the same loop over a SoA layout.
+4. (M) Why does a linked-list traversal generate a cache miss per hop when an array scan of the same length does not?
+5. (M) Two threads increment `counters[0]` and `counters[1]` of a `u64` array, and throughput collapses. Name the phenomenon, its mechanism, and the two-line fix.
+6. (H) An array is strided at exactly 4,096 bytes between accesses on a 32 KiB 16-way L1. Explain why the working set behaves as if it were 16 lines, and design a layout fix.
+7. (H) Decide AoS vs SoA for a particle system where the hot loop reads position and velocity but writes nothing, and justify from the cache-line arithmetic.
+8. (H) Explain why a database's random-index workload stresses the TLB as well as the cache, and what huge pages change.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: a 64-byte line holds a fixed number of bytes; count how many of those bytes the loop actually reads in each layout, then divide.
+
+Slot 7: the layout question is "which bytes live together" -- let the fields the loop reads together share lines, and separate the rest.
+
+</div>
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** 64 bytes on every mainstream x86 and ARM part. The cache fills, evicts, and coherence-checks in whole lines, so a single cold `u32` read drags all 64 bytes of its neighbourhood into L1 -- the other fifteen `u32`s in that line arrive at no additional cost.
+**2.** Temporal locality means a recently used value is still cached and will be reused cheaply; spatial locality means its neighbours arrived in the same line and will be read cheaply. Sequential array scans harvest both at once; restructuring data so related fields sit together harvests spatial locality deliberately.
+**3.** AoS: a 28-byte struct packs 2.3 structs per 64-byte line, so reading one `mass` field per particle uses roughly 28 of every 64 bytes fetched -- about 44% utilisation. SoA: the `mass` array packs 16 floats per line -- 100% utilisation. The SoA loop runs about 2.3x fewer misses for the same work.
+**4.** Each hop follows a pointer to a node allocated at a different time and address, so successive nodes almost never share a cache line. The array scan reads 16 consecutive elements per line; the list pays a full memory latency per element with nothing else useful arriving.
+**5.** False sharing: both counters occupy one 64-byte line, so every increment invalidates the other core's cached copy and the line ping-pongs through the coherence protocol. The fix is padding each counter to its own line via alignment, or giving each thread disjoint data entirely.
+**6.** A 4,096-byte stride maps to the same set on every access in a 32 KiB 16-way L1, so only 16 lines of that set hold the entire working set -- each access evicts the next. The fix is padding each element past the stride, or restructuring so consecutive accesses land in different sets.
+**7.** SoA: the loop reads two float fields across many particles, so SoA packs 16 wanted floats per line while AoS interleaves them with unused mass and index fields. The arithmetic says SoA runs four times fewer misses, and vectorisation compounds the advantage.
+**8.** Every random index walk also misses the TLB -- the page-table walk adds latency on top of the cache miss, and a random working set touches many pages. Huge pages shrink the page-table depth and raise TLB coverage, so large random-access structures keep their translations cached.
+
+The trap is optimising compute before memory: the instinct is to count
+arithmetic operations and shave instructions, when the actual cost is the
+cache misses the data layout forces -- a 25% cache utilisation loop is memory
+bound no matter how tight the arithmetic is.
+
+</div>
+</details>
+:::
+
+## Cross-References
+
+- [Measuring Before Tuning](/performance_engineering/02-measuring-before-tuning/) -- the counters that
+  prove a memory-bound hypothesis before you reorganise anything.
+- [Batching](/performance_engineering/07-batching/) -- the same amortisation principle applied to I/O.
+
+---
+
+## Virtualization And Numa
+URL: https://programming.wyattau.com/performance_engineering/09-virtualization-and-numa/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Virtualization and NUMA", "url": "https://programming.wyattau.com/performance_engineering/09-virtualization-and-numa/"}]
+}
+</script>
+
+**The Defect.** Performance advice is written for bare metal, but almost nothing
+runs on bare metal any more. The code you profile executes inside a container on
+a guest OS on a hypervisor on firmware, and every layer between your process and
+the silicon can add latency, reorder your memory, or quietly split one "16-core
+machine" into two islands with a slow strait between them. None of that is
+visible in source code, and most of it is invisible in naive benchmarks. This
+chapter gives the model for what each layer costs and when the cost matters
+enough to architect around.
+
+**The One-Line Reveal.** A container is a process with good manners and a VM is
+hardware impersonation -- so the tax you pay is not the layer itself but the
+distance between your hot data and the physical core, and NUMA is how that
+distance is priced in nanoseconds per hop.
+
+**History.** Robert Popek and David Goldberg formalized virtualization in 1974:
+an architecture is virtualizable when its sensitive instructions trap to a
+control program that can fake any answer. IBM mainframes lived happily inside
+that theorem for decades. Commodity x86 was famously *not* virtualizable by the
+letter of the theorem -- a handful of instructions silently degraded privileges
+instead of trapping -- which forced VMware's binary translation (1998-2005) and
+then Xen's paravirtualization (2003): change the guest so the expensive lie is
+never told. Hardware extensions (Intel VT-x and AMD-V, 2006) made traps cheap,
+KVM landed in the mainline kernel in 2007, and the container lineage ran in
+parallel from FreeBSD jails and Solaris Zones through LXC to Docker (2013).
+NUMA itself is older than all of them: Sequent and SGI shipped cache-coherent
+multi-node machines in the early 1990s, and AMD's EPYC and Threadripper lines
+pushed the topology into every rack and most desktops.
+
+## 1. The virtualization tax: trap and emulate
+
+A virtual machine is a complete hardware fiction. The guest kernel believes it
+owns ring 0, real page tables, and real interrupt controllers; the hypervisor
+maintains the lie. Every privileged operation -- loading page-table roots,
+acknowledging interrupts, touching the local APIC timer -- is a point where the
+fiction must be maintained by software.
+
+Before hardware assist, that maintenance was brutally expensive: VMware's
+binary translation rewrote guest code on the fly, and paravirtualized guests
+were patched to call the hypervisor directly instead of executing instructions
+that would trap. With VT-x and AMD-V, the hardware saves the guest's register
+state, switches to the host, and returns on a `VMEXIT` -- roughly one to two
+thousand cycles per exit. The tax is therefore not a flat percentage but a
+function of **exit rate**: a CPU-bound numeric loop makes almost no privileged
+calls and pays nearly nothing, while a syscall-heavy or interrupt-heavy
+workload pays per event.
+
+Three cost centres dominate in practice:
+
+<div class="table-wrap">
+
+| Cost centre | Why it exists | Typical mitigation |
+| --- | --- | --- |
+| VM exits | privileged ops trap to the host | paravirt drivers, mergeable syscalls |
+| Interrupt virtualization | every IRQ is routed through the VMM | posted interrupts, PV EOI |
+| TLB flushes on vCPU migration | the guest TLB is tagged with an address space the host also virtualizes | guest huge pages, pinning |
+
+</div>
+
+The headline figure to carry: a well-tuned KVM guest on hardware assist costs
+roughly **1-3% CPU** on compute-bound work, and the same guest can cost 10% or
+more on network or storage paths that generate an exit per packet or per block
+-- unless those paths are paravirtualized too.
+
+## 2. The paravirt escape hatches
+
+Paravirtualization is the admission that the guest can help: instead of
+emulating a physical device faithfully, give the guest a driver that talks to
+the hypervisor in the hypervisor's own terms. The canonical case is `virtio`:
+the guest places descriptors into a shared ring buffer in memory and signals
+the host with one hypercall, replacing the emulation dance of "write to a fake
+device register, trap, decode, copy". The same philosophy extends upward:
+
+- **virtio-blk / virtio-net** collapse I/O exits into batched ring traffic.
+- **Paravirtualized clocks and spinlocks** stop the guest from calibrating
+  against a clock the host has to fake, and let it yield the physical CPU
+  instead of spinning in a halted vCPU while another guest waits.
+- **PV TLB shootdowns and PV IPIs** turn expensive cross-vCPU interrupts into
+  cheap shared-memory notes.
+- **Guest huge pages** (backed by EPT/NPT on the host) shrink the second-level
+  address translation's depth -- chapter 7's TLB argument, iterated once more
+  through the hypervisor's page tables.
+
+The pattern generalizes: every escape hatch replaces *emulation* with
+*cooperation*, and each one exists because somebody measured an exit rate first.
+That ordering -- measure, then cooperate -- is the whole discipline.
+
+## 3. Containers: a process with good manners
+
+A container does not virtualize the machine at all. It is an ordinary process
+whose view of the world is narrowed by **namespaces** (its own PID tree,
+network stack, mount table, hostname) and whose resource consumption is capped
+by **cgroups**. There is no second kernel, no instruction translation, and no
+trap at privilege boundaries: a `read()` syscall from inside a container
+executes the same host code path, at the same speed, as the same call from any
+other process.
+
+That is why container overhead is conventionally quoted as **approximately
+zero**: the kernel path is unchanged, and the measurable costs are bookkeeping
+-- a few percent on syscall-dense microbenchmarks, overlay filesystem copies on
+write, a small fixed cost per network namespace crossing, and the CPU and
+memory charged by cgroup accounting itself. Containers are the fleet's default
+for exactly this reason: the isolation you buy (dependency hygiene, resource
+ceilings, a clean crash blast radius) arrives without the instruction-level
+fiction.
+
+The honest container costs are operational rather than architectural. A
+container needs a real PID 1 that reaps orphans and forwards signals -- the
+classic bug class is a Zombiehorde of unreaped grandchildren slowly exhausting
+the PID space. That is an init-system problem, not a performance tax, but it is
+the one place a "zero overhead" layer can still leak.
+
+## 4. NUMA topology: the price of distance
+
+Multiprocessors were uniform once: every core reached every memory bank in the
+same time. That ended when memory controllers moved onto the CPU die. A modern
+socket is a **NUMA node** -- its own cores, its own memory controller, its own
+DRAM -- and the nodes are joined by inter-socket links (Intel UPI, AMD
+Infinity Fabric). A core reads its own node's memory fast (chapter 1's
+$60\text{-}100$ ns DRAM figure) and another node's memory through the link at a
+$1.3\text{-}2\times$ penalty, with the penalty growing with hop count.
+
+Two consequences matter even below the socket boundary. A dual-CCD Ryzen
+desktop is a two-node machine in miniature: a thread migrating between CCDs
+changes its memory's proximity by half the L3. And an EPYC configured with
+NUMA-per-socket (NPS1) presents eight "nodes" that are really one -- the BIOS
+answer to a workload that was measured to hate remote access less than it
+hates node-crossing bandwidth.
+
+The inspection tools are one command each: `numactl --hardware` prints the
+node map, distances, and per-node memory; `numastat` reports whether a running
+process's pages actually sit on the node its threads run on. The second half of
+that sentence is where the bugs live.
+
+## 5. The first-touch rule
+
+Linux allocates a page **on the NUMA node of the thread that first writes it**.
+The rule is cheap and local, and it is also a trap: placement is decided by
+whoever touched memory first, not by whoever will use it most.
+
+The classic pathology: a master thread allocates an array and fills it with
+zeros; seven worker threads then consume it in parallel. Every page sits on the
+master's node, and six workers stream every byte across the inter-socket link
+for the program's entire lifetime. Nothing in the code looks wrong -- the
+allocation is "shared", the threads are balanced -- yet `numastat` shows one
+node at 100% memory and the benchmark shows a mysteriously flat scaling curve.
+
+The fixes, in increasing order of invasiveness:
+
+1. **Touch it where you use it**: have each worker initialize the region it
+   will own, so first-touch places pages by consumer.
+2. **Pin the whole policy**: `numactl --cpunodebind=1 --membind=1 ./workload`
+   keeps threads and pages on one node when the working set fits there.
+3. **Interleave** (`--interleave=all`): spread pages across nodes round-robin
+   when the workload is bandwidth-bound rather than latency-bound, trading the
+   remote-access penalty for doubled aggregate bandwidth and freed-up local
+   capacity.
+
+Choosing among the three is a measurement decision, not a stylistic one: the
+same program can want pinning when its working set fits a node and interleaving
+when it does not.
+
+## 6. The fleet case study: what runs where
+
+The estate's infrastructure repo (SimpleInfrastructureStack) documents the
+whole boundary in one diagram: one TrueNAS SCALE appliance at the centre of the
+network, running roughly **42 containers** across proxy, identity, CI, and
+monitoring layers; a CachyOS host running four Forgejo CI runners; and a
+96 TB ZFS pool underneath both. The boundary choices are worth reading
+architecturally:
+
+- **There are no service VMs.** Everything above the appliance OS is a
+  container. The virtualization tax in section 1 is paid nowhere in the
+  service estate -- and the corollary is that isolation between services is
+  namespace-level, not address-space-level, which is why the compose files
+  carry `cap_drop ALL` and `no-new-privileges` as compensating controls.
+- **The appliance OS is itself the storage hypervisor.** ZFS datasets,
+  snapshots, and per-stack datasets provide the isolation VM disks would have
+  provided; compute and storage share one machine, so the estate's real
+  contention surface is disk and network I/O, not instruction emulation.
+- **The containers needed real init semantics anyway.** The estate's shim
+  (EIR) gives every container a PID 1 that runs a health server, reaps
+  orphaned grandchildren via `pidfd_open`, and restarts fast-failing children
+  once -- the operational leak of section 3, solved at its source.
+- **No NUMA pinning is configured anywhere.** That absence is the honest
+  conclusion of the measure-first rule: 42 modest containers sharing one
+  appliance contend on I/O queues, not on memory locality, and explicit
+  `numactl` policy would add fragility without a measured win. The CI runner
+  host, whose four runners do compile-shaped work, is the one place the
+  question stays open -- and the answer is a benchmark, not a config edit.
+
+## 7. Measure the tax before architecting around it
+
+The failure mode this chapter exists to prevent is **paying complexity to
+avoid a tax you never measured**. Teams split a monolith across two NUMA
+nodes, pin every service with `taskset`, and reserve isolated cores -- and
+discover the workload was network-bound and the pinning moved the bottleneck
+into the NIC queue. The defence is the same three-layer ladder as chapter 2,
+translated to infrastructure:
+
+1. **Establish the bare-metal reference** for the workload's shape: one clean
+   machine, the production access pattern, the counters from chapter 2.
+2. **Replay it in the container, then in the VM**, changing exactly one layer
+   per run. A delta of one to three percent on compute-shaped work is the
+   hardware-assist tax and should be accepted, not fought. A delta above that
+   on I/O-shaped work names a missing paravirt driver or a misrouted
+   interrupt, not a reason to re-architect.
+3. **Only then examine topology**: `numastat` during the measured load, and
+   only a demonstrable remote-access signature (per-node memory skew with flat
+   scaling) earns a first-touch restructure or a pinning policy.
+
+The escalation stops where the evidence stops. Virtualization and NUMA are
+multipliers on existing behaviour, not root causes: a workload that misses
+cache on bare metal misses it more expensively across a socket link, and no
+hypervisor flag fixes chapter 1's layout mistakes.
+
+## 8. In this estate
+
+- **SimpleInfrastructureStack** (`~/dev/src/github.com/WyattAu/SimpleInfrastructureStack/.docs/architecture.md`)
+  is the virtualization case study in one file: the network topology, the
+  TrueNAS appliance with its ~42 containers by layer, the CachyOS CI runner
+  host, the 96 TB ZFS pool, and the security table (`cap_drop ALL`,
+  `no-new-privileges`) that compensates for namespace-level isolation. The
+  estate's "what runs where" answer is containers on appliances -- the
+  near-zero-tax boundary of section 3, chosen deliberately.
+- **The EIR shim** (same repo, `stacks/` + the architecture doc's shim diagram)
+  is the container boundary's fine print: docker-init, a PID 1 shim with a
+  `:9101` health server, `pidfd_open`-based child exit notification, and a
+  100 ms zombie reaper for grandchildren. It exists because a container is a
+  process, and processes leak children -- the one tax on the "overhead
+  approximately zero" claim.
+- **The tuning site's hardware chapters** are this chapter's bare-metal
+  companion: `sites/tuning/src/content/docs/01-cpu-tuning/cpu-fundamentals.md`
+  carries the "CPU Affinity and NUMA" section (`taskset`, `numactl
+  --cpunodebind=0 --membind=0`, `numactl --hardware`, `numastat`) with the
+  scheduler ping-pong motivation, and `02-memory-tuning/memory-tuning.md`
+  extends the picture downward through timings, channels, and virtual memory
+  and swap tuning. Read them for what the hardware offers; read this chapter
+  for what the layers above the hardware cost.
+
+**Quick check.**
+:::note[Quick check]
+
+1. (E) Explain why a container's syscall executes the same host code path as an ordinary process's, while a VM's does not.
+2. (E) What do the terms "NUMA node" and "remote access" describe on a two-socket server?
+3. (M) A master thread allocates and zeroes an array; seven workers on other nodes then consume it for the program's lifetime. Describe the resulting pathology and the allocation rule that produced it.
+4. (M) A VM shows roughly 2% overhead on a numeric benchmark but 12% on a packet-forwarding benchmark. Where does the tax concentrate, and which mechanism is the standard fix?
+5. (M) Write the `numactl` invocation that binds a workload's threads and memory to node 1, and explain what goes wrong when only the threads are bound.
+6. (H) Design the experiment ladder that substantiates or refutes a "near-zero overhead" claim for a hypervisor, naming the variable each run must hold constant.
+7. (H) Explain why enabling guest huge pages tends to help a paravirtualized VM more than it helps the identical workload on bare metal.
+8. (H) Argue for or against adding explicit NUMA pinning to a 42-container appliance estate whose measured contention sits on disk and network queues, citing the decision procedure rather than taste.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: pages go where they were first written, not where they will be read -- ask who touches the array first, and who crosses a link forever after.
+
+Slot 6: a fair test changes one layer at a time and keeps the workload's shape fixed -- the run that abandons shape measures a different program, not a different host.
+
+</div>
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** A container is an ordinary host process whose namespaces narrow its view and whose cgroups cap its usage; `read()` inside it runs the identical kernel code with no privilege crossing. A VM runs a second kernel that believes it owns ring 0, so its privileged operations are intercepted and simulated by the hypervisor.
+**2.** A node is one socket's cores plus its own memory controller and DRAM, joined to sibling nodes by an inter-socket link. Remote access is a thread reading memory homed on another node, paying the link's added latency and reduced bandwidth for every crossing.
+**3.** Every page lands on the allocator's node because Linux homes a page at first write, so all seven workers stream their data across the inter-socket link indefinitely. Scaling goes flat while one node saturates its memory bandwidth, and nothing in the source reveals it.
+**4.** It concentrates at the exit rate: forwarding generates an interrupt and a privileged device interaction per packet, each becoming a VM exit, while the numeric benchmark almost never leaves the guest. Virtio-style paravirtual drivers replace the per-packet emulation with batched shared-memory rings.
+**5.** `numactl --cpunodebind=1 --membind=1 ./workload`. Threads bound without memory policy can still run on node 1 while their pages were homed elsewhere by earlier first-touch, so the process pays the crossing on every access -- pinning the CPU alone relocates the workers, not the data.
+**6.** Bare metal first: same machine class, same binary, same data shape and access pattern as production. Then container-only, then VM-only, each differing from the previous run in exactly one layer; deltas on compute-shaped work near one to three percent are the expected assist tax, larger deltas on I/O-shaped work indict drivers or interrupt routing rather than the concept.
+**7.** The guest's translations must already traverse two page-table systems, its own plus the extended or nested tables the hypervisor maintains; two-megabyte pages shorten both walks and stretch TLB reach, so a random-access guest recovers proportionally more. On bare metal only one walk shrinks, so the same change buys less.
+**8.** Against, on this evidence: the escalation ladder spends pinning complexity only where a remote-access signature appears, and the stated bottleneck is queueing on I/O, which pinning memory locality does not shorten. The correct next step is measuring per-node skew under load; a flat skew profile means the config edit would add fragility while the queues stay saturated.
+
+The trap is treating the layers as independent costs: a team that pins
+containers onto nodes while the real contention sits in a shared disk queue
+has spent its complexity budget on the tax it did not have, and the measured
+win stays zero.
+
+</div>
+</details>
+:::
+
+## Cross-References
+
+- [The Memory Hierarchy](/performance_engineering/01-the-memory-hierarchy/) -- the local-access cost
+  model that NUMA multiplies by topology distance.
+- [Measuring Before Tuning](/performance_engineering/02-measuring-before-tuning/) -- the ladder this
+  chapter escalates before any pinning policy is written.
+- [Batching](/performance_engineering/07-batching/) -- the same amortisation logic that makes virtio
+  rings cheaper than one exit per event.
+
+---
+
+## Web Performance And Seo
+URL: https://programming.wyattau.com/performance_engineering/10-web-performance-and-seo/
+
+<!-- Breadcrumb Schema for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Web Performance and SEO", "url": "https://programming.wyattau.com/performance_engineering/10-web-performance-and-seo/"}]
+}
+</script>
+
+**The Defect.** Every technique in this track so far shortened a path between
+data and compute. The web inverts the geometry: the data is far, the compute is
+on someone else's phone, and the "users" include programs -- search crawlers
+and AI answer engines -- that judge the site by what they can fetch and parse,
+not by what it looks like. A slow page is therefore three failures at once: a
+human abandoned mid-load, a crawler that spent budget and gave up, and an
+answer engine that could not ground an entity in the content. This chapter
+closes the track by applying its own rules -- measure first, gate the result --
+to a live site estate.
+
+**The One-Line Reveal.** A web page's performance is measured twice, by a
+person's patience and by a crawler's budget -- and the same discipline that
+ratchets coverage upward will ratchet visibility upward, because both are just
+numbers a gate refuses to see fall.
+
+**History.** Google announced the Core Web Vitals in May 2020 and folded them
+into ranking signals in 2021, converting folklore ("pages should feel fast")
+into three named measurements with thresholds. First Input Delay was replaced
+by Interaction to Next Paint in March 2024, because tapping a page that freezes
+for two seconds should register as slow even if the tap itself was recorded.
+The AEO layer is younger still: `llms.txt` emerged in 2024 as a proposal to
+give inference-time readers a curated index, on the model that had already
+proven itself for crawlers with `robots.txt` and for browsers with sitemaps.
+The estate's own timeline is visible in its git log: a full SEO audit in
+November 2026, the hub-and-spoke canonical policy adopted from its findings,
+and the astro 7 relanding in December 2026.
+
+## 1. The Core Web Vitals: what the field measures
+
+Three numbers, each with a "good" threshold, each assessed at the **75th
+percentile of real user sessions** (field data from the Chrome UX Report --
+not a lab run on a developer laptop):
+
+<div class="table-wrap">
+
+| Vital | Measures | Good threshold |
+| --- | --- | --- |
+| LCP | when the largest content element paints | $\le 2.5$ s |
+| INP | worst-ish interaction latency: event to next paint | $\le 200$ ms |
+| CLS | layout shift impact accumulated over the session | $\le 0.1$ |
+
+</div>
+
+The design intent is that each vital captures a distinct failure class. LCP
+loads the question "is the main thing there yet" onto one element, so
+optimising it means shortening the whole path to that element. INP exists
+because responsiveness is not loading: a page can paint instantly and still
+hang for seconds on the first tap while hydration monopolizes the main thread.
+CLS punishes content that arrives late and shoves settled content aside -- the
+metric that made "reserve space for images and embeds" a ranking-adjacent
+requirement rather than a style preference.
+
+The percentile choice matters for how you optimise. You are not shaving the
+median; you are dragging the unlucky quarter of sessions (slow phones, bad
+radio, cold caches) under the threshold. That is why lab tools are useful for
+diagnosis but not for verdicts: the field data is the number the gates and the
+ranking signal actually read.
+
+## 2. The rendering path and the weight of a page
+
+The browser's contract is unforgiving: HTML is parsed, CSS is collected into
+the render tree, and **no pixels appear until all render-blocking CSS of the
+critical path has arrived**; synchronous scripts block the parser outright. LCP
+decomposes along that path:
+
+$$
+T_{\text{LCP}} = T_{\text{TTFB}} + T_{\text{render-block}} + T_{\text{resource}} + T_{\text{paint}}
+$$
+
+and the decomposition is the diagnostic: the term that dominates names the
+fix. A LCP dominated by time-to-first-byte is an origin problem (server work,
+cache misses, redirects); one dominated by render-blocking assets is a delivery
+problem (critical CSS, defer, `font-display`); one dominated by the resource
+itself is a weight problem (unoptimized hero images are the classic).
+
+Page weight plays a second, less advertised role: **it is crawler cost**.
+Search engines allocate each site a crawl budget -- requests per unit time --
+and budget is consumed by every byte and every hop a crawler spends. A bloated
+page spends the same budget more slowly, which stretches the time between
+re-crawls and delays index freshness; a slow origin compounds it, because
+crawlers throttle their rate against unresponsive servers. Weight and speed
+are thus SEO concerns before they are user-experience concerns.
+
+## 3. The SEO overlap: reachability is the real metric
+
+Crawl budget is the mechanism, but the invariant it protects is simpler:
+**content that cannot be fetched at its canonical URL does not exist for
+search**. Everything else in technical SEO -- sitemaps, canonical tags,
+redirect hygiene, stable slugs -- exists to keep that invariant true at scale.
+The failure classes are correspondingly unglamorous: a page linked only from a
+page the crawler rate-limits, a slug that changed without a redirect, two URLs
+serving one document so the signal splits, a sitemap entry that 404s.
+
+This is where the course's discipline transfers unchanged. Chapter 2's rule --
+instrument before intervening -- becomes: **audit before publishing**. The
+estate ran exactly that audit (November 2026) and its findings drove a written
+canonical policy: one primary site per topic, hub pages as the linking spine,
+and the root domain grown into a topic directory. The audit's fixes were not
+one-off; they became gates so the regressions became impossible, which is the
+pattern the next two sections make concrete.
+
+## 4. The AEO layer: answering machines
+
+AI answer engines are a third reader class with its own economics. A crawler
+indexes; an answer engine **selects and cites** a handful of sources per
+answer, so visibility means being selected, and selection favours content a
+model can ground: stable headings, self-contained sections, unambiguous entity
+names, and machine-readable statements of what a page *is*.
+
+Three levers dominate:
+
+- **Structured data as entity grounding.** JSON-LD asserts facts in a grammar
+  the reader cannot misparse: this page is a course chapter in this track, by
+  this author, in this position (the breadcrumb markup at the top of every
+  chapter in this track is exactly that assertion). Structured data turns
+  "probably a tutorial" into a typed, citable entity.
+- **`llms.txt` as a curated index.** The file gives inference-time readers the
+  site map a model should prefer, in markdown, with the canonical links --
+  the estate serves one per site and one for the whole network.
+- **Citability of the prose itself.** Short self-contained sections with
+  descriptive headings get quoted; a 900-word wall of text with a clever title
+  does not. AEO rewards the same writing discipline the depth linters in this
+  repo already enforce.
+
+The trap to avoid is treating AEO as tags alone. Grounding fails if the entity
+the markup names cannot be reached, read, and verified at a stable URL -- which
+is why this section sits after section 3, not before it.
+
+## 5. The estate case study: the dependency posture
+
+The fleet's web-performance platform is this repository: forty-plus Starlight
+sites built on one shared component library, validated by one pipeline. Its
+most instructive performance decision is not a caching layer -- it is the
+**astro 7 upgrade** (PR #26, landed December 2026), and its motivation was the
+dependency posture, not a feature.
+
+Before the reland, the dependency tree carried 134 known vulnerabilities by
+`bun audit`. The upgrade moved the framework floor to astro 7.5.2 and rebuilt
+the surface deliberately: **32 documented overrides** in the root
+`package.json` now pin transitive dependencies -- katex, mermaid, dompurify,
+sharp, zod, and two dozen more -- each a chosen floor rather than an
+accidental resolution. The result is `bun audit` **zero**: a dependency
+surface where every known vulnerability is closed and every deviation from
+upstream resolution is a written decision.
+
+Why is this a performance chapter? Because the dependency posture is the
+*precondition* for every measured improvement this chapter describes. A tree
+with 134 open alerts cannot be upgraded, reprovisioned, or re-baselined
+without triage friction, so measurement cadence dies and the site freezes. The
+zero-alert floor is what makes the monthly regression layer of section 7
+cheap to run and cheap to trust. Speed of iteration is a performance feature
+of the engineering process, and the audit gate is its enabler.
+
+## 6. Enforced measurement: the ratchet and the six-rule gate
+
+The repo's central dogma appears verbatim in its roadmap: "measurement first;
+content second; gates lock it in." Two mechanisms give the dogma teeth, and
+both are chapter 2's ratchet applied to themselves.
+
+The **coverage ratchet** lives in the CI workflow: component tests run under
+`vitest --coverage`, and the thresholds in `vitest.config.ts` were set just
+below the values measured in August 2026, with the standing rule that they
+"may only be raised" -- shared utilities held at 90% lines, 90% branches,
+95% functions; i18n higher still; components re-baselined once, in December
+2026, from measurements rather than aspiration. A breach fails the build. The
+ratchet's genius is that it converts "we should test more" from a plea into a
+number that cannot silently regress.
+
+The **six-rule QC gate** applies the same idea to the site's actual product,
+the question ladders at the bottom of every chapter. The auditor script
+(`.loop/audit-questions-4c.py`) mechanically checks every ladder in every
+site: eight items, at most two opened by pure recall stems, zero answers that
+echo a ten-word phrase from the page body, zero answers under 60 characters,
+a trap sentence naming the wrong path, a nudge layer on the hard slots, and
+one difficulty tag per item. Since version 1.4 the gate is blocking: a ladder
+that cannot demonstrate its own quality does not ship. Measurement is not a
+reviewer's opinion; it is a diff the CI refuses.
+
+## 7. The regression layer and the findability lesson
+
+Measurement without cadence decays, so the estate runs its visibility checks
+on a timer. The flagship audit (`scripts/crawlkit-flagship-audit.sh`) crawls
+the two flagship sites monthly -- 400 pages each, depth 6, four concurrent
+workers, a 200 ms politeness delay, a 900-second cap -- writing crawl JSON
+*and* a markdown report, keeping the last twelve runs, and scheduling the
+whole chain as a systemd user timer. The stored JSON makes cross-run
+comparison a diff: analyzers over SEO (meta, schema, link health), AEO
+(agent discovery and readiness), accessibility, and security headers, so a
+regression in any layer surfaces as a named delta between last month and this
+one. This is a regression suite for visibility -- the crawl is the test run,
+the compare is the assertion.
+
+The findability lesson came from the audit's findings. Ten study guides on
+the exam-prep sites each served two canonical roles at one URL: the course
+index a visitor lands on and the deep guide the search engine should rank.
+Both roles diluted each other, and the guides were "shadowed" -- present at a
+URL, but not reachable *as* what they were. The fix (commit `bb736aa2c`)
+split each into a hub `index.md` plus a `study-guide.md` subpage across ten
+sites: chemistry's organic-chemistry guide, AP biology and citizenship,
+the US driving theory test, five GCSE subjects, and SAT mathematics. The
+general rule it encodes: **a page whose canonical role is ambiguous is
+unreachable by intent, and that is a performance bug** -- it fails the
+same invariant as a slow origin, just on the crawler's side of the wire.
+
+## 8. In this estate
+
+- **The dependency posture**: the root `package.json` `overrides` block
+  (32 pinned floors: astro `^7.2.10`, katex `^0.18.2`, dompurify, sharp, zod,
+  and more) plus `docs/roadmap.md`'s astro7-reland entry -- PR #26, astro
+  7.5.2 on main, `bun audit` zero where the tree previously carried 134 known
+  vulnerabilities. Section 5's case study, citable to the file.
+- **The enforced-measurement layer**: `.loop/audit-questions-4c.py` (the
+  six-rule ladder auditor, blocking since v1.4) and the coverage ratchet in
+  `.github/workflows/ci.yml` with thresholds in `vitest.config.ts` "set just
+  below the measured values and may only be raised" -- plus
+  `tests/components/jsonld-seo.test.ts`, which regression-tests the structured
+  data section 4 argues for.
+- **The measurement layer**: `scripts/crawlkit-flagship-audit.sh` -- the
+  monthly 400-page crawls of the flagship sites with kept JSON for cross-run
+  compare, the systemd user timer, and the twelve-run retention of section 7.
+- **The findability case**: commit `bb736aa2c`, "hub+subpage split for 10
+  shadowed study guides" -- ten files split into `index.md` hubs plus
+  `study-guide.md` subpages, the concrete application of the hub-and-spoke
+  canonical policy that the November 2026 SEO audit (`docs/SEO-AUDIT-2026-11-01.md`)
+  put in writing.
+
+**Quick check.**
+:::note[Quick check]
+
+1. (E) Name the three Core Web Vitals, what each measures, and the common statistical treatment they share.
+2. (E) What does a page's LCP decomposition into TTFB, render-blocking, resource, and paint terms buy you as an optimiser?
+3. (M) A documentation page loads its title and body only after client-side hydration finishes. Explain the consequences for each reader class -- human, crawler, and answer engine -- and give one fix per class.
+4. (M) Explain the causal chain from page weight to index freshness, naming the mechanism that connects them.
+5. (M) Write the experiment that would show whether a site's INP regression came from a new script: what you compare, on what data, at which percentile.
+6. (H) A dependency tree accumulates 134 known vulnerabilities. Explain why an audit-zero floor plus pinned overrides is a precondition for a monthly measurement cadence rather than a separate hygiene project.
+7. (H) Derive the canonical-role rule from the shadowed-guides case: why does one URL serving two roles fail both, and what properties must the split pages have for the crawl data to confirm the fix?
+8. (H) Design the visibility regression suite for a forty-site documentation estate: what to crawl, what to keep between runs, which delta pages a human, and how each choice maps onto the testing concepts from chapter 2.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: the three readers fail in different phases -- one stares at a blank main thread, one sees an empty document, one has nothing to ground -- match each failure to its phase, then to a fix that moves content earlier.
+
+Slot 7: a canonical URL answers one question per address -- ask which question each role asks, then what signal would tell a crawler the answer moved instead of vanished.
+
+</div>
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** LCP times the paint of the largest content element (good at or under 2.5 seconds), INP times interaction to next paint (200 ms), CLS accumulates layout-shift impact (0.1). All three are judged at the 75th percentile of real field sessions, so the unlucky quarter of traffic defines the score.
+**2.** The decomposition turns one bad number into four candidate causes: whichever term dominates names the layer to fix -- origin work for TTFB, critical CSS and deferral for blocking, image compression for the resource, and layout stability for paint. It converts a verdict into a diagnosis.
+**3.** The human sees a shell then a late flash of content, with INP suffering while hydration holds the main thread; the crawler indexes an empty or thin document and ranks a ghost; the answer engine has no text to ground, so the page is never selected. Fixes: prerender or SSG the content for the fetchers, split or defer the hydration bundle for the person, and emit the structured data statically for the machine.
+**4.** Weight raises fetch cost per page; crawlers meter each origin by budget and throttle against slow responses, so heavy pages consume budget faster and stretch the interval before the next visit. Index freshness falls because updates wait longer in the queue that the budget order determines.
+**5.** Same build, same device class, same field percentile: compare INP distributions at the 75th percentile for sessions that touch the new script against those that never do, across a version boundary. A gap localised to exposed sessions indicts the script; a uniform gap indicts the platform.
+**6.** The cadence depends on cheap, trustworthy redeploys: a tree with open alerts turns every base image bump and framework floor move into a triage project, so the monthly compare stops being run and the ratchet rots. Audit zero plus written overrides keeps iteration cost near zero, which is what keeps the measurement layer alive.
+**7.** One address should answer one question: the index asks "what is this course", the guide asks "teach me the topic", so links and rankings split between them and neither accumulates full signal. The split pages need distinct intents, cross-links in both directions, and updated canonicals; the crawl then confirms it by showing each URL ranking and indexed for its own intent instead of competing for one.
+**8.** Crawl on a schedule with fixed politeness (the monthly flagship pattern), store full JSON so any analyzer can be re-run retroactively, compare across runs and page on new failures in link health, schema validity, or agent discovery, and treat stable deltas as new ratchet floors. It is the microbenchmark-to-production ladder inverted: the crawl is the field measurement, the compare is the benchmark diff, and the gate is the ratchet.
+
+The trap is optimising the metric instead of the reader: a team can chase a
+lab Lighthouse score with tricks that field data never rewards, while the
+canonical invariant -- content fetchable at one address, readable by all three
+reader classes -- quietly stays broken.
+
+</div>
+</details>
+:::
+
+## Cross-References
+
+- [Measuring Before Tuning](/performance_engineering/02-measuring-before-tuning/) -- the measurement
+  pyramid this chapter applies to a site instead of a function.
+- [The Memory Hierarchy](/performance_engineering/01-the-memory-hierarchy/) -- where the track began:
+  the same costing discipline, at the hardware floor rather than the wire.
+- [Batching](/performance_engineering/07-batching/) -- crawl budget and the monthly audit are the
+  amortisation principle applied to visibility.
 
 ## Resource_management
 

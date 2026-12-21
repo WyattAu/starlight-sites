@@ -110,6 +110,19 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 - [Std Formatter](https://programming.wyattau.com/object_oriented/1_class_design/6_std_formatter/)
 - [Vtables](https://programming.wyattau.com/object_oriented/2_runtime_polymorphism/1_vtables/)
 
+## Performance_engineering
+
+- [Atomics And Memory Ordering](https://programming.wyattau.com/performance_engineering/05-atomics-and-memory-ordering/)
+- [Batching](https://programming.wyattau.com/performance_engineering/07-batching/)
+- [Blocking Vs Nonblocking Io](https://programming.wyattau.com/performance_engineering/06-blocking-vs-nonblocking-io/)
+- [Compile Time Vs Runtime](https://programming.wyattau.com/performance_engineering/08-compile-time-vs-runtime/)
+- [Heap Memory And Allocators](https://programming.wyattau.com/performance_engineering/03-heap-memory-and-allocators/)
+- [Measuring Before Tuning](https://programming.wyattau.com/performance_engineering/02-measuring-before-tuning/)
+- [Smart Pointers And Ownership](https://programming.wyattau.com/performance_engineering/04-smart-pointers-and-ownership/)
+- [The Memory Hierarchy](https://programming.wyattau.com/performance_engineering/01-the-memory-hierarchy/)
+- [Virtualization And Numa](https://programming.wyattau.com/performance_engineering/09-virtualization-and-numa/)
+- [Web Performance And Seo](https://programming.wyattau.com/performance_engineering/10-web-performance-and-seo/)
+
 ## Resource_management
 
 - [Custom Deleters](https://programming.wyattau.com/resource_management/1_ownership_and_raii/5_custom_deleters/)

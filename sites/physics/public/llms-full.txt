@@ -10030,6 +10030,183 @@ At high $T$ ($n \gg N$): $E \approx Nk_B T$ (equipartition, each oscillator has 
 
 </details>
 
+### Additional Worked Example: The Einstein Solid
+
+The paramagnet above counts binary choices, one spin at a time. The **Einstein solid**, Albert
+Einstein's 1907 model of a crystal, counts energy quanta instead, and it is the canonical on-ramp
+to temperature: two of these solids sharing energy across a wall generate the entropy definition
+of $T$, the meaning of thermal equilibrium, and the Boltzmann distribution, all with integer
+arithmetic small enough to check by hand.
+
+**The model.** A solid of $N$ independent harmonic oscillators, all of frequency $\omega$, holds
+energy only in discrete packets. A **macrostate** is the pair $(q, N)$: $q$ quanta of energy
+$\epsilon = \hbar\omega$ dealt out among the oscillators, so the total energy is $U = q\epsilon$.
+A **microstate** is one distinct dealing of the quanta. The microcanonical postulate weights every
+microstate equally, so the physics lives entirely in the count. (A real crystal of $N$ atoms
+carries $3N$ oscillators, one per spatial direction; the counting below is unchanged by the
+substitution $N \to 3N$, and texts keep the smaller $N$ only to lighten the algebra.) The contrast
+with the paramagnet above is instructive. Spins count positions; the Einstein solid counts quanta,
+the minimal setting in which energy arrives in indivisible lumps. That lumpiness is exactly the
+structural assumption every partition function in this track makes, which is why this toy model is
+the honest on-ramp rather than a quaint aside.
+
+**Multiplicity by stars and bars.** Draw the $q$ quanta as stars and mark the $N - 1$ boundaries
+between oscillators as bars. For $N = 3$, $q = 6$, the string `**|****|` reads: two quanta in
+oscillator 1, four in oscillator 2, none in oscillator 3. Every microstate is exactly one
+arrangement of $q$ stars and $N - 1$ bars in a row, so counting microstates means choosing which
+of the $q + N - 1$ slots carry bars:
+
+$$
+\Omega(q, N) = \binom{q + N - 1}{q} = \frac{(q + N - 1)!}{q!\,(N - 1)!}
+$$
+
+For $N = 2$, $q = 2$ the formula gives $\binom{3}{2} = 3$, and all three microstates fit on one
+line: `**|`, `*|*`, `|**`. The worked example above counts the same combinatorics through the
+continuous density of states; keeping everything discrete is what lets the temperature slope be
+taken literally at finite size.
+
+**Entropy.** Boltzmann's entropy follows at once,
+
+$$
+S(q, N) = k_B \ln \Omega(q, N)
+$$
+
+and the third law comes free: at $q = 0$ there is exactly one microstate, every oscillator in its
+ground state, so $\Omega = 1$ and $S = 0$.
+
+**Two solids and the meaning of temperature.** Now let two Einstein solids, $N_A$ and $N_B$
+oscillators, share $q_\text{tot}$ quanta through a wall that passes energy but not oscillators.
+For a split $q_A$, $q_B = q_\text{tot} - q_A$, the total multiplicity is a product:
+
+$$
+\Omega_\text{tot}(q_A) = \binom{q_A + N_A - 1}{q_A}\binom{q_B + N_B - 1}{q_B}
+$$
+
+**A splittable toy.** Take $N_A = N_B = 2$ and $q_\text{tot} = 4$. A two-oscillator solid has
+$\Omega(q) = q + 1$ microstates, so the splits score $\Omega_\text{tot} = 5, 8, 9, 8, 5$ for
+$q_A = 0, 1, 2, 3, 4$: the peak already sits at the equal split, and the all-or-nothing edges are
+visibly disfavoured with only four quanta in play. Real solids run the same curve with $10^{23}$
+quanta, where the peak-to-edge ratio is beyond astronomical.
+
+Taking logs turns the product into a sum, $S_\text{tot} = S_A + S_B$, so the equilibrium split
+maximises total entropy, which happens where the two solids' entropy gains per quantum are equal.
+That matching condition is exactly the thermal definition
+
+$$
+\frac{1}{T} = \frac{\partial S}{\partial U}
+$$
+
+so temperature is the entropy slope: quanta drain from the solid with the shallower slope into the
+solid with the steeper one until the slopes agree. Equilibrium is not a force balance but a
+counting statement, and the winning split carries overwhelmingly more microstates than any rival.
+Near the peak the multiplicity is approximately Gaussian in the deviation from the maximum, with a
+relative width that scales as $1/\sqrt{N}$: for $N \sim 10^{23}$ the peak is so sharp that
+fluctuations are invisible macroscopically, which is why the second law has no exceptions at
+kitchen scales. The toy table above is the same statement in miniature: moving one quantum off the
+peak costs a factor $9/8$, and at macroscopic $N$ the equivalent cost is a factor of order
+$\exp(N)$.
+
+**The Einstein solid's temperature.** With Stirling's approximation,
+$S \approx k_B[(q + N)\ln(q + N) - q \ln q - N \ln N]$; differentiating at fixed $N$,
+
+$$
+\frac{1}{T} = \frac{k_B}{\epsilon} \ln\!\left(\frac{q + N}{q}\right) = \frac{k_B}{\epsilon} \ln\!\left(1 + \frac{N}{q}\right)
+$$
+
+Both limits carry the physics. Hot, $q \gg N$: expanding the logarithm gives
+$U = q\epsilon \approx Nk_B T$, so each oscillator carries $k_B T$ on average, its kinetic and
+potential halves, and classical equipartition is recovered; a three-dimensional crystal has three
+oscillators per atom, so the molar heat capacity tends to the Dulong-Petit value $3R$. Cold,
+$q \ll N$: the logarithm is large, $T$ is exponentially small, and the heat capacity collapses
+because exciting any oscillator costs a whole quantum. That freeze-out was Einstein's 1907 point:
+classical equipartition cannot explain why crystalline heat capacities sink far below Dulong-Petit
+at low temperature, while the quantized model can. The Debye model in this track extends the same
+counting to collective lattice waves. As a spot check, $q = N$ gives
+$T = \epsilon/(k_B \ln 2) \approx 1.44\,\epsilon/k_B$: a solid holding one quantum per oscillator
+on average sits near $1.44$ times its quantum temperature.
+
+**From two solids to the Boltzmann distribution.** The probability that solid $A$ holds $q_A$
+quanta is proportional to $\Omega_A(q_A)\,\Omega_B(q_\text{tot} - q_A)$: every combined microstate
+is equally weighted, so each split is weighted by how many combined microstates realise it. When
+$B$ is much larger than $A$, $\ln \Omega_B$ is nearly linear across the narrow range of $q_A$ that
+carries the weight, and its first-order expansion contributes a pure exponential:
+
+$$
+P(q_A) \propto \Omega_A(q_A)\, e^{-\beta U_A}, \qquad \beta = \frac{1}{k_B T}
+$$
+
+with $\beta$ coming from the slope of the large solid's entropy. The Boltzmann distribution is
+therefore not an extra postulate: it is the shadow a big reservoir's multiplicity casts onto a
+small system, and the Einstein solid is the smallest stage on which that argument is fully honest.
+
+:::note[Quick check]
+
+1. (E) Count the microstates of an Einstein solid with $N = 3$ oscillators and $q = 4$ quanta, and sketch two distinct star-and-bar strings that belong to the count.
+2. (E) For the smallest interesting solid, $N = 2$ and $q = 2$, list every microstate and compute the entropy in units of $k_B$.
+3. (M) Derive $\Omega(q, N) = \binom{q + N - 1}{q}$ from the stars-and-bars picture, and explain why the bars, not the stars, carry the choice being counted.
+4. (M) Two identical Einstein solids share $q_\text{tot} = 100$ quanta. Argue from the product of multiplicities that the equal split carries the most combined microstates, and say what physical state the peak of that product is.
+5. (M) Starting from the Stirling form of the entropy, show that $1/T = (k_B/\epsilon)\ln(1 + N/q)$, then compute $T$ for a solid with $q = N$ and $\epsilon/k_B = 1200\,\text{K}$.
+6. (H) Take the hot limit $q \gg N$ of the temperature formula, recover the per-oscillator energy, and explain how Dulong-Petit emerges for a real three-dimensional crystal.
+7. (H) Explain why the Einstein heat capacity collapses at low temperature while classical equipartition predicts no such drop, and name the historical role this played.
+8. (H) Trap: "every microstate is equally probable, so every split of the energy between the two solids must be equally probable too." Dissect the reasoning, and state what actually weights the splits.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: the log of a product is a sum; ask where that sum is stationary for
+identical solids.
+
+Slot 8: uniform weighting applies to combined microstates; a split is not a
+microstate but a bundle of them.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\binom{q+N-1}{q} = \binom{6}{4} = 15$. Two sample strings: `**|*|*` deals two quanta to
+oscillator 1, while `*|**|*` gives the middle oscillator the pair; any two distinct strings
+confirm the count is a real one.
+
+**2.** Three arrangements exist: both quanta on oscillator 1, one each, both on oscillator 2. So
+$\Omega = \binom{3}{2} = 3$ and $S = k_B \ln 3 \approx 1.10\,k_B$, small enough to verify without
+any formula.
+
+**3.** A microstate is fixed completely by where the $N - 1$ bars sit among the $q + N - 1$ slots;
+the stars then fill the gaps mechanically. Hence the count chooses bar positions,
+$\binom{q+N-1}{N-1}$, which equals $\binom{q+N-1}{q}$ by the binomial symmetry.
+
+**4.** With identical solids the product is symmetric about $q_A = 50$, and the log of the
+multiplicity is concave in $q$, so the product peaks at the equal split. The peak is the thermal
+equilibrium state, and splits away from it carry exponentially fewer combined microstates.
+
+**5.** Differentiating the Stirling entropy at fixed $N$ gives
+$\partial S/\partial q = k_B \ln\!\big((q+N)/q\big)$; with $U = q\epsilon$ and $q = N$ the slope
+is $k_B \ln 2/\epsilon$, so $T = \epsilon/(k_B \ln 2) \approx 1200/0.693 \approx 1730\,\text{K}$.
+
+**6.** Expanding $\ln(1 + N/q) \approx N/q$ turns the slope into $k_B N/(q\epsilon)$, so
+$U = q\epsilon \approx Nk_B T$: one $k_B T$ per oscillator, kinetic plus potential halves
+summed. A 3D crystal runs three oscillators per atom, so $C = 3Nk_B$ and per mole $3R$, the
+Dulong-Petit value.
+
+**7.** As $T$ falls, $q$ drops exponentially, so nearly every oscillator sits in its ground state
+and the first excitation costs a full $\epsilon$; then $U$ barely responds to $T$ and $C \to 0$.
+Classical equipartition, blind to quantization, demands $3R$ at every temperature, so Einstein's
+1907 curve was among the first quantitative evidence that energy in matter is quantized.
+
+**8.** The weighting is the product $\Omega_A \Omega_B$, not microstate fairness: equal weighting
+applies to combined microstates, and splits near slope equality realise vastly more of them. The
+trap is stepping from per-microstate uniformity to per-macrostate uniformity; the error is
+forgetting that macrostates own wildly unequal numbers of microstates.
+
+</div>
+</details>
+
+:::
+
 ### 14.7 Worked Example: Ideal Gas in Two Dimensions
 
 **Problem.** Find the microcanonical entropy of an ideal gas confined to a two-dimensional area $A$ with $N$ particles and total energy $E$.
@@ -14466,6 +14643,361 @@ $$
 
 $\blacksquare$
 
+### 5.4 Electrochemistry: Free Energy as Electrical Work
+
+Free energy earns its name in an electrochemical cell, which converts the Gibbs free energy change
+of a chemical reaction directly into electrical work and therefore lets a voltmeter read
+$\Delta G$ per unit charge.
+
+**The maximum-work statement.** At constant $T$ and $P$, the change in $G$ between initial and
+final states is the maximum non-expansion work the process can deliver (Section 2). For a
+reaction run reversibly in a cell,
+
+$$
+\Delta G = w_\text{elec, max}
+$$
+
+A galvanic cell runs a spontaneous reaction, $\Delta G < 0$, and delivers work to the circuit; an
+electrolytic cell drives a non-spontaneous one, $\Delta G > 0$, and must be supplied with at
+least that much work. Electrolysis and battery discharge are the same bookkeeping read in
+opposite directions.
+
+**From free energy to voltage.** If the cell reaction transfers $n$ moles of electrons, the
+charge pushed through the circuit is $nF$ per mole of reaction, with
+$F = N_A e \approx 96485\,\text{C/mol}$ the Faraday constant. Work delivered at potential
+difference $E$ is charge times potential, so
+
+$$
+\Delta G = -nFE
+$$
+
+with the sign chosen so that a spontaneous reaction gives a positive cell potential. For the
+hydrogen-oxygen fuel cell, $\text{H}_2 + \tfrac{1}{2}\text{O}_2 \to \text{H}_2\text{O}$ with
+$\Delta G^\circ = -237\,\text{kJ/mol}$ at $298\,\text{K}$ and $n = 2$:
+
+$$
+E^\circ = \frac{-\Delta G^\circ}{nF} = \frac{237000}{2 \times 96485} \approx 1.23\,\text{V}
+$$
+
+That single number is the thermodynamic benchmark against which every fuel cell and every
+water-splitting electrolyser is judged.
+
+**Standard potentials.** Electrode potentials are tabulated against the standard hydrogen
+electrode, and the cell potential of a pair is the difference of the tabulated half-reaction
+values. The Daniell cell pairs copper, $E^\circ = +0.34\,\text{V}$, with zinc,
+$E^\circ = -0.76\,\text{V}$, giving $E^\circ_\text{cell} = 1.10\,\text{V}$ and, with $n = 2$,
+$\Delta G^\circ = -nFE^\circ \approx -212\,\text{kJ/mol}$. Note the bookkeeping rule this
+exposes: potentials do not add across a series of steps, free energies do, so half-reaction
+potentials are differences of the $\Delta G$ column divided by $-nF$.
+
+**The Nernst equation.** Away from standard conditions the reaction free energy picks up the
+composition term, $\Delta G = \Delta G^\circ + RT \ln Q$ with $Q$ the reaction quotient.
+Dividing by $-nF$:
+
+$$
+E = E^\circ - \frac{RT}{nF} \ln Q = E^\circ - \frac{0.0592\,\text{V}}{n} \log_{10} Q \quad (298\,\text{K})
+$$
+
+Each decade in $Q$ shifts the potential by $59.2/n$ millivolts. In a concentration cell, where
+both electrodes host the same half-reaction so $E^\circ = 0$, this term is the entire voltage:
+copper dipped in $0.001\,\text{M}$ and $0.1\,\text{M}$ $\text{Cu}^{2+}$ develops
+$E = (RT/2F)\ln(100) \approx 59\,\text{mV}$. The same logarithm underwrites pH measurement: the
+hydrogen electrode's potential sits $59.2\,\text{mV}$ per pH unit below its standard value at
+room temperature, so a potential difference reads out an activity.
+
+**Why voltage is a thermodynamic quantity.** The open-circuit potential is fixed by $\Delta G$ of
+the cell reaction, and $\Delta G$ is fixed by the chemical potentials of the active materials.
+It does not depend on electrode area, cell geometry, or discharge rate: a small watch cell and a
+large vehicle cell of one chemistry have the same voltage and differ only in how much charge they
+can deliver, because capacity counts material (extensive) while voltage is free energy per charge
+(intensive). Under load the terminal voltage drops below the reversible value: activation
+overpotential at the electrodes, ohmic loss in the electrolyte, and concentration polarisation
+each consume part of $nFE$ as heat. That consumption is entropy production, the subject of
+irreversible thermodynamics; at zero current the losses vanish and the voltmeter reads pure
+thermodynamics.
+
+**Efficiency without Carnot.** A fuel cell is not a heat engine: it extracts work from a chemical
+free energy difference directly, with no stage that first converts heat to work between two
+reservoirs. Its efficiency ceiling is therefore not the Carnot factor but the free energy's share
+of the reaction enthalpy,
+
+$$
+\eta_\text{max} = \frac{\Delta G}{\Delta H}
+$$
+
+For the hydrogen-oxygen reaction at $298\,\text{K}$, $\Delta H^\circ = -286\,\text{kJ/mol}$, so
+$\eta_\text{max} = 237/286 \approx 83\%$. Because the reaction removes gas molecules,
+$\Delta S < 0$, and the ceiling falls as $T$ rises, opposite to a Carnot engine's behaviour.
+Practical cells land well below the ceiling for the same overpotential reasons that depress the
+operating voltage. Electrolysis reads the equations from the supply side: splitting water
+requires at least $1.23\,\text{V}$ as a matter of thermodynamic necessity, and commercial
+electrolysers run near $1.8$ to $2.0\,\text{V}$, the excess being overpotential heat. Battery
+energy density is the same statement at the materials level: store more energy per kilogram by
+choosing reactants whose $\Delta G$ per kilogram is larger, which is why light, strongly reducing
+and oxidising partners dominate modern cells.
+
+**Where the rest of the enthalpy goes.** A reversible cell runs isothermally, so the gap between
+electrical work out and enthalpy in is exchanged as heat with the surroundings,
+$q_\text{rev} = T\Delta S = \Delta H - \Delta G$. The hydrogen-oxygen reaction has
+$\Delta S^\circ \approx -163\,\text{J/(mol K)}$, so a reversible cell must dump about
+$49\,\text{kJ/mol}$ of heat into the room to hold $298\,\text{K}$. The same bookkeeping defines
+the **thermoneutral voltage** $E_\text{tn} = \Delta H/(nF) \approx 1.48\,\text{V}$ for water
+splitting, where the electrolysis stack neither absorbs nor rejects heat. Between $1.23$ and
+$1.48\,\text{V}$ an electrolyser must draw the balance as heat from its environment; above
+$E_\text{tn}$, where real high-current stacks sit, the overpotential losses are dissipated inside
+the cell and the stack self-heats. Voltage, heat flow, and efficiency are one energy statement
+read through three different terminals.
+
+**A datasheet, decoded.** Lithium-ion cells specify an open-circuit voltage near
+$3.7\,\text{V}$ with one electron transferred per lithium ion shuttled between host lattices.
+Reading backwards through $\Delta G = -nFE$ gives $\Delta G \approx -3.7 \times 96485 \approx
+-357\,\text{kJ}$ per mole of lithium moved: the cell's voltage is the free energy of
+intercalation chemistry, priced per mole and divided by the Faraday constant. Every other entry
+on the datasheet follows the same split: the nominal voltage from $\Delta G$, the capacity from
+the molar amount of active material, and the voltage droop under load from the irreversible
+losses catalogued above.
+
+**The deep point.** An electrode potential is a chemical potential difference for electrons
+expressed per unit charge: electrochemistry measures $\mu$ directly, in volts. Gibbs free energy
+tables, standard potentials, and battery datasheets are one object in three unit systems.
+
+:::note[Quick check]
+
+1. (E) Compute $E^\circ$ for the hydrogen-oxygen fuel cell reaction from $\Delta G^\circ = -237\,\text{kJ/mol}$ with $n = 2$, and check the result against the $1.23\,\text{V}$ benchmark quoted for water splitting.
+2. (E) A Daniell cell runs zinc against copper with $E^\circ_\text{cell} = 1.10\,\text{V}$ and $n = 2$. Compute $\Delta G^\circ$ per mole of reaction and give its sign.
+3. (M) Derive the Nernst equation, $E = E^\circ - (RT/nF) \ln Q$, from the composition dependence of the reaction free energy.
+4. (M) A copper concentration cell separates $0.001\,\text{M}$ from $0.1\,\text{M}$ $\text{Cu}^{2+}$ with $n = 2$ at $298\,\text{K}$. Compute its voltage, and explain why $E^\circ$ vanishes for such a cell.
+5. (M) Show why a fuel cell's efficiency ceiling is $\Delta G/\Delta H$ rather than the Carnot factor, and evaluate the ceiling for the hydrogen-oxygen reaction at $298\,\text{K}$.
+6. (H) Trap: "the voltage of a battery measures how much energy is stored in it." Dissect the claim, distinguishing what voltage does and does not tell you, and name the quantity that sets stored energy.
+7. (H) Explain why a battery's open-circuit voltage is a materials property while its voltage under load is not, and connect the difference to entropy production.
+8. (M) The hydrogen electrode shifts $59.2\,\text{mV}$ per pH unit at room temperature. Show how this underwrites pH measurement, and compute the potential change between pH 3 and pH 9.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 6: separate an intensive quantity, energy per charge, from an extensive
+one, total deliverable charge, then ask which instrument reads which.
+
+Slot 7: compare what the cell does at zero current with what it does under
+load, and price the difference in dissipated free energy.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $E^\circ = 237000/(2 \times 96485) \approx 1.229\,\text{V}$, matching the benchmark. The
+check matters because any electrolyser running below this voltage would be extracting more work
+than the free energy supplies.
+
+**2.** $\Delta G^\circ = -nFE^\circ = -2 \times 96485 \times 1.10 \approx -212\,\text{kJ/mol}$,
+negative because the cell delivers work spontaneously; anchor sign conventions on $E^\circ > 0$
+meaning the reaction is favoured.
+
+**3.** Substitute $\Delta G = \Delta G^\circ + RT \ln Q$ into $\Delta G = -nFE$ and divide
+through by $-nF$: the standard part becomes $E^\circ$, the composition part becomes
+$-(RT/nF) \ln Q$, and the minus sign survives the division.
+
+**4.** $E = (RT/2F)\ln(0.1/0.001) = 0.0128 \times 4.605 \approx 59\,\text{mV}$. Both electrodes
+carry the same half-reaction, so the standard terms cancel and only the mixing entropy of the
+ions, different on the two sides, drives anything.
+
+**5.** The cell's fuel input per mole of reaction is the enthalpy change, and the most work any
+process can extract from that at fixed $T$, $P$ is the free energy change, so the ceiling is
+their ratio: $237/286 \approx 83\%$. No Carnot factor appears because no stage turns heat into
+work between reservoirs; the conversion runs chemical to electrical throughout.
+
+**6.** Voltage is free energy per charge: intensive, fixed by which reaction runs, silent on how
+much of it there is. Stored energy is voltage times total deliverable charge, extensive, set by
+the amount of active material. A watch cell and a vehicle cell of one chemistry share voltage and
+differ by orders of magnitude in energy.
+
+**7.** At zero current the cell sits at equilibrium and the terminal potential equals the
+reversible value fixed by the electrode materials. Drawing current pushes the reaction away from
+equilibrium, and activation, ohmic, and concentration losses each consume part of $nFE$ as heat:
+irreversibility layered on unchanged thermodynamics. The gap between the two voltages is entropy
+production priced in volts.
+
+**8.** Each pH unit moves the hydrogen electrode's potential by $-59.2\,\text{mV}$, the Nernst
+logarithm with $Q$ the hydrogen ion activity, so a measured offset maps onto acidity: pH 3 to
+pH 9 spans about $355\,\text{mV}$, which a high-impedance voltmeter reads directly. Glass
+electrodes reproduce the same logarithm through a selective membrane.
+
+The trap is reading a voltmeter as a fuel gauge: voltage is $\Delta G$ per unit charge, an
+intensive quantity, while stored energy is voltage times total charge, an extensive one; the
+error is conflating the two, although a dying battery's voltage does sag for the Nernst and
+internal-resistance reasons covered above.
+
+</div>
+</details>
+
+:::
+
+### 5.5 Osmosis and the van't Hoff Relation
+
+Osmosis is the mixing entropy wearing a mechanical disguise. Place a **semipermeable membrane**,
+one that passes solvent but blocks solute, between pure water and a salt solution: water crosses
+toward the solution, the solution level rises, and the flow stops only once a pressure difference
+has built up. That equilibrium pressure difference is the **osmotic pressure** $\Pi$.
+
+**van't Hoff's law.** In the dilute limit,
+
+$$
+\Pi = c_B R T
+$$
+
+with $c_B$ the molar concentration of the solute in mol per cubic metre. The form is startling:
+the solute presses on the solution exactly as an ideal gas at the same number density would press
+on a wall, which is why Jacobus van't Hoff, writing in 1887, called osmotic pressure the gas law
+of the dissolved state.
+
+**Derivation from the solvent's chemical potential.** The membrane passes solvent only, so
+equilibrium is a statement about the solvent's chemical potential on the two sides. In an ideal
+solution the solvent is diluted, which lowers its chemical potential by the mixing entropy term,
+
+$$
+\mu_A^\text{soln} = \mu_A^* + RT \ln x_A
+$$
+
+with $x_A < 1$ the solvent mole fraction. Pressure raises a chemical potential at the rate of one
+molar volume per pascal, $(\partial \mu/\partial P)_T = v_A$. Pushing on the solution side with
+pressure $\Pi$ must exactly cancel the dilution drop for the solvent to stop crossing:
+
+$$
+v_A \Pi = -RT \ln x_A
+$$
+
+For dilute solutions $\ln x_A \approx -n_B/n_A$, and $n_A v_A \approx V$ because nearly all of
+the volume belongs to solvent, so $\Pi = RT n_B / V = c_B RT$. The derivation displays the
+mechanism: the $\ln x_A$ term is the entropy of mixing, the entropy the solvent gains from being
+diluted, and the applied pressure is its mechanical counterweight. Nothing about salt "pulling"
+water enters; the flow continues while total multiplicity still gains from it.
+
+**Magnitudes.** A $0.1\,\text{M}$ solution, $c_B = 100\,\text{mol/m}^3$, at $300\,\text{K}$ holds
+$\Pi = 100 \times 8.314 \times 300 \approx 2.5 \times 10^5\,\text{Pa}$, about $2.5$ bar. A
+$1\,\text{M}$ solution at $298\,\text{K}$ holds $24.4$ bar, roughly twelve times atmospheric
+pressure: dilute solutions carry atmospheres of osmotic load.
+
+**Where the law came from.** Wilhelm Pfeffer's 1877 membrane measurements on sugar solutions
+handed van't Hoff the data, and the pattern in them is what forced the ideal-gas form: the
+pressure tracked the number of dissolved particles, not their kind or their mass. A mole of
+sugar and a mole of glucose fragments press identically, and a mole of dissociated salt presses
+roughly twice as hard, which is how osmotic pressure became particle counting by another name
+and an early piece of evidence for Arrhenius's ions in solution. When $\Pi$ comes out larger than
+$c_B RT$ predicts for a molecular solute, the particle count is larger than the molar count, and
+dissociation or aggregation is the first suspect.
+
+**Why cells burst in pure water.** Typical cytosol runs near $0.3$ osmol/L, giving
+$\Pi \approx 300 \times 8.314 \times 310 \approx 7.7 \times 10^5\,\text{Pa}$, close to
+$7.6$ atmospheres. Drop a membrane-bound cell into distilled water and the outside is
+solute-free, so water floods in until a bare lipid bilayer, which tolerates only small pressure
+differences, ruptures: lysis. Biology is organised around this number. Intravenous fluids are
+made isotonic to blood, $0.9\%$ saline at about $0.31$ osmol/L, so hospital salt bags defend
+red cells; plants build rigid walls that bear the osmotic load as turgor pressure, which is what
+keeps lettuce crisp and seedlings upright; freshwater fish excrete dilute urine to shed the water
+that keeps forcing its way in, while saltwater fish drink steadily and pump ions out.
+Haemodialysis runs the same membrane logic in a clinical register: blood meets a dialysate whose
+small-solute levels are set by formulation, so urea and phosphate diffuse out while proteins and
+cells stay put, the membrane sorting by size exactly as a semipermeable membrane sorts by species.
+
+**Reverse osmosis.** Push on the solution side with $P > \Pi$ and the chemical potential balance
+reverses: pure solvent is squeezed through the membrane, which is desalination by reverse
+osmosis. Seawater carries about $1.2$ osmol/L of dissolved particles, so
+$\Pi \approx 1200 \times 8.314 \times 298 \approx 3.0 \times 10^6\,\text{Pa}$, near $29$ bar, and
+plants run well above that, around $55$ to $70$ bar, to overcome membrane resistance and
+concentration polarisation while keeping useful flux. The thermodynamic minimum cost of
+desalinating a volume is set by $\Pi$ itself, and everything above the minimum is engineering
+loss.
+
+**Where van't Hoff fails.** The law assumes solute particles ignore one another and occupy no
+volume. Crowded solutions break both assumptions through excluded volume, hydration shells, and
+solute-solute forces, and the pressure grows as a virial series,
+$\Pi = c_B RT (1 + B_2 c_B + \cdots)$, summarised as an osmotic coefficient correcting the ideal
+value. The failures are useful: because even dilute macromolecule solutions give measurable
+pressures, membrane osmometry was the first method to measure protein and polymer molar masses.
+Ten grams per litre of a $100\,\text{kDa}$ protein is only $0.1\,\text{mol/m}^3$, yet it develops
+$\Pi \approx 250\,\text{Pa}$, a couple of centimetres of water column, readable in a capillary.
+
+:::note[Quick check]
+
+1. (E) Compute the osmotic pressure of a $0.10\,\text{M}$ aqueous solution at $300\,\text{K}$, taking care with units, and express the result in bar.
+2. (M) Derive $\Pi = c_B RT$ by balancing the solvent chemical potential across the membrane, and point out where the mixing entropy enters.
+3. (M) van't Hoff noticed that $\Pi = c_B RT$ has the ideal-gas form. Explain why the analogy holds for the solute in the dilute limit even though solvent fills the container.
+4. (M) A cell's cytosol sits near $0.3$ osmol/L at $310\,\text{K}$. Compute the osmotic pressure trying to swell it, and decide what happens to a membrane-bound cell dropped into distilled water.
+5. (H) Trap: "water flows into the concentrated solution because dissolved salt attracts water." Dissect the mechanism, and state what actually determines the direction and the stopping point of the flow.
+6. (H) Estimate the osmotic pressure of seawater at about $1.2$ osmol/L and $298\,\text{K}$, and explain why reverse-osmosis plants must exceed it and why they run far above it.
+7. (M) Explain why $\Pi = c_B RT$ fails at high solute concentration, and how a virial term or an osmotic coefficient parametrises the failure.
+8. (M) Osmometry historically measured protein molar masses. Show why a mere $10\,\text{g/L}$ of a $100\,\text{kDa}$ protein still yields a measurable pressure, and compute it at $300\,\text{K}$.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 2: write the solvent's chemical potential on each side, one lowered by
+the mixing term, one raised by pressure, and solve for the pressure that
+levels them.
+
+Slot 5: ask which arrangement of the whole system has more microstates once
+one more water molecule crosses, with attraction nowhere in the argument.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Convert first: $0.10\,\text{M}$ is $100\,\text{mol/m}^3$, then
+$\Pi = 100 \times 8.314 \times 300 \approx 2.5 \times 10^5\,\text{Pa}$, about $2.5$ bar. Skipping
+the litres-to-cubic-metres step is the classic way this computation lands wrong by a factor of a
+thousand.
+
+**2.** Equilibrium needs equal solvent chemical potentials: the solution side sits lower by the
+dilution term $RT \ln x_A$, and pressure lifts it at $v_A$ per pascal. Setting
+$v_A \Pi = -RT \ln x_A$, then using $\ln x_A \approx -n_B/n_A$ and $n_A v_A \approx V$, gives
+$\Pi = (n_B/V)RT$. The logarithmic dilution term is the entropy engine and $\Pi$ is the
+counterweight.
+
+**3.** Dilute solute particles rarely meet, so their statistics match an ideal gas at the same
+number density, and the membrane turns that statistical pressure into a real liquid head. The
+solvent's role is to supply a chemical potential drop that the pressure then cancels; the
+container-filling solvent never enters the count.
+
+**4.** $\Pi = 300 \times 8.314 \times 310 \approx 7.7 \times 10^5\,\text{Pa}$, close to
+$7.6$ atmospheres. In distilled water the outside is effectively solute-free, so inflow continues
+until the bilayer ruptures; that is lysis, and why isotonic fluids, cell walls, and ion pumps
+exist.
+
+**5.** No adhesive force is needed: water goes wherever total multiplicity rises, and diluting
+the solution raises the solvent's entropy more than it costs the solute. Flow stops where the
+chemical potentials level out, at the van't Hoff pressure, not at any saturation of stickiness.
+
+**6.** $1200\,\text{mol/m}^3$ of osmotic particles gives
+$\Pi \approx 1200 \times 8.314 \times 298 \approx 3.0 \times 10^6\,\text{Pa}$, near $29$ bar. The
+balance point must be exceeded before flow reverses, and plants run around $55$ to $70$ bar to
+beat membrane resistance and concentration polarisation while keeping practical flux.
+
+**7.** The law assumes point-like, mutually indifferent solute particles. Crowded solutions feel
+excluded volume, hydration shells, and solute-solute forces, which enter as a virial series,
+$\Pi = c_B RT(1 + B_2 c_B + \cdots)$, or as an osmotic coefficient multiplying the ideal value.
+
+**8.** Ten grams per litre of $100\,\text{kDa}$ is $10^{-4}\,\text{mol/L} = 0.1\,\text{mol/m}^3$,
+so $\Pi = 0.1 \times 8.314 \times 300 \approx 250\,\text{Pa}$, roughly $2.5$ cm of water column,
+readable in a capillary manometer. Macromolecules yield few particles per gram, which is exactly
+why this small pressure was the historical window onto their molar masses.
+
+The trap is explaining osmosis by solute-water attraction: the error is that no adhesive force
+picks the direction, the solvent's mixing entropy does, and the stopping pressure is a free
+energy balance rather than a saturation point of any stickiness.
+
+</div>
+</details>
+
+:::
+
 ## 6. Phase Transitions
 
 ### 6.1 Classification of Phase Transitions
@@ -18773,6 +19305,394 @@ The bound charges produce a field opposing $\mathbf{E}_0$ Reducing the net field
 Dielectric. $\blacksquare$
 
 </details>
+
+### 2.11 Boundary-Value Problems: Laplace, Images, Separation, and Multipoles
+
+Sections 2.2 and 2.6 solved electrostatics by symmetry, and Section 2.8 by inspired guessing.
+Griffiths' signature third chapter organizes what remains: treat $\nabla^2 V = 0$ as a
+boundary-value problem, prove that boundary data pin down exactly one answer, and then
+manufacture candidate potentials by three systematic routes -- images, separated series, and
+the multipole expansion. This section assembles that machinery and shows the pieces are one
+story: uniqueness certifies whatever the other tools produce.
+
+**Laplace's equation governs the charge-free world.** Wherever $\rho = 0$, the potential is
+harmonic, $\nabla^2 V = 0$, and every conductor problem in this chapter is secretly of that
+form: each piece of metal sits at one constant potential, and the entire field lives in the
+empty gaps between the pieces, where no charge dwells. Harmonicity has a geometric consequence
+worth internalizing before any technique, the **maximum principle**: a harmonic function takes
+its largest and smallest values on the boundary of the region, never in the interior. The
+cleanest proof runs through the **mean value property**: $V$ at any point equals its average
+over any sphere centered there. If $V$ had an interior maximum at some point, every neighbor
+would sit at or below that value while the average over any small sphere equals it too, which
+is possible only if $V$ is constant near that point; iterating the constancy outward shows a
+harmonic function with an interior extremum is constant outright. Physically, charge-free
+space has no bumps: a local hilltop would mean $\mathbf{E} = \mathbf{0}$ there, with the
+potential falling away in every direction, and the averaging property forbids it. One corollary
+earns its keep immediately: a charge-free cavity buried inside a single conductor sits at that
+conductor's potential, whatever it is -- the boundary is one constant, so the harmonic interior
+is that same constant, and no outside field can leak in.
+
+**The uniqueness theorems license educated guessing.** Section 2.7 proved the **first
+uniqueness theorem**: with $\rho$ fixed inside a volume and $V$ specified on the entire
+boundary surface (Dirichlet data), exactly one solution exists. The **second uniqueness
+theorem** covers Neumann data, where $\partial V/\partial n$ is specified on the boundary
+instead: the solution is then unique up to an additive constant, and it exists only when the
+data pass a compatibility test. Integrating $\nabla^2 V$ over the volume and applying the
+divergence theorem turns Gauss's law into a constraint on the flux:
+
+$$
+\oint_{\mathcal{S}} \frac{\partial V}{\partial n}\, da = -\frac{1}{\varepsilon_0}\int_{\mathcal{V}} \rho\, dV
+$$
+
+no potential can produce flux its charges cannot supply. Together the theorems bless a working
+style that looks like cheating but is not: to certify a candidate, one never derives it -- one
+checks that it solves the equation in the region of interest and matches the boundary data,
+and uniqueness promotes the check to a proof. Verification is cheaper than derivation, and
+every tool below is a machine for manufacturing candidates that pass the check.
+
+**The grounded plane, in slow motion.** Section 2.8 stated the image construction; the point
+of redoing it here is that the same three steps repeat for every image problem. A charge $q$
+sits at height $d$ above a grounded plane at $z = 0$. First, guess the geometry: symmetry
+suggests an image on the mirror line. Second, fit the parameters so the boundary works: an
+image $-q$ at $z = -d$ gives, at every point of the plane, two equal distances and equal
+opposite potentials, so $V = 0$ there. Third, invoke uniqueness: the candidate is harmonic in
+the physical region $z \gt 0$ except at the real charge, vanishes on the plane, and vanishes
+at infinity -- Dirichlet data matched -- so it is the field, and no induced distribution was
+ever solved for. The induced charge can be read off afterward from the normal field,
+$\sigma = -\varepsilon_0\, \partial V/\partial z$ evaluated at the surface:
+
+$$
+\sigma(s) = -\frac{qd}{2\pi\,(s^2 + d^2)^{3/2}}
+$$
+
+with $s$ the distance from the point directly below the charge. The profile peaks on the axis
+and falls off Gaussianly; integrating it over the plane (substitute $u = s^2 + d^2$) returns
+$-q$ exactly: the conductor draws from earth precisely the charge needed to intercept every
+field line that would otherwise have escaped to infinity.
+
+**Energy bookkeeping.** The image also fixes the energetics, but the factor demands care.
+Bringing $q$ in from infinity costs $\frac{1}{2}qV_{\text{image}}$, one half of the pair
+interaction energy: $W = -q^2/(16\pi\varepsilon_0 d)$, not the naive
+$-q^2/(8\pi\varepsilon_0 d)$. The factor of one half reflects a real asymmetry -- the image is
+bookkeeping, not charge, and the induced distribution assembles continuously, each new ring of
+surface charge arriving while the plane is still held at zero potential. The naive pair energy
+bills for a two-body construction that never took place. The same half-factor applies to every
+image problem, spheres included.
+
+**The grounded sphere by inversion.** Griffiths' showcase image problem adds curvature. A
+charge $q$ sits at distance $a \gt R$ from the center of a grounded sphere of radius $R$.
+Guess the geometry: symmetry puts the image on the radial line through $q$, at distance $b$
+from the center with magnitude $q'$. On the sphere, the law of cosines gives the distances
+from source and image to a boundary point at polar angle $\theta$:
+
+$$
+d_1^2 = a^2 + R^2 - 2aR\cos\theta, \qquad d_2^2 = b^2 + R^2 - 2bR\cos\theta
+$$
+
+For the two contributions to cancel at every $\theta$, the ratio $d_2/d_1$ must be constant
+over the sphere -- and demanding that constant ratio has exactly one solution: $b = R^2/a$
+and $q' = -(R/a)\,q$. This is the **inversion trick**: the image sits at the inverse point of
+$a$ with respect to the sphere. The verification is one algebraic line. Substituting
+$b = R^2/a$ into $d_2^2$ and factoring gives $d_2^2 = (R^2/a^2)\,d_1^2$, so
+$d_2 = (R/a)\,d_1$, and the boundary potential becomes
+
+$$
+\frac{1}{4\pi\varepsilon_0}\left(\frac{q}{d_1} + \frac{q'}{d_2}\right)
+= \frac{1}{4\pi\varepsilon_0}\left(\frac{q}{d_1} - \frac{Rq/a}{(R/a)\,d_1}\right) = 0
+$$
+
+for every $\theta$. Uniqueness takes over from there. Note where the image sits:
+$b = R^2/a \lt R$ always -- inside the conductor, in the region where the solution is not
+being claimed, exactly as the method requires.
+
+Everything else follows from the image solution without further physics. Integrating the
+induced $\sigma$ over the sphere gives $-Rq/a$: the grounded sphere draws less charge than the
+plane did, because curvature lets field lines escape around the far side. The force on $q$ is
+the Coulomb pull of its image across the gap $a - b$:
+
+$$
+F = -\frac{1}{4\pi\varepsilon_0}\,\frac{q^2 R a}{(a^2 - R^2)^2}
+$$
+
+Two limits test it. Charge close to the surface, $a = R + s$ with $s \ll R$: the gap becomes
+roughly $2Rs$ and $F$ reduces to $-q^2/(4\pi\varepsilon_0(2s)^2)$, the plane result --
+locally, a sphere is a plane. Charge far away, $a \gg R$: $F$ falls to
+$-Rq^2/(4\pi\varepsilon_0 a^3)$, one power of $1/a$ beyond Coulomb -- the pull of the induced
+dipole on its source.
+
+Variants are bookkeeping once uniqueness is in hand. An **isolated neutral** sphere keeps the
+inversion image and adds a central image $q_0 = +Rq/a$: the pair still gives zero on the
+boundary, the central charge raises it to the constant
+$q_0/(4\pi\varepsilon_0 R) = q/(4\pi\varepsilon_0 a)$, and the induced charge now totals
+$-Rq/a + Rq/a = 0$, which is what "neutral" means here. A sphere **held at potential
+$V_0$** instead takes a central image $q_0 = 4\pi\varepsilon_0 R V_0$. In both cases the
+added image changes nothing about the cancellation -- it only shifts the constant on the
+boundary.
+
+**Where images fail.** The method is a search for a small set of charges that makes $V$
+constant on the entire boundary, and most boundaries admit no such set. Plane, sphere,
+infinite cylinder (with line-image charges), and a short list of wedge angles work; a point
+charge near a grounded cube does not, because no finite battery of images is constant on six
+perpendicular planes at once. Superposing whole image solutions also quietly assumes grounded
+boundaries: nonzero constant boundary values need the supplementary central charges above,
+and non-constant boundary specifications are out of reach altogether. One more discipline:
+the image solution is claimed only in the region containing the real charges. Inside the
+metal -- or anywhere beyond the boundary -- the image field is generally wrong, and uniqueness
+neither needs it there nor certifies it.
+
+**Separation of variables: the Cartesian template.** When the boundary matches a coordinate
+system, stop guessing charges and expand in modes. Substitute a product ansatz
+$V = X(x)Y(y)Z(z)$ into the Cartesian Laplacian and divide by $XYZ$:
+
+$$
+\frac{X''}{X} + \frac{Y''}{Y} + \frac{Z''}{Z} = 0
+$$
+
+Each term depends on a different variable, so each is separately constant, and the three
+constants must sum to zero -- which is why their signs cannot all agree. The sketch of the
+$z$-dependent solution, then: a direction confined between two grounded walls, or one carrying
+oscillatory data, takes sines and cosines ($X'' = -k^2 X$ with $k$ real); a direction along
+which the potential decays, or that runs off to infinity, takes exponentials or hyperbolic
+functions ($X'' = +k^2 X$). Because Laplace's equation is linear, any sum of product solutions
+is again a solution, and the boundary data select the mixture; orthogonality of the sines is
+the selection tool. Griffiths' slot problem shows the full skeleton: an infinite slot between
+grounded plates at $y = 0$ and $y = a$, with $V = V_0(y)$ prescribed on the end cap at
+$x = 0$. The confined $y$-direction supplies the modes $\sin(n\pi y/a)$, which vanish on both
+plates; the open $x$-direction supplies the decaying factors $e^{-n\pi x/a}$; the end-cap
+function becomes a Fourier sine series in those modes, and one orthogonality integral per
+coefficient finishes the job. The moral generalizes beyond Cartesian coordinates: separation
+converts one partial differential equation into a stack of ordinary ones plus a series
+expansion of the boundary data in a basis the geometry dictates.
+
+**Spherical coordinates: the Legendre ladder.** For azimuthally symmetric problems write
+$V(r,\theta) = R(r)\,\Theta(\theta)$ in the spherical Laplacian and separate; the separation
+constant is conventionally dressed as $l(l+1)$, and demanding single-valued, nonsingular
+angular solutions forces $l = 0, 1, 2, \ldots$ The radial equation integrates to powers,
+$R = A\,r^l + B\,r^{-(l+1)}$, while the angular equation is Legendre's equation, whose regular
+solutions are polynomials in $\cos\theta$. The polynomials climb a **recursion relation**:
+
+$$
+(l+1)\,P_{l+1}(x) = (2l+1)\,x\,P_l(x) - l\,P_{l-1}(x), \qquad P_0 = 1, \; P_1 = x
+$$
+
+One application apiece produces $P_2 = (3x^2 - 1)/2$ and $P_3 = (5x^3 - 3x)/2$; Rodrigues'
+formula compresses the same ladder to one line. Two properties make the polynomials usable.
+They are orthogonal on $x \in [-1, 1]$,
+$\int_{-1}^{1} P_l P_m\, dx = 2\,\delta_{lm}/(2l+1)$ -- the projection tool. And they are
+complete: any reasonable boundary function $f(\theta)$ on a sphere expands in them, the
+spherical cousin of a Fourier series, with coefficients read off by the orthogonality
+integral alone.
+
+The general azimuthal solution is therefore the series
+
+$$
+V(r,\theta) = \sum_{l=0}^{\infty} \left(A_l\, r^l + B_l\, r^{-(l+1)}\right) P_l(\cos\theta)
+$$
+
+and every problem in this geometry reduces to pinning coefficients. Drop the $B$ family in
+regions containing the origin, where it blows up; drop the $A$ family where $V \to 0$ at
+infinity. The canonical payoff is a conducting sphere of radius $R$ in a uniform field
+$\mathbf{E}_0 \hat{\mathbf{z}}$. At large $r$ the potential must approach
+$-E_0\, r\cos\theta = -E_0\, r\,P_1(\cos\theta)$, so only the $l = 1$ mode survives; matching
+$V = 0$ at the surface gives
+
+$$
+V = -E_0\left(r - \frac{R^3}{r^2}\right)\cos\theta \;\; (r \gt R), \qquad V = 0 \;\; (r \lt R)
+$$
+
+with surface charge $\sigma = 3\varepsilon_0 E_0\cos\theta$ -- positive under the north pole,
+negative under the south, netting zero. Notice what the method accomplished: no image exists
+for a uniform field (the inversion of infinity is the center point, and no central charge can
+cancel a boundary ramp linear in $\cos\theta$), so separation is not a convenience here but
+the only tool on the shelf.
+
+**The multipole expansion.** The same ladder pays out a second time for a localized
+distribution viewed from far away. The exact potential integrates the kernel
+$1/|\mathbf{r} - \mathbf{r}'|$ over the source, and for $r \gt r'$ that kernel has the Legendre
+expansion
+
+$$
+\frac{1}{|\mathbf{r} - \mathbf{r}'|} = \sum_{l=0}^{\infty} \frac{r'^l}{r^{l+1}}\,P_l(\cos\alpha)
+$$
+
+with $\alpha$ the angle between $\mathbf{r}$ and $\mathbf{r}'$ -- convergent precisely because
+the source sits inside the observation radius, and divergent in the swapped order. Section 2.9
+wrote out the resulting terms; the point to add is their organization. Each term carries a
+**moment** of the source times a fall-off: the monopole term scales as $1/r$ weighted by the
+total charge $Q$; the dipole term as $1/r^2$ weighted by
+$\mathbf{p} = \int \mathbf{r}'\,\rho\, d^3r'$; the quadrupole as $1/r^3$ weighted by the tensor
+$Q_{ij}$; and every step up the ladder buys one more suppression by the small ratio of source
+size to observer distance. Fields fall one power faster than potentials.
+
+The far-field rule follows at once: **the leading behavior is set by the first nonzero
+moment**. If $Q \neq 0$, the object looks like a point charge at large $r$, whatever its
+shape. If $Q = 0$ but $\mathbf{p} \neq \mathbf{0}$, the dipole leads,
+$V = \mathbf{p}\cdot\hat{\mathbf{r}}/(4\pi\varepsilon_0 r^2)$ with $E \propto 1/r^3$ -- a
+neutral atom with $p \sim 10^{-30}\,\text{C}\cdot\text{m}$ still writes a
+$p/(4\pi\varepsilon_0 r^3)$ signature on the nanometre scale. If $Q = 0$ and
+$\mathbf{p} = \mathbf{0}$, the quadrupole leads, $V \propto 1/r^3$ and $E \propto 1/r^4$,
+realized by any two dipoles joined tail to tail. Fine print, two items. For a neutral
+distribution $\mathbf{p}$ does not depend on the choice of origin (shifting the origin adds
+$\mathbf{d}\,Q = \mathbf{0}$), while for a charged one it does -- harmless in practice,
+because then the monopole dominates far away regardless. And the moments are not merely
+descriptive: uniform fields couple to $\mathbf{p}$, field gradients to the quadrupole, which
+is how dielectric and molecular-beam measurements actually read these moments off.
+
+The division of labor across the chapter, then: Gauss's law for symmetric piles of charge,
+images for point charges near planes and spheres, separated series for everything with the
+right coordinates, and multipoles for the far field of anything. The boundary-value viewpoint
+underneath them is the real payload of Griffiths' chapter: specify the boundary, and the
+potential exists, is unique, and yields to whichever method first produces a candidate that
+passes the check.
+
+:::note[Quick check]
+
+1. (M) A spherical conductor of radius $R$ floats in empty space, held at potential $V_0$.
+   Produce $V(r)$ by inspection and name the theorem that turns the inspection into a proof.
+2. (E) Where must the extrema of a harmonic function live, and what does that predict about
+   local hills or hollows of potential in charge-free space?
+3. (M) For a charge $q$ at distance $a$ from the center of a grounded sphere of radius $R$,
+   locate the image, then verify the boundary cancellation explicitly at the axial point
+   $\theta = 0$.
+4. (H) From the image solution, derive the induced surface charge density on the grounded
+   plane, integrate it over the plane, and locate where it peaks.
+5. (H) The naive charge-plus-image pair bills $-q^2/(8\pi\varepsilon_0 d)$ for the plane
+   problem. Compute the true assembly energy and explain where the missing factor goes.
+6. (M) A point charge faces a grounded cube. Attempt the image construction, report precisely
+   where it collapses, and characterize the boundary shapes for which finite image sets exist.
+7. (M) Rerun the sphere problem with the conductor isolated and neutral instead of grounded:
+   adjust the image set, compute the net induced charge, and give the potential the sphere
+   sits at.
+8. (H) Prove that two potentials sharing the same normal derivative on a boundary differ only
+   by a constant, and write the flux condition a Neumann problem must satisfy to have any
+   solution at all.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+
+Slot 5: drag the charge in from infinity and invoice only half the pair energy; ask what
+physical process the image fails to capture about the assembly.
+
+Slot 8: subtract the two candidates, hand the difference to Green's first identity, and watch
+the surface term die by the Neumann data; then let Gauss interrogate the total flux.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** $V = V_0 R/r$ outside, $V_0$ on the metal. The candidate is harmonic in the empty
+region, matches the conductor's constant boundary value, and dies at infinity, so the first
+uniqueness theorem certifies it with no derivation needed. **2.** On the boundary only.
+Harmonic functions obey the averaging property, so an interior point sitting strictly above
+all of its neighbors would contradict its own spherical average; charge-free space admits
+neither local maxima nor local minima of potential. **3.** The image is $q' = -(R/a)q$ at
+$b = R^2/a$. At $\theta = 0$: $d_1 = a - R$ and $d_2 = R - b = R(a-R)/a$, so
+$q/d_1 + q'/d_2 = q/(a-R) - (Rq/a)\cdot a/(R(a-R)) = 0$: exact cancellation there, and
+uniqueness extends it to every angle. **4.** $\sigma(s) = -qd/(2\pi(s^2+d^2)^{3/2})$ from
+$-\varepsilon_0\,\partial V/\partial z$ at the surface; the $u = s^2 + d^2$ substitution
+integrates the profile to $-q$, the exact charge the ground delivers; the peak sits at
+$s = 0$, directly beneath the real charge. **5.** The assembly work is
+$\frac{1}{2}qV_{\text{image}}(d) = -q^2/(16\pi\varepsilon_0 d)$. The image was never a charge,
+so nobody hauled it in from infinity; the induced rings formed one at a time against a plane
+already at zero potential, and the naive billing counts a journey that never happened. **6.**
+It collapses immediately: no finite set of images is constant on six mutually perpendicular
+planes at once, so the cube's data cannot be met. Finite image sets exist for planes, spheres,
+cylinders, and a handful of special wedge angles -- flatness and roundness, essentially.
+**7.** Add a central image $+Rq/a$: the inversion pair still zeroes the boundary, the center
+raises it to the constant $q/(4\pi\varepsilon_0 a)$, and the induced total is
+$-Rq/a + Rq/a = 0$, correct for an ungrounded neutral ball; the metal sits at that same
+constant. **8.** Their difference $U$ is harmonic with $\partial U/\partial n = 0$ on
+$\mathcal{S}$, so Green's first identity gives
+$\int|\nabla U|^2\, dV = \oint U(\partial U/\partial n)\, dA = 0$; the gradient vanishes
+everywhere and $U$ is constant. Compatibility: the boundary integral of
+$\partial V/\partial n$ must equal $-\int\rho\, dV/\varepsilon_0$, on pain of violating
+Gauss's law.
+
+The block-specific trap is trusting the image field beyond the boundary: inside the metal the
+image solution is generally wrong, and the honest substitute there is the induced surface
+charge it encodes.
+
+</details>
+
+:::
+
+:::note[Quick check]
+
+1. (M) Climb the recursion from $P_0 = 1$ and $P_1 = x$ to $P_3$, showing each substitution.
+2. (M) In Griffiths' slot problem the confined direction takes sines while the open direction
+   takes decaying exponentials. Swap the two roles and pinpoint the boundary condition each
+   choice then violates.
+3. (H) An uncharged conducting sphere of radius $R$ sits in a uniform field
+   $E_0 \hat{\mathbf{z}}$. Match the surviving angular mode, write the exterior potential, and
+   compute the induced $\sigma$.
+4. (H) Derive the Legendre expansion of the Coulomb kernel valid for $r \gt r'$, and explain
+   why the swapped series is the one that converges when the observer moves inside the source
+   radius.
+5. (M) A distribution has $Q = 0$ and $\mathbf{p} = \mathbf{0}$ but a nonzero quadrupole
+   moment. What potential and field fall-offs does a distant observer measure, and what
+   four-charge layout realizes it?
+6. (E) Prove that the dipole moment of a neutral distribution survives a shift of origin, and
+   locate exactly where the proof breaks when $Q \neq 0$.
+7. (M) In the azimuthal series
+   $V = \sum_l (A_l r^l + B_l r^{-l-1})P_l(\cos\theta)$, decide which family survives inside
+   a source-free region containing the origin, which survives where $V$ dies at infinity, and
+   what matching at a grounded spherical wall accomplishes.
+8. (H) A charge $q$ hangs at height $d$ above a grounded plane that also sits in a uniform
+   field $E_0\hat{\mathbf{z}}$. Assemble the potential, verify the boundary, and find the
+   height at which the net vertical force on $q$ vanishes.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 8)</summary>
+
+Slot 4: match powers of $r'$ against powers of $1/r$ term by term via the generating
+function, and let convergence decide which radius must be the larger one.
+
+Slot 8: the image pair already vanishes on the plane, and the applied field contributes
+$-E_0 z$, which is zero there too; then set the two competing vertical forces equal.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** Two applications: $(l+1)P_{l+1} = (2l+1)xP_l - lP_{l-1}$ at $l = 1$ gives
+$2P_2 = 3x^2 - 1$, so $P_2 = (3x^2-1)/2$; at $l = 2$ it gives
+$3P_3 = 5x(3x^2-1)/2 - 2x = (15x^3 - 9x)/2$, so $P_3 = (5x^3-3x)/2$. **2.** The sine choice
+in the confined direction is forced by two zero walls: an exponential cannot vanish at both
+ends unless it vanishes identically. Swapped around, sines in the open direction would refuse
+to decay and violate the condition at infinity, which only the exponential family satisfies.
+**3.** Only the $l = 1$ mode matches the far behavior $-E_0 r\cos\theta$:
+$V = -E_0(r - R^3/r^2)\cos\theta$ outside, zero within the metal. Then
+$\sigma = \varepsilon_0 E_r = 3\varepsilon_0 E_0\cos\theta$: positive at the north pole,
+negative at the south, and its integral over the sphere is zero, as a neutral conductor
+requires. **4.** Expand the denominator with the law of cosines and collect powers of
+$(r'/r)$: each order contributes $r'^l/r^{l+1}$ times $P_l(\cos\alpha)$. The ratio
+$r'/r \lt 1$ is what the convergence eats; with the observer inside the source radius the
+roles swap and the surviving series carries $r^l/r'^{l+1}$ instead. **5.** Potential $1/r^3$,
+field $1/r^4$: each step past the dipole costs one more factor of source size over observer
+distance. The minimal realization is two equal dipoles joined tail to tail (charges
+$+q, -2q, +q$ on a line), whose moments cancel while the quadrupole tensor survives. **6.**
+Under a shift by $\mathbf{d}$,
+$\mathbf{p}' = \int(\mathbf{r}'-\mathbf{d})\rho\, d^3r' = \mathbf{p} - \mathbf{d}Q$;
+neutrality kills the second term and the moment is origin-free. With $Q \neq 0$ the term
+survives, so a charged object's dipole moment depends on where you stand -- harmless, since
+its monopole dominates the far field anyway. **7.** The $r^l$ family stays finite at the
+origin and survives inside; the $r^{-l-1}$ family dies at infinity and survives outside.
+Matching at a grounded wall sets the weighted sum of both families' coefficients to zero at
+$r = R$: one linear condition per angular mode. **8.** Take the image-pair potential plus
+$-E_0 z$: each piece vanishes on the plane, so the boundary holds by inspection and
+uniqueness certifies the sum. Vertical forces: the applied field pushes up with $qE_0$, the
+image pulls down with $q^2/(16\pi\varepsilon_0 z^2)$; balance at
+$z = \sqrt{q/(16\pi\varepsilon_0 E_0)}$, and below that height the plane wins the tug of war.
+
+The block-specific trap is picking the separation constant's sign by habit: bounded or
+two-walled directions take sines, directions that decay take exponentials or hyperbolic
+functions, and swapping them fits neither the grounded walls nor the condition at infinity.
+
+</details>
+
+:::
 
 ## Intuition
 
@@ -28248,6 +29168,208 @@ The $z$-component of angular momentum satisfies $|L_z| \leq \hbar l < \hbar\sqrt
 **Mistake 3: Forgetting that $l$ is restricted to integers for orbital angular momentum**
 For orbital angular momentum (defined as $\hat{\mathbf{L}} = \hat{\mathbf{r}} \times \hat{\mathbf{p}}$), $l$ must be a non-negative integer because the wave function must be single-valued under a full rotation. Half-integer $l$ values are allowed for spin angular momentum but not for orbital angular momentum. Never assign $l = 1/2$ to an orbital state.
 
+### 6.8 Symmetries, Translations, and the Conservation Chain
+
+Parity (§5.3.1) and the ladder operators (§6.2) have appeared so far as
+computational devices: parity sorts eigenstates into even and odd, and the
+ladders climb the $m$ spectrum. Both are instances of one idea. A symmetry of
+a system is a transformation that leaves the Hamiltonian invariant, and every
+such transformation carries a conservation law with it. This section
+assembles the chain once, in its simplest setting, then rereads parity,
+angular momentum, and the ladder structure as applications of the same
+argument.
+
+**The translation operator.** Let $\hat{T}(a)$ shift every state by $a$
+along the $x$ axis: $\hat{T}(a)|x\rangle = |x + a\rangle$. Shifting by $a$
+and then by $b$ is shifting by $a + b$, so the operators obey the group law
+
+$$
+\hat{T}(a)\,\hat{T}(b) = \hat{T}(a + b), \qquad \hat{T}(0) = \hat{I},
+$$
+
+and since translating twice covers the same physics twice,
+$\hat{T}(a)$ is unitary. A unitary family satisfying that law must be the
+exponential of a Hermitian generator. For infinitesimal displacement,
+
+$$
+\hat{T}(\delta a) = \hat{I} - \frac{i\,\delta a}{\hbar}\,\hat{P},
+\qquad \hat{T}(a) = e^{-ia\hat{P}/\hbar},
+$$
+
+which *defines* $\hat{P}$. The generator is the momentum operator: this, not
+$\hat{p} = -i\hbar\,\partial/\partial x$, is the statement of what momentum
+*is*. It is the thing whose exponential moves the system, exactly as
+$\hat{L}_z$ is the thing whose exponential $e^{-i\phi\hat{L}_z/\hbar}$
+rotates about $z$.
+
+**The canonical commutator read off the group law.** Translate a state and
+ask where the particle then is:
+
+$$
+\hat{T}^{\dagger}(a)\,\hat{x}\,\hat{T}(a) = \hat{x} + a .
+$$
+
+Expanding both exponentials to first order in $a$, the left side is
+$\hat{x} + (ia/\hbar)[\hat{P}, \hat{x}]$, so
+$[\hat{P}, \hat{x}] = -i\hbar$, that is $[\hat{x}, \hat{P}] = i\hbar$. No
+differential representation was used anywhere: the most famous commutation
+relation in quantum mechanics is a fact about the geometry of translations.
+The companion statement,
+$\hat{T}(a)\,\hat{P}\,\hat{T}^{\dagger}(a) = \hat{P}$, says momentum is
+invariant under the shifts it generates, and it is why a momentum eigenstate
+comes out of a translation with only a phase:
+$\hat{T}(a)|p\rangle = e^{-iap/\hbar}|p\rangle$.
+
+**The master argument.** For any operator $\hat{A}$ with no explicit time
+dependence, the Schrödinger equation gives
+
+$$
+\frac{d}{dt}\langle A\rangle = \frac{i}{\hbar}\,\langle[\hat{H}, \hat{A}]\rangle .
+$$
+
+So $\langle A\rangle$ is constant if and only if
+$[\hat{A}, \hat{H}] = 0$. Now suppose translation is a symmetry: the
+Hamiltonian is unchanged by every displacement,
+$\hat{T}(a)\hat{H}\hat{T}^{\dagger}(a) = \hat{H}$. Differentiating that
+identity at $a = 0$ pulls down the generator,
+
+$$
+\frac{d}{da}\bigg|_{a=0}
+\hat{T}(a)\hat{H}\hat{T}^{\dagger}(a)
+= -\frac{i}{\hbar}\,[\hat{P}, \hat{H}] = 0,
+$$
+
+and the conservation theorem fires: momentum is conserved. The chain has
+exactly two links, symmetry gives commutation and commutation gives
+conservation, and every conservation law in this course is that chain run
+once.
+
+**The same chain, three more times.**
+
+- **Parity.** With $V(-x) = V(x)$ the Hamiltonian is invariant under the
+  parity operator $\hat{\Pi}$, so $[\hat{\Pi}, \hat{H}] = 0$ and the parity
+  eigenvalue $\pm 1$ is conserved. Parity is a *discrete* symmetry
+  ($\hat{\Pi}^2 = \hat{I}$): there is no infinitesimal version and hence no
+  generator, but the pattern is identical, so the parity eigenvalue is a good
+  quantum number. This is also where the dipole selection rule
+  $\Delta l = \pm 1$ (§6.5.4) comes from: $\hat{\mathbf{r}}$ is parity-odd,
+  so its matrix element can be nonzero only between states of opposite
+  parity.
+
+- **Rotations.** $\hat{R}_z(\phi) = e^{-i\phi\hat{L}_z/\hbar}$ rotates about
+  $z$, with $\hat{L}_z$ the generator. A central potential is rotationally
+  invariant, so $[\hat{L}_z, \hat{H}] = 0$ and $m$ is conserved: that is the
+  precise sense in which $m$ is a good quantum number here. The same argument
+  applied about any axis gives $[\hat{H}, \hat{\mathbf{L}}] = 0$, and
+  therefore $[\hat{H}, \hat{L}_{\pm}] = 0$: the ladder operators are
+  themselves conserved symmetry operators. They do not commute with
+  $\hat{L}_z$, so instead of preserving $m$ they carry a state to its
+  degenerate partner, which is why the states of a multiplet are degenerate
+  and why §6.2's normalisation coefficients came out clean.
+
+- **Time translations.** If $\hat{H}$ has no explicit time dependence then
+  $[\hat{H}, \hat{H}] = 0$, trivially, and energy is conserved. The statement
+  looks empty but is not: a Hamiltonian driven from outside (§12.4 and §12.5)
+  has no conserved energy, and the failure is measurable.
+
+This is the quantum half of Noether's theorem. The classical track proves
+that every continuous symmetry of the action yields a conserved quantity
+([Noether's
+theorem](/1-classical-mechanics/5_noether-s-theorem-and-conservation-laws/));
+here the conserved quantity is revealed as the *generator* of the symmetry.
+Translations carry momentum, rotations carry angular momentum, time
+translations carry energy, and Galilean boosts carry the uniform motion of
+the centre of mass.
+
+**Reading the chain in the wild.** The chain also says when momentum is
+*not* conserved. A particle scattered by an impurity, or confined in a box,
+sees a Hamiltonian that is not invariant under translations: moving $a$
+moves the walls too, so $\hat{T}(a)\hat{H}\hat{T}^{\dagger}(a) \neq
+\hat{H}$, $[\hat{P}, \hat{H}] \neq 0$, and $\langle p\rangle$ changes in
+time. Nothing is missing from the books: the impurity or the wall carries
+the momentum the particle gave up, and the closed system conserves it. The
+instructive middle case is a particle on a ring of circumference $L$.
+Translations by any $a$ remain symmetries, but only displacements by $L$
+return the system to itself, so the momentum eigenstates are the periodic
+waves $p_n = 2\pi\hbar n/L$ and the generator survives with a discrete
+spectrum. Bloch's theorem is exactly this compromise struck in crystals: a
+periodic potential breaks continuous translation symmetry down to lattice
+translations, and the conserved object becomes crystal momentum, defined
+only modulo a reciprocal lattice vector.
+
+**Conservation and stationarity.** One payoff of $[\hat{A}, \hat{H}] = 0$
+is used silently everywhere and deserves its own sentence: commuting
+operators admit simultaneous eigenstates, so energy eigenstates can be
+labelled by their conserved charges, $(n, l, m)$ here. Time evolution of a
+superposition of different charges then produces no interference between
+them, because the Hamiltonian contains no operator capable of mixing the
+labels. A transition that changes a conserved quantity needs a perturbation
+that itself carries it: the dipole operator carries one unit of angular
+momentum and is parity-odd, which is the operator-level content of the
+selection rules of §6.5.4.
+
+**Ehrenfest's theorem as the classical limit.** The master equation applied
+to $\hat{x}$ and $\hat{P}$ gives
+
+$$
+\frac{d}{dt}\langle x\rangle = \frac{\langle p\rangle}{m},
+\qquad
+\frac{d}{dt}\langle p\rangle = -\langle V'(x)\rangle ,
+$$
+
+and for a free particle the second line says $\langle p\rangle$ never
+changes. Newton's first law is the classical shadow of translation symmetry,
+arrived at by the same commutator chain rather than by a new postulate. The
+shadow is faithful while the wave packet stays narrow and $V$ is nearly
+linear across it; a spread packet in a curved potential has
+$\langle V'\rangle \neq V'(\langle x\rangle)$ and the correspondence degrades
+gracefully rather than breaking.
+
+**Why this belongs on this page.** Sections 6.1 to 6.3 extracted an entire
+physical spectrum from three commutation relations, with no differential
+equation solved. That method is this section's chain turned around: instead
+of guessing a symmetry and reading off its conservation law, we assumed the
+rotation algebra and read off its representations. Spin (ch 7) needs no
+geometry at all because the algebra alone fixes the eigenvalues, and the
+Coulomb degeneracy of §6.5.2 is the signature of one further, "accidental",
+symmetry whose generator is the Runge-Lenz vector (interleaving problem 4
+below).
+
+:::note[Quick check]
+
+1. (E) Express the translation operator as an exponential, and state the group law it satisfies.
+2. (E) Show that a momentum eigenstate emerges from a translation unchanged apart from a phase, and identify the phase.
+3. (M) Derive the canonical commutator of position and momentum from the group law alone, using no differential representation.
+4. (M) Run the two-link chain that turns translation invariance of the Hamiltonian into momentum conservation.
+5. (M) Explain why parity conservation needs no generator while momentum conservation comes with one.
+6. (M) Show that the ladder operators of §6.2 are conserved operators for a central potential, and explain what they then do instead of preserving $m$.
+7. (H) Prove $d\langle A\rangle/dt = (i/\hbar)\langle[\hat{H}, \hat{A}]\rangle$ for $\hat{A}$ with no explicit time dependence, and state exactly when the right side vanishes.
+8. (H) Exhibit the classical limit of the chain for a free particle through Ehrenfest's theorem, and name the regime where the shadow fails.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Every answer runs through one of two moves: expand the exponential to first
+order, or differentiate an invariance statement at zero displacement. The
+trap vocabulary names the step that tempts and fails.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\hat{T}(a) = e^{-ia\hat{P}/\hbar}$ with $\hat{P}$ Hermitian; composing two shifts multiplies the operators, $\hat{T}(a)\hat{T}(b) = \hat{T}(a+b)$, with $\hat{T}(0) = \hat{I}$. **2.** $\hat{T}(a)|p\rangle = e^{-iap/\hbar}|p\rangle$: the phase is the eigenvalue of the generator itself, so plane waves translate by a pure phase factor. **3.** Compare $\hat{T}^{\dagger}(a)\hat{x}\hat{T}(a) = \hat{x} + a$ with its first-order expansion; the correction is $(ia/\hbar)[\hat{P}, \hat{x}]$, forcing $[\hat{x}, \hat{P}] = i\hbar$ with no coordinates involved. **4.** Link one: invariance under every displacement forces the derivative at $a = 0$ to vanish, giving $[\hat{P}, \hat{H}] = 0$. Link two: a vanishing commutator freezes $\langle P\rangle$ through the master equation. **5.** Parity squares to the identity, a discrete group with no infinitesimal element, so there is nothing to exponentiate; the conserved item is the $\pm 1$ eigenvalue, not a generator's charge. **6.** A central $\hat{H}$ commutes with every rotation generator, hence with $\hat{L}_{\pm}$; but $[\hat{L}_z, \hat{L}_{\pm}] = \pm\hbar\hat{L}_{\pm}$, so they ferry states between degenerate $m$ partners rather than pinning $m$. **7.** Differentiate $\langle A\rangle = \langle\psi|\hat{A}|\psi\rangle$, insert $|\dot{\psi}\rangle = -i\hat{H}|\psi\rangle/\hbar$ and its conjugate, and pair the two $\hat{H}$ insertions into one commutator. It vanishes when $\hat{A}$ commutes with $\hat{H}$ and carries no explicit clock. **8.** Ehrenfest gives $d\langle p\rangle/dt = -\langle V'\rangle$, zero for a flat potential: uniform centre-of-mass motion mirrors translation symmetry. The shadow fails for spread packets in curved potentials, where $\langle V'\rangle \neq V'(\langle x\rangle)$.
+
+The trap is confusing conservation of an operator with a state being its eigenstate: the chain runs entirely through commutation with $\hat{H}$, and an eigenstate of a non-commuting $\hat{A}$ is not conserved in any sense.
+
+</div>
+</details>
+
+:::
+
 ## Related in this track
 
 - [Approximation Methods](/5-quantum-mechanics/8_approximation-methods/)
@@ -33144,6 +34266,369 @@ $A_{3d \to 2p} \sim 6.4 \times 10^7$ s$^{-1}$.
 
 </details>
 
+### 12.4 The Driven Two-Level System: Rabi's Formula
+
+The Golden Rule (§12.1) computes a rate, and a rate is meaningful only while
+the transition probability stays small: the derivation assumes the initial
+state is never significantly depleted. Between two discrete states driven by
+a strong field that assumption fails visibly, because population leaves,
+returns, and leaves again. That system is exactly solvable, and the solution
+is Rabi's formula: the single most used result in coherent control, NMR, and
+qubit physics.
+
+**Setup.** Let $|a\rangle$ and $|b\rangle$ be eigenstates of $\hat{H}_0$ with
+$E_b - E_a = \hbar\omega_0 > 0$, driven by a classical periodic perturbation
+oscillating at frequency $\omega$ and coupling the two states with matrix
+element $V_{ba} = \langle b|\hat{V}|a\rangle$:
+
+$$
+\hat{V}(t) = V_{ba}\,\cos(\omega t)\,
+\bigl(|b\rangle\langle a| + |a\rangle\langle b|\bigr).
+$$
+
+The two-level truncation is licensed by resonance: the drive is tuned near
+one transition, and every other level is off-shell by an energy so large
+that its amplitude never accumulates. Expand the state in
+$|a\rangle, |b\rangle$, insert into the Schrödinger equation, and each
+amplitude equation acquires factors oscillating at $\omega_0 \pm \omega$.
+Near resonance ($|\omega - \omega_0| \ll \omega_0$) the term at
+$\omega_0 + \omega$ oscillates too fast to build anything up and is dropped.
+That is the **rotating wave approximation** (RWA), and it is controlled by a
+sharp condition: the dropped counter-rotating term can only matter when the
+drive strength approaches the transition frequency itself, which is the
+breakdown flagged in the pitfalls below. Write $\Delta = \omega - \omega_0$
+for the detuning and $\Omega = |V_{ba}|/\hbar$ for the drive strength in
+frequency units. The coupled amplitudes become
+
+$$
+i\,\dot{c}_b = \frac{V_{ba}}{2\hbar}\,e^{-i\Delta t}\,c_a,
+\qquad
+i\,\dot{c}_a = \frac{V_{ab}}{2\hbar}\,e^{i\Delta t}\,c_b .
+$$
+
+**Solving.** Remove the residual fast phases with
+$c_b = e^{-i\Delta t/2}\,\beta$ and $c_a = e^{i\Delta t/2}\,\alpha$. The
+amplitudes then obey equations with constant coefficients, whose matrix has
+eigenvalues $\pm\hbar\Omega_R/2$ with
+
+$$
+\Omega_R = \sqrt{\Delta^2 + \Omega^2}
+$$
+
+the **generalised Rabi frequency**. Starting from $c_a(0) = 1$,
+$c_b(0) = 0$, the solution is
+$c_b(t) = -i\,\dfrac{\Omega}{\Omega_R}\,
+\sin\!\left(\dfrac{\Omega_R t}{2}\right) e^{-i\Delta t/2}$, so the
+transition probability is Rabi's formula:
+
+$$
+P_{a \to b}(t) = \frac{\Omega^2}{\Omega^2 + \Delta^2}\,
+\sin^2\!\left(\frac{\Omega_R t}{2}\right).
+$$
+
+**Where the sine comes from.** Differentiating the first amplitude equation
+and substituting the second gives
+$\ddot{\beta} + i\Delta\,\dot{\beta} + (\Omega^2/4)\,\beta = 0$, a
+harmonic-oscillator equation with a gyroscopic term. The trial
+$\beta \propto e^{i\lambda t}$ yields
+$\lambda = (-\Delta \pm \Omega_R)/2$, and the initial conditions select the
+half-angle sine with the ceiling factor $\Omega^2/\Omega^2 + \Delta^2$. The
+structure is worth noticing: the drive couples the states, the detuning
+dephases them, and the flopping rate is the quadrature sum of the two
+competing scales.
+
+**The resonant limit.** At $\Delta = 0$ the population flops completely:
+$P_{a \to b} = \sin^2(\Omega t/2)$ reaches 1 at the **$\pi$ pulse** time
+$t = \pi/\Omega$ and returns to 0 at $2\pi/\Omega$. A $\pi/2$ pulse leaves
+the system in an equal superposition, the standard preparation step in NMR
+and in qubit gate sequences. Short times agree with first order:
+$\sin^2(\Omega t/2) \simeq (\Omega t/2)^2$, exactly the
+$|V_{ba}|^2t^2/4\hbar^2$ that §12.1's amplitude gives on resonance. The
+difference appears the moment population becomes appreciable: first order
+keeps growing without bound while the exact solution turns over. Probability
+is conserved between exactly two states, so no prediction that exceeds 1 can
+be believed. And the two-level problem is worth honouring well beyond
+atomic physics: any pair of near-degenerate levels with a coupling between
+them forms the same system, from the ammonia inversion doublet behind the
+maser to avoided crossings in quantum wells, so the formula is reused
+wherever two levels meet a drive.
+
+**Off resonance.** At detuning $\Delta \neq 0$ the population still
+oscillates but never completes: the ceiling is
+$\Omega^2/(\Omega^2 + \Delta^2) < 1$, and the flopping runs faster, at rate
+$\Omega_R$. For $|\Delta| \gg \Omega$ the motion shrinks to small rapid
+wiggles, the perturbative regime where first order is honest. The resonance
+peak in $\Delta$ has width of order $\Omega$: the stronger the drive, the
+wider the peak (**power broadening**), which is why strongly driven
+spectroscopy cannot resolve fine detunings.
+
+**A concrete scale.** Drive the sodium D line ($\lambda = 589$ nm,
+lifetime $\tau \approx 17$ ns) with a laser of intensity $I$. The resonant
+Rabi frequency is $\Omega = d\,E_0/\hbar$ with dipole moment
+$d \approx 3.0 \times 10^{-29}$ C$\cdot$m and field amplitude
+$E_0 = \sqrt{2I/c\varepsilon_0}$; at $I = 10^4$ W/m$^2$ this gives
+$\Omega \approx 2.5 \times 10^8$ s$^{-1}$, so a $\pi$ pulse takes about
+12 ns, under the lifetime. The hierarchy that makes the whole section
+consistent is $\Omega \ll \omega_0$ (the RWA, satisfied by eight orders of
+magnitude here, since $\omega_0 \approx 3.2 \times 10^{14}$ s$^{-1}$) and
+$\Omega \gtrsim 1/\tau$ (flopping wins the race against spontaneous decay,
+which is the entire art of coherent control).
+
+**Seeing the flopping.** Rabi's molecular beam method (1938) measured
+nuclear magnetic moments by driving resonant flopping in a field sweep, and
+NMR is the same formula with $\omega_0$ in the megahertz band. On single
+trapped ions the oscillation is watched directly: fluorescence from the
+excited state traces $P(t)$ as a decaying oscillation once spontaneous
+emission is added, damped Rabi flopping, and the steady state it settles
+into is what limits optical pumping efficiency. Qubit gates (§8 of
+[quantum mechanics II](/5-quantum-mechanics/18_quantum-mechanics-ii/)) are
+calibrated $\pi$ pulses, and their leading error is simply the detuning
+error of the ceiling factor.
+
+**Relation to the Golden Rule.** The two results are one physics in two
+limits. Rabi's formula is exact for a single discrete final state:
+probability sloshes back and forth forever because it has nowhere to settle.
+The Golden Rule is the first-order result for a continuum of final states in
+the long-time limit: summing the sinc-squared peak over the density
+$\rho(E_f)$ converts the oscillation into irreversible linear growth.
+Weak drive and short times recover first order; one discrete target forces
+the full resummation; a continuum replaces the resummation with a rate.
+Landau-Zener physics (interleaving problem 6) is the same dichotomy for a
+swept, rather than oscillating, level crossing.
+
+:::note[Quick check]
+
+1. (E) Write the generalised Rabi frequency in terms of the detuning and the drive strength.
+2. (E) On exact resonance, how long must the drive act to invert the two-level system completely, and how long to return it?
+3. (M) Show that Rabi's formula collapses to the first-order amplitude prediction at short times, and locate where the two part company.
+4. (M) Estimate the detuning at which the maximum transfer probability drops to one half, for fixed drive strength.
+5. (M) Explain why the exact solution stays bounded while the first-order amplitude grows without limit.
+6. (H) Derive the rotating-frame amplitude equations from the coupled Schrödinger equation, and state the condition that licenses dropping the counter-rotating term.
+7. (H) Explain how the flopping of a single driven pair becomes the Golden Rule's irreversible rate when the final states form a continuum.
+8. (H) Describe what the dropped counter-rotating term does once it is no longer negligible, and name the regime where that matters.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slots 3 and 4 want limits, not derivations: expand the sine for slot 3,
+maximise the ceiling factor for slot 4. The trap vocabulary names the
+tempting substitution.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\Omega_R = \sqrt{\Delta^2 + \Omega^2}$ with $\Delta$ the detuning and $\Omega = |V_{ba}|/\hbar$; it is the actual flopping rate once detuning is included. **2.** Inversion takes $t = \pi/\Omega$ (the $\pi$ pulse); the population is back where it started at $2\pi/\Omega$, and half that prepares an equal superposition. **3.** For $t \ll 1/\Omega$, $\sin^2(\Omega t/2) \simeq (\Omega t/2)^2$, reproducing $|V_{ba}|^2t^2/4\hbar^2$; they diverge once the probability approaches unity, where the truncated series has nothing left to expand around. **4.** The ceiling $\Omega^2/(\Omega^2 + \Delta^2)$ halves at $|\Delta| = \Omega$: the half-width of the resonance equals the drive itself, the power-broadening statement. **5.** Probability is conserved between exactly two states, so the exact $P$ can never exceed 1; the perturbation series resums into a sine whose turning points no finite truncation can represent. **6.** Remove the explicit oscillation with $c_b = e^{-i\Delta t/2}\beta$, $c_a = e^{i\Delta t/2}\alpha$; discarding $e^{\pm i(\omega_0 + \omega)t}$ requires $\Omega \ll \omega_0 + \omega$, a drive far weaker than the transition frequency. **7.** Sum the sinc-squared transition probability over the density of states in the long-time limit: overlapping peaks turn the lineshape into a delta function and the sloshing into a constant rate (§12.1). **8.** Bloch-Siegert shifts and off-resonant coupling through the counter-rotating field; visible for ultrastrong driving, where $\Omega$ is no longer small against $\omega_0$, and handled by Floquet methods.
+
+The trap is quoting the Golden Rule rate for a single discrete final state: with only one target the population must return, so the rate concept itself fails and Rabi's formula is the correct replacement.
+
+</div>
+</details>
+
+:::
+
+### 12.5 The Adiabatic Theorem and Berry Phase
+
+**Parameters that move.** Let the Hamiltonian depend on parameters
+$\mathbf{R}(t)$ (a width, a field strength, a field direction) with
+instantaneous eigenstates $|n(\mathbf{R})\rangle$ and eigenvalues
+$E_n(\mathbf{R})$. If $\mathbf{R}$ changes from $\mathbf{R}_i$ to
+$\mathbf{R}_f$ slowly enough, the adiabatic theorem says a system started in
+$|n\rangle$ stays in $|n\rangle$: it ends in the instantaneous eigenstate
+with the same index, carrying only phases, and makes no transitions. The
+sudden approximation (§3.9) is the opposite limit and preserves the state
+vector instead; keeping the two straight matters, and the contrast is worked
+out below.
+
+**The condition.** "Slowly enough" is comparative, not absolute. It says the
+eigenvectors reshape more slowly than the Bohr frequency that the gap sets:
+
+$$
+\hbar\,\bigl|\langle m(t)|\partial_t n(t)\rangle\bigr|
+\ll |E_m(t) - E_n(t)| \qquad (m \neq n),
+$$
+
+or, after differentiating $\langle m|\hat{H}|n\rangle$ with respect to time,
+
+$$
+\frac{\hbar\,\bigl|\langle m|\dot{\hat{H}}|n\rangle\bigr|}
+{(E_m - E_n)^2} \ll 1 .
+$$
+
+The two forms are the same statement: for $m \neq n$,
+$\langle m|\dot{\hat{H}}|n\rangle = (E_n - E_m)\,
+\langle m|\partial_t n\rangle$. Small gaps are where adiabaticity dies,
+regardless of how gentle the sweep looks in calendar time.
+
+**The expanding box.** Take an infinite square well of width $w(t)$,
+slowly widened from $w_0$. The instantaneous eigenstates and energies are
+
+$$
+\psi_n(x; w) = \sqrt{\tfrac{2}{w}}\,
+\sin\!\left(\frac{n\pi x}{w}\right),
+\qquad
+E_n(w) = \frac{n^2\pi^2\hbar^2}{2mw^2}.
+$$
+
+The eigenvectors reshape on the timescale $w/\dot{w}$, and the fastest
+relevant Bohr frequency is $(E_2 - E_1)/\hbar = 3\pi^2\hbar/2mw^2$, so the
+condition reads $\dot{w}/w \ll 3\pi^2\hbar/2mw^2$. When it holds, a system
+prepared in level $n$ is still in level $n$ of the wider box: the quantum
+number is frozen while the energy falls as $1/w^2$. Freeze the index
+instead of the state vector and compare with §3.9's sudden expansion, where
+the wave function cannot adjust and its probability is redistributed over
+the new eigenbasis.
+
+A numerical feel for how generous the condition is. For an electron in a
+nanometre box the fastest Bohr period is a few femtoseconds, so a wall
+moving on microsecond timescales is adiabatic by nine orders of magnitude;
+adiabaticity is the easy limit in most table-top settings, and the hard
+direction, suddenness, needs shocks or ultrafast pulses. The slow limit has
+thermodynamic content too: as the box widens, $E_n \propto 1/w^2$ falls, so
+adiabatic expansion cools the particle without ever letting it leave level
+$n$, the quantum version of the gas expansion a refrigerator exploits.
+
+**The conserved action.** The classical adiabatic invariant
+([§10.4 in Hamiltonian
+mechanics](/1-classical-mechanics/11_hamiltonian-mechanics-advanced-topics/))
+is the action $J = \oint p\,dx$. The box makes it computable: a level-$n$
+particle has $p_n = n\pi\hbar/w$, and the round trip spans $2w$, so
+
+$$
+J = 2w\,p_n = 2n\pi\hbar = n h .
+$$
+
+The width cancels against the momentum: $J$ is conserved exactly because
+$n$ is frozen, and $E_n = J^2/8mw^2$ then follows. This is the quantum
+adiabatic theorem and the classical invariant saying the same thing, which
+is why slow change in either theory preserves the quantised action rather
+than the energy.
+
+**The extra phase.** The exact solution during a slow change is
+
+$$
+|\psi(t)\rangle = \sum_n c_n\,
+e^{i\gamma_n(t)}\,
+e^{-\frac{i}{\hbar}\int_0^t E_n(t')\,dt'}\,
+|n(\mathbf{R}(t))\rangle .
+$$
+
+The second exponential is the dynamical phase, expected from stationary
+states. The first is not: it survives even when the parameters return to
+their starting values, so all the dynamical phase cancels. For a closed
+loop $C$ in parameter space the leftover is
+
+$$
+\gamma_n(C) = i\oint_C \langle n(\mathbf{R})|\nabla_{\mathbf{R}}\,
+n(\mathbf{R})\rangle\cdot d\mathbf{R},
+$$
+
+the **Berry phase**, or geometric phase. It is gauge-invariant modulo
+$2\pi$ and depends only on the geometry of the path, not on how fast it is
+traversed.
+
+The integrand has a field-theoretic reading. Define the Berry connection
+$\boldsymbol{\mathcal{A}}_n(\mathbf{R}) =
+i\langle n(\mathbf{R})|\nabla_{\mathbf{R}} n(\mathbf{R})\rangle$, so
+$\gamma_n = \oint \boldsymbol{\mathcal{A}}_n \cdot d\mathbf{R}$; by Stokes'
+theorem the loop integral is the flux of the Berry curvature
+$\boldsymbol{\mathcal{B}}_n = \nabla_{\mathbf{R}} \times
+\boldsymbol{\mathcal{A}}_n$ through the surface the loop spans. That
+curvature behaves like an effective magnetic field living in parameter
+space, with degeneracy points as its monopole sources, and the phase counts
+the field lines through the loop. This is also why the phase survives loop
+deformation: shifting the loop changes the spanning surface, but the flux
+trapped between the loop and the monopole does not change.
+
+For the expanding box it vanishes: real eigenvectors of a
+one-parameter family have $\langle n|\partial_w n\rangle = 0$ identically
+(normalisation makes it a total derivative of $\langle n|n\rangle$), so a
+single parameter swept out and back carries no geometric phase. Loops, not
+lines, are what accumulate it.
+
+**The spin example.** The canonical vehicle is spin half in a magnetic
+field of fixed magnitude $B$ whose direction $\hat{\mathbf{n}}(t)$ is
+slowly steered, the Hamiltonian of §7.4's precession with a moving axis. The
+two sheets $E_{\pm} = \pm\mu B$ split except at $B = 0$, and for a closed
+cone of solid angle $\Omega_s$,
+
+$$
+\gamma_{\pm} = \mp\tfrac{1}{2}\,\Omega_s ,
+$$
+
+half the swept solid angle, with opposite signs on the two sheets. The
+result is measured by neutron interferometry, and it is the analogue of a
+charge circling a magnetic monopole: for this problem the monopole sits at
+the degeneracy point $B = 0$, where the two sheets meet.
+
+**Conical intersections.** The monopole picture is literal in molecules.
+Two electronic surfaces that meet linearly at a degeneracy in nuclear
+coordinate space, $E_{\pm} \sim \pm\sqrt{x^2 + y^2}$, form a conical
+intersection; encircling it flips the sign of the electronic wave function,
+$\gamma = \pi$ mod $2\pi$. Deform the loop as much as you like: as long as
+it does not cross the apex, the phase is unchanged, which is what makes it
+topological rather than merely geometric. Photochemistry uses this
+routinely, because reaction paths that wind around a conical intersection
+carry an observable sign flip that no purely dynamical calculation with the
+wrong topology reproduces. The same geometry organises modern band theory:
+Bloch wave functions carry Berry curvature through momentum space, the
+anomalous Hall conductivity of a filled band is its flux, and graphene's
+Dirac cones are conical intersections whose winding number protects the
+band touching against weak perturbations.
+
+**Adiabatic versus sudden.** Sudden change ($\tau \ll \hbar/\Delta E$)
+freezes the state vector: the outcome probabilities are overlaps with the
+new eigenstates, $P_n = |\langle n_{\text{new}}|\psi_{\text{old}}\rangle|^2$.
+Adiabatic change ($\tau$ long against every gap) freezes the quantum
+number: the state rides its eigenvector wherever the parameters take it.
+The two limits preserve different objects, which is why an instantaneously
+expanded box spreads one eigenfunction over many levels while a slowly
+expanded box spreads it over none. Energy tells the regimes apart as well:
+a sudden expansion leaves $\langle H\rangle$ unchanged because the wall
+never does work on the particle, while the adiabatic expansion lowers the
+energy to $E_n(w_f)$, and the difference is exactly the work the slowly
+receding wall extracted. Between them sits the Landau-Zener
+crossing, where the sweep rate competes directly with the minimum gap and
+the transition probability interpolates exponentially between the limits.
+
+:::note[Quick check]
+
+1. (E) State the adiabatic condition in gap form, relating $|E_m - E_n|$ to how fast the eigenvectors change.
+2. (E) For the slowly widened box, what is preserved and what falls as $1/w^2$?
+3. (M) Compute the conserved action $\oint p\,dx$ for the expanding box, and connect it to the classical adiabatic invariant.
+4. (M) Show that the expanding box carries no Berry phase, and identify the property of the eigenvectors responsible.
+5. (M) Evaluate the Berry phase for spin half in a field whose direction sweeps a closed cone of solid angle $\Omega_s$.
+6. (H) Derive $\langle m|\partial_t n\rangle = \langle m|\dot{\hat{H}}|n\rangle/(E_n - E_m)$ for $m \neq n$, and use it to restate the condition in $\dot{\hat{H}}$ form.
+7. (H) Contrast what is frozen in a sudden versus an adiabatic expansion of the same box, and give the quantity that distributes population in the sudden case.
+8. (H) Explain why the $\pi$ Berry phase of a conical intersection survives loop deformation, and what would destroy it.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slots 2 and 3 share one object: the frozen quantum number. Slot 8 is
+topology, not geometry; deformations that avoid the apex cannot change it.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\hbar|\langle m|\partial_t n\rangle| \ll |E_m - E_n|$ for every $m \neq n$: the eigenvector must reshape slowly against the gap's Bohr frequency, so near-degeneracies break sweeps that are slow on any clock. **2.** The index $n$ is frozen; each level's energy $E_n \propto 1/w^2$ falls as the box widens while the state continues to ride its own eigenfunction. **3.** $J = \oint p\,dx = 2w\,p_n = 2n\pi\hbar$: width against momentum cancels. This is EBK quantisation, the quantum counterpart of the classical invariant held fixed under slow parameter change. **4.** With a single real parameter the connection vanishes identically, $\langle n|\partial_w n\rangle = \tfrac{1}{2}\partial_w\langle n|n\rangle = 0$; real one-parameter eigenvectors cannot accumulate geometric phase, which needs a loop. **5.** $\gamma_{\pm} = \mp\Omega_s/2$: the two sheets take opposite signs, each half the swept solid angle, the interferometrically measured signature. **6.** Differentiate $\langle m|\hat{H}|n\rangle = E_n\langle m|n\rangle$ and use orthonormality of the instantaneous set; the eigenvalue terms cancel, and substituting converts the gap form into the $\dot{\hat{H}}$ form. **7.** Sudden: the state vector freezes and $P_n = |\langle n_{\text{new}}|\psi_{\text{old}}\rangle|^2$ spreads it over many new levels. Adiabatic: $n$ freezes instead. The overlap against the changed basis is exactly what the sudden limit needs. **8.** The phase counts encirclements of the apex, a winding number in parameter space; any loop homotopic to the original still gives $\pi$ mod $2\pi$. Crossing the degeneracy, or not closing the loop, destroys it.
+
+The trap is treating a slow sweep as automatically adiabatic: the condition compares eigenvector reshaping against the gap, so a gentle sweep through a near-degeneracy still dumps population, the Landau-Zener regime.
+
+</div>
+</details>
+
+:::
+
 ### Key Relationships
 
 <div class="table-wrap">
@@ -33921,6 +35406,10 @@ Emission, scattering theory, and condensed matter physics.
   $|\langle m|\partial\hat{H}/\partial t|n\rangle|/(\hbar\omega_{mn}^2) \ll 1$ for all $m \neq n$),
   the system remains in an instantaneous eigenstate without transitions. The adiabatic condition
   requires the rate of change to be much slower than the energy gap divided by $\hbar$.
+  [Time-dependent perturbation
+  theory](/5-quantum-mechanics/12_time-dependent-perturbation-theory/) §12.5
+  exercises the theorem on the expanding square well and develops the Berry
+  phase that rides on top of the dynamical phase.
 
 **Harmonic perturbation.** For a sinusoidal perturbation
 $\hat{V}(t) = \hat{V}_1\,e^{-i\omega t} + \hat{V}_1^\dagger\,e^{i\omega t}$ The first-order
