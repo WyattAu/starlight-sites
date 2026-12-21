@@ -240,7 +240,7 @@ export default function CountUp(props: CountUpProps) {
     if (!node || typeof IntersectionObserver === 'undefined') return
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) {
+        if (entry?.isIntersecting) {
           setInView(true)
           observer.disconnect()
         }
@@ -449,7 +449,7 @@ export default function CountUp(props: CountUpProps) {
                 {(slot, index) => {
                   const hidden =
                     'char' in slot
-                      ? slot.enter || (slot.follow !== undefined && m.columns[slot.follow].enter)
+                      ? slot.enter || (slot.follow !== undefined && m.columns[slot.follow]?.enter)
                       : slot.enter
                   const collapsedStyle = hidden ? { width: '0', opacity: 0 } : undefined
                   if ('char' in slot) {
