@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Pre-push gate bundle (roadmap #24): the fast content gates + the QC audit
+# run at the keyboard, so CI failures become pre-push failures. ~90s.
+# Bypass with --no-verify for emergency pushes only.
+set -e
+cd "$(dirname "$0")/.."
+
+echo "── pre-push: content gates ──"
+python3 scripts/content-fixer.py check
+echo "── pre-push: QC ladder audit ──"
+python3 .loop/audit-questions-4c.py > /dev/null
+echo "── pre-push: all gates green ──"
