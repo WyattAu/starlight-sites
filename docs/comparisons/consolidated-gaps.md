@@ -8,12 +8,13 @@ The pattern for closing: one gap-ladder session per cluster, gate-verified,
 mapping rows updated centrally. See `.loop/qc-rediscovery-standard.md` for
 the working method.
 
-## Griffiths, Electrodynamics (4th ed) : `griffiths-em-mapping.md` (40/55 = 73%)
+## Griffiths, Electrodynamics (4th ed) : `griffiths-em-mapping.md` (42/53 = 79%)
 
 | Gap | Status |
 | --- | --- |
 | Ch 2-3 boundary-value machinery: Laplace, uniqueness, images (plane + sphere), separation of variables, Legendre, multipoles | **closed** - 2_electrostatics §2.11 (2026-12-20) |
-| **Ch 1 vector analysis 0/5** - the delta function for point charges, Helmholtz theorem: the corpus uses div/grad/curl everywhere but teaches it nowhere | open (M) - the highest-value E&M gap |
+| Ch 1 vector analysis | **closed** - 0_vector-analysis (2026-12-20): the operator toolkit, the Dirac delta, Helmholtz; ch 1 at 4/5 |
+| Curvilinear scale factors (ch 1 residual) | open (S) |
 | Ch 4 dielectric tail: dipole force/torque + dielectric boundary-value problems | open (M) - a natural §2.11 sequel |
 | Ch 10: Jefimenko's explicit E/B integrals (retarded potentials exist; the integrals don't) | open (S) |
 | AC normal-incidence r/T ladder | open (S) - the 4-optics track needs it as an EM foundation |
