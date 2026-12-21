@@ -36,6 +36,8 @@ WRAPPER_CLOSE = re.compile(r"^\s*</div>\s*$")
 # A table header line plus the delimiter row directly beneath it.
 DELIMITER = re.compile(r"^\s*\|?[\s:|-]*-[\s:|-]*\|[\s:|-]*$")
 FENCE = re.compile(r"^\s*(```|~~~)")
+COURSE_MAP_START = re.compile(r"\{/\* COURSE-MAP:START \*/\}")
+COURSE_MAP_END = re.compile(r"\{/\* COURSE-MAP:END \*/\}")
 
 
 def strip_frontmatter(lines):
@@ -69,9 +71,18 @@ def wrap_file(path: Path, apply: bool) -> int:
     depth = 0
     in_fence = False
 
+    in_course_map = False
     for index, line in body:
         if FENCE.match(line):
             in_fence = not in_fence
+            continue
+        if COURSE_MAP_START.search(line):
+            in_course_map = True
+            continue
+        if COURSE_MAP_END.search(line):
+            in_course_map = False
+            continue
+        if in_course_map:
             continue
         if in_fence:
             continue

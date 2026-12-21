@@ -22,6 +22,26 @@ START = "{/* COURSE-MAP:START */}"
 END = "{/* COURSE-MAP:END */}"
 
 
+
+def wrap_md_tables(lines):
+    """Emit tables inside the responsive scroll container (the wrap-tables
+    gate's requirement); keeps the generated block and the fixer from
+    fighting over the same tables."""
+    out, in_table = [], False
+    for line in lines:
+        is_row = line.lstrip().startswith("|")
+        if is_row and not in_table:
+            out.append('<div class="table-wrap">')
+            in_table = True
+        if not is_row and in_table:
+            out.append("</div>")
+            in_table = False
+        out.append(line)
+    if in_table:
+        out.append("</div>")
+    return out
+
+
 def build_section(graph):
     chapters = graph["chapters"]
     stages = {s["id"]: s for s in graph["stages"]}
@@ -97,7 +117,7 @@ def build_section(graph):
         "The reference tracks in the sidebar remain the encyclopaedia; this course is",
         "the path through it.",
     ]
-    return "\n".join(lines)
+    return "\n".join(wrap_md_tables(lines))
 
 
 STAGE_START = "{/* STAGE-GRAPH:START */}"
@@ -138,7 +158,7 @@ def build_stage_graph(graph):
         "that crosses a stage boundary. The arrows only ever point forward, which is"
     )
     lines.append("the property the Lean artifact checks chapter by chapter.")
-    return "\n".join(lines)
+    return "\n".join(wrap_md_tables(lines))
 
 
 def apply_block(text, start, end, body):
