@@ -8,27 +8,27 @@ The pattern for closing: one gap-ladder session per cluster, gate-verified,
 mapping rows updated centrally. See `.loop/qc-rediscovery-standard.md` for
 the working method.
 
-## Griffiths, Electrodynamics (4th ed) — `griffiths-em-mapping.md` (40/55 = 73%)
+## Griffiths, Electrodynamics (4th ed) : `griffiths-em-mapping.md` (40/55 = 73%)
 
 | Gap | Status |
 | --- | --- |
-| Ch 2-3 boundary-value machinery: Laplace, uniqueness, images (plane + sphere), separation of variables, Legendre, multipoles | **closed** — 2_electrostatics §2.11 (2026-12-20) |
-| **Ch 1 vector analysis 0/5** — the delta function for point charges, Helmholtz theorem: the corpus uses div/grad/curl everywhere but teaches it nowhere | open (M) — the highest-value E&M gap |
-| Ch 4 dielectric tail: dipole force/torque + dielectric boundary-value problems | open (M) — a natural §2.11 sequel |
+| Ch 2-3 boundary-value machinery: Laplace, uniqueness, images (plane + sphere), separation of variables, Legendre, multipoles | **closed** - 2_electrostatics §2.11 (2026-12-20) |
+| **Ch 1 vector analysis 0/5** - the delta function for point charges, Helmholtz theorem: the corpus uses div/grad/curl everywhere but teaches it nowhere | open (M) - the highest-value E&M gap |
+| Ch 4 dielectric tail: dipole force/torque + dielectric boundary-value problems | open (M) - a natural §2.11 sequel |
 | Ch 10: Jefimenko's explicit E/B integrals (retarded potentials exist; the integrals don't) | open (S) |
-| AC normal-incidence r/T ladder | open (S) — the 4-optics track needs it as an EM foundation |
+| AC normal-incidence r/T ladder | open (S) - the 4-optics track needs it as an EM foundation |
 
-## Griffiths, Quantum Mechanics (3rd ed) — `griffiths-qm-mapping.md` (42/52 = 81%)
+## Griffiths, Quantum Mechanics (3rd ed) : `griffiths-qm-mapping.md` (42/52 = 81%)
 
 | Gap | Status |
 | --- | --- |
-| Ch 6 symmetries: translation operator + the conservation-from-commutator chain assembled | **closed** — 6_angular-momentum §6.8 (2026-12-20) |
-| Ch 10: adiabatic theorem exercised + Berry phase | **closed** — 12_time-dependent-perturbation-theory §12.5 (2026-12-20) |
-| Ch 9: Rabi formula derived (the weak-drive limit of the Golden Rule) | **closed** — 12_time-dependent-perturbation-theory §12.4 (2026-12-20) |
+| Ch 6 symmetries: translation operator + the conservation-from-commutator chain assembled | **closed** - 6_angular-momentum §6.8 (2026-12-20) |
+| Ch 10: adiabatic theorem exercised + Berry phase | **closed** - 12_time-dependent-perturbation-theory §12.5 (2026-12-20) |
+| Ch 9: Rabi formula derived (the weak-drive limit of the Golden Rule) | **closed** - 12_time-dependent-perturbation-theory §12.4 (2026-12-20) |
 | Hyperfine / 21-cm line (grep-verified absent) | open (S) |
 | Feynman-Hellmann theorem | open (S) |
 
-## Schroeder, Thermal Physics — `schroeder-thermal-mapping.md` (27/32 = 84%)
+## Schroeder, Thermal Physics : `schroeder-thermal-mapping.md` (27/32 = 84%)
 
 | Gap | Status |
 | --- | --- |
@@ -37,14 +37,14 @@ the working method.
 | Osmosis / van't Hoff: semipermeable membranes | **in flight** |
 | Steam-engine narrative (engines are otherwise a strength) | open (S) |
 
-## Taylor, Classical Mechanics — `taylor-mechanics-mapping.md` (46/58 = 79%)
+## Taylor, Classical Mechanics : `taylor-mechanics-mapping.md` (46/58 = 79%)
 
 Zero uncovered rows. 11 partials remain, the named ones:
 - Boundary layers (referenced via e7, not laddered)
 - Soap film (an interleaving problem; brachistochrone/catenary are laddered)
 - The steam-engine narrative class and the remaining sharpness exercises
 
-## Rudin, Principles ch 9-11 — `rudin-ch9-11-mapping.md` (49/81 = 60%)
+## Rudin, Principles ch 9-11 : `rudin-ch9-11-mapping.md` (49/81 = 60%)
 
 The largest remaining block: 29 named partials. The audit's own priority
 table, with the round's closures removed:
@@ -59,9 +59,9 @@ table, with the round's closures removed:
 
 The three S-effort rows form one gap-ladder session.
 
-## Spivak, Calculus on Manifolds — `spivak-exercise-mapping.md`
+## Spivak, Calculus on Manifolds : `spivak-exercise-mapping.md`
 
-**108/108 — complete.** No gaps.
+**108/108 ; complete.** No gaps.
 
 ## The next gap-ladder session
 
