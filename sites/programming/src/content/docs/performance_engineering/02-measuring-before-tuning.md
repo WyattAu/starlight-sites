@@ -52,6 +52,8 @@ production signal optimise code nobody executes.
 `perf stat ./binary` reports hardware counters that turn "slow" into a
 diagnosis. Five matter first:
 
+<div class="table-wrap">
+
 | Counter | Question it answers |
 | --- | --- |
 | `instructions` | how much actual work ran |
@@ -59,6 +61,8 @@ diagnosis. Five matter first:
 | IPC (`ins/cycle`) | is the CPU stalled or computing? |
 | `branch-misses` | are unpredictable branches killing the pipeline? |
 | `cache-misses` | is the working set falling out of the cache? |
+
+</div>
 
 The diagnostic logic: **high IPC** means the CPU is computing -- the cost is
 algorithmic, so optimise the algorithm. **Low IPC** means stalls -- and the

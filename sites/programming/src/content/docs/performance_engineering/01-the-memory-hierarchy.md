@@ -36,6 +36,8 @@ memory stalls, the architect's job is to move bytes less often.
 
 ## 1. The latency numbers
 
+<div class="table-wrap">
+
 | Resource | Typical latency | Human scale |
 | --- | --- | --- |
 | One CPU cycle | ~0.3 ns | one heartbeat |
@@ -45,6 +47,8 @@ memory stalls, the architect's job is to move bytes less often.
 | DRAM access | ~60-100 ns | one heartbeat |
 | NVMe SSD read | ~50-150 us | one breath |
 | Network round-trip (same region) | ~0.5-2 ms | one breath |
+
+</div>
 
 The table's last column is the standard trick: scale each latency up to human
 time and the hierarchy becomes intuitive. If one cycle is one heartbeat, a DRAM
