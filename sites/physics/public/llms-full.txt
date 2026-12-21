@@ -18859,7 +18859,108 @@ $\blacksquare$
 Electromagnetic waves are self-sustaining ripples in the electric and magnetic fields that regenerate each other as they propagate. A changing electric field creates a magnetic field, which in turn creates an electric field, and this feedback loop allows the wave to travel through empty space. The energy carried by the wave is split equally between the electric and magnetic components, stored in the field configuration itself. Radiation from an accelerating charge becomes more intense at higher frequencies because the charge's acceleration changes direction faster, producing stronger field ripples. The inverse-square law for intensity reflects how the wave's energy spreads over an expanding sphere.
 :::
 
-### 5.9 Common Mistakes
+### 5.9 Reflection and Transmission at Normal Incidence
+
+A plane wave crossing the flat boundary between two lossless dielectrics, index $n_1$ on
+the incident side and $n_2$ beyond, splits into reflected and transmitted waves. At normal
+incidence the two boundary conditions inherited from Maxwell's equations, continuity of
+tangential $\mathbf{E}$ and of tangential $\mathbf{B}$, suffice to pin all three
+amplitudes, because each medium ties its own fields together through the transverse
+relation $B = nE/c$. Writing $r$ and $t$ for the reflected and transmitted amplitude
+fractions of the incident electric amplitude:
+
+$$
+r = \frac{n_1 - n_2}{n_1 + n_2}, \qquad t = \frac{2n_1}{n_1 + n_2}
+$$
+
+The intensity fractions follow by dividing each wave's Poynting flux by the incident one,
+and they close the energy budget exactly:
+
+$$
+R = r^2, \qquad T = \frac{n_2}{n_1}\,t^2 = \frac{4n_1 n_2}{(n_1 + n_2)^2}, \qquad R + T = 1
+$$
+
+A negative $r$ is the phase story: reflection off the optically denser medium
+($n_2 \gt n_1$) flips the electric amplitude's sign, a $\pi$ phase jump, while reflection
+off a rarer medium carries no flip. Oblique incidence, Brewster's angle, and the
+polarization-resolved general case belong to the Fresnel treatment in the optics track;
+this normal-incidence core is what that machinery reduces to at zero angle.
+
+:::note[Quick check]
+
+1. (E) Air into crown glass ($n_2 = 1.5$): compute $r$, $t$, $R$, and $T$, and verify the
+   two intensity fractions close the energy budget.
+2. (E) The return trip, glass into air: compute $r$ and $t$, decide whether the reflected
+   wave flips phase, and reconcile the sign with the density rule.
+3. (H) Derive $r$ from scratch: write all three waves' tangential fields at the interface,
+   impose the two continuity conditions, and eliminate the transmitted amplitude.
+4. (M) An amplitude transmission exceeding unity: choose indices that produce one, compute
+   the intensity fraction $T$, and resolve the apparent energy violation.
+5. (M) Prove $R + T = 1$ from the coefficient formulas alone, and name the physical
+   principle the algebra is restating.
+6. (M) The $n_2 \to \infty$ limit: evaluate $r$, $t$, and $R$, and connect the outcome to
+   the conductor-side reflection behaviour of Section 5.6.
+7. (H) Verify from the formulas that $r$ and $t$ carry no dependence on the incident
+   field's polarization direction, and explain why tilting the interface breaks that
+   democracy.
+8. (E) Light passes through a window pane ($n = 1.5$) with two surfaces at normal
+   incidence. Estimate the delivered intensity fraction, ignoring multiple internal
+   reflections.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 7)</summary>
+
+Slot 3: continuity of tangential $\mathbf{E}$ ties the three electric amplitudes together,
+and continuity of tangential $\mathbf{B}$ brings the indices in through $B = nE/c$; two
+equations, two unknown ratios.
+
+Slot 7: rotate the incident polarization by ninety degrees about the propagation axis and
+ask what at the geometry could possibly change; then tilt the interface and watch the two
+field components face different boundary demands.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** The amplitude ratios are $r = (1 - 1.5)/(2.5) = -0.2$ and
+$t = 2/2.5 = 0.8$, so $R = 0.04$ and $T = 1.5 \times 0.64 = 0.96$, summing to one. Four
+per cent of the intensity bounces, the standard number behind every uncoated glass
+surface. **2.** Now $r = (1.5 - 1)/(2.5) = +0.2$ and $t = 3/2.5 = 1.2$: the reflection
+comes back with its sign intact, no $\pi$ jump, since the wave now bounces off the rarer
+medium. The sign of $r$ tracks which side is denser, not the direction of travel.
+**3.** At the surface $E_I + E_R = E_T$ and $n_1(E_I - E_R) = n_2 E_T$, the sign flip
+entering because the reflected wave travels backward and its $\mathbf{B}$ reverses.
+Dividing the second equation by the first gives $n_1(1 - r) = n_2(1 + r)$, so
+$r = (n_1 - n_2)/(n_1 + n_2)$ with no transmitted amplitude left in the result.
+**4.** Glass into air gives $t = 1.2 \gt 1$: amplitude ratio, not energy ratio. The
+intensity weighting is $T = (n_2/n_1)t^2 = (1/1.5)(1.44) = 0.96$, under one as demanded;
+the transmitted medium also carries its fields at different wave speed, so equal amplitudes
+do not mean equal flux. **5.** Substituting, $R + T =
+\frac{(n_1 - n_2)^2 + 4n_1 n_2}{(n_1 + n_2)^2} = \frac{(n_1 + n_2)^2}{(n_1 + n_2)^2} = 1$.
+The algebra restates conservation of energy at a source-free, lossless boundary: whatever
+flux does not return continues through. **6.** The ratios run to $r = -1$, $t = 0$,
+$R = 1$: a vanishingly dense medium returns everything and transmits nothing, with the $\pi$
+flip intact. Section 5.6's conductors sit at the same extreme, their skin-depth attenuation
+driving the effective index to this limit. **7.** Both boundary conditions involve only
+magnitudes transverse to the surface, and every transverse direction meets the same
+boundary at the same geometry, so rotating the polarization changes nothing: the formulas
+are polarization-blind. Tilted, the field splits into components in and out of the plane of
+incidence, and each faces a different mix of continuity demands, which is exactly where
+Brewster's angle and distinct $s$ and $p$ coefficients arise. **8.** Each surface
+transmits $T = 0.96$, so two surfaces deliver $0.96^2 \approx 0.92$: roughly eight per cent
+of the light lost to the pair of reflections, the faint ghost image visible in every shop
+window.
+
+The block-specific trap is billing energy by amplitude: $t$ may exceed one and $r$ may be
+negative, and only after squaring $r$ and weighting $t^2$ by the index ratio do the books
+close at $R + T = 1$.
+
+</details>
+
+:::
+
+### 5.10 Common Mistakes
 
 **Mistake 1: Assuming $\mathbf{E}$ and $\mathbf{B}$ are in the same direction**
 In an electromagnetic wave, $\mathbf{E}$ and $\mathbf{B}$ are perpendicular to each other and both are perpendicular to the direction of propagation. This is a transverse wave. Students sometimes draw $\mathbf{E}$ and $\mathbf{B}$ parallel, which violates Maxwell's equations. The relation $\mathbf{B} = \hat{\mathbf{k}} \times \mathbf{E}/c$ enforces orthogonality.
@@ -19544,6 +19645,183 @@ right coordinates, and multipoles for the far field of anything. The boundary-va
 underneath them is the real payload of Griffiths' chapter: specify the boundary, and the
 potential exists, is unique, and yields to whichever method first produces a candidate that
 passes the check.
+
+### 2.12 Dipoles in Fields and Dielectric Boundary-Value Problems
+
+Section 2.10 defined polarization and Section 2.11 built the boundary-value machinery;
+Griffiths closes his fourth chapter by making the two meet. What remains is the dipole as a
+physical object (the atom-scale unit of polarization) and the boundary-value program run
+with dielectrics on the boundary instead of conductors.
+
+**Torque and energy in a uniform field.** A dipole $\mathbf{p}$ in a uniform field
+$\mathbf{E}$ feels equal and opposite forces $q\mathbf{E}$ and $-q\mathbf{E}$ on its two
+charges: no net force, but a couple whose torque is
+
+$$
+\boldsymbol{\tau} = \mathbf{p} \times \mathbf{E}
+$$
+
+Rotating the dipole against the couple stores work, giving the orientation energy
+
+$$
+U = -\mathbf{p} \cdot \mathbf{E}
+$$
+
+so alignment is the ground state ($U = -pE$) and anti-alignment is the unstable top
+($U = +pE$). This is why the induced dipoles of Section 2.10 all point along the applied
+field.
+
+**Force in a non-uniform field.** Where the field varies across the dipole's length, the
+two charges sample different field values and the forces no longer cancel. Summing and
+taking the separation to zero,
+
+$$
+\mathbf{F} = \nabla(\mathbf{p} \cdot \mathbf{E}) = (\mathbf{p} \cdot \nabla)\mathbf{E}
+$$
+
+the two forms agreeing in electrostatics because $\nabla \times \mathbf{E} = \mathbf{0}$.
+An aligned dipole is pulled toward stronger field: a charged balloon bends a stream of
+water exactly this way, polarizing each molecule and then dragging the induced moments up
+the gradient. Fine print: for a *permanent* dipole $\mathbf{p}$ is fixed and the gradient
+form is exact as written; for an *induced* dipole ($\mathbf{p} = \alpha\mathbf{E}$) the
+moment itself is assembled against the growing field, and the honest energy is
+$-\tfrac{1}{2}\alpha E^2$, so the force carries a half,
+$\mathbf{F} = \tfrac{\alpha}{2}\nabla(E^2)$.
+
+**Boundary conditions at a dielectric interface.** Section 2.10 stated them; here is the
+boundary-value reading. With no free charge on the interface, $\mathbf{D}$'s normal
+component is continuous ($\varepsilon_1 E_{1n} = \varepsilon_2 E_{2n}$), and $\mathbf{E}$'s
+tangential component is continuous on both sides. In potential language the pair becomes:
+$V$ continuous across the interface (from integrating the tangential condition), and
+$\varepsilon_1\, \partial V_1/\partial n = \varepsilon_2\, \partial V_2/\partial n$ (the
+normal condition). A dielectric boundary therefore plays the role the Section 2.7 theorems
+assign to boundary data: candidate potentials must satisfy both matching conditions, and
+uniqueness certifies whatever passes.
+
+**The dielectric sphere in a uniform field.** The showcase problem runs the Section 2.11
+program with permittivities. A sphere of radius $R$ and permittivity $\varepsilon$ sits in
+a uniform applied field $\mathbf{E}_0\hat{\mathbf{z}}$. Outside, the potential is the
+applied ramp plus one decaying $l = 1$ term (no image charge can cancel a uniform field,
+as Section 2.11 showed, and higher multipoles would be unmatched at infinity); inside, only
+the regular $l = 1$ term survives (boundedness at the origin, and the angular structure of
+the far field allows nothing else):
+
+$$
+V_{\text{out}} = -E_0\,r\cos\theta + \frac{\varepsilon - \varepsilon_0}{\varepsilon + 2\varepsilon_0}\,\frac{E_0 R^3\cos\theta}{r^2}, \qquad V_{\text{in}} = -\frac{3\varepsilon_0}{\varepsilon + 2\varepsilon_0}\,E_0\,r\cos\theta
+$$
+
+Matching $V$ and $\varepsilon\,\partial V/\partial r$ at $r = R$ fixes both coefficients.
+The interior field is uniform:
+
+$$
+\mathbf{E}_{\text{in}} = \frac{3\varepsilon_0}{\varepsilon + 2\varepsilon_0}\,\mathbf{E}_0 = \frac{3}{\varepsilon_r + 2}\,\mathbf{E}_0
+$$
+
+reduced but not annihilated, with $\varepsilon_r \to \infty$ recovering the isolated
+conducting sphere of Section 2.11 (interior field zero, exterior
+$-E_0(r - R^3/r^2)\cos\theta$) and $\varepsilon_r \to 1$ recovering the unperturbed ramp.
+
+**The polarization charge computation.** The bound charge follows from
+$\mathbf{P}$ by the Section 2.10 recipe, $\rho_b = -\nabla \cdot \mathbf{P}$ and
+$\sigma_b = \mathbf{P} \cdot \hat{\mathbf{n}}$. Inside the sphere
+$\mathbf{P} = \varepsilon_0(\varepsilon_r - 1)\mathbf{E}_{\text{in}}$ is uniform, so the
+volume bound charge vanishes and everything lives on the surface:
+
+$$
+\sigma_b = \frac{3\varepsilon_0(\varepsilon_r - 1)}{\varepsilon_r + 2}\,E_0\cos\theta
+$$
+
+positive at the north pole, negative at the south, integrating to zero, and producing the
+interior field that opposes the applied one. One more dielectric trick closes the chapter's
+tail: a point charge $q$ a distance $d$ above the flat face of an infinite dielectric is
+solved by a dielectric image, $q' = -q\frac{\varepsilon_r - 1}{\varepsilon_r + 1}$ at the
+mirror point serving the vacuum region (while the dielectric's interior sees an effective
+$2q/(\varepsilon_r + 1)$ at the charge's location), with $\varepsilon_r \to \infty$
+collapsing to the grounded-plane image of Section 2.8.
+
+:::note[Quick check]
+
+1. (E) A dipole of moment $p$ sits at $30^\circ$ to a uniform field $E_0$. Compute the
+   torque magnitude and both orientation energies, and identify the stable one.
+2. (M) For $\mathbf{E} = E_0 e^{-z/\lambda}\,\hat{\mathbf{z}}$ and a permanent dipole
+   $\mathbf{p} = p\,\hat{\mathbf{z}}$, compute the net force and the energy landscape that
+   explains its direction.
+3. (H) Attempt the induced-dipole force with $\mathbf{p} = \alpha\mathbf{E}$: show the
+   naive $\nabla(\mathbf{p} \cdot \mathbf{E})$ overcounts by a factor of two, and locate
+   the repair in the assembly work $-\alpha E^2/2$.
+4. (M) Translate the two dielectric matching conditions into requirements on a candidate
+   potential at an interface, and justify why continuity of $V$ follows from the tangential
+   condition alone.
+5. (H) Set up the dielectric-sphere ansatz: write both regions' potentials, and justify
+   each exclusion (no image term for the applied ramp, only $l = 1$, nothing singular at
+   the origin).
+6. (M) Impose the two matching conditions at $r = R$ and derive the interior field
+   $\frac{3}{\varepsilon_r + 2}E_0$, then check both permittivity limits against known
+   results.
+7. (M) Compute the bound surface charge on the sphere, verify its net integral vanishes,
+   and decide how the bound sheet's interior field relates to the applied one.
+8. (H) Run the dielectric image problem: charge $q$ at height $d$ above the flat face of an
+   infinite $\varepsilon_r$ dielectric. Locate the vacuum-region image, state its charge,
+   and test both limits $\varepsilon_r \to \infty$ and $\varepsilon_r \to 1$.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 8)</summary>
+
+Slot 3: the dipole is not born aligned; build it by dragging its charges in from infinity
+while the field grows, and bill only the work actually spent on that assembly.
+
+Slot 8: one image charge serves the vacuum region; demand continuity of $V$ and of
+$\varepsilon\,\partial V/\partial n$ all over the plane, then let the permittivity run to
+its two extremes and name the familiar problems that appear.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** The torque is $pE_0\sin 30^\circ = pE_0/2$; the energies are $U = \mp pE_0\cos
+30^\circ = \mp(\sqrt{3}/2)pE_0$, aligned being the lower and stable one. Any tilt releases
+torque toward alignment, which is the microscopic origin of Section 2.10's polarization
+pointing along the field. **2.** The gradient form gives
+$F_z = \frac{d}{dz}(pE_0 e^{-z/\lambda}) = -(pE_0/\lambda)e^{-z/\lambda}$: the dipole is
+pushed toward smaller $z$, where the field is stronger. The energy
+$U = -pE_0 e^{-z/\lambda}$ falls in that same direction, and force is minus its gradient,
+so the motion is downhill toward field maxima. **3.** Treating $\mathbf{p}$ as fixed
+bills $U = -\alpha E^2$, but the moment only exists because work
+$-\alpha E^2/2$ was invested creating it against the growing field; halving the energy
+gives $\mathbf{F} = \frac{\alpha}{2}\nabla(E^2)$, and the naive form is wrong by exactly
+the factor the assembly booked. **4.** The tangential condition integrates around any
+closed loop straddling the interface to $V_1 = V_2$ there; the normal condition becomes
+$\varepsilon_1\,\partial V_1/\partial n = \varepsilon_2\,\partial V_2/\partial n$. Both
+must hold at every interface point, which is what let the sphere problem be solved by two
+matching equations for two unknown coefficients. **5.** Outside:
+$-E_0 r\cos\theta + \beta\cos\theta/r^2$, the applied ramp plus one decaying dipole term;
+inside: $\gamma\,r\cos\theta$ alone. A uniform field has no image (Section 2.11's finding),
+$l \gt 1$ would carry unmatched angular structure at infinity or at the origin, and the
+$r^{-l-1}$ family is banned inside because it blows up at the centre. **6.** Continuity of
+$V$ at $R$ gives $\beta = R^3(\gamma + E_0)$; continuity of
+$\varepsilon\,\partial V/\partial r$ gives the second relation, and solving the pair yields
+$\gamma = -3\varepsilon_0 E_0/(\varepsilon + 2\varepsilon_0)$. Limits: $\varepsilon_r \to \infty$
+kills the interior field and reproduces the isolated conductor's exterior;
+$\varepsilon_r \to 1$ restores the bare ramp everywhere. **7.** With
+$\sigma_b = \varepsilon_0(\varepsilon_r - 1)E_{\text{in}}\cos\theta$ at the surface,
+$\sigma_b = 3\varepsilon_0(\varepsilon_r - 1)E_0\cos\theta/(\varepsilon_r + 2)$; the
+$\cos\theta$ integrates to zero over the sphere, so the sheet carries no net charge. Its
+field points against the applied field inside (the bound north-positive sheet dominates
+there), which is exactly the reduction factor $3/(\varepsilon_r + 2)$. **8.** The mirror
+image $q' = -q\frac{\varepsilon_r - 1}{\varepsilon_r + 1}$ at $z = -d$ makes the plane a
+matching surface for both conditions. At $\varepsilon_r \to \infty$ the image becomes
+$-q$: the grounded conductor of Section 2.8. At $\varepsilon_r \to 1$ the image dies and
+the effective interior charge becomes $q$ itself: one homogeneous space, no boundary, no
+image.
+
+The block-specific trap is forcing conductor intuition onto dielectrics: the potential
+stays continuous at an interface while its normal derivative jumps by the permittivity
+ratio, and the sphere's interior field is reduced rather than annihilated.
+
+</details>
+
+:::
 
 :::note[Quick check]
 
@@ -21177,6 +21455,142 @@ always:
 $$
 \mathbf{B} = \frac{1}{c}\hat{\mathbf{R}} \times \mathbf{E}
 $$
+:::
+
+### 6.6 Jefimenko's Equations
+
+Section 6.4 wrote the causal solution for the potentials, but the fields still hide behind
+two derivatives of an integral. Jefimenko carried the differentiation through and collected
+the result into two explicit integrals over the sources: the only formulas in
+electromagnetism that hand you $\mathbf{E}$ and $\mathbf{B}$ at a given place and moment
+directly from where the charge and current *were*. Throughout, brackets denote evaluation
+at the retarded time $t_r = t - R/c$, with $R = \lvert\mathbf{r} - \mathbf{r}'\rvert$ and
+$\hat{\mathbf{R}}$ pointing from the source element to the field point:
+
+$$
+\mathbf{E}(\mathbf{r}, t) = \frac{1}{4\pi\varepsilon_0}\int\left[\frac{[\rho]}{R^2}\,\hat{\mathbf{R}} + \frac{[\dot{\rho}]}{Rc}\,\hat{\mathbf{R}} - \frac{[\dot{\mathbf{J}}]}{Rc^2}\right]d\tau'
+$$
+
+$$
+\mathbf{B}(\mathbf{r}, t) = \frac{\mu_0}{4\pi}\int\left[\frac{[\mathbf{J}]}{R^2} + \frac{[\dot{\mathbf{J}}]}{Rc}\right]\times\hat{\mathbf{R}}\,d\tau'
+$$
+
+**Three distance terms in $\mathbf{E}$, two in $\mathbf{B}$.** The
+$[\rho]\hat{\mathbf{R}}/R^2$ term is Coulomb-shaped: it dominates close to the source and
+would pass for electrostatics if the brackets did not quietly retard it. The
+$[\dot{\rho}]\hat{\mathbf{R}}/Rc$ term is the intermediate one, alive only when charge
+density changes, and carrying the same weight as the Coulomb term at distances comparable
+to $c$ times the source's timescale. The $[\dot{\mathbf{J}}]/Rc^2$ term falls as $1/R$,
+the slowest rate energy conservation permits, and is the radiation term. In
+$\mathbf{B}$ the $[\mathbf{J}]/R^2$ piece is Biot-Savart-shaped and
+$[\dot{\mathbf{J}}]/Rc$ is its radiation partner; there is no charge-density term at all,
+an absence that echoes $\nabla \cdot \mathbf{B} = 0$ and the nonexistence of magnetic
+charge.
+
+**The zones.** Fix a source varying at angular frequency $\omega$ and compare the
+observation radius $R$ to the wavelength $\lambda = 2\pi c/\omega$. For
+$R \ll \lambda$ (near zone) the static-shaped terms dominate and the fields track the
+sources with a small lag; for $R \gg \lambda$ (far zone) only the $1/R$ radiation terms
+survive, and they organize themselves transversely, with $\mathbf{E}$ and $\mathbf{B}$
+perpendicular to each other and to $\hat{\mathbf{R}}$, tied by
+$\mathbf{B} = \hat{\mathbf{R}} \times \mathbf{E}/c$. The crossover sits near
+$\lambda/2\pi$, where all three terms weigh in together. Section 6.5's velocity and
+acceleration split is what this general statement becomes for a single point charge.
+
+**The static limit and the punchline.** Set the two time derivatives to zero: both
+equations collapse exactly to Coulomb's and Biot-Savart's laws, retardation invisible, as
+statics demands. The deeper reading is about causal direction. Maxwell's four equations
+bind fields and sources at a single spacetime point: they constrain what is consistent but
+do not by themselves order cause and effect, and the wave equation's two Green-function
+roots of Section 6.3 show that both retarded and advanced solutions satisfy them. Jefimenko
+fixes the arrows: the fields at $(\mathbf{r}, t)$ are explicit functionals of the *past*
+of $\rho$ and $\mathbf{J}$ alone, evaluated on the light cone. Jefimenko's equations are
+thus the causal completion of Maxwell's synthesis: the synthesis supplies the constraints,
+Jefimenko supplies the explicit retarded solution, and the radiation chapter harvests the
+far zone.
+
+:::note[Quick check]
+
+1. (M) Set the two source time-derivatives to zero and show that both equations collapse
+   to named static laws; confirm the retardation brackets drop out of the result.
+2. (M) A $100\,\text{kHz}$ transmitter ($\lambda = 3\,\text{km}$) is observed at $30\,\text{m}$
+   and again at $30\,\text{km}$. Decide the dominant term of $\mathbf{E}$ in each
+   observation and what a detector records there.
+3. (M) Dimension audit: verify that $[\dot{\rho}]/Rc$ carries the same units as
+   $[\rho]/R^2$, so the two terms enter the $\mathbf{E}$ integral on equal footing.
+4. (H) Differentiate under the integral sign: starting from
+   $\partial V/\partial t$ with the Section 6.4 potential, show the time derivative lands
+   wholly on the bracket and produces the $[\dot{\rho}]\,\hat{\mathbf{R}}/Rc$ term, and
+   name where the other two $\mathbf{E}$ pieces come from.
+5. (H) From the two $1/R$ survivors alone, show that the far-zone fields satisfy
+   $\mathbf{B} = \hat{\mathbf{R}} \times \mathbf{E}/c$, and state what happens to the
+   longitudinal part of the radiation integrand.
+6. (M) $\mathbf{B}$'s formula carries current and its derivative but no charge term at
+   all. Decide which structural property of magnetism this encodes and which of Maxwell's
+   equations echoes it.
+7. (M) A spherically symmetric charge distribution pulsates radially at radio frequency
+   with fixed total charge $Q$. Predict the exterior fields Jefimenko returns and decide
+   whether any radiation escapes.
+8. (H) Assemble the causality argument: Maxwell's equations relate fields and sources at
+   one spacetime point, yet both Green-function roots satisfy them. State precisely what
+   extra structure Jefimenko contributes that the constraints alone do not.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 8)</summary>
+
+Slot 4: the retarded time is built into the bracket, and the observation point's
+coordinates are constants with respect to the time derivative; then sort the remaining two
+pieces by which potential each rides on.
+
+Slot 8: a constraint that two opposite-running solutions both satisfy cannot decide the
+direction of time by itself; ask what Jefimenko's integral keeps and what it discards.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** With $\dot{\rho} = \dot{\mathbf{J}} = \mathbf{0}$ the surviving terms are
+$\frac{1}{4\pi\varepsilon_0}\int[\rho]\hat{\mathbf{R}}/R^2\, d\tau'$ and the matching
+$[\mathbf{J}]/R^2$ integral in $\mathbf{B}$; for static sources the brackets are
+time-independent, so they revert to $\rho(\mathbf{r}')$ and $\mathbf{J}(\mathbf{r}')$,
+which is Coulomb's law and the Biot-Savart law verbatim. **2.** Thirty metres is a
+hundredth of the wavelength: the Coulomb-shaped $1/R^2$ term dominates and the detector
+reads a nearly instantaneous quasi-static field. Thirty kilometres is ten wavelengths: the
+$1/R$ radiation term carries essentially everything, arriving as free radiation with the
+fields transverse. **3.** Differentiating units: $\rho$ is $\text{C/m}^3$, so
+$\dot{\rho}$ is $\text{C/m}^3\text{s}$; dividing by $c$ multiplies by $\text{s/m}$,
+returning $\text{C/m}^3$, and one more division by $R$ lands both terms in
+$\text{C/m}^4$. The integral then produces $\text{C}/(\varepsilon_0\text{m}^2)$ in each
+term, the unit of electric field. **4.** The derivative commutes with the integral and can
+only act on the bracket, giving $\int[\dot{\rho}]\, d\tau'/4\pi\varepsilon_0 R$; in
+$\mathbf{E} = -\nabla V - \partial\mathbf{A}/\partial t$ its spatial partners are the
+gradient of $1/R$, which manufactures the $[\rho]\hat{\mathbf{R}}/R^2$ piece, while the
+time derivative of $\mathbf{A}$ supplies the $[\dot{\mathbf{J}}]/c^2 R$ radiation piece.
+**5.** Keep only the transverse part of the two $1/R$ terms (their $\hat{\mathbf{R}}$
+components cancel pairwise by charge conservation); crossing $\hat{\mathbf{R}}$ into that
+transverse remainder rebuilds the $\mathbf{B}$ integrand times $1/c$, since
+$[\dot{\mathbf{J}}]/c$ appears in both, so $\mathbf{B} = \hat{\mathbf{R}} \times
+\mathbf{E}/c$ integrand by integrand. **6.** It encodes the absence of magnetic charge:
+magnetic fields spring only from moving charge, never from magnetic monopoles, and the
+echo is Gauss's law for magnetism, $\nabla \cdot \mathbf{B} = 0$, the one Maxwell equation
+with a zero on the source side. **7.** The exterior electric field is exactly
+$Q/4\pi\varepsilon_0 R^2$ at every instant, the superposition of the shell's static
+contribution with the retardation cancelling out for spherical symmetry, and the current
+is purely radial, so every $[\mathbf{J}] \times \hat{\mathbf{R}}$ factor vanishes and
+$\mathbf{B}$ dies identically: no transverse wave exists, and a perfectly symmetric
+pulse radiates nothing. **8.** Jefimenko selects the retarded branch of the wave
+equation's solution space and writes the fields as explicit functionals of the sources'
+past history on the light cone; Maxwell's equations constrain what is consistent but admit
+advanced solutions too, so the one-way arrow from earlier sources to later fields is the
+added structure, not a consequence of the four laws alone.
+
+The block-specific trap is reading the Coulomb-shaped term as instantaneous propagation:
+every bracket is evaluated at the retarded time, and the familiar static form describes
+that term's shape, never its causal schedule.
+
+</details>
+
 :::
 
 ## Intuition
@@ -22906,6 +23320,668 @@ width $\sim 1/\gamma$ around the plane perpendicular to the motion. This is the 
 - [Electrodynamics](/3-electromagnetism/4_electrodynamics/)
 - [Electromagnetic Waves](/3-electromagnetism/5_electromagnetic-waves/)
 - [Magnetostatics](/3-electromagnetism/3_magnetostatics/)
+
+---
+
+## Vector Analysis
+URL: https://physics.wyattau.com/3-electromagnetism/0_vector-analysis/
+
+**History.** Vector calculus was assembled for physics and by physics. Oliver Heaviside and
+Josiah Willard Gibbs distilled it from Hamilton's quaternions in the 1880s, over Hamilton's own
+objections; Heaviside recast Maxwell's twenty quaternion equations into the four diverge-and-curl
+statements used today. The Dirac delta entered through Paul Dirac's 1930 textbook and was made
+rigorous by Laurent Schwartz's distribution theory a decade later. George Green's 1828 *Essay*
+already contained the integral theorems in all but name, a generation before Stokes or Gauss
+published theirs.
+
+### 0.1 The Operator Toolkit: Gradient, Divergence, Curl
+
+Electromagnetism is written in the language of three differential operators applied to vector
+and scalar fields. Each has a coordinate definition and a geometric meaning, and the geometric
+meaning is the one worth internalizing, because the coordinate forms change in curved
+coordinates while the meanings do not.
+
+**Gradient.** For a scalar field $f(\mathbf{r})$, the gradient is the vector
+
+$$
+\nabla f = \frac{\partial f}{\partial x}\,\hat{\mathbf{x}} + \frac{\partial f}{\partial y}\,\hat{\mathbf{y}} + \frac{\partial f}{\partial z}\,\hat{\mathbf{z}}
+$$
+
+Geometrically, $\nabla f$ points in the direction of steepest ascent of $f$, with magnitude
+equal to the slope in that direction; it is everywhere perpendicular to the level surfaces of
+$f$. In electrostatics the gradient is the link between potential and force: since
+$\nabla \times \mathbf{E} = \mathbf{0}$, the field is the downhill slope of a scalar potential,
+$\mathbf{E} = -\nabla V$. A positive charge accelerates down the potential hill, and the
+steeper the hill, the harder the push. The minus sign encodes nature's habit of releasing
+energy, not creating it.
+
+**Divergence.** For a vector field $\mathbf{F}(\mathbf{r})$, the divergence is the scalar
+
+$$
+\nabla \cdot \mathbf{F} = \frac{\partial F_x}{\partial x} + \frac{\partial F_y}{\partial y} + \frac{\partial F_z}{\partial z}
+$$
+
+Geometrically it is the **flux density**: shrink a small pillbox around a point and the net
+outflow per unit volume tends to $\nabla \cdot \mathbf{F}$ there. Where the divergence is
+positive, field lines are being born (a source); where it is negative, they are being absorbed
+(a sink); where it is zero, they flow through unbroken. In electrostatics charge is exactly the
+source of field: $\nabla \cdot \mathbf{E} = \rho/\varepsilon_0$ says field lines spring from
+charge with a fixed line density per coulomb.
+
+**Curl.** For a vector field $\mathbf{F}(\mathbf{r})$, the curl is the vector
+
+$$
+\nabla \times \mathbf{F} = \left(\frac{\partial F_z}{\partial y} - \frac{\partial F_y}{\partial z}\right)\hat{\mathbf{x}} + \left(\frac{\partial F_x}{\partial z} - \frac{\partial F_z}{\partial x}\right)\hat{\mathbf{y}} + \left(\frac{\partial F_y}{\partial x} - \frac{\partial F_x}{\partial y}\right)\hat{\mathbf{z}}
+$$
+
+Geometrically it is the **circulation density**: shrink a small paddle wheel to a point and the
+component of $\nabla \times \mathbf{F}$ along the wheel's axis equals the torque per unit area
+that would spin it, in the right-hand-rule sense. Equivalently, curl measures the failure of
+$\mathbf{F} \cdot d\mathbf{l}$ integrals around tiny loops to vanish. In magnetostatics, steady
+current is the source of magnetic circulation: $\nabla \times \mathbf{B} = \mu_0 \mathbf{J}$
+says B whirls around wires the way E springs from charges.
+
+The three operators divide the labor for the rest of the course. Whenever a law of physics
+states that some field sprouts from some scalar source, expect a divergence equation; whenever
+it states that some field circulates around some vector source, expect a curl equation.
+
+### 0.2 The Laplacian and the Two Identities
+
+Apply the divergence to the gradient of a scalar and a compound operator emerges, the
+**Laplacian**:
+
+$$
+\nabla^2 f = \nabla \cdot (\nabla f) = \frac{\partial^2 f}{\partial x^2} + \frac{\partial^2 f}{\partial y^2} + \frac{\partial^2 f}{\partial z^2}
+$$
+
+It measures deviation from the local average: $\nabla^2 f \gt 0$ marks a dip, $\nabla^2 f \lt 0$
+a bump, and $\nabla^2 f = 0$ (harmonic, the charge-free case) marks a function that equals its
+own spherical average everywhere. That last statement is the mean value property invoked in the
+boundary-value chapter, Section 2.11, to prove the maximum principle; and
+$\nabla^2 V = -\rho/\varepsilon_0$, Poisson's equation of Section 2.4, is precisely "the
+potential dips wherever charge sits." In spherical coordinates the Laplacian also acts on
+vectors, and the magnetostatics chapter leans on that vector version.
+
+Two identities, provable in one line each, are the hidden licenses of the whole theory.
+
+**Identity 1: $\nabla \times (\nabla f) = \mathbf{0}$.** The $x$-component of the curl of a
+gradient is $\partial_y \partial_z f - \partial_z \partial_y f$, and mixed partial derivatives
+of a smooth function commute, so every component vanishes. Consequence: any field built as a
+gradient is automatically irrotational. Conversely, this is why the potential formulation is
+*possible*: since electrostatic fields obey $\nabla \times \mathbf{E} = \mathbf{0}$, a scalar
+$V$ with $\mathbf{E} = -\nabla V$ can exist at all.
+
+**Identity 2: $\nabla \cdot (\nabla \times \mathbf{F}) = 0$.** Expanding, every term pairs with
+a mixed-partial twin of opposite sign:
+$\partial_x \partial_y F_z$ cancels $\partial_y \partial_x F_z$, and likewise in the other two
+components; more compactly, the divergence contracts two symmetric derivative indices against
+the antisymmetric Levi-Civita symbol. Consequence: any field built as a curl is automatically
+solenoidal. This is why the vector potential formulation is possible: since magnetic fields
+obey $\nabla \cdot \mathbf{B} = \mathbf{0}$, a vector $\mathbf{A}$ with
+$\mathbf{B} = \nabla \times \mathbf{A}$ can exist, which is the starting point of the potentials
+and gauge chapter.
+
+Read the pair as bookkeeping rules about sources. Not every scalar field can be a divergence
+and not every vector field can be a curl: a divergence is always curl-free as a source
+conservation law, and a curl is always divergence-free as a source circulation law. Sections
+0.4 and 0.5 show that these two identities are also, in a precise sense, all the structure
+there is.
+
+### 0.3 The Dirac Delta Function and the Point Charge
+
+Point charges break continuum bookkeeping. A Coulomb field has all its flux emanating from a
+single mathematical point, so its "charge density" is zero everywhere and infinite at the
+origin, while its integral is finite. The object that makes this respectable is the **Dirac
+delta function**, defined as the limit of a sequence of ordinary spikes: take, for example, the
+Gaussians
+
+$$
+\delta_n(x) = \frac{n}{\sqrt{\pi}}\, e^{-n^2 x^2}, \qquad \delta(x) = \lim_{n \to \infty} \delta_n(x)
+$$
+
+Each $\delta_n$ has unit area, $\int \delta_n\, dx = 1$, but the width shrinks as $1/n$ while
+the peak grows as $n$; in the limit the spike has zero width, infinite height, and unit area.
+The delta is not a function in the classical sense but a distribution, defined by what it does
+under an integral: the **sifting property**,
+
+$$
+\int f(x)\, \delta(x - a)\, dx = f(a)
+$$
+
+it samples the companion function at one point and ignores everything else. In three
+dimensions $\delta^3(\mathbf{r}) = \delta(x)\,\delta(y)\,\delta(z)$, and a point charge $q$ at
+the origin is honestly described by the density $\rho(\mathbf{r}) = q\,\delta^3(\mathbf{r})$,
+while a charge at position $\mathbf{a}$ uses $\delta^3(\mathbf{r} - \mathbf{a})$.
+
+The identity that welds this machinery to electrostatics is
+
+$$
+\nabla^2 \left(\frac{1}{r}\right) = -4\pi\, \delta^3(\mathbf{r})
+$$
+
+and it deserves a derivation, in three steps.
+
+**Step 1: away from the origin, the Laplacian vanishes.** Direct computation gives
+$\nabla (1/r) = -\hat{\mathbf{r}}/r^2$, and the spherical divergence formula then yields
+$\nabla \cdot (\hat{\mathbf{r}}/r^2) = \frac{1}{r^2}\frac{d}{dr}(r^2 \cdot r^{-2}) = 0$ for
+every $r \gt 0$. So $\nabla^2(1/r) = 0$ everywhere except possibly at $r = 0$, where the
+expression is singular and the formula says nothing.
+
+**Step 2: the flux betrays the singularity.** Integrate the Laplacian of $1/r$ over any sphere
+of radius $R$ centered on the origin. By the divergence theorem this surface integral is
+
+$$
+\oint \nabla\left(\frac{1}{r}\right) \cdot d\mathbf{a} = \oint \left(-\frac{\hat{\mathbf{r}}}{r^2}\right) \cdot \hat{\mathbf{r}}\, R^2 \sin\theta\, d\theta\, d\phi = -4\pi
+$$
+
+independent of $R$. A function that is zero everywhere it is defined cannot produce a nonzero
+integral unless something is hiding at the excluded point: the entire $-4\pi$ is contributed by
+an infinitesimal neighborhood of the origin.
+
+**Step 3: only a delta function behaves that way.** An object $g(\mathbf{r})$ that is zero for
+$r \gt 0$ yet integrates to $-4\pi$ over every region enclosing the origin is, by the sifting
+property, exactly $-4\pi\,\delta^3(\mathbf{r})$. Steps 1 and 2 together therefore force the
+identity. Shifting the origin generalizes it to
+$\nabla^2\left(1/|\mathbf{r} - \mathbf{r}'|\right) = -4\pi\,\delta^3(\mathbf{r} - \mathbf{r}')$.
+
+This is **the bridge between Coulomb's law and Poisson's equation**. Start with the point-charge
+field $\mathbf{E} = \frac{q}{4\pi\varepsilon_0}\frac{\hat{\mathbf{r}}}{r^2}$ and take the
+divergence using the companion form
+$\nabla \cdot (\hat{\mathbf{r}}/r^2) = 4\pi\,\delta^3(\mathbf{r})$:
+
+$$
+\nabla \cdot \mathbf{E} = \frac{q}{\varepsilon_0}\,\delta^3(\mathbf{r}) = \frac{\rho}{\varepsilon_0}
+$$
+
+the pointwise Gauss law, with the delta function converting the singular point source into a
+legitimate density. Now substitute $\mathbf{E} = -\nabla V$ with
+$V = q/(4\pi\varepsilon_0 r)$: the identity turns $\nabla \cdot \mathbf{E} = \rho/\varepsilon_0$
+into $\nabla^2 V = -\rho/\varepsilon_0$, Poisson's equation, the equation the electrostatics
+chapter solves by images and separated series in Section 2.11. The delta function is what makes
+that entire program lawful for point sources rather than only smooth distributions.
+
+### 0.4 The Helmholtz Theorem
+
+The delta identity powers the deepest structural statement in vector calculus, the
+**Helmholtz theorem**: a vector field $\mathbf{F}(\mathbf{r})$ that is well behaved (smooth,
+and falling to zero faster than $1/r$ at infinity) is *uniquely determined* by its divergence
+and its curl. Specify $\nabla \cdot \mathbf{F}$ and $\nabla \times \mathbf{F}$ everywhere, and
+nothing else about the field remains free.
+
+*Proof sketch.* Helmholtz's construction writes the field as the sum of a gradient and a curl,
+the two pieces the identities of Section 0.2 permit:
+
+$$
+\mathbf{F} = -\nabla U + \nabla \times \mathbf{W}
+$$
+
+with the scalars $U$ and the vector $\mathbf{W}$ built from the data by inverse-square
+integrals over all space:
+
+$$
+U(\mathbf{r}) = \frac{1}{4\pi}\int \frac{\nabla' \cdot \mathbf{F}(\mathbf{r}')}{|\mathbf{r} - \mathbf{r}'|}\, d\tau', \qquad \mathbf{W}(\mathbf{r}) = \frac{1}{4\pi}\int \frac{\nabla' \times \mathbf{F}(\mathbf{r}')}{|\mathbf{r} - \mathbf{r}'|}\, d\tau'
+$$
+
+The verification rests entirely on the shifted delta identity of Section 0.3. Taking the
+divergence of the construction, the curl term dies by Identity 2, and the Laplacian lands on
+the kernel:
+
+$$
+\nabla \cdot \mathbf{F} = -\nabla^2 U = \frac{1}{4\pi}\int \left(\nabla' \cdot \mathbf{F}\right) 4\pi\, \delta^3(\mathbf{r} - \mathbf{r}')\, d\tau' = \nabla \cdot \mathbf{F}\big|_{\mathbf{r}' = \mathbf{r}}
+$$
+
+the sifting property hands back the prescribed divergence. A parallel computation taking the
+curl, in which the gradient term dies by Identity 1, hands back the prescribed curl. *For
+uniqueness*, suppose $\mathbf{F}_1$ and $\mathbf{F}_2$ share both data and set
+$\mathbf{C} = \mathbf{F}_1 - \mathbf{F}_2$: then $\nabla \cdot \mathbf{C} = \mathbf{0}$ and
+$\nabla \times \mathbf{C} = \mathbf{0}$, so $\mathbf{C} = -\nabla \phi$ with $\nabla^2 \phi = 0$.
+Integrating $|\mathbf{C}|^2 = -\nabla \cdot (\phi\, \mathbf{C})$ over all space, the surface
+term vanishes because both factors die at infinity, and a non-negative integral with zero
+value forces $\mathbf{C} = \mathbf{0}$.
+
+**The punchline organizes all of electromagnetism.** Electrostatics is the divergence-only
+half: the field is specified by $\nabla \cdot \mathbf{E} = \rho/\varepsilon_0$ together with
+$\nabla \times \mathbf{E} = \mathbf{0}$, and nothing else. Magnetostatics is the curl-only
+half: $\nabla \times \mathbf{B} = \mu_0 \mathbf{J}$ together with
+$\nabla \cdot \mathbf{B} = \mathbf{0}$. Each pair is a complete Helmholtz specification, which
+is *why* the two subjects can be formulated independently, why each admits its own potential
+($V$ from the curl-free piece, $\mathbf{A}$ from the divergence-free piece), and why, when
+Maxwell completed the pair for time-dependent sources, the resulting four equations were
+guaranteed in advance to determine the full electromagnetic field. The theorem is the charter
+for writing laws in divergence-and-curl form at all.
+
+### 0.5 The Fundamental Theorems: Divergence and Stokes
+
+Two integral theorems convert the pointwise operator laws into statements about finite
+regions, and each is the rigorous version of "integrating by parts" with vector fields: the
+derivative is transferred from one factor of a product to the other, at the price of a surface
+or boundary term.
+
+**Divergence theorem.** For a vector field $\mathbf{F}$ over a volume $\mathcal{V}$ with closed
+boundary $\mathcal{S}$,
+
+$$
+\oint_{\mathcal{S}} \mathbf{F} \cdot d\mathbf{a} = \int_{\mathcal{V}} (\nabla \cdot \mathbf{F})\, d\tau
+$$
+
+the total outflow through the boundary equals the integral of the flux density inside. It is
+the engine behind Gauss's law: integrating the pointwise relation
+$\nabla \cdot \mathbf{E} = \rho/\varepsilon_0$ over any volume gives
+$\oint \mathbf{E} \cdot d\mathbf{a} = Q_{\text{enc}}/\varepsilon_0$, and because the pointwise
+law was itself derived from Coulomb's law through the delta identity of Section 0.3, this
+closes the loop from inverse-square force to flux law. Section 2.2's symmetric problems, and
+Section 2.11's Neumann compatibility condition, are both applications of this theorem.
+
+**Stokes' theorem.** For a vector field $\mathbf{F}$ over an open surface $\mathcal{S}$ edged
+by the closed curve $\mathcal{C}$,
+
+$$
+\oint_{\mathcal{C}} \mathbf{F} \cdot d\mathbf{l} = \int_{\mathcal{S}} (\nabla \times \mathbf{F}) \cdot d\mathbf{a}
+$$
+
+the circulation around the edge equals the flux of the circulation density through the span.
+It is the engine behind Ampere's law: Biot-Savart gives the magnetic field of a steady current
+as an integral over the wire, and a (somewhat involved) differentiation extracts the local law
+$\nabla \times \mathbf{B} = \mu_0 \mathbf{J}$ from it; Stokes then integrates that over any
+surface pierced by the circuit to give $\oint \mathbf{B} \cdot d\mathbf{l} = \mu_0 I_{\text{enc}}$,
+with the theorem guaranteeing the answer is independent of which spanning surface is chosen.
+Faraday's law of induction is Stokes' theorem applied to the induced electric field, and the
+path-independence of electrostatic work ($\oint \mathbf{E} \cdot d\mathbf{l} = 0$) is the
+special case $\nabla \times \mathbf{E} = \mathbf{0}$.
+
+The by-parts character deserves its explicit face, because the uniqueness proofs of
+Sections 2.7 and 2.11 consume it as **Green's first identity**: applying the divergence theorem
+to $\phi \nabla \psi$ produces
+
+$$
+\int_{\mathcal{V}} \phi\, \nabla^2 \psi\, d\tau + \int_{\mathcal{V}} \nabla\phi \cdot \nabla\psi\, d\tau = \oint_{\mathcal{S}} \phi\, \frac{\partial \psi}{\partial n}\, da
+$$
+
+Every uniqueness argument in electrostatics is this identity fed a difference of two candidate
+solutions. The toolkit of Section 0.1, the identities of Section 0.2, the delta bridge of
+Section 0.3, and the charter of Section 0.4 are thereby the load-bearing framework under every
+chapter that follows.
+
+### 0.6 Curvilinear Coordinates: Scale Factors and the Operator Forms
+
+Every formula in Section 0.1 was written in Cartesian form, yet the working chapters live in
+spherical and cylindrical coordinates, where those recipes visibly change shape: the spherical
+divergence picks up a $1/r^2$ prefactor, the Laplacian grows $\sin\theta$ factors, and volume
+elements acquire Jacobians. The machinery that generates every coordinate form from one
+template is the set of **scale factors** of a curvilinear system.
+
+Let $(q_1, q_2, q_3)$ be orthogonal coordinates with unit vectors
+$\hat{\mathbf{e}}_1, \hat{\mathbf{e}}_2, \hat{\mathbf{e}}_3$. A small displacement resolves
+into coordinate steps, each stretched by the local cost of moving along that coordinate:
+
+$$
+d\mathbf{l} = h_1\,dq_1\,\hat{\mathbf{e}}_1 + h_2\,dq_2\,\hat{\mathbf{e}}_2 + h_3\,dq_3\,\hat{\mathbf{e}}_3, \qquad h_i = \left|\frac{\partial \mathbf{r}}{\partial q_i}\right|
+$$
+
+Each scale factor converts an increment of one coordinate into a physical length. Cartesian
+coordinates carry $h = (1, 1, 1)$: metres per metre. Cylindrical $(s, \phi, z)$ gives
+$h = (1, s, 1)$, since one radian of azimuth spans an arc of length $s$ at radius $s$.
+Spherical $(r, \theta, \phi)$ gives $h = (1, r, r\sin\theta)$: advancing through $d\theta$
+sweeps an arc $r\,d\theta$, and the azimuthal circle at polar angle $\theta$ shrinks to
+radius $r\sin\theta$. Both angular factors vanish on the symmetry axis, which is why $\phi$
+is undefined there.
+
+**The gradient.** A slope of $\partial f/\partial q_1$ per unit coordinate is a slope of
+$(1/h_1)\,\partial f/\partial q_1$ per unit distance, so
+
+$$
+\nabla f = \frac{\hat{\mathbf{e}}_1}{h_1}\frac{\partial f}{\partial q_1} + \frac{\hat{\mathbf{e}}_2}{h_2}\frac{\partial f}{\partial q_2} + \frac{\hat{\mathbf{e}}_3}{h_3}\frac{\partial f}{\partial q_3}
+$$
+
+Cartesian coordinates collapse this to the Section 0.1 recipe. In spherical coordinates it
+puts $1/r$ on the $\theta$ component and $1/(r\sin\theta)$ on the $\phi$ component: one
+radian of $\theta$ covers a distance $r$, and one radian of $\phi$ only $r\sin\theta$.
+
+**The divergence.** Apply the divergence theorem of Section 0.5 to a coordinate box whose
+faces have areas $h_2h_3\,dq_2\,dq_3$ and cyclically. Shrinking the box, two effects
+survive: the field changes across it, and the face areas themselves differ from one side to
+the other. Both enter the general form
+
+$$
+\nabla \cdot \mathbf{F} = \frac{1}{h_1 h_2 h_3}\left[\frac{\partial}{\partial q_1}(h_2 h_3 F_1) + \frac{\partial}{\partial q_2}(h_3 h_1 F_2) + \frac{\partial}{\partial q_3}(h_1 h_2 F_3)\right]
+$$
+
+and Stokes' theorem run around the three coordinate loops yields the companion curl, with
+the same $h_1h_2h_3$ normalizer divided into cyclic products of the $h$'s and derivatives
+of the components. Setting $h = (1, 1, 1)$ recovers the Cartesian recipes; nothing was
+special about them except the trivial scale factors.
+
+**The Laplacian.** Chaining divergence after gradient produces
+
+$$
+\nabla^2 f = \frac{1}{h_1 h_2 h_3}\left[\frac{\partial}{\partial q_1}\!\left(\frac{h_2 h_3}{h_1}\frac{\partial f}{\partial q_1}\right) + \frac{\partial}{\partial q_2}\!\left(\frac{h_3 h_1}{h_2}\frac{\partial f}{\partial q_2}\right) + \frac{\partial}{\partial q_3}\!\left(\frac{h_1 h_2}{h_3}\frac{\partial f}{\partial q_3}\right)\right]
+$$
+
+**The spherical Laplacian assembled.** Substituting $h = (1, r, r\sin\theta)$: the product
+$h_1h_2h_3$ comes out $r^2\sin\theta$, and the three bracket prefactors are $r^2\sin\theta$,
+$\sin\theta$, and $1/\sin\theta$. Dividing through and pulling each constant outside its
+derivative:
+
+$$
+\nabla^2 f = \frac{1}{r^2}\frac{\partial}{\partial r}\!\left(r^2\frac{\partial f}{\partial r}\right) + \frac{1}{r^2\sin\theta}\frac{\partial}{\partial \theta}\!\left(\sin\theta\,\frac{\partial f}{\partial \theta}\right) + \frac{1}{r^2\sin^2\theta}\frac{\partial^2 f}{\partial \phi^2}
+$$
+
+This is the operator that Section 2.11's separation of variables stated without proof, and
+whose radial part carried Section 0.3's delta computation. It was never a new law: it is the
+one Laplacian, unpacked through scale factors.
+
+**The volume element.** The coordinate box has volume
+
+$$
+d\tau = h_1 h_2 h_3\,dq_1\,dq_2\,dq_3
+$$
+
+which reads $dx\,dy\,dz$, then $s\,ds\,d\phi\,dz$, then
+$r^2\sin\theta\,dr\,d\theta\,d\phi$ in the three systems. That $\sin\theta$ is what
+separates a true solid angle from a naive product of angles, and it is why the flux
+integrals of Section 0.3 returned exactly $4\pi$. Every Gauss-law or separation computation
+elsewhere in this track that integrates over a sphere or cylinder pays this toll, usually
+without remarking on it.
+
+:::note[Quick check]
+
+1. (E) Verify the three spherical scale factors by differentiating the position vector with
+   respect to $r$, $\theta$, and $\phi$, and report the locus where $h_\phi$ collapses to
+   zero.
+2. (E) Compute the volume of a sphere of radius $R$ by integrating the spherical volume
+   element, and cross-check the result against the cube law.
+3. (M) Build the cylindrical divergence form from the general template, run it on the
+   line-charge field $\mathbf{E} = \frac{\lambda}{2\pi\varepsilon_0 s}\hat{\mathbf{s}}$ at
+   $s \gt 0$, and state what the result asserts about where that field's source lives.
+4. (M) For a purely radial field $\mathbf{F} = f(r)\,\hat{\mathbf{r}}$, reduce the general
+   divergence to $(1/r^2)\frac{d}{dr}(r^2 f)$ and derive the radius-dependence any
+   source-free radial field must have.
+5. (H) Assemble the spherical Laplacian term by term from the general formula, reporting
+   each bracket's prefactor before simplifying, and confirm the azimuthal piece reduces to
+   a plain second derivative divided by $r^2\sin^2\theta$.
+6. (M) With your radial operator from slot 4, solve $\nabla^2 V = 0$ for a potential that
+   depends only on $r$ in charge-free space, and connect the two integration constants to
+   Section 0.3's kernel.
+7. (H) The velocity field of a rigidly rotating fluid is $\mathbf{v} = s\,\hat{\boldsymbol{\phi}}$
+   about the $z$-axis. Compute its curl via the general cylindrical formula and interpret
+   the circulation density physically.
+8. (H) At radius $r = 2\,\text{m}$ a potential varies by $3\,\text{V}$ per radian of
+   $\theta$. Decide what the blind Cartesian recipe reports for the $\theta$-slope, what the
+   correct gradient magnitude is, and where the discrepancy comes from.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+
+Slot 5: write out $h_2h_3/h_1$, $h_3h_1/h_2$, and $h_1h_2/h_3$ explicitly before
+differentiating, and notice which of them are constants with respect to the coordinate being
+differentiated.
+
+Slot 8: ask how many metres the point actually travels per unit change of $\theta$ at that
+radius, and let the physical displacement, not the coordinate label, arbitrate the slope.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** The position vector is $r\,\hat{\mathbf{r}}$; differentiating gives
+$\partial\mathbf{r}/\partial r = \hat{\mathbf{r}}$, $\partial\mathbf{r}/\partial\theta =
+r\,\hat{\boldsymbol{\theta}}$, and $\partial\mathbf{r}/\partial\phi = r\sin\theta\,
+\hat{\boldsymbol{\phi}}$, so the triple is $(1, r, r\sin\theta)$ and $h_\phi$ dies on the
+polar axis, where the azimuthal circle shrinks to a point. **2.** Integrating
+$r^2\sin\theta$ over $r$ from $0$ to $R$, over $\theta$ from $0$ to $\pi$, and over $\phi$
+from $0$ to $2\pi$: the radial factor yields $R^3/3$, the $\theta$ integral gives $2$, and
+the azimuth gives $2\pi$, so the total is $4\pi R^3/3$, matching the cube law. **3.** With
+$h = (1, s, 1)$ the general form collapses to $\nabla \cdot \mathbf{F} =
+\frac{1}{s}\frac{\partial (sF_s)}{\partial s}$; substituting the field, $sF_s$ is
+independent of $s$, so the derivative vanishes: field lines pass through unbroken, and the
+entire source concentrates on the axis at $s = 0$. **4.** Only the first bracket survives,
+giving $\frac{1}{r^2}\frac{d}{dr}(r^2 f)$. Vanishing requires $r^2 f$ to be constant, so
+$f \propto 1/r^2$: inverse-square is the unique sourceless radial profile, which is exactly
+why point-charge fields take that shape. **5.** The three prefactors evaluate to
+$r^2\sin\theta$, $\sin\theta$, and $1/\sin\theta$; dividing by $r^2\sin\theta$ and hoisting
+constants out of each derivative reproduces the three-term operator, and the $\phi$ bracket
+carries no $\phi$-dependence, so it degenerates to $\partial^2 f/\partial\phi^2$ over
+$r^2\sin^2\theta$. **6.** One integration gives $r^2 V' = C$; a second gives
+$V = A + B/r$, a constant plus the inverse-radius term. The $B/r$ piece is Section 0.3's
+$1/r$ kernel, whose Laplacian hides the delta spike, and $A$ is the arbitrary zero of
+potential. **7.** Only the $z$ component of the curl survives:
+$(\nabla \times \mathbf{v})_z = \frac{1}{s}\frac{\partial (s v_\phi)}{\partial s} =
+\frac{1}{s}\frac{\partial (s^2)}{\partial s} = \frac{2s}{s} = 2$. The circulation density is uniform, twice
+the angular velocity: rigid rotation is a constant-curl motion, and a paddle wheel anywhere
+in the flow spins at the same rate. **8.** The Cartesian recipe divides the coordinate
+change by its step naively and reports $3\,\text{V/m}$; the honest magnitude is
+$3/r = 1.5\,\text{V/m}$, since one radian at radius $2\,\text{m}$ spans two metres of arc.
+The factor of two is the missing $h_\theta = r$.
+
+The block-specific trap is treating the coordinate formulas as interchangeable: the
+Cartesian recipes are merely the $h = (1,1,1)$ special case, and importing them into
+spherical or cylindrical coordinates silently discards the geometric factors that carry the
+curvature.
+
+</details>
+
+:::
+
+:::note[Quick check]
+
+1. (E) Evaluate the sifting integral $I = \int \left(\mathbf{r} \cdot \mathbf{r} + 3\right)
+   \delta^3(\mathbf{r} - \mathbf{a})\, d^3r$ over all space, where the displacement $\mathbf{a}$
+   has magnitude $a$.
+2. (M) Show that $\nabla \cdot (\nabla \times \mathbf{F}) = 0$ by expanding all six surviving
+   terms, and name the property of derivatives that pairs them off.
+3. (M) For the potential $V = x^2 y - z$, determine the electric field at the point
+   $(1, 2, 3)$, its magnitude there, and the direction a positive charge would begin to move.
+4. (H) A spike sequence sets $f_\epsilon(\mathbf{r}) = 1/(8\epsilon^3)$ inside the cube
+   $|x|, |y|, |z| \lt \epsilon$ and zero outside. Verify it acts as a delta sequence as
+   $\epsilon \to 0$, checking both its integral and its sifting behavior.
+5. (H) Starting from Coulomb's field of a point charge, use the identity
+   $\nabla \cdot (\hat{\mathbf{r}}/r^2) = 4\pi \delta^3(\mathbf{r})$ to verify the pointwise
+   Gauss law for that charge.
+6. (M) Compute $\nabla^2(1/r)$ for $r \gt 0$ step by step, and explain precisely why the
+   computation alone cannot settle what happens at $r = 0$.
+7. (M) Which of the two Section 0.2 identities licenses writing $\mathbf{E} = -\nabla V$ for a
+   curl-free field, and which licenses $\mathbf{B} = \nabla \times \mathbf{A}$ for a
+   divergence-free one? Justify each assignment in one sentence.
+8. (H) Show that $V(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0}\int
+   \frac{\rho(\mathbf{r}')}{|\mathbf{r} - \mathbf{r}'|}\, d\tau'$ satisfies Poisson's equation
+   for any smooth $\rho$, citing the shifted form of the delta identity.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 8)</summary>
+
+Slot 4: integrate the cube over all space first and confirm the answer refuses to depend on
+$\epsilon$; then pair it against any smooth test function and shrink the cube around the
+sample point.
+
+Slot 8: differentiate under the integral sign so the Laplacian lands on the kernel alone, and
+recall how Section 0.3 treats that kernel when the observation point coincides with the source
+point.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** The delta drags the smooth factor to the sample point $\mathbf{a}$ before the integral
+acts: the result is $a^2 + 3$. Every other location contributes nothing, which is exactly the
+"sampling at one point" reading of sifting. **2.** Expansion yields six terms such as
+$\partial_x \partial_y F_z$ and its mirror $\partial_y \partial_x F_z$; Clairaut's theorem on
+commuting mixed partials cancels them pairwise, leaving zero. Symbolically, the contraction of
+a symmetric object with the antisymmetric Levi-Civita symbol cannot survive. **3.** The field
+is the negative slope: $\mathbf{E} = -(2xy\,\hat{\mathbf{x}} + x^2\,\hat{\mathbf{y}} -
+\hat{\mathbf{z}})$, giving $\mathbf{E} = -4\hat{\mathbf{x}} - \hat{\mathbf{y}} +
+\hat{\mathbf{z}}$ there, magnitude $\sqrt{18}$. A positive charge slides downhill, along
+$-\nabla V$'s direction. **4.** The integral is volume times height: $8\epsilon^3 \cdot
+1/(8\epsilon^3) = 1$ for every $\epsilon$, matching the unit-area demand. For any continuous
+test function the pairing tends to the value at the cube's center, so the sequence sifts and
+converges to $\delta^3$ in the distributional sense; the naive pointwise limit (zero width,
+infinite height) is not itself a function, which is the whole subtlety. **5.** The field is
+$\frac{q}{4\pi\varepsilon_0}(\hat{\mathbf{r}}/r^2)$, so the divergence reads
+$\frac{q}{4\pi\varepsilon_0} \cdot 4\pi \delta^3(\mathbf{r}) = \frac{q}{\varepsilon_0}
+\delta^3(\mathbf{r})$; identifying $\rho = q\,\delta^3(\mathbf{r})$ puts this in the form
+$\nabla \cdot \mathbf{E} = \rho/\varepsilon_0$, the pointwise law with the source handled
+honestly. **6.** Two moves: $\nabla(1/r) = -\hat{\mathbf{r}}/r^2$, then the spherical
+divergence formula gives $\frac{1}{r^2}\frac{d}{dr}(r^2 \cdot r^{-2}) = 0$. That derivation
+divides by $r$, so it is silent at the origin; the flux integral over any enclosing sphere
+returns $-4\pi$ regardless of radius, forcing a delta function contribution there, and a
+ tempting shortcut is to trust the vanishing computation at the singular point, which is the
+error. **7.** $\nabla \times (\nabla f) = \mathbf{0}$ makes a curl-free field expressible as a
+gradient, so $\mathbf{E} = -\nabla V$ is licensed by Identity 1; $\nabla \cdot (\nabla \times
+\mathbf{F}) = 0$ makes a divergence-free field expressible as a curl, licensing
+$\mathbf{B} = \nabla \times \mathbf{A}$ via Identity 2. Each potential exists because its
+field's failure mode is exactly the one the identity forbids. **8.** Apply $\nabla^2$ under
+the integral: only the kernel feels it, and
+$\nabla^2(1/|\mathbf{r} - \mathbf{r}'|) = -4\pi\,\delta^3(\mathbf{r} - \mathbf{r}')$ sifts the
+integral down to $-4\pi \rho(\mathbf{r})/(4\pi\varepsilon_0) = -\rho/\varepsilon_0$. The
+superposed potential therefore solves Poisson's equation pointwise, no matter how lumpy the
+smooth source.
+
+The block-specific trap is trusting the away-from-origin computation at the singular point:
+$\nabla^2(1/r)$ vanishes for $r \gt 0$ yet carries the entire $-4\pi$ in a delta spike at
+$r = 0$, and dropping that spike severs the Coulomb-to-Poisson bridge.
+
+</details>
+
+:::
+
+:::note[Quick check]
+
+1. (M) Two fields share the same divergence everywhere yet differ. Construct an explicit
+   differing pair, and identify which datum separates them.
+2. (H) A difference field $\mathbf{C}$ has $\nabla \cdot \mathbf{C} = \mathbf{0}$ and
+   $\nabla \times \mathbf{C} = \mathbf{0}$, vanishing at infinity. Assemble the integration
+   argument that kills it, and locate where each hypothesis is consumed.
+3. (M) Convert the pointwise Gauss law into its integral form using the divergence theorem,
+   and explain why the enclosed-charge statement must hold for *every* surface.
+4. (H) Sketch the route from Biot-Savart to the circulation form of Ampere's law via Stokes,
+   and say what guarantees the spanning surface never changes the answer.
+5. (E) Assign each of Maxwell's four equations its role as a divergence or curl law, and match
+   each to the half of the theory (electric or magnetic) whose Helmholtz data it carries.
+6. (M) Derive Green's first identity from the divergence theorem applied to
+   $\phi \nabla \psi$, and name the electrostatics proof that consumes it.
+7. (H) Explain why electrostatics and magnetostatics decouple into independent halves, and
+   identify the two time-dependent terms whose arrival in Maxwell's completion welds the halves
+   together again.
+8. (M) In electrostatics the work around any closed loop vanishes. Show how Stokes' theorem
+   delivers this from $\nabla \times \mathbf{E} = \mathbf{0}$, and connect it to the existence
+   of a path-independent potential.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 2 and 7)</summary>
+
+Slot 2: write the difference as a gradient of a harmonic function, integrate its squared
+magnitude over all space, and watch the surface term need both the decay and the divergence
+data to die.
+
+Slot 7: ask which of the four laws mixes the opposite field into its own source term once
+derivatives with respect to time are allowed, and what that does to each half's claim of being
+a complete Helmholtz specification on its own.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** Take $\mathbf{F}_1 = \mathbf{0}$, whose divergence is zero, and
+$\mathbf{F}_2 = \nabla \times \mathbf{W}$ for any nontrivial $\mathbf{W}$; Identity 2 makes its
+divergence zero too. The separator is the curl, which vanishes for the first and not the
+second: divergence alone cannot pin a field, the flaw Helmholtz repairs by demanding both
+data. **2.** The data force $\mathbf{C} = -\nabla\phi$ with $\phi$ harmonic; integrating
+$|\mathbf{C}|^2 = -\nabla \cdot(\phi\,\mathbf{C})$ over all space, the surface term dies
+because $\phi \sim 1/r$ and $\mathbf{C} \sim 1/r^2$ (the decay hypothesis), the divergence-free
+property built the gradient form, and a non-negative integral of zero value leaves
+$\mathbf{C} = \mathbf{0}$: uniqueness is rescued. **3.** Integrating
+$\nabla \cdot \mathbf{E} = \rho/\varepsilon_0$ over a volume and invoking the divergence
+theorem trades the left side for the surface flux, yielding
+$\oint \mathbf{E} \cdot d\mathbf{a} = Q_{\text{enc}}/\varepsilon_0$. Universality across
+surfaces follows because the volume argument was arbitrary: shrink it, deform it, and the
+pointwise law regenerates the flux, so no surface is privileged. **4.** Differentiating the
+Biot-Savart integral extracts the local circulation law with current density as its source;
+Stokes then equates the loop integral of $\mathbf{B}$ to the surface integral of that
+circulation density, which collapses to the enclosed current. The theorem's guarantee is
+geometric: any two spans of the same loop enclose the same current, so the circulation is
+span-independent. **5.** Gauss (electric): divergence law carrying $\rho$, the electric
+source. Gauss (magnetic): divergence law with zero source, forbidding magnetic charge. Faraday:
+curl law for $\mathbf{E}$ driven by the changing $\mathbf{B}$. Ampere-Maxwell: curl law for
+$\mathbf{B}$ driven by current plus displacement current. The first pair fixes the electric
+flux data, the second pair the magnetic circulation data; jointly they are one complete
+Helmholtz specification. **6.** The divergence theorem on $\phi \nabla \psi$ gives
+$\oint \phi \nabla\psi \cdot d\mathbf{a} = \int \nabla \cdot(\phi \nabla\psi)\, d\tau$; the
+product rule splits the right side into $\phi\,\nabla^2\psi$ plus $\nabla\phi \cdot
+\nabla\psi$, which is the identity. Handing the difference of two candidate potentials to this
+identity is how every Dirichlet uniqueness argument in the electrostatics chapter runs. **7.** Each static half carries a
+complete specification: electric flux plus vanishing electric circulation for $\mathbf{E}$,
+magnetic circulation plus vanishing magnetic flux for $\mathbf{B}$, so neither field needs the
+other. Once sources vary in time, Faraday's term sets $\nabla \times \mathbf{E}$ from
+$\partial \mathbf{B}/\partial t$ and Maxwell's displacement current sets $\nabla \times
+\mathbf{B}$ partly from $\partial \mathbf{E}/\partial t$: each curl datum now reads the other
+field, welding the halves into one system. **8.** Stokes turns the loop integral into the
+surface integral of $\nabla \times \mathbf{E}$, which the electrostatic law sets to zero; the
+circulation dies for every loop. Vanishing circulation is precisely path-independence of work,
+and path-independent line integrals define a scalar whose gradient reproduces the field, which
+is how $V$ enters and why $\mathbf{E} = -\nabla V$ is legitimate.
+
+The block-specific trap is treating each half of the static theory as merely convenient rather
+than complete: a divergence or a curl datum alone underdetermines the field, and it is the
+Helmholtz pairing of two data that makes each half a self-contained theory.
+
+</details>
+
+:::
+
+## Intuition
+
+Vector analysis is the grammar in which every electromagnetic law is written. The divergence
+counts field lines created or destroyed per unit volume, the curl counts how hard the field
+whirls, and the gradient measures steepness of a scalar landscape. The delta function is the
+bookkeeping device that lets a single point behave like an honest continuous source, and the
+identity $\nabla^2(1/r) = -4\pi\delta^3(\mathbf{r})$ is the hinge connecting the force law
+Coulomb measured to the field equation Poisson solved. Helmholtz's theorem explains why
+divergence-and-curl form is not just a style but a completeness guarantee: two data per point
+pin the whole field, so electrostatics and magnetostatics can each run as an independent,
+self-contained theory.
+
+## Common Mistakes
+
+**Mistake 1: Dropping the delta spike when differentiating $1/r$**
+Computing $\nabla^2(1/r)$ by the spherical divergence formula gives zero, and students
+conclude it is zero everywhere. The derivation divides by $r$, so it holds only away from the
+origin; the flux integral proves a $-4\pi\delta^3(\mathbf{r})$ contribution hides there.
+Omitting it breaks the derivation of Poisson's equation for point charges entirely.
+
+**Mistake 2: Treating a divergence or a curl alone as a complete specification**
+Specifying only $\nabla \cdot \mathbf{F}$ leaves the curl free to vary by any gradient-free
+adjustment, and vice versa. Helmholtz's theorem requires both data (plus decay at infinity).
+A field "known by its sources" is a field known by its divergence *and* its curl.
+
+**Mistake 3: Reading the curl as a coordinate-by-coordinate recipe rather than circulation**
+Students compute components correctly but misinterpret them: curl is a vector whose component
+along any axis is the circulation density of tiny loops facing that axis. A field can circulate
+strongly in one plane and not another, and the paddle-wheel picture keeps the direction straight
+when the component formulas do not.
+
+## Cross-References
+
+- **[Electrostatics](/3-electromagnetism/2_electrostatics/)**: Poisson's equation (Section 2.4)
+  and the boundary-value machinery of Section 2.11 stand directly on the delta identity of
+  Section 0.3; this chapter is that chapter's foundation.
+- **[Maxwell's Equations](/3-electromagnetism/1_maxwell-s-equations/)**: the four laws appear
+  there as a set; the Helmholtz theorem of Section 0.4 is why that set is complete.
+- **[Magnetostatics](/3-electromagnetism/3_magnetostatics/)**: the curl-only half of the
+  theory, with the Biot-Savart-to-Ampere route of Section 0.5 carried out in full.
+- **[Potentials and Gauge Transformations](/3-electromagnetism/6_potentials-and-gauge-transformations/)**:
+  the scalar and vector potentials introduced through the Section 0.2 identities generalize
+  there to time-dependent fields.
+
+## References
+
+1. Griffiths, D. J. (2017). *Introduction to Electrodynamics* (4th ed.), Chapter 1. Cambridge University Press.
+2. Schey, H. M. (2005). *Div, Grad, Curl, and All That* (4th ed.). W. W. Norton.
+3. Purcell, E. M. & Morin, D. J. (2013). *Electricity and Magnetism* (3rd ed.). Cambridge University Press.
+4. Jackson, J. D. (1998). *Classical Electrodynamics* (3rd ed.), Sections 1.2--1.7. John Wiley & Sons.
+5. Boas, M. L. (2006). *Mathematical Methods in the Physical Sciences* (3rd ed.), Chapter 6. John Wiley & Sons.
+6. Feynman, R. P., Leighton, R. B. & Sands, M. (2011). *The Feynman Lectures on Physics, Vol. II*, Chapters 2--3. Basic Books.
 
 ---
 
@@ -29370,6 +30446,165 @@ The trap is confusing conservation of an operator with a state being its eigenst
 
 :::
 
+### 6.9 Hyperfine Structure and the 21-cm Line
+
+The fine structure corrections of §6.6 treat the nucleus as a point charge:
+they adjust the Coulomb problem for relativistic kinematics and the
+electron's own spin, but never ask what the proton itself is doing. The
+proton carries spin $\mathbf{S}_p$ ($s_p = 1/2$) and, because it spins, a
+magnetic moment. The electron generates magnetic fields throughout the atom,
+and those fields act on that moment. The resulting splittings are hyperfine
+structure: the last and smallest rung on the ladder of hydrogen corrections,
+and the one radio astronomy is built on.
+
+**The magnetic moments.** The electron's moment is
+$\boldsymbol{\mu}_e = -g_e\,(e/2m_e)\,\mathbf{S}_e$ with $g_e \approx
+2.0023$; the sign is negative, so the electron's moment points opposite its
+spin. The proton's is $\boldsymbol{\mu}_p = +g_p\,(e/2m_p)\,\mathbf{S}_p$
+with $g_p = 5.5857$, the number nuclear magnetic resonance measures. The
+proton moment is intrinsically weaker by the mass ratio $m_e/m_p \approx
+1/1836$, partly repaid by a $g$ factor nearly triple the electron's.
+
+**The interaction Hamiltonian.** A dipole $\boldsymbol{\mu}_p$ at the origin
+produces
+
+$$
+\mathbf{B}_p(\mathbf{r}) = \frac{\mu_0}{4\pi r^3}
+\left[3(\boldsymbol{\mu}_p\cdot\hat{\mathbf{r}})\hat{\mathbf{r}}
+- \boldsymbol{\mu}_p\right]
++ \frac{2\mu_0}{3}\,\boldsymbol{\mu}_p\,\delta^3(\mathbf{r}),
+$$
+
+and the electron's moment couples to that field with energy
+$H' = -\boldsymbol{\mu}_e\cdot\mathbf{B}_p$. The first bracket is the
+ordinary dipole-dipole interaction between two bar magnets; the
+delta-function term is the Fermi contact interaction, the field a dipole
+carries in its own interior, where the $1/r^3$ law alone would diverge.
+Which term survives depends on $l$, and for the ground state the answer is
+decisive.
+
+**Why the contact term owns the ground state.** For $l = 0$ the electron
+cloud is spherically symmetric, and the angular average of the dipole-dipole
+piece vanishes by symmetry: no direction is special. The contact term does
+not average away, because $\psi_{100}$ is maximal at the origin,
+$|\psi_{100}(0)|^2 = 1/\pi a_0^3$, exactly where the delta function sits.
+Averaging $H'$ over the $1s$ state therefore leaves a purely spin
+Hamiltonian,
+
+$$
+H_{\text{hf}} = A\,\mathbf{S}_e\cdot\mathbf{S}_p,
+\qquad
+A = \frac{2\mu_0}{3}\,\frac{g_e g_p e^2}{4m_e m_p}\,|\psi_{100}(0)|^2 \gt 0,
+$$
+
+with all the spatial structure folded into the constant $A$.
+
+**Triplet above singlet.** Combine the two spins into
+$\mathbf{F} = \mathbf{S}_e + \mathbf{S}_p$. Since
+$\mathbf{S}_e\cdot\mathbf{S}_p = (\mathbf{F}^2 - \mathbf{S}_e^2 -
+\mathbf{S}_p^2)/2$, its eigenvalues are $\hbar^2/4$ for the triplet
+($F = 1$, three parallel states) and $-3\hbar^2/4$ for the singlet
+($F = 0$). The triplet sits higher by
+
+$$
+\Delta E = A\hbar^2
+= \frac{8}{3}\,\alpha^4\,g_p\,\frac{m_e}{m_p}\,\frac{m_e c^2}{2}
+\approx 5.9\,\mu\text{eV},
+$$
+
+which is $\nu = \Delta E/h \approx 1420.4$ MHz, or $\lambda = c/\nu \approx
+21.106$ cm: the 21-cm line. The ordering looks backwards, since classical
+parallel bar magnets attract, but the electron's moment is flipped relative
+to its spin, so parallel spins mean anti-parallel moments, which repel. The
+naive contact estimate here is already good to about $0.1\%$; the remainder
+is radiative corrections and the proton's internal structure. The transition
+frequency itself is measured to twelve significant figures,
+$1420.405751768$ MHz, making it one of the most precisely known frequencies
+in physics.
+
+**Size relative to fine structure.** Fine structure is suppressed relative
+to gross structure by $\alpha^2 \approx 5\times10^{-5}$; hyperfine takes a
+further hit of order $m_e/m_p$, softened by $g_p$. For hydrogen the measured
+hierarchy runs: gross binding 13.6 eV; fine-structure splittings around
+$10^{-4}$ eV; the hyperfine gap $5.9\times10^{-6}$ eV, roughly a thousandth
+of the fine-structure scale. The Lamb shift at 1058 MHz ($4.4\,\mu$eV), a
+pure QED effect with no classical analogue, lives in the same decade as the
+hyperfine gap.
+
+**Why a ten-million-year lifetime still lights up the galaxy.** The
+spontaneous emission rate of the transition is
+$A_{10} \approx 2.9\times10^{-15}\,\text{s}^{-1}$, a mean excited lifetime
+near $10^7$ years: a single atom essentially never emits. One atom does not
+matter here. A line of sight through the Milky Way crosses some $10^{21}$
+neutral hydrogen atoms per square centimetre, and multiplying an
+almost-never rate by a number like that yields a bright, ubiquitous signal.
+The populations help too: at $T = 100$ K,
+$\Delta E/k_BT \approx 7\times10^{-4}$, so
+$n_{F=1}/n_{F=0} = 3\,e^{-\Delta E/k_BT} \approx 3$; degeneracy wins and
+nearly every atom waits in the triplet, ready to fall.
+
+**Off the ground state.** The contact term rules only where the wave
+function reaches the origin. For $l \neq 0$ states, $\psi(0) = 0$ kills the
+contact term and the dipole-dipole interaction takes over, split according
+to a $\langle r^{-3}\rangle$ expectation that scales differently with $n$
+and $l$. Every level of hydrogen beyond the $s$ states therefore carries its
+own hyperfine pattern; the 21-cm line is special because it belongs to the
+abundant, simplest, longest-lived state in the atom.
+
+**Finding it.** The line was predicted by van de Hulst in 1945, while
+occupied elsewhere under the German occupation of the Netherlands, and
+detected at Harvard by Ewen and Purcell in 1951, a measurement repeated
+within weeks by groups in the Netherlands and Australia. Once the line was
+in hand, the hydrogen atom became a beacon broadcast by every neutral cloud
+in the universe, and radio astronomy acquired its most reliable yardstick.
+
+**Why the line maps the galaxy.** Radio emission at 21 cm sails through the
+dust that extinguishes visible light, so it reports neutral hydrogen along
+the whole sight line. Each cloud's Doppler shift gives its radial velocity
+via $v_r/c = \Delta\nu/\nu$, and assembling many sight lines reconstructs
+the galactic rotation curve. Those curves stay flat at large radius instead
+of decaying Keplerian, which means enclosed mass keeps growing far beyond
+the luminous disk: an early and decisive piece of evidence for dark matter,
+read off a hyperfine transition. The same observations produced the first
+maps of the Milky Way's spiral arms in the late 1950s, and the line,
+redshifted to metre wavelengths by cosmic expansion, is now pursued as a
+probe of hydrogen in the early universe.
+
+:::note[Quick check]
+
+1. (E) Compute $\langle\mathbf{S}_e\cdot\mathbf{S}_p\rangle$ for the triplet and the singlet, and identify which level lies higher.
+2. (E) Show that the contact term is the only survivor for $l = 0$, and name the property of $\psi_{100}$ that sets its strength.
+3. (M) Explain why the triplet lies above the singlet even though classical parallel dipoles attract.
+4. (M) Derive the gap $A\hbar^2$ from the coupled-spin eigenvalues, and estimate both the frequency and the wavelength it produces.
+5. (M) Reconcile a spontaneous lifetime near $10^7$ years with the 21-cm line being among the strongest in the radio sky.
+6. (M) Evaluate $n_{F=1}/n_{F=0}$ at $T = 100$ K from the spin temperature, and say what fraction of atoms sit ready to emit.
+7. (H) Construct the argument from Doppler-shifted 21-cm profiles to flat rotation curves, and state what the flatness implies.
+8. (H) Rank gross structure, fine structure, hyperfine structure, and the Lamb shift by scaling arguments, with one number each.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Everything hangs off two objects: the contact Hamiltonian
+$A\mathbf{S}_e\cdot\mathbf{S}_p$ and the ratio game among $\alpha$,
+$m_e/m_p$, and the $g$ factors. Numbers first, narrative second.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\langle\mathbf{S}_e\cdot\mathbf{S}_p\rangle = \hbar^2/4$ for the triplet and $-3\hbar^2/4$ for the singlet, straight from $\mathbf{F}^2$ bookkeeping; the positive value is the higher energy because $A \gt 0$, so the three parallel states sit on top. **2.** The dipole-dipole bracket averages to zero over a spherical cloud since it singles out no direction; the contact piece carries $\delta^3(\mathbf{r})$, so its weight is $|\psi_{100}(0)|^2 = 1/\pi a_0^3$, the density at the proton. **3.** $\boldsymbol{\mu}_e$ is locked opposite $\mathbf{S}_e$ by the electron's negative charge, so parallel spins force anti-parallel moments, and $-\boldsymbol{\mu}_e\cdot\mathbf{B}_p$ is then positive: repulsion, hence the parallel-spin level above the paired one. **4.** The coupled expectations $\hbar^2/4$ and $-3\hbar^2/4$ give energies $A\hbar^2/4$ and $-3A\hbar^2/4$, gap $A\hbar^2 \approx 5.9\,\mu$eV; dividing by $h$ yields $1420.4$ MHz and $\lambda = c/\nu \approx 21.1$ cm. **5.** Rate times column: $A_{10} \sim 3\times10^{-15}\,\text{s}^{-1}$ per atom against $\sim 10^{21}$ atoms per square centimetre of sight line; the product is a luminous line even though one atom waits an aeon. Astrophysics is a large-numbers discipline. **6.** $\Delta E/k_BT \approx 5.9\times10^{-6}/8.6\times10^{-3} \approx 7\times10^{-4}$ at 100 K, so the ratio is $3\,e^{-7\times10^{-4}} \approx 3$: degeneracy dominates and essentially the whole population is available to radiate. **7.** Each sight line gives $v_r = c\,\Delta\nu/\nu$ from the line shift; assembling directions yields orbital speed versus radius. Where Kepler predicts decay the curve stays flat, so enclosed mass grows with radius: non-luminous matter dominates the outskirts. **8.** Gross 13.6 eV; fine structure suppressed by $\alpha^2$, order $10^{-4}$ eV; hyperfine adds the mass ratio $m_e/m_p$ (softened by $g_p$), landing near $6\,\mu$eV; the Lamb shift, 1058 MHz or $4.4\,\mu$eV, is radiative and lands in the same decade.
+
+The trap is reading the triplet-singlet ordering off classical magnetostatics: the contact Hamiltonian's sign already folds in the electron moment's flipped orientation, so naive dipole intuition inverts the answer.
+
+</div>
+</details>
+
+:::
+
 ## Related in this track
 
 - [Approximation Methods](/5-quantum-mechanics/8_approximation-methods/)
@@ -31053,6 +32288,148 @@ $$
 $2\langle T \rangle = 2\langle V \rangle$ So $\langle T \rangle = \langle V \rangle = E/2$. For the
 hydrogen atom ($V \propto -1/r$): $2\langle T \rangle = -\langle V \rangle$ So
 $\langle T \rangle = -E$ and $\langle V \rangle = 2E$.
+
+#### 5.3.3 The Feynman-Hellmann Theorem
+
+The virial theorem above came from Ehrenfest. A second, more flexible route
+runs through differentiation: treat the Hamiltonian as depending on a
+parameter and ask how its eigenvalue responds. The answer is the
+Feynman-Hellmann theorem, the workhorse behind spectroscopy calculations,
+quantum chemistry forces, and every "how does the energy move when I squeeze
+the box" question.
+
+**Theorem 5.3 (Feynman-Hellmann).** Let $\hat{H}(\lambda)$ depend on a
+parameter $\lambda$, with normalized eigenstate
+$\hat{H}(\lambda)|\psi_\lambda\rangle = E(\lambda)|\psi_\lambda\rangle$. Then
+
+$$
+\frac{dE}{d\lambda} =
+\left\langle\psi_\lambda\middle|\frac{\partial\hat{H}}{\partial\lambda}\middle|\psi_\lambda\right\rangle .
+$$
+
+_Proof._ Differentiate the expectation value
+$E = \langle\psi|\hat{H}|\psi\rangle$ by the product rule:
+
+$$
+\frac{dE}{d\lambda} =
+\langle\partial_\lambda\psi|\hat{H}|\psi\rangle
++ \langle\psi|\partial_\lambda\hat{H}|\psi\rangle
++ \langle\psi|\hat{H}|\partial_\lambda\psi\rangle .
+$$
+
+In the first and third terms insert the eigenvalue equation one side at a
+time, $\hat{H}|\psi\rangle = E|\psi\rangle$ and
+$\langle\psi|\hat{H} = E\langle\psi|$. Together they become
+
+$$
+E\big(\langle\partial_\lambda\psi|\psi\rangle + \langle\psi|\partial_\lambda\psi\rangle\big)
+= E\,\frac{d}{d\lambda}\langle\psi|\psi\rangle = E\,\frac{d(1)}{d\lambda} = 0,
+$$
+
+where the normalization cancellation removes both wave function derivatives
+in one stroke. Only the explicit parameter dependence of $\hat{H}$ survives.
+$\blacksquare$
+
+**Why this matters.** The theorem yields derivatives of eigenvalues without
+differentiating eigenfunctions: $\partial_\lambda|\psi\rangle$, the hard
+object, never has to be computed. The hypotheses are light but real. The
+state must be an exact eigenstate of $\hat{H}(\lambda)$, and inside a
+degenerate multiplet it must be the proper combination: diagonalize the
+perturbation within the multiplet first, or member-wise slopes can come out
+wrong. Variational and self-consistent approximations inherit the result at
+stationarity, which is why converged electronic-structure solutions may use
+these slopes directly.
+
+**The virial theorem as the $\lambda = \hbar$ case.** Write
+$\hat{H} = \hat{p}^2/2m + V(\hat{x})$ with $\hat{p} = -i\hbar\,\partial_x$, so
+the kinetic term carries the explicit $\hbar$:
+$\partial\hat{H}/\partial\hbar = 2\hat{T}/\hbar$, and the theorem reads
+$\hbar\,dE/d\hbar = 2\langle T\rangle$. For the oscillator of §5.2,
+$E_n = (n + 1/2)\hbar\omega$, so $dE/d\hbar = (n + 1/2)\omega = E/\hbar$, and
+$\langle T\rangle = E/2$ with no Ehrenfest anywhere. For a homogeneous
+potential $V = ax^n$, dimensional analysis fixes
+$E \propto \hbar^{2n/(n+2)}$, so $\hbar\,dE/d\hbar = \frac{2n}{n+2}E$, and
+equating the two expressions for $2\langle T\rangle$ reproduces §5.3.2's
+$2\langle T\rangle = n\langle V\rangle = \langle xV'(x)\rangle$.
+
+**Pressure in a box as $\lambda = L$.** For the infinite square well,
+rescale $u = x/L$ and the Hamiltonian becomes
+$\hat{H} = -(\hbar^2/2mL^2)\,\partial_u^2$ on $0 \lt u \lt 1$, so
+$\partial\hat{H}/\partial L = -2\hat{H}/L$ and the theorem gives
+$dE_n/dL = -2E_n/L$. The force the particle exerts on each wall is
+$F_n = -dE_n/dL = 2E_n/L \gt 0$: squeezing the box costs energy, and the
+walls feel the push. In three dimensions the same scaling argument gives a
+pressure $P = 2E/V$ per particle, and summed over a filled Fermi gas that is
+degeneracy pressure, the support that holds white dwarfs up against gravity.
+
+**The quantum force concept.** The pattern generalizes: the generalized force
+conjugate to any parameter is $F_\lambda = -dE/d\lambda =
+-\langle\partial\hat{H}/\partial\lambda\rangle$. Quantum chemistry calls
+these Hellmann-Feynman forces and uses them to relax molecular geometries:
+once the electronic state is converged, nuclei move under electrostatics
+alone, with no wave function derivatives taken. The same lever underlies the
+force calculations of modern
+[density functional theory](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/).
+One practical caveat keeps that community honest: when the basis functions
+themselves move with $\lambda$, extra basis-derivative terms (Pulay forces)
+join the formula. The theorem is exact for exact states; approximations must
+retrace the proof.
+
+**Dipoles are derivatives too.** Take $\lambda$ to be an external electric
+field strength $\mathcal{E}$, so $\partial\hat{H}/\partial\mathcal{E} = -qx$:
+the theorem says the induced dipole moment of any state is
+$p = -dE/d\mathcal{E}$ evaluated at zero field, and the polarizability is
+the next derivative. That is how the Stark shifts and polarizabilities of
+the hydrogen levels are extracted with no new wave functions, and why
+molecular dipole moments come out of structure calculations essentially for
+free.
+
+**One derivative, many expectations.** Take $\lambda$ to be the Coulomb
+coupling in hydrogen, $\hat{H} = \hat{p}^2/2m - \lambda/r$. Then
+$\partial\hat{H}/\partial\lambda = -1/r$ and, from
+$E_n = -m\lambda^2/2\hbar^2n^2$, $dE_n/d\lambda = -m\lambda/\hbar^2n^2$, so
+the theorem hands over $\langle 1/r\rangle = m\lambda/\hbar^2n^2 = 1/n^2a_0$:
+the expectation stated in §6.5.3, now extracted with no radial integral. The
+theorem also generates first-order perturbation theory: with
+$\hat{H}(\lambda) = \hat{H}_0 + \lambda\hat{H}'$, the derivative at
+$\lambda = 0$ gives $\langle\hat{H}'\rangle$, which is exactly §8.1's
+$E^{(1)}$, the first term of a Taylor series in $\lambda$.
+
+:::note[Quick check]
+
+1. (E) Prove the theorem from the product rule in three lines, naming the two terms that die and why they die.
+2. (E) Take $\lambda = L$ in the infinite square well and show each wall feels a force $2E_n/L$.
+3. (M) Take $\lambda = \hbar$ in the oscillator Hamiltonian and derive $\langle T\rangle = E/2$ without Ehrenfest.
+4. (M) Extract $\langle 1/r\rangle = 1/n^2a_0$ for hydrogen by differentiating the Coulomb coupling.
+5. (M) Explain why the theorem never needs $\partial_\lambda|\psi\rangle$, and identify the property of the states the cancellation uses.
+6. (M) List the hypotheses the proof needs, and describe the degenerate-multiplet failure mode.
+7. (M) Connect the first-order perturbation shift of §8.1 to the theorem evaluated at $\lambda = 0$.
+8. (H) Combine the theorem with dimensional analysis to prove $2\langle T\rangle = n\langle V\rangle$ for $V = ax^n$.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Differentiate the expectation value and watch the two wave function
+derivatives merge into the derivative of the norm, which is the derivative
+of a constant. Each application is one choice of $\lambda$ plus one known
+$E(\lambda)$.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $dE/d\lambda$ collects three product-rule pieces; inserting the eigenvalue equation on either side turns the two $|\partial_\lambda\psi\rangle$ terms into $E$ times $d\langle\psi|\psi\rangle/d\lambda$, the derivative of the constant $1$, so only the explicit $\partial_\lambda\hat{H}$ piece remains. **2.** Rescaling to $u = x/L$ makes $\hat{H}$ scale as $L^{-2}$, so $dE_n/dL = -2E_n/L$; the wall force is the negative derivative, $F_n = 2E_n/L$, an outward push that grows as the box shrinks. **3.** $\partial\hat{H}/\partial\hbar = 2\hat{T}/\hbar$ because $\hat{p} = -i\hbar\partial_x$; the theorem then says $\hbar\,dE_n/d\hbar = 2\langle T\rangle$, while $E_n = (n+1/2)\hbar\omega$ differentiates to $E_n/\hbar$, forcing $\langle T\rangle = E_n/2$. **4.** With $\hat{H} = \hat{p}^2/2m - \lambda/r$: $E_n = -m\lambda^2/2\hbar^2n^2$ differentiates to $-m\lambda/\hbar^2n^2$, and $\partial\hat{H}/\partial\lambda = -1/r$; equating the two gives $\langle 1/r\rangle = m\lambda/\hbar^2n^2 = 1/n^2a_0$. **5.** The pair $\langle\partial_\lambda\psi|\hat{H}|\psi\rangle + \langle\psi|\hat{H}|\partial_\lambda\psi\rangle$ collapses to $E\,d\langle\psi|\psi\rangle/d\lambda$, and normalization makes that vanish: only $\partial_\lambda\hat{H}$ survives, which is why energy slopes come out exact without eigenvector derivatives. **6.** An exact normalized eigenstate of $\hat{H}(\lambda)$; in a degenerate multiplet a bare basis member is not stationary under $\lambda$, so the perturbation must be diagonalized within the multiplet first, else the per-member slopes are wrong (the theorem's error in that setting). **7.** Set $\hat{H}(\lambda) = \hat{H}_0 + \lambda\hat{H}'$: the theorem gives $dE/d\lambda|_0 = \langle\hat{H}'\rangle$, which is §8.1's $E^{(1)}$; the perturbative series is a Taylor expansion of $E(\lambda)$ about $\lambda = 0$. **8.** Dimensional analysis gives $E \propto \hbar^{2n/(n+2)}$, so $\hbar\,dE/d\hbar = \frac{2n}{n+2}E$; the theorem gives $\hbar\,dE/d\hbar = 2\langle T\rangle$; equating and splitting $E = \langle T\rangle + \langle V\rangle$ yields $2\langle T\rangle = n\langle V\rangle$.
+
+The trap is differentiating the eigenfunctions: the naive expansion of $E(\lambda)$ seems to demand $|\partial_\lambda\psi\rangle$, and the naive route drowns exactly where the normalization cancellation swims.
+
+</div>
+</details>
+
+:::
 
 ### 5.4 The Finite Square Well
 

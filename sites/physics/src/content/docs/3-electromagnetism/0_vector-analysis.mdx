@@ -284,6 +284,167 @@ solutions. The toolkit of Section 0.1, the identities of Section 0.2, the delta 
 Section 0.3, and the charter of Section 0.4 are thereby the load-bearing framework under every
 chapter that follows.
 
+### 0.6 Curvilinear Coordinates: Scale Factors and the Operator Forms
+
+Every formula in Section 0.1 was written in Cartesian form, yet the working chapters live in
+spherical and cylindrical coordinates, where those recipes visibly change shape: the spherical
+divergence picks up a $1/r^2$ prefactor, the Laplacian grows $\sin\theta$ factors, and volume
+elements acquire Jacobians. The machinery that generates every coordinate form from one
+template is the set of **scale factors** of a curvilinear system.
+
+Let $(q_1, q_2, q_3)$ be orthogonal coordinates with unit vectors
+$\hat{\mathbf{e}}_1, \hat{\mathbf{e}}_2, \hat{\mathbf{e}}_3$. A small displacement resolves
+into coordinate steps, each stretched by the local cost of moving along that coordinate:
+
+$$
+d\mathbf{l} = h_1\,dq_1\,\hat{\mathbf{e}}_1 + h_2\,dq_2\,\hat{\mathbf{e}}_2 + h_3\,dq_3\,\hat{\mathbf{e}}_3, \qquad h_i = \left|\frac{\partial \mathbf{r}}{\partial q_i}\right|
+$$
+
+Each scale factor converts an increment of one coordinate into a physical length. Cartesian
+coordinates carry $h = (1, 1, 1)$: metres per metre. Cylindrical $(s, \phi, z)$ gives
+$h = (1, s, 1)$, since one radian of azimuth spans an arc of length $s$ at radius $s$.
+Spherical $(r, \theta, \phi)$ gives $h = (1, r, r\sin\theta)$: advancing through $d\theta$
+sweeps an arc $r\,d\theta$, and the azimuthal circle at polar angle $\theta$ shrinks to
+radius $r\sin\theta$. Both angular factors vanish on the symmetry axis, which is why $\phi$
+is undefined there.
+
+**The gradient.** A slope of $\partial f/\partial q_1$ per unit coordinate is a slope of
+$(1/h_1)\,\partial f/\partial q_1$ per unit distance, so
+
+$$
+\nabla f = \frac{\hat{\mathbf{e}}_1}{h_1}\frac{\partial f}{\partial q_1} + \frac{\hat{\mathbf{e}}_2}{h_2}\frac{\partial f}{\partial q_2} + \frac{\hat{\mathbf{e}}_3}{h_3}\frac{\partial f}{\partial q_3}
+$$
+
+Cartesian coordinates collapse this to the Section 0.1 recipe. In spherical coordinates it
+puts $1/r$ on the $\theta$ component and $1/(r\sin\theta)$ on the $\phi$ component: one
+radian of $\theta$ covers a distance $r$, and one radian of $\phi$ only $r\sin\theta$.
+
+**The divergence.** Apply the divergence theorem of Section 0.5 to a coordinate box whose
+faces have areas $h_2h_3\,dq_2\,dq_3$ and cyclically. Shrinking the box, two effects
+survive: the field changes across it, and the face areas themselves differ from one side to
+the other. Both enter the general form
+
+$$
+\nabla \cdot \mathbf{F} = \frac{1}{h_1 h_2 h_3}\left[\frac{\partial}{\partial q_1}(h_2 h_3 F_1) + \frac{\partial}{\partial q_2}(h_3 h_1 F_2) + \frac{\partial}{\partial q_3}(h_1 h_2 F_3)\right]
+$$
+
+and Stokes' theorem run around the three coordinate loops yields the companion curl, with
+the same $h_1h_2h_3$ normalizer divided into cyclic products of the $h$'s and derivatives
+of the components. Setting $h = (1, 1, 1)$ recovers the Cartesian recipes; nothing was
+special about them except the trivial scale factors.
+
+**The Laplacian.** Chaining divergence after gradient produces
+
+$$
+\nabla^2 f = \frac{1}{h_1 h_2 h_3}\left[\frac{\partial}{\partial q_1}\!\left(\frac{h_2 h_3}{h_1}\frac{\partial f}{\partial q_1}\right) + \frac{\partial}{\partial q_2}\!\left(\frac{h_3 h_1}{h_2}\frac{\partial f}{\partial q_2}\right) + \frac{\partial}{\partial q_3}\!\left(\frac{h_1 h_2}{h_3}\frac{\partial f}{\partial q_3}\right)\right]
+$$
+
+**The spherical Laplacian assembled.** Substituting $h = (1, r, r\sin\theta)$: the product
+$h_1h_2h_3$ comes out $r^2\sin\theta$, and the three bracket prefactors are $r^2\sin\theta$,
+$\sin\theta$, and $1/\sin\theta$. Dividing through and pulling each constant outside its
+derivative:
+
+$$
+\nabla^2 f = \frac{1}{r^2}\frac{\partial}{\partial r}\!\left(r^2\frac{\partial f}{\partial r}\right) + \frac{1}{r^2\sin\theta}\frac{\partial}{\partial \theta}\!\left(\sin\theta\,\frac{\partial f}{\partial \theta}\right) + \frac{1}{r^2\sin^2\theta}\frac{\partial^2 f}{\partial \phi^2}
+$$
+
+This is the operator that Section 2.11's separation of variables stated without proof, and
+whose radial part carried Section 0.3's delta computation. It was never a new law: it is the
+one Laplacian, unpacked through scale factors.
+
+**The volume element.** The coordinate box has volume
+
+$$
+d\tau = h_1 h_2 h_3\,dq_1\,dq_2\,dq_3
+$$
+
+which reads $dx\,dy\,dz$, then $s\,ds\,d\phi\,dz$, then
+$r^2\sin\theta\,dr\,d\theta\,d\phi$ in the three systems. That $\sin\theta$ is what
+separates a true solid angle from a naive product of angles, and it is why the flux
+integrals of Section 0.3 returned exactly $4\pi$. Every Gauss-law or separation computation
+elsewhere in this track that integrates over a sphere or cylinder pays this toll, usually
+without remarking on it.
+
+:::note[Quick check]
+
+1. (E) Verify the three spherical scale factors by differentiating the position vector with
+   respect to $r$, $\theta$, and $\phi$, and report the locus where $h_\phi$ collapses to
+   zero.
+2. (E) Compute the volume of a sphere of radius $R$ by integrating the spherical volume
+   element, and cross-check the result against the cube law.
+3. (M) Build the cylindrical divergence form from the general template, run it on the
+   line-charge field $\mathbf{E} = \frac{\lambda}{2\pi\varepsilon_0 s}\hat{\mathbf{s}}$ at
+   $s \gt 0$, and state what the result asserts about where that field's source lives.
+4. (M) For a purely radial field $\mathbf{F} = f(r)\,\hat{\mathbf{r}}$, reduce the general
+   divergence to $(1/r^2)\frac{d}{dr}(r^2 f)$ and derive the radius-dependence any
+   source-free radial field must have.
+5. (H) Assemble the spherical Laplacian term by term from the general formula, reporting
+   each bracket's prefactor before simplifying, and confirm the azimuthal piece reduces to
+   a plain second derivative divided by $r^2\sin^2\theta$.
+6. (M) With your radial operator from slot 4, solve $\nabla^2 V = 0$ for a potential that
+   depends only on $r$ in charge-free space, and connect the two integration constants to
+   Section 0.3's kernel.
+7. (H) The velocity field of a rigidly rotating fluid is $\mathbf{v} = s\,\hat{\boldsymbol{\phi}}$
+   about the $z$-axis. Compute its curl via the general cylindrical formula and interpret
+   the circulation density physically.
+8. (H) At radius $r = 2\,\text{m}$ a potential varies by $3\,\text{V}$ per radian of
+   $\theta$. Decide what the blind Cartesian recipe reports for the $\theta$-slope, what the
+   correct gradient magnitude is, and where the discrepancy comes from.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+
+Slot 5: write out $h_2h_3/h_1$, $h_3h_1/h_2$, and $h_1h_2/h_3$ explicitly before
+differentiating, and notice which of them are constants with respect to the coordinate being
+differentiated.
+
+Slot 8: ask how many metres the point actually travels per unit change of $\theta$ at that
+radius, and let the physical displacement, not the coordinate label, arbitrate the slope.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** The position vector is $r\,\hat{\mathbf{r}}$; differentiating gives
+$\partial\mathbf{r}/\partial r = \hat{\mathbf{r}}$, $\partial\mathbf{r}/\partial\theta =
+r\,\hat{\boldsymbol{\theta}}$, and $\partial\mathbf{r}/\partial\phi = r\sin\theta\,
+\hat{\boldsymbol{\phi}}$, so the triple is $(1, r, r\sin\theta)$ and $h_\phi$ dies on the
+polar axis, where the azimuthal circle shrinks to a point. **2.** Integrating
+$r^2\sin\theta$ over $r$ from $0$ to $R$, over $\theta$ from $0$ to $\pi$, and over $\phi$
+from $0$ to $2\pi$: the radial factor yields $R^3/3$, the $\theta$ integral gives $2$, and
+the azimuth gives $2\pi$, so the total is $4\pi R^3/3$, matching the cube law. **3.** With
+$h = (1, s, 1)$ the general form collapses to $\nabla \cdot \mathbf{F} =
+\frac{1}{s}\frac{\partial (sF_s)}{\partial s}$; substituting the field, $sF_s$ is
+independent of $s$, so the derivative vanishes: field lines pass through unbroken, and the
+entire source concentrates on the axis at $s = 0$. **4.** Only the first bracket survives,
+giving $\frac{1}{r^2}\frac{d}{dr}(r^2 f)$. Vanishing requires $r^2 f$ to be constant, so
+$f \propto 1/r^2$: inverse-square is the unique sourceless radial profile, which is exactly
+why point-charge fields take that shape. **5.** The three prefactors evaluate to
+$r^2\sin\theta$, $\sin\theta$, and $1/\sin\theta$; dividing by $r^2\sin\theta$ and hoisting
+constants out of each derivative reproduces the three-term operator, and the $\phi$ bracket
+carries no $\phi$-dependence, so it degenerates to $\partial^2 f/\partial\phi^2$ over
+$r^2\sin^2\theta$. **6.** One integration gives $r^2 V' = C$; a second gives
+$V = A + B/r$, a constant plus the inverse-radius term. The $B/r$ piece is Section 0.3's
+$1/r$ kernel, whose Laplacian hides the delta spike, and $A$ is the arbitrary zero of
+potential. **7.** Only the $z$ component of the curl survives:
+$(\nabla \times \mathbf{v})_z = \frac{1}{s}\frac{\partial (s v_\phi)}{\partial s} =
+\frac{1}{s}\frac{\partial (s^2)}{\partial s} = \frac{2s}{s} = 2$. The circulation density is uniform, twice
+the angular velocity: rigid rotation is a constant-curl motion, and a paddle wheel anywhere
+in the flow spins at the same rate. **8.** The Cartesian recipe divides the coordinate
+change by its step naively and reports $3\,\text{V/m}$; the honest magnitude is
+$3/r = 1.5\,\text{V/m}$, since one radian at radius $2\,\text{m}$ spans two metres of arc.
+The factor of two is the missing $h_\theta = r$.
+
+The block-specific trap is treating the coordinate formulas as interchangeable: the
+Cartesian recipes are merely the $h = (1,1,1)$ special case, and importing them into
+spherical or cylindrical coordinates silently discards the geometric factors that carry the
+curvature.
+
+</details>
+
+:::
+
 :::note[Quick check]
 
 1. (E) Evaluate the sifting integral $I = \int \left(\mathbf{r} \cdot \mathbf{r} + 3\right)

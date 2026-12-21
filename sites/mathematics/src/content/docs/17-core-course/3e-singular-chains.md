@@ -93,6 +93,7 @@ Slot 8: ask what would happen if every face entered with a plus sign -- the alte
 
 </div>
 </details>
+:::
 
 ### 1.4 The Square and the Cube as Chains
 
@@ -236,7 +237,6 @@ regular value $y$.
 
 Every non-constant polynomial $p(z)$ has a root. Suppose not: then $p: \mathbb{C} \to \mathbb{C}$ maps into $\mathbb{C} \setminus \{0\} \cong S^1 \times \mathbb{R}_{>0}$. Since $|p(z)| \to \infty$, $p$ extends to a map $\widehat{p}: S^2 \to S^2$ of degree $\deg(p) = n > 0$. But $p$ misses $0$, so $\widehat{p}$ factors through $\mathbb{C} \setminus \{0\}$, which has $H_2 = 0$ -- contradiction.
 
-:::
 
 :::note[Quick check]
 

@@ -232,6 +232,142 @@ $$
 $$
 :::
 
+### 6.6 Jefimenko's Equations
+
+Section 6.4 wrote the causal solution for the potentials, but the fields still hide behind
+two derivatives of an integral. Jefimenko carried the differentiation through and collected
+the result into two explicit integrals over the sources: the only formulas in
+electromagnetism that hand you $\mathbf{E}$ and $\mathbf{B}$ at a given place and moment
+directly from where the charge and current *were*. Throughout, brackets denote evaluation
+at the retarded time $t_r = t - R/c$, with $R = \lvert\mathbf{r} - \mathbf{r}'\rvert$ and
+$\hat{\mathbf{R}}$ pointing from the source element to the field point:
+
+$$
+\mathbf{E}(\mathbf{r}, t) = \frac{1}{4\pi\varepsilon_0}\int\left[\frac{[\rho]}{R^2}\,\hat{\mathbf{R}} + \frac{[\dot{\rho}]}{Rc}\,\hat{\mathbf{R}} - \frac{[\dot{\mathbf{J}}]}{Rc^2}\right]d\tau'
+$$
+
+$$
+\mathbf{B}(\mathbf{r}, t) = \frac{\mu_0}{4\pi}\int\left[\frac{[\mathbf{J}]}{R^2} + \frac{[\dot{\mathbf{J}}]}{Rc}\right]\times\hat{\mathbf{R}}\,d\tau'
+$$
+
+**Three distance terms in $\mathbf{E}$, two in $\mathbf{B}$.** The
+$[\rho]\hat{\mathbf{R}}/R^2$ term is Coulomb-shaped: it dominates close to the source and
+would pass for electrostatics if the brackets did not quietly retard it. The
+$[\dot{\rho}]\hat{\mathbf{R}}/Rc$ term is the intermediate one, alive only when charge
+density changes, and carrying the same weight as the Coulomb term at distances comparable
+to $c$ times the source's timescale. The $[\dot{\mathbf{J}}]/Rc^2$ term falls as $1/R$,
+the slowest rate energy conservation permits, and is the radiation term. In
+$\mathbf{B}$ the $[\mathbf{J}]/R^2$ piece is Biot-Savart-shaped and
+$[\dot{\mathbf{J}}]/Rc$ is its radiation partner; there is no charge-density term at all,
+an absence that echoes $\nabla \cdot \mathbf{B} = 0$ and the nonexistence of magnetic
+charge.
+
+**The zones.** Fix a source varying at angular frequency $\omega$ and compare the
+observation radius $R$ to the wavelength $\lambda = 2\pi c/\omega$. For
+$R \ll \lambda$ (near zone) the static-shaped terms dominate and the fields track the
+sources with a small lag; for $R \gg \lambda$ (far zone) only the $1/R$ radiation terms
+survive, and they organize themselves transversely, with $\mathbf{E}$ and $\mathbf{B}$
+perpendicular to each other and to $\hat{\mathbf{R}}$, tied by
+$\mathbf{B} = \hat{\mathbf{R}} \times \mathbf{E}/c$. The crossover sits near
+$\lambda/2\pi$, where all three terms weigh in together. Section 6.5's velocity and
+acceleration split is what this general statement becomes for a single point charge.
+
+**The static limit and the punchline.** Set the two time derivatives to zero: both
+equations collapse exactly to Coulomb's and Biot-Savart's laws, retardation invisible, as
+statics demands. The deeper reading is about causal direction. Maxwell's four equations
+bind fields and sources at a single spacetime point: they constrain what is consistent but
+do not by themselves order cause and effect, and the wave equation's two Green-function
+roots of Section 6.3 show that both retarded and advanced solutions satisfy them. Jefimenko
+fixes the arrows: the fields at $(\mathbf{r}, t)$ are explicit functionals of the *past*
+of $\rho$ and $\mathbf{J}$ alone, evaluated on the light cone. Jefimenko's equations are
+thus the causal completion of Maxwell's synthesis: the synthesis supplies the constraints,
+Jefimenko supplies the explicit retarded solution, and the radiation chapter harvests the
+far zone.
+
+:::note[Quick check]
+
+1. (M) Set the two source time-derivatives to zero and show that both equations collapse
+   to named static laws; confirm the retardation brackets drop out of the result.
+2. (M) A $100\,\text{kHz}$ transmitter ($\lambda = 3\,\text{km}$) is observed at $30\,\text{m}$
+   and again at $30\,\text{km}$. Decide the dominant term of $\mathbf{E}$ in each
+   observation and what a detector records there.
+3. (M) Dimension audit: verify that $[\dot{\rho}]/Rc$ carries the same units as
+   $[\rho]/R^2$, so the two terms enter the $\mathbf{E}$ integral on equal footing.
+4. (H) Differentiate under the integral sign: starting from
+   $\partial V/\partial t$ with the Section 6.4 potential, show the time derivative lands
+   wholly on the bracket and produces the $[\dot{\rho}]\,\hat{\mathbf{R}}/Rc$ term, and
+   name where the other two $\mathbf{E}$ pieces come from.
+5. (H) From the two $1/R$ survivors alone, show that the far-zone fields satisfy
+   $\mathbf{B} = \hat{\mathbf{R}} \times \mathbf{E}/c$, and state what happens to the
+   longitudinal part of the radiation integrand.
+6. (M) $\mathbf{B}$'s formula carries current and its derivative but no charge term at
+   all. Decide which structural property of magnetism this encodes and which of Maxwell's
+   equations echoes it.
+7. (M) A spherically symmetric charge distribution pulsates radially at radio frequency
+   with fixed total charge $Q$. Predict the exterior fields Jefimenko returns and decide
+   whether any radiation escapes.
+8. (H) Assemble the causality argument: Maxwell's equations relate fields and sources at
+   one spacetime point, yet both Green-function roots satisfy them. State precisely what
+   extra structure Jefimenko contributes that the constraints alone do not.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 8)</summary>
+
+Slot 4: the retarded time is built into the bracket, and the observation point's
+coordinates are constants with respect to the time derivative; then sort the remaining two
+pieces by which potential each rides on.
+
+Slot 8: a constraint that two opposite-running solutions both satisfy cannot decide the
+direction of time by itself; ask what Jefimenko's integral keeps and what it discards.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** With $\dot{\rho} = \dot{\mathbf{J}} = \mathbf{0}$ the surviving terms are
+$\frac{1}{4\pi\varepsilon_0}\int[\rho]\hat{\mathbf{R}}/R^2\, d\tau'$ and the matching
+$[\mathbf{J}]/R^2$ integral in $\mathbf{B}$; for static sources the brackets are
+time-independent, so they revert to $\rho(\mathbf{r}')$ and $\mathbf{J}(\mathbf{r}')$,
+which is Coulomb's law and the Biot-Savart law verbatim. **2.** Thirty metres is a
+hundredth of the wavelength: the Coulomb-shaped $1/R^2$ term dominates and the detector
+reads a nearly instantaneous quasi-static field. Thirty kilometres is ten wavelengths: the
+$1/R$ radiation term carries essentially everything, arriving as free radiation with the
+fields transverse. **3.** Differentiating units: $\rho$ is $\text{C/m}^3$, so
+$\dot{\rho}$ is $\text{C/m}^3\text{s}$; dividing by $c$ multiplies by $\text{s/m}$,
+returning $\text{C/m}^3$, and one more division by $R$ lands both terms in
+$\text{C/m}^4$. The integral then produces $\text{C}/(\varepsilon_0\text{m}^2)$ in each
+term, the unit of electric field. **4.** The derivative commutes with the integral and can
+only act on the bracket, giving $\int[\dot{\rho}]\, d\tau'/4\pi\varepsilon_0 R$; in
+$\mathbf{E} = -\nabla V - \partial\mathbf{A}/\partial t$ its spatial partners are the
+gradient of $1/R$, which manufactures the $[\rho]\hat{\mathbf{R}}/R^2$ piece, while the
+time derivative of $\mathbf{A}$ supplies the $[\dot{\mathbf{J}}]/c^2 R$ radiation piece.
+**5.** Keep only the transverse part of the two $1/R$ terms (their $\hat{\mathbf{R}}$
+components cancel pairwise by charge conservation); crossing $\hat{\mathbf{R}}$ into that
+transverse remainder rebuilds the $\mathbf{B}$ integrand times $1/c$, since
+$[\dot{\mathbf{J}}]/c$ appears in both, so $\mathbf{B} = \hat{\mathbf{R}} \times
+\mathbf{E}/c$ integrand by integrand. **6.** It encodes the absence of magnetic charge:
+magnetic fields spring only from moving charge, never from magnetic monopoles, and the
+echo is Gauss's law for magnetism, $\nabla \cdot \mathbf{B} = 0$, the one Maxwell equation
+with a zero on the source side. **7.** The exterior electric field is exactly
+$Q/4\pi\varepsilon_0 R^2$ at every instant, the superposition of the shell's static
+contribution with the retardation cancelling out for spherical symmetry, and the current
+is purely radial, so every $[\mathbf{J}] \times \hat{\mathbf{R}}$ factor vanishes and
+$\mathbf{B}$ dies identically: no transverse wave exists, and a perfectly symmetric
+pulse radiates nothing. **8.** Jefimenko selects the retarded branch of the wave
+equation's solution space and writes the fields as explicit functionals of the sources'
+past history on the light cone; Maxwell's equations constrain what is consistent but admit
+advanced solutions too, so the one-way arrow from earlier sources to later fields is the
+added structure, not a consequence of the four laws alone.
+
+The block-specific trap is reading the Coulomb-shaped term as instantaneous propagation:
+every bracket is evaluated at the retarded time, and the familiar static form describes
+that term's shape, never its causal schedule.
+
+</details>
+
+:::
+
 ## Intuition
 
 Gauge symmetry is the idea that potentials are not unique but the fields they produce are. Like choosing different coordinate systems to describe the same physical situation, gauge transformations change the mathematical description without changing the physics. The Coulomb gauge makes the vector potential divergence-free, useful for static magnetic fields. The Lorenz gauge simplifies the wave equations, making radiation problems tractable. The Liénard-Wiechert potentials show that fields from a moving charge are retarded, meaning we see the charge where it was when the light left it, not where it is now.

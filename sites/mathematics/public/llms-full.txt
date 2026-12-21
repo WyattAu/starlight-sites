@@ -25187,6 +25187,125 @@ Slot 8: ask what would happen if every face entered with a plus sign -- the alte
 </div>
 </details>
 
+### 1.4 The Square and the Cube as Chains
+
+Stokes is proved simplex by simplex, so squares and cubes must enter the
+theory as chains. Tile $J^2 = [0, 1]^2$ along the diagonal into two
+triangles, $T_1$ on vertices $(0, 0), (1, 0), (1, 1)$ and $T_2$ on
+vertices $(0, 0), (1, 1), (0, 1)$; the affine vertex maps from $\Delta^2$
+both have determinant $1$, so the singular simplices $\sigma_1,
+\sigma_2$ preserve orientation, and $\sigma_1 + \sigma_2$ is a 2-chain
+whose image is the square. The boundary algebra does the tiling's
+bookkeeping: the diagonal is a face of both triangles and the two induced
+traversals run opposite ways, so that pair cancels and the boundary of
+the chain is the oriented loop around the four sides. The cube $J^3$
+splits into six tetrahedra, one for each ordering $x_{\sigma(1)} \leq
+x_{\sigma(2)} \leq x_{\sigma(3)}$ of the coordinates; every interior
+triangle belongs to two of them with opposite induced orientations, so
+the cube chain's boundary is the six face squares, each itself tiled by
+two triangles. This is why Stokes holds beyond simplices: the integral
+over a region is the sum over its tiling pieces, the per-simplex
+identities add, and the shared interior faces cancel in pairs.
+
+:::note[Quick check]
+
+1. (E) Exhibit affine maps from $\Delta^2$ onto $T_1$ and $T_2$, and
+   compute both determinants to confirm the tiles preserve orientation.
+2. (M) Compute $\partial(\sigma_1 + \sigma_2)$ edge by edge, and locate
+   the pair of terms that annihilate.
+3. (M) Match the surviving edges with signs to the counterclockwise loop
+   around the square's four sides.
+4. (M) Verify the six regions $x_{\sigma(1)} \leq x_{\sigma(2)} \leq
+   x_{\sigma(3)}$ cover the cube and overlap only along shared faces.
+5. (H) Prove that an interior triangle of the cube tiling inherits
+   opposite orientations from the two tetrahedra containing it.
+6. (M) Deduce the cube chain's boundary from the cancellation: state
+   which 2-simplices survive and where they sit.
+7. (H) Assemble Stokes on the square from Stokes on the two triangles:
+   add the per-simplex identities and account for every cancelling term.
+8. (H) Tile an L-shaped region by three unit squares along the same
+   diagonal pattern, run the cancellation, and check that the surviving
+   boundary is the outer loop with the shared interior edges gone.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: read the shared triangle once inside each tetrahedron's boundary;
+the two face maps differ by a transposition of vertices, an odd
+permutation, so the induced signs are opposite.
+
+Slot 8: every edge interior to the region belongs to exactly two squares
+and is traversed once per owner in opposite directions; only edges with a
+single owner survive.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** For $T_1$ the vertex images $(0, 0), (1, 0), (1, 1)$ give the
+matrix $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ with determinant
+$1$; for $T_2$ the images $(0, 0), (1, 1), (0, 1)$ give
+$\begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix}$, also determinant $1$.
+Both tiles carry the standard orientation, so the chain sums without any
+sign repair.
+
+**2.** $\partial T_1$ carries the bottom edge and the right edge with
+coefficient plus one, and the diagonal with minus one; $\partial T_2$
+carries the top edge with plus one, the left edge with minus one, and the
+diagonal with plus one. Adding, the diagonal appears twice with
+coefficients minus one and plus one: those terms annihilate, and the four
+side edges remain.
+
+**3.** The survivors run left to right along the bottom, bottom to top on
+the right, right to left along the top, and downward on the left edge
+(the minus sign reads as a reversed traversal): together they trace the
+perimeter counterclockwise, so the chain boundary is the oriented outer
+loop.
+
+**4.** Every triple in $[0, 1]^3$ has its coordinates in some order, so
+one of the six regions contains it; interiors of regions with different
+orderings are disjoint, since strict inequalities cannot hold in two
+different orders at once, and a point satisfying two orderings exactly
+has two equal coordinates, which places it on a shared face: overlap is
+confined to measure-zero faces.
+
+**5.** Two tetrahedra meeting along a triangle have orderings differing
+by one adjacent swap, a transposition of the parameter vertices; the face
+maps therefore differ by an odd permutation, and an odd permutation
+flips the orientation sign. The shared face is consequently counted once
+with weight plus one and once with weight minus one.
+
+**6.** All interior triangles cancel in pairs, so the surviving pieces
+are the faces of the cube: six unit squares, each oriented outward, each
+entering as the two-triangle tiling of the square described above.
+
+**7.** Additivity splits the integral over the 2-chain into two triangle
+integrals; Stokes on each triangle rewrites those as boundary integrals;
+the two copies of the diagonal cancel on the chain side exactly as in
+slot 2, leaving the 1-form integrated over the perimeter alone. The
+square satisfies Stokes because its two triangles do and the interior
+bookkeeping nets to zero.
+
+**8.** Each edge shared by two squares is traversed once per owner in
+opposite directions, so those copies cancel; the surviving signed edges
+are precisely those owned by a single square, and they compose into the
+region's outer loop. The outcome is independent of the diagonal chosen
+per square, because changing a tile's diagonal only rearranges interior
+pieces.
+
+The trap is summing boundary pieces without their signs: the cancellation
+is an algebraic fact about coefficients plus and minus one on a shared
+face, not a visual impression that the inner lines disappear.
+
+</div>
+</details>
+
+:::
+
 ## 2. The Degree of a Proper Map
 
 ### 2.1 Degree for Maps $S^n \to S^n$
@@ -34306,6 +34425,142 @@ The trap is applying the chain rule at a point where only one factor is differen
 
 :::
 
+**Bounded partials, and what a region's shape can spoil.** The
+bounded-partials theorem (Rudin's 9.7) runs Section 5's machinery toward a
+bonus conclusion: if all first partials of $f$ exist and are bounded on an
+open ball, then $f$ is continuous there. The proof walks from $p$ to
+$p + h$ along the coordinate directions one leg at a time; the one-variable
+mean value theorem prices each leg at a partial derivative at an
+intermediate point, and a bound $B$ on all partials sums the legs into
+$\|f(p + h) - f(p)\| \leq nB\|h\|$-style control: continuity with a
+Lipschitz flavour. Three sharpness notes live in the hypotheses. Boundedness
+is a neighbourhood condition, not a pointwise one: Section 4's monster
+carries both partials at the origin, each equal to $0$, yet is
+discontinuous there, because its partials blow up on every neighbourhood.
+Continuity in each variable separately is a weaker certificate still, and
+the same monster refutes the upgrade. Existence of every directional
+derivative is weaker than differentiability too: for $f(x, y) =
+\frac{x^2 y}{x^4 + y^2}$ (extended by $0$), the quotient along a direction
+$(a, b)$ with $b \neq 0$ tends to $\frac{a^2}{b}$, so every directional
+derivative exists yet the assignment is not linear in the direction, while
+the parabolic path $y = x^2$ holds the value $\frac{1}{2}$ off the origin:
+two paths, disagreement, no joint limit. Last, the region's geometry: the
+leg-by-leg argument needs every leg inside the region, which convexity or
+the ball buys for free. On a non-convex region the continuity conclusion
+survives (it is local; balls inside the region suffice), but global control
+does not: the polar angle $\theta$ on the slit annulus satisfies
+$\|\nabla \theta\| \leq 1$, is continuous, and still differs by nearly
+$2\pi$ between the two sides of the slit, whose chord exits the region.
+And the zero-gradient companion (Rudin's 9.10): all partials vanishing on
+an open convex set force $f$ constant, by one segment and the chain rule.
+
+:::note[Quick check]
+
+1. (M) Prove: if all first partials of $f$ are bounded by $B$ on an open
+   ball, then $f$ is continuous there, by walking the coordinate legs and
+   pricing each with the one-variable mean value theorem.
+2. (M) Identify the step of that proof where the region's shape enters,
+   and explain why working inside a ball makes the shape condition free.
+3. (H) Section 4's monster $g = xy/(x^2 + y^2)$ has both partials equal
+   to $0$ at the origin yet is discontinuous there. Reconcile this with
+   the bounded-partials theorem by examining the partials near the origin.
+4. (E) The monster is continuous along each axis-parallel slice through
+   the origin. Decide what such slice-wise continuity certifies about the
+   two-dimensional limit.
+5. (H) For $f(x, y) = \frac{x^2 y}{x^4 + y^2}$ with $f(0, 0) := 0$,
+   compute the difference quotient along an arbitrary direction $(a, b)$,
+   and exhibit a path to the origin on which $f$ stays away from
+   $f(0, 0)$.
+6. (M) Prove: if every partial derivative of $f$ vanishes on an open
+   convex set, then $f$ is constant there.
+7. (M) Explain why the constant-value conclusion survives on any
+   connected open region, and what convexity was really buying in the
+   one-segment proof.
+8. (H) On the slit annulus the polar angle $\theta$ satisfies
+   $\|\nabla \theta\| \leq 1$ and is continuous, yet two points across
+   the slit at distance about $0.02$ carry $\theta$-values apart by
+   nearly $2\pi$. Diagnose which step of the segment argument dies, and
+   what this says about global estimates on non-convex regions.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: compute the partial of $g$ with respect to $x$ for $(x, y)$ off
+the origin and evaluate it on the line $x = 0$; the output $1/y$ tells
+you what the boundedness hypothesis forbids.
+
+Slot 8: the chord between the two points crosses the slit, so it is not
+available as a route; the mean value theorem prices legs only where the
+legs live.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Walk from $p$ to $p + h$ along one coordinate direction at a time;
+each leg is a one-variable function on an interval inside the ball, so
+the mean value theorem converts its change into a partial at some
+intermediate point, bounded by $B$; summing over the $n$ legs gives
+$|f(p + h) - f(p)| \leq nB\|h\|_{\infty} \leq nB\|h\|$, which dies as
+$h \to 0$: continuity, with the sharper shape of a Lipschitz estimate.
+The tempting shortcut applies the mean value theorem to the whole chord
+at once; only the leg-by-leg version is licensed by partial derivatives
+alone.
+
+**2.** Every leg of the walk must stay inside the region where the
+partials exist and are bounded; a ball contains each coordinate segment
+from $p$ to $p + h$ automatically, so inside a ball the shape condition
+costs nothing.
+
+**3.** Off the axes the partial in $x$ reads $\frac{y(y^2 - x^2)}{(x^2 +
+y^2)^2}$, which on the line $x = 0$ equals $\frac{1}{y}$ and blows up as
+$y \to 0$: the partials are unbounded on every neighbourhood of the
+origin, so the theorem's hypothesis is never in force there. The result
+shows the uniform bound was doing real work, not decoration.
+
+**4.** Nothing about the joint limit: axis-parallel slices sample only
+the coordinate directions, while the two-dimensional limit sees every
+path; the monster's diagonal value disagrees with its axis value, so the
+joint limit fails despite clean slices.
+
+**5.** The quotient along $(a, b)$ is $\frac{a^2 b}{t^2 a^4 + b^2}$,
+which tends to $\frac{a^2}{b}$ for $b \neq 0$ (and is identically $0$
+when $b = 0$), so a directional derivative exists in every direction,
+but the values are not linear in $(a, b)$. Along the parabola $y = x^2$
+the function equals $\frac{1}{2}$ for all $x \neq 0$, so $f$ is
+discontinuous at the origin: existence of all directional derivatives
+certifies nothing about continuity, let alone differentiability.
+
+**6.** Join $x$ to $y$ by the segment, which convexity keeps inside the
+set; the restriction $g(t) = f(x + t(y - x))$ has derivative
+$Df \cdot (y - x) = 0$ along it, so the one-variable result makes $g$
+constant and $f(x) = f(y)$.
+
+**7.** A connected open region admits polygonal routes between any two
+of its points; the argument re-runs on each straight piece, so the
+conclusion holds with finitely many segments. Convexity bought a single
+segment, a bookkeeping convenience rather than a necessary hypothesis.
+
+**8.** The straight chord is the only route the segment argument can
+price, and it exits through the slit, so no global constant multiplies
+distance into $\theta$-difference: bounded partials give continuity (a
+local property) but never a global Lipschitz bound on a region whose
+geometry forces long detours.
+
+The trap is reading the boundedness hypothesis as pointwise: both
+partials of the monster equal $0$ at the origin, yet the function is
+discontinuous there, because a uniform bound must hold on a whole
+neighbourhood and the monster's partials blow up on every one.
+
+</div>
+</details>
+
+:::
+
 ## 6. The Inverse Function Theorem
 
 **The question, made concrete.** The polar-to-cartesian map and the
@@ -36888,6 +37143,140 @@ integrals against the exponential basis, and the series converges to
 the function only in the mode the theorem provides.
 
 </div>
+
+:::
+
+**Orthogonality is the structure; Parseval is Pythagoras.** Section 7's
+identity is a geometry fact about $L^2$ before it is a Fourier fact:
+with $\langle f, g\rangle := \frac{1}{2\pi} \int f \overline{g}$, the
+$L^2$ space of the circle is an inner-product space (Stage M upgrades it
+to a Hilbert space; the algebra runs now), and the exponentials
+$e^{int}$ are orthonormal for this pairing. Three consequences carry the
+applications. Projection: for orthonormal $\phi_1, \ldots, \phi_N$
+spanning a subspace $S$, the closest point of $S$ to $f$ is $P_S f =
+\sum_{k \leq N} \langle f, \phi_k\rangle \phi_k$, the residual $f - P_S
+f$ pairs with every basis vector to zero, and Pythagoras splits
+$\|f\|^2 = \|P_S f\|^2 + \|f - P_S f\|^2$; read as a bound on the
+shadow, this is Bessel's inequality $\sum_{k \leq N} |\langle f,
+\phi_k\rangle|^2 \leq \|f\|^2$. Mean-square convergence: cross terms
+vanish between orthogonal pieces, so the norm of any block of the series
+squares to the sum of squared coefficients, and a sequence in $\ell^2$
+makes the orthogonal series Cauchy in $L^2$; the expansion attains $f$
+exactly when Bessel tightens to equality, which for the exponentials is
+Parseval, with the density of trigonometric polynomials as the fact that
+removes the gap for every $f$. The bounds in action: any orthonormal
+sequence carries $f$'s pairings into $\ell^2$, so the coefficients
+$\langle f, \sin(n_k x)\rangle$ (the waves are mutually orthogonal for
+distinct integers) form a square-summable sequence and die, however fast
+the integer sequence $n_k$ climbs: the pairing view, not a
+frequency-specific miracle, is what Rudin's 11.16-11.17 exercises ride
+on.
+
+:::note[Quick check]
+
+1. (E) Verify the exponentials $e^{int}$, $n \in \mathbb{Z}$, are
+   orthogonal for $\langle f, g\rangle = \frac{1}{2\pi} \int f
+   \overline{g}$ on the circle, and compute each norm.
+2. (M) Derive Bessel's inequality: project $f$ onto the span of
+   $\phi_1, \ldots, \phi_N$, pair the residual against each basis
+   vector, and apply Pythagoras to the splitting $f = P_S f + (f - P_S
+   f)$.
+3. (M) Prove that the coefficient combination $\sum_{k \leq N} \langle
+   f, \phi_k\rangle \phi_k$ minimises the mean-square distance from $f$
+   to the span, by expanding the error for an arbitrary coefficient
+   choice.
+4. (M) Show that any coefficient sequence in $\ell^2$ drives an
+   orthogonal series to converge in $L^2$, identifying which theorem's
+   completeness closes the argument.
+5. (M) For $f \in L^2$ on the circle and distinct positive integers
+   $n_k$, conclude that the pairings $\langle f, \sin(n_k x)\rangle$
+   form a square-summable sequence, and state their limit.
+6. (M) Connect Parseval's identity to the equality case of Bessel, and
+   name the property of the trigonometric system that upgrades the
+   inequality to equality for every $f \in L^2$.
+7. (H) Conditional expectation is the $L^2$ projection onto the
+   $\mathcal{G}$-measurable functions. Verify the characterising
+   orthogonality $\mathbb{E}[(X - Y)Z] = 0$ from the projection's
+   residual property, for bounded $\mathcal{G}$-measurable $Z$.
+8. (H) A function outside the closed span of an orthonormal sequence
+   makes Bessel strict. Exhibit the situation with all coefficients zero
+   and $\|f\| > 0$, and decide what the expansion misses in that case.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: form the error against a general combination $\sum a_k \phi_k$
+and expand the squared norm; orthogonality kills every cross term, and
+the surviving quadratic in each $a_k - \langle f, \phi_k\rangle$ is
+minimised at the pairing values.
+
+Slot 6: equality says the residual of the projection vanishes in the
+limit; density says the span of the exponentials reaches every $L^2$
+function, so no residual survives anywhere.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The pairing integrates to $\frac{1}{2\pi} \int e^{i(n - m)t}\,
+dt = \delta_{nm}$: zero unless the frequencies agree, and one when they
+do, so $\|e^{int}\|^2 = 1$ and the family is orthonormal. Distinct
+integers do the work; the $\sin$ and $\cos$ pieces are mutually
+orthogonal for the same reason after rescaling by $\sqrt{\pi}$.
+
+**2.** The residual $r = f - P_S f$ satisfies $\langle r, \phi_j\rangle
+= \langle f, \phi_j\rangle - \langle f, \phi_j\rangle = 0$ for every $j$,
+so $f$ splits into orthogonal pieces and Pythagoras gives $\|f\|^2 =
+\|P_S f\|^2 + \|r\|^2 \geq \sum_{k \leq N} |\langle f, \phi_k\rangle|^2$,
+which is Bessel; letting $N$ grow, the coefficient sums stay bounded by
+$\|f\|^2$.
+
+**3.** For coefficients $a_k$ the squared error expands as $\|f\|^2 -
+2\operatorname{Re} \sum_k \overline{a_k} \langle f, \phi_k\rangle +
+\sum_k |a_k|^2$; completing the square in each $a_k$ shifts the minimum
+to $a_k = \langle f, \phi_k\rangle$, where the value drops to $\|f\|^2 -
+\sum_k |\langle f, \phi_k\rangle|^2$: the pairing coefficients are the
+best approximation, and nothing else in the span beats them.
+
+**4.** Pythagoras on tails: the squared norm of any finite block
+$\sum_{k > m}^{n} c_k \phi_k$ equals $\sum_{k > m}^{n} |c_k|^2$, the
+tail of a convergent series, so the partial sums are Cauchy in $L^2$;
+Section 4's Riesz-Fischer completeness hands over the $L^2$ limit.
+
+**5.** The normalised waves $\sin(n_k x)/\sqrt{\pi}$ are orthonormal for
+distinct $n_k$, so Bessel places their pairings with $f$ inside
+$\ell^2$; a square-summable sequence tends to zero, hence $\langle f,
+\sin(n_k x)\rangle \to 0$ however fast $n_k$ climbs: high-frequency
+pairings die in mean square.
+
+**6.** Parseval is the case where the residual vanishes after $N$ goes
+to infinity: every $f \in L^2$ is reached because the trigonometric
+polynomials are dense in $L^2$ on the circle, closing the span. Density
+is the one fact separating the inequality from the identity, and the
+convergence theorem stated earlier in this section spends it.
+
+**7.** The projection residual $X - Y$ pairs to zero against everything
+in the subspace, and any bounded $\mathcal{G}$-measurable $Z$ belongs
+there, so $\mathbb{E}[(X - Y)Z] = 0$; that is exactly the partial-average
+characterisation of $Y$ as the best mean-square guess given the
+information $\mathcal{G}$.
+
+**8.** Take any nonzero $f$ orthogonal to the whole closed span: every
+coefficient vanishes, so the series converges to zero while $\|f\| > 0$,
+and Bessel holds with a strict gap. The expansion sees only the
+projection onto the span; what it misses is the orthogonal complement,
+and density is what would have emptied it.
+
+The trap is reading Bessel's bound term by term: the content is
+square-summability of the whole coefficient sequence, and the $\ell^2$
+membership is exactly what drives mean-square convergence of the tails.
+
+</div>
+</details>
 
 :::
 

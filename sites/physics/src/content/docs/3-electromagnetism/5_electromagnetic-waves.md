@@ -365,7 +365,108 @@ $\blacksquare$
 Electromagnetic waves are self-sustaining ripples in the electric and magnetic fields that regenerate each other as they propagate. A changing electric field creates a magnetic field, which in turn creates an electric field, and this feedback loop allows the wave to travel through empty space. The energy carried by the wave is split equally between the electric and magnetic components, stored in the field configuration itself. Radiation from an accelerating charge becomes more intense at higher frequencies because the charge's acceleration changes direction faster, producing stronger field ripples. The inverse-square law for intensity reflects how the wave's energy spreads over an expanding sphere.
 :::
 
-### 5.9 Common Mistakes
+### 5.9 Reflection and Transmission at Normal Incidence
+
+A plane wave crossing the flat boundary between two lossless dielectrics, index $n_1$ on
+the incident side and $n_2$ beyond, splits into reflected and transmitted waves. At normal
+incidence the two boundary conditions inherited from Maxwell's equations, continuity of
+tangential $\mathbf{E}$ and of tangential $\mathbf{B}$, suffice to pin all three
+amplitudes, because each medium ties its own fields together through the transverse
+relation $B = nE/c$. Writing $r$ and $t$ for the reflected and transmitted amplitude
+fractions of the incident electric amplitude:
+
+$$
+r = \frac{n_1 - n_2}{n_1 + n_2}, \qquad t = \frac{2n_1}{n_1 + n_2}
+$$
+
+The intensity fractions follow by dividing each wave's Poynting flux by the incident one,
+and they close the energy budget exactly:
+
+$$
+R = r^2, \qquad T = \frac{n_2}{n_1}\,t^2 = \frac{4n_1 n_2}{(n_1 + n_2)^2}, \qquad R + T = 1
+$$
+
+A negative $r$ is the phase story: reflection off the optically denser medium
+($n_2 \gt n_1$) flips the electric amplitude's sign, a $\pi$ phase jump, while reflection
+off a rarer medium carries no flip. Oblique incidence, Brewster's angle, and the
+polarization-resolved general case belong to the Fresnel treatment in the optics track;
+this normal-incidence core is what that machinery reduces to at zero angle.
+
+:::note[Quick check]
+
+1. (E) Air into crown glass ($n_2 = 1.5$): compute $r$, $t$, $R$, and $T$, and verify the
+   two intensity fractions close the energy budget.
+2. (E) The return trip, glass into air: compute $r$ and $t$, decide whether the reflected
+   wave flips phase, and reconcile the sign with the density rule.
+3. (H) Derive $r$ from scratch: write all three waves' tangential fields at the interface,
+   impose the two continuity conditions, and eliminate the transmitted amplitude.
+4. (M) An amplitude transmission exceeding unity: choose indices that produce one, compute
+   the intensity fraction $T$, and resolve the apparent energy violation.
+5. (M) Prove $R + T = 1$ from the coefficient formulas alone, and name the physical
+   principle the algebra is restating.
+6. (M) The $n_2 \to \infty$ limit: evaluate $r$, $t$, and $R$, and connect the outcome to
+   the conductor-side reflection behaviour of Section 5.6.
+7. (H) Verify from the formulas that $r$ and $t$ carry no dependence on the incident
+   field's polarization direction, and explain why tilting the interface breaks that
+   democracy.
+8. (E) Light passes through a window pane ($n = 1.5$) with two surfaces at normal
+   incidence. Estimate the delivered intensity fraction, ignoring multiple internal
+   reflections.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 7)</summary>
+
+Slot 3: continuity of tangential $\mathbf{E}$ ties the three electric amplitudes together,
+and continuity of tangential $\mathbf{B}$ brings the indices in through $B = nE/c$; two
+equations, two unknown ratios.
+
+Slot 7: rotate the incident polarization by ninety degrees about the propagation axis and
+ask what at the geometry could possibly change; then tilt the interface and watch the two
+field components face different boundary demands.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** The amplitude ratios are $r = (1 - 1.5)/(2.5) = -0.2$ and
+$t = 2/2.5 = 0.8$, so $R = 0.04$ and $T = 1.5 \times 0.64 = 0.96$, summing to one. Four
+per cent of the intensity bounces, the standard number behind every uncoated glass
+surface. **2.** Now $r = (1.5 - 1)/(2.5) = +0.2$ and $t = 3/2.5 = 1.2$: the reflection
+comes back with its sign intact, no $\pi$ jump, since the wave now bounces off the rarer
+medium. The sign of $r$ tracks which side is denser, not the direction of travel.
+**3.** At the surface $E_I + E_R = E_T$ and $n_1(E_I - E_R) = n_2 E_T$, the sign flip
+entering because the reflected wave travels backward and its $\mathbf{B}$ reverses.
+Dividing the second equation by the first gives $n_1(1 - r) = n_2(1 + r)$, so
+$r = (n_1 - n_2)/(n_1 + n_2)$ with no transmitted amplitude left in the result.
+**4.** Glass into air gives $t = 1.2 \gt 1$: amplitude ratio, not energy ratio. The
+intensity weighting is $T = (n_2/n_1)t^2 = (1/1.5)(1.44) = 0.96$, under one as demanded;
+the transmitted medium also carries its fields at different wave speed, so equal amplitudes
+do not mean equal flux. **5.** Substituting, $R + T =
+\frac{(n_1 - n_2)^2 + 4n_1 n_2}{(n_1 + n_2)^2} = \frac{(n_1 + n_2)^2}{(n_1 + n_2)^2} = 1$.
+The algebra restates conservation of energy at a source-free, lossless boundary: whatever
+flux does not return continues through. **6.** The ratios run to $r = -1$, $t = 0$,
+$R = 1$: a vanishingly dense medium returns everything and transmits nothing, with the $\pi$
+flip intact. Section 5.6's conductors sit at the same extreme, their skin-depth attenuation
+driving the effective index to this limit. **7.** Both boundary conditions involve only
+magnitudes transverse to the surface, and every transverse direction meets the same
+boundary at the same geometry, so rotating the polarization changes nothing: the formulas
+are polarization-blind. Tilted, the field splits into components in and out of the plane of
+incidence, and each faces a different mix of continuity demands, which is exactly where
+Brewster's angle and distinct $s$ and $p$ coefficients arise. **8.** Each surface
+transmits $T = 0.96$, so two surfaces deliver $0.96^2 \approx 0.92$: roughly eight per cent
+of the light lost to the pair of reflections, the faint ghost image visible in every shop
+window.
+
+The block-specific trap is billing energy by amplitude: $t$ may exceed one and $r$ may be
+negative, and only after squaring $r$ and weighting $t^2$ by the index ratio do the books
+close at $R + T = 1$.
+
+</details>
+
+:::
+
+### 5.10 Common Mistakes
 
 **Mistake 1: Assuming $\mathbf{E}$ and $\mathbf{B}$ are in the same direction**
 In an electromagnetic wave, $\mathbf{E}$ and $\mathbf{B}$ are perpendicular to each other and both are perpendicular to the direction of propagation. This is a transverse wave. Students sometimes draw $\mathbf{E}$ and $\mathbf{B}$ parallel, which violates Maxwell's equations. The relation $\mathbf{B} = \hat{\mathbf{k}} \times \mathbf{E}/c$ enforces orthogonality.

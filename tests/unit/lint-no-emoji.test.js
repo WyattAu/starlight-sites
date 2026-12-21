@@ -71,11 +71,17 @@ describe('isErrorScope', () => {
 describe('Repo-wide no-emoji enforcement', () => {
   it('lint-no-emoji exits 0 on the current tree', () => {
     // The whole tree must pass; CI and pre-commit rely on this.
-    assert.doesNotThrow(() => {
+    try {
       execFileSync('node', [path.join(ROOT, 'scripts', 'lint-no-emoji.js')], {
         cwd: ROOT,
         stdio: 'pipe',
+        encoding: 'utf8',
       })
-    }, 'lint-no-emoji must pass; remove emoji from code/docs/config')
+    } catch (e) {
+      assert.fail(
+        `lint-no-emoji failed; remove emoji from code/docs/config\n` +
+        `stdout:\n${e.stdout ?? '(empty)'}\nstderr:\n${e.stderr ?? '(empty)'}`,
+      )
+    }
   })
 })

@@ -118,8 +118,11 @@ describe('lint-asides.js stray-fence rule', () => {
     // The five shipped instances are repaired, so the gate exits 0. If a
     // stray fence ever comes back -- or a new one is authored -- this turns
     // red, which is the whole point of adding the rule.
-    const { status, stdout } = spawnLint()
-    assert.equal(status, 0, `aside gate should be clean; got:\n${stdout}`)
+    const { status, stdout, stderr } = spawnLint()
+    assert.equal(
+      status, 0,
+      `aside gate should be clean; got:\nstdout:\n${stdout}\nstderr:\n${stderr}`,
+    )
     assert.match(stdout, /well-formed/)
   })
 

@@ -631,6 +631,183 @@ underneath them is the real payload of Griffiths' chapter: specify the boundary,
 potential exists, is unique, and yields to whichever method first produces a candidate that
 passes the check.
 
+### 2.12 Dipoles in Fields and Dielectric Boundary-Value Problems
+
+Section 2.10 defined polarization and Section 2.11 built the boundary-value machinery;
+Griffiths closes his fourth chapter by making the two meet. What remains is the dipole as a
+physical object (the atom-scale unit of polarization) and the boundary-value program run
+with dielectrics on the boundary instead of conductors.
+
+**Torque and energy in a uniform field.** A dipole $\mathbf{p}$ in a uniform field
+$\mathbf{E}$ feels equal and opposite forces $q\mathbf{E}$ and $-q\mathbf{E}$ on its two
+charges: no net force, but a couple whose torque is
+
+$$
+\boldsymbol{\tau} = \mathbf{p} \times \mathbf{E}
+$$
+
+Rotating the dipole against the couple stores work, giving the orientation energy
+
+$$
+U = -\mathbf{p} \cdot \mathbf{E}
+$$
+
+so alignment is the ground state ($U = -pE$) and anti-alignment is the unstable top
+($U = +pE$). This is why the induced dipoles of Section 2.10 all point along the applied
+field.
+
+**Force in a non-uniform field.** Where the field varies across the dipole's length, the
+two charges sample different field values and the forces no longer cancel. Summing and
+taking the separation to zero,
+
+$$
+\mathbf{F} = \nabla(\mathbf{p} \cdot \mathbf{E}) = (\mathbf{p} \cdot \nabla)\mathbf{E}
+$$
+
+the two forms agreeing in electrostatics because $\nabla \times \mathbf{E} = \mathbf{0}$.
+An aligned dipole is pulled toward stronger field: a charged balloon bends a stream of
+water exactly this way, polarizing each molecule and then dragging the induced moments up
+the gradient. Fine print: for a *permanent* dipole $\mathbf{p}$ is fixed and the gradient
+form is exact as written; for an *induced* dipole ($\mathbf{p} = \alpha\mathbf{E}$) the
+moment itself is assembled against the growing field, and the honest energy is
+$-\tfrac{1}{2}\alpha E^2$, so the force carries a half,
+$\mathbf{F} = \tfrac{\alpha}{2}\nabla(E^2)$.
+
+**Boundary conditions at a dielectric interface.** Section 2.10 stated them; here is the
+boundary-value reading. With no free charge on the interface, $\mathbf{D}$'s normal
+component is continuous ($\varepsilon_1 E_{1n} = \varepsilon_2 E_{2n}$), and $\mathbf{E}$'s
+tangential component is continuous on both sides. In potential language the pair becomes:
+$V$ continuous across the interface (from integrating the tangential condition), and
+$\varepsilon_1\, \partial V_1/\partial n = \varepsilon_2\, \partial V_2/\partial n$ (the
+normal condition). A dielectric boundary therefore plays the role the Section 2.7 theorems
+assign to boundary data: candidate potentials must satisfy both matching conditions, and
+uniqueness certifies whatever passes.
+
+**The dielectric sphere in a uniform field.** The showcase problem runs the Section 2.11
+program with permittivities. A sphere of radius $R$ and permittivity $\varepsilon$ sits in
+a uniform applied field $\mathbf{E}_0\hat{\mathbf{z}}$. Outside, the potential is the
+applied ramp plus one decaying $l = 1$ term (no image charge can cancel a uniform field,
+as Section 2.11 showed, and higher multipoles would be unmatched at infinity); inside, only
+the regular $l = 1$ term survives (boundedness at the origin, and the angular structure of
+the far field allows nothing else):
+
+$$
+V_{\text{out}} = -E_0\,r\cos\theta + \frac{\varepsilon - \varepsilon_0}{\varepsilon + 2\varepsilon_0}\,\frac{E_0 R^3\cos\theta}{r^2}, \qquad V_{\text{in}} = -\frac{3\varepsilon_0}{\varepsilon + 2\varepsilon_0}\,E_0\,r\cos\theta
+$$
+
+Matching $V$ and $\varepsilon\,\partial V/\partial r$ at $r = R$ fixes both coefficients.
+The interior field is uniform:
+
+$$
+\mathbf{E}_{\text{in}} = \frac{3\varepsilon_0}{\varepsilon + 2\varepsilon_0}\,\mathbf{E}_0 = \frac{3}{\varepsilon_r + 2}\,\mathbf{E}_0
+$$
+
+reduced but not annihilated, with $\varepsilon_r \to \infty$ recovering the isolated
+conducting sphere of Section 2.11 (interior field zero, exterior
+$-E_0(r - R^3/r^2)\cos\theta$) and $\varepsilon_r \to 1$ recovering the unperturbed ramp.
+
+**The polarization charge computation.** The bound charge follows from
+$\mathbf{P}$ by the Section 2.10 recipe, $\rho_b = -\nabla \cdot \mathbf{P}$ and
+$\sigma_b = \mathbf{P} \cdot \hat{\mathbf{n}}$. Inside the sphere
+$\mathbf{P} = \varepsilon_0(\varepsilon_r - 1)\mathbf{E}_{\text{in}}$ is uniform, so the
+volume bound charge vanishes and everything lives on the surface:
+
+$$
+\sigma_b = \frac{3\varepsilon_0(\varepsilon_r - 1)}{\varepsilon_r + 2}\,E_0\cos\theta
+$$
+
+positive at the north pole, negative at the south, integrating to zero, and producing the
+interior field that opposes the applied one. One more dielectric trick closes the chapter's
+tail: a point charge $q$ a distance $d$ above the flat face of an infinite dielectric is
+solved by a dielectric image, $q' = -q\frac{\varepsilon_r - 1}{\varepsilon_r + 1}$ at the
+mirror point serving the vacuum region (while the dielectric's interior sees an effective
+$2q/(\varepsilon_r + 1)$ at the charge's location), with $\varepsilon_r \to \infty$
+collapsing to the grounded-plane image of Section 2.8.
+
+:::note[Quick check]
+
+1. (E) A dipole of moment $p$ sits at $30^\circ$ to a uniform field $E_0$. Compute the
+   torque magnitude and both orientation energies, and identify the stable one.
+2. (M) For $\mathbf{E} = E_0 e^{-z/\lambda}\,\hat{\mathbf{z}}$ and a permanent dipole
+   $\mathbf{p} = p\,\hat{\mathbf{z}}$, compute the net force and the energy landscape that
+   explains its direction.
+3. (H) Attempt the induced-dipole force with $\mathbf{p} = \alpha\mathbf{E}$: show the
+   naive $\nabla(\mathbf{p} \cdot \mathbf{E})$ overcounts by a factor of two, and locate
+   the repair in the assembly work $-\alpha E^2/2$.
+4. (M) Translate the two dielectric matching conditions into requirements on a candidate
+   potential at an interface, and justify why continuity of $V$ follows from the tangential
+   condition alone.
+5. (H) Set up the dielectric-sphere ansatz: write both regions' potentials, and justify
+   each exclusion (no image term for the applied ramp, only $l = 1$, nothing singular at
+   the origin).
+6. (M) Impose the two matching conditions at $r = R$ and derive the interior field
+   $\frac{3}{\varepsilon_r + 2}E_0$, then check both permittivity limits against known
+   results.
+7. (M) Compute the bound surface charge on the sphere, verify its net integral vanishes,
+   and decide how the bound sheet's interior field relates to the applied one.
+8. (H) Run the dielectric image problem: charge $q$ at height $d$ above the flat face of an
+   infinite $\varepsilon_r$ dielectric. Locate the vacuum-region image, state its charge,
+   and test both limits $\varepsilon_r \to \infty$ and $\varepsilon_r \to 1$.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 8)</summary>
+
+Slot 3: the dipole is not born aligned; build it by dragging its charges in from infinity
+while the field grows, and bill only the work actually spent on that assembly.
+
+Slot 8: one image charge serves the vacuum region; demand continuity of $V$ and of
+$\varepsilon\,\partial V/\partial n$ all over the plane, then let the permittivity run to
+its two extremes and name the familiar problems that appear.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** The torque is $pE_0\sin 30^\circ = pE_0/2$; the energies are $U = \mp pE_0\cos
+30^\circ = \mp(\sqrt{3}/2)pE_0$, aligned being the lower and stable one. Any tilt releases
+torque toward alignment, which is the microscopic origin of Section 2.10's polarization
+pointing along the field. **2.** The gradient form gives
+$F_z = \frac{d}{dz}(pE_0 e^{-z/\lambda}) = -(pE_0/\lambda)e^{-z/\lambda}$: the dipole is
+pushed toward smaller $z$, where the field is stronger. The energy
+$U = -pE_0 e^{-z/\lambda}$ falls in that same direction, and force is minus its gradient,
+so the motion is downhill toward field maxima. **3.** Treating $\mathbf{p}$ as fixed
+bills $U = -\alpha E^2$, but the moment only exists because work
+$-\alpha E^2/2$ was invested creating it against the growing field; halving the energy
+gives $\mathbf{F} = \frac{\alpha}{2}\nabla(E^2)$, and the naive form is wrong by exactly
+the factor the assembly booked. **4.** The tangential condition integrates around any
+closed loop straddling the interface to $V_1 = V_2$ there; the normal condition becomes
+$\varepsilon_1\,\partial V_1/\partial n = \varepsilon_2\,\partial V_2/\partial n$. Both
+must hold at every interface point, which is what let the sphere problem be solved by two
+matching equations for two unknown coefficients. **5.** Outside:
+$-E_0 r\cos\theta + \beta\cos\theta/r^2$, the applied ramp plus one decaying dipole term;
+inside: $\gamma\,r\cos\theta$ alone. A uniform field has no image (Section 2.11's finding),
+$l \gt 1$ would carry unmatched angular structure at infinity or at the origin, and the
+$r^{-l-1}$ family is banned inside because it blows up at the centre. **6.** Continuity of
+$V$ at $R$ gives $\beta = R^3(\gamma + E_0)$; continuity of
+$\varepsilon\,\partial V/\partial r$ gives the second relation, and solving the pair yields
+$\gamma = -3\varepsilon_0 E_0/(\varepsilon + 2\varepsilon_0)$. Limits: $\varepsilon_r \to \infty$
+kills the interior field and reproduces the isolated conductor's exterior;
+$\varepsilon_r \to 1$ restores the bare ramp everywhere. **7.** With
+$\sigma_b = \varepsilon_0(\varepsilon_r - 1)E_{\text{in}}\cos\theta$ at the surface,
+$\sigma_b = 3\varepsilon_0(\varepsilon_r - 1)E_0\cos\theta/(\varepsilon_r + 2)$; the
+$\cos\theta$ integrates to zero over the sphere, so the sheet carries no net charge. Its
+field points against the applied field inside (the bound north-positive sheet dominates
+there), which is exactly the reduction factor $3/(\varepsilon_r + 2)$. **8.** The mirror
+image $q' = -q\frac{\varepsilon_r - 1}{\varepsilon_r + 1}$ at $z = -d$ makes the plane a
+matching surface for both conditions. At $\varepsilon_r \to \infty$ the image becomes
+$-q$: the grounded conductor of Section 2.8. At $\varepsilon_r \to 1$ the image dies and
+the effective interior charge becomes $q$ itself: one homogeneous space, no boundary, no
+image.
+
+The block-specific trap is forcing conductor intuition onto dielectrics: the potential
+stays continuous at an interface while its normal derivative jumps by the permittivity
+ratio, and the sphere's interior field is reduced rather than annihilated.
+
+</details>
+
+:::
+
 :::note[Quick check]
 
 1. (M) A spherical conductor of radius $R$ floats in empty space, held at potential $V_0$.

@@ -69,6 +69,7 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 - [Radiation From Accelerating Charges](https://physics.wyattau.com/3-electromagnetism/10_radiation-from-accelerating-charges/)
 - [Special Relativity And Electromagnetism](https://physics.wyattau.com/3-electromagnetism/7_special-relativity-and-electromagnetism/)
 - [Special Relativity And Electromagnetism 12](https://physics.wyattau.com/3-electromagnetism/12_special-relativity-and-electromagnetism-12/)
+- [Vector Analysis](https://physics.wyattau.com/3-electromagnetism/0_vector-analysis/)
 - [Waveguides And Cavities](https://physics.wyattau.com/3-electromagnetism/9_waveguides-and-cavities/)
 
 ## Optics-And-Waves
