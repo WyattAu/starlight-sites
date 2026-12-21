@@ -3,6 +3,7 @@ name: Deploy All Sites
 on:
   push:
     branches: [main]
+  merge_group:
   workflow_dispatch:
 
 permissions:
@@ -33,11 +34,6 @@ jobs:
       all: ${{ steps.sites.outputs.all }}
     steps:
       - uses: actions/checkout@v4
-        with:
-          # Full history so changed-site detection can diff against the
-          # last-good-deploy tag.
-          fetch-depth: 0
-
       - name: Fetch the last-good-deploy tag
         # actions/checkout places tags at refs/tags/*, never at
         # refs/remotes/origin/*. The tag is also force-moved by mark-good on
@@ -121,6 +117,28 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - name: Detect changed areas (content lints skip when nothing content-relevant changed)
+        id: areas
+        run: |
+          set -euo pipefail
+          base="${{ github.event.before }}"
+          if [ "${{ github.event_name }}" != "push" ] || [ -z "$base" ] || [ "$base" = "0000000000000000000000000000000000000000" ]; then
+            echo "content=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git fetch --depth=1 origin "$base" 2>/dev/null || { echo "content=true" >> "$GITHUB_OUTPUT"; exit 0; }
+          changed=$(git diff --name-only FETCH_HEAD HEAD)
+          printf '%s\n' "$changed" | head -20
+          if grep -qE '^(sites/[^/]+/src/content/|scripts/|shared/|package\.json|bun\.lock|\.github/workflows/)' <<< "$changed"; then
+            echo "content=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "content=false" >> "$GITHUB_OUTPUT"
+          fi
+        with:
+          # Full history so changed-site detection can diff against the
+          # last-good-deploy tag.
+          fetch-depth: 0
+
 
       - uses: oven-sh/setup-bun@v2
         with:
@@ -143,42 +161,53 @@ jobs:
         run: bunx @biomejs/biome@2.5.0 check .
 
       - name: Aside directive lint
+        if: steps.areas.outputs.content == 'true'
         run: node scripts/lint-asides.js
 
       - name: MDX parse gate
+        if: steps.areas.outputs.content == 'true'
         run: node --max-old-space-size=1024 scripts/lint-mdx-parse.js
 
       # Astro parses frontmatter as YAML at content-sync time: an unquoted
       # `tagline: a: b` takes the whole site down, not just the page. This
       # gate existed but was never wired into this hand-maintained list.
       - name: Frontmatter YAML gate
+        if: steps.areas.outputs.content == 'true'
         run: node --max-old-space-size=1024 scripts/lint-frontmatter-yaml.js
 
       - name: Display-math delimiter gate
+        if: steps.areas.outputs.content == 'true'
         run: node --max-old-space-size=1024 scripts/fix-display-math.mjs --check
 
       - name: Inline-math interrupt gate (course pages)
+        if: steps.areas.outputs.content == 'true'
         run: python3 scripts/fix-inline-math-interrupts.py --check
 
       - name: Theme validation (WCAG AA composited, Oklab separation)
         run: node scripts/validate-themes.mjs
 
       - name: Prose damage lint
+        if: steps.areas.outputs.content == 'true'
         run: python3 scripts/fix-prose-damage.py --check
 
       - name: Duplicate section collapse gate
+        if: steps.areas.outputs.content == 'true'
         run: node --max-old-space-size=1024 scripts/fix-duplicate-blocks.mjs --check
 
       - name: LaTeX parseability gate
+        if: steps.areas.outputs.content == 'true'
         run: node --max-old-space-size=2048 scripts/fix-latex-braces.mjs --check
 
       - name: Table shape gate
+        if: steps.areas.outputs.content == 'true'
         run: node --max-old-space-size=2048 scripts/lint-tables.mjs --check
 
       - name: PracticeProblem corruption lint
+        if: steps.areas.outputs.content == 'true'
         run: node scripts/lint-practice-components.js
 
       - name: llms.txt freshness
+        if: steps.areas.outputs.content == 'true'
         run: node scripts/generate-llms-txt.js --check
 
       - name: Link graph analysis (advisory -- broken-link backlog tracked separately)
@@ -186,10 +215,12 @@ jobs:
         run: node --max-old-space-size=1024 scripts/lint-link-graph.js
 
       - name: Boilerplate fingerprint (advisory -- de-boilerplating worklist)
+        if: steps.areas.outputs.content == 'true'
         continue-on-error: true
         run: node scripts/lint-boilerplate.js
 
       - name: Content validation
+        if: steps.areas.outputs.content == 'true'
         run: node scripts/lint-content.js
 
       - name: Config validation
@@ -208,21 +239,26 @@ jobs:
         run: node scripts/lint-links.js
 
       - name: Hand-wave detection
+        if: steps.areas.outputs.content == 'true'
         run: node scripts/lint-handwaves.js
 
       - name: Description validation
+        if: steps.areas.outputs.content == 'true'
         run: node scripts/lint-descriptions.js
 
       - name: Content depth validation
+        if: steps.areas.outputs.content == 'true'
         run: node scripts/lint-depth.js
 
       - name: Site-nav parity validation
         run: node scripts/lint-site-nav-parity.js
 
       - name: Course graph validation
+        if: steps.areas.outputs.content == 'true'
         run: python3 scripts/check-course-graph.py
 
       - name: Course map freshness (hub Course Map section)
+        if: steps.areas.outputs.content == 'true'
         run: python3 scripts/gen-course-map.py --check
 
       - name: Unit + integration tests
