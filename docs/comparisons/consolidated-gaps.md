@@ -19,15 +19,15 @@ the working method.
 | Ch 10: Jefimenko's explicit E/B integrals (retarded potentials exist; the integrals don't) | open (S) |
 | AC normal-incidence r/T ladder | open (S) - the 4-optics track needs it as an EM foundation |
 
-## Griffiths, Quantum Mechanics (3rd ed) : `griffiths-qm-mapping.md` (42/52 = 81%)
+## Griffiths, Quantum Mechanics (3rd ed) : `griffiths-qm-mapping.md` (49/52 = 94%)
 
 | Gap | Status |
 | --- | --- |
 | Ch 6 symmetries: translation operator + the conservation-from-commutator chain assembled | **closed** - 6_angular-momentum §6.8 (2026-12-20) |
 | Ch 10: adiabatic theorem exercised + Berry phase | **closed** - 12_time-dependent-perturbation-theory §12.5 (2026-12-20) |
 | Ch 9: Rabi formula derived (the weak-drive limit of the Golden Rule) | **closed** - 12_time-dependent-perturbation-theory §12.4 (2026-12-20) |
-| Hyperfine / 21-cm line (grep-verified absent) | open (S) |
-| Feynman-Hellmann theorem | open (S) |
+| Hyperfine / 21-cm line | **closed** — 6_angular-momentum §6.9 (2026-12-20) |
+| Feynman-Hellmann theorem | **closed** — 5_one-dimensional-problems §5.3.3 (2026-12-20) |
 
 ## Schroeder, Thermal Physics : `schroeder-thermal-mapping.md` (27/32 = 84%)
 

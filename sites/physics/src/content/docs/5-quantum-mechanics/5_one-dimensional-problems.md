@@ -288,6 +288,148 @@ $2\langle T \rangle = 2\langle V \rangle$ So $\langle T \rangle = \langle V \ran
 hydrogen atom ($V \propto -1/r$): $2\langle T \rangle = -\langle V \rangle$ So
 $\langle T \rangle = -E$ and $\langle V \rangle = 2E$.
 
+#### 5.3.3 The Feynman-Hellmann Theorem
+
+The virial theorem above came from Ehrenfest. A second, more flexible route
+runs through differentiation: treat the Hamiltonian as depending on a
+parameter and ask how its eigenvalue responds. The answer is the
+Feynman-Hellmann theorem, the workhorse behind spectroscopy calculations,
+quantum chemistry forces, and every "how does the energy move when I squeeze
+the box" question.
+
+**Theorem 5.3 (Feynman-Hellmann).** Let $\hat{H}(\lambda)$ depend on a
+parameter $\lambda$, with normalized eigenstate
+$\hat{H}(\lambda)|\psi_\lambda\rangle = E(\lambda)|\psi_\lambda\rangle$. Then
+
+$$
+\frac{dE}{d\lambda} =
+\left\langle\psi_\lambda\middle|\frac{\partial\hat{H}}{\partial\lambda}\middle|\psi_\lambda\right\rangle .
+$$
+
+_Proof._ Differentiate the expectation value
+$E = \langle\psi|\hat{H}|\psi\rangle$ by the product rule:
+
+$$
+\frac{dE}{d\lambda} =
+\langle\partial_\lambda\psi|\hat{H}|\psi\rangle
++ \langle\psi|\partial_\lambda\hat{H}|\psi\rangle
++ \langle\psi|\hat{H}|\partial_\lambda\psi\rangle .
+$$
+
+In the first and third terms insert the eigenvalue equation one side at a
+time, $\hat{H}|\psi\rangle = E|\psi\rangle$ and
+$\langle\psi|\hat{H} = E\langle\psi|$. Together they become
+
+$$
+E\big(\langle\partial_\lambda\psi|\psi\rangle + \langle\psi|\partial_\lambda\psi\rangle\big)
+= E\,\frac{d}{d\lambda}\langle\psi|\psi\rangle = E\,\frac{d(1)}{d\lambda} = 0,
+$$
+
+where the normalization cancellation removes both wave function derivatives
+in one stroke. Only the explicit parameter dependence of $\hat{H}$ survives.
+$\blacksquare$
+
+**Why this matters.** The theorem yields derivatives of eigenvalues without
+differentiating eigenfunctions: $\partial_\lambda|\psi\rangle$, the hard
+object, never has to be computed. The hypotheses are light but real. The
+state must be an exact eigenstate of $\hat{H}(\lambda)$, and inside a
+degenerate multiplet it must be the proper combination: diagonalize the
+perturbation within the multiplet first, or member-wise slopes can come out
+wrong. Variational and self-consistent approximations inherit the result at
+stationarity, which is why converged electronic-structure solutions may use
+these slopes directly.
+
+**The virial theorem as the $\lambda = \hbar$ case.** Write
+$\hat{H} = \hat{p}^2/2m + V(\hat{x})$ with $\hat{p} = -i\hbar\,\partial_x$, so
+the kinetic term carries the explicit $\hbar$:
+$\partial\hat{H}/\partial\hbar = 2\hat{T}/\hbar$, and the theorem reads
+$\hbar\,dE/d\hbar = 2\langle T\rangle$. For the oscillator of §5.2,
+$E_n = (n + 1/2)\hbar\omega$, so $dE/d\hbar = (n + 1/2)\omega = E/\hbar$, and
+$\langle T\rangle = E/2$ with no Ehrenfest anywhere. For a homogeneous
+potential $V = ax^n$, dimensional analysis fixes
+$E \propto \hbar^{2n/(n+2)}$, so $\hbar\,dE/d\hbar = \frac{2n}{n+2}E$, and
+equating the two expressions for $2\langle T\rangle$ reproduces §5.3.2's
+$2\langle T\rangle = n\langle V\rangle = \langle xV'(x)\rangle$.
+
+**Pressure in a box as $\lambda = L$.** For the infinite square well,
+rescale $u = x/L$ and the Hamiltonian becomes
+$\hat{H} = -(\hbar^2/2mL^2)\,\partial_u^2$ on $0 \lt u \lt 1$, so
+$\partial\hat{H}/\partial L = -2\hat{H}/L$ and the theorem gives
+$dE_n/dL = -2E_n/L$. The force the particle exerts on each wall is
+$F_n = -dE_n/dL = 2E_n/L \gt 0$: squeezing the box costs energy, and the
+walls feel the push. In three dimensions the same scaling argument gives a
+pressure $P = 2E/V$ per particle, and summed over a filled Fermi gas that is
+degeneracy pressure, the support that holds white dwarfs up against gravity.
+
+**The quantum force concept.** The pattern generalizes: the generalized force
+conjugate to any parameter is $F_\lambda = -dE/d\lambda =
+-\langle\partial\hat{H}/\partial\lambda\rangle$. Quantum chemistry calls
+these Hellmann-Feynman forces and uses them to relax molecular geometries:
+once the electronic state is converged, nuclei move under electrostatics
+alone, with no wave function derivatives taken. The same lever underlies the
+force calculations of modern
+[density functional theory](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/).
+One practical caveat keeps that community honest: when the basis functions
+themselves move with $\lambda$, extra basis-derivative terms (Pulay forces)
+join the formula. The theorem is exact for exact states; approximations must
+retrace the proof.
+
+**Dipoles are derivatives too.** Take $\lambda$ to be an external electric
+field strength $\mathcal{E}$, so $\partial\hat{H}/\partial\mathcal{E} = -qx$:
+the theorem says the induced dipole moment of any state is
+$p = -dE/d\mathcal{E}$ evaluated at zero field, and the polarizability is
+the next derivative. That is how the Stark shifts and polarizabilities of
+the hydrogen levels are extracted with no new wave functions, and why
+molecular dipole moments come out of structure calculations essentially for
+free.
+
+**One derivative, many expectations.** Take $\lambda$ to be the Coulomb
+coupling in hydrogen, $\hat{H} = \hat{p}^2/2m - \lambda/r$. Then
+$\partial\hat{H}/\partial\lambda = -1/r$ and, from
+$E_n = -m\lambda^2/2\hbar^2n^2$, $dE_n/d\lambda = -m\lambda/\hbar^2n^2$, so
+the theorem hands over $\langle 1/r\rangle = m\lambda/\hbar^2n^2 = 1/n^2a_0$:
+the expectation stated in §6.5.3, now extracted with no radial integral. The
+theorem also generates first-order perturbation theory: with
+$\hat{H}(\lambda) = \hat{H}_0 + \lambda\hat{H}'$, the derivative at
+$\lambda = 0$ gives $\langle\hat{H}'\rangle$, which is exactly §8.1's
+$E^{(1)}$, the first term of a Taylor series in $\lambda$.
+
+:::note[Quick check]
+
+1. (E) Prove the theorem from the product rule in three lines, naming the two terms that die and why they die.
+2. (E) Take $\lambda = L$ in the infinite square well and show each wall feels a force $2E_n/L$.
+3. (M) Take $\lambda = \hbar$ in the oscillator Hamiltonian and derive $\langle T\rangle = E/2$ without Ehrenfest.
+4. (M) Extract $\langle 1/r\rangle = 1/n^2a_0$ for hydrogen by differentiating the Coulomb coupling.
+5. (M) Explain why the theorem never needs $\partial_\lambda|\psi\rangle$, and identify the property of the states the cancellation uses.
+6. (M) List the hypotheses the proof needs, and describe the degenerate-multiplet failure mode.
+7. (M) Connect the first-order perturbation shift of §8.1 to the theorem evaluated at $\lambda = 0$.
+8. (H) Combine the theorem with dimensional analysis to prove $2\langle T\rangle = n\langle V\rangle$ for $V = ax^n$.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Differentiate the expectation value and watch the two wave function
+derivatives merge into the derivative of the norm, which is the derivative
+of a constant. Each application is one choice of $\lambda$ plus one known
+$E(\lambda)$.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $dE/d\lambda$ collects three product-rule pieces; inserting the eigenvalue equation on either side turns the two $|\partial_\lambda\psi\rangle$ terms into $E$ times $d\langle\psi|\psi\rangle/d\lambda$, the derivative of the constant $1$, so only the explicit $\partial_\lambda\hat{H}$ piece remains. **2.** Rescaling to $u = x/L$ makes $\hat{H}$ scale as $L^{-2}$, so $dE_n/dL = -2E_n/L$; the wall force is the negative derivative, $F_n = 2E_n/L$, an outward push that grows as the box shrinks. **3.** $\partial\hat{H}/\partial\hbar = 2\hat{T}/\hbar$ because $\hat{p} = -i\hbar\partial_x$; the theorem then says $\hbar\,dE_n/d\hbar = 2\langle T\rangle$, while $E_n = (n+1/2)\hbar\omega$ differentiates to $E_n/\hbar$, forcing $\langle T\rangle = E_n/2$. **4.** With $\hat{H} = \hat{p}^2/2m - \lambda/r$: $E_n = -m\lambda^2/2\hbar^2n^2$ differentiates to $-m\lambda/\hbar^2n^2$, and $\partial\hat{H}/\partial\lambda = -1/r$; equating the two gives $\langle 1/r\rangle = m\lambda/\hbar^2n^2 = 1/n^2a_0$. **5.** The pair $\langle\partial_\lambda\psi|\hat{H}|\psi\rangle + \langle\psi|\hat{H}|\partial_\lambda\psi\rangle$ collapses to $E\,d\langle\psi|\psi\rangle/d\lambda$, and normalization makes that vanish: only $\partial_\lambda\hat{H}$ survives, which is why energy slopes come out exact without eigenvector derivatives. **6.** An exact normalized eigenstate of $\hat{H}(\lambda)$; in a degenerate multiplet a bare basis member is not stationary under $\lambda$, so the perturbation must be diagonalized within the multiplet first, else the per-member slopes are wrong (the theorem's error in that setting). **7.** Set $\hat{H}(\lambda) = \hat{H}_0 + \lambda\hat{H}'$: the theorem gives $dE/d\lambda|_0 = \langle\hat{H}'\rangle$, which is §8.1's $E^{(1)}$; the perturbative series is a Taylor expansion of $E(\lambda)$ about $\lambda = 0$. **8.** Dimensional analysis gives $E \propto \hbar^{2n/(n+2)}$, so $\hbar\,dE/d\hbar = \frac{2n}{n+2}E$; the theorem gives $\hbar\,dE/d\hbar = 2\langle T\rangle$; equating and splitting $E = \langle T\rangle + \langle V\rangle$ yields $2\langle T\rangle = n\langle V\rangle$.
+
+The trap is differentiating the eigenfunctions: the naive expansion of $E(\lambda)$ seems to demand $|\partial_\lambda\psi\rangle$, and the naive route drowns exactly where the normalization cancellation swims.
+
+</div>
+</details>
+
+:::
+
 ### 5.4 The Finite Square Well
 
 Consider $V(x) = -V_0$ for $|x| \lt a$ and $V(x) = 0$ for $|x| \gt a$ Where $V_0 \gt 0$.

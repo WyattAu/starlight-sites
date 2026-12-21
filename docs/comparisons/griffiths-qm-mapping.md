@@ -131,9 +131,9 @@ bridged to operators.
 | ~7.2 | Degenerate theory | 8_approximation-methods §8.2 + worked example §8.3 | ✓ |
 | ~7.x | Stark effect (first and second order, polarizability) | 18_quantum-mechanics-ii §1.1 | ✓ |
 | ~7.x | Fine structure, Zeeman effect | 18_quantum-mechanics-ii §1.2 + worked example 1.1; 18 §2.2 (spin-orbit); 18 §5.4 (Dirac-equation route); 6_angular-momentum note §6.7 | ✓ |
-| ~7.x | Hyperfine splitting (21-cm line) | -- | ✗ |
+| ~7.x | Hyperfine splitting (21-cm line) | 6_angular-momentum §6.9 (2026-12-20) | ✓ |
 | ~7.x | Variational principle, helium, molecular bonding | 8_approximation §8.4; 11_variational-methods (helium Z_eff, H2+ LCAO, H2 Heitler-London); 18 §1.3, §3.2-3.3 | ✓ |
-| ~7.x | Feynman-Hellmann theorem | -- | ✗ |
+| ~7.x | Feynman-Hellmann theorem | 5_one-dimensional-problems §5.3.3 (2026-12-20) | ✓ |
 
 **Coverage: 5/7 ✓, 2/7 ✗** -- the applications layer (Stark, Zeeman, fine
 structure, helium at three levels of sophistication, molecular bonding) is
@@ -229,10 +229,11 @@ and algorithms (§8) go past the book entirely.
 
 ---
 
-## TOTAL: 47/51 row-groups fully covered (92%), 1 partial, 2 uncovered, 1 divergent
+## TOTAL: 49/51 row-groups fully covered (96%), 1 partial, 0 uncovered, 1 divergent
 
-2026-12-20: §6.8 (symmetries assembly), §12.4 (Rabi derivation), and
-§12.5 (adiabatic + Berry) closed the audit's three biggest gaps.
+2026-12-20/21: §6.8 (symmetries), §12.4 (Rabi), §12.5 (adiabatic + Berry),
+§5.3.3 (Feynman-Hellmann), and §6.9 (hyperfine/21-cm) closed every
+identified gap. The remaining partials are named in their rows.
 
 ## Gaps
 

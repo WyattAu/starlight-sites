@@ -677,6 +677,165 @@ The trap is confusing conservation of an operator with a state being its eigenst
 
 :::
 
+### 6.9 Hyperfine Structure and the 21-cm Line
+
+The fine structure corrections of §6.6 treat the nucleus as a point charge:
+they adjust the Coulomb problem for relativistic kinematics and the
+electron's own spin, but never ask what the proton itself is doing. The
+proton carries spin $\mathbf{S}_p$ ($s_p = 1/2$) and, because it spins, a
+magnetic moment. The electron generates magnetic fields throughout the atom,
+and those fields act on that moment. The resulting splittings are hyperfine
+structure: the last and smallest rung on the ladder of hydrogen corrections,
+and the one radio astronomy is built on.
+
+**The magnetic moments.** The electron's moment is
+$\boldsymbol{\mu}_e = -g_e\,(e/2m_e)\,\mathbf{S}_e$ with $g_e \approx
+2.0023$; the sign is negative, so the electron's moment points opposite its
+spin. The proton's is $\boldsymbol{\mu}_p = +g_p\,(e/2m_p)\,\mathbf{S}_p$
+with $g_p = 5.5857$, the number nuclear magnetic resonance measures. The
+proton moment is intrinsically weaker by the mass ratio $m_e/m_p \approx
+1/1836$, partly repaid by a $g$ factor nearly triple the electron's.
+
+**The interaction Hamiltonian.** A dipole $\boldsymbol{\mu}_p$ at the origin
+produces
+
+$$
+\mathbf{B}_p(\mathbf{r}) = \frac{\mu_0}{4\pi r^3}
+\left[3(\boldsymbol{\mu}_p\cdot\hat{\mathbf{r}})\hat{\mathbf{r}}
+- \boldsymbol{\mu}_p\right]
++ \frac{2\mu_0}{3}\,\boldsymbol{\mu}_p\,\delta^3(\mathbf{r}),
+$$
+
+and the electron's moment couples to that field with energy
+$H' = -\boldsymbol{\mu}_e\cdot\mathbf{B}_p$. The first bracket is the
+ordinary dipole-dipole interaction between two bar magnets; the
+delta-function term is the Fermi contact interaction, the field a dipole
+carries in its own interior, where the $1/r^3$ law alone would diverge.
+Which term survives depends on $l$, and for the ground state the answer is
+decisive.
+
+**Why the contact term owns the ground state.** For $l = 0$ the electron
+cloud is spherically symmetric, and the angular average of the dipole-dipole
+piece vanishes by symmetry: no direction is special. The contact term does
+not average away, because $\psi_{100}$ is maximal at the origin,
+$|\psi_{100}(0)|^2 = 1/\pi a_0^3$, exactly where the delta function sits.
+Averaging $H'$ over the $1s$ state therefore leaves a purely spin
+Hamiltonian,
+
+$$
+H_{\text{hf}} = A\,\mathbf{S}_e\cdot\mathbf{S}_p,
+\qquad
+A = \frac{2\mu_0}{3}\,\frac{g_e g_p e^2}{4m_e m_p}\,|\psi_{100}(0)|^2 \gt 0,
+$$
+
+with all the spatial structure folded into the constant $A$.
+
+**Triplet above singlet.** Combine the two spins into
+$\mathbf{F} = \mathbf{S}_e + \mathbf{S}_p$. Since
+$\mathbf{S}_e\cdot\mathbf{S}_p = (\mathbf{F}^2 - \mathbf{S}_e^2 -
+\mathbf{S}_p^2)/2$, its eigenvalues are $\hbar^2/4$ for the triplet
+($F = 1$, three parallel states) and $-3\hbar^2/4$ for the singlet
+($F = 0$). The triplet sits higher by
+
+$$
+\Delta E = A\hbar^2
+= \frac{8}{3}\,\alpha^4\,g_p\,\frac{m_e}{m_p}\,\frac{m_e c^2}{2}
+\approx 5.9\,\mu\text{eV},
+$$
+
+which is $\nu = \Delta E/h \approx 1420.4$ MHz, or $\lambda = c/\nu \approx
+21.106$ cm: the 21-cm line. The ordering looks backwards, since classical
+parallel bar magnets attract, but the electron's moment is flipped relative
+to its spin, so parallel spins mean anti-parallel moments, which repel. The
+naive contact estimate here is already good to about $0.1\%$; the remainder
+is radiative corrections and the proton's internal structure. The transition
+frequency itself is measured to twelve significant figures,
+$1420.405751768$ MHz, making it one of the most precisely known frequencies
+in physics.
+
+**Size relative to fine structure.** Fine structure is suppressed relative
+to gross structure by $\alpha^2 \approx 5\times10^{-5}$; hyperfine takes a
+further hit of order $m_e/m_p$, softened by $g_p$. For hydrogen the measured
+hierarchy runs: gross binding 13.6 eV; fine-structure splittings around
+$10^{-4}$ eV; the hyperfine gap $5.9\times10^{-6}$ eV, roughly a thousandth
+of the fine-structure scale. The Lamb shift at 1058 MHz ($4.4\,\mu$eV), a
+pure QED effect with no classical analogue, lives in the same decade as the
+hyperfine gap.
+
+**Why a ten-million-year lifetime still lights up the galaxy.** The
+spontaneous emission rate of the transition is
+$A_{10} \approx 2.9\times10^{-15}\,\text{s}^{-1}$, a mean excited lifetime
+near $10^7$ years: a single atom essentially never emits. One atom does not
+matter here. A line of sight through the Milky Way crosses some $10^{21}$
+neutral hydrogen atoms per square centimetre, and multiplying an
+almost-never rate by a number like that yields a bright, ubiquitous signal.
+The populations help too: at $T = 100$ K,
+$\Delta E/k_BT \approx 7\times10^{-4}$, so
+$n_{F=1}/n_{F=0} = 3\,e^{-\Delta E/k_BT} \approx 3$; degeneracy wins and
+nearly every atom waits in the triplet, ready to fall.
+
+**Off the ground state.** The contact term rules only where the wave
+function reaches the origin. For $l \neq 0$ states, $\psi(0) = 0$ kills the
+contact term and the dipole-dipole interaction takes over, split according
+to a $\langle r^{-3}\rangle$ expectation that scales differently with $n$
+and $l$. Every level of hydrogen beyond the $s$ states therefore carries its
+own hyperfine pattern; the 21-cm line is special because it belongs to the
+abundant, simplest, longest-lived state in the atom.
+
+**Finding it.** The line was predicted by van de Hulst in 1945, while
+occupied elsewhere under the German occupation of the Netherlands, and
+detected at Harvard by Ewen and Purcell in 1951, a measurement repeated
+within weeks by groups in the Netherlands and Australia. Once the line was
+in hand, the hydrogen atom became a beacon broadcast by every neutral cloud
+in the universe, and radio astronomy acquired its most reliable yardstick.
+
+**Why the line maps the galaxy.** Radio emission at 21 cm sails through the
+dust that extinguishes visible light, so it reports neutral hydrogen along
+the whole sight line. Each cloud's Doppler shift gives its radial velocity
+via $v_r/c = \Delta\nu/\nu$, and assembling many sight lines reconstructs
+the galactic rotation curve. Those curves stay flat at large radius instead
+of decaying Keplerian, which means enclosed mass keeps growing far beyond
+the luminous disk: an early and decisive piece of evidence for dark matter,
+read off a hyperfine transition. The same observations produced the first
+maps of the Milky Way's spiral arms in the late 1950s, and the line,
+redshifted to metre wavelengths by cosmic expansion, is now pursued as a
+probe of hydrogen in the early universe.
+
+:::note[Quick check]
+
+1. (E) Compute $\langle\mathbf{S}_e\cdot\mathbf{S}_p\rangle$ for the triplet and the singlet, and identify which level lies higher.
+2. (E) Show that the contact term is the only survivor for $l = 0$, and name the property of $\psi_{100}$ that sets its strength.
+3. (M) Explain why the triplet lies above the singlet even though classical parallel dipoles attract.
+4. (M) Derive the gap $A\hbar^2$ from the coupled-spin eigenvalues, and estimate both the frequency and the wavelength it produces.
+5. (M) Reconcile a spontaneous lifetime near $10^7$ years with the 21-cm line being among the strongest in the radio sky.
+6. (M) Evaluate $n_{F=1}/n_{F=0}$ at $T = 100$ K from the spin temperature, and say what fraction of atoms sit ready to emit.
+7. (H) Construct the argument from Doppler-shifted 21-cm profiles to flat rotation curves, and state what the flatness implies.
+8. (H) Rank gross structure, fine structure, hyperfine structure, and the Lamb shift by scaling arguments, with one number each.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Everything hangs off two objects: the contact Hamiltonian
+$A\mathbf{S}_e\cdot\mathbf{S}_p$ and the ratio game among $\alpha$,
+$m_e/m_p$, and the $g$ factors. Numbers first, narrative second.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\langle\mathbf{S}_e\cdot\mathbf{S}_p\rangle = \hbar^2/4$ for the triplet and $-3\hbar^2/4$ for the singlet, straight from $\mathbf{F}^2$ bookkeeping; the positive value is the higher energy because $A \gt 0$, so the three parallel states sit on top. **2.** The dipole-dipole bracket averages to zero over a spherical cloud since it singles out no direction; the contact piece carries $\delta^3(\mathbf{r})$, so its weight is $|\psi_{100}(0)|^2 = 1/\pi a_0^3$, the density at the proton. **3.** $\boldsymbol{\mu}_e$ is locked opposite $\mathbf{S}_e$ by the electron's negative charge, so parallel spins force anti-parallel moments, and $-\boldsymbol{\mu}_e\cdot\mathbf{B}_p$ is then positive: repulsion, hence the parallel-spin level above the paired one. **4.** The coupled expectations $\hbar^2/4$ and $-3\hbar^2/4$ give energies $A\hbar^2/4$ and $-3A\hbar^2/4$, gap $A\hbar^2 \approx 5.9\,\mu$eV; dividing by $h$ yields $1420.4$ MHz and $\lambda = c/\nu \approx 21.1$ cm. **5.** Rate times column: $A_{10} \sim 3\times10^{-15}\,\text{s}^{-1}$ per atom against $\sim 10^{21}$ atoms per square centimetre of sight line; the product is a luminous line even though one atom waits an aeon. Astrophysics is a large-numbers discipline. **6.** $\Delta E/k_BT \approx 5.9\times10^{-6}/8.6\times10^{-3} \approx 7\times10^{-4}$ at 100 K, so the ratio is $3\,e^{-7\times10^{-4}} \approx 3$: degeneracy dominates and essentially the whole population is available to radiate. **7.** Each sight line gives $v_r = c\,\Delta\nu/\nu$ from the line shift; assembling directions yields orbital speed versus radius. Where Kepler predicts decay the curve stays flat, so enclosed mass grows with radius: non-luminous matter dominates the outskirts. **8.** Gross 13.6 eV; fine structure suppressed by $\alpha^2$, order $10^{-4}$ eV; hyperfine adds the mass ratio $m_e/m_p$ (softened by $g_p$), landing near $6\,\mu$eV; the Lamb shift, 1058 MHz or $4.4\,\mu$eV, is radiative and lands in the same decade.
+
+The trap is reading the triplet-singlet ordering off classical magnetostatics: the contact Hamiltonian's sign already folds in the electron moment's flipped orientation, so naive dipole intuition inverts the answer.
+
+</div>
+</details>
+
+:::
+
 ## Related in this track
 
 - [Approximation Methods](/5-quantum-mechanics/8_approximation-methods/)
