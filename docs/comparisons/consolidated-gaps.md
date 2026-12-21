@@ -29,7 +29,7 @@ the working method.
 | Hyperfine / 21-cm line | **closed** — 6_angular-momentum §6.9 (2026-12-20) |
 | Feynman-Hellmann theorem | **closed** — 5_one-dimensional-problems §5.3.3 (2026-12-20) |
 
-## Schroeder, Thermal Physics : `schroeder-thermal-mapping.md` (27/32 = 84%)
+## Schroeder, Thermal Physics : `schroeder-thermal-mapping.md` (30/33 = 91%)
 
 | Gap | Status |
 | --- | --- |
@@ -45,19 +45,15 @@ Zero uncovered rows. 11 partials remain, the named ones:
 - Soap film (an interleaving problem; brachistochrone/catenary are laddered)
 - The steam-engine narrative class and the remaining sharpness exercises
 
-## Rudin, Principles ch 9-11 : `rudin-ch9-11-mapping.md` (49/81 = 60%)
+## Rudin, Principles ch 9-11 : `rudin-ch9-11-mapping.md` (57/81 = 70%)
 
-The largest remaining block: 29 named partials. The audit's own priority
-table, with the round's closures removed:
+The remaining partials after the S-effort closures (2026-12-21):
 
 | Gap | Where | Effort |
 | --- | --- | --- |
 | The three S-effort rows (9.7/9.10 bounded partials, 10.17-10.20 tilings, 11.16-11.17 orthogonality) | **closed** — 2026-12-21 (Stage G block 5, 3E §1.4, Stage I §7) |
 | 10.29-10.32: Gram identity, Green identities, Möbius | 3D blocks 2-3, 6 | M |
 | 11.3-11.15 cluster: a.e. FTC, Fubini caution, measurability | Stage I blocks 2-5 | M |
-
-The three S-effort rows form one gap-ladder session.
-
 ## Spivak, Calculus on Manifolds : `spivak-exercise-mapping.md`
 
 **108/108 ; complete.** No gaps.
