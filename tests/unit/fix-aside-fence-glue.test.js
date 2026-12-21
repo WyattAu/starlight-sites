@@ -120,7 +120,8 @@ describe('lint-asides.js stray-fence rule', () => {
     // red, which is the whole point of adding the rule.
     const { status, stdout, stderr } = spawnLint()
     assert.equal(
-      status, 0,
+      status,
+      0,
       `aside gate should be clean; got:\nstdout:\n${stdout}\nstderr:\n${stderr}`,
     )
     assert.match(stdout, /well-formed/)

@@ -80,7 +80,7 @@ describe('Repo-wide no-emoji enforcement', () => {
     } catch (e) {
       assert.fail(
         `lint-no-emoji failed; remove emoji from code/docs/config\n` +
-        `stdout:\n${e.stdout ?? '(empty)'}\nstderr:\n${e.stderr ?? '(empty)'}`,
+          `stdout:\n${e.stdout ?? '(empty)'}\nstderr:\n${e.stderr ?? '(empty)'}`,
       )
     }
   })
