@@ -1072,6 +1072,140 @@ the function only in the mode the theorem provides.
 
 :::
 
+**Orthogonality is the structure; Parseval is Pythagoras.** Section 7's
+identity is a geometry fact about $L^2$ before it is a Fourier fact:
+with $\langle f, g\rangle := \frac{1}{2\pi} \int f \overline{g}$, the
+$L^2$ space of the circle is an inner-product space (Stage M upgrades it
+to a Hilbert space; the algebra runs now), and the exponentials
+$e^{int}$ are orthonormal for this pairing. Three consequences carry the
+applications. Projection: for orthonormal $\phi_1, \ldots, \phi_N$
+spanning a subspace $S$, the closest point of $S$ to $f$ is $P_S f =
+\sum_{k \leq N} \langle f, \phi_k\rangle \phi_k$, the residual $f - P_S
+f$ pairs with every basis vector to zero, and Pythagoras splits
+$\|f\|^2 = \|P_S f\|^2 + \|f - P_S f\|^2$; read as a bound on the
+shadow, this is Bessel's inequality $\sum_{k \leq N} |\langle f,
+\phi_k\rangle|^2 \leq \|f\|^2$. Mean-square convergence: cross terms
+vanish between orthogonal pieces, so the norm of any block of the series
+squares to the sum of squared coefficients, and a sequence in $\ell^2$
+makes the orthogonal series Cauchy in $L^2$; the expansion attains $f$
+exactly when Bessel tightens to equality, which for the exponentials is
+Parseval, with the density of trigonometric polynomials as the fact that
+removes the gap for every $f$. The bounds in action: any orthonormal
+sequence carries $f$'s pairings into $\ell^2$, so the coefficients
+$\langle f, \sin(n_k x)\rangle$ (the waves are mutually orthogonal for
+distinct integers) form a square-summable sequence and die, however fast
+the integer sequence $n_k$ climbs: the pairing view, not a
+frequency-specific miracle, is what Rudin's 11.16-11.17 exercises ride
+on.
+
+:::note[Quick check]
+
+1. (E) Verify the exponentials $e^{int}$, $n \in \mathbb{Z}$, are
+   orthogonal for $\langle f, g\rangle = \frac{1}{2\pi} \int f
+   \overline{g}$ on the circle, and compute each norm.
+2. (M) Derive Bessel's inequality: project $f$ onto the span of
+   $\phi_1, \ldots, \phi_N$, pair the residual against each basis
+   vector, and apply Pythagoras to the splitting $f = P_S f + (f - P_S
+   f)$.
+3. (M) Prove that the coefficient combination $\sum_{k \leq N} \langle
+   f, \phi_k\rangle \phi_k$ minimises the mean-square distance from $f$
+   to the span, by expanding the error for an arbitrary coefficient
+   choice.
+4. (M) Show that any coefficient sequence in $\ell^2$ drives an
+   orthogonal series to converge in $L^2$, identifying which theorem's
+   completeness closes the argument.
+5. (M) For $f \in L^2$ on the circle and distinct positive integers
+   $n_k$, conclude that the pairings $\langle f, \sin(n_k x)\rangle$
+   form a square-summable sequence, and state their limit.
+6. (M) Connect Parseval's identity to the equality case of Bessel, and
+   name the property of the trigonometric system that upgrades the
+   inequality to equality for every $f \in L^2$.
+7. (H) Conditional expectation is the $L^2$ projection onto the
+   $\mathcal{G}$-measurable functions. Verify the characterising
+   orthogonality $\mathbb{E}[(X - Y)Z] = 0$ from the projection's
+   residual property, for bounded $\mathcal{G}$-measurable $Z$.
+8. (H) A function outside the closed span of an orthonormal sequence
+   makes Bessel strict. Exhibit the situation with all coefficients zero
+   and $\|f\| > 0$, and decide what the expansion misses in that case.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 6)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: form the error against a general combination $\sum a_k \phi_k$
+and expand the squared norm; orthogonality kills every cross term, and
+the surviving quadratic in each $a_k - \langle f, \phi_k\rangle$ is
+minimised at the pairing values.
+
+Slot 6: equality says the residual of the projection vanishes in the
+limit; density says the span of the exponentials reaches every $L^2$
+function, so no residual survives anywhere.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** The pairing integrates to $\frac{1}{2\pi} \int e^{i(n - m)t}\,
+dt = \delta_{nm}$: zero unless the frequencies agree, and one when they
+do, so $\|e^{int}\|^2 = 1$ and the family is orthonormal. Distinct
+integers do the work; the $\sin$ and $\cos$ pieces are mutually
+orthogonal for the same reason after rescaling by $\sqrt{\pi}$.
+
+**2.** The residual $r = f - P_S f$ satisfies $\langle r, \phi_j\rangle
+= \langle f, \phi_j\rangle - \langle f, \phi_j\rangle = 0$ for every $j$,
+so $f$ splits into orthogonal pieces and Pythagoras gives $\|f\|^2 =
+\|P_S f\|^2 + \|r\|^2 \geq \sum_{k \leq N} |\langle f, \phi_k\rangle|^2$,
+which is Bessel; letting $N$ grow, the coefficient sums stay bounded by
+$\|f\|^2$.
+
+**3.** For coefficients $a_k$ the squared error expands as $\|f\|^2 -
+2\operatorname{Re} \sum_k \overline{a_k} \langle f, \phi_k\rangle +
+\sum_k |a_k|^2$; completing the square in each $a_k$ shifts the minimum
+to $a_k = \langle f, \phi_k\rangle$, where the value drops to $\|f\|^2 -
+\sum_k |\langle f, \phi_k\rangle|^2$: the pairing coefficients are the
+best approximation, and nothing else in the span beats them.
+
+**4.** Pythagoras on tails: the squared norm of any finite block
+$\sum_{k > m}^{n} c_k \phi_k$ equals $\sum_{k > m}^{n} |c_k|^2$, the
+tail of a convergent series, so the partial sums are Cauchy in $L^2$;
+Section 4's Riesz-Fischer completeness hands over the $L^2$ limit.
+
+**5.** The normalised waves $\sin(n_k x)/\sqrt{\pi}$ are orthonormal for
+distinct $n_k$, so Bessel places their pairings with $f$ inside
+$\ell^2$; a square-summable sequence tends to zero, hence $\langle f,
+\sin(n_k x)\rangle \to 0$ however fast $n_k$ climbs: high-frequency
+pairings die in mean square.
+
+**6.** Parseval is the case where the residual vanishes after $N$ goes
+to infinity: every $f \in L^2$ is reached because the trigonometric
+polynomials are dense in $L^2$ on the circle, closing the span. Density
+is the one fact separating the inequality from the identity, and the
+convergence theorem stated earlier in this section spends it.
+
+**7.** The projection residual $X - Y$ pairs to zero against everything
+in the subspace, and any bounded $\mathcal{G}$-measurable $Z$ belongs
+there, so $\mathbb{E}[(X - Y)Z] = 0$; that is exactly the partial-average
+characterisation of $Y$ as the best mean-square guess given the
+information $\mathcal{G}$.
+
+**8.** Take any nonzero $f$ orthogonal to the whole closed span: every
+coefficient vanishes, so the series converges to zero while $\|f\| > 0$,
+and Bessel holds with a strict gap. The expansion sees only the
+projection onto the span; what it misses is the orthogonal complement,
+and density is what would have emptied it.
+
+The trap is reading Bessel's bound term by term: the content is
+square-summability of the whole coefficient sequence, and the $\ell^2$
+membership is exactly what drives mean-square convergence of the tails.
+
+</div>
+</details>
+
+:::
+
 ## 8. The Laws of Large Numbers and the Central Limit Theorem
 
 **Ponder (attempt the theorem).** Flip a fair coin $n$ times; the

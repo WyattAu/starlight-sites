@@ -562,6 +562,142 @@ The trap is applying the chain rule at a point where only one factor is differen
 
 :::
 
+**Bounded partials, and what a region's shape can spoil.** The
+bounded-partials theorem (Rudin's 9.7) runs Section 5's machinery toward a
+bonus conclusion: if all first partials of $f$ exist and are bounded on an
+open ball, then $f$ is continuous there. The proof walks from $p$ to
+$p + h$ along the coordinate directions one leg at a time; the one-variable
+mean value theorem prices each leg at a partial derivative at an
+intermediate point, and a bound $B$ on all partials sums the legs into
+$\|f(p + h) - f(p)\| \leq nB\|h\|$-style control: continuity with a
+Lipschitz flavour. Three sharpness notes live in the hypotheses. Boundedness
+is a neighbourhood condition, not a pointwise one: Section 4's monster
+carries both partials at the origin, each equal to $0$, yet is
+discontinuous there, because its partials blow up on every neighbourhood.
+Continuity in each variable separately is a weaker certificate still, and
+the same monster refutes the upgrade. Existence of every directional
+derivative is weaker than differentiability too: for $f(x, y) =
+\frac{x^2 y}{x^4 + y^2}$ (extended by $0$), the quotient along a direction
+$(a, b)$ with $b \neq 0$ tends to $\frac{a^2}{b}$, so every directional
+derivative exists yet the assignment is not linear in the direction, while
+the parabolic path $y = x^2$ holds the value $\frac{1}{2}$ off the origin:
+two paths, disagreement, no joint limit. Last, the region's geometry: the
+leg-by-leg argument needs every leg inside the region, which convexity or
+the ball buys for free. On a non-convex region the continuity conclusion
+survives (it is local; balls inside the region suffice), but global control
+does not: the polar angle $\theta$ on the slit annulus satisfies
+$\|\nabla \theta\| \leq 1$, is continuous, and still differs by nearly
+$2\pi$ between the two sides of the slit, whose chord exits the region.
+And the zero-gradient companion (Rudin's 9.10): all partials vanishing on
+an open convex set force $f$ constant, by one segment and the chain rule.
+
+:::note[Quick check]
+
+1. (M) Prove: if all first partials of $f$ are bounded by $B$ on an open
+   ball, then $f$ is continuous there, by walking the coordinate legs and
+   pricing each with the one-variable mean value theorem.
+2. (M) Identify the step of that proof where the region's shape enters,
+   and explain why working inside a ball makes the shape condition free.
+3. (H) Section 4's monster $g = xy/(x^2 + y^2)$ has both partials equal
+   to $0$ at the origin yet is discontinuous there. Reconcile this with
+   the bounded-partials theorem by examining the partials near the origin.
+4. (E) The monster is continuous along each axis-parallel slice through
+   the origin. Decide what such slice-wise continuity certifies about the
+   two-dimensional limit.
+5. (H) For $f(x, y) = \frac{x^2 y}{x^4 + y^2}$ with $f(0, 0) := 0$,
+   compute the difference quotient along an arbitrary direction $(a, b)$,
+   and exhibit a path to the origin on which $f$ stays away from
+   $f(0, 0)$.
+6. (M) Prove: if every partial derivative of $f$ vanishes on an open
+   convex set, then $f$ is constant there.
+7. (M) Explain why the constant-value conclusion survives on any
+   connected open region, and what convexity was really buying in the
+   one-segment proof.
+8. (H) On the slit annulus the polar angle $\theta$ satisfies
+   $\|\nabla \theta\| \leq 1$ and is continuous, yet two points across
+   the slit at distance about $0.02$ carry $\theta$-values apart by
+   nearly $2\pi$. Diagnose which step of the segment argument dies, and
+   what this says about global estimates on non-convex regions.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 3: compute the partial of $g$ with respect to $x$ for $(x, y)$ off
+the origin and evaluate it on the line $x = 0$; the output $1/y$ tells
+you what the boundedness hypothesis forbids.
+
+Slot 8: the chord between the two points crosses the slit, so it is not
+available as a route; the mean value theorem prices legs only where the
+legs live.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Walk from $p$ to $p + h$ along one coordinate direction at a time;
+each leg is a one-variable function on an interval inside the ball, so
+the mean value theorem converts its change into a partial at some
+intermediate point, bounded by $B$; summing over the $n$ legs gives
+$|f(p + h) - f(p)| \leq nB\|h\|_{\infty} \leq nB\|h\|$, which dies as
+$h \to 0$: continuity, with the sharper shape of a Lipschitz estimate.
+The tempting shortcut applies the mean value theorem to the whole chord
+at once; only the leg-by-leg version is licensed by partial derivatives
+alone.
+
+**2.** Every leg of the walk must stay inside the region where the
+partials exist and are bounded; a ball contains each coordinate segment
+from $p$ to $p + h$ automatically, so inside a ball the shape condition
+costs nothing.
+
+**3.** Off the axes the partial in $x$ reads $\frac{y(y^2 - x^2)}{(x^2 +
+y^2)^2}$, which on the line $x = 0$ equals $\frac{1}{y}$ and blows up as
+$y \to 0$: the partials are unbounded on every neighbourhood of the
+origin, so the theorem's hypothesis is never in force there. The result
+shows the uniform bound was doing real work, not decoration.
+
+**4.** Nothing about the joint limit: axis-parallel slices sample only
+the coordinate directions, while the two-dimensional limit sees every
+path; the monster's diagonal value disagrees with its axis value, so the
+joint limit fails despite clean slices.
+
+**5.** The quotient along $(a, b)$ is $\frac{a^2 b}{t^2 a^4 + b^2}$,
+which tends to $\frac{a^2}{b}$ for $b \neq 0$ (and is identically $0$
+when $b = 0$), so a directional derivative exists in every direction,
+but the values are not linear in $(a, b)$. Along the parabola $y = x^2$
+the function equals $\frac{1}{2}$ for all $x \neq 0$, so $f$ is
+discontinuous at the origin: existence of all directional derivatives
+certifies nothing about continuity, let alone differentiability.
+
+**6.** Join $x$ to $y$ by the segment, which convexity keeps inside the
+set; the restriction $g(t) = f(x + t(y - x))$ has derivative
+$Df \cdot (y - x) = 0$ along it, so the one-variable result makes $g$
+constant and $f(x) = f(y)$.
+
+**7.** A connected open region admits polygonal routes between any two
+of its points; the argument re-runs on each straight piece, so the
+conclusion holds with finitely many segments. Convexity bought a single
+segment, a bookkeeping convenience rather than a necessary hypothesis.
+
+**8.** The straight chord is the only route the segment argument can
+price, and it exits through the slit, so no global constant multiplies
+distance into $\theta$-difference: bounded partials give continuity (a
+local property) but never a global Lipschitz bound on a region whose
+geometry forces long detours.
+
+The trap is reading the boundedness hypothesis as pointwise: both
+partials of the monster equal $0$ at the origin, yet the function is
+discontinuous there, because a uniform bound must hold on a whole
+neighbourhood and the monster's partials blow up on every one.
+
+</div>
+</details>
+
+:::
+
 ## 6. The Inverse Function Theorem
 
 **The question, made concrete.** The polar-to-cartesian map and the

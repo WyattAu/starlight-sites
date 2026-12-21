@@ -94,6 +94,125 @@ Slot 8: ask what would happen if every face entered with a plus sign -- the alte
 </div>
 </details>
 
+### 1.4 The Square and the Cube as Chains
+
+Stokes is proved simplex by simplex, so squares and cubes must enter the
+theory as chains. Tile $J^2 = [0, 1]^2$ along the diagonal into two
+triangles, $T_1$ on vertices $(0, 0), (1, 0), (1, 1)$ and $T_2$ on
+vertices $(0, 0), (1, 1), (0, 1)$; the affine vertex maps from $\Delta^2$
+both have determinant $1$, so the singular simplices $\sigma_1,
+\sigma_2$ preserve orientation, and $\sigma_1 + \sigma_2$ is a 2-chain
+whose image is the square. The boundary algebra does the tiling's
+bookkeeping: the diagonal is a face of both triangles and the two induced
+traversals run opposite ways, so that pair cancels and the boundary of
+the chain is the oriented loop around the four sides. The cube $J^3$
+splits into six tetrahedra, one for each ordering $x_{\sigma(1)} \leq
+x_{\sigma(2)} \leq x_{\sigma(3)}$ of the coordinates; every interior
+triangle belongs to two of them with opposite induced orientations, so
+the cube chain's boundary is the six face squares, each itself tiled by
+two triangles. This is why Stokes holds beyond simplices: the integral
+over a region is the sum over its tiling pieces, the per-simplex
+identities add, and the shared interior faces cancel in pairs.
+
+:::note[Quick check]
+
+1. (E) Exhibit affine maps from $\Delta^2$ onto $T_1$ and $T_2$, and
+   compute both determinants to confirm the tiles preserve orientation.
+2. (M) Compute $\partial(\sigma_1 + \sigma_2)$ edge by edge, and locate
+   the pair of terms that annihilate.
+3. (M) Match the surviving edges with signs to the counterclockwise loop
+   around the square's four sides.
+4. (M) Verify the six regions $x_{\sigma(1)} \leq x_{\sigma(2)} \leq
+   x_{\sigma(3)}$ cover the cube and overlap only along shared faces.
+5. (H) Prove that an interior triangle of the cube tiling inherits
+   opposite orientations from the two tetrahedra containing it.
+6. (M) Deduce the cube chain's boundary from the cancellation: state
+   which 2-simplices survive and where they sit.
+7. (H) Assemble Stokes on the square from Stokes on the two triangles:
+   add the per-simplex identities and account for every cancelling term.
+8. (H) Tile an L-shaped region by three unit squares along the same
+   diagonal pattern, run the cancellation, and check that the surviving
+   boundary is the outer loop with the shared interior edges gone.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: read the shared triangle once inside each tetrahedron's boundary;
+the two face maps differ by a transposition of vertices, an odd
+permutation, so the induced signs are opposite.
+
+Slot 8: every edge interior to the region belongs to exactly two squares
+and is traversed once per owner in opposite directions; only edges with a
+single owner survive.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** For $T_1$ the vertex images $(0, 0), (1, 0), (1, 1)$ give the
+matrix $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ with determinant
+$1$; for $T_2$ the images $(0, 0), (1, 1), (0, 1)$ give
+$\begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix}$, also determinant $1$.
+Both tiles carry the standard orientation, so the chain sums without any
+sign repair.
+
+**2.** $\partial T_1$ carries the bottom edge and the right edge with
+coefficient plus one, and the diagonal with minus one; $\partial T_2$
+carries the top edge with plus one, the left edge with minus one, and the
+diagonal with plus one. Adding, the diagonal appears twice with
+coefficients minus one and plus one: those terms annihilate, and the four
+side edges remain.
+
+**3.** The survivors run left to right along the bottom, bottom to top on
+the right, right to left along the top, and downward on the left edge
+(the minus sign reads as a reversed traversal): together they trace the
+perimeter counterclockwise, so the chain boundary is the oriented outer
+loop.
+
+**4.** Every triple in $[0, 1]^3$ has its coordinates in some order, so
+one of the six regions contains it; interiors of regions with different
+orderings are disjoint, since strict inequalities cannot hold in two
+different orders at once, and a point satisfying two orderings exactly
+has two equal coordinates, which places it on a shared face: overlap is
+confined to measure-zero faces.
+
+**5.** Two tetrahedra meeting along a triangle have orderings differing
+by one adjacent swap, a transposition of the parameter vertices; the face
+maps therefore differ by an odd permutation, and an odd permutation
+flips the orientation sign. The shared face is consequently counted once
+with weight plus one and once with weight minus one.
+
+**6.** All interior triangles cancel in pairs, so the surviving pieces
+are the faces of the cube: six unit squares, each oriented outward, each
+entering as the two-triangle tiling of the square described above.
+
+**7.** Additivity splits the integral over the 2-chain into two triangle
+integrals; Stokes on each triangle rewrites those as boundary integrals;
+the two copies of the diagonal cancel on the chain side exactly as in
+slot 2, leaving the 1-form integrated over the perimeter alone. The
+square satisfies Stokes because its two triangles do and the interior
+bookkeeping nets to zero.
+
+**8.** Each edge shared by two squares is traversed once per owner in
+opposite directions, so those copies cancel; the surviving signed edges
+are precisely those owned by a single square, and they compose into the
+region's outer loop. The outcome is independent of the diagonal chosen
+per square, because changing a tile's diagonal only rearranges interior
+pieces.
+
+The trap is summing boundary pieces without their signs: the cancellation
+is an algebraic fact about coefficients plus and minus one on a shared
+face, not a visual impression that the inner lines disappear.
+
+</div>
+</details>
+
+:::
+
 ## 2. The Degree of a Proper Map
 
 ### 2.1 Degree for Maps $S^n \to S^n$

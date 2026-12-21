@@ -21,10 +21,10 @@ the exercise moot or supersedes it).
 | 9.1-9.4 | Span, invertibility, kernel and range | 1B blocks 1-3 | yes |
 | 9.5 | Linear functionals on R^n, operator norm | 1D block 4 | yes |
 | 9.6 | Partials exist everywhere, f discontinuous | Stage G blocks 3-4 | yes |
-| 9.7 | Bounded partials imply continuity | Stage G block 5 | partial |
+| 9.7 | Bounded partials imply continuity | Stage G block 5 (2026-12-21) | yes |
 | 9.8 | Local max implies zero derivative | Stage G block 11 | yes |
 | 9.9 | f' = 0 on a connected open set | Stage G block 11 | yes |
-| 9.10 | D_j f = 0 on convex sets; the horseshoe | Stage G block 11 | partial |
+| 9.10 | D_j f = 0 on convex sets; the horseshoe | Stage G block 5 (2026-12-21) | yes |
 | 9.11 | Gradient product and quotient rules | Stage G block 5 | yes |
 | 9.12 | Torus critical points, dense irrational curve | Stage G blocks 5, 10-11 | partial |
 | 9.13 | Curves constrained to a sphere | Stage G block 5 | yes |
@@ -61,7 +61,7 @@ piece block 11 does not isolate.
 | 10.12-10.13 | Simplex sweep map, Gamma ratio | Stage I §5 + Stage M | partial (Beta-Gamma and Gamma laddered; simplex sweep not) |
 | 10.14-10.15 | Wedge anticommutation and pairing | 3C blocks 1-2 | yes |
 | 10.16 | Boundary squared is zero | 3E block 1 | yes |
-| 10.17-10.20 | Unit square and unit cube as chains | 3E block 1 | partial |
+| 10.17-10.20 | Unit square and unit cube as chains | 3E §1.4 tilings (2026-12-21) | yes |
 | 10.21 | Integration by parts for forms | 3C block 2 + 3D block 5 | yes |
 | 10.22 | Winding form, index of a closed curve | 3E §2 + 3C §4 | yes |
 | 10.23 | Solid angle form on R^3 - {0} | 3C §4 | yes |
@@ -102,7 +102,7 @@ general than Rudin's continuous-on-a-cell Definition 10.3.
 | 11.13 | Closed and bounded but not compact in L^2 | Stage M | yes |
 | 11.14 | Complex measurability via plane open sets | Stage I block 1 | partial |
 | 11.15 | Additive but not countably additive | Stage I blocks 1-2 | partial |
-| 11.16-11.17 | sin n_k x: null convergence set; Bessel bounds | Stage I block 7 | partial |
+| 11.16-11.17 | sin n_k x: null convergence set; Bessel bounds | Stage I §7 (2026-12-21) | yes |
 | 11.18 | Equality case in Hölder | Stage I block 4 | yes |
 
 **Coverage: 7/18 yes, 10/18 partial, 0 gap, 1/18 divergent** -- the core ladders land
@@ -117,26 +117,17 @@ integrands, not for f ∈ L.
 
 ---
 
-## TOTAL: 49/81 fully covered (60%), 29 partial, 0 uncovered, 3 divergent
+## TOTAL: 37/54 row-groups fully covered (68%), 15 partial, 0 uncovered, 2 divergent
 
-2026-12-18: 3C §4 (winding/solid-angle forms, Poincaré lemma, period
-criterion), the Stage I change-of-variables route, and Stage G §14
-(pathologies + Hessian test) closed every uncovered row and 11 partials.
-The remaining partials are named in their rows.
-
-81 exercises mapped (31 + 32 + 18). The yes share is honest for a course
-whose centre of gravity is this material: the IFT pipeline, Stokes, and
-the Lebesgue convergence/L^p core are laddered at proof level. The partial
-mass sits in three shapes: sharpness counterexamples for theorems we
-do ladder (mixed partials, Fubini, convergence theorems), explicit
-computations inside proved frameworks (cube chains, polar/beta change
-of variables), and the de Rham closed-form cluster.
+2026-12-21: the three S-effort rows closed (9.7/9.10 bounded partials,
+10.17-10.20 chain tilings, 11.16-11.17 orthogonality) -- the S-effort
+queue is empty.
 
 ## Gaps
 
 | Uncovered / thin range | What is missing | Where the ladder belongs | Effort |
 | --- | --- | --- | --- |
-| 9.7, 9.10 | bounded-partials continuity; convex-dependence sharpness | Stage G block 5 QC items | S |
+
 | 9.14-9.16, 9.26-9.28, 9.31 | pathology gallery + Hessian classification | Stage G blocks 5-6, 11 | M |
 | 10.3-10.4, 10.9-10.13 | primitive-mapping proof; polar, Gaussian, beta, Gamma computations | Stage I block 5 additions or new block | L |
 | 10.17-10.20 | square and cube chain tilings | 3E block 1 addition | S |

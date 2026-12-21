@@ -52,9 +52,7 @@ table, with the round's closures removed:
 
 | Gap | Where | Effort |
 | --- | --- | --- |
-| 9.7, 9.10: bounded-partials continuity; convex sharpness | Stage G block 5 | S |
-| 10.17-10.20: square/cube chain tilings | 3E block 1 | S |
-| 11.16-11.17: orthogonality applications | Stage I block 7 | S |
+| The three S-effort rows (9.7/9.10 bounded partials, 10.17-10.20 tilings, 11.16-11.17 orthogonality) | **closed** — 2026-12-21 (Stage G block 5, 3E §1.4, Stage I §7) |
 | 10.29-10.32: Gram identity, Green identities, Möbius | 3D blocks 2-3, 6 | M |
 | 11.3-11.15 cluster: a.e. FTC, Fubini caution, measurability | Stage I blocks 2-5 | M |
 
