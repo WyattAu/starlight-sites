@@ -34,6 +34,10 @@ jobs:
       all: ${{ steps.sites.outputs.all }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Full history so changed-site detection can diff against the
+          # last-good-deploy tag.
+          fetch-depth: 0
       - name: Fetch the last-good-deploy tag
         # actions/checkout places tags at refs/tags/*, never at
         # refs/remotes/origin/*. The tag is also force-moved by mark-good on
@@ -134,10 +138,6 @@ jobs:
           else
             echo "content=false" >> "$GITHUB_OUTPUT"
           fi
-        with:
-          # Full history so changed-site detection can diff against the
-          # last-good-deploy tag.
-          fetch-depth: 0
 
 
       - uses: oven-sh/setup-bun@v2
