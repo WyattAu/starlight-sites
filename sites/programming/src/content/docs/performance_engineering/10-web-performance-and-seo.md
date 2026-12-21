@@ -78,7 +78,9 @@ the render tree, and **no pixels appear until all render-blocking CSS of the
 critical path has arrived**; synchronous scripts block the parser outright. LCP
 decomposes along that path:
 
-$$T_{\text{LCP}} = T_{\text{TTFB}} + T_{\text{render-block}} + T_{\text{resource}} + T_{\text{paint}}$$
+$$
+T_{\text{LCP}} = T_{\text{TTFB}} + T_{\text{render-block}} + T_{\text{resource}} + T_{\text{paint}}
+$$
 
 and the decomposition is the diagnostic: the term that dominates names the
 fix. A LCP dominated by time-to-first-byte is an origin problem (server work,
