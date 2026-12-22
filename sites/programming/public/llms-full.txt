@@ -5639,6 +5639,35 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ---
 
+## Index
+URL: https://programming.wyattau.com/compilation_model/
+
+Every C++ program passes through a pipeline most developers never inspect: preprocessing, parsing into an AST, optimization as IR, code generation, and linking. Understanding that pipeline explains the errors and the costs that otherwise feel arbitrary -- ODR violations, link-order mysteries, template bloat, and why header-based builds scale so badly.
+
+This track has two chapters. The first follows one source file all the way to a binary, using real tool switches (-Xclang -ast-dump, -emit-llvm, -fdump-tree-all) so you can watch each stage yourself. The second covers C++20 modules: named modules, binary module interface files (.pcm, .gcm), module mappers, and how building consumers differs across GCC, Clang, and MSVC.
+
+## Who should read this track
+
+C++ developers who want to reason about build behavior rather than memorize fixes: anyone debugging linker errors, tuning build times, or evaluating a migration to modules. It is also the foundation for the toolchain track's build-system chapter.
+
+## Reading order
+
+1. [Translation](./1_translation/) -- preprocessing to AST, symbol visibility, the linker, binary formats, and name mangling.
+2. [Modules](./2_modules/) -- module interfaces, BMI files, compilation of importers, and per-compiler module mapper differences.
+
+## What you will be able to do
+
+- Dump and read the AST, LLVM IR, and assembly for a translation unit.
+- Explain how symbols survive from source to link and why visibility rules exist.
+- Build, consume, and debug C++20 named modules on all three major compilers.
+- Diagnose ODR and mangling problems from the binary side instead of guessing.
+
+## Prerequisites
+
+Comfort with the C++ compile-and-run loop and the shell. No prior compiler experience needed. Pair with [Environment and Toolchain](../enviroment_and_toolchain/) for the surrounding build and dependency machinery.
+
+---
+
 ## Linker
 URL: https://programming.wyattau.com/compilation_model/1_translation/3_linker/
 
@@ -14073,6 +14102,36 @@ This section provides comprehensive study materials and resources. Content is or
 ## Study Tips
 
 Begin with the introductory material before progressing to advanced topics. Use the practice problems to test your understanding and identify areas for further study.
+
+---
+
+## Index
+URL: https://programming.wyattau.com/concurrency/
+
+Modern CPUs offer many cores, and concurrency is how software uses them -- or squanders them. This track covers the three layers you must understand to write concurrent C++ that is correct, not just compiled: threads and synchronization primitives (jthread, mutexes, condition variables), the C++ memory model that defines what other threads are allowed to see (atomics, ordering, false sharing), and the cooperative world of coroutines and async I/O that scales beyond thread counts.
+
+The emphasis is on failure modes: data races, deadlocks, lost wakeups, and the subtle bugs that only appear under load. Each chapter works through real code so the failure is visible before the fix.
+
+## Who should read this track
+
+C++ developers building services, runtimes, or anything that must stay responsive under parallel load. Read it if you have ever added a mutex "to be safe" without being able to say what it protects.
+
+## Reading order
+
+1. [Threading and Synchronization](./1_threading_and_synchronization/) -- threads, jthread, data races, mutexes, deadlocks, condition variables, and thread_local storage.
+2. [Memory Model and Atomics](./2_memory_model_and_atomics/) -- the happens-before contract, memory ordering, and detecting false sharing with perf c2c.
+3. [Coroutines and Async I/O](./3_coroutines_and_async_io/) -- coroutine frames, the promise and awaiter protocol, generators, task scheduling, and futures.
+
+## What you will be able to do
+
+- Identify and eliminate data races using both reasoning and tooling.
+- Choose the weakest synchronization primitive that is still correct.
+- Read and write coroutine-based code: frames, promises, awaiters, and schedulers.
+- Decide when threads suffice and when async I/O is the better scaling story.
+
+## Prerequisites
+
+Working C++ including classes and templates. The [Performance Engineering](../performance_engineering/) chapters on atomics and blocking vs non-blocking I/O are the hardware-level companion to this track; the [Object-Oriented](../object_oriented/) track covers the class mechanics used in awaiter design.
 
 ---
 
@@ -26919,6 +26978,37 @@ The four tools discussed in this section are most effective when used together a
 
 ---
 
+## Index
+URL: https://programming.wyattau.com/enviroment_and_toolchain/
+
+Most C++ friction starts before the first line of code: which compiler, which standard, which build generator, which package manager. This track turns the toolchain from folklore into a system you control.
+
+Four chapters cover the full loop. First, compilers and standards: installing and switching GCC and Clang, ABI compatibility across standard library implementations, cross-compilation toolchains, and linker configuration. Second, CMake as a build system: target types, usage requirements, and how include and link properties propagate between targets. Third, dependency management: vcpkg and Conan, reproducible builds, binary caches, and what reproducibility actually requires. Fourth, the development environment: clangd, compile_commands.json, clang-tidy integration, and per-project configuration with .clangd.
+
+## Who should read this track
+
+Anyone setting up or inheriting a C++ project -- new hires on an existing codebase, students tired of "it works on my machine", and maintainers who want reproducible CI. Start here if you are new to the site; every other track assumes a working toolchain.
+
+## Reading order
+
+1. [Compiler and Standards](./1_compiler_and_standards/) -- install, switch, and reason about GCC, Clang, standards, and ABI.
+2. [Build System](./2_build_system/) -- CMake targets, libraries, and usage requirements done right.
+3. [Dependency Management](./3_dependency_management/) -- vcpkg, Conan, lockfiles, and reproducible builds.
+4. [Development Environment Analysis](./4_development_enviroment_analysis/) -- clangd, compile_commands.json, and editor-grade tooling.
+
+## What you will be able to do
+
+- Run and switch multiple compiler versions without breaking a build.
+- Model a project as CMake targets whose dependencies propagate automatically.
+- Fetch dependencies deterministically and verify builds are reproducible.
+- Configure clangd and clang-tidy so the editor matches the real build.
+
+## Prerequisites
+
+Basic shell use and having written some C++ before. The [Compilation Model](../compilation_model/) track explains what the tools in this track are driving; read it next for depth on the compiler side.
+
+---
+
 ## Installing Compiler
 URL: https://programming.wyattau.com/enviroment_and_toolchain/1_compiler_and_standards/1_installing_compiler/
 
@@ -39368,6 +39458,35 @@ This section provides comprehensive study materials and resources. Content is or
 ## Study Tips
 
 Begin with the introductory material before progressing to advanced topics. Use the practice problems to test your understanding and identify areas for further study.
+
+---
+
+## Index
+URL: https://programming.wyattau.com/function_architecture/
+
+Functions look like the simplest unit in C++ and hide the most machinery. Choosing among overloads, passing arguments across an ABI boundary, capturing state in a lambda, erasing a type behind an interface, throwing or returning an error -- each decision has a defined mechanism and a cost. This track opens those mechanisms.
+
+Two chapters. The first, function mechanics, covers overload resolution, calling conventions, lambdas and captures, type erasure (from function pointers to std::function), and interoperability with C code. The second, error handling, follows exceptions down to the ABI (zero-cost unwinding), defines exception safety guarantees, weighs noexcept, and compares the value-based alternatives: std::optional, std::variant, and std::expected.
+
+## Who should read this track
+
+C++ developers who want their API choices to be deliberate: which parameter types to accept, when a lambda beats a virtual, whether a function may throw and what that costs. It also serves anyone maintaining code that mixes C++ with C libraries.
+
+## Reading order
+
+1. [Function Mechanics](./1_function_mechanics/) -- overload resolution, calling conventions, lambdas, type erasure, and C interop.
+2. [Error Handling](./2_error_handling/) -- the exception ABI, safety guarantees, noexcept, optional, variant, and expected.
+
+## What you will be able to do
+
+- Predict which overload the compiler picks and design overload sets that behave.
+- Explain what a call costs across an ABI boundary and when inlining removes it.
+- Pick between exceptions, expected, and optional with a defensible rationale.
+- Write exception-safe code and state its guarantee level honestly.
+
+## Prerequisites
+
+Solid C++ basics (classes, templates at a reading level). The [Object-Oriented](../object_oriented/) track complements this one: virtual dispatch and inheritance are the type-erasure story told from the class side. The [Performance Engineering](../performance_engineering/) track quantifies the runtime costs introduced here.
 
 ---
 
@@ -52842,6 +52961,45 @@ The trap is treating allocation as free because its syntax is free: the instinct
   counters and profilers that decide whether any of this chapter applies to you.
 - [Smart Pointers and Ownership](/performance_engineering/04-smart-pointers-and-ownership/) -- who
   frees the allocation, the other half of the contract this chapter assumes.
+
+---
+
+## Index
+URL: https://programming.wyattau.com/performance_engineering/
+
+Performance engineering is the discipline of making software fast by understanding *where the time actually goes*, not by guessing. This track walks from the hardware up: the memory hierarchy explains why the CPU waits, measurement gives you evidence before you tune, and the later chapters apply that discipline to allocators, atomics, I/O, batching, compilation, virtualization, and finally the web, where crawlers turn speed into ranking.
+
+Every chapter follows the same rule: measure before tuning. The worked examples are cited from the maintainer's actual code estate, so each technique comes with real numbers rather than toy benchmarks.
+
+## Who should read this track
+
+Engineers shipping C++ services or sites who suspect they have a performance problem but want to spend effort where it pays. You need working C++ and comfort with the command line; no prior profiling experience is assumed.
+
+## Reading order
+
+Read the chapters in order -- each builds on the vocabulary of the previous one:
+
+1. [The Memory Hierarchy: Why the CPU Waits](./01-the-memory-hierarchy) -- caches, latency gaps, and why data layout dominates.
+2. [Measuring Before Tuning](./02-measuring-before-tuning) -- profilers, counters, and baselines.
+3. [Heap Memory and Allocators: The Cost of new](./03-heap-memory-and-allocators) -- what an allocation really costs.
+4. [Smart Pointers and Ownership: Zero-Cost Discipline](./04-smart-pointers-and-ownership) -- ownership models that stay out of the hot path.
+5. [Atomics and Memory Ordering: The Contract Beneath the Lock](./05-atomics-and-memory-ordering) -- relaxed, acquire, release, and what they buy.
+6. [Blocking vs Non-blocking I/O: Who Waits, and Where](./06-blocking-vs-nonblocking-io) -- threads, event loops, and idle time.
+7. [Batching: The Fixed Cost You Forgot You Were Paying](./07-batching) -- amortizing syscalls, round trips, and allocations.
+8. [Compile Time vs Runtime: Pay Now or Pay Every Call](./08-compile-time-vs-runtime) -- moving work to build time.
+9. [Virtualization and NUMA: The Tax Before the Tuning](./09-virtualization-and-numa) -- what the hypervisor and topology cost you.
+10. [Web Performance and SEO: Measuring What the Crawler Sees](./10-web-performance-and-seo) -- Core Web Vitals and search impact.
+
+## What you will be able to do
+
+- Find the real bottleneck with a profiler before changing any code.
+- Predict cache behavior from data layout and fix hot loops accordingly.
+- Choose between locks, atomics, and non-blocking I/O with justified memory ordering.
+- Connect backend latency and page metrics to measurable SEO outcomes.
+
+## Prerequisites
+
+Solid C++ fundamentals (functions, classes, templates at a reading level). The [Environment and Toolchain](../enviroment_and_toolchain/) track helps you build and profile locally; the [Concurrency](../concurrency/) track expands on chapters 5 and 6 if threading is your focus.
 
 ---
 
