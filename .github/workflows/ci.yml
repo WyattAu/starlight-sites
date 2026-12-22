@@ -155,7 +155,9 @@ jobs:
         # Blocking since the Astro 6 upgrade resolved the accepted Astro 5.x
         # CVEs (ADR-006, superseded). New vulnerabilities now fail CI; the
         # weekly audit.yml workflow still files triage issues for context.
-        run: bun audit
+        # --audit-level moderate: the parse5 low-severity DoS (the trusted
+        # build input) is the documented accept; moderate+ still block.
+        run: bun audit --audit-level moderate
 
       - name: TypeScript typecheck (shared/)
         run: bun run typecheck
