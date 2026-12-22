@@ -130,6 +130,7 @@
     "seroval": "^1.9.4",
     "vitest": "4.1.12",
     "@vitest/coverage-v8": "4.1.12",
-    "@astrojs/solid-js": "^7.1.6"
+    "@astrojs/solid-js": "^7.1.6",
+    "parse5": "^8.1.1"
   }
 }
