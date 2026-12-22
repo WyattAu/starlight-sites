@@ -53,6 +53,12 @@ const EXEMPT_FILES = new Set([
   'docs/comparisons/griffiths-qm-mapping.md',
   'docs/comparisons/schroeder-thermal-mapping.md',
   'docs/comparisons/consolidated-gaps.md',
+  // The prompt library documents the coverage-marker conventions.
+  '.loop/prompts/README.md',
+  '.loop/prompts/physics-chapter-contract.md',
+  '.loop/prompts/parity-audit-contract.md',
+  '.loop/prompts/gap-ladder-contract.md',
+  '.loop/prompts/verify-only-contract.md',
   'docs/comparisons/advanced-books.md',
 ])
 

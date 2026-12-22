@@ -4,6 +4,8 @@
 Subcommands:
   fix <name>...   run the named fixers (tables, asides, math, sync, llms, course-map)
   check [name...] run the named checkers (default: all) -- CI-equivalent fast bundle
+  fix-dry <name>... sandbox-preview: the fixers run in a throwaway
+                  worktree; the unified diff prints for review before apply
   all             run every fixer in the safe order, then re-check
   list            list the available fixers and checkers
 
@@ -56,6 +58,24 @@ def run(cmd):
     return subprocess.run(cmd, cwd=str(root())).returncode
 
 
+def fix_dry(names):
+    """Roadmap #56: run the fixers in a throwaway worktree and print the
+    unified diff -- the sandbox preview reviewed before apply."""
+    import tempfile
+    wt = tempfile.mkdtemp(prefix="content-fixer-dry-")
+    subprocess.run(["git", "worktree", "add", "--force", wt,
+                    "HEAD"], cwd=str(root()), check=True)
+    try:
+        for n in names:
+            subprocess.run(FIXERS[n], cwd=wt, check=False)
+        diff = subprocess.run(["git", "diff"], cwd=wt,
+                              capture_output=True, text=True).stdout
+        print(diff or "(no changes)")
+    finally:
+        subprocess.run(["git", "worktree", "remove", "--force", wt],
+                       cwd=str(root()), check=False)
+
+
 def main(argv):
     if len(argv) < 2 or argv[1] in ("-h", "--help", "help"):
         print(__doc__)
@@ -79,6 +99,13 @@ def main(argv):
             print(f"unknown checkers: {bad}", file=sys.stderr)
             return 2
         return max(run(CHECKS[n]) for n in names)
+    if cmd == "fix-dry":
+        bad = [n for n in names if n not in FIXERS]
+        if bad or not names:
+            print(f"unknown fixers: {bad or '(none given)'}", file=sys.stderr)
+            return 2
+        fix_dry(names)
+        return 0
     if cmd == "all":
         for n in ALL_ORDER:
             if run(FIXERS[n]) != 0:
