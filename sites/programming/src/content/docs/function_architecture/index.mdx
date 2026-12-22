@@ -1,0 +1,29 @@
+---
+title: The Function Architecture Track
+description: How functions really work -- overload resolution, calling conventions, lambdas, type erasure, C interop, and error handling.
+date: 2026-12-22T00:00:00+00:00
+---
+
+Functions look like the simplest unit in C++ and hide the most machinery. Choosing among overloads, passing arguments across an ABI boundary, capturing state in a lambda, erasing a type behind an interface, throwing or returning an error -- each decision has a defined mechanism and a cost. This track opens those mechanisms.
+
+Two chapters. The first, function mechanics, covers overload resolution, calling conventions, lambdas and captures, type erasure (from function pointers to std::function), and interoperability with C code. The second, error handling, follows exceptions down to the ABI (zero-cost unwinding), defines exception safety guarantees, weighs noexcept, and compares the value-based alternatives: std::optional, std::variant, and std::expected.
+
+## Who should read this track
+
+C++ developers who want their API choices to be deliberate: which parameter types to accept, when a lambda beats a virtual, whether a function may throw and what that costs. It also serves anyone maintaining code that mixes C++ with C libraries.
+
+## Reading order
+
+1. [Function Mechanics](./1_function_mechanics/) -- overload resolution, calling conventions, lambdas, type erasure, and C interop.
+2. [Error Handling](./2_error_handling/) -- the exception ABI, safety guarantees, noexcept, optional, variant, and expected.
+
+## What you will be able to do
+
+- Predict which overload the compiler picks and design overload sets that behave.
+- Explain what a call costs across an ABI boundary and when inlining removes it.
+- Pick between exceptions, expected, and optional with a defensible rationale.
+- Write exception-safe code and state its guarantee level honestly.
+
+## Prerequisites
+
+Solid C++ basics (classes, templates at a reading level). The [Object-Oriented](../object_oriented/) track complements this one: virtual dispatch and inheritance are the type-erasure story told from the class side. The [Performance Engineering](../performance_engineering/) track quantifies the runtime costs introduced here.

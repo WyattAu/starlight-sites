@@ -1,0 +1,31 @@
+---
+title: The Environment and Toolchain Track
+description: Compilers, build systems, dependency managers, and dev environments -- set up a C++ toolchain you can actually reason about.
+date: 2026-12-22T00:00:00+00:00
+---
+
+Most C++ friction starts before the first line of code: which compiler, which standard, which build generator, which package manager. This track turns the toolchain from folklore into a system you control.
+
+Four chapters cover the full loop. First, compilers and standards: installing and switching GCC and Clang, ABI compatibility across standard library implementations, cross-compilation toolchains, and linker configuration. Second, CMake as a build system: target types, usage requirements, and how include and link properties propagate between targets. Third, dependency management: vcpkg and Conan, reproducible builds, binary caches, and what reproducibility actually requires. Fourth, the development environment: clangd, compile_commands.json, clang-tidy integration, and per-project configuration with .clangd.
+
+## Who should read this track
+
+Anyone setting up or inheriting a C++ project -- new hires on an existing codebase, students tired of "it works on my machine", and maintainers who want reproducible CI. Start here if you are new to the site; every other track assumes a working toolchain.
+
+## Reading order
+
+1. [Compiler and Standards](./1_compiler_and_standards/) -- install, switch, and reason about GCC, Clang, standards, and ABI.
+2. [Build System](./2_build_system/) -- CMake targets, libraries, and usage requirements done right.
+3. [Dependency Management](./3_dependency_management/) -- vcpkg, Conan, lockfiles, and reproducible builds.
+4. [Development Environment Analysis](./4_development_enviroment_analysis/) -- clangd, compile_commands.json, and editor-grade tooling.
+
+## What you will be able to do
+
+- Run and switch multiple compiler versions without breaking a build.
+- Model a project as CMake targets whose dependencies propagate automatically.
+- Fetch dependencies deterministically and verify builds are reproducible.
+- Configure clangd and clang-tidy so the editor matches the real build.
+
+## Prerequisites
+
+Basic shell use and having written some C++ before. The [Compilation Model](../compilation_model/) track explains what the tools in this track are driving; read it next for depth on the compiler side.

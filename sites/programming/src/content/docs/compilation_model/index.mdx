@@ -1,0 +1,29 @@
+---
+title: The Compilation Model Track
+description: How C++ source becomes a binary -- translation, the preprocessor, AST, LLVM IR, linking, and the new modules system.
+date: 2026-12-22T00:00:00+00:00
+---
+
+Every C++ program passes through a pipeline most developers never inspect: preprocessing, parsing into an AST, optimization as IR, code generation, and linking. Understanding that pipeline explains the errors and the costs that otherwise feel arbitrary -- ODR violations, link-order mysteries, template bloat, and why header-based builds scale so badly.
+
+This track has two chapters. The first follows one source file all the way to a binary, using real tool switches (-Xclang -ast-dump, -emit-llvm, -fdump-tree-all) so you can watch each stage yourself. The second covers C++20 modules: named modules, binary module interface files (.pcm, .gcm), module mappers, and how building consumers differs across GCC, Clang, and MSVC.
+
+## Who should read this track
+
+C++ developers who want to reason about build behavior rather than memorize fixes: anyone debugging linker errors, tuning build times, or evaluating a migration to modules. It is also the foundation for the toolchain track's build-system chapter.
+
+## Reading order
+
+1. [Translation](./1_translation/) -- preprocessing to AST, symbol visibility, the linker, binary formats, and name mangling.
+2. [Modules](./2_modules/) -- module interfaces, BMI files, compilation of importers, and per-compiler module mapper differences.
+
+## What you will be able to do
+
+- Dump and read the AST, LLVM IR, and assembly for a translation unit.
+- Explain how symbols survive from source to link and why visibility rules exist.
+- Build, consume, and debug C++20 named modules on all three major compilers.
+- Diagnose ODR and mangling problems from the binary side instead of guessing.
+
+## Prerequisites
+
+Comfort with the C++ compile-and-run loop and the shell. No prior compiler experience needed. Pair with [Environment and Toolchain](../enviroment_and_toolchain/) for the surrounding build and dependency machinery.

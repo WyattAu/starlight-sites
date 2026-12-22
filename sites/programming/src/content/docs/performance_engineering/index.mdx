@@ -1,0 +1,39 @@
+---
+title: The Performance Engineering Track
+description: From the memory hierarchy to web performance -- measure first, tune second, with worked examples drawn from real code.
+date: 2026-12-22T00:00:00+00:00
+---
+
+Performance engineering is the discipline of making software fast by understanding *where the time actually goes*, not by guessing. This track walks from the hardware up: the memory hierarchy explains why the CPU waits, measurement gives you evidence before you tune, and the later chapters apply that discipline to allocators, atomics, I/O, batching, compilation, virtualization, and finally the web, where crawlers turn speed into ranking.
+
+Every chapter follows the same rule: measure before tuning. The worked examples are cited from the maintainer's actual code estate, so each technique comes with real numbers rather than toy benchmarks.
+
+## Who should read this track
+
+Engineers shipping C++ services or sites who suspect they have a performance problem but want to spend effort where it pays. You need working C++ and comfort with the command line; no prior profiling experience is assumed.
+
+## Reading order
+
+Read the chapters in order -- each builds on the vocabulary of the previous one:
+
+1. [The Memory Hierarchy: Why the CPU Waits](./01-the-memory-hierarchy) -- caches, latency gaps, and why data layout dominates.
+2. [Measuring Before Tuning](./02-measuring-before-tuning) -- profilers, counters, and baselines.
+3. [Heap Memory and Allocators: The Cost of new](./03-heap-memory-and-allocators) -- what an allocation really costs.
+4. [Smart Pointers and Ownership: Zero-Cost Discipline](./04-smart-pointers-and-ownership) -- ownership models that stay out of the hot path.
+5. [Atomics and Memory Ordering: The Contract Beneath the Lock](./05-atomics-and-memory-ordering) -- relaxed, acquire, release, and what they buy.
+6. [Blocking vs Non-blocking I/O: Who Waits, and Where](./06-blocking-vs-nonblocking-io) -- threads, event loops, and idle time.
+7. [Batching: The Fixed Cost You Forgot You Were Paying](./07-batching) -- amortizing syscalls, round trips, and allocations.
+8. [Compile Time vs Runtime: Pay Now or Pay Every Call](./08-compile-time-vs-runtime) -- moving work to build time.
+9. [Virtualization and NUMA: The Tax Before the Tuning](./09-virtualization-and-numa) -- what the hypervisor and topology cost you.
+10. [Web Performance and SEO: Measuring What the Crawler Sees](./10-web-performance-and-seo) -- Core Web Vitals and search impact.
+
+## What you will be able to do
+
+- Find the real bottleneck with a profiler before changing any code.
+- Predict cache behavior from data layout and fix hot loops accordingly.
+- Choose between locks, atomics, and non-blocking I/O with justified memory ordering.
+- Connect backend latency and page metrics to measurable SEO outcomes.
+
+## Prerequisites
+
+Solid C++ fundamentals (functions, classes, templates at a reading level). The [Environment and Toolchain](../enviroment_and_toolchain/) track helps you build and profile locally; the [Concurrency](../concurrency/) track expands on chapters 5 and 6 if threading is your focus.

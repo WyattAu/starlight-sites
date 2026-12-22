@@ -1,0 +1,30 @@
+---
+title: The Concurrency Track
+description: Threads, memory models, and coroutines -- write code that uses every core without data races or deadlocks.
+date: 2026-12-22T00:00:00+00:00
+---
+
+Modern CPUs offer many cores, and concurrency is how software uses them -- or squanders them. This track covers the three layers you must understand to write concurrent C++ that is correct, not just compiled: threads and synchronization primitives (jthread, mutexes, condition variables), the C++ memory model that defines what other threads are allowed to see (atomics, ordering, false sharing), and the cooperative world of coroutines and async I/O that scales beyond thread counts.
+
+The emphasis is on failure modes: data races, deadlocks, lost wakeups, and the subtle bugs that only appear under load. Each chapter works through real code so the failure is visible before the fix.
+
+## Who should read this track
+
+C++ developers building services, runtimes, or anything that must stay responsive under parallel load. Read it if you have ever added a mutex "to be safe" without being able to say what it protects.
+
+## Reading order
+
+1. [Threading and Synchronization](./1_threading_and_synchronization/) -- threads, jthread, data races, mutexes, deadlocks, condition variables, and thread_local storage.
+2. [Memory Model and Atomics](./2_memory_model_and_atomics/) -- the happens-before contract, memory ordering, and detecting false sharing with perf c2c.
+3. [Coroutines and Async I/O](./3_coroutines_and_async_io/) -- coroutine frames, the promise and awaiter protocol, generators, task scheduling, and futures.
+
+## What you will be able to do
+
+- Identify and eliminate data races using both reasoning and tooling.
+- Choose the weakest synchronization primitive that is still correct.
+- Read and write coroutine-based code: frames, promises, awaiters, and schedulers.
+- Decide when threads suffice and when async I/O is the better scaling story.
+
+## Prerequisites
+
+Working C++ including classes and templates. The [Performance Engineering](../performance_engineering/) chapters on atomics and blocking vs non-blocking I/O are the hardware-level companion to this track; the [Object-Oriented](../object_oriented/) track covers the class mechanics used in awaiter design.
