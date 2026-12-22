@@ -670,6 +670,165 @@ The efficiency matches the Carnot prediction exactly, as expected for a reversib
 
 </details>
 
+### 4.5 Case Study: The Steam Engine and the Invention of Thermodynamics
+
+**The machines came first.** Thermodynamics owes its existence to an engineering
+problem, not a philosophical one. Newcomen's atmospheric engine of 1712 raised
+steam into a cylinder, splashed cold water inside it to condense the steam, and
+let the atmosphere drive the piston down against the beam rocking a mine pump.
+It worked for a century, and it was appalling: every stroke cooled the cylinder
+to near room temperature, so most of each fire's output went into boiling cold
+iron and water back to steam rather than into work. The mine engineers who
+compared engines had no efficiency to compute, so they measured what they
+could: *duty*, the foot-pounds of water lifted per bushel of coal burned. Duty
+is an efficiency in disguise, and comparing duties across engines was an
+efficiency race run for decades without any theory of heat to guide it.
+
+**Watt's separate condenser.** James Watt, repairing a Newcomen model in 1765,
+saw where the duty was going: the same vessel was alternately the hottest and
+the coldest object in the machine. His separate condenser (patented 1769) kept
+the cylinder permanently hot and condensed the steam in a small adjacent vessel
+kept permanently cold, so the fuel that had been spent re-warming the cylinder
+each stroke went into the steam instead. Fuel savings of roughly a factor of
+four followed, and the race proper began: high-pressure engines, compound
+expansion, and superheating each squeezed more work from the same coal. Every
+improvement was found by trial, because although the engineers could say
+*that* a ceiling existed, nobody could say *where* it lay.
+
+**Carnot turns the race into a science.** Sadi Carnot's 1824 memoir asked the
+general question the duty tables were asking empirically: is the motive power
+of heat bounded, and is the bound independent of the working substance? His
+water-wheel analogy supplied the answer's shape. Work is produced as heat falls
+from a hot body to a cold one, as a wheel's work comes from water falling
+through a height, so the maximum depends on the two temperatures alone. The
+reversible cycle of Section 4.1 is the ideal engine that realizes the bound,
+Carnot's theorem of Section 1.3 is the ceiling statement, and the empirical
+duty data acquired both an explanation and a limit no craft improvement could
+beat.
+
+**The ideal-gas analysis, made concrete.** The Carnot argument is
+substance-independent, but the track's ideal-gas machinery makes it explicit.
+On the isothermal expansion of Section 4.4's worked example, the gas absorbs
+
+$$
+Q_h = nRT_h \ln\frac{V_B}{V_A},
+$$
+
+and on the isothermal compression it rejects $Q_c = nRT_c \ln(V_C/V_D)$. The
+adiabatic legs obey $TV^{\gamma-1} = \text{const}$, and closing the loop forces
+$V_C/V_D = V_B/V_A$, so the logarithms cancel and
+
+$$
+\eta = 1 - \frac{Q_c}{Q_h} = 1 - \frac{T_c}{T_h}
+$$
+
+falls out independently of the gas, the amount, and every volume chosen. The
+ceiling is read off the two reservoir temperatures alone, exactly as the
+water-wheel analogy demanded.
+
+**Steam itself is not an ideal gas.** The track's regime discipline applies
+here: water vapour anywhere near condensation obeys $PV = nRT$ badly, latent
+heat dominates its energy bookkeeping, and real steam-plant analysis runs on
+empirical steam tables rather than the ideal-gas law. The ideal-gas cycle is
+the analytic keystone because it *explains* why the ceiling depends only on
+the reservoir temperatures, while the theorem guarantees the same conclusion
+for steam, mercury vapour, or anything else. Carnot's own argument leaned on
+the caloric picture; Kelvin saw from the analogy that something subtler than a
+conserved fluid was at stake and built the absolute temperature scale (1848);
+Clausius kept the energy balance, discarded what failed, and named entropy in
+1865.
+
+**Why the science came second.** The direction of invention ran from machine
+to law, the reverse of the textbook's order. The engineering problem, more
+work per bushel of coal, generated the duty data; the data demanded a ceiling;
+the ceiling demanded a general law; and stating that law required state
+functions nobody had needed before, absolute temperature and entropy among
+them. Thermodynamics is the theory the steam engine reverse-engineered, which
+is why every introductory treatment of the second law still speaks in engines.
+
+:::note[Quick check]
+
+1. (E) Compute the Carnot ceiling for a steam plant taking in heat at $453\,\text{K}$ and rejecting it to cooling water at $308\,\text{K}$, and compare with a duty-era real efficiency near $5\%$.
+2. (E) Explain what Watt's separate condenser achieves, in second-law language.
+3. (M) Derive $Q_h = nRT_h \ln(V_B/V_A)$ for the isothermal expansion leg of an ideal-gas Carnot cycle, and say why the gas exchanges no internal energy there.
+4. (M) Show that $Q_h/Q_c = T_h/T_c$ for the ideal-gas Carnot cycle, independently of the gas and the volume ratio chosen.
+5. (M) Attempt the regime diagnosis: why does the ideal-gas cycle analysis fail for a steam engine although Carnot's theorem still applies to it?
+6. (H) Map Carnot's water-wheel analogy element by element onto the engine, and name the point where the analogy misleads.
+7. (H) Trap: "rebuilding an engine with better-machined pistons and bearings is the route to Carnot-level efficiency." Dissect the claim.
+8. (H) An inventor claims an engine that takes in $1000\,\text{J}$ at $400\,\text{K}$, rejects heat to a $250\,\text{K}$ reservoir, and delivers $500\,\text{J}$ of work. Test the claim.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 6: pair each element of the wheel with its thermal counterpart, then ask
+whether the falling quantity survives its fall intact in both cases.
+
+Slot 7: separate the losses that better machinery can remove from the ceiling
+that no machinery touches, and check which of the two the claim is actually
+about.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\eta_{\max} = 1 - 308/453 \approx 0.32$, about thirty-two percent. A real
+duty-era engine near five percent sits an order of magnitude below its ceiling,
+and the gap is irreversibility at every stage: heat crossing finite temperature
+differences, friction, and the cycling of the cylinder's own thermal mass
+between hot and cold on every stroke.
+
+**2.** It keeps the heat input arriving at nearly the hot temperature instead of
+being squandered re-warming a vessel the previous stroke deliberately cooled, so
+the average temperature at which heat is taken in rises, and the reversible
+ceiling the engine approaches rises with it. Less heat is also dumped straight
+into the injection water, an irreversible sink.
+
+**3.** The internal energy of an ideal gas depends on temperature alone, so
+$\Delta U = 0$ on an isotherm and the first law hands all absorbed heat to the
+work term; integrating $nRT\,dV/V$ from $V_A$ to $V_B$ produces the logarithm.
+
+**4.** The two isothermal heats carry factors $\ln(V_B/V_A)$ and $\ln(V_C/V_D)$,
+while each adiabat demands $T_h V_B^{\gamma-1} = T_c V_C^{\gamma-1}$ and its
+partner, so the two logarithms are equal and divide out, leaving the pure
+temperature ratio. No property of the gas survives into the result.
+
+**5.** Near condensation water vapour departs from the ideal equation of state:
+latent heat dominates the energy bookkeeping and $PV = nRT$ misstates both the
+pressure and the internal energy. The theorem is substance-independent, but this
+route to it is not, which is why steam plants compute with tabulated properties
+instead.
+
+**6.** Heat corresponds to the quantity of water, temperature difference to the
+head of water, and the engine to the wheel. The misleading point is that water
+is conserved through its fall while heat is not, part of it becoming work, so
+the analogy hides exactly the conversion balance Clausius had to invent, and
+with it the new state function entropy.
+
+**7.** Friction and leakage are real losses that machining reduces, but the
+Carnot factor is not among them: a frictionless engine between the same two
+reservoirs still tops out at $1 - T_c/T_h$. The only way past that ceiling is a
+larger temperature ratio, a change of thermodynamics rather than of
+craftsmanship.
+
+**8.** The ceiling is $1 - 250/400 = 0.375$, so at most $375\,\text{J}$ of work
+is lawful and the claimed $500\,\text{J}$ exceeds it. Run in reverse, such a
+device would pump the rejected heat cold-to-hot for free and violate the
+Clausius statement, so the claim is dead on arrival.
+
+The block-specific trap is crediting mechanical polish for a thermodynamic
+ceiling: the losses machining removes and the reservoir-temperature limit are
+different currencies, and a perfect engine between fixed reservoirs still
+rejects the Carnot fraction of its heat.
+
+</div>
+</details>
+
+:::
+
 ## 5. Entropy and Free Energy
 
 ### 5.1 Statistical Definition of Entropy

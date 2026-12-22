@@ -77,7 +77,7 @@ Schroeder's treatment. The T dS identities and latent heat live in 1,
 | --- | --- | --- | --- |
 | ~4.1-4.10 | Heat engines, Carnot efficiency and the bound | course/f6 §1; 21 §4.1-4.2 | ✓ |
 | ~4.11-4.15 | Refrigerators, heat pumps, COP | course/f6 §2 (reversed engine) | ✓ |
-| ~4.16-4.20 | Real cycles: Otto, Diesel, steam | 21 §4.3 (Otto + Diesel, η = 1 - 1/r^(γ-1)); f6 (Otto in the power-plant ledger) | ⚠ |
+| ~4.16-4.20 | Real cycles: Otto, Diesel, steam | 21 §4.3 + §4.5 steam-engine case study (2026-12-20) | ✓ |
 
 **Coverage: 2/3 ✓, 1/3 ⚠** -- engines are a surprise strength: a dedicated
 course chapter (f6) with an honest power-plant ledger worked example,
@@ -165,17 +165,11 @@ systems.
 
 ---
 
-## TOTAL: 30/33 row-groups fully covered (90%), 2 partial, 0 uncovered, 1 divergent
+## TOTAL: 31/33 row-groups fully covered (93%), 1 partial, 0 uncovered, 1 divergent
 
-2026-12-20: the Einstein-solid on-ramp (14), electrochemistry (21 §5.4),
-and osmosis/van't Hoff (21 §5.5) closed the audit's three biggest gaps.
-
-The corpus is strong where the track's design put its weight: Boltzmann
-statistics, the quantum distributions, and interacting systems (ch 6-8
-are 11/11 ✓). The weakness is classical chemical thermodynamics (ch 5):
-electrochemistry has nothing at all, osmosis/mixing applications are
-half there, and the Einstein-solid on-ramp to the second law (ch 2) was
-quietly replaced by the two-state solid.
+2026-12-20/21: the Einstein-solid on-ramp (14), electrochemistry (21 §5.4),
+osmosis/van't Hoff (21 §5.5), and the steam-engine case study (21 §4.5)
+closed the audit's identified gaps.
 
 ## Gaps
 
@@ -184,7 +178,7 @@ quietly replaced by the two-state solid.
 | ch 5 (~5.9-5.14) | electrochemistry: electrolysis, batteries, fuel cells -- ΔG as electrical work | 1_the-laws §1.5 extension or 21 §5 addition | M |
 | ch 2 (~2.16-2.22) | Einstein solid: Ω(q,n) multiplicity, two solids equilibrating | course/m1 addition or 14 extension | S |
 | ch 5 (~5.29-5.35) | osmosis, van't Hoff relation, semipermeable membranes | 10_phase-transitions extension or 21 §5 addition | S |
-| ch 4 (~4.x) | steam engine / external-combustion worked cycle | course/f6 addition | S |
+| ch 4 (~4.x) | steam engine / external-combustion worked cycle | 21 §4.5 (2026-12-20) | **closed** |
 | ch 1 (~1.25-1.30) | Fourier heat conduction: conductivity, gradient-driven flow | course/f1/f4 addition or 19 extension | S |
 | ch 5 (~5.23-5.28) | diamond metastability from the Gibbs-pressure argument | 10_phase-transitions worked example | S |
 

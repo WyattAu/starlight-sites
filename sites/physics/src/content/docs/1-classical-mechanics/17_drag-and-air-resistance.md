@@ -160,9 +160,121 @@ No work is done, the kinetic energy is constant, and the field steers without sl
 
 ### 17.6 Real Drag and the Modelling Loop
 
-The honest summary is that no object obeys either law globally. Real drag interpolates the two regimes: the same sphere feels Stokes' law at low Reynolds number, the inertial quadratic law at high Reynolds number, and a broad crossover in between where the effective drag coefficient $C_D$ itself drifts with $\mathrm{Re}$. A raindrop begins its fall in one regime and ends in another; a badminton shuttlecock operates deep in the quadratic regime while a sedimenting cell operates deep in the linear one. Choosing a drag law is therefore not a fact to recall but a decision with a stated domain of validity -- precisely the modelling loop the course opened with in Chapter 1: propose a model, state the regime where it claims to hold, measure, and revise. In practice the loop runs on the Reynolds number. Compute $\mathrm{Re}$ at the speeds of interest; if it is small, use $-b\mathbf{v}$ and enjoy the exponential relaxation; if it is large, use $c v^2$ and accept the numerical integration or a perturbative regime. If the measurements refuse to fit either, that refusal is the result: the model's domain of validity has been found, and a better one is owed.
+The honest summary is that no object obeys either law globally. Real drag interpolates the two regimes: the same sphere feels Stokes' law at low Reynolds number, the inertial quadratic law at high Reynolds number, and a broad crossover in between where the effective drag coefficient $C_D$ itself drifts with $\mathrm{Re}$. A raindrop begins its fall in one regime and ends in another; a badminton shuttlecock operates deep in the quadratic regime while a sedimenting cell operates deep in the linear one. Choosing a drag law is therefore not a fact to recall but a decision with a stated domain of validity -- precisely the modelling loop the course opened with in Chapter 1: propose a model, state the regime where it claims to hold, measure, and revise. In practice the loop runs on the Reynolds number. Compute $\mathrm{Re}$ at the speeds of interest; if it is small, use $-b\mathbf{v}$ and enjoy the exponential relaxation; if it is large, use $c v^2$ and accept the numerical integration or a perturbative regime. If the measurements refuse to fit either, that refusal is the result: the model's domain of validity has been found, and a better one is owed. For flow past a solid body Section 17.7 names the missing physics: the boundary layer, a thin viscous coat that the two-law picture of this section never mentions.
 
-### 17.7 Common Mistakes
+### 17.7 The Boundary Layer: Where the Inviscid Ideal Meets the Wall
+
+**The no-slip condition.** Viscosity does one thing no inviscid theory can
+model: it pins the fluid to the wall. The layer of air touching a moving solid
+moves with that solid, so the velocity is continuous across the surface, the
+fluid's speed at the wall equal to the wall's own. The condition is
+experimentally universal for ordinary fluids, and it is exactly the condition
+the Euler equations of inviscid flow cannot impose: with no shear stress in
+the model, nothing forbids the fluid from sliding past the wall at full
+speed. That single unbridgeable gap between theory and wall is the seed from
+which the boundary-layer concept grew.
+
+**Prandtl's split.** Ludwig Prandtl's 1904 proposal divides high-Reynolds
+number flow past a body into two regions. The bulk of the flow is effectively
+inviscid and obeys the Euler equations. Near the wall, however, the velocity
+must climb from zero (no-slip) up to the inviscid outer value $U$, and if the
+climb happens over a thin layer of thickness $\delta$, the viscous term,
+scaling as $\nu\,U/\delta^2$ per unit mass, returns to importance exactly
+there. Balance the layer's inertia, of order $U^2/x$ over streamwise distance
+$x$, against that viscous retardation:
+
+$$
+\frac{U^2}{x} \sim \frac{\nu\,U}{\delta^2}
+\quad\Longrightarrow\quad
+\delta \sim \sqrt{\frac{\nu\,x}{U}},
+$$
+
+so the layer thickens like $\sqrt{x}$ along the body. The local Reynolds
+number built on the layer itself is
+$\mathrm{Re}_\delta = U\delta/\nu \sim \sqrt{\mathrm{Re}_x}$, of order one:
+the layer is precisely where viscous and inertial effects tie. For air
+($\nu \approx 1.5\times10^{-5}\,\mathrm{m^2/s}$) moving at
+$10\,\mathrm{m/s}$, a tenth of a metre along a surface gives
+$\mathrm{Re}_x \approx 6.7\times10^4$ and $\delta \approx 0.4\,\mathrm{mm}$:
+a fraction of a millimetre wrapped around an entire flow field.
+
+**Why the split works.** The two regions leave no gap. Wherever the local
+Reynolds number is large, viscosity is negligible and the Euler equations are
+the asymptotically correct description; wherever it collapses toward unity,
+the layer's viscous balance takes over; and the two solutions share their
+data, the layer driving off the outer flow's velocity at its edge while
+slightly displacing the outer streamlines. Every point of the fluid belongs
+to a region whose equation it can obey. The same picture explains why the
+Reynolds number of Section 17.3 selects the drag law. At $\mathrm{Re} \ll 1$
+the viscous region swallows the whole body, every part of the flow is
+shear-dominated, and Stokes' linear law governs. At $\mathrm{Re} \gg 1$ the
+body wears a thin viscous coat in an inviscid sea, and the quadratic law takes
+over. The regime selector is a statement about where the viscous layer sits
+relative to the body.
+
+**The d'Alembert paradox dies at the wall.** d'Alembert proved in 1752 that
+inviscid flow past a body produces exactly zero drag: the pressure is
+symmetric fore and aft, everything cancels, and theory flatly contradicts
+every thrown ball. The resolution is not a repair of the exterior solution
+but the layer it ignored. First, the layer carries shear:
+$\tau_w = \eta\,\partial u/\partial y$ at the wall, integrated over the
+wetted surface, is a genuine skin-friction drag that inviscid theory could
+never produce. Second, and dominant at high speed, the layer separates:
+decelerated by the pressure rise toward the body's rear, it lifts off the
+surface, drags the outer flow with it, and leaves a broad turbulent wake
+whose pressure never recovers. Front-to-back symmetry dies, the rear pressure
+deficit survives, and the resulting form drag is the $c\,v^2$ law of Section
+17.3, complete with a $C_D$ that drifts with $\mathrm{Re}$ as the separation
+point wanders. The paradox was never refuted; it was answering a question
+about a flow that the wall forbids.
+
+**The honest frame.** A full treatment, the Blasius exact profile, turbulent
+layers, and separation prediction, belongs to fluid dynamics, and Section
+17.10 hands the subject over there. What mechanics buys is the scaling and
+the diagnosis: the boundary layer is the mechanism behind the modelling
+loop's regime test, and it explains why a measurement fitting neither drag
+law is a finding rather than a failure, reporting on a layer whose behaviour
+has shifted.
+
+:::note[Quick check]
+
+1. (E) For air ($\nu = 1.5\times10^{-5}\,\mathrm{m^2/s}$) flowing at $U = 10\,\mathrm{m/s}$ along a plate, compute the layer thickness at $x = 0.1\,\mathrm{m}$ and express it as a fraction of $x$.
+2. (M) Balance the layer's inertia against its viscous retardation to derive $\delta \sim \sqrt{\nu x/U}$, and state how the thickness grows with distance $x$.
+3. (M) Explain why the inviscid equations cannot enforce the no-slip condition, and name the physical ingredient that does enforce it.
+4. (M) Show that the two-region split leaves no point of the flow uncovered, by evaluating the local Reynolds number in each region.
+5. (H) Sketch how inviscid theory arrives at exactly zero drag on a symmetric body, and name the two mechanisms by which the layer restores a drag force.
+6. (H) Trap: "the layer is a fraction of a millimetre thick, so ignoring it costs nothing at high Reynolds number." Dissect the claim.
+7. (M) Attempt the regime diagnosis: connect the Stokes linear law and the quadratic law to the two possible placements of the viscous region relative to the body.
+8. (H) Explain how the boundary-layer picture turns the modelling loop of Section 17.6 from a rule of thumb into a mechanism.
+
+<details class="wn-spoiler">
+<summary>Nudge</summary>
+<div class="wn-spoiler-body">
+
+Slot 6: ask where on the body the drag is actually produced, then what happens
+to the wall shear as the thickness sitting in its denominator shrinks.
+
+Slot 8: restate each step of the loop (choose a law, state its domain, measure,
+revise) as a statement about where the viscous region sits and what it is doing
+there.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $\delta \approx \sqrt{1.5\times10^{-5} \times 0.1 / 10} = \sqrt{1.5\times10^{-7}} \approx 0.4\,\mathrm{mm}$, about $0.4\%$ of the distance travelled: thin, but present, and growing. **2.** Over the distance $x$ the fluid decelerates at scale $U^2/x$ through inertia while viscosity removes momentum across the thickness at scale $\nu U/\delta^2$; equating the two gives $\delta^2 \sim \nu x/U$, so the thickness doubles when the distance quadruples. **3.** The inviscid model contains no shear stress, so nothing in its equations distinguishes sliding from sticking at the wall and the tangential velocity stays free. It is viscosity itself, present only inside the layer, that pins the fluid to the surface. **4.** The local Reynolds number built on the layer thickness is $\mathrm{Re}_\delta \sim \sqrt{\mathrm{Re}_x}$, of order one, so viscosity matters exactly there; built on the body length it is $\mathrm{Re}_x \gg 1$, so the exterior is inviscid to excellent approximation. Each region runs the equation its own ratio of effects selects, and the two match their data at the layer's edge. **5.** Without viscosity the pressure on a symmetric body is fore-aft symmetric: the rear pressure rise cancels the front push and the net surface force is zero. The layer breaks the cancellation twice over, first through the wall shear that integrates to a skin-friction force, then through separation, which abandons the rear surface to a low-pressure wake and adds form drag. **6.** Thickness is the wrong measure of importance. Drag is manufactured at the wall, and the wall shear goes as $\eta U/\delta$, so the shrinking layer concentrates rather than dilutes the viscous action; the wake left by a separated layer is also no small object, being exactly what the quadratic drag coefficient is quoting. **7.** At low Reynolds number the viscous region engulfs the entire body, shear rules every part of the flow, and resistance is linear in speed. At high Reynolds number only a thin coat of viscous action surrounds the body within an inviscid sea, separation produces a wake, and resistance goes quadratic; the regime selector decides which geometry the viscous region takes. **8.** Choosing a law becomes checking where the layer sits (compute $\mathrm{Re}$); stating the domain of validity becomes stating the layer's placement; a measurement fitting neither law means the layer itself has shifted, through transition to turbulence or a moved separation point, which is information about the mechanism rather than a failed model.
+
+The block-specific trap is judging the layer by its thickness: it is thin, but drag is manufactured inside it, at the wall and in the wake it leaves behind, so the negligible-looking region is where this whole subject lives.
+
+</div>
+</details>
+
+:::
+
+### 17.8 Common Mistakes
 
 **Mistake 1: Treating terminal velocity as a force balance that "turns on" at terminal speed.** The drag force exists at every speed; the balance $mg = bv_{\mathrm{ter}}$ is simply the state where it equals the weight. Before that state is reached, the body accelerates at less than $g$, not at zero.
 
@@ -170,7 +282,7 @@ The honest summary is that no object obeys either law globally. Real drag interp
 
 **Mistake 3: Crediting the magnetic field with work.** A charged particle moving in a circle in a uniform field has constant kinetic energy even though its direction changes continuously. The force is always perpendicular to the velocity, so the power is exactly zero at every instant.
 
-### 17.8 Key Results Summary
+### 17.9 Key Results Summary
 
 <div class="table-wrap">
 
@@ -257,7 +369,7 @@ The block-specific trap is the vacuum carry-over: reusing the symmetric parabola
 
 :::
 
-### 17.9 From Point Masses to Continua: Elasticity and Viscosity
+### 17.10 From Point Masses to Continua: Elasticity and Viscosity
 
 Every force law this course has used acted on ideal point particles or rigid lumps. Real bodies
 deform, and the spring constant $k$ that chapter after chapter took as given is not a property
@@ -346,7 +458,7 @@ but a mixing ratio, with the elastic solid and the Newtonian fluid as its two id
 
 **The honest boundary.** Continuum mechanics is its own field: elasticity theory owns stress
 fields, fracture, and elastic waves; fluid dynamics owns the Navier-Stokes equation, boundary
-layers -- the very pitfall Section 17.6's modelling loop inherits from e7 -- and turbulence.
+layers, of which Section 17.7 gave the first sketch, and turbulence.
 The shared language of both successor fields is dimensionless numbers: this chapter's
 $\mathrm{Re}$ is the first of a family (Froude, Mach, Cauchy follow) in which every member is a
 ratio of stresses or forces and each one a regime selector in the mould of Section 17.3.

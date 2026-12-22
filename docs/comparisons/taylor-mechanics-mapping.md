@@ -105,7 +105,7 @@ the nonlinear period correction (the elliptic integral).
 | --- | --- | --- | --- |
 | ~6.1-6.5 | Functionals, the fundamental lemma, Euler-Lagrange equation | 3_lagrangian §3.2 | partial |
 | ~6.x | Brachistochrone, shortest path | 1-classical-mechanics/18 (2026-12-18) | yes |
-| ~6.x | Catenary, soap film | 1-classical-mechanics/18 (2026-12-18) | partial (catenary laddered; soap film is an interleaving problem) |
+| ~6.x | Catenary, soap film | 1-classical-mechanics/18 §18.4 (2026-12-21) | ✓ |
 | ~6.x | Hamilton's principle as the variational route | 3_lagrangian §3.3; 1_newtonian-mechanics-review §1.10 | yes |
 
 **Coverage: 1/4 yes, 1/4 partial, 2/4 gap** -- a real gap. §3.2 uses the
