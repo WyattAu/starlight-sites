@@ -343,6 +343,13 @@ async function handleTrack(request, env, corsHeaders) {
       return jsonResponse({ ok: false, error: check.error }, corsHeaders, { status: 400 })
     }
 
+    // Crawlers that discover the SearchAction structured-data URL execute the
+    // literal template variable as a query; 24 such hits polluted the
+    // analytics before this guard. Drop them silently.
+    if (/\{search_term_string\}/.test(data.query ?? '')) {
+      return jsonResponse({ ok: true }, corsHeaders)
+    }
+
     await recordTrackEvent(check.value, env)
     return jsonResponse({ ok: true }, corsHeaders)
   } catch (err) {

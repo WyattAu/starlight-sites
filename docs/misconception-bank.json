@@ -1,0 +1,1280 @@
+{
+  "description": "Every QC ladder's trap sentence -- the documented misconception per chapter",
+  "count": 182,
+  "traps": [
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/1a-categories.md",
+      "chapter": "Level 1A: Categories \u2013 The Language of Mathematics",
+      "line": 91,
+      "trap": "stating the identity axiom with one global identity morphism: each object carries its OWN identity arrow, so a solver who checks associativity but never asks \"identity for WHICH object\" has verified only half the axioms."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/1a-categories.md",
+      "chapter": "Level 1A: Categories \u2013 The Language of Mathematics",
+      "line": 183,
+      "trap": "reading Theorem 2.1 backwards: mono plus epi yields an isomorphism in $\\mathbf{Set}$ only, and the naive converse dies on $\\mathbb{N} \\hookrightarrow \\mathbb{Z}$ in $\\mathbf{Mon}$ -- both properties hold, yet no retraction $\\mathbb{Z} \\to \\mathbb{N}$ exists."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/1a-categories.md",
+      "chapter": "Level 1A: Categories \u2013 The Language of Mathematics",
+      "line": 269,
+      "trap": "confusing terminal with initial: terminal receives a UNIQUE map from every object; initial sends one -- the arrows point in opposite directions."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/1a-categories.md",
+      "chapter": "Level 1A: Categories \u2013 The Language of Mathematics",
+      "line": 337,
+      "trap": "checking only the object map of a functor: the morphism map must preserve identities AND composition -- forgetting either is the classic functor-shaped bug."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/1a-categories.md",
+      "chapter": "Level 1A: Categories \u2013 The Language of Mathematics",
+      "line": 423,
+      "trap": "treating the unit as data rather than structure: naturality of $\\eta$ is a CONDITION that can fail -- and the failure is exactly what stops an arbitrary assignment from being an adjunction."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/1b-linear-algebra.md",
+      "chapter": "Level 1B: Linear Algebra Done Wrong",
+      "line": 177,
+      "trap": "assuming any two spanning lists automatically share a length: that equality is a theorem (Lemma 1.3 applied in both directions), and a solver who skips the dependency argument has dimension defined only for the basis they happened to pick."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/1b-linear-algebra.md",
+      "chapter": "Level 1B: Linear Algebra Done Wrong",
+      "line": 301,
+      "trap": "declaring $V \\cong V^*$ canonical the way $V \\cong V^{**}$ is: the first demands a chosen basis, and the error propagates when the dual map is composed on the wrong side instead of precomposing $\\varphi$ with $T$."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/1b-linear-algebra.md",
+      "chapter": "Level 1B: Linear Algebra Done Wrong",
+      "line": 368,
+      "trap": "adding vectors from different cosets: representatives must be chosen INSIDE the same coset -- the quotient's addition is defined on cosets, not on chosen representatives."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/1b-linear-algebra.md",
+      "chapter": "Level 1B: Linear Algebra Done Wrong",
+      "line": 652,
+      "trap": "computing determinants of sums: the determinant is MULTILINEAR in rows, not additive -- $\\det(A + B) \\neq \\det A + \\det B$, and only products behave."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/1b-linear-algebra.md",
+      "chapter": "Level 1B: Linear Algebra Done Wrong",
+      "line": 848,
+      "trap": "commuting wedge factors: $v \\wedge w = -w \\wedge v$ is the DEFINING relation -- the exterior algebra is the free algebra modulo exactly that antisymmetry."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/1d-inner-products.md",
+      "chapter": "Level 1D: Inner Products, Orthogonality, and the Spectral Theorem",
+      "line": 263,
+      "trap": "running Gram-Schmidt on a dependent list: the normalising step divides by a zero norm exactly when independence fails, and the naive construction silently loses the successive-span guarantee it is meant to preserve."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/1d-inner-products.md",
+      "chapter": "Level 1D: Inner Products, Orthogonality, and the Spectral Theorem",
+      "line": 344,
+      "trap": "projecting by moving along $W$ blindly: the error vector $v - p_W(v)$ must be ORTHOGONAL to $W$ -- that condition, not minimisation intuition, is what pins the projection. <details class=\"wn-spoiler\"> <summary>Nudges (slots 1 and 3)</summary> <div class=\"wn-spoiler-body\">"
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/1d-inner-products.md",
+      "chapter": "Level 1D: Inner Products, Orthogonality, and the Spectral Theorem",
+      "line": 422,
+      "trap": "defining the adjoint by transposing the matrix: transposition is basis-dependent -- the adjoint is DEFINED by the identity $\\langle Tx, y \\rangle = \\langle x, T^*y \\rangle$, and the matrix follows in orthonormal bases."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/1d-inner-products.md",
+      "chapter": "Level 1D: Inner Products, Orthogonality, and the Spectral Theorem",
+      "line": 536,
+      "trap": "quoting the spectral theorem without self-adjointness: an arbitrary operator on a complex space need not have real eigenvalues or orthogonal eigenspaces -- self-adjointness is exactly the hypothesis that buys the orthonormal eigenbasis."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/1e-category-theory.md",
+      "chapter": "Level 1E: Category Theory \u2013 Limits, Adjoints, and Sheaves",
+      "line": 119,
+      "trap": "treating coordinates as the whole story: the tempting shortcut of item 3 stops at the product and christens it the pullback, the naive reading of item 7 assumes a shared universal diagram forces a shared carrier, and both mistakes skip the same duty -- exhibiting the unique factorisation that makes "
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/1e-category-theory.md",
+      "chapter": "Level 1E: Category Theory \u2013 Limits, Adjoints, and Sheaves",
+      "line": 264,
+      "trap": "assuming completeness is an all-or-nothing privilege: the tempting audit stops after checking products, the flawed reading of item 5 takes terminality for granted, and the naive move in item 7 indexes products by classes as if the licence were unlimited -- each shape owed a limit must be assembled o"
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/1e-category-theory.md",
+      "chapter": "Level 1E: Category Theory \u2013 Limits, Adjoints, and Sheaves",
+      "line": 439,
+      "trap": "dropping naturality: the tempting shortcut reads the bijection as a per-pair accident of cardinalities, the classic fallacy concludes left adjoints preserve limits instead of colimits, and the flawed reading of item 8 makes the comparison look arbitrary -- every one of these is the same error, ignor"
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/1e-category-theory.md",
+      "chapter": "Level 1E: Category Theory \u2013 Limits, Adjoints, and Sheaves",
+      "line": 644,
+      "trap": "hoping smallness comes free: the tempting slogan is \"complete plus limit-preserving gives the adjoint\", the flawed reading of item 8 blames orderings rather than the missing dominating set, and the naive version of item 3 lets the candidates be a proper class -- GAFT's entire content is that one set"
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/1e-category-theory.md",
+      "chapter": "Level 1E: Category Theory \u2013 Limits, Adjoints, and Sheaves",
+      "line": 845,
+      "trap": "trusting overlaps too much: the tempting inference of items 2 and 6 is that compatibility on every overlap already guarantees a glue inside the presheaf, the naive expectation on item 5 is that locally constant means constant, and the flawed shortcut in item 7 tries to define sheaves through \"sectio"
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/2a-topology.md",
+      "chapter": "Level 2: Topology \u2013 The Canvas",
+      "line": 254,
+      "trap": "defining continuity by images of opens: continuity controls PREIMAGES -- the image of an open set under a continuous map need not be open."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/2a-topology.md",
+      "chapter": "Level 2: Topology \u2013 The Canvas",
+      "line": 328,
+      "trap": "reading the closure as the set of limit points alone: the closure contains $A$ ITSELF too -- $\\overline{A} = A \\cup A'$, the union of the set with its limit points."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/2a-topology.md",
+      "chapter": "Level 2: Topology \u2013 The Canvas",
+      "line": 407,
+      "trap": "putting box topologies on infinite products: the box topology is strictly finer than the product topology, and every decent theorem (compactness of products) dies in the box version."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/2a-topology.md",
+      "chapter": "Level 2: Topology \u2013 The Canvas",
+      "line": 458,
+      "trap": "treating the indiscrete space as pathological trivia: with no disjoint opens, sequences converge to EVERY point at once -- Hausdorff is exactly the axiom that makes limits unique."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/2a-topology.md",
+      "chapter": "Level 2: Topology \u2013 The Canvas",
+      "line": 573,
+      "trap": "assuming connectedness is inherited by dense subsets: $\\mathbb{Q}$ sits densely in $\\mathbb{R}$ yet is totally disconnected -- connectedness lives in the completeness $\\mathbb{Q}$ lacks."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/2a-topology.md",
+      "chapter": "Level 2: Topology \u2013 The Canvas",
+      "line": 710,
+      "trap": "reading compactness as boundedness or closedness alone: it is an EVERY-OPEN-COVER statement -- half-open intervals are bounded and closed on one side, yet fail the finite-subcover test."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/2b-completeness-and-metrisation.md",
+      "chapter": "2B: Completeness, Baire, and Metrisation",
+      "line": 122,
+      "trap": "treating Cauchy and convergent as the same property: the equivalence is a completeness theorem, and the rational intervals around $\\sqrt{2}$ are Cauchy in $\\mathbb{Q}$ with no limit anywhere in the space -- several slots above lean on exactly that distinction."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/2b-completeness-and-metrisation.md",
+      "chapter": "2B: Completeness, Baire, and Metrisation",
+      "line": 263,
+      "trap": "invoking the nested-sets theorem after dropping its vanishing-diameter hypothesis: nested nonempty closed sets alone can miss, and the disjoint-at-distance-zero pair of slot 7 shows that neither closedness nor mere proximity pins a common point."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/2b-completeness-and-metrisation.md",
+      "chapter": "2B: Completeness, Baire, and Metrisation",
+      "line": 410,
+      "trap": "proving Baire's theorem by intersecting two dense opens and generalising: countably many needs the COMPLETENESS -- the nested closed balls' construction is where completeness enters, and without it the intersection can be empty."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3a-manifolds.md",
+      "chapter": "Level 3A: Smooth Manifolds \u2013 Charts and Atlases",
+      "line": 181,
+      "trap": "promoting the partial derivatives to a derivative: existence of every partial -- even of every directional derivative -- does not force the linear-approximation limit, and the Caution's $x^2 y/(x^4 + y^2)$ dies along the parabolic path $(t, t^2)$."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3a-manifolds.md",
+      "chapter": "Level 3A: Smooth Manifolds \u2013 Charts and Atlases",
+      "line": 286,
+      "trap": "verifying the manifold axioms selectively: the line with two origins passes locally Euclidean and second countable yet still fails Hausdorff, so a manifold claim stands only after ALL THREE axioms are checked -- pictures cannot certify the separation axiom."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3a-manifolds.md",
+      "chapter": "Level 3A: Smooth Manifolds \u2013 Charts and Atlases",
+      "line": 440,
+      "trap": "choosing charts whose overlap is empty and calling them smoothly compatible: compatibility is VACUOUS there -- it binds only on overlaps, which is why maximal atlases carry the structure."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3a-manifolds.md",
+      "chapter": "Level 3A: Smooth Manifolds \u2013 Charts and Atlases",
+      "line": 572,
+      "trap": "verifying the sphere's manifold axioms by appealing to pictures: Hausdorff comes from the subspace topology, second countability from the ambient space -- the stereographic charts add only the atlas."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3a-manifolds.md",
+      "chapter": "Level 3A: Smooth Manifolds \u2013 Charts and Atlases",
+      "line": 723,
+      "trap": "calling a smooth bijection a diffeomorphism: the INVERSE must be smooth too -- $t \\mapsto t^3$ on $\\mathbb{R}$ is a smooth bijection whose inverse fails smoothness at the origin."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3b-tangent-space.md",
+      "chapter": "Level 3B: Tangent Spaces \u2013 Derivations and the Differential",
+      "line": 358,
+      "trap": "comparing tangent vectors from different charts componentwise: components are chart-relative, and the transition Jacobian of Theorem 2.2 must conjugate them -- skipping that change-of-basis law silently mixes vectors from incompatible bases, and the dimension claim then rests on notation rather than"
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3b-tangent-space.md",
+      "chapter": "Level 3B: Tangent Spaces \u2013 Derivations and the Differential",
+      "line": 473,
+      "trap": "computing the differential without a curve or a derivation: the differential is a LINEAR MAP between tangent spaces -- it eats tangent vectors, not points."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3b-tangent-space.md",
+      "chapter": "Level 3B: Tangent Spaces \u2013 Derivations and the Differential",
+      "line": 548,
+      "trap": "promising the inverse function theorem globally: a nonzero differential at $p$ buys a local inverse near $p$ ONLY -- once the differential degenerates elsewhere, the map can stop being injective, so \"local diffeomorphism\" never upgrades to \"diffeomorphism\" without extra hypotheses."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3c-forms.md",
+      "chapter": "Level 3C: Differential Forms \u2013 The Exterior Derivative",
+      "line": 190,
+      "trap": "commuting wedge factors: $dx^j \\wedge dx^I$ picks up a sign under every swap, and any repeated covector kills the wedge outright -- a solver who shuffles the $dx$'s like commuting coordinates loses the antisymmetry and the vanishing that the whole calculus rests on."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3c-forms.md",
+      "chapter": "Level 3C: Differential Forms \u2013 The Exterior Derivative",
+      "line": 344,
+      "trap": "computing $d$ without the wedge: $d(f \\, dx) = df \\wedge dx$ -- the wedge and the sign are what make $d^2 = 0$ true, not a convention to forget."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3c-forms.md",
+      "chapter": "Level 3C: Differential Forms \u2013 The Exterior Derivative",
+      "line": 467,
+      "trap": "defining $d$ on manifolds chart by chart without proving coordinate-independence: the theorem says the chart computations glue -- without it, $d$ is not well-defined at all."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3c-forms.md",
+      "chapter": "Level 3C: Differential Forms \u2013 The Exterior Derivative",
+      "line": 784,
+      "trap": "concluding exactness from local evidence: closedness is a pointwise computation and the Poincar\u00e9 lemma is a statement about star-shaped patches -- a form can be locally a differential everywhere on $U$ and still fail to be one on $U$ if a single period refuses to vanish."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3d-stokes.md",
+      "chapter": "Level 3D: Orientation, Integration, and Stokes",
+      "line": 172,
+      "trap": "choosing the outward vector first and reading the orientation off it: the interior side is not chart-visible, so it is the convention -- boundary basis first, outward vector last -- that makes the sign definite, and the circular reading of slot 3 never pins anything down."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3d-stokes.md",
+      "chapter": "Level 3D: Orientation, Integration, and Stokes",
+      "line": 320,
+      "trap": "integrating a form chart by chart and summing the results: without compact support inside one oriented chart the chart integrals disagree, and the partition of unity is what makes the total independent -- skip it and the \"integral\" depends on the atlas you happened to pick."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3d-stokes.md",
+      "chapter": "Level 3D: Orientation, Integration, and Stokes",
+      "line": 449,
+      "trap": "reading the local theorem as a consequence of the global one: the local half-space computation IS the proof -- the global theorem is its assembly, not its source."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3d-stokes.md",
+      "chapter": "Level 3D: Orientation, Integration, and Stokes",
+      "line": 541,
+      "trap": "assembling the global proof before checking the sign conventions locally: one flipped boundary orientation makes every interior contribution sum to the NEGATIVE -- conventions are load-bearing."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3d-stokes.md",
+      "chapter": "Level 3D: Orientation, Integration, and Stokes",
+      "line": 616,
+      "trap": "reciting the classical theorems as separate facts: each is the generalised Stokes theorem on a specific manifold-and-form pair -- the general theorem is the content, the classics are instances."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3d-stokes.md",
+      "chapter": "Level 3D: Orientation, Integration, and Stokes",
+      "line": 826,
+      "trap": "reading a regular parametrization as an orientation: the patch orients only its own image, and the seam identification reverses the transverse direction, so the handedness the patch chooses contradicts itself once around the loop and Stokes is left without its hypothesis."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3e-singular-chains.md",
+      "chapter": "Level 3E: Singular Chains and Degree Theory",
+      "line": 52,
+      "trap": "confusing the simplex (a map from $\\Delta^k$) with its image (a subset of $X$) -- the map is the data, not the set."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3e-singular-chains.md",
+      "chapter": "Level 3E: Singular Chains and Degree Theory",
+      "line": 118,
+      "trap": "summing boundary pieces without their signs: the cancellation is an algebraic fact about coefficients plus and minus one on a shared face, not a visual impression that the inner lines disappear."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3e-singular-chains.md",
+      "chapter": "Level 3E: Singular Chains and Degree Theory",
+      "line": 241,
+      "trap": "reading the degree as a count of preimages: it is a SIGNED count -- the orientation signs are what make the degree a homotopy invariant."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3e-singular-chains.md",
+      "chapter": "Level 3E: Singular Chains and Degree Theory",
+      "line": 296,
+      "trap": "writing $dx^1 \\wedge \\cdots \\wedge dx^n$ as \"the\" volume element before an orientation is fixed: the defining normalisation picks a sign on oriented orthonormal frames, and without that choice $\\omega$ and $-\\omega$ both qualify -- uniqueness dies exactly as slot 5 shows."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3f-homology-theorems.md",
+      "chapter": "Level 3F: Homology Theorems \u2013 Excision, Cellular Chains, and the Euler Bridge",
+      "line": 113,
+      "trap": "picturing a relative cycle as a chain that avoids $A$: naive and tempting, instead of the truth that a relative cycle may cross the subspace freely -- the definition only requires its boundary to land in $A$, and demanding avoidance collapses the group to something it is not."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3f-homology-theorems.md",
+      "chapter": "Level 3F: Homology Theorems \u2013 Excision, Cellular Chains, and the Euler Bridge",
+      "line": 286,
+      "trap": "quoting excision as \"homology cannot see any deleted set\": the flawed shortcut drops the closure discipline, and the interval-relative- endpoints counterexample shows the isomorphism genuinely fails once $\\bar{Z}$ escapes $\\operatorname{int} A$."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3f-homology-theorems.md",
+      "chapter": "Level 3F: Homology Theorems \u2013 Excision, Cellular Chains, and the Euler Bridge",
+      "line": 473,
+      "trap": "reading the attaching word's abelianization as the cellular boundary in every dimension: tempting, but the word recipe is a dimension-2 accident -- above it, the coefficient is the degree of a collapsed attaching map, and skipping the collapse miscounts signs."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3f-homology-theorems.md",
+      "chapter": "Level 3F: Homology Theorems \u2013 Excision, Cellular Chains, and the Euler Bridge",
+      "line": 655,
+      "trap": "trusting the Euler characteristic to fingerprint a surface: the torus and the Klein bottle share $\\chi = 0$, and the mistake is reading one invariant as the whole classification instead of also reading the torsion summand of $H_1$."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3g-fundamental-group.md",
+      "chapter": "Level 3G: The Fundamental Group \u2013 Loops, Winding Numbers, and Covering Spaces",
+      "line": 78,
+      "trap": "reading the associativity and identity laws as equalities of parametrised maps: naive and false -- the iterated products differ in timing, instead of in class, and the group structure exists only after quotienting by rel-endpoints homotopy."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3g-fundamental-group.md",
+      "chapter": "Level 3G: The Fundamental Group \u2013 Loops, Winding Numbers, and Covering Spaces",
+      "line": 244,
+      "trap": "asserting that homotopic maps induce equal homomorphisms without asking where the basepoint went: the flawed shortcut conflates the pinned and free categories -- instead of equality one gets equality only after transporting along the trail, and ignoring it misstates every consequence that follows."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3g-fundamental-group.md",
+      "chapter": "Level 3G: The Fundamental Group \u2013 Loops, Winding Numbers, and Covering Spaces",
+      "line": 428,
+      "trap": "reading the winding as an unsigned turn count: the mistake scores the clockwise loop as $+1$ instead of $-1$ -- it is a signed net quantity, and the flawed unsigned reading destroys additivity, which is the entire engine of the isomorphism and of both applications."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/3g-fundamental-group.md",
+      "chapter": "Level 3G: The Fundamental Group \u2013 Loops, Winding Numbers, and Covering Spaces",
+      "line": 632,
+      "trap": "treating corollary 1 as needing only a union of path-connected pieces: the fallacy forgets that the overlap itself must be path-connected -- on the two-arc cover of the circle it computes the trivial group instead of $\\mathbb{Z}$ -- and the error is fatal rather than repairable, since instead of a s"
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/f9-canonical-forms.md",
+      "chapter": "F9: Canonical Forms",
+      "line": 101,
+      "trap": "letting a sole eigenvalue stand in for the whole operator: the only diagonalisable operator with one eigenvalue is $\\lambda I$ itself, so the nonzero nilpotent $S$ can never diagonalise -- no enlargement of the field rescues a structural failure, only an arithmetic one like $R$'s missing roots."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/f9-canonical-forms.md",
+      "chapter": "F9: Canonical Forms",
+      "line": 187,
+      "trap": "reading triangularisation as a diagonalisation step: triangularisation gives an UPPER TRIANGULAR matrix -- the diagonal entries are eigenvalues, but the matrix is not diagonal unless the operator is normal."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/f9-canonical-forms.md",
+      "chapter": "F9: Canonical Forms",
+      "line": 278,
+      "trap": "conflating the minimal polynomial with the characteristic one: the minimal polynomial is the generator of ALL annihilating polynomials -- it divides the characteristic polynomial, never the reverse."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/f9-canonical-forms.md",
+      "chapter": "F9: Canonical Forms",
+      "line": 405,
+      "trap": "reconstructing the ladder from dimensions alone: the jumps come from $\\dim \\ker T^k$ DIFFERENCES, and two different block multisets can share the same total dimension."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/f9-canonical-forms.md",
+      "chapter": "F9: Canonical Forms",
+      "line": 515,
+      "trap": "reading the Jordan form off the characteristic polynomial alone: the multiplicities give the TOTAL sizes per eigenvalue, and the block SPLITTING needs the minimal polynomial's exponents."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/f9-canonical-forms.md",
+      "chapter": "F9: Canonical Forms",
+      "line": 614,
+      "trap": "expecting the rational canonical form to become the Jordan form over $\\mathbb{R}$: without the eigenvalues, the companion blocks for irreducible quadratics are the canonical witnesses -- and that is the form's power."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/h4-approximation-and-compactness.md",
+      "chapter": "H4: Approximation and Compactness",
+      "line": 85,
+      "trap": "invoking Stone-Weierstrass on a subalgebra that has not been shown to separate points: density fails silently, and in this block the working substitute is compactness -- equicontinuity plus uniform boundedness gives a uniformly convergent subsequence even where no dense subalgebra is in sight."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/h4-approximation-and-compactness.md",
+      "chapter": "H4: Approximation and Compactness",
+      "line": 168,
+      "trap": "extracting a subsequence for ALL points at once: uncountably many points cannot be sequenced -- the diagonal argument handles countably many rationals, and equicontinuity promotes the rest."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/h4-approximation-and-compactness.md",
+      "chapter": "H4: Approximation and Compactness",
+      "line": 282,
+      "trap": "reading Bernstein polynomials as interpolating polynomials: they do not interpolate -- they APPROXIMATE by averaging, which is exactly why no Runge phenomenon appears."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/h4-approximation-and-compactness.md",
+      "chapter": "H4: Approximation and Compactness",
+      "line": 344,
+      "trap": "preferring Picard because it is constructive: without Lipschitz continuity Picard's iteration never converges -- Peano's compactness argument is what covers the merely continuous case."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/h5-quotient-topology.md",
+      "chapter": "H5: The Quotient Topology",
+      "line": 214,
+      "trap": "descending a map before checking it is constant on each fibre: $g(0) = g(1)$ is not bureaucracy -- without it the descended \"map\" is not even a well-defined function, and slot 8's $g(t) = t$ is the canonical failure."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/h5-quotient-topology.md",
+      "chapter": "H5: The Quotient Topology",
+      "line": 301,
+      "trap": "blaming the gluing map: the equivalence relation is fine -- the FAILURE is that no Hausdorff topology can carry the quotient universal property for this relation, which is why the example matters."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/h5-quotient-topology.md",
+      "chapter": "H5: The Quotient Topology",
+      "line": 374,
+      "trap": "treating the torus as a new computation: it is the product of two glued intervals -- every theorem already proved transfers through the product universal property."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/j6-j7-geometry.md",
+      "chapter": "J6-J7: Submanifolds and Curvature",
+      "line": 100,
+      "trap": "trusting a defining equation to make its level set a manifold everywhere: regularity is a rank condition on $dF$ that dies at self-crossings -- the figure eight's crossing carries two branch tangent lines and no single normal, so the derivative must be computed before any dimension is declared."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/j6-j7-geometry.md",
+      "chapter": "J6-J7: Submanifolds and Curvature",
+      "line": 164,
+      "trap": "treating injective immersion as embedding: the figure eight's self-intersection is an IMAGE problem, not a map problem -- injective immersions from non-compact domains can still fail to be embeddings."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/j6-j7-geometry.md",
+      "chapter": "J6-J7: Submanifolds and Curvature",
+      "line": 264,
+      "trap": "computing Gaussian curvature from the sphere's second fundamental form alone: the theorema egregium says K is INTRINSIC -- paper bends onto cylinders (K = 0 preserved) but cannot stretch onto spheres (K = 1/R)."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/j6-j7-geometry.md",
+      "chapter": "J6-J7: Submanifolds and Curvature",
+      "line": 336,
+      "trap": "reading the transversality section as a separate topic: the preimage theorem IS the machinery that makes submanifolds from equations -- it is the tool, not a corollary."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-a-reasoning.md",
+      "chapter": "Stage A: Reasoning",
+      "line": 180,
+      "trap": "affirming the converse: $P \\to Q$ true together with $Q$ true says nothing about $P$, and row (F, T) is the exact counterexample that kills $(P \\to Q) \\to (Q \\to P)$ -- validity demands every row of the table, never one satisfying assignment."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-a-reasoning.md",
+      "chapter": "Stage A: Reasoning",
+      "line": 348,
+      "trap": "chasing elements without citing the licensed steps: every set-builder identity in Stage A is proved by ELEMENT CHASE with the connective table cited at each move -- that citation is the proof."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-a-reasoning.md",
+      "chapter": "Stage A: Reasoning",
+      "line": 539,
+      "trap": "proving antisymmetry by obvious: without extensionality -- two sets equal when they contain the same elements -- subset in both directions means nothing."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-a-reasoning.md",
+      "chapter": "Stage A: Reasoning",
+      "line": 669,
+      "trap": "hunting the missing subset in the image: it is not missing by accident -- the diagonal construction is a PROOF that no map $\\mathcal{P}(S) \\to S$ can be surjective."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-a-reasoning.md",
+      "chapter": "Stage A: Reasoning",
+      "line": 796,
+      "trap": "verifying both quantified claims on the same relation and calling them equivalent: $\\exists y\\ \\forall x$ is far STRONGER than $\\forall x\\ \\exists y$ -- the mothers example shows one can hold while the other fails."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-b-counting.md",
+      "chapter": "Stage B: Counting",
+      "line": 517,
+      "trap": "invoking commutativity in the middle of proving the very lemmas that build it: the successor swap $a + S(b) = S(a) + b$ must be established first -- a circular chain that borrows the theorem it supports proves nothing, and until then every recursion walks its named argument in the given order."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-b-counting.md",
+      "chapter": "Stage B: Counting",
+      "line": 820,
+      "trap": "trusting the quotient-remainder guesses without the inequality check: existence comes from the Archimedean squeeze, but UNIQUENESS comes from $r < b$ -- skip that step and every quotient is arguable."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-b-counting.md",
+      "chapter": "Stage B: Counting",
+      "line": 967,
+      "trap": "proving the pigeonhole principle by counting: the proof needs the REMOVAL lemma -- each element of $[m]$ with $m > n$ forces a collision, by induction on $m$."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-c-expanding-the-line.md",
+      "chapter": "Stage C: Expanding the Line",
+      "line": 160,
+      "trap": "computing on representatives without proving independence of the choice: arithmetic on $[(a, b)]$ is legitimate only because the recognition rule makes the outcome agree across every representative pair -- a calculation that works for $(3, 7)$ but not for $(4, 8)$ defines nothing."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-c-expanding-the-line.md",
+      "chapter": "Stage C: Expanding the Line",
+      "line": 312,
+      "trap": "assuming that adjoining $\\sqrt{2}$ to the rationals merely adds one number: it adds every polynomial expression in $\\sqrt{2}$ -- the algebraic structure is the extension, not a single element."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-c-expanding-the-line.md",
+      "chapter": "Stage C: Expanding the Line",
+      "line": 418,
+      "trap": "proving irrationality by contradiction without the DESCENT structure: the proof works because $x^2 = 2n^2$ forces $x$ even, which makes $y$ even too -- infinite descent, not mere contradiction."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-c-expanding-the-line.md",
+      "chapter": "Stage C: Expanding the Line",
+      "line": 544,
+      "trap": "quoting Bezout as if the coefficients were unique: only the gcd is unique -- the Bezout coefficients form an entire arithmetic-progression family, and uniqueness is a property of the PAIR up to units."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-c-expanding-the-line.md",
+      "chapter": "Stage C: Expanding the Line",
+      "line": 700,
+      "trap": "applying Fermat's theorem to composite moduli: $a^{p-1} \\equiv 1 \\bmod p$ needs p PRIME -- $\\mathbb{Z}/6$'s units fail the pattern, which is where Euler's theorem generalises it."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-d-the-continuum.md",
+      "chapter": "Stage D: The continuum",
+      "line": 279,
+      "trap": "treating cuts as notation for rationals: a cut is a SET of rationals with its own completeness -- the irrationals it admits are the entire point."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-d-the-continuum.md",
+      "chapter": "Stage D: The continuum",
+      "line": 413,
+      "trap": "treating $0.999\\ldots$ as approaching 1: the decimal notation names a least upper bound -- $0.999\\ldots$ IS 1, by completeness, not by a limit process that never arrives."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-d-the-continuum.md",
+      "chapter": "Stage D: The continuum",
+      "line": 550,
+      "trap": "diagonalising against the rationals directly: Cantor's construction needs the LIST to enumerate candidates whose decimal expansions are unique -- diagonalise against the reals, not the fractions."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-d-the-continuum.md",
+      "chapter": "Stage D: The continuum",
+      "line": 654,
+      "trap": "assuming every infinite well-order looks like $\\omega$: appending a point gives a genuinely new order type -- the ordinals climb far beyond the counting numbers."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-d-the-continuum.md",
+      "chapter": "Stage D: The continuum",
+      "line": 802,
+      "trap": "quoting Zorn's lemma as if the chain's union were automatically a member of the chain: maximality of the CHAIN is not maximality of an ELEMENT -- the hypothesis does that work."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-e-completing-algebra.md",
+      "chapter": "Stage E: Completing Algebra",
+      "line": 334,
+      "trap": "expecting the factorisation to stay linear over $\\mathbb{R}$: only over $\\mathbb{C}$ does every factor go linear -- over the reals the conjugate pairs merge into irreducible quadratics, and a solver who splits them anyway walks out with non-real coefficients."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-g-euclidean-analysis.md",
+      "chapter": "Stage G: Euclidean Analysis",
+      "line": 314,
+      "trap": "reading continuity in each variable separately as joint continuity: the monster $xy/(x^2+y^2)$ is coordinatewise continuous at the origin yet path-dependent, so the exchange fails."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-g-euclidean-analysis.md",
+      "chapter": "Stage G: Euclidean Analysis",
+      "line": 410,
+      "trap": "treating the existence of partial derivatives as differentiability: partials probe the coordinate axes only, and the monster function is the standing counterexample."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-g-euclidean-analysis.md",
+      "chapter": "Stage G: Euclidean Analysis",
+      "line": 515,
+      "trap": "applying the chain rule at a point where only one factor is differentiable: $C^1$ on a neighbourhood, not differentiability at a lone point, is what the proof consumes."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-g-euclidean-analysis.md",
+      "chapter": "Stage G: Euclidean Analysis",
+      "line": 594,
+      "trap": "reading the boundedness hypothesis as pointwise: both partials of the monster equal $0$ at the origin, yet the function is discontinuous there, because a uniform bound must hold on a whole neighbourhood and the monster's partials blow up on every one."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-g-euclidean-analysis.md",
+      "chapter": "Stage G: Euclidean Analysis",
+      "line": 743,
+      "trap": "reading local invertibility off $\\det Df(p) \\neq 0$ alone without the continuity hypothesis: the proof needs the determinant to stay nonzero nearby, which is exactly what $C^1$ provides."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-g-euclidean-analysis.md",
+      "chapter": "Stage G: Euclidean Analysis",
+      "line": 840,
+      "trap": "differentiating the series term by term without justification: term-by-term differentiation is licensed by uniform convergence of the differentiated series on bounded intervals."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-g-euclidean-analysis.md",
+      "chapter": "Stage G: Euclidean Analysis",
+      "line": 938,
+      "trap": "computing $\\int_0^1 x^2$ from upper sums alone: the definition needs BOTH the lower and upper integrals to meet, which is where the partition-refinement argument enters."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-g-euclidean-analysis.md",
+      "chapter": "Stage G: Euclidean Analysis",
+      "line": 1064,
+      "trap": "quoting the fixed-point theorem without checking the self-map condition: the contraction contract requires $T$ to map the complete space into itself, which is what the constraint on $h$ enforces."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-g-euclidean-analysis.md",
+      "chapter": "Stage G: Euclidean Analysis",
+      "line": 1132,
+      "trap": "applying Lagrange multipliers without checking that the constraint qualification $ abla g eq 0$ holds: if $ abla g = 0$ at the extremum, the implicit function theorem fails and the multiplier may not exist."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-g-euclidean-analysis.md",
+      "chapter": "Stage G: Euclidean Analysis",
+      "line": 1259,
+      "trap": "confusing the Hessian matrix with the second differential: the Hessian is the matrix of second partials, while the second differential is the bilinear form it defines -- they are related by $d^2 f_p(\\mathbf{h}, \\mathbf{k}) = \\mathbf{h}^T H_f(\\mathbf{p}) \\mathbf{k}$."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-g-euclidean-analysis.md",
+      "chapter": "Stage G: Euclidean Analysis",
+      "line": 1351,
+      "trap": "confusing the implicit function theorem with the inverse function theorem: the IFT gives a LOCAL inverse for $G$, while the implicit function theorem extracts the implicit relation -- the reduction from one to the other is the proof's content."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-i-measure.md",
+      "chapter": "Stage I: Measure",
+      "line": 211,
+      "trap": "demanding additivity from outer measure on arbitrary sets: $\\lambda^*$ is only subadditive until Carath\u00e9odory's test certifies the sets -- countable additivity lives on the audited sigma-algebra, and splitting an unaudited set is exactly where $\\lambda^*(A \\cup B) = \\lambda^*(A) + \\lambda^*(B)$ fail"
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-i-measure.md",
+      "chapter": "Stage I: Measure",
+      "line": 304,
+      "trap": "reading the Dirichlet function's integral as an improper Riemann computation: Lebesgue's theory integrates it as zero because the rationals are a null set -- the machinery, not a trick, produces the value."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-i-measure.md",
+      "chapter": "Stage I: Measure",
+      "line": 409,
+      "trap": "reading H\u00f6lder's inequality as Cauchy-Schwarz with different letters: the conjugate-exponent relation $1/p + 1/q = 1$ is what makes the Young inequality close -- CS is the $p = q = 2$ special case."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-i-measure.md",
+      "chapter": "Stage I: Measure",
+      "line": 497,
+      "trap": "swapping the iterated integrals without checking $\\int\\int |f| < \\infty$: Tonelli applies to the absolute value first, and Fubini is the corollary -- the counterexamples live exactly where that step is skipped."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-i-measure.md",
+      "chapter": "Stage I: Measure",
+      "line": 638,
+      "trap": "attacking the general formula with a bare chain-rule computation on an arbitrary map: the argument only runs because each layer of the factorisation is a primitive or an elementary linear map -- drop the factorisation and the slice-wise substitution has nothing to grip."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-i-measure.md",
+      "chapter": "Stage I: Measure",
+      "line": 794,
+      "trap": "feeding a folding map into the formula and trusting whatever number comes out: a two-to-one wrap counts its overlapping sheet twice, so the output is a multiple of the true integral -- injectivity and the nonvanishing Jacobian are licences, not decoration."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-i-measure.md",
+      "chapter": "Stage I: Measure",
+      "line": 1008,
+      "trap": "checking that each iterated integral converges and treating the swap as licensed: conditional convergence of both orders is exactly the case outside Fubini's jurisdiction, and only the absolute double integral grants the exchange."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-i-measure.md",
+      "chapter": "Stage I: Measure",
+      "line": 1196,
+      "trap": "treating a random variable as a number: it is a measurable FUNCTION on the sample space, and expectation is an integral against the measure -- which is why the Lebesgue machinery is not optional."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-i-measure.md",
+      "chapter": "Stage I: Measure",
+      "line": 1282,
+      "trap": "reading Fourier coefficients pointwise: they are integrals against the exponential basis, and the series converges to the function only in the mode the theorem provides."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-i-measure.md",
+      "chapter": "Stage I: Measure",
+      "line": 1360,
+      "trap": "reading Bessel's bound term by term: the content is square-summability of the whole coefficient sequence, and the $\\ell^2$ membership is exactly what drives mean-square convergence of the tails."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-i-measure.md",
+      "chapter": "Stage I: Measure",
+      "line": 1517,
+      "trap": "confusing the weak law's convergence mode with the CLT's: convergence IN PROBABILITY of the frequency versus a DISTRIBUTIONAL limit of the centred scaled mean -- different modes, different limits."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-k-complex-analysis.md",
+      "chapter": "Stage K: Complex Analysis",
+      "line": 120,
+      "trap": "testing complex differentiability along a single path: the limit must agree along every approach, and a function whose real-axis and imaginary-axis quotients disagree (as $z \\mapsto |z|^2$ does away from $0$) is differentiable nowhere else -- the Cauchy-Riemann equations are the gate, and one direct"
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-k-complex-analysis.md",
+      "chapter": "Stage K: Complex Analysis",
+      "line": 267,
+      "trap": "reading the rigidity theorem as mere algebra: the proof uses the CAUCHY INTEGRAL FORMULA to show all derivatives exist -- rigidity is an analytic fact, not a formal consequence of the CR equations."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-k-complex-analysis.md",
+      "chapter": "Stage K: Complex Analysis",
+      "line": 352,
+      "trap": "summing residues without locating the poles: only poles INSIDE the contour contribute -- $|z| = 2$ encloses $\\pm i$, and each contributes its own residue."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-k-complex-analysis.md",
+      "chapter": "Stage K: Complex Analysis",
+      "line": 456,
+      "trap": "proving the minimum of $|p|$ is zero from boundedness alone: boundedness gives a MINIMISER, and Liouville turns a nonzero minimum into a contradiction -- the two steps are separate."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-l-algebra-and-symmetry.md",
+      "chapter": "Stage L: Algebra and Symmetry",
+      "line": 223,
+      "trap": "importing field intuition into general rings: \"nonzero implies invertible\" fails in $\\mathbb{Z}/6$, where the class $2$ is a zero-divisor with no inverse -- and an additive subgroup without the absorption law $ra \\in I$ is not an ideal, so kernels qualify while bare subgroups do not."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-l-algebra-and-symmetry.md",
+      "chapter": "Stage L: Algebra and Symmetry",
+      "line": 323,
+      "trap": "reading the Galois group as permutations of the POLYNOMIAL'S letters: the group permutes the ROOTS while fixing the base field -- not every root permutation is field-preserving."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-l-algebra-and-symmetry.md",
+      "chapter": "Stage L: Algebra and Symmetry",
+      "line": 393,
+      "trap": "treating the Lie algebra as a separate object: it is the tangent space AT THE IDENTITY -- the group's local linearisation, inherited from the ambient matrix space."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-l-algebra-and-symmetry.md",
+      "chapter": "Stage L: Algebra and Symmetry",
+      "line": 492,
+      "trap": "looking for the error in hyperbolic geometry's proofs: there is none -- the axiom swap is legitimate, and the models prove relative consistency, not contradiction."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-m-the-functional-summit.md",
+      "chapter": "Stage M: The Functional Summit",
+      "line": 155,
+      "trap": "the domain: $d/dt$ is defined on $\\mathcal{C}^1[0, 1] \\subset \\mathcal{C}[0, 1]$, a subspace with its own stronger norm, and there it *is* continuous. On the full sup-norm space it is not defined everywhere, which breaks the open mapping theorem's everywhere-defined hypothesis: unbounded means defin"
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-m-the-functional-summit.md",
+      "chapter": "Stage M: The Functional Summit",
+      "line": 240,
+      "trap": "assuming every norm's geometry comes from an inner product: the parallelogram law fails in $L^p$ for $p \\neq 2$, so a Hilbert space is a complete space PLUS that law -- and the projection theorem needs the completeness explicitly, which is what its least-distance proof consumes."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-m-the-functional-summit.md",
+      "chapter": "Stage M: The Functional Summit",
+      "line": 324,
+      "trap": "reading the spectral theorem as representation theory: its three claims (spectrum real, eigenvectors orthogonal, resolution of identity) are analytic facts about compact self-adjoint operators -- the algebra is downstream."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-m-the-functional-summit.md",
+      "chapter": "Stage M: The Functional Summit",
+      "line": 402,
+      "trap": "differentiating a kink pointwise: the classical derivative fails AT the corner, while the distributional derivative sees a delta mass -- distributions exist precisely because classical differentiation is too narrow."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-m-the-functional-summit.md",
+      "chapter": "Stage M: The Functional Summit",
+      "line": 474,
+      "trap": "demanding classical derivatives from weak solutions: the weak formulation only asks for square-integrable first derivatives -- corners are fine, and elliptic regularity is what upgrades them when the data allow."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-m-the-functional-summit.md",
+      "chapter": "Stage M: The Functional Summit",
+      "line": 550,
+      "trap": "expecting a unique solution without checking the kernel: constants sit in the kernel of $-\\Delta$ under Neumann conditions -- the Fredholm alternative is what tells you when to expect solvability."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-m-the-functional-summit.md",
+      "chapter": "Stage M: The Functional Summit",
+      "line": 634,
+      "trap": "treating $d/dt$ as defined everywhere: its domain is the absolutely continuous functions with $L^2$ derivative -- changing the domain changes the operator, even when the formula is identical."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-n-topology-and-geometry.md",
+      "chapter": "Stage N: Topology and Geometry at Research Level",
+      "line": 106,
+      "trap": "forgetting that the endpoints stay pinned: a homotopy of loops must hold the base point fixed at every instant -- sliding the base point while shrinking is not licensed, and the out-and-back cancellation of slot 7 dies the moment either end drifts."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-n-topology-and-geometry.md",
+      "chapter": "Stage N: Topology and Geometry at Research Level",
+      "line": 184,
+      "trap": "counting cycles without quotienting by boundaries: $H_n$ is cycles MODULO boundaries, and the quotient is only well-formed because $d \\circ d = 0$ puts every boundary among the cycles -- a solver who skips that verification counts holes the boundaries would have cancelled."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-n-topology-and-geometry.md",
+      "chapter": "Stage N: Topology and Geometry at Research Level",
+      "line": 267,
+      "trap": "computing homology cell by cell without the boundary maps: the Betti numbers $b_0, b_1, b_2$ come from the alternating quotients, and skipping the maps counts holes that cancel."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-n-topology-and-geometry.md",
+      "chapter": "Stage N: Topology and Geometry at Research Level",
+      "line": 372,
+      "trap": "assuming closed implies exact: on the circle, $d\\theta$ is closed with no primitive -- the obstruction is exactly the cohomology class the theory measures."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-n-topology-and-geometry.md",
+      "chapter": "Stage N: Topology and Geometry at Research Level",
+      "line": 457,
+      "trap": "gluing bundle charts without checking the cocycle condition on overlaps: the transition maps' compatibility is what makes the total space a bundle, and curvature reads its failure from the connection."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-n-topology-and-geometry.md",
+      "chapter": "Stage N: Topology and Geometry at Research Level",
+      "line": 543,
+      "trap": "reading Gauss-Bonnet as an analysis result: the curvature integral is metric-INDEPENDENT -- deform the metric freely, and only the Euler characteristic survives."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-n-topology-and-geometry.md",
+      "chapter": "Stage N: Topology and Geometry at Research Level",
+      "line": 623,
+      "trap": "treating characters as arbitrary functions: they are CLASS FUNCTIONS (constant on conjugacy classes), and their orthogonality is what makes them the right basis for the theory."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-o-probability-at-research-level.md",
+      "chapter": "Stage O: Probability at Research Level",
+      "line": 101,
+      "trap": "applying optional stopping before checking its gate: the doubling strategy's stopping time is unbounded and its stakes grow without bound, so integrability fails -- a martingale stopped at an unlicensed time can carry positive expected gain, which is exactly why the hypothesis sits in the theorem."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-o-probability-at-research-level.md",
+      "chapter": "Stage O: Probability at Research Level",
+      "line": 201,
+      "trap": "differentiating a Brownian path: the increments scale like $\\sqrt{h}$, so the difference quotient blows up like $1/\\sqrt{h}$ -- Brownian motion is continuous everywhere and differentiable nowhere, and any computation that treats $\\mathrm{d}B_t$ as a small ordinary number inherits exactly that diverg"
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-o-probability-at-research-level.md",
+      "chapter": "Stage O: Probability at Research Level",
+      "line": 290,
+      "trap": "writing $\\int B_s \\, dB_s = B_t^2/2$ by ordinary calculus: the It\u00f4 isometry forces the extra $t/2$ term -- dropping it contradicts the martingale property."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-o-probability-at-research-level.md",
+      "chapter": "Stage O: Probability at Research Level",
+      "line": 368,
+      "trap": "reading the SDE's differential form as an equation in infinitesimals: it is SHORTHAND for the integral equation -- the It\u00f4 correction lives in the distinction, and ignoring it gives wrong answers."
+    },
+    {
+      "site": "docs",
+      "file": "mathematics/src/content/docs/17-core-course/stage-o-probability-at-research-level.md",
+      "chapter": "Stage O: Probability at Research Level",
+      "line": 449,
+      "trap": "changing the PATHS under Girsanov: the measure change re-weights fixed paths -- under the new measure, $B_t - \\int\\theta$ is Brownian, which is how the drift is removed."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/1-classical-mechanics/4_hamiltonian-mechanics.md",
+      "chapter": "Hamiltonian Mechanics",
+      "line": 478,
+      "trap": "reading $H$ as $T + V$ and conjugate momentum as plain $mv$ in every system: the error is that both identifications fail for velocity-dependent potentials and rheonomic constraints, and ignoring the Poisson bracket's antisymmetry flips the sign of every bracket you compute."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/1-classical-mechanics/5_noether-s-theorem-and-conservation-laws.md",
+      "chapter": "5_noether-s-theorem-and-conservation-laws",
+      "line": 340,
+      "trap": "treating Noether's theorem as a physics-only result: it is a statement about GROUP ACTIONS on Lagrangian systems -- the same theorem applies to any variational problem with a symmetry group."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/1-classical-mechanics/8_rigid-body-dynamics.md",
+      "chapter": "Rigid Body Dynamics",
+      "line": 443,
+      "trap": "reading Euler's equations as describing the body's orientation: they describe the ANGULAR VELOCITY in the body frame -- the orientation is the integral of the velocity, not the equations' output."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/2-thermal-physics/12_ising-model-and-mean-field-theory.md",
+      "chapter": "12_ising-model-and-mean-field-theory",
+      "line": 264,
+      "trap": "discarding mean field as a crude overestimate: the mistake is that above the upper critical dimension it is exact, and its real failure is quantitative, concentrated in the critical exponents that low-dimensional fluctuations drive away from the classical values."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/2-thermal-physics/14_microcanonical-ensemble.md",
+      "chapter": "Microcanonical Ensemble",
+      "line": 449,
+      "trap": "defining temperature by a thermometer's response instead of the entropy slope: the error is that only $1/T = \\partial S/\\partial E$ extends to paramagnets with negative temperature and to ensembles that disagree until the thermodynamic limit erases the difference."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/2-thermal-physics/21_thermodynamics-and-statistical-mechanics.md",
+      "chapter": "21_thermodynamics-and-statistical-mechanics",
+      "line": 1034,
+      "trap": "reading a voltmeter as a fuel gauge: voltage is $\\Delta G$ per unit charge, an intensive quantity, while stored energy is voltage times total charge, an extensive one; the error is conflating the two, although a dying battery's voltage does sag for the Nernst and internal-resistance reasons covered "
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/2-thermal-physics/21_thermodynamics-and-statistical-mechanics.md",
+      "chapter": "21_thermodynamics-and-statistical-mechanics",
+      "line": 1194,
+      "trap": "explaining osmosis by solute-water attraction: the error is that no adhesive force picks the direction, the solvent's mixing entropy does, and the stopping pressure is a free energy balance rather than a saturation point of any stickiness."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/2-thermal-physics/6_the-ising-model.md",
+      "chapter": "The Ising Model",
+      "line": 217,
+      "trap": "the order of limits: $\\beta J \\to \\infty$ first freezes the chain into magnetised ground states. The 1D transition sits exactly at $T = 0$, so the two limits do not commute. **3.** With $\\tilde K = \\beta z J = T_c/T$: $m \\approx \\tilde K m - \\tilde K^3 m^3/3$, and the nontrivial branch satisfies $m^"
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/5-quantum-mechanics/12_time-dependent-perturbation-theory.md",
+      "chapter": "12_time-dependent-perturbation-theory",
+      "line": 295,
+      "trap": "quoting the Golden Rule rate for a single discrete final state: with only one target the population must return, so the rate concept itself fails and Rabi's formula is the correct replacement."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/5-quantum-mechanics/12_time-dependent-perturbation-theory.md",
+      "chapter": "12_time-dependent-perturbation-theory",
+      "line": 494,
+      "trap": "treating a slow sweep as automatically adiabatic: the condition compares eigenvector reshaping against the gap, so a gentle sweep through a near-degeneracy still dumps population, the Landau-Zener regime."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/5-quantum-mechanics/5_one-dimensional-problems.md",
+      "chapter": "One-Dimensional Problems",
+      "line": 397,
+      "trap": "differentiating the eigenfunctions: the naive expansion of $E(\\lambda)$ seems to demand $|\\partial_\\lambda\\psi\\rangle$, and the naive route drowns exactly where the normalization cancellation swims."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom.md",
+      "chapter": "6_angular-momentum-and-the-hydrogen-atom",
+      "line": 645,
+      "trap": "confusing conservation of an operator with a state being its eigenstate: the chain runs entirely through commutation with $\\hat{H}$, and an eigenstate of a non-commuting $\\hat{A}$ is not conserved in any sense."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom.md",
+      "chapter": "6_angular-momentum-and-the-hydrogen-atom",
+      "line": 804,
+      "trap": "reading the triplet-singlet ordering off classical magnetostatics: the contact Hamiltonian's sign already folds in the electron moment's flipped orientation, so naive dipole intuition inverts the answer."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/course/b4-friction.md",
+      "chapter": "B4: Friction and the Models of Contact",
+      "line": 144,
+      "trap": "treating friction as always opposing motion: STATIC friction opposes the TENDENCY to move -- its direction is whatever prevents sliding, not necessarily opposite to the velocity."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/course/d2-keplers-laws.md",
+      "chapter": "D2: Kepler's Laws from Newton's",
+      "line": 163,
+      "trap": "reading Kepler's laws as unit-free numerology: the mistake is dropping the $4\\pi^2/GM$ from the third law, circularising orbits so the equal-areas speed variation vanishes, and treating the second focus as a physical body rather than empty geometry."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/course/h4-maxwells-synthesis.md",
+      "chapter": "H4: Maxwell's Displacement Current: the Synthesis",
+      "line": 174,
+      "trap": "picturing displacement current as charge drifting across the capacitor gap: the error is that no material motion occurs, only a changing electric flux that closes Ampere's law, and treating the four equations as separable misses how that term makes the fields self-renewing waves moving at $c$."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/course/j1-the-two-postulates.md",
+      "chapter": "J1: The Two Postulates and What They Cost",
+      "line": 160,
+      "trap": "summarising the theory as everything is relative: the mistake is overlooking its invariants, the speed $c$ and the spacetime interval, and patching light's speed alone while keeping absolute simultaneity, which the second postulate forbids."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/course/j2-time-dilation-and-length-contraction.md",
+      "chapter": "J2: Time Dilation and Length Contraction",
+      "line": 154,
+      "trap": "reading time dilation as a clock malfunction: the dilation is a property of SPACETIME itself -- two observers disagree about elapsed time because they disagree about simultaneity, not because one clock runs slow."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/course/k4-the-schrodinger-equation.md",
+      "chapter": "K4: The Schrodinger Equation and Probability Amplitudes",
+      "line": 153,
+      "trap": "reading quantization as a decree forbidding other energies: the mistake is missing that discreteness is a boundary consequence, only wavelengths fitting integer half-periods survive the walls, and the wavefunction's value is an amplitude whose square, not itself, carries probability."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/course/l2-spin-and-the-pauli-principle.md",
+      "chapter": "L2: Spin and the Pauli Principle",
+      "line": 146,
+      "trap": "modelling spin as a classical ball's rotation: the error is that the model demands surface speeds beyond light and misses the two-turn return of spin-1/2, and calling exclusion a repulsive force cannot explain white dwarfs, which stand on degeneracy pressure instead."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/course/l4-particles-and-the-standard-model.md",
+      "chapter": "L4: Particles and the Standard Model's Inventory",
+      "line": 158,
+      "trap": "crediting the Higgs with all mass: the mistake is that it sets only the elementary particles' masses, while protons and nuclei draw nearly all of theirs from confined QCD field energy, and reading the particle generations as arbitrary hides the multiplet pattern that predicted the discoveries."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/course/m2-boltzmanns-entropy-and-temperature.md",
+      "chapter": "M2: Boltzmann's Entropy and Temperature",
+      "line": 147,
+      "trap": "ranking negative temperature below absolute zero: the mistake is reading the wrong axis, since hotness wraps through infinity and a population-inverted spectrum, possible only behind a bounded energy ceiling, dumps heat into every positive-temperature system."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/course/m4-quantum-statistics.md",
+      "chapter": "M4: Quantum Statistics: Bosons and Fermions",
+      "line": 160,
+      "trap": "explaining condensation as bosons attracting each other: the error is that ideal bosons exert no force at all, the minus sign in the occupancy denominator merely permits shared occupation of one state, and applying Maxwell-Boltzmann counting to identical particles misses both that sharing and the fe"
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/course/n2-semiconductors-and-the-band-gap.md",
+      "chapter": "N2: Semiconductors and the Band Gap",
+      "line": 151,
+      "trap": "calling a doped crystal a metal because the carrier count rose: the mistake is that dopants set carrier type, not conduction alone, the junction's majority-minority balance gates every current, and guessing diode current linearly instead of through the exponential $e^{qV/kT}$ misses thresholds by or"
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/course/n3-magnetism-in-matter.md",
+      "chapter": "N3: Magnetism in Matter",
+      "line": 141,
+      "trap": "assuming every metal is attracted to a magnet: the error is that copper, gold, and water are diamagnetic and feebly repelled, the exchange alignment is quantum rather than dipolar, and heating past the Curie point erases ferromagnetic order the metal's chemistry cannot restore."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/course/n4-superconductivity.md",
+      "chapter": "N4: Superconductivity: the Zero-Resistance State",
+      "line": 152,
+      "trap": "equating a superconductor with a perfect conductor: the error is that zero resistance alone would freeze interior flux in place where the Meissner effect expels it, and ignoring the critical temperature, field, and current quenches any magnet design however impressive the material."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/course/o2-cosmology.md",
+      "chapter": "O2: Cosmology: the Expanding Universe",
+      "line": 151,
+      "trap": "locating the big bang at a point in space: the mistake is reading the past as a place instead of every point's compressed state, which manufactures a preferred direction that the everywhere-equal Hubble flow and the isotropic microwave background both rule out."
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/course/o3-quantum-field-theory.md",
+      "chapter": "O3: Quantum Field Theory: Fields as the Substance",
+      "line": 147,
+      "trap": "picturing virtual particles as short-lived real ones borrowing energy: the mistake is that internal lines are off-shell perturbation bookkeeping no detector can register, and calling renormalization cheating misses that absorbing divergences into measured parameters is what makes the theory's predic"
+    },
+    {
+      "site": "docs",
+      "file": "physics/src/content/docs/course/o4-open-problems.md",
+      "chapter": "O4: Open Problems: Dark Matter, Dark Energy, Quantum Gravity",
+      "line": 156,
+      "trap": "the ordinary-matter fallback, and it fails twice: nucleosynthesis fixes the baryonic density at $5\\%$ of the budget, and the CMB's peaks independently agree: rogue planets, dead stars, and dim gas are all baryonic and all already counted. Dark matter interacts too weakly to be any known particle, wh"
+    },
+    {
+      "site": "docs",
+      "file": "programming/src/content/docs/performance_engineering/01-the-memory-hierarchy.md",
+      "chapter": "The Memory Hierarchy: Why the CPU Waits",
+      "line": 180,
+      "trap": "optimising compute before memory: the instinct is to count arithmetic operations and shave instructions, when the actual cost is the cache misses the data layout forces -- a 25% cache utilisation loop is memory bound no matter how tight the arithmetic is."
+    },
+    {
+      "site": "docs",
+      "file": "programming/src/content/docs/performance_engineering/02-measuring-before-tuning.md",
+      "chapter": "Measuring Before Tuning",
+      "line": 129,
+      "trap": "measuring the change instead of the workload: a microbenchmark of the modified function proves the function changed, not that the system got faster -- measure at the layer the user actually feels before shipping anything."
+    },
+    {
+      "site": "docs",
+      "file": "programming/src/content/docs/performance_engineering/03-heap-memory-and-allocators.md",
+      "chapter": "Heap Memory and Allocators: The Cost of new",
+      "line": 207,
+      "trap": "treating allocation as free because its syntax is free: the instinct is to sprinkle `new` wherever a value is convenient, when the actual cost is a search-and-bookkeep pair on each side of every object -- and the fix is almost always one line of capacity or one owned slab, not a new container."
+    },
+    {
+      "site": "docs",
+      "file": "programming/src/content/docs/performance_engineering/04-smart-pointers-and-ownership.md",
+      "chapter": "Smart Pointers and Ownership: Zero-Cost Discipline",
+      "line": 188,
+      "trap": "reaching for `Arc<Mutex<T>>` as the default sharing tool: the tempting move is to wrap every hot structure in one big lock and move on, when the lock's real cost appears only under contention -- and the structural fixes (borrow instead of clone, `RwLock` for read-heavy, shard for scale) are cheaper "
+    },
+    {
+      "site": "docs",
+      "file": "programming/src/content/docs/performance_engineering/05-atomics-and-memory-ordering.md",
+      "chapter": "Atomics and Memory Ordering: The Contract Beneath the Lock",
+      "line": 203,
+      "trap": "treating the ordering ladder as bureaucratic decoration: the tempting shortcut is `SeqCst` everywhere on x86 where it hides cheaply -- until the same code lands on weakly-ordered ARM, where the unexamined orderings are real fences and the unexamined data race is real corruption. Order the accesses o"
+    },
+    {
+      "site": "docs",
+      "file": "programming/src/content/docs/performance_engineering/06-blocking-vs-nonblocking-io.md",
+      "chapter": "Blocking vs Non-blocking I/O: Who Waits, and Where",
+      "line": 225,
+      "trap": "pricing the model by syscall fast-path latency: the fast path is not the cost. The cost is the park-wake pair per waiting operation plus the per-connection memory, which is exactly what ten thousand idle connections turn from noise into architecture."
+    },
+    {
+      "site": "docs",
+      "file": "programming/src/content/docs/performance_engineering/07-batching.md",
+      "chapter": "Batching: The Fixed Cost You Forgot You Were Paying",
+      "line": 175,
+      "trap": "picking the batch size from a throughput wish: the knee says where gains stop, but the latency budget -- not the curve's plateau -- sets the ceiling, and a timeout chosen without it converts a throughput win into a p99 incident."
+    },
+    {
+      "site": "docs",
+      "file": "programming/src/content/docs/performance_engineering/08-compile-time-vs-runtime.md",
+      "chapter": "Compile Time vs Runtime: Pay Now or Pay Every Call",
+      "line": 201,
+      "trap": "specializing on principle instead of evidence: a vtable is cheap when it is cold, and a generic is expensive in compile minutes even when it is fast -- only the profile can tell you which ledger the function is actually on, which is why measuring comes before both."
+    },
+    {
+      "site": "docs",
+      "file": "programming/src/content/docs/performance_engineering/09-virtualization-and-numa.md",
+      "chapter": "Virtualization and NUMA: The Tax Before the Tuning",
+      "line": 256,
+      "trap": "treating the layers as independent costs: a team that pins containers onto nodes while the real contention sits in a shared disk queue has spent its complexity budget on the tax it did not have, and the measured win stays zero."
+    },
+    {
+      "site": "docs",
+      "file": "programming/src/content/docs/performance_engineering/10-web-performance-and-seo.md",
+      "chapter": "Web Performance and SEO: Measuring What the Crawler Sees",
+      "line": 243,
+      "trap": "optimising the metric instead of the reader: a team can chase a lab Lighthouse score with tricks that field data never rewards, while the canonical invariant -- content fetchable at one address, readable by all three reader classes -- quietly stays broken."
+    }
+  ]
+}
