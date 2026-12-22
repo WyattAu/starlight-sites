@@ -869,6 +869,265 @@ decoration.
 
 :::
 
+**The a.e. dictionary, the a.e. fundamental theorem, and the price
+of Fubini.** Sections 3 through 5 used "almost everywhere" as a
+working phrase; this addendum fixes the grammar, collects the
+theorem the phrase buys, audits the one swap the theory forbids,
+and finishes with the measurability basics underneath the exercise
+cluster Rudin's chapter 11 targets: equality classes, the a.e.
+fundamental theorem, the iterated-integral counterexamples, and the
+sigma-algebra closure properties.
+
+**Equality a.e. is a quotient.** Call a property true almost
+everywhere when its failure set has measure zero. On measurable
+functions define $f \sim g$ when $\mu(\{x : f(x) \neq g(x)\}) = 0$.
+This is an equivalence relation: reflexivity and symmetry are
+immediate, and transitivity unions two null failure sets into a
+null one. The class $[f]$ gathers every measurable function that
+agrees with $f$ off a null set. Two consequences carry the daily
+practice. First, a function may be pinned down only off a null set
+and still determine a class: $\sin(1/x)$ on $(0, 1]$ extends to
+$[0, 1]$ by any value at the endpoint, and every extension lands in
+the same class, so the honest object is the class, not any
+representative. Second, the integral descends to classes: if $f
+\sim g$ then $\int |f - g| = 0$, so $\int f = \int g$, and every
+identity of Sections 3 through 5 survives the quotient untouched.
+Section 4's criterion that $\|f\|_1 = 0$ force $f = 0$ a.e. says
+the same thing from the other side: the seminorm's kernel is
+exactly one class, the class of zero. This is Section 4's reason
+for defining $L^p$ as classes rather than functions: the step that
+promotes $\|\cdot\|_p$ from seminorm to norm.
+
+The quotient wants a complete measure. A function equal a.e. to a
+measurable function need not itself be measurable unless subsets
+of null sets are measurable: Carathéodory's audited family is
+complete in this sense (a subset of a null set has outer measure
+zero and passes the test), while the Borel sigma-algebra is not.
+Against Lebesgue measure the quotient is safe; Borel-only work must
+choose representatives. Measurability itself extends to complex
+values with no new machinery: $f = u + iv$ is measurable exactly
+when the preimage of every plane open set is measurable, which is
+equivalent to $u$ and $v$ each measurable, because disks with
+rational centres and radii generate the plane's Borel sets and
+continuity composes with measurability.
+
+**The a.e. fundamental theorem of calculus.** Stage G's theorem
+runs: continuous integrand, then $F(x) = \int_a^x f\, dt$ has $F' =
+f$ at every point. The Lebesgue theory keeps the conclusion and
+drops the hypothesis. For $f \in L^1[a, b]$ the indefinite integral
+$F$ is continuous, because $|F(x) - F(y)| \leq \int_y^x |f|\, dt$
+and intervals of small length carry small integrals uniformly (the
+absolute continuity of the integral, a dominated-convergence
+dividend). And $F' = f$ at every Lebesgue point of $f$, hence
+almost everywhere: off a null set, the symmetric averages
+$\frac{1}{2h} \int_{x-h}^{x+h} |f(t) - f(x)|\, dt$ tend to zero.
+The engine is the Hardy-Littlewood maximal inequality (weak type,
+via the rising sun lemma); the course states the theorem here and
+books the engine to Stage M, the same ledger as duality. The gain
+over the Riemann-stage version is structural: differentiation and
+integration are inverse operations on all of $L^1$, not merely on
+the continuous functions.
+
+The converse direction prices the hypotheses. A function with $F' =
+0$ at every point is constant (Stage G); a function with $F' = 0$
+almost everywhere need not be. The Cantor function climbs from $0$
+to $1$ while constant on every deleted middle-third interval, so
+its derivative vanishes off the middle-thirds set, a null set:
+continuous, nonconstant, flat almost everywhere. This does not
+contradict the a.e. theorem, because the Cantor function is not the
+indefinite integral of its derivative; it merely has one. The class
+of indefinite integrals is exactly the absolutely continuous
+functions, those whose increments over small total length are
+bounded by integrals of $|f|$; for such $F$, a vanishing a.e.
+derivative does force constancy. The Cantor function distributes
+its climb on a measure singular to Lebesgue measure, and that
+singular-versus-absolutely-continuous split is the next section's
+Radon-Nikodym structure, met here first as the boundary of the
+fundamental theorem.
+
+**The Fubini caution: iterated integrals can disagree.** The
+licence before swapping is $\iint |f| < \infty$, and the kernel
+
+$$
+f(x, y) = \frac{x^2 - y^2}{(x^2 + y^2)^2}, \qquad (x, y) \in (0,
+1)^2,
+$$
+
+shows the licence is not decoration. For fixed $x$ the kernel is
+the $y$-derivative of $\frac{y}{x^2 + y^2}$, so the inner integral
+is $\frac{1}{1 + x^2}$ and the iterated integral equals $\pi/4$.
+The kernel is antisymmetric under exchange, $f(y, x) = -f(x, y)$,
+so the swapped order returns $-\pi/4$: both iterated integrals
+exist, both are finite, and they disagree. The absolute integral
+tells why. In polar coordinates the kernel reads $\cos(2\theta) /
+r^2$; the area element donates a factor $r$, and over any sector of
+the square the radial integral $\int_0^{1/2} \frac{dr}{r}$ already
+diverges, so $\iint_{(0, 1)^2} |f| = \infty$. Tonelli applied to
+$|f|$ reports the divergence before any order is chosen: Fubini's
+hypothesis fails, and with it the conclusion. The whole
+counterexample class has this shape, functions whose double
+absolute integral diverges while both iterated integrals converge
+conditionally; the orders may then disagree, and the family flagged
+in Section 5's Ponder consists of exactly such members.
+
+**Measurability basics: what the sigma-algebra closure buys.**
+Section 1's closure properties (complements, countable unions, and
+by De Morgan countable intersections) reach set sequences: the
+$\limsup_k E_k = \bigcap_m \bigcup_{k \geq m} E_k$ of a set
+sequence is measurable. Functions inherit the same stability
+through the same bookkeeping: for measurable real $f_k$, the
+functions $\limsup f_k$ and $\liminf f_k$ are measurable, since
+$\{\limsup_k f_k \leq a\} = \bigcap_m \bigcup_{k \geq m} \{f_k
+\leq a\}$. Rudin's 11.3 asks the convergence question, and the
+closure answers it: the set where the sequence converges,
+
+$$
+\{x : \lim_k f_k(x) \text{ exists in } \mathbb{R}\} = \{|\limsup_k
+f_k| < \infty\} \cap \{\liminf_k f_k = \limsup_k f_k\},
+$$
+
+is measurable. Finiteness is the countable union $\bigcup_n
+\{|\limsup f_k| \leq n\}$. For the equality half, pass to the
+complement and separate by rationals: where liminf and limsup
+part company, some rational lies strictly between, so the
+disagreement set is the countable union over $q \in \mathbb{Q}$ of
+$\{\liminf f_k < q\} \cap \{q < \limsup f_k\}$, measurable piece by
+piece. "The limit exists" is therefore a measurable property of the
+point, and the a.e. framework stands on that fact: null-set talk
+needs the exceptional set to belong to the sigma-algebra. What the
+closure cannot do is arbitrary, uncountable operations; a family
+closed only under finite unions would strand every one of these
+constructions. Rudin's 11.15 specimen makes the same point from the
+other side: on the finite-cofinite family of an infinite set (an
+algebra, closed under complements and finite unions but not under
+countable ones), mass zero on finite sets and one on cofinite sets
+is finitely additive, yet the singletons sum to zero against a
+total of one, so countable additivity fails. The countable axioms
+are the technology; finite ones are bookkeeping.
+
+:::note[Quick check]
+
+1. (E) Exhibit two representatives of one a.e. equality class on
+   $[0, 1]$ that disagree at every rational point, and compute
+   their $L^1$ distance.
+2. (M) Prove that a.e. equality is transitive, and conclude the
+   integral is well defined on classes.
+3. (M) Prove the a.e. fundamental theorem for $f \in L^1[a, b]$ and
+   $F(x) = \int_a^x f$: continuity of $F$ first, then $F' = f$ off
+   a null set, and say which hypothesis the Riemann-stage version
+   demanded that this drops.
+4. (H) Trap: "the Cantor function contradicts the a.e. fundamental
+   theorem." Verify the three facts (continuity, a.e. flat
+   derivative, unit climb) and diagnose why the theorem survives.
+5. (M) Compute both iterated integrals of
+   $\frac{x^2 - y^2}{(x^2 + y^2)^2}$ over $(0, 1)^2$, confirming
+   they exist, are finite, and disagree.
+6. (M) Compute $\iint_{(0, 1)^2} |f|$ for that kernel in polar
+   coordinates, and name the licence whose failure the divergence
+   certifies.
+7. (M) Prove the convergence set $\{x : \lim_k f_k(x) \text{
+   exists in } \mathbb{R}\}$ of measurable $f_k$ is measurable,
+   via limsup, liminf, and the rationals.
+8. (H) Build the finite-cofinite specimen: a finitely additive set
+   function that is not countably additive; pinpoint where
+   countable additivity dies, and decide which closure property the
+   underlying family lacks.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 7)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: the derivative computation never sees the middle-thirds
+set; ask what an indefinite integral of the zero function must be,
+and which property the Cantor function lacks.
+
+Slot 7: convergence in the reals is equality of the two one-sided
+limits plus finiteness; strict inequalities separated by a rational
+turn equality into a countable union.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Take the zero function and the rational indicator: the first
+is zero everywhere while the second is one on the rationals, so the
+two disagree at every rational point and agree on the irrationals,
+a full-measure set. The class contains both, and the $L^1$ distance
+integrates their difference over a null set, yielding zero.
+
+**2.** Where $f$ and $h$ disagree, at least one of the pairs $f,
+g$ and $g, h$ disagrees, so the third failure set sits inside the
+union of the other two; two null sets union to a null set, chaining
+the relation. Any two representatives then differ by a function
+whose absolute integral is zero, so all of them share one integral
+and the class carries a single value.
+
+**3.** Continuity of $F$ is the absolute continuity of the
+integral: the integral of an $L^1$ function over an interval of
+small length is small, uniformly over locations, by dominated
+convergence. The derivative half is the Lebesgue-point statement,
+delivered by the maximal inequality: away from a null set the
+symmetric averages of $|f - f(x)|$ die, and that upgrades to $F' =
+f$. What the earlier stage demanded was a continuous integrand;
+integrability alone now suffices.
+
+**4.** The climb lives on the middle-thirds set: along every
+deleted interval the function holds a constant value, so the
+derivative vanishes there, and the deleted intervals exhaust
+everything except a null set. An indefinite integral of the zero
+function would be constant, and this function is not, but the
+hypothesis does not apply: an absolutely continuous function with
+zero derivative a.e. is constant, and continuity alone is weaker
+than absolute continuity. The example is a boundary marker, not a
+counterexample.
+
+**5.** For each fixed first coordinate the kernel is the partial
+derivative in the second of $\frac{y}{x^2+y^2}$, so the inner
+integral evaluates to $\frac{1}{1+x^2}$ and the outer pass gives
+$\pi/4$. Exchanging the roles meets the antisymmetric twin of the
+kernel and returns $-\pi/4$. Two finite, unequal numbers from the
+same double integral: the disagreement is genuine, and it is what
+the hypothesis guards against.
+
+**6.** In polar dress the kernel becomes $\cos(2\theta)/r^2$, the
+area element donates its factor of $r$, and the radial integral
+runs as $\int\, dr/r$, which diverges: the double absolute integral
+is infinite. Tonelli run on the absolute value reports this before
+any order is fixed, certifying that the swap licence of Section 5
+was never held. The counterexample family lives exactly where that
+step fails.
+
+**7.** Finiteness first: the set where the upper limit is bounded
+is the countable union over $n$ of the sets where it is at most
+$n$, each built from tails of measurable sets. Equality next:
+wherever the lower and upper limits part company, some rational
+separates them, so the disagreement set is a countable union over
+rationals of intersections of two measurable pieces. One complement
+and one intersection assemble the convergence set: measurable, by
+countable operations alone.
+
+**8.** Assign mass zero to finite members of the family and one to
+cofinite members. Among pairwise disjoint sets only one member can
+be cofinite, so finite additivity holds; but each singleton carries
+zero while the whole space carries one, so the countable sum over
+singletons is zero against a unit total, and countable additivity
+dies at that union. The family itself is only finitely closed:
+countable unions of finite sets escape it, which is precisely the
+closure the countable axiom presupposes.
+
+The trap is checking that each iterated integral converges and
+treating the swap as licensed: conditional convergence of both
+orders is exactly the case outside Fubini's jurisdiction, and only
+the absolute double integral grants the exchange.
+
+</div>
+</details>
+
+:::
+
 ## 6. Radon-Nikodym and the Birth of Probability
 
 **Ponder 1 (attempt the partial average).** Stage M2's projection theorem says every vector has a closest point in a closed subspace. Attempt to define "the expectation of $X$ given only partial information $\mathcal{F}'$" as a projection: which subspace, and what property should the projection have with respect to $X$?

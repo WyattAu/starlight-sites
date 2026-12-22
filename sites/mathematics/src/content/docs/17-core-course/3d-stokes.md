@@ -643,6 +643,303 @@ The trap is reciting the classical theorems as separate facts: each is the gener
 </div>
 </details>
 :::
+
+**The Gram identity, Green's identities, and the band with no
+normal.** The classical theorems of this section live on regions and
+surfaces; computing with them needs the surface's own bookkeeping,
+and the computations feed back into the theory. Three pieces, one
+per exercise cluster: the Gram determinant identity for the
+parametrized normal, the two Green identities with the harmonic
+uniqueness corollary, and the Möbius band, where the orientation
+hypothesis of Section 2 fails and takes Stokes's hypotheses down
+with it.
+
+**Definition (first fundamental quantities).** Let $\Phi: D \to
+\mathbb{R}^3$ be a $C^1$ map on a planar domain $D$, its partial
+tangents $\Phi_u$ and $\Phi_v$ linearly independent at every point
+(the patch is **regular**). The **normal field** of the patch is
+
+$$
+N = \Phi_u \times \Phi_v,
+$$
+
+perpendicular to both tangents and hence to every tangent vector of
+the surface. The three dot products of the tangents,
+
+$$
+E = \Phi_u \cdot \Phi_u, \qquad F = \Phi_u \cdot \Phi_v, \qquad
+G = \Phi_v \cdot \Phi_v,
+$$
+
+measure the patch's metric: lengths along the two tangent
+directions ($E$ and $G$), the angle between them ($F$).
+
+**Proposition 6.1 (the Gram determinant identity).** For a regular
+patch, $\|N\|^2 = EG - F^2$, and $EG - F^2 > 0$ everywhere on $D$.
+
+**Proof.** Lagrange's identity in $\mathbb{R}^3$: with cross
+product components $(a_2 b_3 - a_3 b_2,\ a_3 b_1 - a_1 b_3,\ a_1
+b_2 - a_2 b_1)$, direct expansion gives $\|a \times b\|^2 = \|a\|^2
+\|b\|^2 - (a \cdot b)^2$. Apply it to the tangent pair: $\|N\|^2 =
+EG - F^2$ on the nose. Positivity: Cauchy-Schwarz gives $F^2 \leq
+EG$ always, with equality exactly when the tangents are
+proportional, and regularity forbids proportionality; the
+determinant is strictly positive. (Read $EG - F^2$ as the Gram
+determinant of the tangent pair in the sense of 1B: the squared
+area of the parallelogram the tangents span.) $\blacksquare$
+
+The identity is the pricing formula for surface integrals. The
+parallelogram spanned by $\Phi_u\,du$ and $\Phi_v\,dv$ has area
+$\|N\|\,du\,dv$, so the patch carries the area element
+
+$$
+dA = \sqrt{EG - F^2}\, du\, dv = \|N\|\, du\, dv,
+$$
+
+and the flux of a vector field $F$ through the patch integrates as
+$\iint_D F(\Phi(u, v)) \cdot N(u, v)\, du\, dv$: the classical
+Stokes theorem's pair $\nu\, dA$, computed. The identity also shows
+why one regular patch orients its image: the direction of $N$ is a
+continuous choice of normal, hence of orientation, across the whole
+patch at once. What no finite family of compatible patches can do
+is orient the band below.
+
+**Proposition 6.2 (Green's identities).** Let $\Omega$ be a compact
+region with boundary, and let $f, g$ be $C^2$ on a neighbourhood of
+$\Omega$. Then
+
+$$
+\int_\Omega \nabla f \cdot \nabla g\, dx + \int_\Omega f\,\Delta
+g\, dx = \int_{\partial\Omega} f\,\frac{\partial g}{\partial n}\,
+ds,
+$$
+
+Green's **first identity**, and, subtracting the exchanged version,
+
+$$
+\int_\Omega \big( f\,\Delta g - g\,\Delta f \big)\, dx =
+\int_{\partial\Omega} \Big( f\,\frac{\partial g}{\partial n} -
+g\,\frac{\partial f}{\partial n} \Big)\, ds,
+$$
+
+Green's **second identity**.
+
+**Proof.** For the first, apply the divergence theorem of this
+section to the vector field $f\,\nabla g$. The product rule
+computes the divergence, $\operatorname{div}(f\,\nabla g) = \nabla
+f \cdot \nabla g + f\,\Delta g$ with $\Delta g =
+\operatorname{div}(\nabla g)$ the Laplacian, and the flux through
+$\partial\Omega$ is $f\,\partial_n g$, where $\partial_n g = \nabla
+g \cdot n$ is the derivative along the outward unit normal. For the
+second, run the first identity again with the names exchanged and
+subtract: the two gradient pairings coincide, so they cancel, and
+the antisymmetric pair is all that survives. $\blacksquare$
+
+Read the second identity as a rigidity statement: the antisymmetric
+bulk combination $f\,\Delta g - g\,\Delta f$ is a pure boundary
+quantity, so two functions' Laplacians cannot be told apart inside
+without consulting the edge.
+
+**Corollary 6.3 (harmonic uniqueness).** If $u$ is $C^2$ with
+$\Delta u = 0$ on a compact region $\Omega$ and $u = 0$ at every
+point of $\partial\Omega$, then $u = 0$ throughout $\Omega$. Hence
+two harmonic functions agreeing on the boundary agree everywhere
+inside: the Dirichlet problem has at most one solution.
+
+**Proof.** Apply the first identity with $f = g = u$. The Laplacian
+term dies by harmonicity and the boundary term dies by the zero
+boundary values, leaving $\int_\Omega \|\nabla u\|^2\, dx = 0$. The
+integrand is continuous and nonnegative, so it vanishes
+identically: a positive value at any point would force a positive
+integral over a small neighbourhood. Thus $\nabla u = 0$, and $u$
+is constant on each connected component of the interior (the
+several-variable form of the vanishing-derivative criterion); the
+zero boundary values pin every component that meets $\partial
+\Omega$ to the constant zero. $\blacksquare$
+
+The quantity $\int_\Omega \|\nabla u\|^2\, dx$ is the **Dirichlet
+energy**. The corollary says the energy is positive definite on
+zero-boundary variations, and uniqueness of the Dirichlet problem
+is exactly that definiteness.
+
+**The Möbius band.** Sections 2 through 5 assumed an oriented
+manifold. The band is the standing instance where the assumption
+fails, and the failure is computable. Parametrize the strip by
+
+$$
+\Phi(u, v) = \big( (2 - v\cos\tfrac{u}{2})\cos u,\ (2 -
+v\cos\tfrac{u}{2})\sin u,\ v\sin\tfrac{u}{2} \big),
+$$
+
+with $(u, v) \in [0, 2\pi] \times [-1, 1]$. At every point the two
+tangents are independent, so the patch is regular and Proposition
+6.1 applies: locally the band is as unobjectionable as the sphere.
+The failure sits in the seam. The two vertical edges of the
+parameter rectangle land on the same arc of the band with the
+transverse direction reversed,
+
+$$
+\Phi(0, v) = \Phi(2\pi, -v),
+$$
+
+so a traveller along the midcircle $\gamma(u) = \Phi(u, 0)$, a
+circle of radius $2$ in the $xy$-plane, returns to the starting
+point with the interval direction carried to its negative: the
+strip carries half a twist.
+
+**Proposition 6.4 (no continuous normal exists).** There is no
+continuous map assigning to each point of the band a unit vector
+perpendicular to the band at that point. In particular the band is
+not orientable: for a surface in $\mathbb{R}^3$, a continuous unit
+normal field and an orientation are equivalent data, each read off
+the other through the cross product of a chart's frame.
+
+**Proof.** Suppose a continuous unit normal $n$ exists. At
+$\gamma(u)$ the tangent plane is spanned by $\Phi_u(u, 0)$ and
+$\Phi_v(u, 0)$, so $n(\gamma(u))$ is parallel to $N(u) = \Phi_u
+\times \Phi_v$ there, and $n(\gamma(u)) = \varepsilon(u)\, N(u) /
+\|N(u)\|$ with $\varepsilon(u) \in \{+1, -1\}$. Continuity makes
+$\varepsilon$ locally constant, and the circle is connected, so one
+sign serves the entire loop. Now compute at the seam. The two
+tangents along the midcircle are $\Phi_u(u, 0) = (-2\sin u, 2\cos
+u, 0)$ and $\Phi_v(u, 0) = (-\cos(u/2)\cos u, -\cos(u/2)\sin u,
+\sin(u/2))$. At $u = 0$ the pair is $(0, 2, 0)$ and $(-1, 0, 0)$,
+so $N(0) = (0, 0, 2)$, pointing up. At $u = 2\pi$ the pair is $(0,
+2, 0)$ and $(1, 0, 0)$, so $N(2\pi) = (0, 0, -2)$, pointing down.
+But $\gamma(0) = \gamma(2\pi)$ is one point of the band, and a
+single-valued $n$ must take one value there; the forced relation
+demands both $+e_z$ and $-e_z$. Contradiction. $\blacksquare$
+
+The chain bookkeeping survives, and that is worth noticing. As a
+2-chain, $\partial\Phi$ cancels the seam pair, the two vertical
+edges being one arc run twice in opposite interval directions, and
+leaves the strip's true edge: the two horizontal edges join end to
+end into a single closed curve, traversed once. What fails is not
+the cancellation but the interpretation. The outward-first
+convention of Section 2 needs an orientation to say which side is
+outward; Proposition 6.4 shows no continuous orientation exists; so
+the phrase "the oriented boundary of the band" is undefined, and
+Stokes has no hypothesis to stand on. The parametrization's
+boundary curve exists; the theorem's orientation convention does
+not apply to it.
+
+:::note[Quick check]
+
+1. (M) Prove Proposition 6.1 from Lagrange's identity, and explain
+   why regularity makes the right side strictly positive.
+2. (M) Compute $E$, $F$, $G$, and the area element for the
+   spherical patch $\Phi(\theta, \phi) = (R\sin\phi\cos\theta,\
+   R\sin\phi\sin\theta,\ R\cos\phi)$ on $0 < \phi < \pi$.
+3. (M) Derive Green's first identity by applying the divergence
+   theorem to $f\,\nabla g$, and locate exactly where the product
+   rule enters.
+4. (M) Deduce Green's second identity from the first by
+   symmetrizing, and say what the boundary integrand records.
+5. (H) Trap: "the second identity with $f = g$ proves harmonic
+   uniqueness." Diagnose why it proves nothing, and repair the
+   argument.
+6. (M) Prove the Dirichlet uniqueness corollary on a connected
+   region, and decide where connectedness enters.
+7. (M) Verify the seam relation $\Phi(0, v) = \Phi(2\pi, -v)$ for
+   the band's parametrization, and compute $\Phi_v$ at the two seam
+   edges to exhibit the flip.
+8. (H) Assemble the loop argument: continuity freezes the sign of a
+   unit normal along the midcircle, and the seam computation
+   contradicts single-valuedness; conclude what becomes of Stokes
+   on the band.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 5 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 5: in the second identity the bulk combination is antisymmetric
+under exchanging the two slots; with the same function in both slots
+it is zero before any integration happens, and so is the boundary
+side.
+
+Slot 8: a continuous $\pm 1$-valued function on a connected set
+cannot change value; then compute the parametrized normal at the two
+seam values and remember they sit at one point of the band.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** Lagrange's identity squares the cross product into a
+difference: the product of the two squared lengths minus the squared
+dot product. Substituting the two tangents of the patch turns that
+into $EG - F^2$ immediately, and strict positivity comes from the
+Gram determinant being the squared area of the tangent
+parallelogram, which vanishes only when the tangents become
+dependent.
+
+**2.** The $\theta$-tangent has length $R\sin\phi$ and the
+$\phi$-tangent has length $R$, and the pair is orthogonal at every
+point, so $F$ vanishes and the weight collapses to $R^2\sin\phi$.
+The shrinkage of latitude circles toward the poles is exactly that
+factor, and it is why the sphere's total area comes out $4\pi
+R^2$.
+
+**3.** The product rule splits the divergence of $f\,\nabla g$ into
+a gradient pairing plus $f$ times the Laplacian of $g$; integrating
+that split over the region and reading the flux side through the
+outward normal derivative produces the identity. The rule is the
+whole proof: without it the Laplacian never appears on the interior
+side.
+
+**4.** Run the first identity twice with the arguments exchanged
+and subtract; the gradient pairings are symmetric, so they
+annihilate, leaving the antisymmetric Laplacian combination inside
+and the mixed normal-derivative combination on the boundary. The
+statement is that the antisymmetric bulk quantity is invisible to
+the interior and must be read off the edge.
+
+**5.** With the two slots filled by the same harmonic function,
+both sides of the second identity vanish identically: zero is being
+equated with zero, so no uniqueness falls out. The working identity
+is the first: there the gradient pairing survives, becomes the
+Dirichlet energy, and its nonnegativity converts a boundary
+hypothesis into the vanishing of a gradient.
+
+**6.** The difference of the two solutions is harmonic and dies on
+the boundary; the first identity applied to it shows its energy
+vanishes, so its gradient is identically zero and it is constant on
+each component by the several-variable vanishing-derivative
+criterion. Connectedness is what forces the one constant to be the
+boundary's value: on a disconnected region an interior component
+touching no boundary point could carry its own constant.
+
+**7.** Substituting the reversed interval value into the
+parametrization confirms the identification: the two vertical edges
+of the rectangle map to the same arc of the strip. Differentiating
+in the interval direction, the tangent at one seam edge is the
+negative of the tangent at the other, while the circle's tangent
+agrees at both; an ordered pair whose second member changes sign
+across an identification changes handedness.
+
+**8.** A unit normal at a point of the midcircle must be parallel
+to the parametrization's normal there, so a hypothetical continuous
+field agrees with it up to a sign; the circle is connected, so one
+sign serves the whole loop. But the seam computation returns
+opposite normals at the identified endpoint, so the field would
+take two values at one point. No such field exists, the band is
+nonorientable, and Stokes is silent: an integral of a top form
+needs positively oriented charts, and the band admits none.
+
+The trap is reading a regular parametrization as an orientation:
+the patch orients only its own image, and the seam identification
+reverses the transverse direction, so the handedness the patch
+chooses contradicts itself once around the loop and Stokes is left
+without its hypothesis.
+
+</div>
+</details>
+
+:::
+
 ## 7. Problems
 
 1. Prove that a transition of a manifold-with-boundary restricts to a
