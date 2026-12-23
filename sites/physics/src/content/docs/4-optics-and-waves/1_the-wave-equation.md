@@ -353,6 +353,145 @@ A standing wave is a superposition of two counter-propagating waves of equal amp
 **Mistake 3: Misapplying superposition to non-linear media**
 The superposition principle applies only to linear media. In non-linear optics (e.g., high-intensity lasers in certain crystals), waves interact and the total field is not directly the sum of individual fields. The wave equation itself is derived from Maxwell's equations, which are linear in vacuum, but material responses can introduce non-linearity.
 
+### 1.8 Attenuation of Travelling Waves in Absorbing Media
+
+The ideal wave equation conserves amplitude: a solution propagates forever without losing energy. Real media dissipate part of the wave's energy as it passes -- internal friction in a rope, viscosity in air, resonant absorption by atoms in glass -- so a travelling wave decays as it advances. This loss is **attenuation**, and because each thin slab of material removes a fixed *fraction* of whatever energy enters it, the decay is exponential in distance.
+
+**Deriving the exponential law.** Add a resistive (damping) term to the one-dimensional wave equation, with $\gamma$ measuring the dissipative force per unit mass:
+
+$$
+\frac{\partial^2 u}{\partial t^2} + \gamma \frac{\partial u}{\partial t} = v^2 \frac{\partial^2 u}{\partial x^2}
+$$
+
+Substituting a harmonic wave $u = A e^{i(kx - \omega t)}$ gives $-\omega^2 - i\gamma\omega = -v^2 k^2$, so the wave number is complex. Writing $k = k' + i\alpha/2$, where for weak damping ($\gamma \ll \omega$) $\alpha \approx \gamma/2v$:
+
+$$
+e^{ikx} = e^{ik'x}\, e^{-\alpha x/2}
+$$
+
+The real part $k'$ still sets the wavelength and phase speed; the imaginary part makes the amplitude fall exponentially with distance. Since intensity is proportional to amplitude squared, the intensity obeys the **exponential attenuation law**:
+
+$$
+I(x) = I_0\, e^{-\alpha x}
+$$
+
+**The attenuation coefficient and its units.** In differential form the law reads $dI = -\alpha I\, dx$: a slab of thickness $dx$ absorbs the fraction $\alpha\, dx$ of the intensity entering it, never a fixed amount. Integrating this proportionality produces the exponential. The coefficient $\alpha$ carries units of $\mathrm{m^{-1}}$ in SI, and the dimensionless product $\alpha x$ is quoted in **nepers** (Np). Note the factor of two: $\alpha$ multiplies intensity, while the amplitude coefficient is $\alpha/2$. Mixing the two is a classic source of factor-of-two errors, because "the attenuation coefficient" appears in both roles across the literature.
+
+**Beer-Lambert law for optics.** Microscopically, if absorbers of number density $n$ each present an absorption cross-section $\sigma$, then $\alpha = n\sigma$ and a beam of initial irradiance $I_0$ emerges from thickness $x$ as
+
+$$
+I = I_0\, e^{-\sigma n x}
+$$
+
+Quantitative chemistry uses a decadic version, the **Beer-Lambert law**: $I = I_0\, 10^{-\varepsilon c l}$, where $c$ is the molar concentration, $l$ the path length, and $\varepsilon$ the molar (decadic) absorption coefficient in $\mathrm{L\,mol^{-1}\,cm^{-1}}$. The absorbance $A = \varepsilon c l$ is additive: doubling concentration or path length adds equal absorbance increments, which is the basis of quantitative spectrophotometry. Converting between forms, $\alpha = (\ln 10)\,\varepsilon c \approx 2.303\,\varepsilon c$, and the transmittance is $T = I/I_0 = 10^{-A}$.
+
+**The decibel formulation.** Engineers quote loss as
+
+$$
+\mathrm{Attenuation\ (dB)} = 10 \log_{10}\!\left(\frac{I_0}{I}\right) = -10 \log_{10}\!\left(\frac{I}{I_0}\right)
+$$
+
+For a uniform medium this becomes a **dB-per-length** figure, and the logarithm makes losses simply additive along a path. Converting a neper coefficient: $\alpha_{\mathrm{dB}} = 10\,\alpha \log_{10} e \approx 4.343\,\alpha$ (with $\alpha$ in $\mathrm{m^{-1}}$ giving $\alpha_{\mathrm{dB}}$ in dB/m). Handy anchors: 3 dB is a factor of two in power, 10 dB is a factor of ten. Silica optical fibre at 1550 nm loses about 0.2 dB/km, so a 100 km span attenuates 20 dB and delivers $10^{-2}$ of the launch power -- one percent, not the naive 96% a linear reading of "0.2 per cent per km" would suggest. The engineering consequences for fibre systems are developed in the optical fibres chapter.
+
+**Penetration depth.** The **penetration depth** (intensity e-folding length) is
+
+$$
+\delta = \frac{1}{\alpha}
+$$
+
+At one depth the surviving fraction is $e^{-1} \approx 37\%$; at two depths $13.5\%$; at three depths $5\%$. The closely related **half-value layer**, the thickness that halves the beam, is $x_{1/2} = \ln 2 / \alpha \approx 0.693\,\delta$. For the fibre above, $\alpha = 0.2/4.343 \approx 4.6 \times 10^{-5}\ \mathrm{m^{-1}}$, so $\delta \approx 22$ km -- transmission over tens of kilometres without amplification is what makes long-haul fibre economical. Electromagnetic waves entering a conductor decay the same way, with the **skin depth** $\delta_s = \sqrt{2/\mu\sigma\omega}$ playing the penetration-depth role: about 9 mm in copper at 50 Hz, but only about 2 $\mu$m at 1 GHz, which is why high-frequency current rides on a wire's surface.
+
+**Attenuation across wave types.**
+
+- **Light in glass.** Clear window glass transmits roughly 97% of visible light through a 3 mm pane, so $\alpha \approx 10\ \mathrm{m^{-1}}$ and $\delta \approx 10$ cm. Compare the fibre value of $\delta \approx 22$ km: ultrapure silica is roughly five orders of magnitude more transparent than ordinary glass, one of the most striking feats of materials engineering.
+- **X-rays in matter.** Attenuation is tabulated as the **mass attenuation coefficient** $\mu/\rho$ (area per unit mass), so $I = I_0\, e^{-(\mu/\rho)\rho x}$ with $\rho$ the density. Diagnostic beams are halved by a few centimetres of soft tissue, while bone -- rich in calcium, with a much larger photoelectric cross-section -- attenuates far more strongly. Radiographic image contrast is differential attenuation made visible.
+- **Ultrasound in tissue.** Soft tissue absorbs sound at roughly $0.5$ dB per cm per MHz. A 3 MHz probe imaging a structure 10 cm deep loses $0.5 \times 3 \times 20 = 30$ dB on the round trip, a factor of a thousand in returned echo power. Since attenuation grows with frequency while resolution improves with it, transducer choice is a penetration-versus-detail trade-off: abdominal imaging uses 2--3.5 MHz, superficial structures tolerate 10 MHz or more.
+
+**Attenuation is not geometric spreading.** A point source in a lossless three-dimensional medium still weakens as $1/r^2$ because a fixed power spreads over an ever-larger sphere -- no energy is removed. True attenuation requires the medium to absorb or scatter energy out of the beam. Both effects can act at once (ultrasound loses energy to absorption *and* spreads), and distinguishing them matters: spreading losses depend on geometry alone, while absorption losses depend on path length through material.
+
+:::note[Quick check]
+
+1. (E) For glass with intensity coefficient $\alpha = 10\ \mathrm{m^{-1}}$, compute the transmitted fraction through a 5 mm pane and the thickness that would transmit exactly half.
+2. (E) Show that if intensity decays as $I = I_0 e^{-\alpha x}$, the wave amplitude must decay as
+   $A_0 e^{-\alpha x/2}$, and connect the factor of one half to how intensity depends on amplitude.
+3. (M) Derive $\alpha_{\mathrm{dB}} = 4.343\,\alpha$ starting from the decibel definition
+   $10\log_{10}(I_0/I)$, and explain why engineers quote fibre loss in dB/km rather than nepers per metre.
+4. (M) A spectrophotometer reads transmittance $T = 0.10$ through a 1 cm cuvette. Predict the
+   transmittance when the same solution fills a 3 cm cuvette, and express the change in absorbance units.
+5. (H) Ultrasound in soft tissue loses roughly 0.5 dB per cm per MHz. For a 3 MHz probe imaging
+   10 cm deep, compute the round-trip loss in dB and justify why abdominal imaging drops to 2--3.5 MHz.
+6. (H) Radiography quotes half-value layers rather than penetration depths. Express the HVL in terms
+   of $\alpha$, and argue why a 50% thickness is more operationally useful in shielding work than a 37% one.
+7. (M) Evaluate the surviving intensity fraction at one, two, and three penetration depths, and
+   explain why $\delta = 1/\alpha$ is the natural yardstick even though about 5% of the beam survives at $3\delta$.
+8. (H) A student computes the power arriving at the far end of 100 km of 0.2 dB/km fibre as 20% of
+   the launch power by multiplying 0.2 by 100. Diagnose the flawed step and give the correct fraction.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: absorbance is the logarithm of the reciprocal transmittance, and it scales in
+proportion to path length; convert the 1 cm reading to absorbance first, then scale and
+convert back.
+
+Slot 8: ask what a decibel actually measures before doing the arithmetic -- the product
+of the per-km figure and the distance is a dB total, not a percentage.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $T = e^{-10 \times 0.005} = e^{-0.05} \approx 0.951$, so about 95% gets through. The
+half-transmitting thickness is $x_{1/2} = \ln 2/\alpha = 0.0693$ m, about 6.9 cm -- an order
+of magnitude beyond the pane, which is why ordinary glass looks clear over millimetre paths.
+
+**2.** Intensity is proportional to amplitude squared, $I \propto A^2$, so requiring
+$A^2(x) = A_0^2 e^{-\alpha x}$ forces $A(x) = A_0 e^{-\alpha x/2}$. The exponent halves
+because squaring the amplitude doubles the exponent. This is exactly the factor of two
+between the intensity coefficient $\alpha$ and the amplitude coefficient $\alpha/2$ that
+the complex-wave-number derivation produced directly.
+
+**3.** Over unit length the loss in dB is $10\log_{10}(e^{\alpha}) = 10\,\alpha\log_{10} e$
+$= 4.343\,\alpha$. Engineers prefer dB because cascaded sections add: a 12 km span at
+0.25 dB/km plus two connectors at 0.5 dB each is one short sum, whereas nepers would need
+the same addition after unit conversion anyway and lab power meters read in dBm.
+
+**4.** $A_1 = -\log_{10}(0.10) = 1.0$. Path length triples, and absorbance is linear in
+path length, so $A_3 = 3.0$ and $T_3 = 10^{-3} = 0.001$. The transmittance falls a
+thousandfold, not threefold: each centimetre removes 90% of what the previous centimetre
+left, and the remainders compound.
+
+**5.** Round-trip path is 20 cm, so the loss is $0.5 \times 3 \times 20 = 30$ dB, a
+factor of $10^3$ in echo power -- and the noise floor does not drop to match. At 2.5 MHz
+the same trip costs 25 dB instead of 30, so lowering the frequency buys usable echoes from
+deep structures at the price of coarser detail, since resolution scales with wavelength.
+
+**6.** $x_{1/2} = \ln 2/\alpha \approx 0.693/\alpha$. Shielding requirements are naturally
+stated as "halve it again": stacking two half-value layers gives a quarter, three give an
+eighth, so a specification sheet in HVLs matches how regulators and safety officers think
+about dose reduction behind successive shields.
+
+**7.** $e^{-1} \approx 37\%$, $e^{-2} \approx 13.5\%$, $e^{-3} \approx 5\%$. The depth is
+the natural yardstick because it is the length over which the beam loses 1/e of its
+power -- the single scale the differential law $dI = -\alpha I\, dx$ contains, from which
+every other percentage follows by one exponentiation.
+
+**8.** The product $0.2 \times 100 = 20$ is a dB figure, not a percentage: 20 dB of loss
+leaves $10^{-20/10} = 10^{-2}$ of the launch power, i.e. 1%. The student treated a
+logarithmic unit as a linear ratio. Always convert dB to a power factor before quoting
+what a link delivers.
+
+The block-specific trap is reading a dB-per-length figure as a linear percentage: attenuation compounds multiplicatively, and the tempting step of multiplying the per-km loss by the distance and subtracting from 100% instead of exponentiating errs by orders of magnitude over long paths.
+
+</div>
+</details>
+
+:::
+
 ## Cross-References
 
 - **[Maxwell's Equations](/3-electromagnetism/1_maxwell-s-equations/)**: The electromagnetic wave equation is derived from Maxwell's equations in free space by taking curls of Faraday's and Ampere-Maxwell's laws.
@@ -365,6 +504,7 @@ The superposition principle applies only to linear media. In non-linear optics (
 
 ## Related in this track
 
+- [Optical Fibres](/4-optics-and-waves/12_optical-fibres/)
 - [Coherence](/4-optics-and-waves/8_coherence/)
 - [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
 - [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)

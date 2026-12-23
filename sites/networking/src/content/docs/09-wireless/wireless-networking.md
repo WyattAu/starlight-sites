@@ -126,6 +126,183 @@ Connectivity and -65 dBm for good throughput.
 
 </details>
 
+### Attenuation Across Media
+
+Every transmission medium removes signal power as the wave travels through it. Engineers express
+this as an **attenuation** figure in decibels per unit length:
+
+$$
+\mathrm{Attenuation\ (dB)} = 10 \cdot \log_{10}\left(\frac{P_{in}}{P_{out}}\right)
+$$
+
+Because the decibel is logarithmic, attenuation along a path simply adds: a 40 km fibre span at
+0.25 dB/km plus four connectors at 0.5 dB each is one short sum. Typical media compared:
+
+<div class="table-wrap">
+
+| Medium                  | Typical attenuation              | Practical consequence                  |
+| ----------------------- | -------------------------------- | -------------------------------------- |
+| Fibre, 1550 nm          | $\approx$ 0.2 dB/km              | Unrepeatered spans of 80--100+ km      |
+| Fibre, 1310 nm          | $\approx$ 0.35 dB/km             | Metropolitan links without amplifiers  |
+| RG-6 coax near 1 GHz    | order of 15 dB per 100 m         | Amplifier cascades every few hundred m |
+| Cat5e UTP at 100 MHz    | $\approx$ 22 dB per 100 m        | The 100 m Ethernet channel limit       |
+| Free space, 2.4 GHz     | FSPL $\approx$ 80 dB at 100 m    | Wi-Fi range of tens of metres indoors  |
+
+</div>
+
+**Copper (twisted pair and coax).** Conductor losses rise roughly with the square root of
+frequency as the skin effect crowds current toward the wire surface, so a cable that is nearly
+transparent at voice frequencies becomes a serious attenuator at 100 MHz. Cat5e is specified to
+lose about 22 dB over a 100 m channel at 100 MHz -- the familiar "100 metre" Ethernet rule is a
+link-budget decision, not an arbitrary convention. Coaxial cable keeps the signal inside a shield
+and handles higher frequencies than twisted pair, but still needs periodic amplification in cable
+distribution plants.
+
+**Fibre.** Optical fibre is the least attenuating transmission medium in practical use: about
+0.35 dB/km at the 1310 nm window and about 0.2 dB/km at 1550 nm, limited by Rayleigh scattering
+and infrared absorption tails in the silica. A 100 km span at 0.2 dB/km loses 20 dB, leaving
+1% of launch power -- modest losses that let long-haul systems place optical amplifiers (EDFAs)
+every 80 km or so, compared with the dense repeater cascades copper demands.
+
+**Free space.** Vacuum absorbs nothing, yet a radio link still weakens with distance because a
+fixed radiated power spreads over an ever-larger sphere: the inverse-square law. This geometric
+spreading is what the FSPL formulas above quantify. Doubling the distance costs 6 dB, and so does
+doubling the frequency at fixed distance -- one reason 5 GHz Wi-Fi reaches shorter range than
+2.4 GHz through the same environment. Free-space loss is therefore not absorption; it is dilation
+of the wavefront, and it applies even with a perfect transmitter and receiver.
+
+**Link budget arithmetic.** A link works only if received power exceeds the receiver's
+sensitivity with margin to spare:
+
+$$
+P_{rx} = P_{tx} + G_{tx} + G_{rx} - L_{path} - L_{misc} - M
+$$
+
+Where $L_{misc}$ covers connectors, splices, and cable beyond the antenna, and $M$ is the fade
+margin held back for aging, weather, and interference. Inverting the budget gives the maximum
+segment length. For a uniform cable with loss rate $\alpha_{dB}$ per metre:
+
+$$
+L_{max} = \frac{P_{tx} + G_{tx} + G_{rx} - S_{min} - L_{misc} - M}{\alpha_{dB}}
+$$
+
+Where $S_{min}$ is the receiver sensitivity. As an example, a fibre pair launched at 0 dBm into
+50 km at 0.25 dB/km loses 12.5 dB; add 2 dB of connector loss and a receiver needing -18 dBm:
+$0 - 12.5 - 2 = -14.5$ dBm arrives, leaving a 3.5 dB margin -- workable, but little room for a
+future splice.
+
+**Why attenuation limits segment length.** The noise floor at a receiver is fixed by physics and
+electronics, so every dB of path loss subtracts directly from the signal-to-noise ratio. Digital
+receivers tolerate loss up to the sensitivity point, then the bit error rate climbs steeply. That
+is why each medium has a characteristic maximum segment: 100 m for a Cat5e channel at 1 Gb/s,
+tens of kilometres for fibre, tens of metres indoors for Wi-Fi -- and why an under-dimensioned
+link shows up first as retransmissions and errors, not as a clean outage.
+
+**Repeaters and amplifiers in the OSI model.** Attenuation is fought with physical-layer
+devices:
+
+- **Amplifiers** (Layer 1) boost whatever arrives, analog-style, including noise already mixed
+  into the signal. Optical EDFAs amplify light without converting to electrical and back.
+- **Repeaters** (Layer 1) regenerate a clean digital signal from a weak one, restoring crisp
+  logic levels; a hub is simply a multiport repeater. Regeneration cleans the waveform but passes
+  corrupt frames along -- no intelligence is applied.
+- Both extend collision domains rather than segmenting them, and neither reads addresses. Only a
+  Layer 2 device -- a bridge or switch -- terminates the physical segment, filters frames, and
+  starts a fresh electrical span. A Wi-Fi access point bridging radio to Ethernet is exactly such
+  a Layer 2 device; mesh nodes that relay frames hop by hop add attenuation and delay on every
+  wireless leg.
+
+:::note[Quick check]
+
+1. (E) A 60 km fibre span loses 0.3 dB/km. Compute the total attenuation and the received power
+   for a 0 dBm launch, ignoring connectors.
+2. (E) Explain in terms of what the wave physically travels through why fibre loses about 0.2 dB
+   per km while Cat5e loses about 22 dB over just 100 m at 100 MHz.
+3. (M) From the FSPL expression $20\log_{10}(d)$, show that doubling the distance costs 6 dB, and
+   connect this to the inverse-square law for radiated power.
+4. (M) Design a link budget: 20 dBm transmit, 2 dBi and 3 dBi antenna gains, 80 dB path loss,
+   4 dB miscellaneous loss, and a -75 dBm sensitivity. Compute the fade margin and decide whether
+   the link is robust.
+5. (H) Explain why the 100 m Cat5e channel limit is a link-budget consequence rather than an
+   arbitrary standard, using the 22 dB attenuation figure and a reasonable receiver budget.
+6. (M) Classify the repeater, the hub, and the amplifier by OSI layer and by what each does to
+   noise and to corrupt frames, and contrast them with a Layer 2 switch.
+7. (H) Justify from dB budgets why long-haul fibre places amplifiers roughly every 80 km while a
+   coaxial distribution plant needed amplifier cascades every few hundred metres.
+8. (H) An engineer plans a 5 GHz link by reusing a 2.4 GHz path budget unchanged, since free
+   space absorbs nothing. Diagnose the flawed step and quantify the error at 100 m.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 8)</summary>
+<div class="wn-spoiler-body">
+
+Slot 4: add everything that helps, subtract everything that hurts, and compare the remainder
+against the sensitivity figure; the difference is what you can spend on rain, ageing, and
+interference.
+
+Slot 8: check the frequency term of the free-space path loss formula before reusing the
+budget -- the loss grows even though nothing is absorbed.
+
+</div>
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+<div class="wn-spoiler-body">
+
+**1.** $60 \times 0.3 = 18$ dB of attenuation, so received power is $0 - 18 = -18$ dBm. In
+power terms that is $10^{-1.8} \approx 0.016$ mW. Whether this works depends entirely on the
+receiver sensitivity and the margin left after connector and splice losses are added in.
+
+**2.** Light in ultrapure silica meets almost nothing that absorbs or scatters it -- the
+glass is purified to parts-per-billion levels, so losses run to fractions of a dB per km.
+Electrons in a copper conductor interact strongly with the signal at every point, and skin
+effect plus dielectric losses grow with frequency, so twisted pair loses tens of dB per
+100 m. The wave in fibre travels through engineered transparency; the wave in copper
+travels through lossy metal.
+
+**3.** $20\log_{10}(2d) - 20\log_{10}(d) = 20\log_{10} 2 = 6.02$ dB. Each doubling of
+distance doubles the sphere area over which the same power spreads, cutting power density
+by a factor of four ($10\log_{10} 4 \approx 6$ dB). The 6 dB per doubling is exactly the
+inverse-square law written in decibels.
+
+**4.** Received power: $20 + 2 + 3 - 80 - 4 = -59$ dBm. Margin over the -75 dBm
+sensitivity is 16 dB -- a robust link. It survives multipath fades, rain, and component
+ageing with room to spare, whereas anything under roughly 10 dB would risk outage in
+adverse conditions.
+
+**5.** A 100 m channel at 22 dB leaves the transmitter-receiver pair only whatever budget
+remains: with typical PHY transmit levels and sensitivities, the 22 dB consumed by the
+cable is the dominant term, and any longer run would push the received level below the
+sensitivity plus margin. The standard's 100 m encodes the cable's dB/km-class loss at
+100 MHz together with a workable receiver budget -- exceed it and the bit error rate,
+not a clean break, is what degrades first.
+
+**6.** Amplifier: Layer 1, boosts signal and noise together, passes corrupt data onward.
+Repeater: Layer 1, regenerates crisp digital levels, which cleans the waveform but still
+cannot detect a corrupted frame. Hub: a multiport repeater, same layer, same blindness.
+A Layer 2 switch reads MAC addresses, filters and forwards frames, and terminates each
+physical segment -- intelligence the first three devices entirely lack.
+
+**7.** Fibre: 80 km at 0.2 dB/km is 16 dB, comfortably within an optical amplifier's gain
+and the launch budget. Coax near 1 GHz at roughly 15 dB per 100 m exhausts a comparable
+budget in a few hundred metres, and each analog amplifier also amplifies accumulated
+noise, forcing short cascade spacing. The ratio of loss rates -- about three orders of
+magnitude -- is the whole story.
+
+**8.** Free space absorbs nothing, but spreading still depends on frequency: at fixed
+distance the FSPL term $20\log_{10}(f)$ grows with frequency, so moving 2.4 GHz to 5 GHz
+at 100 m costs an extra $20\log_{10}(5/2.4) \approx 6.4$ dB. Reusing the budget verbatim
+erases that margin -- roughly a factor of four in received power -- which is exactly why
+5 GHz radios trade range for bandwidth.
+
+The block-specific trap is treating free-space path loss as medium absorption: the flawed step of reasoning "vacuum absorbs nothing, so frequency is free" instead of accounting for geometric spreading errs by several dB whenever the band changes.
+
+</div>
+</details>
+
+:::
+
 ### SNR and SINR
 
 **Signal-to-Noise Ratio (SNR)** is the difference between the received signal power and the noise
