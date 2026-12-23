@@ -14,7 +14,7 @@ renumbering existing sections. Never create files unless the brief says so.
 
 When the brief says "estate-citation contract": every chapter carries an
 "In this estate" section citing REAL code from
-`~/dev/src/github.com/WyattAu/<repo>/` — read the actual sources before
+`~/dev/src/github.com/WyattAu/<repo>/` -- read the actual sources before
 citing, cite repo + file + the pattern (2-3 per chapter), never invent code
 that isn't there.
 
@@ -25,7 +25,7 @@ The ladders follow the canonical shape. The variant depends on the file:
 - **.md files**: `:::note[Quick check]` asides with `<details
   class="wn-spoiler">` + `<div class="wn-spoiler-body">` wrappers for both
   the Nudges and the Answers layers.
-- **.mdx files**: NO raw divs inside the aside — the Nudges and Answers
+- **.mdx files**: NO raw divs inside the aside -- the Nudges and Answers
   `<details class="wn-spoiler">` blocks sit INSIDE the aside with their
   content DIRECTLY after the `<summary>` line. Reference
   `sites/physics/src/content/docs/1-classical-mechanics/6_central-force-problems.mdx`
@@ -48,7 +48,7 @@ sentence as the FINAL paragraph inside the Answers container.
 
 ## The hard bans
 
-- No em-dashes (U+2014) — use "--"
+- No em-dashes (U+2014) -- use "--"
 - No raw divs/spans inside ::: asides in .mdx files
 - No raw `{` outside $...$ math in .mdx files
 - Math in $...$ KaTeX; wrap lines ~90 chars

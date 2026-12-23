@@ -9,7 +9,7 @@ Griffiths E&M residuals, and the Taylor/E&M small sweeps.
 
 Close audited content gaps by extending EXISTING host chapters with sections
 and QC ladders. Never create files unless the brief says so. Never edit
-docs/comparisons/ — the mapping rows are updated centrally by the
+docs/comparisons/ -- the mapping rows are updated centrally by the
 orchestrating session (report the rows you close; do not edit the mapping).
 
 ## The brief
@@ -21,7 +21,7 @@ without renumbering, and produce ladders that pass the six-rule gate.
 
 ## The ladder format
 
-The variant depends on the host file — .md allows divs; .mdx forbids raw
+The variant depends on the host file -- .md allows divs; .mdx forbids raw
 divs inside asides (the details/summary sit inside the aside with content
 directly after the summary). Reference the host file's existing ladders for
 the exact shape, and `sites/physics/src/content/docs/1-classical-mechanics/6_central-force-problems.mdx`
@@ -36,7 +36,7 @@ the error.
 ## The six blocking rules (gate v1.4)
 
 Tags, hint, trap, echo (no ≥10-word body reuse), bare (≥60 chars), recall
-(≤2 stems). All six are blocking — your ladders must pass all of them.
+(≤2 stems). All six are blocking -- your ladders must pass all of them.
 
 ## Verification before reporting
 

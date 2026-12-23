@@ -21,7 +21,7 @@ bunx markdownlint-cli "<your files>"       # 0
 em-dash grep on your files                 # 0
 ```
 
-Failures in OTHER agents' files are not yours — the dispatch tells you which
+Failures in OTHER agents' files are not yours -- the dispatch tells you which
 files are yours. Never commit or push.
 
 ## Reporting

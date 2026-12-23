@@ -1,4 +1,4 @@
-# Prompt Library — Versioned Agent Contracts
+# Prompt Library -- Versioned Agent Contracts
 
 The proven agent contracts from the estate's content campaigns, distilled
 from actual dispatches. Each contract is versioned; changes go through a
@@ -10,7 +10,7 @@ verification run before the version bumps.
    to what the agent must produce. MINOR (v2 -> v3): a new section that adds
    obligations without changing existing output shapes. MAJOR (v2 -> v3): any
    change to the ladder format, the verification command set, or the
-   reporting contract — anything downstream consumers (gates, mappings,
+   reporting contract -- anything downstream consumers (gates, mappings,
    orchestrators) parse.
 2. **The green-verification gate.** A contract bump lands only after a
    dispatch run against the current tree whose agent report passed the
