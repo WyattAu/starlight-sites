@@ -18859,7 +18859,7 @@ Dart provides built-in support for asynchronous programming with Futures, async/
 
 ### Topic Notes
 
-- [Futures](https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/5_futures_promises/), Future, async/await, and error handling
+- [Futures](https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/futures_promises/), Future, async/await, and error handling
 - [Streams](https://java.wyattau.com/05-streams/01-streams-api/), Stream, StreamController, and stream operators
 - Isolates, concurrent execution without shared memory
 - Async Patterns, parallel requests, debouncing, and throttling

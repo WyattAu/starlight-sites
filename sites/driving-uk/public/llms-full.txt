@@ -816,7 +816,7 @@ The Highway Code is the foundation of the UK theory test. It sets out the rules,
 - Rules for All Drivers, rules 1–154 covering general driving conduct
 - Alertness and Attitude, awareness, concentration, and road rage prevention
 - Safety Margins, stopping distances, following distances, and space management
-- [Control](https://programming.wyattau.com/object_oriented/1_class_design/2_access_control/), steering, braking, accelerating, and gear use
+- [Control](https://programming.wyattau.com/object_oriented/1_class_design/access_control/), steering, braking, accelerating, and gear use
 
 ### Practice and Review
 

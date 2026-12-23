@@ -9,7 +9,7 @@ description: "unique_ptr, shared_ptr, weak_ptr and their Rust counterparts -- wh
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Smart Pointers and Ownership", "url": "https://programming.wyattau.com/performance_engineering/04-smart-pointers-and-ownership/"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Smart Pointers and Ownership", "url": "https://programming.wyattau.com/performance_engineering/smart-pointers-and-ownership/"}]
 }
 </script>
 
@@ -230,7 +230,7 @@ The trap is reaching for `Arc<Mutex<T>>` as the default sharing tool: the tempti
 
 - [Ownership and RAII](/resource_management/1_ownership_and_raii/) -- the full treatment of RAII,
   deleter customisation, and the C++ ownership idioms this chapter prices.
-- [Heap Memory and Allocators](/performance_engineering/03-heap-memory-and-allocators/) -- who
+- [Heap Memory and Allocators](/performance_engineering/heap-memory-and-allocators/) -- who
   frees, and at what cost: the allocation side of every pointer in the table.
-- [Atomics and Memory Ordering](/performance_engineering/05-atomics-and-memory-ordering/) -- the
+- [Atomics and Memory Ordering](/performance_engineering/atomics-and-memory-ordering/) -- the
   atomic instructions inside every `Arc` clone and lock acquisition, explained from the metal.

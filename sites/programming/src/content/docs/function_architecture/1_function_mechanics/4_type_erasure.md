@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Function_architecture", "url": "https://programming.wyattau.com/function_architecture"}, {"name": "1_function_mechanics", "url": "https://programming.wyattau.com/function_architecture/1_function_mechanics"}, {"name": "4_type_erasure", "url": "https://programming.wyattau.com/function_architecture/1_function_mechanics/4_type_erasure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Function_architecture", "url": "https://programming.wyattau.com/function_architecture"}, {"name": "1_function_mechanics", "url": "https://programming.wyattau.com/function_architecture/1_function_mechanics"}, {"name": "4_type_erasure", "url": "https://programming.wyattau.com/function_architecture/1_function_mechanics/type_erasure"}]
 }
 </script>
 
@@ -761,7 +761,7 @@ and past paper questions, is essential for success in examinations.
 
 ## Related in this track
 
-- [C-Interop and FFI](/function_architecture/1_function_mechanics/5_c_interop/)
-- [Calling Conventions and Stack Management](/function_architecture/1_function_mechanics/2_calling_conventions/)
-- [Lambda Expressions, Capture Layouts and Closure Types](/function_architecture/1_function_mechanics/3_lambdas/)
-- [Overload Resolution](/function_architecture/1_function_mechanics/1_overload_resolution/)
+- [C-Interop and FFI](/function_architecture/1_function_mechanics/c_interop/)
+- [Calling Conventions and Stack Management](/function_architecture/1_function_mechanics/calling_conventions/)
+- [Lambda Expressions, Capture Layouts and Closure Types](/function_architecture/1_function_mechanics/lambdas/)
+- [Overload Resolution](/function_architecture/1_function_mechanics/overload_resolution/)

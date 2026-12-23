@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Resource_management", "url": "https://programming.wyattau.com/resource_management"}, {"name": "1_ownership_and_raii", "url": "https://programming.wyattau.com/resource_management/1_ownership_and_raii"}, {"name": "1_raii_patterns", "url": "https://programming.wyattau.com/resource_management/1_ownership_and_raii/1_raii_patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Resource_management", "url": "https://programming.wyattau.com/resource_management"}, {"name": "1_ownership_and_raii", "url": "https://programming.wyattau.com/resource_management/1_ownership_and_raii"}, {"name": "1_raii_patterns", "url": "https://programming.wyattau.com/resource_management/1_ownership_and_raii/raii_patterns"}]
 }
 </script>
 
@@ -555,10 +555,10 @@ public:
 
 ## See Also
 
-- [Unique Ownership (std::unique_ptr) and EBO](/resource_management/1_ownership_and_raii/2_unique_ptr/)
-- [Shared Ownership (std::shared_ptr) and Control Block](/resource_management/1_ownership_and_raii/3_shared_ptr/)
-- [Weak Pointers and Cyclic Reference Breaking](/resource_management/1_ownership_and_raii/4_weak_ptr/)
-- [Common Pitfalls](/resource_management/1_ownership_and_raii/5_custom_deleters/)
+- [Unique Ownership (std::unique_ptr) and EBO](/resource_management/1_ownership_and_raii/unique_ptr/)
+- [Shared Ownership (std::shared_ptr) and Control Block](/resource_management/1_ownership_and_raii/shared_ptr/)
+- [Weak Pointers and Cyclic Reference Breaking](/resource_management/1_ownership_and_raii/weak_ptr/)
+- [Common Pitfalls](/resource_management/1_ownership_and_raii/custom_deleters/)
 
 - [Complexity Theory](https://computer-science.wyattau.com/docs/complexity-theory)
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -582,7 +582,7 @@ principles and practical applications.
 
 ## Related in this track
 
-- [Common Pitfalls](/resource_management/1_ownership_and_raii/5_custom_deleters/)
-- [Shared Ownership (std::shared_ptr) and Control Block](/resource_management/1_ownership_and_raii/3_shared_ptr/)
-- [Unique Ownership (std::unique_ptr) and EBO](/resource_management/1_ownership_and_raii/2_unique_ptr/)
-- [Weak Pointers and Cyclic Reference Breaking](/resource_management/1_ownership_and_raii/4_weak_ptr/)
+- [Common Pitfalls](/resource_management/1_ownership_and_raii/custom_deleters/)
+- [Shared Ownership (std::shared_ptr) and Control Block](/resource_management/1_ownership_and_raii/shared_ptr/)
+- [Unique Ownership (std::unique_ptr) and EBO](/resource_management/1_ownership_and_raii/unique_ptr/)
+- [Weak Pointers and Cyclic Reference Breaking](/resource_management/1_ownership_and_raii/weak_ptr/)

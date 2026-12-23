@@ -8478,8 +8478,8 @@ Atomic operations are like using a public restroom with an "occupied" sign. When
 
 ## Cross-References
 
-- [Cache Coherency](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/2_cache_coherency/) - How CPU caches affect atomic operation performance
-- [Memory Orderings](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/4_memory_orderings/) - How to control ordering guarantees for atomic operations
+- [Cache Coherency](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/cache_coherency/) - How CPU caches affect atomic operation performance
+- [Memory Orderings](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/memory_orderings/) - How to control ordering guarantees for atomic operations
 
 ## Related in this track
 
@@ -9391,8 +9391,8 @@ Cache coherency is like a shared document editing system. When one person edits 
 
 ## Cross-References
 
-- [Instruction Reordering](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/1_instruction_reordering/) - How compiler and CPU reordering affect memory visibility
-- [Atomic Operations](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/3_atomic_operations/) - How atomic operations interact with cache coherency
+- [Instruction Reordering](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/instruction_reordering/) - How compiler and CPU reordering affect memory visibility
+- [Atomic Operations](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/atomic_operations/) - How atomic operations interact with cache coherency
 
 ## Related in this track
 
@@ -10154,8 +10154,8 @@ CAS loops are like trying to update a shared whiteboard. You read the current va
 
 ## Cross-References
 
-- [Atomic Operations](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/3_atomic_operations/) - How atomic operations form the basis of CAS loops
-- [Memory Orderings](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/4_memory_orderings/) - How to choose the right memory ordering for CAS operations
+- [Atomic Operations](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/atomic_operations/) - How atomic operations form the basis of CAS loops
+- [Memory Orderings](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/memory_orderings/) - How to choose the right memory ordering for CAS operations
 
 ## Related in this track
 
@@ -12568,8 +12568,8 @@ Futures and promises are like a restaurant order ticket system. When you place a
 
 ## Cross-References
 
-- [Task Scheduling](https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/4_task_scheduling/) - How executors schedule coroutine-based tasks
-- [Promise, Awaiter](https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/2_promise_awaiter/) - How coroutine promise types differ from std::promise
+- [Task Scheduling](https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/task_scheduling/) - How executors schedule coroutine-based tasks
+- [Promise, Awaiter](https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/promise_awaiter/) - How coroutine promise types differ from std::promise
 
 ## Related in this track
 
@@ -13123,8 +13123,8 @@ Generators are like vending machines that dispense items one at a time. Instead 
 
 ## Cross-References
 
-- [Stackless Coroutine Frames](https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/1_coroutine_frames/) - How coroutine frames enable generator implementation
-- [Promise, Awaiter](https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/2_promise_awaiter/) - How promise types control generator behavior
+- [Stackless Coroutine Frames](https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/coroutine_frames/) - How coroutine frames enable generator implementation
+- [Promise, Awaiter](https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/promise_awaiter/) - How promise types control generator behavior
 
 ## Related in this track
 
@@ -14185,8 +14185,8 @@ Memory orderings are like traffic rules for data. Relaxed ordering is like a cou
 
 ## Cross-References
 
-- [Instruction Reordering](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/1_instruction_reordering/) - How compiler and CPU reordering motivate memory orderings
-- [Atomic Operations](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/3_atomic_operations/) - How atomic operations use memory orderings
+- [Instruction Reordering](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/instruction_reordering/) - How compiler and CPU reordering motivate memory orderings
+- [Atomic Operations](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/atomic_operations/) - How atomic operations use memory orderings
 
 ## Related in this track
 
@@ -17492,9 +17492,9 @@ C++ threads are OS-level execution contexts. `std::thread` spawns a new thread, 
 
 ## Cross-References
 
-- [Mutexes and Deadlocks](https://programming.wyattau.com/concurrency/1_threading_and_synchronization/3_mutexes_deadlocks/)
-- [Condition Variables](https://programming.wyattau.com/concurrency/1_threading_and_synchronization/4_condition_variables/)
-- [Atomic Operations](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/3_atomic_operations/)
+- [Mutexes and Deadlocks](https://programming.wyattau.com/concurrency/1_threading_and_synchronization/mutexes_deadlocks/)
+- [Condition Variables](https://programming.wyattau.com/concurrency/1_threading_and_synchronization/condition_variables/)
+- [Atomic Operations](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/atomic_operations/)
 
 ## Related in this track
 
@@ -35418,9 +35418,9 @@ Exception ABI defines how exceptions propagate across library boundaries. The It
 
 ## Cross-References
 
-- [Exception Safety](https://programming.wyattau.com/function_architecture/2_error_handling/2_exception_safety/)
-- [Noexcept](https://programming.wyattau.com/function_architecture/2_error_handling/3_noexcept/)
-- [RAII Patterns](https://programming.wyattau.com/resource_management/1_ownership_and_raii/1_raii_patterns/)
+- [Exception Safety](https://programming.wyattau.com/function_architecture/2_error_handling/exception_safety/)
+- [Noexcept](https://programming.wyattau.com/function_architecture/2_error_handling/noexcept/)
+- [RAII Patterns](https://programming.wyattau.com/resource_management/1_ownership_and_raii/raii_patterns/)
 
 ## Related in this track
 
@@ -40001,9 +40001,9 @@ Overload resolution is the compiler's process of choosing which function to call
 
 ## Cross-References
 
-- [Calling Conventions](https://programming.wyattau.com/function_architecture/1_function_mechanics/2_calling_conventions/)
-- [Lambdas](https://programming.wyattau.com/function_architecture/1_function_mechanics/3_lambdas/)
-- [Type Erasure](https://programming.wyattau.com/function_architecture/1_function_mechanics/4_type_erasure/)
+- [Calling Conventions](https://programming.wyattau.com/function_architecture/1_function_mechanics/calling_conventions/)
+- [Lambdas](https://programming.wyattau.com/function_architecture/1_function_mechanics/lambdas/)
+- [Type Erasure](https://programming.wyattau.com/function_architecture/1_function_mechanics/type_erasure/)
 
 ## Related in this track
 
@@ -44988,9 +44988,9 @@ Object layout determines how class members are arranged in memory. The compiler 
 
 ## Cross-References
 
-- [Access Control](https://programming.wyattau.com/object_oriented/1_class_design/2_access_control/)
-- [Special Member Functions](https://programming.wyattau.com/object_oriented/1_class_design/3_special_member_functions/)
-- [VTables](https://programming.wyattau.com/object_oriented/2_runtime_polymorphism/1_vtables/)
+- [Access Control](https://programming.wyattau.com/object_oriented/1_class_design/access_control/)
+- [Special Member Functions](https://programming.wyattau.com/object_oriented/1_class_design/special_member_functions/)
+- [VTables](https://programming.wyattau.com/object_oriented/2_runtime_polymorphism/vtables/)
 
 ## Related in this track
 
@@ -52206,9 +52206,9 @@ RAII (Resource Acquisition Is Initialization) is C++'s most important idiom: tie
 
 ## Cross-References
 
-- [Unique Ptr](https://programming.wyattau.com/resource_management/1_ownership_and_raii/2_unique_ptr/)
-- [Shared Ptr](https://programming.wyattau.com/resource_management/1_ownership_and_raii/3_shared_ptr/)
-- [Move Constructors and RVO](https://programming.wyattau.com/resource_management/2_value_categories_and_move/4_move_constructors_rvo/)
+- [Unique Ptr](https://programming.wyattau.com/resource_management/1_ownership_and_raii/unique_ptr/)
+- [Shared Ptr](https://programming.wyattau.com/resource_management/1_ownership_and_raii/shared_ptr/)
+- [Move Constructors and RVO](https://programming.wyattau.com/resource_management/2_value_categories_and_move/move_constructors_rvo/)
 
 ## Related in this track
 
@@ -57207,9 +57207,9 @@ C++ value categories determine how expressions are treated: lvalues have identit
 
 ## Cross-References
 
-- [Move Constructors and RVO](https://programming.wyattau.com/resource_management/2_value_categories_and_move/4_move_constructors_rvo/)
-- [Reference Collapsing](https://programming.wyattau.com/resource_management/2_value_categories_and_move/2_reference_collapsing/)
-- [RAII Patterns](https://programming.wyattau.com/resource_management/1_ownership_and_raii/1_raii_patterns/)
+- [Move Constructors and RVO](https://programming.wyattau.com/resource_management/2_value_categories_and_move/move_constructors_rvo/)
+- [Reference Collapsing](https://programming.wyattau.com/resource_management/2_value_categories_and_move/reference_collapsing/)
+- [RAII Patterns](https://programming.wyattau.com/resource_management/1_ownership_and_raii/raii_patterns/)
 
 ## Related in this track
 
@@ -67278,9 +67278,9 @@ Sequence containers store elements in a linear order. `std::vector` is a dynamic
 
 ## Cross-References
 
-- [Associative Containers](https://programming.wyattau.com/standard_library/1_containers_and_allocators/2_associative_containers/)
-- [Iterators](https://programming.wyattau.com/standard_library/1_containers_and_allocators/3_iterators/)
-- [Algorithms and Ranges](https://programming.wyattau.com/standard_library/2_algorithms_and_ranges/1_iterator_sentinel/)
+- [Associative Containers](https://programming.wyattau.com/standard_library/1_containers_and_allocators/associative_containers/)
+- [Iterators](https://programming.wyattau.com/standard_library/1_containers_and_allocators/iterators/)
+- [Algorithms and Ranges](https://programming.wyattau.com/standard_library/2_algorithms_and_ranges/iterator_sentinel/)
 
 ## Related in this track
 
@@ -69316,8 +69316,8 @@ The relationship between `char`, `char8_t` and the execution encoding is subtle 
 
 ## Cross-References
 
-- **[Stream Buffers](https://programming.wyattau.com/standard_library/3_input_output_formatting/1_stream_buffers/):** Low-level stream buffer concepts used in Unicode I/O.
-- **[Type-Safe Formatting](https://programming.wyattau.com/standard_library/3_input_output_formatting/2_type_safe_formatting/):** Modern formatting utilities that handle Unicode strings.
+- **[Stream Buffers](https://programming.wyattau.com/standard_library/3_input_output_formatting/stream_buffers/):** Low-level stream buffer concepts used in Unicode I/O.
+- **[Type-Safe Formatting](https://programming.wyattau.com/standard_library/3_input_output_formatting/type_safe_formatting/):** Modern formatting utilities that handle Unicode strings.
 - **Types:** Type system concepts including character types and string representations.
 
 ## Related in this track
@@ -73930,7 +73930,7 @@ Templates are C++'s mechanism for writing code that works across many types, the
 ## Cross-References
 
 - **[Types](https://cbse.wyattau.com/mathematics/relations-functions/01-types-of-relations/):** Type traits and type system concepts used in template metaprogramming.
-- **[Standard Library](https://programming.wyattau.com/enviroment_and_toolchain/1_compiler_and_standards/3_standard_library_implementation/):** Standard library algorithms and containers that use templates extensively.
+- **[Standard Library](https://programming.wyattau.com/enviroment_and_toolchain/1_compiler_and_standards/standard_library_implementation/):** Standard library algorithms and containers that use templates extensively.
 - **Object-Oriented Programming:** OOP patterns that templates can complement or replace.
 
 ---
@@ -76701,9 +76701,9 @@ Template instantiation is the compiler generating code for each concrete type us
 
 ## Cross-References
 
-- [Argument Deduction](https://programming.wyattau.com/templates_and_metaprogramming/1_generic_programming/2_argument_deduction/)
-- [Specialization](https://programming.wyattau.com/templates_and_metaprogramming/1_generic_programming/3_specialization/)
-- [Defining Concepts](https://programming.wyattau.com/templates_and_metaprogramming/2_concepts_and_constraints/1_defining_concepts/)
+- [Argument Deduction](https://programming.wyattau.com/templates_and_metaprogramming/1_generic_programming/argument_deduction/)
+- [Specialization](https://programming.wyattau.com/templates_and_metaprogramming/1_generic_programming/specialization/)
+- [Defining Concepts](https://programming.wyattau.com/templates_and_metaprogramming/2_concepts_and_constraints/defining_concepts/)
 
 ## Related in this track
 

@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "2_cpm", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/2_cpm"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "2_cpm", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/cpm"}]
 }
 </script>
 
@@ -715,13 +715,13 @@ set(CPM_DOWNLOAD_VERSION 0.40.0)
 
 ## See Also
 
-- [Dependency Resolution](/enviroment_and_toolchain/3_dependency_management/1_dependency_architectures_models/) -- Package manager taxonomy and
+- [Dependency Resolution](/enviroment_and_toolchain/3_dependency_management/dependency_architectures_models/) -- Package manager taxonomy and
   version resolution
-- [vcpkg](/enviroment_and_toolchain/3_dependency_management/3_vcpkg/) -- Full-featured alternative for larger projects
-- [Conan](/enviroment_and_toolchain/3_dependency_management/4_conan/) -- Binary-first package manager for teams
-- [Property Propagation](/enviroment_and_toolchain/3_dependency_management/5_property_propagation/) -- How `add_subdirectory` merges build
+- [vcpkg](/enviroment_and_toolchain/3_dependency_management/vcpkg/) -- Full-featured alternative for larger projects
+- [Conan](/enviroment_and_toolchain/3_dependency_management/conan/) -- Binary-first package manager for teams
+- [Property Propagation](/enviroment_and_toolchain/3_dependency_management/property_propagation/) -- How `add_subdirectory` merges build
   properties
-- [Binary Caching](/enviroment_and_toolchain/3_dependency_management/6_binary_caching/) -- Why CPM lacks binary caching and how to compensate
+- [Binary Caching](/enviroment_and_toolchain/3_dependency_management/binary_caching/) -- Why CPM lacks binary caching and how to compensate
 
 ## Summary
 
@@ -755,7 +755,7 @@ CPM.cmake is a lightweight CMake package manager that fetches dependencies at co
 
 ## Related in this track
 
-- [Binary Caching](/enviroment_and_toolchain/3_dependency_management/6_binary_caching/)
-- [Conan | Programming - Wyatt's Notes](/enviroment_and_toolchain/3_dependency_management/4_conan/)
-- [Dependency Resolution](/enviroment_and_toolchain/3_dependency_management/1_dependency_architectures_models/)
-- [Property Propagation](/enviroment_and_toolchain/3_dependency_management/5_property_propagation/)
+- [Binary Caching](/enviroment_and_toolchain/3_dependency_management/binary_caching/)
+- [Conan | Programming - Wyatt's Notes](/enviroment_and_toolchain/3_dependency_management/conan/)
+- [Dependency Resolution](/enviroment_and_toolchain/3_dependency_management/dependency_architectures_models/)
+- [Property Propagation](/enviroment_and_toolchain/3_dependency_management/property_propagation/)

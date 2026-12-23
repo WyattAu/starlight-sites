@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Concurrency", "url": "https://programming.wyattau.com/concurrency"}, {"name": "1_threading_and_synchronization", "url": "https://programming.wyattau.com/concurrency/1_threading_and_synchronization"}, {"name": "2_data_races", "url": "https://programming.wyattau.com/concurrency/1_threading_and_synchronization/2_data_races"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Concurrency", "url": "https://programming.wyattau.com/concurrency"}, {"name": "1_threading_and_synchronization", "url": "https://programming.wyattau.com/concurrency/1_threading_and_synchronization"}, {"name": "2_data_races", "url": "https://programming.wyattau.com/concurrency/1_threading_and_synchronization/data_races"}]
 }
 </script>
 
@@ -535,9 +535,9 @@ public:
 
 ## See Also
 
-- [Thread Execution (std::jthread) and Hardware Mapping](/concurrency/1_threading_and_synchronization/1_threads_jthread/)
-- [Mutexes, Shared Locks, and Deadlock Prevention](/concurrency/1_threading_and_synchronization/3_mutexes_deadlocks/)
-- [Atomic Operations and Lock-Free Programming](/concurrency/2_memory_model_and_atomics/3_atomic_operations/)
+- [Thread Execution (std::jthread) and Hardware Mapping](/concurrency/1_threading_and_synchronization/threads_jthread/)
+- [Mutexes, Shared Locks, and Deadlock Prevention](/concurrency/1_threading_and_synchronization/mutexes_deadlocks/)
+- [Atomic Operations and Lock-Free Programming](/concurrency/2_memory_model_and_atomics/atomic_operations/)
 
 - [Algorithm Analysis](https://computer-science.wyattau.com/docs/algorithm-analysis)
 - [Operating Systems](https://computer-science.wyattau.com/operating-systems/)
@@ -559,7 +559,7 @@ including key principles and practical applications.
 
 ## Related in this track
 
-- [Condition Variables, Latches, and Barriers](/concurrency/1_threading_and_synchronization/4_condition_variables/)
-- [Mutexes, Shared Locks, and Deadlock Prevention](/concurrency/1_threading_and_synchronization/3_mutexes_deadlocks/)
-- [Thread Execution (std::jthread) and Hardware Mapping](/concurrency/1_threading_and_synchronization/1_threads_jthread/)
-- [Thread-Local Storage (TLS)](/concurrency/1_threading_and_synchronization/5_thread_local_storage/)
+- [Condition Variables, Latches, and Barriers](/concurrency/1_threading_and_synchronization/condition_variables/)
+- [Mutexes, Shared Locks, and Deadlock Prevention](/concurrency/1_threading_and_synchronization/mutexes_deadlocks/)
+- [Thread Execution (std::jthread) and Hardware Mapping](/concurrency/1_threading_and_synchronization/threads_jthread/)
+- [Thread-Local Storage (TLS)](/concurrency/1_threading_and_synchronization/thread_local_storage/)

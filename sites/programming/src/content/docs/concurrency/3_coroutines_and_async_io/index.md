@@ -17,11 +17,11 @@ This section covers programming language concepts, from syntax and type systems 
 
 ## Topics
 
-- [1_coroutine_frames](/concurrency/3_coroutines_and_async_io/1_coroutine_frames/)
-- [2_promise_awaiter](/concurrency/3_coroutines_and_async_io/2_promise_awaiter/)
-- [3_generators](/concurrency/3_coroutines_and_async_io/3_generators/)
-- [4_task_scheduling](/concurrency/3_coroutines_and_async_io/4_task_scheduling/)
-- [5_futures_promises](/concurrency/3_coroutines_and_async_io/5_futures_promises/)
+- [1_coroutine_frames](/concurrency/3_coroutines_and_async_io/coroutine_frames/)
+- [2_promise_awaiter](/concurrency/3_coroutines_and_async_io/promise_awaiter/)
+- [3_generators](/concurrency/3_coroutines_and_async_io/generators/)
+- [4_task_scheduling](/concurrency/3_coroutines_and_async_io/task_scheduling/)
+- [5_futures_promises](/concurrency/3_coroutines_and_async_io/futures_promises/)
 
 ## Learning Objectives
 

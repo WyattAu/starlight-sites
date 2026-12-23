@@ -9,7 +9,7 @@ description: "Per-operation fixed costs amortize across batch size -- the cost m
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Batching", "url": "https://programming.wyattau.com/performance_engineering/07-batching/"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Batching", "url": "https://programming.wyattau.com/performance_engineering/batching/"}]
 }
 </script>
 
@@ -216,9 +216,9 @@ win into a p99 incident.
 
 ## Cross-References
 
-- [Blocking vs Non-blocking I/O](/performance_engineering/06-blocking-vs-nonblocking-io/) -- the ring
+- [Blocking vs Non-blocking I/O](/performance_engineering/blocking-vs-nonblocking-io/) -- the ring
   that made syscall batching free.
-- [Measuring Before Tuning](/performance_engineering/02-measuring-before-tuning/) -- how to measure
+- [Measuring Before Tuning](/performance_engineering/measuring-before-tuning/) -- how to measure
   the throughput-latency curve instead of guessing the knee.
-- [The Memory Hierarchy](/performance_engineering/01-the-memory-hierarchy/) -- the hardware's own
+- [The Memory Hierarchy](/performance_engineering/the-memory-hierarchy/) -- the hardware's own
   batching: cache lines and prefetchers.

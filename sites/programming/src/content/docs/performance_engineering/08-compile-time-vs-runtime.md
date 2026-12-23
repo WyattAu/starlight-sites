@@ -9,7 +9,7 @@ description: "The specialization spectrum -- inlining, monomorphization, const-e
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Compile Time vs Runtime", "url": "https://programming.wyattau.com/performance_engineering/08-compile-time-vs-runtime/"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Compile Time vs Runtime", "url": "https://programming.wyattau.com/performance_engineering/compile-time-vs-runtime/"}]
 }
 </script>
 
@@ -242,9 +242,9 @@ function is actually on, which is why measuring comes before both.
 
 ## Cross-References
 
-- [Measuring Before Tuning](/performance_engineering/02-measuring-before-tuning/) -- the profile that
+- [Measuring Before Tuning](/performance_engineering/measuring-before-tuning/) -- the profile that
   decides where specialization is earned.
-- [The Memory Hierarchy](/performance_engineering/01-the-memory-hierarchy/) -- why binary size is an
+- [The Memory Hierarchy](/performance_engineering/the-memory-hierarchy/) -- why binary size is an
   icache question too.
 - [Generic Programming](/templates_and_metaprogramming/1_generic_programming/) -- the language-level
   mechanics of templates and generics in depth.

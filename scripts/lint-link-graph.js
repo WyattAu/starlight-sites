@@ -29,6 +29,7 @@ const path = require('node:path')
 
 const ROOT = path.join(__dirname, '..')
 const SITES_DIR = path.join(ROOT, 'sites')
+const routesLib = require('./lib/routes.cjs')
 const { extractLinks, normalizeLink, resolveLinkTarget, targetExists } = require('./lint-links')
 
 // Utility pages exempt from orphan detection: navigation and generated
@@ -69,11 +70,8 @@ function headingsOf(absPath) {
   return set
 }
 
-function pageUrlPath(rel) {
-  const noExt = rel.replace(/\.mdx?$/, '')
-  if (noExt.endsWith('/index')) return `/${noExt.slice(0, -'/index'.length)}/`
-  if (noExt === 'index') return '/'
-  return `/${noExt}/`
+function pageUrlPath(rel, site) {
+  return routesLib.docsUrlPath(site, rel)
 }
 
 // ── build the page index ──────────────────────────────────────────────────
@@ -86,7 +84,7 @@ for (const site of fs.readdirSync(SITES_DIR)) {
   const pages = new Map()
   for (const file of walkMd(docs)) {
     const rel = path.relative(docs, file).split(path.sep).join('/')
-    const urlPath = pageUrlPath(rel)
+    const urlPath = pageUrlPath(rel, site)
     pages.set(urlPath, { abs: file, rel, anchors: headingsOf(file) })
   }
   sites[site] = { pages, urlPathSet: new Set(pages.keys()) }

@@ -93,11 +93,17 @@ function run(root) {
   }
 }
 
-/** Copy just the linter into the fixture root so it runs there. */
+/** Copy just the linter (and its route-rule lib) into the fixture root. */
 function installLinter(root) {
   const scripts = path.join(root, 'scripts')
   fs.mkdirSync(scripts, { recursive: true })
   fs.copyFileSync(LINTER, path.join(scripts, 'lint-cross-site-links.js'))
+  // The linter requires scripts/lib/routes.cjs for URL derivation.
+  fs.mkdirSync(path.join(scripts, 'lib'), { recursive: true })
+  fs.copyFileSync(
+    path.join(REPO_ROOT, 'scripts', 'lib', 'routes.cjs'),
+    path.join(scripts, 'lib', 'routes.cjs'),
+  )
 }
 
 function check(betaRoutes, linkPath) {

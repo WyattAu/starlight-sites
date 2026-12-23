@@ -908,8 +908,8 @@ Cache coherency is like a shared document editing system. When one person edits 
 
 ## Cross-References
 
-- [Instruction Reordering](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/1_instruction_reordering/) - How compiler and CPU reordering affect memory visibility
-- [Atomic Operations](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/3_atomic_operations/) - How atomic operations interact with cache coherency
+- [Instruction Reordering](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/instruction_reordering/) - How compiler and CPU reordering affect memory visibility
+- [Atomic Operations](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/atomic_operations/) - How atomic operations interact with cache coherency
 
 ## Related in this track
 

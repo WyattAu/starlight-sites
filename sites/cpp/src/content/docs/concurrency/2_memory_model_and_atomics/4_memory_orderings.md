@@ -560,8 +560,8 @@ Memory orderings are like traffic rules for data. Relaxed ordering is like a cou
 
 ## Cross-References
 
-- [Instruction Reordering](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/1_instruction_reordering/) - How compiler and CPU reordering motivate memory orderings
-- [Atomic Operations](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/3_atomic_operations/) - How atomic operations use memory orderings
+- [Instruction Reordering](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/instruction_reordering/) - How compiler and CPU reordering motivate memory orderings
+- [Atomic Operations](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/atomic_operations/) - How atomic operations use memory orderings
 
 ## Related in this track
 

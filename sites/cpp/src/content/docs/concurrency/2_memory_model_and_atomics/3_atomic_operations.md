@@ -698,8 +698,8 @@ Atomic operations are like using a public restroom with an "occupied" sign. When
 
 ## Cross-References
 
-- [Cache Coherency](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/2_cache_coherency/) - How CPU caches affect atomic operation performance
-- [Memory Orderings](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/4_memory_orderings/) - How to control ordering guarantees for atomic operations
+- [Cache Coherency](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/cache_coherency/) - How CPU caches affect atomic operation performance
+- [Memory Orderings](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/memory_orderings/) - How to control ordering guarantees for atomic operations
 
 ## Related in this track
 

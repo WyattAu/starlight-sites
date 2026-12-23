@@ -9,7 +9,7 @@ description: "Load, store, fetch-and-add, compare-and-swap -- the Relaxed to Acq
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Atomics and Memory Ordering", "url": "https://programming.wyattau.com/performance_engineering/05-atomics-and-memory-ordering/"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Atomics and Memory Ordering", "url": "https://programming.wyattau.com/performance_engineering/atomics-and-memory-ordering/"}]
 }
 </script>
 
@@ -243,9 +243,9 @@ The trap is treating the ordering ladder as bureaucratic decoration: the temptin
 
 ## Cross-References
 
-- [The Memory Hierarchy](/performance_engineering/01-the-memory-hierarchy/) -- false sharing and
+- [The Memory Hierarchy](/performance_engineering/the-memory-hierarchy/) -- false sharing and
   cache-line ping-pong, the coherence mechanics behind section 6's scaling cliff.
-- [Smart Pointers and Ownership](/performance_engineering/04-smart-pointers-and-ownership/) -- the
+- [Smart Pointers and Ownership](/performance_engineering/smart-pointers-and-ownership/) -- the
   `Arc` increments and lock acquisitions this chapter explains from underneath.
-- [Measuring Before Tuning](/performance_engineering/02-measuring-before-tuning/) -- the contention
+- [Measuring Before Tuning](/performance_engineering/measuring-before-tuning/) -- the contention
   counters that decide whether your atomics are a problem before you reorder anything.

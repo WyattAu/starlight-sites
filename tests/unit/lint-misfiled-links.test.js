@@ -56,6 +56,12 @@ function run(root) {
   const local = path.join(root, 'scripts', 'lint-cross-site-links.js')
   fs.mkdirSync(path.dirname(local), { recursive: true })
   fs.copyFileSync(LINTER, local)
+  // The linter requires scripts/lib/routes.cjs for URL derivation.
+  fs.mkdirSync(path.join(root, 'scripts', 'lib'), { recursive: true })
+  fs.copyFileSync(
+    path.join(REPO_ROOT, 'scripts', 'lib', 'routes.cjs'),
+    path.join(root, 'scripts', 'lib', 'routes.cjs'),
+  )
   try {
     const stdout = execFileSync('node', [local], {
       cwd: root,

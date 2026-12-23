@@ -909,9 +909,9 @@ C++ value categories determine how expressions are treated: lvalues have identit
 
 ## Cross-References
 
-- [Move Constructors and RVO](https://programming.wyattau.com/resource_management/2_value_categories_and_move/4_move_constructors_rvo/)
-- [Reference Collapsing](https://programming.wyattau.com/resource_management/2_value_categories_and_move/2_reference_collapsing/)
-- [RAII Patterns](https://programming.wyattau.com/resource_management/1_ownership_and_raii/1_raii_patterns/)
+- [Move Constructors and RVO](https://programming.wyattau.com/resource_management/2_value_categories_and_move/move_constructors_rvo/)
+- [Reference Collapsing](https://programming.wyattau.com/resource_management/2_value_categories_and_move/reference_collapsing/)
+- [RAII Patterns](https://programming.wyattau.com/resource_management/1_ownership_and_raii/raii_patterns/)
 
 ## Related in this track
 

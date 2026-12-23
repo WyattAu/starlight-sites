@@ -15,7 +15,11 @@
 // clean the backlog, then promote via --fail-strict in CI.
 
 import fs from 'node:fs'
+import { createRequire } from 'node:module'
 import path from 'node:path'
+
+const require = createRequire(import.meta.url)
+const routesLib = require('./lib/routes.cjs')
 
 const REPO = process.cwd()
 const SITES = fs
@@ -28,30 +32,9 @@ const STRICT = process.argv.includes('--fail-strict')
 const siteFlag = process.argv.indexOf('--site')
 const ONLY = siteFlag > -1 ? process.argv[siteFlag + 1] : undefined
 
-// Routes a site publishes (the proven lint-cross-site-links derivation).
-function routeSet(siteDir) {
-  const routes = new Set()
-  const docs = path.join(siteDir, 'src', 'content', 'docs')
-  const walk = dir => {
-    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
-      if (e.name === 'zh') continue
-      const p = path.join(dir, e.name)
-      if (e.isDirectory()) walk(p)
-      else if (/\.mdx?$/.test(e.name)) routes.add(p)
-    }
-  }
-  if (fs.existsSync(docs)) walk(docs)
-  const out = new Set(['/'])
-  for (const file of routes) {
-    const parts = path
-      .relative(docs, file)
-      .replace(/\.mdx?$/, '')
-      .split(path.sep)
-    if (parts[parts.length - 1] === 'index') parts.pop()
-    if (!parts.length) continue
-    out.add('/' + parts.join('/') + '/')
-  }
-  return out
+// Routes a site publishes (the shared lib rule; the shortening rule lives there).
+function routeSet(site) {
+  return new Set(routesLib.routesOf(REPO, site))
 }
 
 function mdLinkTargets(text) {
@@ -59,7 +42,7 @@ function mdLinkTargets(text) {
   for (const m of text.matchAll(/\]\(([^)\s]+)\)/g)) {
     const t = m[1].replace(/#.*$/, '').replace(/\/$/, '')
     if (!t || /^(https?:|mailto:)/.test(m[1])) continue
-    targets.add(t + '/')
+    targets.add(`${t}/`)
   }
   return targets
 }
@@ -79,7 +62,7 @@ for (const site of SITES) {
   const hubText = fs.existsSync(hubPath) ? fs.readFileSync(hubPath, 'utf8') : ''
   const indexText = fs.existsSync(indexPath) ? fs.readFileSync(indexPath, 'utf8') : ''
   const linked = new Set([...mdLinkTargets(hubText), ...mdLinkTargets(indexText)])
-  const routes = routeSet(siteDir)
+  const routes = routeSet(site)
 
   // Track-level directories: a top-level docs dir holding at least one
   // non-index page. The hub must link into each of these (its landing route

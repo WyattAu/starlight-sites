@@ -16,6 +16,7 @@
 
 const fs = require('node:fs')
 const path = require('node:path')
+const { docsUrlPath: docsUrlPathFor } = require('./lib/routes.cjs')
 
 const ROOT = path.join(__dirname, '..')
 const CHECK = process.argv.includes('--check')
@@ -92,13 +93,8 @@ function sitePages(slug) {
     if (rel === '404.md' || rel === '404.mdx') continue
     const text = fs.readFileSync(file, 'utf8')
     const fm = frontmatter(text)
-    const isIndex = /^index\.mdx?$/.test(path.basename(file))
     const dirPart = path.dirname(rel)
-    const urlPath = isIndex
-      ? dirPart === '.'
-        ? '/'
-        : `/${dirPart}/`
-      : `/${rel.replace(/\.mdx?$/, '')}/`
+    const urlPath = docsUrlPathFor(slug, rel)
     const title = fm.title || titleFromFilename(path.basename(file, path.extname(file)))
     const description = fm.description || ''
     const section = dirPart === '.' ? 'General' : dirPart.split('/')[0]

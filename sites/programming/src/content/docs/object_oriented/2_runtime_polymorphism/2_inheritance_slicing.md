@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Object_oriented", "url": "https://programming.wyattau.com/object_oriented"}, {"name": "2_runtime_polymorphism", "url": "https://programming.wyattau.com/object_oriented/2_runtime_polymorphism"}, {"name": "2_inheritance_slicing", "url": "https://programming.wyattau.com/object_oriented/2_runtime_polymorphism/2_inheritance_slicing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Object_oriented", "url": "https://programming.wyattau.com/object_oriented"}, {"name": "2_runtime_polymorphism", "url": "https://programming.wyattau.com/object_oriented/2_runtime_polymorphism"}, {"name": "2_inheritance_slicing", "url": "https://programming.wyattau.com/object_oriented/2_runtime_polymorphism/inheritance_slicing"}]
 }
 </script>
 
@@ -787,9 +787,9 @@ Additional vptrs (from multiple inheritance), and virtual base pointers all add 
 
 ## See Also
 
-- [Virtual Functions and vtables](/object_oriented/2_runtime_polymorphism/1_vtables/)
-- [Devirtualization and Final Specifiers](/object_oriented/2_runtime_polymorphism/3_devirtualization/)
-- [RTTI, dynamic_cast, and typeid](/object_oriented/2_runtime_polymorphism/4_rtti_dynamic_cast/)
+- [Virtual Functions and vtables](/object_oriented/2_runtime_polymorphism/vtables/)
+- [Devirtualization and Final Specifiers](/object_oriented/2_runtime_polymorphism/devirtualization/)
+- [RTTI, dynamic_cast, and typeid](/object_oriented/2_runtime_polymorphism/rtti_dynamic_cast/)
 
 - [Complexity Theory](https://computer-science.wyattau.com/docs/complexity-theory)
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -816,7 +816,7 @@ linked above.
 
 ## Related in this track
 
-- [Deducing This and CRTP](/object_oriented/2_runtime_polymorphism/5_deducing_this_crtp/)
-- [Devirtualization and Final Specifiers](/object_oriented/2_runtime_polymorphism/3_devirtualization/)
-- [RTTI, dynamic_cast, and typeid](/object_oriented/2_runtime_polymorphism/4_rtti_dynamic_cast/)
-- [Virtual Functions and vtables](/object_oriented/2_runtime_polymorphism/1_vtables/)
+- [Deducing This and CRTP](/object_oriented/2_runtime_polymorphism/deducing_this_crtp/)
+- [Devirtualization and Final Specifiers](/object_oriented/2_runtime_polymorphism/devirtualization/)
+- [RTTI, dynamic_cast, and typeid](/object_oriented/2_runtime_polymorphism/rtti_dynamic_cast/)
+- [Virtual Functions and vtables](/object_oriented/2_runtime_polymorphism/vtables/)

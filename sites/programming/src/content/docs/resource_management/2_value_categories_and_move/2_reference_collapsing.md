@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Resource_management", "url": "https://programming.wyattau.com/resource_management"}, {"name": "2_value_categories_and_move", "url": "https://programming.wyattau.com/resource_management/2_value_categories_and_move"}, {"name": "2_reference_collapsing", "url": "https://programming.wyattau.com/resource_management/2_value_categories_and_move/2_reference_collapsing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Resource_management", "url": "https://programming.wyattau.com/resource_management"}, {"name": "2_value_categories_and_move", "url": "https://programming.wyattau.com/resource_management/2_value_categories_and_move"}, {"name": "2_reference_collapsing", "url": "https://programming.wyattau.com/resource_management/2_value_categories_and_move/reference_collapsing"}]
 }
 </script>
 
@@ -301,9 +301,9 @@ Combinatorial explosion.
 
 ## See Also
 
-- [Value Taxonomy](/resource_management/2_value_categories_and_move/1_value_taxonomy/)
-- [Temporary Materialization](/resource_management/2_value_categories_and_move/3_temporary_materialization/)
-- [Move Constructors, Assignment, Swap Idiom](/resource_management/2_value_categories_and_move/4_move_constructors_rvo/)
+- [Value Taxonomy](/resource_management/2_value_categories_and_move/value_taxonomy/)
+- [Temporary Materialization](/resource_management/2_value_categories_and_move/temporary_materialization/)
+- [Move Constructors, Assignment, Swap Idiom](/resource_management/2_value_categories_and_move/move_constructors_rvo/)
 
 - [Complexity Theory](https://computer-science.wyattau.com/docs/complexity-theory)
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -725,7 +725,7 @@ underlying theory, practical implementation, and key applications.
 
 ## Related in this track
 
-- [Move Constructors, Assignment, Swap Idiom](/resource_management/2_value_categories_and_move/4_move_constructors_rvo/)
-- [Return Value Optimization (RVO) and NRVO](/resource_management/2_value_categories_and_move/5_return_value_optimization/)
-- [Temporary Materialization](/resource_management/2_value_categories_and_move/3_temporary_materialization/)
-- [Value Taxonomy](/resource_management/2_value_categories_and_move/1_value_taxonomy/)
+- [Move Constructors, Assignment, Swap Idiom](/resource_management/2_value_categories_and_move/move_constructors_rvo/)
+- [Return Value Optimization (RVO) and NRVO](/resource_management/2_value_categories_and_move/return_value_optimization/)
+- [Temporary Materialization](/resource_management/2_value_categories_and_move/temporary_materialization/)
+- [Value Taxonomy](/resource_management/2_value_categories_and_move/value_taxonomy/)

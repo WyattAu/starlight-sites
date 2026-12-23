@@ -970,9 +970,9 @@ Template instantiation is the compiler generating code for each concrete type us
 
 ## Cross-References
 
-- [Argument Deduction](https://programming.wyattau.com/templates_and_metaprogramming/1_generic_programming/2_argument_deduction/)
-- [Specialization](https://programming.wyattau.com/templates_and_metaprogramming/1_generic_programming/3_specialization/)
-- [Defining Concepts](https://programming.wyattau.com/templates_and_metaprogramming/2_concepts_and_constraints/1_defining_concepts/)
+- [Argument Deduction](https://programming.wyattau.com/templates_and_metaprogramming/1_generic_programming/argument_deduction/)
+- [Specialization](https://programming.wyattau.com/templates_and_metaprogramming/1_generic_programming/specialization/)
+- [Defining Concepts](https://programming.wyattau.com/templates_and_metaprogramming/2_concepts_and_constraints/defining_concepts/)
 
 ## Related in this track
 

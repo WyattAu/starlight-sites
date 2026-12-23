@@ -758,8 +758,8 @@ CAS loops are like trying to update a shared whiteboard. You read the current va
 
 ## Cross-References
 
-- [Atomic Operations](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/3_atomic_operations/) - How atomic operations form the basis of CAS loops
-- [Memory Orderings](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/4_memory_orderings/) - How to choose the right memory ordering for CAS operations
+- [Atomic Operations](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/atomic_operations/) - How atomic operations form the basis of CAS loops
+- [Memory Orderings](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/memory_orderings/) - How to choose the right memory ordering for CAS operations
 
 ## Related in this track
 

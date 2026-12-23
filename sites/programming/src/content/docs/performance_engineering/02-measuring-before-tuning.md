@@ -9,7 +9,7 @@ description: "perf counters, flamegraphs, and benchmark methodology -- the measu
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Measuring Before Tuning", "url": "https://programming.wyattau.com/performance_engineering/02-measuring-before-tuning/"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Measuring Before Tuning", "url": "https://programming.wyattau.com/performance_engineering/measuring-before-tuning/"}]
 }
 </script>
 
@@ -170,7 +170,7 @@ shipping anything.
 
 ## Cross-References
 
-- [The Memory Hierarchy](/performance_engineering/01-the-memory-hierarchy/) -- the hardware model
+- [The Memory Hierarchy](/performance_engineering/the-memory-hierarchy/) -- the hardware model
   behind the counters.
-- [Blocking vs Non-blocking I/O](/performance_engineering/06-blocking-vs-nonblocking-io/) -- the first
+- [Blocking vs Non-blocking I/O](/performance_engineering/blocking-vs-nonblocking-io/) -- the first
   place a measured stall becomes an architecture decision.

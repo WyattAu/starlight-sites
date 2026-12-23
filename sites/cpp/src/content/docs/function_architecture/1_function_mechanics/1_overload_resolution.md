@@ -946,9 +946,9 @@ Overload resolution is the compiler's process of choosing which function to call
 
 ## Cross-References
 
-- [Calling Conventions](https://programming.wyattau.com/function_architecture/1_function_mechanics/2_calling_conventions/)
-- [Lambdas](https://programming.wyattau.com/function_architecture/1_function_mechanics/3_lambdas/)
-- [Type Erasure](https://programming.wyattau.com/function_architecture/1_function_mechanics/4_type_erasure/)
+- [Calling Conventions](https://programming.wyattau.com/function_architecture/1_function_mechanics/calling_conventions/)
+- [Lambdas](https://programming.wyattau.com/function_architecture/1_function_mechanics/lambdas/)
+- [Type Erasure](https://programming.wyattau.com/function_architecture/1_function_mechanics/type_erasure/)
 
 ## Related in this track
 

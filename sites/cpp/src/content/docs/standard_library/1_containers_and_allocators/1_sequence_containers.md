@@ -830,9 +830,9 @@ Sequence containers store elements in a linear order. `std::vector` is a dynamic
 
 ## Cross-References
 
-- [Associative Containers](https://programming.wyattau.com/standard_library/1_containers_and_allocators/2_associative_containers/)
-- [Iterators](https://programming.wyattau.com/standard_library/1_containers_and_allocators/3_iterators/)
-- [Algorithms and Ranges](https://programming.wyattau.com/standard_library/2_algorithms_and_ranges/1_iterator_sentinel/)
+- [Associative Containers](https://programming.wyattau.com/standard_library/1_containers_and_allocators/associative_containers/)
+- [Iterators](https://programming.wyattau.com/standard_library/1_containers_and_allocators/iterators/)
+- [Algorithms and Ranges](https://programming.wyattau.com/standard_library/2_algorithms_and_ranges/iterator_sentinel/)
 
 ## Related in this track
 

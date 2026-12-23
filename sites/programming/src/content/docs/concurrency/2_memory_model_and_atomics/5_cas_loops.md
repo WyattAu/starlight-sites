@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Concurrency", "url": "https://programming.wyattau.com/concurrency"}, {"name": "2_memory_model_and_atomics", "url": "https://programming.wyattau.com/concurrency/2_memory_model_and_atomics"}, {"name": "5_cas_loops", "url": "https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/5_cas_loops"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Concurrency", "url": "https://programming.wyattau.com/concurrency"}, {"name": "2_memory_model_and_atomics", "url": "https://programming.wyattau.com/concurrency/2_memory_model_and_atomics"}, {"name": "5_cas_loops", "url": "https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/cas_loops"}]
 }
 </script>
 
@@ -404,7 +404,7 @@ void push_with_tag(void* new_node) {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Concurrency", "url": "https://programming.wyattau.com/concurrency"}, {"name": "2_memory_model_and_atomics", "url": "https://programming.wyattau.com/concurrency/2_memory_model_and_atomics"}, {"name": "5_cas_loops", "url": "https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/5_cas_loops"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Concurrency", "url": "https://programming.wyattau.com/concurrency"}, {"name": "2_memory_model_and_atomics", "url": "https://programming.wyattau.com/concurrency/2_memory_model_and_atomics"}, {"name": "5_cas_loops", "url": "https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/cas_loops"}]
 }
 </script>
 
@@ -550,7 +550,7 @@ Use `std::atomic_flag` when you need a guaranteed lock-free boolean flag and can
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Concurrency", "url": "https://programming.wyattau.com/concurrency"}, {"name": "2_memory_model_and_atomics", "url": "https://programming.wyattau.com/concurrency/2_memory_model_and_atomics"}, {"name": "5_cas_loops", "url": "https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/5_cas_loops"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Concurrency", "url": "https://programming.wyattau.com/concurrency"}, {"name": "2_memory_model_and_atomics", "url": "https://programming.wyattau.com/concurrency/2_memory_model_and_atomics"}, {"name": "5_cas_loops", "url": "https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/cas_loops"}]
 }
 </script>
 
@@ -702,7 +702,7 @@ the head swings, so it can never be recycled and re-inserted. The tail pointer m
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Concurrency", "url": "https://programming.wyattau.com/concurrency"}, {"name": "2_memory_model_and_atomics", "url": "https://programming.wyattau.com/concurrency/2_memory_model_and_atomics"}, {"name": "5_cas_loops", "url": "https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/5_cas_loops"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Concurrency", "url": "https://programming.wyattau.com/concurrency"}, {"name": "2_memory_model_and_atomics", "url": "https://programming.wyattau.com/concurrency/2_memory_model_and_atomics"}, {"name": "5_cas_loops", "url": "https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/cas_loops"}]
 }
 </script>
 
@@ -769,7 +769,7 @@ Trace the following operations on an empty stack: `push(5)`, `push(3)`, `pop()`,
 
 ## Related in this track
 
-- [Atomic Operations and Lock-Free Programming](/concurrency/2_memory_model_and_atomics/3_atomic_operations/)
-- [Cache Coherency (MESI) and False Sharing](/concurrency/2_memory_model_and_atomics/2_cache_coherency/)
-- [Instruction Reordering and Happens-Before](/concurrency/2_memory_model_and_atomics/1_instruction_reordering/)
-- [Memory Orderings](/concurrency/2_memory_model_and_atomics/4_memory_orderings/)
+- [Atomic Operations and Lock-Free Programming](/concurrency/2_memory_model_and_atomics/atomic_operations/)
+- [Cache Coherency (MESI) and False Sharing](/concurrency/2_memory_model_and_atomics/cache_coherency/)
+- [Instruction Reordering and Happens-Before](/concurrency/2_memory_model_and_atomics/instruction_reordering/)
+- [Memory Orderings](/concurrency/2_memory_model_and_atomics/memory_orderings/)

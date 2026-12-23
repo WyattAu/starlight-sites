@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Resource_management", "url": "https://programming.wyattau.com/resource_management"}, {"name": "1_ownership_and_raii", "url": "https://programming.wyattau.com/resource_management/1_ownership_and_raii"}, {"name": "3_shared_ptr", "url": "https://programming.wyattau.com/resource_management/1_ownership_and_raii/3_shared_ptr"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Resource_management", "url": "https://programming.wyattau.com/resource_management"}, {"name": "1_ownership_and_raii", "url": "https://programming.wyattau.com/resource_management/1_ownership_and_raii"}, {"name": "3_shared_ptr", "url": "https://programming.wyattau.com/resource_management/1_ownership_and_raii/shared_ptr"}]
 }
 </script>
 
@@ -452,7 +452,7 @@ Bob created
 ```
 
 Neither destructor runs. The fix is to break the cycle using `weak_ptr` (see
-[Weak Pointers and Cyclic Reference Breaking](/resource_management/1_ownership_and_raii/4_weak_ptr/)).
+[Weak Pointers and Cyclic Reference Breaking](/resource_management/1_ownership_and_raii/weak_ptr/)).
 
 ## 3.7 Copy-on-Write Pattern
 
@@ -796,10 +796,10 @@ int main() {
 
 ## See Also
 
-- [Unique Ownership (std::unique_ptr) and EBO](/resource_management/1_ownership_and_raii/2_unique_ptr/)
-- [Weak Pointers and Cyclic Reference Breaking](/resource_management/1_ownership_and_raii/4_weak_ptr/)
-- [Common Pitfalls](/resource_management/1_ownership_and_raii/5_custom_deleters/)
-- [RAII Patterns](/resource_management/1_ownership_and_raii/1_raii_patterns/) :::
+- [Unique Ownership (std::unique_ptr) and EBO](/resource_management/1_ownership_and_raii/unique_ptr/)
+- [Weak Pointers and Cyclic Reference Breaking](/resource_management/1_ownership_and_raii/weak_ptr/)
+- [Common Pitfalls](/resource_management/1_ownership_and_raii/custom_deleters/)
+- [RAII Patterns](/resource_management/1_ownership_and_raii/raii_patterns/) :::
 
 - [Algorithm Analysis](https://computer-science.wyattau.com/docs/algorithm-analysis)
 - [Operating Systems](https://computer-science.wyattau.com/operating-systems/)
@@ -821,7 +821,7 @@ This topic covers the essential concepts and techniques related to shared owners
 
 ## Related in this track
 
-- [Common Pitfalls](/resource_management/1_ownership_and_raii/5_custom_deleters/)
-- [RAII Patterns](/resource_management/1_ownership_and_raii/1_raii_patterns/)
-- [Unique Ownership (std::unique_ptr) and EBO](/resource_management/1_ownership_and_raii/2_unique_ptr/)
-- [Weak Pointers and Cyclic Reference Breaking](/resource_management/1_ownership_and_raii/4_weak_ptr/)
+- [Common Pitfalls](/resource_management/1_ownership_and_raii/custom_deleters/)
+- [RAII Patterns](/resource_management/1_ownership_and_raii/raii_patterns/)
+- [Unique Ownership (std::unique_ptr) and EBO](/resource_management/1_ownership_and_raii/unique_ptr/)
+- [Weak Pointers and Cyclic Reference Breaking](/resource_management/1_ownership_and_raii/weak_ptr/)

@@ -21,7 +21,11 @@
 //   node scripts/route-manifest.mjs --report    human diff summary, exit 0
 
 import fs from 'node:fs'
+import { createRequire } from 'node:module'
 import path from 'node:path'
+
+const require = createRequire(import.meta.url)
+const routesLib = require('./lib/routes.cjs')
 
 const REPO = process.cwd()
 const MANIFEST = path.join(REPO, 'route-manifest.json')
@@ -37,50 +41,13 @@ const SITES = fs
   .map(e => e.name)
   .sort()
 
-function routesOf(siteDir) {
-  const routes = new Set(['/'])
-  const docs = path.join(siteDir, 'src', 'content', 'docs')
-  const files = []
-  const walk = dir => {
-    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
-      if (e.name === 'zh') continue
-      const p = path.join(dir, e.name)
-      if (e.isDirectory()) walk(p)
-      else if (/\.mdx?$/.test(e.name)) files.push(p)
-    }
-  }
-  if (fs.existsSync(docs)) walk(docs)
-  for (const file of files) {
-    const parts = path
-      .relative(docs, file)
-      .replace(/\.mdx?$/, '')
-      .split(path.sep)
-    if (parts[parts.length - 1] === 'index') parts.pop()
-    routes.delete(file)
-    if (parts.length) routes.add('/' + parts.join('/') + '/')
-  }
-  const pagesDir = path.join(siteDir, 'src', 'pages')
-  const walkPages = dir => {
-    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
-      const p = path.join(dir, e.name)
-      if (e.isDirectory()) walkPages(p)
-      else if (e.name.endsWith('.astro')) {
-        const parts = path
-          .relative(pagesDir, p)
-          .replace(/\.astro$/, '')
-          .split(path.sep)
-        if (parts[parts.length - 1] === 'index') parts.pop()
-        routes.add('/' + parts.join('/') + (parts.length ? '/' : ''))
-      }
-    }
-  }
-  if (fs.existsSync(pagesDir)) walkPages(pagesDir)
-  return [...routes].sort()
+function routesOf(site) {
+  return routesLib.routesOf(REPO, site)
 }
 
 function derive() {
   const data = {}
-  for (const site of SITES) data[site] = routesOf(path.join(REPO, 'sites', site))
+  for (const site of SITES) data[site] = routesOf(site)
   return data
 }
 
@@ -100,7 +67,7 @@ if (MODE === 'emit') {
     updated_at: new Date().toISOString(),
     data,
   }
-  fs.writeFileSync(MANIFEST, JSON.stringify(envelope, null, 2) + '\n')
+  fs.writeFileSync(MANIFEST, `${JSON.stringify(envelope, null, 2)}\n`)
   console.log(
     `route manifest: ${after} routes across ${SITES.length} sites (${before} before, ${after - before >= 0 ? '+' : ''}${after - before} delta)`,
   )

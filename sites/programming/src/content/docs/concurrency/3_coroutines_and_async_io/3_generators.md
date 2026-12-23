@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Concurrency", "url": "https://programming.wyattau.com/concurrency"}, {"name": "3_coroutines_and_async_io", "url": "https://programming.wyattau.com/concurrency/3_coroutines_and_async_io"}, {"name": "3_generators", "url": "https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/3_generators"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Concurrency", "url": "https://programming.wyattau.com/concurrency"}, {"name": "3_coroutines_and_async_io", "url": "https://programming.wyattau.com/concurrency/3_coroutines_and_async_io"}, {"name": "3_generators", "url": "https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/generators"}]
 }
 </script>
 
@@ -182,9 +182,9 @@ one element.
 
 ## See Also
 
-- [Stackless Coroutine Frames and Heap Allocation](/concurrency/3_coroutines_and_async_io/1_coroutine_frames/)
-- [Coroutine Handle, Promise Type, and Awaiter](/concurrency/3_coroutines_and_async_io/2_promise_awaiter/)
-- [Task Scheduling and Executors](/concurrency/3_coroutines_and_async_io/4_task_scheduling/)
+- [Stackless Coroutine Frames and Heap Allocation](/concurrency/3_coroutines_and_async_io/coroutine_frames/)
+- [Coroutine Handle, Promise Type, and Awaiter](/concurrency/3_coroutines_and_async_io/promise_awaiter/)
+- [Task Scheduling and Executors](/concurrency/3_coroutines_and_async_io/task_scheduling/)
 
 - [Complexity Theory](https://computer-science.wyattau.com/docs/complexity-theory)
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -557,7 +557,7 @@ including key principles and practical applications.
 
 ## Related in this track
 
-- [Coroutine Handle, Promise Type, and Awaiter](/concurrency/3_coroutines_and_async_io/2_promise_awaiter/)
-- [Futures, Promises, and Async Flows](/concurrency/3_coroutines_and_async_io/5_futures_promises/)
-- [Stackless Coroutine Frames and Heap Allocation](/concurrency/3_coroutines_and_async_io/1_coroutine_frames/)
-- [Task Scheduling and Executors](/concurrency/3_coroutines_and_async_io/4_task_scheduling/)
+- [Coroutine Handle, Promise Type, and Awaiter](/concurrency/3_coroutines_and_async_io/promise_awaiter/)
+- [Futures, Promises, and Async Flows](/concurrency/3_coroutines_and_async_io/futures_promises/)
+- [Stackless Coroutine Frames and Heap Allocation](/concurrency/3_coroutines_and_async_io/coroutine_frames/)
+- [Task Scheduling and Executors](/concurrency/3_coroutines_and_async_io/task_scheduling/)

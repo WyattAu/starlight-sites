@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Standard_library", "url": "https://programming.wyattau.com/standard_library"}, {"name": "2_algorithms_and_ranges", "url": "https://programming.wyattau.com/standard_library/2_algorithms_and_ranges"}, {"name": "2_range_adaptors", "url": "https://programming.wyattau.com/standard_library/2_algorithms_and_ranges/2_range_adaptors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Standard_library", "url": "https://programming.wyattau.com/standard_library"}, {"name": "2_algorithms_and_ranges", "url": "https://programming.wyattau.com/standard_library/2_algorithms_and_ranges"}, {"name": "2_range_adaptors", "url": "https://programming.wyattau.com/standard_library/2_algorithms_and_ranges/range_adaptors"}]
 }
 </script>
 
@@ -825,10 +825,10 @@ int main() {
 
 ## See Also
 
-- [Iterator-Sentinel Model](/standard_library/2_algorithms_and_ranges/1_iterator_sentinel/)
-- [Projections and Callable Objects](/standard_library/2_algorithms_and_ranges/3_projections/)
-- [Range Materialization](/standard_library/2_algorithms_and_ranges/4_range_materialization/)
-- [Parallel Algorithms](/standard_library/2_algorithms_and_ranges/5_parallel_algorithms/)
+- [Iterator-Sentinel Model](/standard_library/2_algorithms_and_ranges/iterator_sentinel/)
+- [Projections and Callable Objects](/standard_library/2_algorithms_and_ranges/projections/)
+- [Range Materialization](/standard_library/2_algorithms_and_ranges/range_materialization/)
+- [Parallel Algorithms](/standard_library/2_algorithms_and_ranges/parallel_algorithms/)
 
 - [Complexity Theory](https://computer-science.wyattau.com/docs/complexity-theory)
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -866,7 +866,7 @@ linked above.
 
 ## Related in this track
 
-- [Iterator-Sentinel Model](/standard_library/2_algorithms_and_ranges/1_iterator_sentinel/)
-- [Parallel Algorithms](/standard_library/2_algorithms_and_ranges/5_parallel_algorithms/)
-- [Projections and Callable Objects](/standard_library/2_algorithms_and_ranges/3_projections/)
-- [Range Materialization (std::ranges::to)](/standard_library/2_algorithms_and_ranges/4_range_materialization/)
+- [Iterator-Sentinel Model](/standard_library/2_algorithms_and_ranges/iterator_sentinel/)
+- [Parallel Algorithms](/standard_library/2_algorithms_and_ranges/parallel_algorithms/)
+- [Projections and Callable Objects](/standard_library/2_algorithms_and_ranges/projections/)
+- [Range Materialization (std::ranges::to)](/standard_library/2_algorithms_and_ranges/range_materialization/)

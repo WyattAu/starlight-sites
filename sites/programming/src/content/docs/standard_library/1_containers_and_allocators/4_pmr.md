@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Standard_library", "url": "https://programming.wyattau.com/standard_library"}, {"name": "1_containers_and_allocators", "url": "https://programming.wyattau.com/standard_library/1_containers_and_allocators"}, {"name": "4_pmr", "url": "https://programming.wyattau.com/standard_library/1_containers_and_allocators/4_pmr"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Standard_library", "url": "https://programming.wyattau.com/standard_library"}, {"name": "1_containers_and_allocators", "url": "https://programming.wyattau.com/standard_library/1_containers_and_allocators"}, {"name": "4_pmr", "url": "https://programming.wyattau.com/standard_library/1_containers_and_allocators/pmr"}]
 }
 </script>
 
@@ -506,9 +506,9 @@ Allocation attempt. Use it in unit tests to verify stack-only or no-heap-allocat
 
 ## See Also
 
-- [Sequence Containers](/standard_library/1_containers_and_allocators/1_sequence_containers/)
-- [Associative and Unordered Containers](/standard_library/1_containers_and_allocators/2_associative_containers/)
-- [Iterator Categories, Traversal, Invalidation](/standard_library/1_containers_and_allocators/3_iterators/)
+- [Sequence Containers](/standard_library/1_containers_and_allocators/sequence_containers/)
+- [Associative and Unordered Containers](/standard_library/1_containers_and_allocators/associative_containers/)
+- [Iterator Categories, Traversal, Invalidation](/standard_library/1_containers_and_allocators/iterators/)
 
 - [Complexity Theory](https://computer-science.wyattau.com/docs/complexity-theory)
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -541,6 +541,6 @@ Allocation attempt. Use it in unit tests to verify stack-only or no-heap-allocat
 
 ## Related in this track
 
-- [Associative and Unordered Containers](/standard_library/1_containers_and_allocators/2_associative_containers/)
-- [Iterator Categories, Traversal, and Invalidation](/standard_library/1_containers_and_allocators/3_iterators/)
-- [Sequence Containers (Vector, Deque, List)](/standard_library/1_containers_and_allocators/1_sequence_containers/)
+- [Associative and Unordered Containers](/standard_library/1_containers_and_allocators/associative_containers/)
+- [Iterator Categories, Traversal, and Invalidation](/standard_library/1_containers_and_allocators/iterators/)
+- [Sequence Containers (Vector, Deque, List)](/standard_library/1_containers_and_allocators/sequence_containers/)

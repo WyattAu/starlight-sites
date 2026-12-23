@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "2_build_system", "url": "https://programming.wyattau.com/enviroment_and_toolchain/2_build_system"}, {"name": "1_cmake_targets_properties_generator", "url": "https://programming.wyattau.com/enviroment_and_toolchain/2_build_system/1_cmake_targets_properties_generator"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "2_build_system", "url": "https://programming.wyattau.com/enviroment_and_toolchain/2_build_system"}, {"name": "1_cmake_targets_properties_generator", "url": "https://programming.wyattau.com/enviroment_and_toolchain/2_build_system/cmake_targets_properties_generator"}]
 }
 </script>
 
@@ -92,7 +92,7 @@ target_include_directories(Engine
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "2_build_system", "url": "https://programming.wyattau.com/enviroment_and_toolchain/2_build_system"}, {"name": "1_cmake_targets_properties_generator", "url": "https://programming.wyattau.com/enviroment_and_toolchain/2_build_system/1_cmake_targets_properties_generator"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "2_build_system", "url": "https://programming.wyattau.com/enviroment_and_toolchain/2_build_system"}, {"name": "1_cmake_targets_properties_generator", "url": "https://programming.wyattau.com/enviroment_and_toolchain/2_build_system/cmake_targets_properties_generator"}]
 }
 </script>
 
@@ -141,7 +141,7 @@ set_target_properties(Engine PROPERTIES
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "2_build_system", "url": "https://programming.wyattau.com/enviroment_and_toolchain/2_build_system"}, {"name": "1_cmake_targets_properties_generator", "url": "https://programming.wyattau.com/enviroment_and_toolchain/2_build_system/1_cmake_targets_properties_generator"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "2_build_system", "url": "https://programming.wyattau.com/enviroment_and_toolchain/2_build_system"}, {"name": "1_cmake_targets_properties_generator", "url": "https://programming.wyattau.com/enviroment_and_toolchain/2_build_system/cmake_targets_properties_generator"}]
 }
 </script>
 
@@ -200,7 +200,7 @@ target_include_directories(Engine PUBLIC
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "2_build_system", "url": "https://programming.wyattau.com/enviroment_and_toolchain/2_build_system"}, {"name": "1_cmake_targets_properties_generator", "url": "https://programming.wyattau.com/enviroment_and_toolchain/2_build_system/1_cmake_targets_properties_generator"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "2_build_system", "url": "https://programming.wyattau.com/enviroment_and_toolchain/2_build_system"}, {"name": "1_cmake_targets_properties_generator", "url": "https://programming.wyattau.com/enviroment_and_toolchain/2_build_system/cmake_targets_properties_generator"}]
 }
 </script>
 
@@ -660,10 +660,10 @@ CMake generates build files from a declarative configuration. Targets represent 
 ## See Also
 
 - [2_build_system](./)
-- [Ninja Build System and Parrallelism](/enviroment_and_toolchain/2_build_system/2_ninja_and_parallelism/)
-- [CMake Presets and Toolchain Files](/enviroment_and_toolchain/2_build_system/3_cmake_presets_and_toolchain_files/)
+- [Ninja Build System and Parrallelism](/enviroment_and_toolchain/2_build_system/ninja_and_parallelism/)
+- [CMake Presets and Toolchain Files](/enviroment_and_toolchain/2_build_system/cmake_presets_and_toolchain_files/)
 
 ## Related in this track
 
-- [CMake Presets and Toolchain Files](/enviroment_and_toolchain/2_build_system/3_cmake_presets_and_toolchain_files/)
-- [Ninja Build System and Parrallelism](/enviroment_and_toolchain/2_build_system/2_ninja_and_parallelism/)
+- [CMake Presets and Toolchain Files](/enviroment_and_toolchain/2_build_system/cmake_presets_and_toolchain_files/)
+- [Ninja Build System and Parrallelism](/enviroment_and_toolchain/2_build_system/ninja_and_parallelism/)

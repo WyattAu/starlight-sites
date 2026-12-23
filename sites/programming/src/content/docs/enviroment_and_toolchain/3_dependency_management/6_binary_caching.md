@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "6_binary_caching", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/6_binary_caching"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "6_binary_caching", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/binary_caching"}]
 }
 </script>
 
@@ -449,11 +449,11 @@ This combined approach can reduce a 45-minute CI build to under 2 minutes for in
 
 ## See Also
 
-- [Dependency Resolution](/enviroment_and_toolchain/3_dependency_management/1_dependency_architectures_models/), How package managers resolve
+- [Dependency Resolution](/enviroment_and_toolchain/3_dependency_management/dependency_architectures_models/), How package managers resolve
   version graphs
-- [vcpkg](/enviroment_and_toolchain/3_dependency_management/3_vcpkg/), Binary caching configuration for vcpkg
-- [Build Caching](/enviroment_and_toolchain/2_build_system/4_build_caching/), CMake and build-system-level caching
-- [Code Coverage](/enviroment_and_toolchain/2_build_system/6_code_coverage/), Instrumented builds (should not be cached)
+- [vcpkg](/enviroment_and_toolchain/3_dependency_management/vcpkg/), Binary caching configuration for vcpkg
+- [Build Caching](/enviroment_and_toolchain/2_build_system/build_caching/), CMake and build-system-level caching
+- [Code Coverage](/enviroment_and_toolchain/2_build_system/code_coverage/), Instrumented builds (should not be cached)
 
 ## Summary
 
@@ -485,7 +485,7 @@ Binary caching stores pre-compiled packages to avoid rebuilding dependencies. vc
 
 ## Related in this track
 
-- [CPM.cmake](/enviroment_and_toolchain/3_dependency_management/2_cpm/)
-- [Conan | Programming - Wyatt's Notes](/enviroment_and_toolchain/3_dependency_management/4_conan/)
-- [Dependency Resolution](/enviroment_and_toolchain/3_dependency_management/1_dependency_architectures_models/)
-- [Property Propagation](/enviroment_and_toolchain/3_dependency_management/5_property_propagation/)
+- [CPM.cmake](/enviroment_and_toolchain/3_dependency_management/cpm/)
+- [Conan | Programming - Wyatt's Notes](/enviroment_and_toolchain/3_dependency_management/conan/)
+- [Dependency Resolution](/enviroment_and_toolchain/3_dependency_management/dependency_architectures_models/)
+- [Property Propagation](/enviroment_and_toolchain/3_dependency_management/property_propagation/)

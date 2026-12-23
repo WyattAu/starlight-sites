@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Templates_and_metaprogramming", "url": "https://programming.wyattau.com/templates_and_metaprogramming"}, {"name": "1_generic_programming", "url": "https://programming.wyattau.com/templates_and_metaprogramming/1_generic_programming"}, {"name": "1_instantiation", "url": "https://programming.wyattau.com/templates_and_metaprogramming/1_generic_programming/1_instantiation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Templates_and_metaprogramming", "url": "https://programming.wyattau.com/templates_and_metaprogramming"}, {"name": "1_generic_programming", "url": "https://programming.wyattau.com/templates_and_metaprogramming/1_generic_programming"}, {"name": "1_instantiation", "url": "https://programming.wyattau.com/templates_and_metaprogramming/1_generic_programming/instantiation"}]
 }
 </script>
 
@@ -487,7 +487,7 @@ extern template class Container<long>;
 Implicit instantiation is the most common source of code bloat because every translation unit that
 Uses `Container<int>` independently generates the same machine code. The linker then picks one copy
 and discards the rest, but all TUs still paid the compilation cost. See
-[Explicit Instantiation and Extern Templates](/templates_and_metaprogramming/1_generic_programming/5_explicit_instantiation/) for the full treatment
+[Explicit Instantiation and Extern Templates](/templates_and_metaprogramming/1_generic_programming/explicit_instantiation/) for the full treatment
 Of this technique.
 
 ### Implicit vs Explicit Instantiation Trade-offs
@@ -729,7 +729,7 @@ class Wrapper {
 
 The compiler cannot determine whether `T::value_type` is a type or a static member at phase 1 of
 Lookup. The `typename` keyword tells the compiler "this is a type" [N4950 S13.8.1]. See
-[Dependent Names and Two-Phase Lookup](/templates_and_metaprogramming/1_generic_programming/4_dependent_names/) for the full treatment.
+[Dependent Names and Two-Phase Lookup](/templates_and_metaprogramming/1_generic_programming/dependent_names/) for the full treatment.
 
 ### SFINAE vs Hard Errors
 
@@ -925,11 +925,11 @@ public:
 
 ## See Also
 
-- [Argument Deduction](/templates_and_metaprogramming/1_generic_programming/2_argument_deduction/)
-- [Explicit and Partial Specialization](/templates_and_metaprogramming/1_generic_programming/3_specialization/)
-- [Dependent Names and Two-Phase Lookup](/templates_and_metaprogramming/1_generic_programming/4_dependent_names/)
-- [Explicit Instantiation and Extern Templates](/templates_and_metaprogramming/1_generic_programming/5_explicit_instantiation/)
-- [Parameter Packs and Variadic Templates](/templates_and_metaprogramming/3_compile_time_computation/1_parameter_packs/)
+- [Argument Deduction](/templates_and_metaprogramming/1_generic_programming/argument_deduction/)
+- [Explicit and Partial Specialization](/templates_and_metaprogramming/1_generic_programming/specialization/)
+- [Dependent Names and Two-Phase Lookup](/templates_and_metaprogramming/1_generic_programming/dependent_names/)
+- [Explicit Instantiation and Extern Templates](/templates_and_metaprogramming/1_generic_programming/explicit_instantiation/)
+- [Parameter Packs and Variadic Templates](/templates_and_metaprogramming/3_compile_time_computation/parameter_packs/)
 
 - [Complexity Theory](https://computer-science.wyattau.com/docs/complexity-theory)
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -957,7 +957,7 @@ linked above.
 
 ## Related in this track
 
-- [Argument Deduction (Class and Function)](/templates_and_metaprogramming/1_generic_programming/2_argument_deduction/)
-- [Dependent Names and Two-Phase Lookup](/templates_and_metaprogramming/1_generic_programming/4_dependent_names/)
-- [Explicit Instantiation and Extern Templates](/templates_and_metaprogramming/1_generic_programming/5_explicit_instantiation/)
-- [Explicit and Partial Specialization](/templates_and_metaprogramming/1_generic_programming/3_specialization/)
+- [Argument Deduction (Class and Function)](/templates_and_metaprogramming/1_generic_programming/argument_deduction/)
+- [Dependent Names and Two-Phase Lookup](/templates_and_metaprogramming/1_generic_programming/dependent_names/)
+- [Explicit Instantiation and Extern Templates](/templates_and_metaprogramming/1_generic_programming/explicit_instantiation/)
+- [Explicit and Partial Specialization](/templates_and_metaprogramming/1_generic_programming/specialization/)

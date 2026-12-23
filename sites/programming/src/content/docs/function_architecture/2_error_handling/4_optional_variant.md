@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Function_architecture", "url": "https://programming.wyattau.com/function_architecture"}, {"name": "2_error_handling", "url": "https://programming.wyattau.com/function_architecture/2_error_handling"}, {"name": "4_optional_variant", "url": "https://programming.wyattau.com/function_architecture/2_error_handling/4_optional_variant"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Function_architecture", "url": "https://programming.wyattau.com/function_architecture"}, {"name": "2_error_handling", "url": "https://programming.wyattau.com/function_architecture/2_error_handling"}, {"name": "4_optional_variant", "url": "https://programming.wyattau.com/function_architecture/2_error_handling/optional_variant"}]
 }
 </script>
 
@@ -215,8 +215,8 @@ int main() {
 
 ## See Also
 
-- [The noexcept Specifier](/function_architecture/2_error_handling/3_noexcept/)
-- [Monadic Error Handling, std::expected](/function_architecture/2_error_handling/5_expected/)
+- [The noexcept Specifier](/function_architecture/2_error_handling/noexcept/)
+- [Monadic Error Handling, std::expected](/function_architecture/2_error_handling/expected/)
 
 - [Algorithm Analysis](https://computer-science.wyattau.com/docs/algorithm-analysis)
 - [Operating Systems](https://computer-science.wyattau.com/operating-systems/)
@@ -660,7 +660,7 @@ std::optional and std::variant, including key theorems, methods, and problem-sol
 
 ## Related in this track
 
-- [Exception Safety Guarantees](/function_architecture/2_error_handling/2_exception_safety/)
-- [Monadic Error Handling, std::expected](/function_architecture/2_error_handling/5_expected/)
-- [The Itanium Exception ABI](/function_architecture/2_error_handling/1_exception_abi/)
-- [The noexcept Specifier](/function_architecture/2_error_handling/3_noexcept/)
+- [Exception Safety Guarantees](/function_architecture/2_error_handling/exception_safety/)
+- [Monadic Error Handling, std::expected](/function_architecture/2_error_handling/expected/)
+- [The Itanium Exception ABI](/function_architecture/2_error_handling/exception_abi/)
+- [The noexcept Specifier](/function_architecture/2_error_handling/noexcept/)

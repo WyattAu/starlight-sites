@@ -100,6 +100,9 @@ jobs:
       - name: Route manifest gate (route removals block; additions noted)
         run: node scripts/route-manifest.mjs --check
 
+      - name: Redirect map gate (sources dead, targets live)
+        run: node scripts/lint-redirects.mjs
+
       - name: Boilerplate fingerprint (advisory -- de-boilerplating worklist)
         continue-on-error: true
         run: node scripts/lint-boilerplate.js

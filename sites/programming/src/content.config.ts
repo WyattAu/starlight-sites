@@ -2,6 +2,21 @@ import { defineCollection } from 'astro:content'
 import { docsLoader } from '@astrojs/starlight/loaders'
 import { docsSchema } from '@astrojs/starlight/schema'
 
+// The URL-shortening migration (item 17): file NAMES keep their numeric
+// prefixes; the published slug strips them (`01_intro.md` -> `/intro/`).
+// The rule lives in scripts/lib/routes.cjs -- every URL consumer derives the
+// same public URLs from the same tree. Redirects: sites/programming/public/_redirects.
+function shortenSlug({ entry }: { entry: string }) {
+  const noExt = entry.replace(/\.(md|mdx)$/, '')
+  const parts = noExt.split('/')
+  const last = parts[parts.length - 1]
+  if (last !== 'index') parts[parts.length - 1] = last.replace(/^\d+[-_]/, '')
+  return parts.join('/')
+}
+
 export const collections = {
-  docs: defineCollection({ loader: docsLoader(), schema: docsSchema() }),
+  docs: defineCollection({
+    loader: docsLoader({ generateId: shortenSlug }),
+    schema: docsSchema(),
+  }),
 }

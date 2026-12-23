@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Concurrency", "url": "https://programming.wyattau.com/concurrency"}, {"name": "2_memory_model_and_atomics", "url": "https://programming.wyattau.com/concurrency/2_memory_model_and_atomics"}, {"name": "3_atomic_operations", "url": "https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/3_atomic_operations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Concurrency", "url": "https://programming.wyattau.com/concurrency"}, {"name": "2_memory_model_and_atomics", "url": "https://programming.wyattau.com/concurrency/2_memory_model_and_atomics"}, {"name": "3_atomic_operations", "url": "https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/atomic_operations"}]
 }
 </script>
 
@@ -307,9 +307,9 @@ low. For Longer critical sections, prefer `std::mutex` which blocks the thread a
 
 ## See Also
 
-- [Memory Orderings](/concurrency/2_memory_model_and_atomics/4_memory_orderings/)
-- [Compare-and-Swap (CAS) Loops](/concurrency/2_memory_model_and_atomics/5_cas_loops/)
-- [Cache Coherency (MESI) and False Sharing](/concurrency/2_memory_model_and_atomics/2_cache_coherency/)
+- [Memory Orderings](/concurrency/2_memory_model_and_atomics/memory_orderings/)
+- [Compare-and-Swap (CAS) Loops](/concurrency/2_memory_model_and_atomics/cas_loops/)
+- [Cache Coherency (MESI) and False Sharing](/concurrency/2_memory_model_and_atomics/cache_coherency/)
 
 - [Complexity Theory](https://computer-science.wyattau.com/docs/complexity-theory)
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -707,7 +707,7 @@ underlying theory, practical implementation, and key applications.
 
 ## Related in this track
 
-- [Cache Coherency (MESI) and False Sharing](/concurrency/2_memory_model_and_atomics/2_cache_coherency/)
-- [Compare-and-Swap (CAS) Loops](/concurrency/2_memory_model_and_atomics/5_cas_loops/)
-- [Instruction Reordering and Happens-Before](/concurrency/2_memory_model_and_atomics/1_instruction_reordering/)
-- [Memory Orderings](/concurrency/2_memory_model_and_atomics/4_memory_orderings/)
+- [Cache Coherency (MESI) and False Sharing](/concurrency/2_memory_model_and_atomics/cache_coherency/)
+- [Compare-and-Swap (CAS) Loops](/concurrency/2_memory_model_and_atomics/cas_loops/)
+- [Instruction Reordering and Happens-Before](/concurrency/2_memory_model_and_atomics/instruction_reordering/)
+- [Memory Orderings](/concurrency/2_memory_model_and_atomics/memory_orderings/)

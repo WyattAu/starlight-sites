@@ -1026,6 +1026,26 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Fetch the last-good-deploy tag
+        # The deploy-diff URL report compares the route manifest at the last
+        # successfully deployed commit against this one (item 22: URLs added,
+        # removed, changed per deploy, visible on the run).
+        continue-on-error: true
+        run: git fetch --depth=1 origin "+refs/tags/${LAST_GOOD_TAG}:refs/tags/${LAST_GOOD_TAG}" || true
+
+      - name: Deploy-diff URL report
+        continue-on-error: true
+        run: |
+          if git rev-parse -q --verify "refs/tags/${LAST_GOOD_TAG}" >/dev/null; then
+            added=$(git diff "${LAST_GOOD_TAG}" HEAD -- route-manifest.json | grep -cE '^\+\s+"' || true)
+            removed=$(git diff "${LAST_GOOD_TAG}" HEAD -- route-manifest.json | grep -cE '^-\s+"' || true)
+            echo "## Deploy URL diff (${LAST_GOOD_TAG} -> HEAD)" >> "$GITHUB_STEP_SUMMARY"
+            echo "- Routes added: **${added}**" >> "$GITHUB_STEP_SUMMARY"
+            echo "- Routes removed: **${removed}** (each must be a conscious removal or a redirect)" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Deploy URL diff: no ${LAST_GOOD_TAG} tag yet (first deploy)" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
       - name: Smoke the deep URLs of every deployed site
         env:
           ROLLOUT_MATRIX: ${{ needs.resolve-sites.outputs.rollout }}

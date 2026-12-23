@@ -178,7 +178,7 @@ Beyond English, several major language proficiency tests exist for other languag
 
 ### Topic Notes
 
-- [DELE: Spanish](https://programming.wyattau.com/resource_management/1_ownership_and_raii/5_custom_deleters/) -- Diplomas de Espanol como Lengua Extranjera and its levels
+- [DELE: Spanish](https://programming.wyattau.com/resource_management/1_ownership_and_raii/custom_deleters/) -- Diplomas de Espanol como Lengua Extranjera and its levels
 - DELF/DALF: French -- Diplome d'Etudes en Langue Francaise and Diplome Approfondi de Langue Francaise
 - TestDaF: German -- Test Deutsch als Fremdsprache for university admission in Germany
 - JLPT: Japanese -- Japanese Language Proficiency Test, levels N1 to N5
@@ -262,7 +262,7 @@ Speaking is tested face-to-face (IELTS) or via recording (TOEFL, DET). Fluency, 
 
 ### Topic Notes
 
-- [Speaking Test Formats](https://programming.wyattau.com/compilation_model/1_translation/4_binary_formats/) -- the structure of each test's speaking section
+- [Speaking Test Formats](https://programming.wyattau.com/compilation_model/1_translation/binary_formats/) -- the structure of each test's speaking section
 - Fluency and Coherence -- speaking without excessive hesitation and linking ideas
 - Pronunciation -- clarity, intonation, and stress patterns
 - Extending Your Answers -- how to give full, detailed responses

@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Standard_library", "url": "https://programming.wyattau.com/standard_library"}, {"name": "2_algorithms_and_ranges", "url": "https://programming.wyattau.com/standard_library/2_algorithms_and_ranges"}, {"name": "1_iterator_sentinel", "url": "https://programming.wyattau.com/standard_library/2_algorithms_and_ranges/1_iterator_sentinel"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Standard_library", "url": "https://programming.wyattau.com/standard_library"}, {"name": "2_algorithms_and_ranges", "url": "https://programming.wyattau.com/standard_library/2_algorithms_and_ranges"}, {"name": "1_iterator_sentinel", "url": "https://programming.wyattau.com/standard_library/2_algorithms_and_ranges/iterator_sentinel"}]
 }
 </script>
 
@@ -643,7 +643,7 @@ practical implementation, and key applications.
 
 ## Related in this track
 
-- [Parallel Algorithms](/standard_library/2_algorithms_and_ranges/5_parallel_algorithms/)
-- [Projections and Callable Objects](/standard_library/2_algorithms_and_ranges/3_projections/)
-- [Range Adaptors, Views, and Composition](/standard_library/2_algorithms_and_ranges/2_range_adaptors/)
-- [Range Materialization (std::ranges::to)](/standard_library/2_algorithms_and_ranges/4_range_materialization/)
+- [Parallel Algorithms](/standard_library/2_algorithms_and_ranges/parallel_algorithms/)
+- [Projections and Callable Objects](/standard_library/2_algorithms_and_ranges/projections/)
+- [Range Adaptors, Views, and Composition](/standard_library/2_algorithms_and_ranges/range_adaptors/)
+- [Range Materialization (std::ranges::to)](/standard_library/2_algorithms_and_ranges/range_materialization/)

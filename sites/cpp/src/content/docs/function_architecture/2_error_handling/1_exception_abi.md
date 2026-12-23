@@ -734,9 +734,9 @@ Exception ABI defines how exceptions propagate across library boundaries. The It
 
 ## Cross-References
 
-- [Exception Safety](https://programming.wyattau.com/function_architecture/2_error_handling/2_exception_safety/)
-- [Noexcept](https://programming.wyattau.com/function_architecture/2_error_handling/3_noexcept/)
-- [RAII Patterns](https://programming.wyattau.com/resource_management/1_ownership_and_raii/1_raii_patterns/)
+- [Exception Safety](https://programming.wyattau.com/function_architecture/2_error_handling/exception_safety/)
+- [Noexcept](https://programming.wyattau.com/function_architecture/2_error_handling/noexcept/)
+- [RAII Patterns](https://programming.wyattau.com/resource_management/1_ownership_and_raii/raii_patterns/)
 
 ## Related in this track
 

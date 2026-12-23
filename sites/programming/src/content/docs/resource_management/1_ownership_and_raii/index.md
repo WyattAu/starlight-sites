@@ -17,11 +17,11 @@ This section covers programming language concepts, from syntax and type systems 
 
 ## Topics
 
-- [1_raii_patterns](/resource_management/1_ownership_and_raii/1_raii_patterns/)
-- [2_unique_ptr](/resource_management/1_ownership_and_raii/2_unique_ptr/)
-- [3_shared_ptr](/resource_management/1_ownership_and_raii/3_shared_ptr/)
-- [4_weak_ptr](/resource_management/1_ownership_and_raii/4_weak_ptr/)
-- [5_custom_deleters](/resource_management/1_ownership_and_raii/5_custom_deleters/)
+- [1_raii_patterns](/resource_management/1_ownership_and_raii/raii_patterns/)
+- [2_unique_ptr](/resource_management/1_ownership_and_raii/unique_ptr/)
+- [3_shared_ptr](/resource_management/1_ownership_and_raii/shared_ptr/)
+- [4_weak_ptr](/resource_management/1_ownership_and_raii/weak_ptr/)
+- [5_custom_deleters](/resource_management/1_ownership_and_raii/custom_deleters/)
 - [Flashcards Memory Management](/resource_management/1_ownership_and_raii/flashcards-memory-management/)
 - [Practice Memory Management](/resource_management/1_ownership_and_raii/practice-memory-management/)
 

@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Templates_and_metaprogramming", "url": "https://programming.wyattau.com/templates_and_metaprogramming"}, {"name": "2_concepts_and_constraints", "url": "https://programming.wyattau.com/templates_and_metaprogramming/2_concepts_and_constraints"}, {"name": "1_defining_concepts", "url": "https://programming.wyattau.com/templates_and_metaprogramming/2_concepts_and_constraints/1_defining_concepts"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Templates_and_metaprogramming", "url": "https://programming.wyattau.com/templates_and_metaprogramming"}, {"name": "2_concepts_and_constraints", "url": "https://programming.wyattau.com/templates_and_metaprogramming/2_concepts_and_constraints"}, {"name": "1_defining_concepts", "url": "https://programming.wyattau.com/templates_and_metaprogramming/2_concepts_and_constraints/defining_concepts"}]
 }
 </script>
 
@@ -925,9 +925,9 @@ Constrained template parameter.
 
 ## See Also
 
-- [Constraint Subsumption and Overload Resolution](/templates_and_metaprogramming/2_concepts_and_constraints/2_constraint_subsumption/)
-- [Standard Library Concepts](/templates_and_metaprogramming/2_concepts_and_constraints/3_standard_concepts/)
-- [SFINAE vs Concepts](/templates_and_metaprogramming/2_concepts_and_constraints/4_sfinae_vs_concepts/)
+- [Constraint Subsumption and Overload Resolution](/templates_and_metaprogramming/2_concepts_and_constraints/constraint_subsumption/)
+- [Standard Library Concepts](/templates_and_metaprogramming/2_concepts_and_constraints/standard_concepts/)
+- [SFINAE vs Concepts](/templates_and_metaprogramming/2_concepts_and_constraints/sfinae_vs_concepts/)
 
 - [Complexity Theory](https://computer-science.wyattau.com/docs/complexity-theory)
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -954,6 +954,6 @@ linked above.
 
 ## Related in this track
 
-- [Constraint Subsumption and Overload Resolution](/templates_and_metaprogramming/2_concepts_and_constraints/2_constraint_subsumption/)
-- [SFINAE vs Concepts](/templates_and_metaprogramming/2_concepts_and_constraints/4_sfinae_vs_concepts/)
-- [Standard Library Concepts](/templates_and_metaprogramming/2_concepts_and_constraints/3_standard_concepts/)
+- [Constraint Subsumption and Overload Resolution](/templates_and_metaprogramming/2_concepts_and_constraints/constraint_subsumption/)
+- [SFINAE vs Concepts](/templates_and_metaprogramming/2_concepts_and_constraints/sfinae_vs_concepts/)
+- [Standard Library Concepts](/templates_and_metaprogramming/2_concepts_and_constraints/standard_concepts/)

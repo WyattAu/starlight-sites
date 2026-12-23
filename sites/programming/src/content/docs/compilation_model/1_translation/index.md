@@ -17,11 +17,11 @@ This section covers programming language concepts, from syntax and type systems 
 
 ## Topics
 
-- [1_preprocessing_ast_object](/compilation_model/1_translation/1_preprocessing_ast_object/)
-- [2_symbol_visibility](/compilation_model/1_translation/2_symbol_visibility/)
-- [3_linker](/compilation_model/1_translation/3_linker/)
-- [4_binary_formats](/compilation_model/1_translation/4_binary_formats/)
-- [5_name_mangling](/compilation_model/1_translation/5_name_mangling/)
+- [1_preprocessing_ast_object](/compilation_model/1_translation/preprocessing_ast_object/)
+- [2_symbol_visibility](/compilation_model/1_translation/symbol_visibility/)
+- [3_linker](/compilation_model/1_translation/linker/)
+- [4_binary_formats](/compilation_model/1_translation/binary_formats/)
+- [5_name_mangling](/compilation_model/1_translation/name_mangling/)
 
 ## Learning Objectives
 

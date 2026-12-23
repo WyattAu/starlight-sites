@@ -94,7 +94,7 @@ Ruby is a pure object-oriented language. Every value is an object, and every ope
 
 - [Classes and Objects](https://kotlin.wyattau.com/basics/classes-and-objects/), instance variables, methods, constructors, and accessors
 - [Object-Oriented Programming](/04-oop/1_oop/), classes, objects, attribute access, and inheritance
-- [Inheritance](https://programming.wyattau.com/object_oriented/2_runtime_polymorphism/2_inheritance_slicing/), superclass, method lookup, and the super keyword
+- [Inheritance](https://programming.wyattau.com/object_oriented/2_runtime_polymorphism/inheritance_slicing/), superclass, method lookup, and the super keyword
 - Modules and Mixins, including modules, namespacing, and duck typing
 - Access Control, public, private, and protected methods
 - Design Patterns, observer, strategy, and decorator patterns in Ruby

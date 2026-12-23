@@ -9,7 +9,7 @@ description: "Cache lines, locality, false sharing, and the AoS-vs-SoA decision 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "The Memory Hierarchy", "url": "https://programming.wyattau.com/performance_engineering/01-the-memory-hierarchy/"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "The Memory Hierarchy", "url": "https://programming.wyattau.com/performance_engineering/the-memory-hierarchy/"}]
 }
 </script>
 
@@ -221,6 +221,6 @@ bound no matter how tight the arithmetic is.
 
 ## Cross-References
 
-- [Measuring Before Tuning](/performance_engineering/02-measuring-before-tuning/) -- the counters that
+- [Measuring Before Tuning](/performance_engineering/measuring-before-tuning/) -- the counters that
   prove a memory-bound hypothesis before you reorganise anything.
-- [Batching](/performance_engineering/07-batching/) -- the same amortisation principle applied to I/O.
+- [Batching](/performance_engineering/batching/) -- the same amortisation principle applied to I/O.

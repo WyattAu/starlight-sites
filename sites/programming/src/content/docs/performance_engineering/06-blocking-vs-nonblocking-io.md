@@ -9,7 +9,7 @@ description: "What a blocking read really costs, why threads stopped scaling, re
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Blocking vs Non-blocking I/O", "url": "https://programming.wyattau.com/performance_engineering/06-blocking-vs-nonblocking-io/"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Blocking vs Non-blocking I/O", "url": "https://programming.wyattau.com/performance_engineering/blocking-vs-nonblocking-io/"}]
 }
 </script>
 
@@ -266,7 +266,7 @@ connections turn from noise into architecture.
 
 ## Cross-References
 
-- [Measuring Before Tuning](/performance_engineering/02-measuring-before-tuning/) -- measure the
+- [Measuring Before Tuning](/performance_engineering/measuring-before-tuning/) -- measure the
   concurrency and the syscall profile before choosing a model.
-- [Batching](/performance_engineering/07-batching/) -- why rings make batching the natural pattern.
+- [Batching](/performance_engineering/batching/) -- why rings make batching the natural pattern.
 - [Concurrency](/concurrency/) -- the scheduling and state-machine machinery under async/await.

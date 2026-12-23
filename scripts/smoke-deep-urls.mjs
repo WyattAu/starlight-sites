@@ -36,7 +36,11 @@
 // Exit codes: 0 clean (warnings allowed), 1 at least one hard 404.
 
 import fs from 'node:fs'
+import { createRequire } from 'node:module'
 import path from 'node:path'
+
+const require = createRequire(import.meta.url)
+const routesLib = require('./lib/routes.cjs')
 
 function parseArgs(argv) {
   const args = { maxPerSite: 5, budgetSec: 150, concurrency: 6 }
@@ -55,28 +59,25 @@ function parseArgs(argv) {
   return args
 }
 
-/** Routes a site publishes, from its content tree (lint-cross-site-links rule). */
-function routesOf(siteDir) {
-  const routes = new Set()
+/** Routes a site publishes, from its content tree (the shared lib rule). */
+function routesOf(siteDir, site) {
   const docs = path.join(siteDir, 'src', 'content', 'docs')
+  const files = []
   const walk = dir => {
     for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
       if (e.name === 'zh') continue // translations share the English route map
       const p = path.join(dir, e.name)
       if (e.isDirectory()) walk(p)
-      else if (/\.mdx?$/.test(e.name)) routes.add(p)
+      else if (/\.mdx?$/.test(e.name)) files.push(p)
     }
   }
   if (fs.existsSync(docs)) walk(docs)
   const urlPaths = []
-  for (const file of routes) {
-    const parts = path
-      .relative(docs, file)
-      .replace(/\.mdx?$/, '')
-      .split(path.sep)
-    if (parts[parts.length - 1] === 'index') parts.pop()
-    if (!parts.length) continue // the docs-root index IS the root route
-    urlPaths.push({ file, urlPath: '/' + parts.join('/') + '/' })
+  for (const file of files) {
+    const rel = path.relative(docs, file).split(path.sep).join('/')
+    const urlPath = routesLib.docsUrlPath(site, rel)
+    if (urlPath === '/') continue // the docs-root index IS the root route
+    urlPaths.push({ file, urlPath })
   }
   return urlPaths.sort((a, b) => a.urlPath.localeCompare(b.urlPath))
 }
@@ -86,8 +87,8 @@ function routesOf(siteDir) {
  * The fleet numbers chapters (01_, 02_, ...), so the highest-numbered doc is
  * the newest -- deterministic and checkable, no git calls needed.
  */
-function sampleRoutes(siteDir, maxPerSite) {
-  const docs = routesOf(siteDir)
+function sampleRoutes(siteDir, maxPerSite, site) {
+  const docs = routesOf(siteDir, site)
   const pages = docs.filter(d => d.urlPath !== '/') // the root index is covered by the root probe
   const want = new Map([['/', 'root']])
   if (pages.length) {
@@ -162,7 +163,7 @@ async function main() {
   for (const t of targets) {
     const siteDir = path.join('sites', t.site)
     if (!fs.existsSync(siteDir)) throw new Error(`no such site: ${t.site}`)
-    const sample = sampleRoutes(siteDir, args.maxPerSite)
+    const sample = sampleRoutes(siteDir, args.maxPerSite, t.site)
     for (const s of sample) {
       const url = t.url + s.urlPath
       checked++
@@ -195,6 +196,6 @@ async function main() {
 }
 
 main().catch(e => {
-  console.error('smoke: ' + (e && e.message))
+  console.error(`smoke: ${e?.message}`)
   process.exit(2)
 })

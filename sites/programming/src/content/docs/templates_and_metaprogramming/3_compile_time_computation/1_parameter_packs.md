@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Templates_and_metaprogramming", "url": "https://programming.wyattau.com/templates_and_metaprogramming"}, {"name": "3_compile_time_computation", "url": "https://programming.wyattau.com/templates_and_metaprogramming/3_compile_time_computation"}, {"name": "1_parameter_packs", "url": "https://programming.wyattau.com/templates_and_metaprogramming/3_compile_time_computation/1_parameter_packs"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Templates_and_metaprogramming", "url": "https://programming.wyattau.com/templates_and_metaprogramming"}, {"name": "3_compile_time_computation", "url": "https://programming.wyattau.com/templates_and_metaprogramming/3_compile_time_computation"}, {"name": "1_parameter_packs", "url": "https://programming.wyattau.com/templates_and_metaprogramming/3_compile_time_computation/parameter_packs"}]
 }
 </script>
 
@@ -418,7 +418,7 @@ int main() {
 ## Fold Expressions: The Modern Alternative
 
 C++17 fold expressions replace most recursive template patterns with a single line of code. For
-Details, see [Fold Expressions and Pack Expansion](/templates_and_metaprogramming/3_compile_time_computation/2_fold_expressions/).
+Details, see [Fold Expressions and Pack Expansion](/templates_and_metaprogramming/3_compile_time_computation/fold_expressions/).
 
 ```cpp
 #include <iostream>
@@ -586,11 +586,11 @@ int main() {
 
 ## See Also
 
-- [Fold Expressions and Pack Expansion](/templates_and_metaprogramming/3_compile_time_computation/2_fold_expressions/)
-- [Compile-Time Branching (if constexpr)](/templates_and_metaprogramming/3_compile_time_computation/3_if_constexpr/)
-- [Type Traits and Static Reflection Patterns](/templates_and_metaprogramming/3_compile_time_computation/4_type_traits/)
-- [Argument Deduction (Class and Function)](/templates_and_metaprogramming/1_generic_programming/2_argument_deduction/)
-- [Template Instantiation, Monomorphization, and Code Bloat](/templates_and_metaprogramming/1_generic_programming/1_instantiation/)
+- [Fold Expressions and Pack Expansion](/templates_and_metaprogramming/3_compile_time_computation/fold_expressions/)
+- [Compile-Time Branching (if constexpr)](/templates_and_metaprogramming/3_compile_time_computation/if_constexpr/)
+- [Type Traits and Static Reflection Patterns](/templates_and_metaprogramming/3_compile_time_computation/type_traits/)
+- [Argument Deduction (Class and Function)](/templates_and_metaprogramming/1_generic_programming/argument_deduction/)
+- [Template Instantiation, Monomorphization, and Code Bloat](/templates_and_metaprogramming/1_generic_programming/instantiation/)
 
 - [Complexity Theory](https://computer-science.wyattau.com/docs/complexity-theory)
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -612,6 +612,6 @@ theory, practical implementation, and key applications.
 
 ## Related in this track
 
-- [Compile-Time Branching and Constexpr Functions](/templates_and_metaprogramming/3_compile_time_computation/3_if_constexpr/)
-- [Fold Expressions and Pack Expansion](/templates_and_metaprogramming/3_compile_time_computation/2_fold_expressions/)
-- [Type Traits and Static Reflection Patterns](/templates_and_metaprogramming/3_compile_time_computation/4_type_traits/)
+- [Compile-Time Branching and Constexpr Functions](/templates_and_metaprogramming/3_compile_time_computation/if_constexpr/)
+- [Fold Expressions and Pack Expansion](/templates_and_metaprogramming/3_compile_time_computation/fold_expressions/)
+- [Type Traits and Static Reflection Patterns](/templates_and_metaprogramming/3_compile_time_computation/type_traits/)

@@ -24,8 +24,10 @@
 
 const fs = require('node:fs')
 const path = require('node:path')
+const routesLib = require('./lib/routes.cjs')
 
 const ROOT = path.join(__dirname, '..')
+const REPO_ROOT = ROOT
 const SITES_DIR = path.join(ROOT, 'sites')
 const ADVISORY = process.argv.includes('--advisory')
 
@@ -61,32 +63,8 @@ function nonStandardRouting(siteDir) {
 }
 
 /** Enumerate the routes a site publishes, from its content and pages. */
-function routesOf(siteDir) {
-  const routes = new Set(['/'])
-  const docs = path.join(siteDir, 'src', 'content', 'docs')
-  for (const file of walk(docs)) {
-    if (!/\.mdx?$/.test(file)) continue
-    // `index` maps to its directory, not to `/dir/index/`. Getting this wrong
-    // hides every section landing page, which is most of a subject's
-    // top-level navigation -- and produces false failures on working links.
-    const parts = path
-      .relative(docs, file)
-      .replace(/\.mdx?$/, '')
-      .split(path.sep)
-    if (parts[parts.length - 1] === 'index') parts.pop()
-    if (!parts.length) continue
-    routes.add(`/${parts.join('/')}/`)
-  }
-  for (const file of walk(path.join(siteDir, 'src', 'pages'))) {
-    if (!file.endsWith('.astro')) continue
-    const parts = path
-      .relative(path.join(siteDir, 'src', 'pages'), file)
-      .replace(/\.astro$/, '')
-      .split(path.sep)
-    if (parts[parts.length - 1] === 'index') parts.pop()
-    routes.add(`/${parts.join('/')}${parts.length ? '/' : ''}`)
-  }
-  return routes
+function routesOf(site) {
+  return routesLib.routesOf(REPO_ROOT, site)
 }
 
 /**
@@ -113,7 +91,7 @@ for (const site of fs.readdirSync(SITES_DIR, { withFileTypes: true })) {
     unvalidated.add(host)
     continue
   }
-  byHost.set(host, new Set([...routesOf(siteDir)].map(normalise)))
+  byHost.set(host, new Set([...routesOf(site.name)].map(normalise)))
 }
 
 const dead = []

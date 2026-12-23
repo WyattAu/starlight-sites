@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Templates_and_metaprogramming", "url": "https://programming.wyattau.com/templates_and_metaprogramming"}, {"name": "1_generic_programming", "url": "https://programming.wyattau.com/templates_and_metaprogramming/1_generic_programming"}, {"name": "2_argument_deduction", "url": "https://programming.wyattau.com/templates_and_metaprogramming/1_generic_programming/2_argument_deduction"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Templates_and_metaprogramming", "url": "https://programming.wyattau.com/templates_and_metaprogramming"}, {"name": "1_generic_programming", "url": "https://programming.wyattau.com/templates_and_metaprogramming/1_generic_programming"}, {"name": "2_argument_deduction", "url": "https://programming.wyattau.com/templates_and_metaprogramming/1_generic_programming/argument_deduction"}]
 }
 </script>
 
@@ -871,10 +871,10 @@ int main() {
 
 ## See Also
 
-- [Template Instantiation, Monomorphization, and Code Bloat](/templates_and_metaprogramming/1_generic_programming/1_instantiation/)
-- [Explicit and Partial Specialization](/templates_and_metaprogramming/1_generic_programming/3_specialization/)
-- [Parameter Packs and Variadic Templates](/templates_and_metaprogramming/3_compile_time_computation/1_parameter_packs/)
-- [Dependent Names and Two-Phase Lookup](/templates_and_metaprogramming/1_generic_programming/4_dependent_names/)
+- [Template Instantiation, Monomorphization, and Code Bloat](/templates_and_metaprogramming/1_generic_programming/instantiation/)
+- [Explicit and Partial Specialization](/templates_and_metaprogramming/1_generic_programming/specialization/)
+- [Parameter Packs and Variadic Templates](/templates_and_metaprogramming/3_compile_time_computation/parameter_packs/)
+- [Dependent Names and Two-Phase Lookup](/templates_and_metaprogramming/1_generic_programming/dependent_names/)
 
 - [Complexity Theory](https://computer-science.wyattau.com/docs/complexity-theory)
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -897,7 +897,7 @@ function), including key theorems, methods, and problem-solving approaches.
 
 ## Related in this track
 
-- [Dependent Names and Two-Phase Lookup](/templates_and_metaprogramming/1_generic_programming/4_dependent_names/)
-- [Explicit Instantiation and Extern Templates](/templates_and_metaprogramming/1_generic_programming/5_explicit_instantiation/)
-- [Explicit and Partial Specialization](/templates_and_metaprogramming/1_generic_programming/3_specialization/)
-- [Template Instantiation, Monomorphization, and Code Bloat](/templates_and_metaprogramming/1_generic_programming/1_instantiation/)
+- [Dependent Names and Two-Phase Lookup](/templates_and_metaprogramming/1_generic_programming/dependent_names/)
+- [Explicit Instantiation and Extern Templates](/templates_and_metaprogramming/1_generic_programming/explicit_instantiation/)
+- [Explicit and Partial Specialization](/templates_and_metaprogramming/1_generic_programming/specialization/)
+- [Template Instantiation, Monomorphization, and Code Bloat](/templates_and_metaprogramming/1_generic_programming/instantiation/)

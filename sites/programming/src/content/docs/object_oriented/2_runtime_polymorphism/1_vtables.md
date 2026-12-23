@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Object_oriented", "url": "https://programming.wyattau.com/object_oriented"}, {"name": "2_runtime_polymorphism", "url": "https://programming.wyattau.com/object_oriented/2_runtime_polymorphism"}, {"name": "1_vtables", "url": "https://programming.wyattau.com/object_oriented/2_runtime_polymorphism/1_vtables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Object_oriented", "url": "https://programming.wyattau.com/object_oriented"}, {"name": "2_runtime_polymorphism", "url": "https://programming.wyattau.com/object_oriented/2_runtime_polymorphism"}, {"name": "1_vtables", "url": "https://programming.wyattau.com/object_oriented/2_runtime_polymorphism/vtables"}]
 }
 </script>
 
@@ -334,7 +334,7 @@ int main() {
 
 :::caution
 Branch prediction accuracy, and whether the compiler can **devirtualize** the call (see
-[Devirtualization](/object_oriented/2_runtime_polymorphism/3_devirtualization/)). With `-O2` or `-O3`Modern compilers may eliminate The
+[Devirtualization](/object_oriented/2_runtime_polymorphism/devirtualization/)). With `-O2` or `-O3`Modern compilers may eliminate The
 virtual dispatch entirely if the dynamic type is provable.
 :::
 
@@ -748,9 +748,9 @@ has no data members. This is the fundamental cost of runtime polymorphism.
 
 ## See Also
 
-- [Inheritance, Object Slicing, and Virtual Destructors](/object_oriented/2_runtime_polymorphism/2_inheritance_slicing/)
-- [Devirtualization and Final Specifiers](/object_oriented/2_runtime_polymorphism/3_devirtualization/)
-- [Deducing This and CRTP](/object_oriented/2_runtime_polymorphism/5_deducing_this_crtp/)
+- [Inheritance, Object Slicing, and Virtual Destructors](/object_oriented/2_runtime_polymorphism/inheritance_slicing/)
+- [Devirtualization and Final Specifiers](/object_oriented/2_runtime_polymorphism/devirtualization/)
+- [Deducing This and CRTP](/object_oriented/2_runtime_polymorphism/deducing_this_crtp/)
 
 - [Complexity Theory](https://computer-science.wyattau.com/docs/complexity-theory)
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -773,7 +773,7 @@ including key theorems, methods, and problem-solving approaches.
 
 ## Related in this track
 
-- [Deducing This and CRTP](/object_oriented/2_runtime_polymorphism/5_deducing_this_crtp/)
-- [Devirtualization and Final Specifiers](/object_oriented/2_runtime_polymorphism/3_devirtualization/)
-- [Inheritance, Object Slicing, and Virtual Destructors](/object_oriented/2_runtime_polymorphism/2_inheritance_slicing/)
-- [RTTI, dynamic_cast, and typeid](/object_oriented/2_runtime_polymorphism/4_rtti_dynamic_cast/)
+- [Deducing This and CRTP](/object_oriented/2_runtime_polymorphism/deducing_this_crtp/)
+- [Devirtualization and Final Specifiers](/object_oriented/2_runtime_polymorphism/devirtualization/)
+- [Inheritance, Object Slicing, and Virtual Destructors](/object_oriented/2_runtime_polymorphism/inheritance_slicing/)
+- [RTTI, dynamic_cast, and typeid](/object_oriented/2_runtime_polymorphism/rtti_dynamic_cast/)

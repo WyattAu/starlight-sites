@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Resource_management", "url": "https://programming.wyattau.com/resource_management"}, {"name": "2_value_categories_and_move", "url": "https://programming.wyattau.com/resource_management/2_value_categories_and_move"}, {"name": "3_temporary_materialization", "url": "https://programming.wyattau.com/resource_management/2_value_categories_and_move/3_temporary_materialization"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Resource_management", "url": "https://programming.wyattau.com/resource_management"}, {"name": "2_value_categories_and_move", "url": "https://programming.wyattau.com/resource_management/2_value_categories_and_move"}, {"name": "3_temporary_materialization", "url": "https://programming.wyattau.com/resource_management/2_value_categories_and_move/temporary_materialization"}]
 }
 </script>
 
@@ -387,9 +387,9 @@ A fallback).
 
 ## See Also
 
-- [Value Taxonomy](/resource_management/2_value_categories_and_move/1_value_taxonomy/)
-- [Reference Collapsing and Forwarding References](/resource_management/2_value_categories_and_move/2_reference_collapsing/)
-- [Return Value Optimization (RVO) and NRVO](/resource_management/2_value_categories_and_move/5_return_value_optimization/)
+- [Value Taxonomy](/resource_management/2_value_categories_and_move/value_taxonomy/)
+- [Reference Collapsing and Forwarding References](/resource_management/2_value_categories_and_move/reference_collapsing/)
+- [Return Value Optimization (RVO) and NRVO](/resource_management/2_value_categories_and_move/return_value_optimization/)
 
 - [Complexity Theory](https://computer-science.wyattau.com/docs/complexity-theory)
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -813,7 +813,7 @@ practical implementation, and key applications.
 
 ## Related in this track
 
-- [Move Constructors, Assignment, Swap Idiom](/resource_management/2_value_categories_and_move/4_move_constructors_rvo/)
-- [Reference Collapsing and Forwarding References](/resource_management/2_value_categories_and_move/2_reference_collapsing/)
-- [Return Value Optimization (RVO) and NRVO](/resource_management/2_value_categories_and_move/5_return_value_optimization/)
-- [Value Taxonomy](/resource_management/2_value_categories_and_move/1_value_taxonomy/)
+- [Move Constructors, Assignment, Swap Idiom](/resource_management/2_value_categories_and_move/move_constructors_rvo/)
+- [Reference Collapsing and Forwarding References](/resource_management/2_value_categories_and_move/reference_collapsing/)
+- [Return Value Optimization (RVO) and NRVO](/resource_management/2_value_categories_and_move/return_value_optimization/)
+- [Value Taxonomy](/resource_management/2_value_categories_and_move/value_taxonomy/)

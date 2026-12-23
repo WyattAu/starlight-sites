@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Templates_and_metaprogramming", "url": "https://programming.wyattau.com/templates_and_metaprogramming"}, {"name": "1_generic_programming", "url": "https://programming.wyattau.com/templates_and_metaprogramming/1_generic_programming"}, {"name": "5_explicit_instantiation", "url": "https://programming.wyattau.com/templates_and_metaprogramming/1_generic_programming/5_explicit_instantiation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Templates_and_metaprogramming", "url": "https://programming.wyattau.com/templates_and_metaprogramming"}, {"name": "1_generic_programming", "url": "https://programming.wyattau.com/templates_and_metaprogramming/1_generic_programming"}, {"name": "5_explicit_instantiation", "url": "https://programming.wyattau.com/templates_and_metaprogramming/1_generic_programming/explicit_instantiation"}]
 }
 </script>
 
@@ -800,10 +800,10 @@ export template class DataBuffer<double>;
 
 ## See Also
 
-- [Template Instantiation, Monomorphization, and Code Bloat](/templates_and_metaprogramming/1_generic_programming/1_instantiation/)
-- [Dependent Names and Two-Phase Lookup](/templates_and_metaprogramming/1_generic_programming/4_dependent_names/)
-- [Template Argument Deduction and CTAD](/templates_and_metaprogramming/1_generic_programming/2_argument_deduction/)
-- [SFINAE and Partial Specialization](/templates_and_metaprogramming/1_generic_programming/3_specialization/)
+- [Template Instantiation, Monomorphization, and Code Bloat](/templates_and_metaprogramming/1_generic_programming/instantiation/)
+- [Dependent Names and Two-Phase Lookup](/templates_and_metaprogramming/1_generic_programming/dependent_names/)
+- [Template Argument Deduction and CTAD](/templates_and_metaprogramming/1_generic_programming/argument_deduction/)
+- [SFINAE and Partial Specialization](/templates_and_metaprogramming/1_generic_programming/specialization/)
 
 - [Complexity Theory](https://computer-science.wyattau.com/docs/complexity-theory)
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -826,7 +826,7 @@ underlying theory, practical implementation, and key applications.
 
 ## Related in this track
 
-- [Argument Deduction (Class and Function)](/templates_and_metaprogramming/1_generic_programming/2_argument_deduction/)
-- [Dependent Names and Two-Phase Lookup](/templates_and_metaprogramming/1_generic_programming/4_dependent_names/)
-- [Explicit and Partial Specialization](/templates_and_metaprogramming/1_generic_programming/3_specialization/)
-- [Template Instantiation, Monomorphization, and Code Bloat](/templates_and_metaprogramming/1_generic_programming/1_instantiation/)
+- [Argument Deduction (Class and Function)](/templates_and_metaprogramming/1_generic_programming/argument_deduction/)
+- [Dependent Names and Two-Phase Lookup](/templates_and_metaprogramming/1_generic_programming/dependent_names/)
+- [Explicit and Partial Specialization](/templates_and_metaprogramming/1_generic_programming/specialization/)
+- [Template Instantiation, Monomorphization, and Code Bloat](/templates_and_metaprogramming/1_generic_programming/instantiation/)

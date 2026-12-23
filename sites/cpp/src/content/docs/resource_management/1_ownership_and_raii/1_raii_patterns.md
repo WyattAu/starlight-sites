@@ -569,9 +569,9 @@ RAII (Resource Acquisition Is Initialization) is C++'s most important idiom: tie
 
 ## Cross-References
 
-- [Unique Ptr](https://programming.wyattau.com/resource_management/1_ownership_and_raii/2_unique_ptr/)
-- [Shared Ptr](https://programming.wyattau.com/resource_management/1_ownership_and_raii/3_shared_ptr/)
-- [Move Constructors and RVO](https://programming.wyattau.com/resource_management/2_value_categories_and_move/4_move_constructors_rvo/)
+- [Unique Ptr](https://programming.wyattau.com/resource_management/1_ownership_and_raii/unique_ptr/)
+- [Shared Ptr](https://programming.wyattau.com/resource_management/1_ownership_and_raii/shared_ptr/)
+- [Move Constructors and RVO](https://programming.wyattau.com/resource_management/2_value_categories_and_move/move_constructors_rvo/)
 
 ## Related in this track
 

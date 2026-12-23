@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Resource_management", "url": "https://programming.wyattau.com/resource_management"}, {"name": "1_ownership_and_raii", "url": "https://programming.wyattau.com/resource_management/1_ownership_and_raii"}, {"name": "4_weak_ptr", "url": "https://programming.wyattau.com/resource_management/1_ownership_and_raii/4_weak_ptr"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Resource_management", "url": "https://programming.wyattau.com/resource_management"}, {"name": "1_ownership_and_raii", "url": "https://programming.wyattau.com/resource_management/1_ownership_and_raii"}, {"name": "4_weak_ptr", "url": "https://programming.wyattau.com/resource_management/1_ownership_and_raii/weak_ptr"}]
 }
 </script>
 
@@ -932,10 +932,10 @@ A weak_ptr is a non-owning observer, like a security camera that watches a share
 
 ## See Also
 
-- [Shared Ownership (std::shared_ptr) and Control Block](/resource_management/1_ownership_and_raii/3_shared_ptr/)
-- [Common Pitfalls](/resource_management/1_ownership_and_raii/5_custom_deleters/)
-- [Unique Ownership (std::unique_ptr) and EBO](/resource_management/1_ownership_and_raii/2_unique_ptr/)
-- [RAII Patterns](/resource_management/1_ownership_and_raii/1_raii_patterns/)
+- [Shared Ownership (std::shared_ptr) and Control Block](/resource_management/1_ownership_and_raii/shared_ptr/)
+- [Common Pitfalls](/resource_management/1_ownership_and_raii/custom_deleters/)
+- [Unique Ownership (std::unique_ptr) and EBO](/resource_management/1_ownership_and_raii/unique_ptr/)
+- [RAII Patterns](/resource_management/1_ownership_and_raii/raii_patterns/)
 
 - [Algorithm Analysis](https://computer-science.wyattau.com/docs/algorithm-analysis)
 - [Operating Systems](https://computer-science.wyattau.com/operating-systems/)
@@ -957,7 +957,7 @@ reference breaking, including key principles and practical applications.
 
 ## Related in this track
 
-- [Common Pitfalls](/resource_management/1_ownership_and_raii/5_custom_deleters/)
-- [RAII Patterns](/resource_management/1_ownership_and_raii/1_raii_patterns/)
-- [Shared Ownership (std::shared_ptr) and Control Block](/resource_management/1_ownership_and_raii/3_shared_ptr/)
-- [Unique Ownership (std::unique_ptr) and EBO](/resource_management/1_ownership_and_raii/2_unique_ptr/)
+- [Common Pitfalls](/resource_management/1_ownership_and_raii/custom_deleters/)
+- [RAII Patterns](/resource_management/1_ownership_and_raii/raii_patterns/)
+- [Shared Ownership (std::shared_ptr) and Control Block](/resource_management/1_ownership_and_raii/shared_ptr/)
+- [Unique Ownership (std::unique_ptr) and EBO](/resource_management/1_ownership_and_raii/unique_ptr/)

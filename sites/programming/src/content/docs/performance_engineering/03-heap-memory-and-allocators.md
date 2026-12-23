@@ -9,7 +9,7 @@ description: "What malloc and free actually do -- bins, arenas, fragmentation --
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Heap Memory and Allocators", "url": "https://programming.wyattau.com/performance_engineering/03-heap-memory-and-allocators/"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Heap Memory and Allocators", "url": "https://programming.wyattau.com/performance_engineering/heap-memory-and-allocators/"}]
 }
 </script>
 
@@ -247,9 +247,9 @@ The trap is treating allocation as free because its syntax is free: the instinct
 
 ## Cross-References
 
-- [The Memory Hierarchy](/performance_engineering/01-the-memory-hierarchy/) -- pointer chasing and
+- [The Memory Hierarchy](/performance_engineering/the-memory-hierarchy/) -- pointer chasing and
   locality, the reasons scattered allocations cost misses and not just nanoseconds.
-- [Measuring Before Tuning](/performance_engineering/02-measuring-before-tuning/) -- the allocation
+- [Measuring Before Tuning](/performance_engineering/measuring-before-tuning/) -- the allocation
   counters and profilers that decide whether any of this chapter applies to you.
-- [Smart Pointers and Ownership](/performance_engineering/04-smart-pointers-and-ownership/) -- who
+- [Smart Pointers and Ownership](/performance_engineering/smart-pointers-and-ownership/) -- who
   frees the allocation, the other half of the contract this chapter assumes.

@@ -597,9 +597,9 @@ C++ threads are OS-level execution contexts. `std::thread` spawns a new thread, 
 
 ## Cross-References
 
-- [Mutexes and Deadlocks](https://programming.wyattau.com/concurrency/1_threading_and_synchronization/3_mutexes_deadlocks/)
-- [Condition Variables](https://programming.wyattau.com/concurrency/1_threading_and_synchronization/4_condition_variables/)
-- [Atomic Operations](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/3_atomic_operations/)
+- [Mutexes and Deadlocks](https://programming.wyattau.com/concurrency/1_threading_and_synchronization/mutexes_deadlocks/)
+- [Condition Variables](https://programming.wyattau.com/concurrency/1_threading_and_synchronization/condition_variables/)
+- [Atomic Operations](https://programming.wyattau.com/concurrency/2_memory_model_and_atomics/atomic_operations/)
 
 ## Related in this track
 

@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "4_conan", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/4_conan"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "4_conan", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/conan"}]
 }
 </script>
 
@@ -293,7 +293,7 @@ conan user -p <password> -r internal-artifacts <username>
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "4_conan", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/4_conan"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "4_conan", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/conan"}]
 }
 </script>
 
@@ -412,7 +412,7 @@ def package_info(self):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "4_conan", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/4_conan"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "4_conan", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/conan"}]
 }
 </script>
 
@@ -473,7 +473,7 @@ This is the recommended workflow for Conan 2.x. The `conan install` command gene
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "4_conan", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/4_conan"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "4_conan", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/conan"}]
 }
 </script>
 
@@ -533,7 +533,7 @@ reproducible builds across machines and time.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "4_conan", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/4_conan"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "4_conan", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/conan"}]
 }
 </script>
 
@@ -587,7 +587,7 @@ class MyLibConan(ConanFile):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "4_conan", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/4_conan"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "4_conan", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/conan"}]
 }
 </script>
 
@@ -637,7 +637,7 @@ conan cache path fmt/10.1.1:<package_id_hash>
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "4_conan", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/4_conan"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "4_conan", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/conan"}]
 }
 </script>
 
@@ -680,7 +680,7 @@ Following table highlights the key differences.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "4_conan", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/4_conan"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "4_conan", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/conan"}]
 }
 </script>
 
@@ -711,7 +711,7 @@ Build from source on your exact toolchain) but at the cost of build time.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "4_conan", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/4_conan"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "4_conan", "url": "https://programming.wyattau.com/enviroment_and_toolchain/3_dependency_management/conan"}]
 }
 </script>
 
@@ -880,10 +880,10 @@ conan install . -r company --build=missing
 
 ## See Also
 
-- [Dependency Resolution](/enviroment_and_toolchain/3_dependency_management/1_dependency_architectures_models/) -- Package manager taxonomy
-- [vcpkg](/enviroment_and_toolchain/3_dependency_management/3_vcpkg/) -- Source-first alternative
-- [CPM.cmake](/enviroment_and_toolchain/3_dependency_management/2_cpm/) -- Lightweight source-based alternative
-- [Binary Caching](/enviroment_and_toolchain/3_dependency_management/6_binary_caching/) -- Conan's binary caching architecture
+- [Dependency Resolution](/enviroment_and_toolchain/3_dependency_management/dependency_architectures_models/) -- Package manager taxonomy
+- [vcpkg](/enviroment_and_toolchain/3_dependency_management/vcpkg/) -- Source-first alternative
+- [CPM.cmake](/enviroment_and_toolchain/3_dependency_management/cpm/) -- Lightweight source-based alternative
+- [Binary Caching](/enviroment_and_toolchain/3_dependency_management/binary_caching/) -- Conan's binary caching architecture
 
 ## Summary
 
@@ -916,7 +916,7 @@ Conan is a decentralized C++ package manager with a large community-maintained r
 
 ## Related in this track
 
-- [Binary Caching](/enviroment_and_toolchain/3_dependency_management/6_binary_caching/)
-- [CPM.cmake](/enviroment_and_toolchain/3_dependency_management/2_cpm/)
-- [Dependency Resolution](/enviroment_and_toolchain/3_dependency_management/1_dependency_architectures_models/)
-- [Property Propagation](/enviroment_and_toolchain/3_dependency_management/5_property_propagation/)
+- [Binary Caching](/enviroment_and_toolchain/3_dependency_management/binary_caching/)
+- [CPM.cmake](/enviroment_and_toolchain/3_dependency_management/cpm/)
+- [Dependency Resolution](/enviroment_and_toolchain/3_dependency_management/dependency_architectures_models/)
+- [Property Propagation](/enviroment_and_toolchain/3_dependency_management/property_propagation/)

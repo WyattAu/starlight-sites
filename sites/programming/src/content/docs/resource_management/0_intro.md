@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Resource_management", "url": "https://programming.wyattau.com/resource_management"}, {"name": "0_intro", "url": "https://programming.wyattau.com/resource_management/0_intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Resource_management", "url": "https://programming.wyattau.com/resource_management"}, {"name": "0_intro", "url": "https://programming.wyattau.com/resource_management/intro"}]
 }
 </script>
 
@@ -185,9 +185,9 @@ Resource management is the central challenge in C++ programming: who owns a reso
 
 ## Cross-References
 
-- [RAII Patterns](/resource_management/1_ownership_and_raii/1_raii_patterns/)
-- [Unique Ptr](/resource_management/1_ownership_and_raii/2_unique_ptr/)
-- [Value Taxonomy](/resource_management/2_value_categories_and_move/1_value_taxonomy/)
+- [RAII Patterns](/resource_management/1_ownership_and_raii/raii_patterns/)
+- [Unique Ptr](/resource_management/1_ownership_and_raii/unique_ptr/)
+- [Value Taxonomy](/resource_management/2_value_categories_and_move/value_taxonomy/)
 
 - [Algorithm Analysis](https://computer-science.wyattau.com/docs/algorithm-analysis)
 - [Operating Systems](https://computer-science.wyattau.com/operating-systems/)

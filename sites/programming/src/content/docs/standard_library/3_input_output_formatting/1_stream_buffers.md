@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Standard_library", "url": "https://programming.wyattau.com/standard_library"}, {"name": "3_input_output_formatting", "url": "https://programming.wyattau.com/standard_library/3_input_output_formatting"}, {"name": "1_stream_buffers", "url": "https://programming.wyattau.com/standard_library/3_input_output_formatting/1_stream_buffers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Standard_library", "url": "https://programming.wyattau.com/standard_library"}, {"name": "3_input_output_formatting", "url": "https://programming.wyattau.com/standard_library/3_input_output_formatting"}, {"name": "1_stream_buffers", "url": "https://programming.wyattau.com/standard_library/3_input_output_formatting/stream_buffers"}]
 }
 </script>
 
@@ -308,8 +308,8 @@ State.
 
 ## See Also
 
-- [Type-Safe Formatting](/standard_library/3_input_output_formatting/2_type_safe_formatting/)
-- [Unicode Support](/standard_library/3_input_output_formatting/3_unicode_support/)
+- [Type-Safe Formatting](/standard_library/3_input_output_formatting/type_safe_formatting/)
+- [Unicode Support](/standard_library/3_input_output_formatting/unicode_support/)
 
 - [Operating Systems](https://computer-science.wyattau.com/operating-systems/)
 
@@ -660,5 +660,5 @@ void stream_state_demo() {
 
 ## Related in this track
 
-- [Type-Safe Formatting (std::format, std::print)](/standard_library/3_input_output_formatting/2_type_safe_formatting/)
-- [Unicode Support](/standard_library/3_input_output_formatting/3_unicode_support/)
+- [Type-Safe Formatting (std::format, std::print)](/standard_library/3_input_output_formatting/type_safe_formatting/)
+- [Unicode Support](/standard_library/3_input_output_formatting/unicode_support/)

@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Concurrency", "url": "https://programming.wyattau.com/concurrency"}, {"name": "3_coroutines_and_async_io", "url": "https://programming.wyattau.com/concurrency/3_coroutines_and_async_io"}, {"name": "5_futures_promises", "url": "https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/5_futures_promises"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Concurrency", "url": "https://programming.wyattau.com/concurrency"}, {"name": "3_coroutines_and_async_io", "url": "https://programming.wyattau.com/concurrency/3_coroutines_and_async_io"}, {"name": "5_futures_promises", "url": "https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/futures_promises"}]
 }
 </script>
 
@@ -597,9 +597,9 @@ Manual `stop_token` integration as shown above is the recommended approach.
 
 ## See Also
 
-- [Task Scheduling and Executors](/concurrency/3_coroutines_and_async_io/4_task_scheduling/)
-- [Coroutine Handle, Promise Type, and Awaiter](/concurrency/3_coroutines_and_async_io/2_promise_awaiter/)
-- [Stackless Coroutine Frames and Heap Allocation](/concurrency/3_coroutines_and_async_io/1_coroutine_frames/)
+- [Task Scheduling and Executors](/concurrency/3_coroutines_and_async_io/task_scheduling/)
+- [Coroutine Handle, Promise Type, and Awaiter](/concurrency/3_coroutines_and_async_io/promise_awaiter/)
+- [Stackless Coroutine Frames and Heap Allocation](/concurrency/3_coroutines_and_async_io/coroutine_frames/)
 
 - [Algorithm Analysis](https://computer-science.wyattau.com/docs/algorithm-analysis)
 - [Operating Systems](https://computer-science.wyattau.com/operating-systems/)
@@ -621,7 +621,7 @@ Manual `stop_token` integration as shown above is the recommended approach.
 
 ## Related in this track
 
-- [Coroutine Handle, Promise Type, and Awaiter](/concurrency/3_coroutines_and_async_io/2_promise_awaiter/)
-- [Generators (std::generator)](/concurrency/3_coroutines_and_async_io/3_generators/)
-- [Stackless Coroutine Frames and Heap Allocation](/concurrency/3_coroutines_and_async_io/1_coroutine_frames/)
-- [Task Scheduling and Executors](/concurrency/3_coroutines_and_async_io/4_task_scheduling/)
+- [Coroutine Handle, Promise Type, and Awaiter](/concurrency/3_coroutines_and_async_io/promise_awaiter/)
+- [Generators (std::generator)](/concurrency/3_coroutines_and_async_io/generators/)
+- [Stackless Coroutine Frames and Heap Allocation](/concurrency/3_coroutines_and_async_io/coroutine_frames/)
+- [Task Scheduling and Executors](/concurrency/3_coroutines_and_async_io/task_scheduling/)

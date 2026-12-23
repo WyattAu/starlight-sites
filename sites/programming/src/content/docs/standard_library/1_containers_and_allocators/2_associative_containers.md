@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Standard_library", "url": "https://programming.wyattau.com/standard_library"}, {"name": "1_containers_and_allocators", "url": "https://programming.wyattau.com/standard_library/1_containers_and_allocators"}, {"name": "2_associative_containers", "url": "https://programming.wyattau.com/standard_library/1_containers_and_allocators/2_associative_containers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Standard_library", "url": "https://programming.wyattau.com/standard_library"}, {"name": "1_containers_and_allocators", "url": "https://programming.wyattau.com/standard_library/1_containers_and_allocators"}, {"name": "2_associative_containers", "url": "https://programming.wyattau.com/standard_library/1_containers_and_allocators/associative_containers"}]
 }
 </script>
 
@@ -750,9 +750,9 @@ For performance-critical code where ordered iteration is not needed, consider al
 
 ## See Also
 
-- [Sequence Containers](/standard_library/1_containers_and_allocators/1_sequence_containers/)
-- [Iterator Categories, Traversal, Invalidation](/standard_library/1_containers_and_allocators/3_iterators/)
-- [Polymorphic Memory Resources (PMR)](/standard_library/1_containers_and_allocators/4_pmr/)
+- [Sequence Containers](/standard_library/1_containers_and_allocators/sequence_containers/)
+- [Iterator Categories, Traversal, Invalidation](/standard_library/1_containers_and_allocators/iterators/)
+- [Polymorphic Memory Resources (PMR)](/standard_library/1_containers_and_allocators/pmr/)
 
 - [Complexity Theory](https://computer-science.wyattau.com/docs/complexity-theory)
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -784,6 +784,6 @@ For performance-critical code where ordered iteration is not needed, consider al
 
 ## Related in this track
 
-- [Iterator Categories, Traversal, and Invalidation](/standard_library/1_containers_and_allocators/3_iterators/)
-- [Polymorphic Memory Resources (PMR)](/standard_library/1_containers_and_allocators/4_pmr/)
-- [Sequence Containers (Vector, Deque, List)](/standard_library/1_containers_and_allocators/1_sequence_containers/)
+- [Iterator Categories, Traversal, and Invalidation](/standard_library/1_containers_and_allocators/iterators/)
+- [Polymorphic Memory Resources (PMR)](/standard_library/1_containers_and_allocators/pmr/)
+- [Sequence Containers (Vector, Deque, List)](/standard_library/1_containers_and_allocators/sequence_containers/)

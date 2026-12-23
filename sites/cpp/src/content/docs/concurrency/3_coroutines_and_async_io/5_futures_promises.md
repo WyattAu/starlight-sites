@@ -614,8 +614,8 @@ Futures and promises are like a restaurant order ticket system. When you place a
 
 ## Cross-References
 
-- [Task Scheduling](https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/4_task_scheduling/) - How executors schedule coroutine-based tasks
-- [Promise, Awaiter](https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/2_promise_awaiter/) - How coroutine promise types differ from std::promise
+- [Task Scheduling](https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/task_scheduling/) - How executors schedule coroutine-based tasks
+- [Promise, Awaiter](https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/promise_awaiter/) - How coroutine promise types differ from std::promise
 
 ## Related in this track
 

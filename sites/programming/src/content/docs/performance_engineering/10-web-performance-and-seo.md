@@ -9,7 +9,7 @@ description: "Core Web Vitals, the rendering path, crawl budget, and the AEO lay
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Web Performance and SEO", "url": "https://programming.wyattau.com/performance_engineering/10-web-performance-and-seo/"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Web Performance and SEO", "url": "https://programming.wyattau.com/performance_engineering/web-performance-and-seo/"}]
 }
 </script>
 
@@ -284,9 +284,9 @@ reader classes -- quietly stays broken.
 
 ## Cross-References
 
-- [Measuring Before Tuning](/performance_engineering/02-measuring-before-tuning/) -- the measurement
+- [Measuring Before Tuning](/performance_engineering/measuring-before-tuning/) -- the measurement
   pyramid this chapter applies to a site instead of a function.
-- [The Memory Hierarchy](/performance_engineering/01-the-memory-hierarchy/) -- where the track began:
+- [The Memory Hierarchy](/performance_engineering/the-memory-hierarchy/) -- where the track began:
   the same costing discipline, at the hardware floor rather than the wire.
-- [Batching](/performance_engineering/07-batching/) -- crawl budget and the monthly audit are the
+- [Batching](/performance_engineering/batching/) -- crawl budget and the monthly audit are the
   amortisation principle applied to visibility.

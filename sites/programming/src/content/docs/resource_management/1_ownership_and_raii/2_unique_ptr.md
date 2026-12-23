@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Resource_management", "url": "https://programming.wyattau.com/resource_management"}, {"name": "1_ownership_and_raii", "url": "https://programming.wyattau.com/resource_management/1_ownership_and_raii"}, {"name": "2_unique_ptr", "url": "https://programming.wyattau.com/resource_management/1_ownership_and_raii/2_unique_ptr"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Resource_management", "url": "https://programming.wyattau.com/resource_management"}, {"name": "1_ownership_and_raii", "url": "https://programming.wyattau.com/resource_management/1_ownership_and_raii"}, {"name": "2_unique_ptr", "url": "https://programming.wyattau.com/resource_management/1_ownership_and_raii/unique_ptr"}]
 }
 </script>
 
@@ -680,10 +680,10 @@ std::unique_ptr<int> make_value_alt() {
 
 ## See Also
 
-- [RAII Patterns](/resource_management/1_ownership_and_raii/1_raii_patterns/)
-- [Shared Ownership (std::shared_ptr) and Control Block](/resource_management/1_ownership_and_raii/3_shared_ptr/)
-- [Weak References (std::weak_ptr)](/resource_management/1_ownership_and_raii/4_weak_ptr/)
-- [Common Pitfalls](/resource_management/1_ownership_and_raii/5_custom_deleters/)
+- [RAII Patterns](/resource_management/1_ownership_and_raii/raii_patterns/)
+- [Shared Ownership (std::shared_ptr) and Control Block](/resource_management/1_ownership_and_raii/shared_ptr/)
+- [Weak References (std::weak_ptr)](/resource_management/1_ownership_and_raii/weak_ptr/)
+- [Common Pitfalls](/resource_management/1_ownership_and_raii/custom_deleters/)
 
 - [Complexity Theory](https://computer-science.wyattau.com/docs/complexity-theory)
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -706,7 +706,7 @@ This topic covers the essential concepts and techniques related to unique owners
 
 ## Related in this track
 
-- [Common Pitfalls](/resource_management/1_ownership_and_raii/5_custom_deleters/)
-- [RAII Patterns](/resource_management/1_ownership_and_raii/1_raii_patterns/)
-- [Shared Ownership (std::shared_ptr) and Control Block](/resource_management/1_ownership_and_raii/3_shared_ptr/)
-- [Weak Pointers and Cyclic Reference Breaking](/resource_management/1_ownership_and_raii/4_weak_ptr/)
+- [Common Pitfalls](/resource_management/1_ownership_and_raii/custom_deleters/)
+- [RAII Patterns](/resource_management/1_ownership_and_raii/raii_patterns/)
+- [Shared Ownership (std::shared_ptr) and Control Block](/resource_management/1_ownership_and_raii/shared_ptr/)
+- [Weak Pointers and Cyclic Reference Breaking](/resource_management/1_ownership_and_raii/weak_ptr/)

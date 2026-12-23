@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Object_oriented", "url": "https://programming.wyattau.com/object_oriented"}, {"name": "1_class_design", "url": "https://programming.wyattau.com/object_oriented/1_class_design"}, {"name": "4_operator_overloading", "url": "https://programming.wyattau.com/object_oriented/1_class_design/4_operator_overloading"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Object_oriented", "url": "https://programming.wyattau.com/object_oriented"}, {"name": "1_class_design", "url": "https://programming.wyattau.com/object_oriented/1_class_design"}, {"name": "4_operator_overloading", "url": "https://programming.wyattau.com/object_oriented/1_class_design/operator_overloading"}]
 }
 </script>
 
@@ -776,9 +776,9 @@ the built-in comma operator but not for the overloaded version. This is almost a
 
 ## See Also
 
-- [Special Member Function Generation Rules](/object_oriented/1_class_design/3_special_member_functions/)
-- [The Spaceship Operator](/object_oriented/1_class_design/5_spaceship_operator/)
-- [Object Layout and the vptr](/object_oriented/1_class_design/1_object_layout_vptr/)
+- [Special Member Function Generation Rules](/object_oriented/1_class_design/special_member_functions/)
+- [The Spaceship Operator](/object_oriented/1_class_design/spaceship_operator/)
+- [Object Layout and the vptr](/object_oriented/1_class_design/object_layout_vptr/)
 
 - [Complexity Theory](https://computer-science.wyattau.com/docs/complexity-theory)
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -805,7 +805,7 @@ linked above.
 
 ## Related in this track
 
-- [Access Control and Friendship](/object_oriented/1_class_design/2_access_control/)
-- [Custom Formatting with std::formatter](/object_oriented/1_class_design/6_std_formatter/)
-- [Object Layout, vptr, and the this Pointer](/object_oriented/1_class_design/1_object_layout_vptr/)
-- [Special Member Function Generation Rules](/object_oriented/1_class_design/3_special_member_functions/)
+- [Access Control and Friendship](/object_oriented/1_class_design/access_control/)
+- [Custom Formatting with std::formatter](/object_oriented/1_class_design/std_formatter/)
+- [Object Layout, vptr, and the this Pointer](/object_oriented/1_class_design/object_layout_vptr/)
+- [Special Member Function Generation Rules](/object_oriented/1_class_design/special_member_functions/)

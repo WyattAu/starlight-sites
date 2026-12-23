@@ -9,7 +9,7 @@ description: "What VMs and containers actually cost, the paravirt escape hatches
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Virtualization and NUMA", "url": "https://programming.wyattau.com/performance_engineering/09-virtualization-and-numa/"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "Programming", "url": "https://programming.wyattau.com"}, {"name": "Performance Engineering", "url": "https://programming.wyattau.com/performance_engineering/"}, {"name": "Virtualization and NUMA", "url": "https://programming.wyattau.com/performance_engineering/virtualization-and-numa/"}]
 }
 </script>
 
@@ -297,9 +297,9 @@ win stays zero.
 
 ## Cross-References
 
-- [The Memory Hierarchy](/performance_engineering/01-the-memory-hierarchy/) -- the local-access cost
+- [The Memory Hierarchy](/performance_engineering/the-memory-hierarchy/) -- the local-access cost
   model that NUMA multiplies by topology distance.
-- [Measuring Before Tuning](/performance_engineering/02-measuring-before-tuning/) -- the ladder this
+- [Measuring Before Tuning](/performance_engineering/measuring-before-tuning/) -- the ladder this
   chapter escalates before any pinning policy is written.
-- [Batching](/performance_engineering/07-batching/) -- the same amortisation logic that makes virtio
+- [Batching](/performance_engineering/batching/) -- the same amortisation logic that makes virtio
   rings cheaper than one exit per event.

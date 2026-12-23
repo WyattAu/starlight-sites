@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "1_compiler_and_standards", "url": "https://programming.wyattau.com/enviroment_and_toolchain/1_compiler_and_standards"}, {"name": "4_crosscompilation_toolchains", "url": "https://programming.wyattau.com/enviroment_and_toolchain/1_compiler_and_standards/4_crosscompilation_toolchains"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "1_compiler_and_standards", "url": "https://programming.wyattau.com/enviroment_and_toolchain/1_compiler_and_standards"}, {"name": "4_crosscompilation_toolchains", "url": "https://programming.wyattau.com/enviroment_and_toolchain/1_compiler_and_standards/crosscompilation_toolchains"}]
 }
 </script>
 
@@ -246,7 +246,7 @@ set(CMAKE_SYSROOT /usr/riscv64-linux-gnu)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "1_compiler_and_standards", "url": "https://programming.wyattau.com/enviroment_and_toolchain/1_compiler_and_standards"}, {"name": "4_crosscompilation_toolchains", "url": "https://programming.wyattau.com/enviroment_and_toolchain/1_compiler_and_standards/4_crosscompilation_toolchains"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "programming", "url": "https://programming.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://programming.wyattau.com/enviroment_and_toolchain"}, {"name": "1_compiler_and_standards", "url": "https://programming.wyattau.com/enviroment_and_toolchain/1_compiler_and_standards"}, {"name": "4_crosscompilation_toolchains", "url": "https://programming.wyattau.com/enviroment_and_toolchain/1_compiler_and_standards/crosscompilation_toolchains"}]
 }
 </script>
 
@@ -760,12 +760,12 @@ Use the following checklist to diagnose cross-compilation failures:
 
 ## See Also
 
-- [Installing a Compiler](/enviroment_and_toolchain/1_compiler_and_standards/1_installing_compiler/) -- Setting up native and cross-compilers
-- [Standard Library Implementation](/enviroment_and_toolchain/1_compiler_and_standards/3_standard_library_implementation/) -- Choosing the right
+- [Installing a Compiler](/enviroment_and_toolchain/1_compiler_and_standards/installing_compiler/) -- Setting up native and cross-compilers
+- [Standard Library Implementation](/enviroment_and_toolchain/1_compiler_and_standards/standard_library_implementation/) -- Choosing the right
   standard library for the target
-- [Linker Configuration](/enviroment_and_toolchain/1_compiler_and_standards/5_linker_configuration/) -- Cross-linking considerations
-- [vcpkg](/enviroment_and_toolchain/3_dependency_management/3_vcpkg/) -- Cross-compiling dependencies with triplets
-- [Conan](/enviroment_and_toolchain/3_dependency_management/4_conan/) -- Cross-compilation with Conan profiles
+- [Linker Configuration](/enviroment_and_toolchain/1_compiler_and_standards/linker_configuration/) -- Cross-linking considerations
+- [vcpkg](/enviroment_and_toolchain/3_dependency_management/vcpkg/) -- Cross-compiling dependencies with triplets
+- [Conan](/enviroment_and_toolchain/3_dependency_management/conan/) -- Cross-compilation with Conan profiles
 
 ## Summary
 
