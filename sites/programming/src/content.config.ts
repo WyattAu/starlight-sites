@@ -10,7 +10,14 @@ function shortenSlug({ entry }: { entry: string }) {
   const noExt = entry.replace(/\.(md|mdx)$/, '')
   const parts = noExt.split('/')
   const last = parts[parts.length - 1]
-  if (last !== 'index') parts[parts.length - 1] = last.replace(/^\d+[-_]/, '')
+  // Starlight's default generateId maps `track/index.mdx` to the id
+  // `track` (dropping `/index`) -- hardcoded sidebar slugs reference that
+  // form, so index handling must match the default exactly.
+  if (last === 'index') {
+    parts.pop()
+    return parts.join('/')
+  }
+  parts[parts.length - 1] = last.replace(/^\d+[-_]/, '')
   return parts.join('/')
 }
 
